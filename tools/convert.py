@@ -257,6 +257,7 @@ def main(xml_path, uploads_dir, out):
         # 行だけの URL(WordPress の埋め込み)
         md = re.sub(r"(?m)^https?://(?:www\.)?u-aim\.com/tweak/?\s*$", "{{tweak}}", md)
         md = re.sub(r"(?m)^(https?://\S+)\s*$", r"{{embed \1}}", md)
+        md = re.sub(r"(?m)^/archives/(\d+)/\s*$", r"{{card \1}}", md)
         if "%%" in md:
             warn.append("目印が残っている")
         for mm in re.findall(r"\{\{card (\d*)", md):

@@ -1,0 +1,34 @@
+  <section class="app-sec">
+    <div class="tabs four" id="atTabs" role="tablist" aria-label="テストの種類">
+      <button role="tab" data-t="reaction" aria-selected="true">反応速度</button>
+      <button role="tab" data-t="tracking" aria-selected="false">トラッキング</button>
+      <button role="tab" data-t="flick" aria-selected="false">フリック</button>
+      <button role="tab" data-t="precision" aria-selected="false">クリック精度</button>
+    </div>
+    <div class="at-wrap" id="atWrap">
+      <canvas id="atStage" class="at-stage" aria-label="エイムテストの画面"></canvas>
+      <button type="button" class="at-full" id="atFull">全画面</button>
+    </div>
+    <div class="result at-last" id="atLast" aria-live="polite"><span class="lbl">結果</span><span class="sub">テストを選んで、画面をクリックすると始まります。</span></div>
+  </section>
+
+  <section class="app-sec">
+    <h2>自分の記録</h2>
+    <div class="at-recs" id="atRecords"></div>
+    <p class="small">記録は、このブラウザの中にだけ保存されます(サーバーには送りません)。ブラウザのデータを消したり、別の端末・ブラウザで開いたりすると表示されません。<button type="button" class="at-reset" id="atReset">記録をすべて消す</button></p>
+  </section>
+
+  <section class="about prose">
+    <h2>4つのテストで分かること</h2>
+    <ul>
+      <li><b>反応速度</b>: 画面の変化を見てからクリックするまでの時間です。5 回の平均を記録します。表示の遅れ(モニターや PC)も含まれるので、同じ環境どうしで比べてください。</li>
+      <li><b>トラッキング</b>: 動き回る的にカーソルを重ねていられた時間の割合です。Apex やオーバーウォッチのように、敵を追い続けて撃つ力に近いテストです。</li>
+      <li><b>フリック</b>: 離れた的へ素早く合わせてクリックする力です。スコアは「命中率 × 60000 ÷ 1 発あたりの平均時間(ms)」で、600ms で全部当てると 100 点です。</li>
+      <li><b>クリック精度</b>: 小さな的の中心をどれだけ正確に撃てるかです。スコアは命中率に、中心からのずれの少なさを掛けたものです(満点 100)。</li>
+    </ul>
+    <h2>測るときのコツ</h2>
+    <p>このテストはブラウザのカーソルで測るので、ゲーム内の感度とは動き方が違います。毎回同じ条件(同じマウス・パッド・ブラウザの拡大率)で続けて、自分の記録の変化を見るのがおすすめです。全画面にすると、的が動く範囲が広くなって本番に近くなります。</p>
+    <p>感度を見直すなら<a href="/app/aim-turn/">振り向き計算</a>、クリックや操作の癖を調べるなら<a href="/app/mouse/">マウス診断</a>、表示の速さが気になるなら<a href="/app/hz/">Hz 比較</a>もどうぞ。</p>
+  </section>
+
+<script src="js/aimtest.js"></script>

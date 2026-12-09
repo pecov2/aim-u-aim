@@ -577,3 +577,26 @@ header nav .nav-lag{color:var(--ac)}
 .pd-q label{justify-content:flex-start;text-align:left;width:auto}
 .pd-q input[type=radio]{width:auto;flex:none;height:auto;padding:0;margin:4px 0 0}
 .pd-result .big{font-size:clamp(2rem,6vw,3.4rem)}
+
+/* ---- エイムテスト ---- */
+.tabs.four{grid-template-columns:repeat(4,1fr)}
+.at-wrap{position:relative;margin-top:12px;border:1px solid var(--ink);border-radius:4px;overflow:hidden;background:#fff}
+.at-stage{display:block;width:100%;aspect-ratio:16/9;cursor:crosshair;touch-action:none;user-select:none;-webkit-user-select:none}
+.at-wrap:fullscreen{border:0;border-radius:0;display:flex;align-items:center;background:#000}
+.at-wrap:fullscreen .at-stage{max-height:100vh}
+.at-full{position:absolute;right:10px;bottom:10px;font:inherit;font-size:.74rem;font-weight:800;padding:5px 10px;border:1px solid var(--ink);border-radius:4px;background:#fff;cursor:pointer;opacity:.8}
+.at-last{margin-top:14px}
+.at-last .sub{display:block;margin-top:6px;font-size:.88rem;opacity:.8}
+.at-recs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.at-rec{border:1px solid var(--line);border-radius:4px;padding:14px;background:#fff}
+.at-rec h3{margin:0 0 6px;font-size:.95rem;font-weight:900}
+.at-best{margin:0;font-family:var(--en);font-weight:900;font-size:1.7rem;line-height:1.1;color:var(--ac)}
+.at-best small{display:block;font-family:var(--ja,inherit);font-size:.7rem;font-weight:700;color:var(--mute)}
+.at-cnt{margin:4px 0 6px;font-size:.74rem;color:var(--mute)}
+.at-spark{width:100%;height:36px;display:block}
+.at-rec ol{list-style:none;margin:8px 0 0;padding:0;font-size:.78rem}
+.at-rec li{display:flex;justify-content:space-between;padding:3px 0;border-top:1px solid var(--line)}
+.at-rec li span{font-family:var(--mono);color:var(--mute)}
+.at-reset{font:inherit;font-size:.78rem;margin-left:8px;padding:2px 8px;border:1px solid var(--line);border-radius:3px;background:#fff;cursor:pointer}
+@media (max-width:900px){.at-recs{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.tabs.four button{font-size:.78rem;padding-left:4px;padding-right:4px}}

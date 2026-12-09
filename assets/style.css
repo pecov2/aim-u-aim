@@ -389,3 +389,15 @@ header nav .nav-lag{color:var(--ac)}
 .js .rv.now{transition:none}
 .grid .card.rv.shown:nth-child(2){transition-delay:.06s}.grid .card.rv.shown:nth-child(3){transition-delay:.12s}.grid .card.rv.shown:nth-child(4){transition-delay:.18s}
 @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}.hero-art [pathLength]{stroke-dashoffset:0}.hero-t em{background-size:100% 100%;color:#fff}}
+
+/* ---- Hz 比較ツール ---- */
+.tools{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.hz-canvas{display:block;width:100%;border:1px solid var(--ink);border-radius:4px;background:#fff}
+.hz-ctl{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:14px 0 6px}
+.hz-ctl label{font-weight:800;font-size:.88rem;color:var(--ink)}
+.hz-ctl label span{font-family:var(--mono);font-weight:400;color:var(--mute);margin-left:6px}
+.hz-ctl input[type=range]{flex:1 1 220px;accent-color:var(--ac);width:auto;border:0;padding:0}
+.hz-ctl .chk{display:flex;align-items:center;gap:6px;font-weight:700}
+.hz-ctl .chk input{width:auto}
+.hz-ctl button{font:inherit;font-weight:800;font-size:.86rem;padding:8px 16px;border:1px solid var(--ink);border-radius:4px;background:#fff;cursor:pointer}
+.hz-ctl button:hover{background:var(--ink);color:#fff}

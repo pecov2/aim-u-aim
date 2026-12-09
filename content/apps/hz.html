@@ -1,0 +1,65 @@
+  <section class="result" aria-live="polite">
+    <p class="result-k">YOUR MONITOR</p>
+    <div class="big"><span id="myHz">-</span><span class="u">Hz</span></div>
+    <div class="verdict" id="myHzSub">測定中… このページを開いたまま、数秒お待ちください</div>
+  </section>
+
+  <section class="app-sec">
+    <h2>同じ速さで動く的を、Hz ごとに並べて見る</h2>
+    <p class="small">それぞれのレーンは、その Hz のタイミングでしか位置が変わりません。Hz が低いほど、的が大きく飛び飛びに動くのがわかります。お使いのモニターより高い Hz は表示できないため、モニターの Hz 相当で表示しています。</p>
+    <canvas id="lanes" class="hz-canvas" aria-label="Hzごとの動きの比較"></canvas>
+    <div class="hz-ctl">
+      <label for="speed">的の速さ <span id="speedVal"></span></label>
+      <input id="speed" type="range" min="300" max="2400" step="100" value="1200">
+      <label class="chk"><input id="trail" type="checkbox" checked> 前のコマの跡を表示</label>
+      <button id="btnPause" type="button">一時停止</button>
+    </div>
+  </section>
+
+  <section class="app-sec">
+    <h2>2つの Hz を比べる</h2>
+    <div class="app-form">
+      <div class="card"><div class="row"><label for="hzA">今のモニター(Hz)</label><input id="hzA" type="number" min="30" max="1000" step="1" value="144"></div></div>
+      <div class="card"><div class="row"><label for="hzB">比べたいモニター(Hz)</label><input id="hzB" type="number" min="30" max="1000" step="1" value="240"></div></div>
+    </div>
+    <div class="result">
+      <p class="result-k">DIFFERENCE</p>
+      <div class="big"><span id="cmpDiff">-</span><span class="u">/ コマ</span></div>
+      <div class="grid4">
+        <div><div class="k">今のモニター 1コマ</div><div class="v" id="cmpA">-</div></div>
+        <div><div class="k">比べたいモニター 1コマ</div><div class="v" id="cmpB">-</div></div>
+        <div><div class="k">1秒あたりの枚数</div><div class="v" id="cmpRatio">-</div></div>
+        <div></div>
+      </div>
+      <div class="note" id="cmpText"></div>
+    </div>
+  </section>
+
+  <section class="app-sec">
+    <h2>Hz ごとの早見表</h2>
+    <div class="tablewrap">
+      <table id="hzTbl">
+        <thead><tr><th>リフレッシュレート</th><th>1コマの時間</th><th>1秒に描ける枚数</th><th>1秒で画面を横切る敵の1コマの移動量</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="small">移動量は、横1920pxの画面を1秒で横切る敵の場合です。1コマの移動量が小さいほど、動きがなめらかに見え、狙いを合わせやすくなります。</p>
+  </section>
+
+  <section class="about prose">
+    <h2>Hz(リフレッシュレート)とは</h2>
+    <p>モニターが1秒間に画面を描き直す回数です。60Hz なら1秒に60回、つまり約16.7msごと、240Hz なら約4.2msごとに新しい画面が出ます。回数が多いほど、動いている敵が細かい間隔で描かれるので、動きがなめらかに見え、画面に新しい情報が出るまでの待ち時間も短くなります。</p>
+    <h2>fps との違い</h2>
+    <p>fps は、PC(グラフィックボード)が1秒に作る画面の枚数です。Hz はモニターが表示できる回数なので、240Hz のモニターでも fps が 120 しか出ていなければ、新しい画面は 120 回しか出ません。高い Hz を活かすには、fps もそれに近い数を安定して出す必要があります。fps の安定させ方は<a href="/archives/1940/">fps が安定しない原因と直し方</a>で、G-SYNC などとの組み合わせは<a href="/archives/1741/">G-SYNC と FreeSync の違い</a>と<a href="/archives/73/">240Hz で 237fps に制限する理由</a>で説明しています。</p>
+    <h2>どこまで上げると違いがわかる?</h2>
+    <p>1コマの時間は、60→144Hz で約9.7ms、144→240Hz で約2.8ms、240→360Hz で約1.4ms 縮まります。数字が上がるほど、1段階あたりの差は小さくなります。60Hz から 144Hz 以上への変化はほとんどの人が感じやすい一方、それより上は、速い撃ち合いが多いゲームや、敵を目で追う場面で差が出やすい、と考えておくとよいでしょう。モニターの選び方は<a href="/archives/2774/">24インチ競技用モニターの選び方</a>も参考にしてください。</p>
+    <h2>マウスの Hz(ポーリングレート)とは別のもの</h2>
+    <p>マウスの「1000Hz」「8000Hz」は、マウスが1秒に何回位置を PC に伝えるかの数字で、モニターの Hz とは別のものです。お使いのマウスの値は<a href="/app/mouse/">マウス診断</a>で測れます。</p>
+    <h2>このツールについて</h2>
+    <ul>
+      <li>モニターの Hz は、ブラウザが画面を描く間隔から推定しています。ノート PC の省電力設定や、ブラウザのタブが裏にあるときは、低く出ることがあります。</li>
+      <li>お使いのモニターより高い Hz の見え方は、画面の仕組み上、再現できません。比べたいときは、早見表の数字で違いを確かめてください。</li>
+    </ul>
+  </section>
+
+<script src="js/hz.js"></script>

@@ -652,7 +652,7 @@ def home(posts):
              '<p class="sec-d">すべて無料・登録なし・インストールなし。ブラウザを開くだけで、マウスもモニターも、自分のエイムも測れます。</p>'
              f'<div class="tf-row">{"".join(tool_feature(t) for t in feat)}</div>'
              f'<div class="tt-grid">{"".join(tool_tile(t) for t in rest)}'
-             f'<a class="tt tt-tuner" href="{TUNER["article"]}"><span class="tt-ico">{illus.tool_art("monitor")}</span><span class="tt-b"><span class="free">FREE</span><b>AIM TUNER(Windows 用)</b><span>ゲームに関わる PC の設定を 19 項目まとめて診断</span></span><span class="tt-go">ダウンロード →</span></a>'
+             f'<a class="tt tt-tuner" href="{TUNER["article"]}"><span class="tt-ico">{illus.tool_art("monitor")}</span><span class="tt-b"><span class="free">FREE</span><b>AIM TUNER(Windows 用)</b><span>PC の設定 20 項目と回線をまとめて診断</span></span><span class="tt-go">ダウンロード →</span></a>'
              '</div></section>')
     lagsec = (f'<section class="in sec" id="lag">{sec_head("LAG SOLUTION", "ラグを減らすなら、経路を変える", ("/lag/", "2つの違いと選び方"))}'
               '<p class="sec-d">回線の速度は出ているのに Ping が高い・時間帯でラグが出るなら、ゲームサーバーまでの「通り道」を選び直すツールが効くことがあります。どちらも無料体験で、自分の回線で数字を比べられます。</p>'

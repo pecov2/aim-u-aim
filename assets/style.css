@@ -657,3 +657,19 @@ header nav .nav-lag{color:var(--ac)}
 .at-shared-body small{font-size:.76rem;color:var(--ac);font-weight:700}
 @media (max-width:760px){.at-shared-body{grid-template-columns:1fr 1fr}}
 #mv-hz .result .sub{display:block;margin-top:6px;font-size:.88rem;opacity:.85}
+
+/* ---- AIM TUNER(自社ソフト)の案内 ---- */
+.tuner-box{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center;margin:36px 0;padding:22px 24px;background:var(--ink);color:#fff;border-radius:6px;border-left:6px solid var(--ac)}
+.tuner-art svg{width:100%;height:auto;border-radius:4px;display:block}
+.tuner-k{margin:0;font-family:var(--en);font-weight:900;font-size:1.05rem;letter-spacing:.04em;color:var(--ac)}
+.tuner-k span{font-family:var(--ja);font-size:.7rem;font-weight:700;color:#fff;opacity:.7;margin-left:8px;letter-spacing:0}
+.tuner-h{margin:4px 0 6px;font-size:1.3rem;font-weight:900;line-height:1.4;color:#fff}
+.tuner-d{margin:0 0 14px;font-size:.88rem;line-height:1.75;color:#fff;opacity:.82}
+.tuner-btns{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.tuner-btns .btn{background:var(--ac);border-color:var(--ac);color:#fff}
+.tuner-more{color:#fff!important;font-weight:800;font-size:.86rem}
+.nav-tuner{font-weight:900}
+.sb-tuner{border-left:4px solid var(--ac)}
+.sb-own{font-family:var(--ja);font-size:.64rem;font-weight:700;padding:1px 6px;border:1px solid var(--line);border-radius:3px;margin-left:4px;color:var(--mute)}
+.sb-btn{display:block;text-align:center;margin:8px 0 6px}
+@media (max-width:760px){.tuner-box{grid-template-columns:1fr}.tuner-art{max-width:200px}}

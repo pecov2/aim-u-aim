@@ -401,6 +401,19 @@ def partner_card(pt):
             f'<a class="partner-more" href="/archives/{pt["article"]}/">詳しい解説</a></div></div>')
 
 
+# 自社ソフト AIM TUNER の案内(記事・トップ・サイドバー)
+TUNER = dict(article="/archives/2776/", dl="/dl/AIM-TUNER-setup.zip", buy="https://aimuniversity.gumroad.com/l/aim-tuner-pro", id=2776)
+
+
+def tuner_box(title="PC の設定、まとめて確かめませんか"):
+    return (f'<aside class="tuner-box"><div class="tuner-art">{illus.tool_art("monitor")}</div><div class="tuner-txt">'
+            '<p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p>'
+            f'<p class="tuner-h">{esc(title)}</p>'
+            '<p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を19項目まとめて診断。直すところは理由と手順つきで出ます。診断は無料、変えた設定はいつでも元に戻せます。</p>'
+            f'<div class="tuner-btns"><a class="btn" href="{TUNER["dl"]}">無料で診断する<span>→</span></a><a class="tuner-more" href="{TUNER["article"]}">AIM TUNER の詳しい説明</a></div>'
+            '</div></aside>')
+
+
 def partners_box(title="ラグ・Ping が気になるなら、経路を変えるツールを試す"):
     return (f'<aside class="partners-box"><p class="partners-h">{esc(title)}</p>'
             '<p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。'
@@ -442,7 +455,7 @@ def header():
     nav = "".join(f'<a href="/{k}/" >{v[1]}</a>' for k, v in SECTIONS.items() if k in ACTIVE)
     return f"""<header class="site"><div class="in">
   {logo()}
-  <nav aria-label="メイン">{nav}<a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+  <nav aria-label="メイン">{nav}<a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
 </div></header>"""
 
 
@@ -453,7 +466,7 @@ def footer():
   <div class="f-about">{logo()}
     <p>{esc(SITE['tagline'])}</p></div>
   <div><h2>SECTIONS</h2><ul>{secs}</ul></div>
-  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li>{x}</ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li>{x}</ul></div>
   <div><h2>TOOLS</h2><ul>{"".join(f'<li><a href="{t["url"]}">{esc(t["name"])}</a></li>' for t in TOOLS)}</ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="{esc(SITE['portal'])}">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; {datetime.now(JST).year} AIM UNIVERSITY</p></div></footer>"""
@@ -578,7 +591,8 @@ def home(posts):
     words = ["PING", "FPS", "DPI", "POLLING RATE", "INPUT LAG", "PACKET LOSS", "eDPI", "cm/360", "REFRESH RATE", "NVIDIA REFLEX", "JITTER", "LATENCY"]
     run = "".join(f"<span>{w}</span><i>+</i>" for w in words)
     ticker = f'<div class="ticker" aria-hidden="true"><div class="ticker-in">{run}{run}</div></div>'
-    body = hero + ticker + pick + lagsec + guide + tools + secs
+    tunersec = f'<section class="in sec" id="tuner">{sec_head("SOFTWARE", "AIM TUNER", (TUNER["article"], "詳しい説明"))}{tuner_box("ゲームの前に、PC の設定を 1 クリックで診断")}</section>'
+    body = hero + ticker + pick + tunersec + lagsec + guide + tools + secs
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": SITE["url"] + "/"}
     html_ = page(SITE["name"], body, path="/", extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
     write("/", html_.replace("</body>", HOME_JS + "\n</body>"))
@@ -599,6 +613,9 @@ def sidebar(posts, p=None, toc_html=""):
     rel = 'rel="sponsored nofollow noopener" target="_blank"'
     about = (f'<div class="sb sb-about">{logo()}<p>{esc(SITE["tagline"])}</p>'
              '<a class="sb-guide" href="/aim/">PC設定大全を読む →</a></div>')
+    tun = ('<div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p>'
+           '<p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p>'
+           f'<a class="btn sb-btn" href="{TUNER["dl"]}">無料で診断する →</a><a class="sb-more" href="{TUNER["article"]}">AIM TUNER とは</a></div>')
     lag = ('<div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p>'
            '<p class="sb-lead">Ping・ラグが気になるなら、経路を変えるツールを無料体験で比べる</p>'
            + "".join(f'<a class="sb-partner" href="{esc(pt["url"])}" {rel}><b>{esc(pt["name"])}</b><span>{esc(pt["catch"])}</span><em>無料体験を試す →</em></a>' for pt in PARTNERS)
@@ -619,7 +636,7 @@ def sidebar(posts, p=None, toc_html=""):
             + "".join(f'<li><a href="/{k}/">{v[1]}<span>{sum(1 for q in posts if q["section"] == k)}</span></a></li>' for k, v in SECTIONS.items() if k in ACTIVE)
             + "</ul></div>")
     sticky = f'<div class="sb-sticky">{toc_html.replace("<details class=\"toc\" open>", "<details class=\"toc sb-toc\" open>")}</div>' if toc_html else ""
-    return f'<aside class="side" aria-label="サイドバー">{about}{lag}{tools}{lst}{secs}{sticky}</aside>'
+    return f'<aside class="side" aria-label="サイドバー">{about}{tun if not (p and p["id"] == TUNER["id"]) else ""}{lag}{tools}{lst}{secs}{sticky}</aside>'
 
 
 def post_page(p, posts, by_id):
@@ -670,6 +687,7 @@ def post_page(p, posts, by_id):
 <div class="prose">
 {h}
 </div>
+{tuner_box() if p["id"] != TUNER["id"] and p["section"] in ("pc", "fps", "device") else ""}
 {end_partner}
 {tools_box(scores)}
 {srcs}

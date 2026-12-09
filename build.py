@@ -527,7 +527,7 @@ def footer():
   <div class="f-about">{logo()}
     <p>{esc(SITE['tagline'])}</p></div>
   <div><h2>SECTIONS</h2><ul>{secs}</ul></div>
-  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li>{x}</ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li>{x}</ul></div>
   <div><h2>TOOLS</h2><ul>{"".join(f'<li><a href="{t["url"]}">{esc(t["name"])}</a></li>' for t in TOOLS)}</ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="{esc(SITE['portal'])}">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; {datetime.now(JST).year} AIM UNIVERSITY</p></div></footer>"""
@@ -935,13 +935,92 @@ def zukan_page(posts, by_id):
               '<button type="button" data-k="f" data-v="safe" aria-pressed="false">安全なものだけ</button>')
     body = (f'<section class="zk-hero"><div class="in"><p class="kick">THE PC SETTINGS ENCYCLOPEDIA</p><h1>{esc(pg["title"])}<span>図鑑</span></h1>'
             f'<p class="zk-lead">FPS で勝つための PC 設定を、{no} 種類の図鑑にしました。それぞれに「効果」「難しさ」「安全」をつけています。'
-            '迷ったら、効果が大きくてやさしく安全な「まずはここから」の設定から順に試してください。効果は環境によって違うので、星の数は編集部の目安です。</p>'
+            '迷ったら、効果が大きくてやさしく安全な「まずはここから」の設定から順に試してください。効果は環境によって違うので、星の数は編集部の目安です。ゲームそのものを探すなら<a href="/games/">FPSゲーム図鑑</a>へ。</p>'
             f'<div class="zk-start"><p>まずはここから</p><div>{start}</div></div></div></section>'
             f'<div class="in zk-body"><div class="zk-f" role="group" aria-label="絞り込み"><div>{chips}</div><div>{chips2}</div><p class="zk-count"><b id="zkCount">{no}</b> 種類</p></div>'
             f'{chapters}'
             '<p class="zk-note">「安全」の見かた: 安全=元に戻すのが簡単で壊れる心配がない / 注意して=手順どおりなら安全、変える前に元の値を控える / 上級者向け=復元ポイントを作ってから、意味が分かる人だけ。</p></div>')
     html_ = page(pg["title"], body, pg.get("description", ""), "/aim/")
     write("/aim/", html_.replace("</body>", ZUKAN_JS + "\n</body>"))
+
+
+GENRES = {"tactical": ("タクティカル", "#1F6FEB"), "br": ("バトルロイヤル", "#FF5A1F"), "hero": ("ヒーローシューター", "#8B5CF6"),
+          "arena": ("アリーナ", "#0E9F6E"), "extraction": ("脱出系", "#8A5A2B"), "large": ("大規模戦", "#4D7C0F"),
+          "milsim": ("ミリタリー", "#475569"), "arcade": ("カジュアル", "#DB2777")}
+PLAT = {"pc": "PC", "ps5": "PS5", "ps4": "PS4", "xbox": "Xbox", "switch": "Switch", "switch2": "Switch 2", "ios": "iOS", "android": "Android"}
+GAME_JS = """<script>
+(function(){ /* ゲーム図鑑の絞り込み */
+  var st={plat:'',genre:'',price:'',view:'',ended:false}, cards=[].slice.call(document.querySelectorAll('.gm-card'));
+  function plat(c){ var p=c.dataset.plat.split(' '); if(st.plat==='console') return p.some(function(x){return /ps|xbox|switch/.test(x)}); if(st.plat==='mobile') return p.indexOf('ios')>=0||p.indexOf('android')>=0; return !st.plat||p.indexOf(st.plat)>=0; }
+  function apply(){ var n=0; cards.forEach(function(c){ var ok=plat(c)&&(!st.genre||c.dataset.genre===st.genre)&&(!st.price||c.dataset.price===st.price)&&(!st.view||c.dataset.view===st.view||c.dataset.view==='both')&&(st.ended||c.dataset.status!=='ended'); c.hidden=!ok; if(ok)n++; }); document.getElementById('gmCount').textContent=n; }
+  document.querySelectorAll('.gm-f [data-k]').forEach(function(b){ b.addEventListener('click',function(){ var k=b.dataset.k; if(k==='ended'){ st.ended=!st.ended; b.setAttribute('aria-pressed',st.ended); apply(); return; }
+    st[k]=st[k]===b.dataset.v?'':b.dataset.v; document.querySelectorAll('.gm-f [data-k="'+k+'"]').forEach(function(x){ x.setAttribute('aria-pressed', x.dataset.v===st[k]); }); apply(); }); });
+  apply();
+})();
+</script>"""
+
+
+def games_page(posts):
+    """FPSゲーム図鑑(/games/)。data/games/*.json(公式で確かめた情報)から作る。data/games/READY があるときだけ出す。"""
+    gdir = os.environ.get("PREVIEW_GAMES") or os.path.join(ROOT, "data", "games")   # 確認用に別の場所のデータでも試せる
+    if not os.path.exists(os.path.join(gdir, "READY")):
+        return False
+    games, seen = [], set()
+    for f in sorted(glob.glob(os.path.join(gdir, "*.json"))):
+        for g in json.load(open(f, encoding="utf-8")):
+            if g.get("id") and g.get("name") and g["id"] not in seen and g.get("genre") in GENRES:
+                seen.add(g["id"]); games.append(g)
+    order = {"live": 0, "beta": 1, "upcoming": 2, "ended": 3}
+    games.sort(key=lambda g: (order.get(g.get("status"), 9), 0 if "pc" in (g.get("platforms") or []) else 1, g.get("release") or "9999"))
+    pub = [p for p in posts]
+    cards = ""
+    for i, g in enumerate(games, 1):
+        gl, gc = GENRES[g["genre"]]
+        keys = [k for k in (g.get("short"), g.get("name"), g.get("name_en")) if k and len(k) >= 3]
+        rel = [p for p in pub if any(k.lower() in p["title"].lower() for k in keys)][:3]
+        plats = g.get("platforms") or []
+        mobile = any(x in plats for x in ("ios", "android"))
+        mobile_only = mobile and not any(x in plats for x in ("pc", "ps5", "ps4", "xbox", "switch", "switch2"))
+        obj = "phone" if mobile_only else ("crosshair" if g["genre"] in ("tactical", "arena", "milsim") else "monitor")
+        badge = {"ended": "サービス終了", "beta": "ベータ", "upcoming": "配信予定"}.get(g.get("status"), "")
+        price = {"free": "基本無料", "paid": "買い切り", "sub": "サブスク"}.get(g.get("price"), "")
+        view = {"fps": "FPS", "tps": "TPS", "both": "FPS/TPS"}.get(g.get("view"), "")
+        initials = (g.get("short") or g.get("name_en") or g["name"])[:10]
+        team_h = f'<b>{esc(g["team"])}</b>' if g.get("team") else ""
+        devpub = " / ".join(dict.fromkeys(x for x in (g.get("dev"), g.get("pub")) if x))
+        det = "".join(f'<div><dt>{k}</dt><dd>{esc(v)}</dd></div>' for k, v in [
+            ("開発・運営", devpub),
+            ("リリース", (g.get("release") or "").replace("-", "年") + ("月" if g.get("release") else "")),
+            ("試合の形式", g.get("team") or ""), ("クロスプレイ", g.get("crossplay") or ""), ("アンチチート", g.get("anticheat") or ""),
+            ("日本では", g.get("jp") or ""), ("補足", g.get("note") or "")] if v)
+        relh = "".join(f'<a href="{q["path"]}">{esc(q["title"])}</a>' for q in rel)
+        cards += (f'<article class="gm-card" data-plat="{" ".join(plats)}" data-genre="{g["genre"]}" data-price="{g.get("price") or ""}" data-view="{g.get("view") or ""}" data-status="{g.get("status") or ""}" style="--gc:{gc}"'
+                  + (' hidden' if g.get("status") == "ended" else "") + '>'
+                  f'<div class="gm-cover"><span class="gm-no">No.{i:03d}</span>{f"<span class=gm-badge>{badge}</span>" if badge else ""}'
+                  f'<span class="gm-ini">{esc(initials)}</span><span class="gm-art">{illus.tool_art(obj)}</span><span class="gm-genre">{gl}</span></div>'
+                  f'<div class="gm-b"><h3>{esc(g["name"])}</h3><p class="gm-en">{esc(g.get("name_en") or "")}</p>'
+                  f'<p class="gm-chips">{"".join(f"<span>{PLAT[x]}</span>" for x in plats if x in PLAT)}</p>'
+                  f'<p class="gm-meta"><b>{price}</b><b>{view}</b>{team_h}</p>'
+                  f'<p class="gm-one">{esc(g.get("one") or "")}</p><p class="gm-for"><em>向いている人</em>{esc(g.get("for_who") or "")}</p>'
+                  f'<details><summary>くわしく</summary><dl>{det}</dl>'
+                  + (f'<p class="gm-rel"><em>AIM UNIVERSITY の関連記事</em>{relh}</p>' if relh else "")
+                  + (f'<a class="gm-off" href="{esc(g["url"])}" rel="noopener" target="_blank">公式サイト →</a>' if g.get("url") else "")
+                  + '</details></div></article>')
+    live = sum(1 for g in games if g.get("status") != "ended")
+    f1 = '<button data-k="plat" data-v="" aria-pressed="true">すべて</button>' + "".join(f'<button data-k="plat" data-v="{k}" aria-pressed="false">{v}</button>' for k, v in [("pc", "PC"), ("console", "家庭用ゲーム機"), ("mobile", "スマホ")])
+    f2 = '<button data-k="genre" data-v="" aria-pressed="true">全ジャンル</button>' + "".join(f'<button data-k="genre" data-v="{k}" aria-pressed="false" style="--gc:{v[1]}">{v[0]}</button>' for k, v in GENRES.items() if any(g["genre"] == k for g in games))
+    f3 = ('<button data-k="price" data-v="free" aria-pressed="false">基本無料だけ</button><button data-k="view" data-v="fps" aria-pressed="false">FPS 視点</button>'
+          '<button data-k="view" data-v="tps" aria-pressed="false">TPS 視点</button><button data-k="ended" aria-pressed="false">サービス終了も表示</button>')
+    body = (f'<section class="zk-hero gm-hero"><div class="in"><p class="kick">THE FPS GAME ENCYCLOPEDIA</p><h1>FPSゲーム図鑑<span>{live} タイトル</span></h1>'
+            '<p class="zk-lead">PC・家庭用ゲーム機・スマホのシューティングゲームを、ジャンル・遊べる機種・基本無料かどうかで探せる図鑑です。情報は各ゲームの公式サイトや公式ストアで確かめたもの(2026年12月時点)です。'
+            '感度をゲーム間でそろえるなら<a href="/app/aim-turn/">振り向き計算</a>、PC の設定は<a href="/aim/">PC設定大全</a>もどうぞ。</p></div></section>'
+            f'<div class="in zk-body"><div class="gm-f zk-f" role="group" aria-label="絞り込み"><div>{f1}</div><div>{f2}</div><div>{f3}</div><p class="zk-count"><b id="gmCount">{live}</b> タイトル</p></div>'
+            f'<div class="gm-grid">{cards}</div>'
+            '<p class="zk-note">ゲームの名前は各社の商標です。このページは各ゲームの公式情報をもとに AIM UNIVERSITY がまとめたもので、各社とは関係ありません。料金や対応機種は変わることがあるので、遊ぶ前に公式サイトで確かめてください。</p></div>')
+    html_ = page("FPSゲーム図鑑｜PC・家庭用・スマホのシューターをジャンル別に", body,
+                 "VALORANT・Apex・R6S・フォートナイトから CoD モバイル・荒野行動まで。PC・家庭用ゲーム機・スマホの FPS / TPS を、ジャンル・機種・基本無料かどうかで探せる図鑑です。", "/games/")
+    write("/games/", html_.replace("</body>", GAME_JS + "\n</body>"))
+    return True
 
 
 def contact_page():
@@ -1017,6 +1096,8 @@ def build():
         write(pg["path"], static_page(pg, posts, by_id))
         urls.append((pg["path"], None))
     zukan_page(posts, by_id)   # /aim/ は図鑑で上書きする
+    if games_page(posts):
+        urls.append(("/games/", None))
     write("/contact/", contact_page())
     build_mice()
     build_pads()

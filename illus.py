@@ -88,6 +88,12 @@ def notebook(a=True):
             + (f'<path d="M40 -84V-40L50 -50 60 -40V-84" fill="{AC}" stroke="none"/>' if a else ""))
 
 
+def phone(a=True):
+    return (f'<rect x="-50" y="-92" width="100" height="184" rx="16" fill="{W}"/><rect x="-40" y="-74" width="80" height="140" rx="3"/>'
+            f'<circle cx="0" cy="-4" r="20"/><path d="M0 -34v14M0 12v14M-30 -4h14M16 -4h14"/>'
+            f'<circle cx="0" cy="-4" r="4" fill="{AC if a else INK}" stroke="none"/><path d="M-12 80h24"/>')
+
+
 def pad(a=True):
     return (f'<rect x="-104" y="-70" width="208" height="140" rx="12" fill="{W}"/>'
             f'<path d="M-104 44H104" stroke-dasharray="4 6"/>'
@@ -96,7 +102,7 @@ def pad(a=True):
             f'<path d="M-74 -20h40M-74 0h28" stroke="{AC if a else INK}"/>')
 
 
-OBJ = {"pad": pad, "monitor": monitor, "mouse": mouse, "keyboard": keyboard, "headset": headset, "router": router,
+OBJ = {"phone": phone, "pad": pad, "monitor": monitor, "mouse": mouse, "keyboard": keyboard, "headset": headset, "router": router,
        "chip": chip, "crosshair": crosshair, "notebook": notebook}
 SEC_OBJ = {"pc": ["chip", "monitor"], "fps": ["crosshair", "monitor"], "network": ["router"],
            "device": ["mouse", "headset", "keyboard"], "journal": ["notebook"]}

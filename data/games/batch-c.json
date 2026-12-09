@@ -1,0 +1,394 @@
+[
+ {
+  "id": "call-of-duty-mobile",
+  "name": "Call of Duty: Mobile",
+  "name_en": "Call of Duty: Mobile",
+  "short": "CODM",
+  "dev": "TiMi Studio Group(Tencent)",
+  "pub": "Activision",
+  "release": "2019-10",
+  "status": "live",
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "price": "free",
+  "genre": "arena",
+  "view": "fps",
+  "team": "5v5中心のマルチプレイヤー(ほかにバトルロイヤル、DMZ: リーコン)",
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本のApp Storeで配信中・日本語対応。公式サイトとブログに日本語版があり、シーズン開始も日本時間で告知",
+  "one": "CoDシリーズの名マップや武器を集め、スマホ向けに作り直した対戦FPS。チーム戦とバトロワの両方が遊べる",
+  "for_who": "CoDらしい速いテンポの撃ち合いをスマホで手軽に楽しみたい人",
+  "url": "https://www.callofduty.com/ja/mobile",
+  "sources": [
+   "https://investor.activision.com/node/32866",
+   "https://apps.apple.com/jp/app/call-of-duty-mobile/id1287282214",
+   "https://www.callofduty.com/ja/mobile",
+   "https://www.callofduty.com/ja/blog/2026/11/call-of-duty-mobile-season-10-7th-anniversary"
+  ],
+  "note": "2019年10月1日に中国本土・ベトナム・ベルギーを除く地域で配信開始。2026年11月にシーズン10(7周年)でバトロワに新マップ「ヴェルダンスク」追加。後発の『Warzone Mobile』とは別タイトル"
+ },
+ {
+  "id": "pubg-mobile",
+  "name": "PUBG MOBILE",
+  "name_en": "PUBG MOBILE",
+  "short": "PUBGM",
+  "dev": "LightSpeed Studios(Tencent)/KRAFTON",
+  "pub": "KRAFTON(日本版)/Tencent系(グローバル版)",
+  "release": "2018-03",
+  "status": "live",
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "price": "free",
+  "genre": "br",
+  "view": "both",
+  "team": "最大100人のバトルロイヤル(ソロ〜スクワッド)",
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本向けの専用アプリ(販売元KRAFTON)を配信中。日本版アプリは日本国内でのみ遊べると公式FAQに記載。日本公式サイト・X・YouTubeあり",
+  "one": "PC版PUBGをスマホに移した元祖系バトロワ。広い島で装備を拾い、最後の1チームまで生き残りを目指す",
+  "for_who": "じっくり索敵して生き残る本格派バトロワを遊びたい人",
+  "url": "https://pubgmobile.jp/",
+  "sources": [
+   "https://apps.apple.com/jp/app/pubg-mobile/id1366526331",
+   "https://pubgmobile.helpshift.com/hc/en/3-pubg-mobile/faq/122-can-i-play-pubg-mobile-outside-of-south-korea-japan",
+   "https://www.famitsu.com/news/201805/16157378.html",
+   "https://game.watch.impress.co.jp/docs/news/1122035.html"
+  ],
+  "note": "グローバル版は2018年3月に米国などで配信開始、日本版は2018年5月16日にサービス開始。日本・韓国は地域専用アプリで、グローバル版とは別運営"
+ },
+ {
+  "id": "knives-out",
+  "name": "荒野行動",
+  "name_en": "Knives Out",
+  "short": "荒野",
+  "dev": "NetEase Games",
+  "pub": "NetEase Games",
+  "release": "2017-11",
+  "status": "live",
+  "platforms": [
+   "ios",
+   "android",
+   "switch"
+  ],
+  "price": "free",
+  "genre": "br",
+  "view": "tps",
+  "team": "最大100人のバトルロイヤル(ソロ〜5人チーム)",
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本向けアプリ『荒野行動-スマホ版バトロワ』を配信中・日本語対応。日本公式Xあり。国内で特に人気の高いタイトル",
+  "one": "100人が広いマップに降りて戦うバトロワ。車での移動や5人チーム戦、アニメ等とのコラボが多いのも特徴",
+  "for_who": "友だちと大人数チームでわいわいバトロワを楽しみたい人",
+  "url": "https://twitter.com/GAME_KNIVES_OUT",
+  "sources": [
+   "https://apps.apple.com/jp/app/id1312031248",
+   "https://dengekionline.com/articles/16591",
+   "https://game.watch.impress.co.jp/docs/news/1215947.html"
+  ],
+  "note": "2017年11月にスマホ版を正式配信。Switch版(2019年10月)はスマホ版アカウントと同期可能。PC版(2018年)・PS4版も出ているが、現行の提供状況は未確認のため platforms には入れていない。日本の公式サイトURLは確認できず、url は App Store に記載の日本公式X"
+ },
+ {
+  "id": "free-fire",
+  "name": "Free Fire",
+  "name_en": "Garena Free Fire",
+  "short": "フリファ",
+  "dev": "Garena(111dots Studio)",
+  "pub": "Garena",
+  "release": null,
+  "status": "live",
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "price": "free",
+  "genre": "br",
+  "view": "tps",
+  "team": "50人のバトルロイヤル(最大4人スクワッド)、ほかにクラッシュスクワッド等",
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本のApp Storeで配信中・日本語対応",
+  "one": "50人で約10分の短い試合を戦う軽量バトロワ。キャラごとの固有スキルを組み合わせて戦う",
+  "for_who": "低めのスペック端末でも短時間でサクッとバトロワしたい人",
+  "url": "https://ff.garena.com/",
+  "sources": [
+   "https://apps.apple.com/jp/app/id1300146617",
+   "https://apps.apple.com/jp/app/id1480516829",
+   "https://group.kadokawa.co.jp/global/information/promotional_topics/2024051301_en.html"
+  ],
+  "note": "高画質版の別アプリ『Free Fire MAX』があり、Firelinkで同じアカウント・同じマッチで遊べる。正式リリースは2017年12月と広く報じられているが公式ページで確認できず null。インドなど一部地域では提供状況が異なる"
+ },
+ {
+  "id": "valorant-mobile",
+  "name": "VALORANT Mobile",
+  "name_en": "VALORANT Mobile",
+  "short": "ヴァロM",
+  "dev": "Riot Games/LightSpeed Studios(Tencent)",
+  "pub": "Tencent(中国)",
+  "release": "2025-08",
+  "status": "live",
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "price": "free",
+  "genre": "tactical",
+  "view": "fps",
+  "team": "5v5",
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本では未配信。2026年12月時点で中国本土のみで提供、グローバル版の時期は未発表",
+  "one": "PC版VALORANTのエージェント制5v5爆破戦をスマホ向けに作り直した作品。現状は中国専用",
+  "for_who": "ヴァロの戦術戦をスマホでも遊びたい人(現状は中国のみ)",
+  "url": "https://valm.qq.com/",
+  "sources": [
+   "https://valm.qq.com/",
+   "https://www.pocketgamer.biz/riot-games-valorant-mobile-set-for-china-launch",
+   "https://respawn.outlookindia.com/gaming/gaming-news/valorant-mobile-global-launch-what-we-know-so-far"
+  ],
+  "note": "2025年4月に中国先行を発表、2025年8月19日に中国で正式サービス開始(中国名『无畏契约：源能行动』)。Riotは「中国から始めて広げる」としているが、日本を含むグローバル配信日は未発表。非公式APKや偽の配信告知に注意"
+ },
+ {
+  "id": "rainbow-six-mobile",
+  "name": "レインボーシックス モバイル",
+  "name_en": "Rainbow Six Mobile",
+  "short": "R6M",
+  "dev": "Ubisoft Montreal",
+  "pub": "Ubisoft",
+  "release": "2026-02",
+  "status": "live",
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "price": "free",
+  "genre": "tactical",
+  "view": "fps",
+  "team": "5v5(攻撃側と防衛側)",
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本を含む全世界で配信中。日本語公式サイト・日本公式Discordあり。日本向けの配信者大会も開催",
+  "one": "シージの攻防戦をスマホ向けに作り直した5v5。ドローン偵察や壁の破壊、罠を使った駆け引きが軸",
+  "for_who": "シージの戦術性をスマホで短時間に味わいたい人",
+  "url": "https://www.ubisoft.com/ja-jp/game/rainbow-six/mobile",
+  "sources": [
+   "https://news.ubisoft.com/en-us/article/2bxQ1eGLxSRGg4XghpHFo8",
+   "https://news.ubisoft.com/en-au/article/1VUaYRNBmBFq4ycoNIpKG/rainbow-six-mobile-now-available-to-play-for-free-worldwide-on-ios-and-android",
+   "https://www.ubisoft.com/ja-jp/game/rainbow-six/mobile/news-updates/7glg2bTE6FO0JDMapwGTz9/",
+   "https://gamebiz.jp/news/421462"
+  ],
+  "note": "2022年発表。一部地域での先行配信を経て、2026年2月23日(日本では24日)に全世界配信。モードは爆弾・ボムラッシュ・TDM。PC/コンソール版『シージ』とは別ゲーム"
+ },
+ {
+  "id": "arena-breakout",
+  "name": "Arena Breakout",
+  "name_en": "Arena Breakout",
+  "short": "アリブレ",
+  "dev": "MoreFun Studios(Tencent)",
+  "pub": "Level Infinite",
+  "release": "2023-07",
+  "status": "live",
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "price": "free",
+  "genre": "extraction",
+  "view": "fps",
+  "team": "ソロまたはスクワッドで出撃する脱出戦",
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本のApp Storeで『Arena Breakout: 略奪系スマホFPS』として配信中。ストアの言語欄に日本語の記載はなし(ゲーム内の日本語対応は未確認)",
+  "one": "装備を持ち込んで戦場を探索し、物資を持ち帰る脱出系FPS。倒されると持ち込んだ物を全部失う",
+  "for_who": "一戦ごとに緊張感のある脱出系をスマホで遊びたい人",
+  "url": "https://apps.apple.com/jp/app/id1560765304",
+  "sources": [
+   "https://apps.apple.com/jp/app/id1560765304",
+   "https://gamebiz.jp/news/370640"
+  ],
+  "note": "2023年7月14日に全世界同時リリース。PC版『Arena Breakout: Infinite』は進行やアカウントが別の別タイトル。公式サイトURLは確認できず、url は日本のApp Storeページ"
+ },
+ {
+  "id": "blood-strike",
+  "name": "Blood Strike",
+  "name_en": "Blood Strike",
+  "short": "ブラスト",
+  "dev": "NetEase Games",
+  "pub": "NetEase Games",
+  "release": null,
+  "status": "live",
+  "platforms": [
+   "ios",
+   "android",
+   "pc"
+  ],
+  "price": "free",
+  "genre": "br",
+  "view": "both",
+  "team": "バトロワは4人スクワッド。ほかにスクワッドファイト、ホットゾーンなど",
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本向けGoogle Playにストアページあり。日本語対応は公式で未確認",
+  "one": "固有スキルを持つキャラで戦う、テンポの速いバトロワ中心のFPS。軽さを売りにしている",
+  "for_who": "スペックが高くない端末でスキル付きのバトロワを遊びたい人",
+  "url": "https://www.blood-strike.com/",
+  "sources": [
+   "https://www.blood-strike.com/",
+   "https://apps.apple.com/us/app/id1637059453",
+   "https://play.google.com/store/apps/details?id=com.netease.newspike&hl=ja&gl=JP"
+  ],
+  "note": "公式サイトでiOS/Android/PC(Steam)の配信を案内。TPS視点のバトロワモードもある。中東・北アフリカ向けに別アプリ『Blood Strike Max』あり。グローバルの正式リリース年月は公式で確認できず null"
+ },
+ {
+  "id": "farlight-84",
+  "name": "Farlight 84",
+  "name_en": "Farlight 84",
+  "short": "ファーライト",
+  "dev": "Farlight Games",
+  "pub": "Farlight Games",
+  "release": null,
+  "status": "live",
+  "platforms": [
+   "ios",
+   "android",
+   "pc"
+  ],
+  "price": "free",
+  "genre": "br",
+  "view": "tps",
+  "team": "最大60人・3人チームのバトロワ",
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本のApp Storeで配信中・日本語対応",
+  "one": "スキル持ちのヒーローで戦う、展開の速いバトロワ。立体的な街での移動や乗り物が特徴",
+  "for_who": "テンポの速いヒーロー系バトロワを、スマホとPCで遊びたい人",
+  "url": "https://farlight84.farlightgames.com/",
+  "sources": [
+   "https://apps.apple.com/jp/app/id1673713581",
+   "https://farlight84.farlightgames.com/"
+  ],
+  "note": "2023年に早期アクセス後、正式リリース(2023年9月と報道)。2025年8月に再ローンチ級の大型アップデートがあり、FPS視点が追加されたと報じられている(公式未確認のため view は tps のまま)。開発元はLilith Games系"
+ },
+ {
+  "id": "standoff-2",
+  "name": "Standoff 2",
+  "name_en": "Standoff 2",
+  "short": "SO2",
+  "dev": "Axlebolt",
+  "pub": "Axlebolt",
+  "release": null,
+  "status": "live",
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "price": "free",
+  "genre": "tactical",
+  "view": "fps",
+  "team": "5v5(ほかに2v2、1v1、TDMなど)",
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本のApp Storeで配信中・日本語対応",
+  "one": "CS系の爆破ルールを中心にした5v5のスマホFPS。全武器が最初から使え、腕前で差がつく作り",
+  "for_who": "スマホでCSのような撃ち合いと爆破戦を遊びたい人",
+  "url": "https://standoff2.com/",
+  "sources": [
+   "https://apps.apple.com/jp/app/id1359706682",
+   "https://apps.apple.com/us/app/standoff-2/id1359706682"
+  ],
+  "note": "販売元AXLEBOLT LTD(キプロス)。正式リリース年月は公式で確認できず null。standoff2.com はアクセス時にストアページへ転送される"
+ },
+ {
+  "id": "critical-ops",
+  "name": "Critical Ops",
+  "name_en": "Critical Ops",
+  "short": "C-OPS",
+  "dev": "Critical Force",
+  "pub": "Critical Force",
+  "release": "2018-11",
+  "status": "live",
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "price": "free",
+  "genre": "tactical",
+  "view": "fps",
+  "team": "5v5(爆破・TDM・殲滅)",
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本向けGoogle Playで配信中(日本語のストア説明あり)",
+  "one": "フィンランド発の5v5爆破FPS。課金で強くならない競技寄りの作りで、モバイルeスポーツの古参",
+  "for_who": "シンプルな爆破ルールでじっくり撃ち合いを磨きたい人",
+  "url": "https://criticalforce.fi/",
+  "sources": [
+   "https://criticalforce.fi/news/12",
+   "https://play.google.com/store/apps/details?id=com.criticalforceentertainment.criticalops&hl=ja&gl=JP"
+  ],
+  "note": "2015年からアルファ/ベータで公開され、v1.0の正式リリースは2018年11月。url は開発元サイト(ゲーム単体の公式サイトは未確認)"
+ },
+ {
+  "id": "apex-legends-mobile",
+  "name": "Apex Legends Mobile",
+  "name_en": "Apex Legends Mobile",
+  "short": "ApexM",
+  "dev": "Respawn Entertainment/Lightspeed & Quantum Studios(Tencent)",
+  "pub": "Electronic Arts",
+  "release": "2022-05",
+  "status": "ended",
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "price": "free",
+  "genre": "br",
+  "view": "fps",
+  "team": "3人チームのバトロワ(ほかにTDMなど)",
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本でも配信されていた(日本公式X @apexmobile_jp あり)。2023年5月2日8時(日本時間)に全地域でサービス終了",
+  "one": "Apexをスマホ向けに作り直したレジェンド制バトロワ。モバイル限定キャラやモードもあった",
+  "for_who": "(サービス終了)現在は PC/コンソール版の Apex を選ぶ人向けの記録",
+  "url": "https://www.ea.com/games/apex-legends/apex-legends-mobile",
+  "sources": [
+   "https://gematsu.com/2023/01/apex-legends-mobile-to-end-service-on-may-1",
+   "https://pc.watch.impress.co.jp/docs/news/1474985.html",
+   "https://game.watch.impress.co.jp/docs/news/1409826.html"
+  ],
+  "note": "2022年5月17日(日本は18日)配信開始、2023年1月31日に終了を発表し、課金停止・ストア削除。2023年5月1日16時(PDT)=日本時間5月2日8時にサービス終了。PC/コンソール版には影響なし"
+ },
+ {
+  "id": "call-of-duty-warzone-mobile",
+  "name": "Call of Duty: Warzone Mobile",
+  "name_en": "Call of Duty: Warzone Mobile",
+  "short": "WZM",
+  "dev": "Activision(Shanghai、Beenox、Digital Legends、Solid State)",
+  "pub": "Activision",
+  "release": "2024-03",
+  "status": "ended",
+  "platforms": [
+   "ios",
+   "android"
+  ],
+  "price": "free",
+  "genre": "br",
+  "view": "fps",
+  "team": "大規模バトロワと一部のマルチプレイヤー",
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本でも配信され、日本語のサポートページあり。2026年4月18日(日本時間)にサーバー停止",
+  "one": "PC/コンソール版Warzoneをスマホで再現したバトロワ。進行の共有もあったが短命に終わった",
+  "for_who": "(サービス終了)スマホのCoDは『Call of Duty: Mobile』が後継の受け皿",
+  "url": "https://support.activision.com/warzone-mobile/articles/warzone-mobile-service-changes",
+  "sources": [
+   "https://support.activision.com/warzone-mobile/articles/warzone-mobile-service-changes",
+   "https://support.activision.com/ja/warzone-mobile/articles/warzone-mobile-service-changes",
+   "https://www.videogameschronicle.com/news/a-year-after-release-activision-is-winding-down-call-of-duty-warzone-mobile"
+  ],
+  "note": "2024年3月配信。2025年5月に新コンテンツ終了・ストアから削除・課金停止(最終課金日2025年5月19日)。2026年4月17日(日本時間18日)にサーバー停止しサービス終了。Activisionは『Call of Duty: Mobile』への移行を案内"
+ }
+]

@@ -1,0 +1,436 @@
+[
+ {
+  "id": "delta-force",
+  "name": "Delta Force",
+  "name_en": "Delta Force",
+  "short": "デルタフォース",
+  "dev": "Team Jade",
+  "pub": "TiMi Studio Group（PS5/Xbox版はProxima Beta）",
+  "release": "2024-12",
+  "status": "live",
+  "platforms": [
+   "pc",
+   "ps5",
+   "xbox",
+   "ios",
+   "android"
+  ],
+  "price": "free",
+  "genre": "extraction",
+  "view": "fps",
+  "team": "オペレーションズ（分隊で脱出）／ウォーフェア最大32対32",
+  "crossplay": "PCとコンソール間で対応（Steamストア表記・コンソール版発表時の告知）",
+  "anticheat": "ACE（Anti-Cheat Expert）",
+  "jp": "日本語のインターフェース・字幕に対応（Steamストア表記）",
+  "one": "物資を持ち帰る脱出戦と、乗り物入り乱れる大人数戦を一本で遊べる基本無料FPS",
+  "for_who": "脱出系と大規模戦のどちらも気分で選びたい人",
+  "url": "https://www.playdeltaforce.com/",
+  "sources": [
+   "https://store.steampowered.com/app/2507950/Delta_Force/",
+   "https://www.playdeltaforce.com/en/",
+   "https://www.playstation.com/ja-jp/games/delta-force/",
+   "https://deltaforce.garena.com/en/news/all/T735EZ"
+  ],
+  "note": "PC版は2024年12月正式リリース、PS5/Xbox Series X|S版は2025年8月19日配信（PlayStation Store表記）。シングルキャンペーン「Black Hawk Down」は無料DLC。モバイル版は公式サイトにApp Store/Google Playの導線あり。"
+ },
+ {
+  "id": "arena-breakout-infinite",
+  "name": "Arena Breakout: Infinite",
+  "name_en": "Arena Breakout: Infinite",
+  "short": "ABI",
+  "dev": "MoreFun Studios",
+  "pub": "MoreFun Studios",
+  "release": "2025-09",
+  "status": "live",
+  "platforms": [
+   "pc"
+  ],
+  "price": "free",
+  "genre": "extraction",
+  "view": "fps",
+  "team": "ソロまたは分隊でのPvPvEレイド",
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本語のインターフェース・字幕に対応（Steamストア表記）",
+  "one": "装備を整えて戦場へ潜り、生きて戦利品を持ち帰るリアル志向の基本無料脱出シューター",
+  "for_who": "一戦ごとの緊張感と装備管理を楽しみたい人",
+  "url": "https://www.arenabreakoutinfinite.com/",
+  "sources": [
+   "https://store.steampowered.com/app/2073620/Arena_Breakout_Infinite/",
+   "https://www.arenabreakoutinfinite.com/en/"
+  ],
+  "note": "2024年8月から早期アクセス、2025年9月15日（米国時間）にSteam/Epicで正式リリース。スマホ向け『Arena Breakout』とは別タイトル。公式はチート対策システムを掲げるが製品名は明記なし。"
+ },
+ {
+  "id": "arc-raiders",
+  "name": "ARC Raiders",
+  "name_en": "ARC Raiders",
+  "short": "アークレイダース",
+  "dev": "Embark Studios",
+  "pub": "Embark Studios",
+  "release": "2025-10",
+  "status": "live",
+  "platforms": [
+   "pc",
+   "ps5",
+   "xbox"
+  ],
+  "price": "paid",
+  "genre": "extraction",
+  "view": "tps",
+  "team": "ソロまたは分隊でのPvPvE",
+  "crossplay": "PC・PS5・Xbox間で対応",
+  "anticheat": "Easy Anti-Cheat／Denuvo Anti-Cheat",
+  "jp": "日本語のインターフェース・字幕に対応（Steamストア表記）",
+  "one": "機械ARCに支配された地上へ出撃し、資源を集めて地下へ帰還する三人称の脱出アクション",
+  "for_who": "敵機械と他プレイヤー両方を警戒する緊張感が好きな人",
+  "url": "https://arcraiders.com/",
+  "sources": [
+   "https://store.steampowered.com/app/1808500/ARC_Raiders/",
+   "https://arcraiders.com/",
+   "https://www.arcraiders.com/news/ensuring-fair-play",
+   "https://id.embark.games/arc-raiders/support/faq/167-common-anti-cheat-questions"
+  ],
+  "note": "2025年10月30日発売。公式サイトにNexonがパートナーとして記載。2026年12月もアップデート継続中（Live Update 2.9.0など）。"
+ },
+ {
+  "id": "marathon",
+  "name": "Marathon",
+  "name_en": "Marathon",
+  "short": "マラソン",
+  "dev": "Bungie",
+  "pub": "Bungie",
+  "release": "2026-03",
+  "status": "live",
+  "platforms": [
+   "pc",
+   "ps5",
+   "xbox"
+  ],
+  "price": "paid",
+  "genre": "extraction",
+  "view": "fps",
+  "team": "ソロまたはクルー（分隊）でのPvPvE",
+  "crossplay": "PC・PS5・Xbox間で対応（Steamストア表記）",
+  "anticheat": "BattlEye",
+  "jp": "日本語の音声・字幕に対応（Steamストア表記）",
+  "one": "サイボーグの体で未知の惑星に降り、物資を奪い合って生還を目指すBungie製SF脱出FPS",
+  "for_who": "Bungie流の撃ち心地で脱出系に挑みたい人",
+  "url": "https://www.marathonthegame.com/",
+  "sources": [
+   "https://store.steampowered.com/app/3065800/Marathon/",
+   "https://www.marathonthegame.com/",
+   "https://help.marathonthegame.com/hc/en-us/articles/46645393483924",
+   "https://bungie.net/7/en/News/Article/marathonsecurity"
+  ],
+  "note": "1990年代の同名シリーズのリブート的新作。当初2025年9月予定から延期され2026年3月5日発売。2026年12月時点でシーズン2、Symbiosisアップデート予告あり。"
+ },
+ {
+  "id": "destiny-2",
+  "name": "Destiny 2",
+  "name_en": "Destiny 2",
+  "short": "D2",
+  "dev": "Bungie",
+  "pub": "Bungie",
+  "release": "2017-09",
+  "status": "live",
+  "platforms": [
+   "pc",
+   "ps5",
+   "ps4",
+   "xbox"
+  ],
+  "price": "free",
+  "genre": "arcade",
+  "view": "fps",
+  "team": "PvE協力が中心＋PvP（クルーシブル）",
+  "crossplay": "全対応機種で可。対戦系はコンソールとPCでマッチングが分かれる",
+  "anticheat": "BattlEye",
+  "jp": "日本語の音声・字幕に対応（Steamストア表記）",
+  "one": "スキルと装備を集めて物語・レイド・対戦を遊ぶ、長期運営のSFルーターシューター",
+  "for_who": "仲間とレイド攻略や装備集めを長く楽しみたい人",
+  "url": "https://www.bungie.net/",
+  "sources": [
+   "https://store.steampowered.com/app/1085660/Destiny_2/",
+   "https://help.bungie.net/hc/articles/4403006598164",
+   "https://safety.bungie.net/hc/articles/46645302358420",
+   "https://www.bungie.net/7/en/News/Article/bungiecommunityupdate_10_27",
+   "https://investor.activision.com/node/22571"
+  ],
+  "note": "2017年9月6日にPS4/Xbox One、同年10月にPC版。基本部分は無料、拡張は有料。2026年6月の「Monument of Triumph」が最後のコンテンツアップデートとされたが、2026年9月にBungieが保管庫入りコンテンツの復活計画を発表し、10月の公式ブログで2027年以降の段階的復活を説明。サービス自体は継続中。"
+ },
+ {
+  "id": "team-fortress-2",
+  "name": "Team Fortress 2",
+  "name_en": "Team Fortress 2",
+  "short": "TF2",
+  "dev": "Valve",
+  "pub": "Valve",
+  "release": "2007-10",
+  "status": "live",
+  "platforms": [
+   "pc"
+  ],
+  "price": "free",
+  "genre": "hero",
+  "view": "fps",
+  "team": "チーム対戦（9クラスから選択）",
+  "crossplay": null,
+  "anticheat": "VAC（Valve Anti-Cheat）",
+  "jp": "日本語のインターフェース・字幕に対応（Steamストア表記）",
+  "one": "個性の強い9クラスを使い分けて戦う、コミカルな絵柄のクラス制チーム対戦FPS",
+  "for_who": "役割分担の駆け引きを気軽に楽しみたい人",
+  "url": "https://www.teamfortress.com/",
+  "sources": [
+   "https://store.steampowered.com/app/440/Team_Fortress_2/"
+  ],
+  "note": "2011年から基本無料。Steam版はWindows/Linux対応。"
+ },
+ {
+  "id": "splitgate-arena-reloaded",
+  "name": "SPLITGATE: Arena Reloaded",
+  "name_en": "SPLITGATE: Arena Reloaded",
+  "short": "スプリットゲート",
+  "dev": "1047 Games",
+  "pub": "1047 Games",
+  "release": "2025-12",
+  "status": "live",
+  "platforms": [
+   "pc",
+   "ps5",
+   "ps4",
+   "xbox"
+  ],
+  "price": "free",
+  "genre": "arena",
+  "view": "fps",
+  "team": "4v4",
+  "crossplay": "対応（Steamストア表記）",
+  "anticheat": null,
+  "jp": "日本語のインターフェース・字幕に対応（Steamストア表記）",
+  "one": "ポータルを撃ち込んで瞬間移動しながら撃ち合う、能力なしの純アリーナFPS",
+  "for_who": "移動と立ち回りで差がつく撃ち合いが好きな人",
+  "url": "https://www.splitgate.com/",
+  "sources": [
+   "https://store.steampowered.com/app/2918300/",
+   "https://www.splitgate.com/",
+   "https://www.splitgate.com/news",
+   "https://www.gamespress.com/The-Arena-Is-Back-SPLITGATE-Arena-Reloaded-Live-Today"
+  ],
+  "note": "旧称『Splitgate 2』。2025年6月に正式リリース後、同年7月にベータへ戻し、2025年12月17日に本名称で再ローンチ。2026年8月に開発元が積極的な開発の終了を発表し、9月3日で専用サーバーとマッチメイキングを停止。以後はP2Pホスト＋サーバーブラウザで遊べる形（ストア配信は継続）。"
+ },
+ {
+  "id": "xdefiant",
+  "name": "XDefiant",
+  "name_en": "XDefiant",
+  "short": "XD",
+  "dev": "Ubisoft San Francisco",
+  "pub": "Ubisoft",
+  "release": "2024-05",
+  "status": "ended",
+  "platforms": [
+   "pc",
+   "ps5",
+   "xbox"
+  ],
+  "price": "free",
+  "genre": "arena",
+  "view": "fps",
+  "team": null,
+  "crossplay": null,
+  "anticheat": null,
+  "jp": null,
+  "one": "Ubisoft作品の陣営と能力を選んで戦った、テンポの速い基本無料アリーナFPS",
+  "for_who": "（終了済み）アリーナFPSの歴史を知りたい人",
+  "url": "https://www.ubisoft.com/ja-jp/game/xdefiant",
+  "sources": [
+   "https://news.ubisoft.com/en-us/article/4jGl7QwQwRdosmHoti4kxM/xdefiant-preseason-launches-may-21",
+   "https://ubisoft.com/ja-jp/game/xdefiant/news/sPz4QJDRBDgOJIYUnflBf"
+  ],
+  "note": "2024年5月21日リリース。2024年12月に新規ダウンロード・登録停止とサービス終了を発表し、2025年6月3日にサーバー終了（ended）。終了日はUbisoftの発表を報じた記事と公式Xの投稿で確認。"
+ },
+ {
+  "id": "deadlock",
+  "name": "Deadlock",
+  "name_en": "Deadlock",
+  "short": "デッドロック",
+  "dev": "Valve",
+  "pub": "Valve",
+  "release": null,
+  "status": "beta",
+  "platforms": [
+   "pc"
+  ],
+  "price": null,
+  "genre": "hero",
+  "view": "tps",
+  "team": null,
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本語のインターフェース・字幕に対応（Steamストア表記）",
+  "one": "レーンを押し上げつつヒーローで撃ち合う、MOBAとTPSを合わせたValveの開発中タイトル",
+  "for_who": "MOBAの戦略性と撃ち合いを両方楽しみたい人",
+  "url": "https://store.steampowered.com/app/1422450/Deadlock/",
+  "sources": [
+   "https://store.steampowered.com/app/1422450/Deadlock/"
+  ],
+  "note": "2026年12月時点で正式リリース日未定（Steamストアは『発表予定』）。Steamストアは早期開発中で、プレイはプレイテスト参加者からのフレンド招待制と説明。料金体系は公式未発表。"
+ },
+ {
+  "id": "hunt-showdown-1896",
+  "name": "Hunt: Showdown 1896",
+  "name_en": "Hunt: Showdown 1896",
+  "short": "Hunt",
+  "dev": "Crytek",
+  "pub": "Crytek",
+  "release": "2019-08",
+  "status": "live",
+  "platforms": [
+   "pc",
+   "ps5",
+   "xbox"
+  ],
+  "price": "paid",
+  "genre": "extraction",
+  "view": "fps",
+  "team": "1試合最大12人（ソロまたはチーム）",
+  "crossplay": null,
+  "anticheat": "Easy Anti-Cheat",
+  "jp": "日本語のインターフェース・字幕に対応（Steamストア表記）",
+  "one": "19世紀の米国で怪物の賞金首を狩り、奪い合って脱出するホラー風味の対戦FPS",
+  "for_who": "音を頼りにじっくり読み合う撃ち合いが好きな人",
+  "url": "https://www.huntshowdown.com/",
+  "sources": [
+   "https://store.steampowered.com/app/594650/",
+   "https://crytek.com/news/hunt-showdown-1896-out-now",
+   "https://huntshowdown.com/news/update-on-our-anti-cheat-strategy",
+   "https://www.playstation.com/en-in/games/hunt-showdown/"
+  ],
+  "note": "『Hunt: Showdown』として2019年8月に正式リリース。2024年8月15日に『Hunt: Showdown 1896』へ刷新・改名し、PS4/Xbox One版は終了してPS5/Xbox Series X|Sへ移行。"
+ },
+ {
+  "id": "ready-or-not",
+  "name": "Ready or Not",
+  "name_en": "Ready or Not",
+  "short": "RoN",
+  "dev": "VOID Interactive",
+  "pub": "VOID Interactive",
+  "release": "2023-12",
+  "status": "live",
+  "platforms": [
+   "pc",
+   "ps5",
+   "xbox"
+  ],
+  "price": "paid",
+  "genre": "milsim",
+  "view": "fps",
+  "team": "協力プレイ最大5人（PvE）",
+  "crossplay": "全機種間でクロスプレイ（最大5人）",
+  "anticheat": null,
+  "jp": "日本語のインターフェース・字幕に対応（Steamストア、PlayStation Store表記）",
+  "one": "SWAT隊員として立てこもり事件などを制圧する、慎重さが試される協力型タクティカルFPS",
+  "for_who": "仲間と声をかけ合い一部屋ずつ攻略したい人",
+  "url": "https://voidinteractive.net/",
+  "sources": [
+   "https://store.steampowered.com/app/1144200/Ready_or_Not/",
+   "https://www.playstation.com/en-us/games/ready-or-not/",
+   "https://www.gamespress.com/Ready-or-Not-surpasses-1-MILLION-console-sales-in-less-than-4-Days"
+  ],
+  "note": "PC版は2023年12月に早期アクセスを終え正式リリース。PS5/Xbox Series X|S版は2025年7月15日発売。"
+ },
+ {
+  "id": "insurgency-sandstorm",
+  "name": "Insurgency: Sandstorm",
+  "name_en": "Insurgency: Sandstorm",
+  "short": "インサージェンシー",
+  "dev": "New World Interactive",
+  "pub": "Focus Entertainment",
+  "release": "2018-12",
+  "status": "live",
+  "platforms": [
+   "pc",
+   "ps5",
+   "ps4",
+   "xbox"
+  ],
+  "price": "paid",
+  "genre": "milsim",
+  "view": "fps",
+  "team": "PCは最大14対14、コンソールは10対10（クロスプレイ無効時）",
+  "crossplay": "PC・PlayStation・Xbox間のグローバルクロスプレイに対応（2024年12月〜）",
+  "anticheat": "Easy Anti-Cheat",
+  "jp": "PC版は日本語のインターフェース・字幕に対応（Steamストア表記）",
+  "one": "HUDが少なく数発で倒れる、緊張感の高い現代戦タクティカルFPS（対戦と協力あり）",
+  "for_who": "リアル寄りの撃ち合いとチーム連携を味わいたい人",
+  "url": "https://www.focus-entmt.com/games/insurgency-sandstorm",
+  "sources": [
+   "https://store.steampowered.com/app/581320/",
+   "https://focus-entmt.com/news/insurgency-sandstorm-global-crossplay-and-a-new-update-operation-resurgence",
+   "https://support.saber.games/hc/en-us/articles/30243854908689-Crossplay-FAQ",
+   "https://support.saber.games/hc/en-us/articles/22303848570001-Easy-Anti-Cheat-FAQ",
+   "https://saber.games/?p=2366"
+  ],
+  "note": "PS4/Xbox One版は2021年9月、PS5/Xbox Series X|Sネイティブ版は2024年1月。開発にSaber Interactiveも参加。"
+ },
+ {
+  "id": "paladins",
+  "name": "Paladins",
+  "name_en": "Paladins: Champions of the Realm",
+  "short": "パラディンズ",
+  "dev": "Evil Mojo Games",
+  "pub": "Hi-Rez Studios",
+  "release": "2018-05",
+  "status": "live",
+  "platforms": [
+   "pc",
+   "ps4",
+   "xbox"
+  ],
+  "price": "free",
+  "genre": "hero",
+  "view": "fps",
+  "team": "5v5",
+  "crossplay": "PC・PS4・Xbox間で対応（Hi-Rez公式FAQ）",
+  "anticheat": null,
+  "jp": "日本語のインターフェース・字幕に対応（Steamストア表記）",
+  "one": "カードで能力を組み替えて戦う、ファンタジー世界の基本無料ヒーローシューター",
+  "for_who": "キャラ育成の工夫と5v5の役割分担が好きな人",
+  "url": "https://www.paladins.com/",
+  "sources": [
+   "https://store.steampowered.com/app/444090/",
+   "https://hirezstudios.com/crossplay"
+  ],
+  "note": "2025年2月のHi-Rez再編で積極的な開発を停止し、大型アップデートなしの維持運営に移行（サーバーは継続）。Switch版はサポート終了が告知されたため対応機種から除外。"
+ },
+ {
+  "id": "spectre-divide",
+  "name": "Spectre Divide",
+  "name_en": "Spectre Divide",
+  "short": "スペクター",
+  "dev": "Mountaintop Studios",
+  "pub": "Mountaintop Studios",
+  "release": "2024-09",
+  "status": "ended",
+  "platforms": [
+   "pc",
+   "ps5",
+   "xbox"
+  ],
+  "price": "free",
+  "genre": "tactical",
+  "view": "fps",
+  "team": "3v3",
+  "crossplay": null,
+  "anticheat": null,
+  "jp": "日本語のインターフェース・字幕に対応していた（Steamストア表記）",
+  "one": "1人で2体の体を切り替えて操る、3対3の爆破系タクティカルFPSだった",
+  "for_who": "（終了済み）変わり種の爆破系を知りたい人",
+  "url": "https://www.playspectre.com/",
+  "sources": [
+   "https://store.steampowered.com/app/2641470/Spectre_Divide/",
+   "https://store.playstation.com/en-tr/concept/10002871"
+  ],
+  "note": "PC版2024年9月3日、PS5/Xbox Series X|S版2025年2月25日。2025年3月に開発元の閉鎖とサービス終了を発表し、2025年4月にオフライン（Steamは4月17日まで、PS Storeは4月12日までにオフライン予定と告知。正確な最終日は未確認）。"
+ }
+]

@@ -1,0 +1,89 @@
+  <div class="tabs" role="tablist" aria-label="入力方法">
+    <button role="tab" id="tabSens" aria-selected="true">感度から計算</button>
+    <button role="tab" id="tabCm" aria-selected="false">振り向きcmから逆算</button>
+  </div>
+
+  <div class="app-form">
+  <section class="card" id="panelSens">
+    <div class="row">
+      <label for="game">ゲーム</label>
+      <select id="game"></select>
+    </div>
+    <div class="row">
+      <label for="sens">ゲーム内感度 <small id="sensUnit"></small></label>
+      <input id="sens" type="number" inputmode="decimal" step="any" min="0" value="0.4">
+    </div>
+  </section>
+
+  <section class="card" id="panelCm" hidden>
+    <div class="row">
+      <label for="cm">目標の振り向き(360°あたり cm)</label>
+      <input id="cm" type="number" inputmode="decimal" step="any" min="0" value="34.6">
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <label for="dpi">マウスのDPI</label>
+      <input id="dpi" type="number" inputmode="numeric" step="1" min="1" value="800">
+    </div>
+    <div class="chips" id="dpiChips" aria-label="DPIの候補"></div>
+    <div class="row">
+      <label for="pad">マウスパッド幅 <small>(任意・cm)</small></label>
+      <input id="pad" type="number" inputmode="decimal" step="any" min="0" placeholder="例: 45">
+    </div>
+  </section>
+  </div>
+
+  <div class="msg" id="msg" hidden></div>
+
+  <section class="result" id="result" aria-live="polite">
+    <p class="result-k">RESULT</p>
+    <div class="big"><span id="rCm">-</span><span class="u">cm / 360°</span></div>
+    <div class="grid4">
+      <div><div class="k">180°振り向き</div><div class="v" id="r180">-</div></div>
+      <div><div class="k">90°</div><div class="v" id="r90">-</div></div>
+      <div><div class="k">inch / 360°</div><div class="v" id="rIn">-</div></div>
+      <div><div class="k">eDPI</div><div class="v" id="rEdpi">-</div></div>
+    </div>
+    <div class="note" id="padNote" hidden></div>
+    <div class="level" id="level"></div>
+  </section>
+
+  <section class="app-sec">
+    <h2>同じ振り向きになる各ゲームの感度</h2>
+    <div class="tablewrap">
+      <table id="tbl">
+        <thead><tr><th>ゲーム</th><th>感度</th><th>実際のcm/360</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="small">感度はゲームで入力できる桁に丸めています。丸めによるズレは「実際のcm/360」で確認できます。</p>
+  </section>
+
+  <div class="share">
+    <button id="btnShare">この設定のURLをコピー</button>
+    <span id="shareMsg" class="small" aria-live="polite"></span>
+  </div>
+
+  <section class="about prose">
+    <h2>振り向き(cm/360)とは</h2>
+    <p>マウスを水平に何cm動かすと、ゲーム内で視点がちょうど1周(360°)回るか、という距離です。ゲームごとに「感度の数字」の意味が違うため、数字をそのまま移しても同じ振り向きにはなりません。cm/360を揃えると、ゲームを変えても腕の動かし方(筋肉の記憶)を保てます。</p>
+    <h2>計算式</h2>
+    <p><code>cm/360 = 360 ÷ (DPI × 感度 × yaw) × 2.54</code><br>
+       <code>換算後の感度 = 360 × 2.54 ÷ (DPI × cm/360 × yaw)</code></p>
+    <p>yawは、マウス1カウント・感度1あたりに視点が回る角度です。eDPIは「DPI × 感度」で、同じゲーム内で設定を比べるときの目安になります。</p>
+    <h2>ゲームごとのyaw値</h2>
+    <div class="tablewrap"><table id="yawTbl"><thead><tr><th>ゲーム</th><th>yaw</th></tr></thead><tbody></tbody></table></div>
+    <h2>注意点</h2>
+    <ul>
+      <li>この計算は、通常時(腰撃ち)の水平方向の振り向きを合わせるものです。スコープ・ADSの感度や、視野角(FOV)による見え方の違いは含みません。</li>
+      <li>Rainbow Six Siegeは感度を整数で指定するため、丸めによるズレが出やすくなります。</li>
+      <li>Fortniteは感度が「%」表記で、設定画面の数字(例: 6.5)をそのまま入力します。</li>
+      <li>ゲームのアップデートで係数が変わることがあります。気になるときは、ゲーム内でマウスを実際に動かして距離を測ってみてください。</li>
+      <li>DPIは、マウスのソフトウェアで設定した値です。Windowsのマウス設定(ポインターの速度、精度向上)は、ゲームがrawinputを使う場合は影響しません。実際のDPIは<a href="/app/mouse/">マウス診断</a>の「DPI実測」で測れます。</li>
+    </ul>
+  </section>
+
+<script src="js/calc.js"></script>
+<script src="js/app.js"></script>

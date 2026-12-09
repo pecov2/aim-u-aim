@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>振り向き計算・FPS感度変換(cm/360)｜AIM UNIVERSITY</title>
+<meta name="description" content="DPI とゲーム内感度から振り向き(cm/360)と eDPI を計算。VALORANT・CS2・Apex・OW2・フォートナイト・R6S の間で、同じ振り向きになる感度に変換できます。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/app/aim-turn/">
+<meta property="og:title" content="振り向き計算・FPS感度変換(cm/360)｜AIM UNIVERSITY">
+<meta property="og:description" content="DPI とゲーム内感度から振り向き(cm/360)と eDPI を計算。VALORANT・CS2・Apex・OW2・フォートナイト・R6S の間で、同じ振り向きになる感度に変換できます。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aim.u-aim.com/app/aim-turn/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=9006037f">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="#17181C" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="#17181C" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <nav aria-label="メイン"><a href="/pc/" >PC設定</a><a href="/fps/" >FPS</a><a href="/network/" >回線</a><a href="/device/" >デバイス</a><a href="/#tools">ツール</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<main>
+<section class="app-head"><div class="in app-head-in">
+  <div><nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/#tools">FREE TOOLS</a></nav>
+  <p class="kick">FREE TOOL · SENSITIVITY</p><h1>振り向き計算・感度変換</h1><p class="app-lead">マウスを何cm動かすと何度回るか(cm/360)を計算し、ゲームが変わっても同じ振り向きになる感度に変換します。</p></div>
+  <div class="app-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle r="76" fill="#FFFFFF"/><circle r="46"/><path d="M0 -98v40M0 58v40M-98 0h40M58 0h40"/><circle r="7" fill="#FF5A1F" stroke="none"/></g></svg></div>
+</div></section>
+<div class="in app">
+  <div class="tabs" role="tablist" aria-label="入力方法">
+    <button role="tab" id="tabSens" aria-selected="true">感度から計算</button>
+    <button role="tab" id="tabCm" aria-selected="false">振り向きcmから逆算</button>
+  </div>
+
+  <div class="app-form">
+  <section class="card" id="panelSens">
+    <div class="row">
+      <label for="game">ゲーム</label>
+      <select id="game"></select>
+    </div>
+    <div class="row">
+      <label for="sens">ゲーム内感度 <small id="sensUnit"></small></label>
+      <input id="sens" type="number" inputmode="decimal" step="any" min="0" value="0.4">
+    </div>
+  </section>
+
+  <section class="card" id="panelCm" hidden>
+    <div class="row">
+      <label for="cm">目標の振り向き(360°あたり cm)</label>
+      <input id="cm" type="number" inputmode="decimal" step="any" min="0" value="34.6">
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <label for="dpi">マウスのDPI</label>
+      <input id="dpi" type="number" inputmode="numeric" step="1" min="1" value="800">
+    </div>
+    <div class="chips" id="dpiChips" aria-label="DPIの候補"></div>
+    <div class="row">
+      <label for="pad">マウスパッド幅 <small>(任意・cm)</small></label>
+      <input id="pad" type="number" inputmode="decimal" step="any" min="0" placeholder="例: 45">
+    </div>
+  </section>
+  </div>
+
+  <div class="msg" id="msg" hidden></div>
+
+  <section class="result" id="result" aria-live="polite">
+    <p class="result-k">RESULT</p>
+    <div class="big"><span id="rCm">-</span><span class="u">cm / 360°</span></div>
+    <div class="grid4">
+      <div><div class="k">180°振り向き</div><div class="v" id="r180">-</div></div>
+      <div><div class="k">90°</div><div class="v" id="r90">-</div></div>
+      <div><div class="k">inch / 360°</div><div class="v" id="rIn">-</div></div>
+      <div><div class="k">eDPI</div><div class="v" id="rEdpi">-</div></div>
+    </div>
+    <div class="note" id="padNote" hidden></div>
+    <div class="level" id="level"></div>
+  </section>
+
+  <section class="app-sec">
+    <h2>同じ振り向きになる各ゲームの感度</h2>
+    <div class="tablewrap">
+      <table id="tbl">
+        <thead><tr><th>ゲーム</th><th>感度</th><th>実際のcm/360</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="small">感度はゲームで入力できる桁に丸めています。丸めによるズレは「実際のcm/360」で確認できます。</p>
+  </section>
+
+  <div class="share">
+    <button id="btnShare">この設定のURLをコピー</button>
+    <span id="shareMsg" class="small" aria-live="polite"></span>
+  </div>
+
+  <section class="about prose">
+    <h2>振り向き(cm/360)とは</h2>
+    <p>マウスを水平に何cm動かすと、ゲーム内で視点がちょうど1周(360°)回るか、という距離です。ゲームごとに「感度の数字」の意味が違うため、数字をそのまま移しても同じ振り向きにはなりません。cm/360を揃えると、ゲームを変えても腕の動かし方(筋肉の記憶)を保てます。</p>
+    <h2>計算式</h2>
+    <p><code>cm/360 = 360 ÷ (DPI × 感度 × yaw) × 2.54</code><br>
+       <code>換算後の感度 = 360 × 2.54 ÷ (DPI × cm/360 × yaw)</code></p>
+    <p>yawは、マウス1カウント・感度1あたりに視点が回る角度です。eDPIは「DPI × 感度」で、同じゲーム内で設定を比べるときの目安になります。</p>
+    <h2>ゲームごとのyaw値</h2>
+    <div class="tablewrap"><table id="yawTbl"><thead><tr><th>ゲーム</th><th>yaw</th></tr></thead><tbody></tbody></table></div>
+    <h2>注意点</h2>
+    <ul>
+      <li>この計算は、通常時(腰撃ち)の水平方向の振り向きを合わせるものです。スコープ・ADSの感度や、視野角(FOV)による見え方の違いは含みません。</li>
+      <li>Rainbow Six Siegeは感度を整数で指定するため、丸めによるズレが出やすくなります。</li>
+      <li>Fortniteは感度が「%」表記で、設定画面の数字(例: 6.5)をそのまま入力します。</li>
+      <li>ゲームのアップデートで係数が変わることがあります。気になるときは、ゲーム内でマウスを実際に動かして距離を測ってみてください。</li>
+      <li>DPIは、マウスのソフトウェアで設定した値です。Windowsのマウス設定(ポインターの速度、精度向上)は、ゲームがrawinputを使う場合は影響しません。実際のDPIは<a href="/app/mouse/">マウス診断</a>の「DPI実測」で測れます。</li>
+    </ul>
+  </section>
+
+<script src="js/calc.js"></script>
+<script src="js/app.js"></script>
+
+</div>
+<section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2>この設定に関係する記事</h2></div></div><div class="grid"><article class="card"><a class="card-a" href="/archives/1954/"><div class="thumb"><img src="/wp-content/uploads/2024/04/rebekah-yip-FwfyVSfUFWs-unsplash.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2026-12-09">2026.12.09</time></div><h3 class="card-t">ハイセンシとローセンシの違い｜DPIとeDPIで自分に合う感度を決める方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/81/"><div class="thumb"><img src="/wp-content/uploads/2023/04/FS_UVGlUsAEW4C_-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2026-12-09">2026.12.09</time></div><h3 class="card-t">Raw Accelの使い方：マウス加速カーブの入れ方と設定の考え方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/93/"><div class="thumb"><img src="/wp-content/uploads/2023/04/68747470733a2f2f692e696d6775722e636f6d2f347679375859662e706e67-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2026-12-09">2026.12.09</time></div><h3 class="card-t">Intercept Mouse Accel(InterAccel)の使い方と注意点</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2701/"><div class="thumb"><img src="/wp-content/uploads/2024/04/rebekah-yip-FwfyVSfUFWs-unsplash.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2026-12-09">2026.12.09</time></div><h3 class="card-t">ゲーミングマウスのセンサーの見方：DPI・IPS・加速度・LODの意味と選び方</h3></div></a></article></div></section>
+<section class="in sec"><div class="sec-h"><div><p class="kick">MORE TOOLS</p><h2>ほかの無料ツール</h2></div></div><div class="tools"><a class="tool tool-big" href="/app/mouse/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · MOUSE CHECK</span><span class="tool-t">マウス診断</span><span class="tool-d">ブラウザだけで、ポーリングレート(Hz)・チャタリング(クリックの二重入力)・クリック速度・実際の DPI を測れます。</span><span class="tool-go">無料で使う →</span></span></a></div></section>
+</main>
+<footer class="site"><svg class="f-wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C150 10 300 10 450 30S750 60 900 34 1100 8 1200 24V60H0Z"/></svg><div class="f-bg"><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="#17181C" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="#17181C" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>TOOLS</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/mouse/">マウス診断</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></div></footer>
+</body>
+</html>

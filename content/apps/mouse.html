@@ -1,0 +1,105 @@
+  <div class="tabs three" role="tablist" aria-label="診断の種類">
+    <button role="tab" id="tabPoll" aria-selected="true">ポーリングレート</button>
+    <button role="tab" id="tabClick" aria-selected="false">クリック診断</button>
+    <button role="tab" id="tabDpi" aria-selected="false">DPI実測</button>
+  </div>
+
+  <!-- ポーリングレート -->
+  <section id="panelPoll">
+    <div class="pad" id="pollPad" tabindex="0" aria-label="ポーリングレート測定エリア">
+      <div class="pad-text" id="pollHint">この枠の中でマウスを<br>円を描くように動かし続けてください</div>
+    </div>
+    <div class="result">
+      <p class="result-k">POLLING RATE</p>
+      <div class="big"><span id="pHz">-</span><span class="u">Hz</span></div>
+      <div class="verdict" id="pVerdict">測定待ち</div>
+      <div class="grid4">
+        <div><div class="k">平均</div><div class="v" id="pMean">-</div></div>
+        <div><div class="k">ピーク</div><div class="v" id="pPeak">-</div></div>
+        <div><div class="k">安定度</div><div class="v" id="pJit">-</div></div>
+        <div><div class="k">サンプル</div><div class="v" id="pN">-</div></div>
+      </div>
+    </div>
+    <div class="share"><button id="pReset">測定をやり直す</button></div>
+    <ul class="small-list">
+      <li>Chrome・Edge系ブラウザが最も正確です。FirefoxやSafariでは低めに出ることがあります。</li>
+      <li>2000Hz以上は、ブラウザやOSの処理が追いつかず、実際より低く出ることがあります。</li>
+      <li>数値が大きくぶれるときは、他のアプリを閉じて、タブをこの1枚にしてから試してください。</li>
+    </ul>
+  </section>
+
+  <!-- クリック診断 -->
+  <section id="panelClick" hidden>
+    <div class="pad" id="clickPad" tabindex="0" aria-label="クリック診断エリア">
+      <div class="pad-text">この枠の中で、調べたいボタンを<br>1回ずつ、ゆっくり押してください</div>
+    </div>
+    <div class="btnrow" id="btnRow">
+      <div data-b="0">左</div><div data-b="2">右</div><div data-b="1">中</div><div data-b="3">戻る</div><div data-b="4">進む</div>
+    </div>
+    <div class="result">
+      <p class="result-k">CLICK CHECK</p>
+      <div class="verdict" id="cVerdict">クリック待ち</div>
+      <div class="grid4">
+        <div><div class="k">左</div><div class="v" id="c0">0</div></div>
+        <div><div class="k">右</div><div class="v" id="c2">0</div></div>
+        <div><div class="k">中</div><div class="v" id="c1">0</div></div>
+        <div><div class="k">戻る/進む</div><div class="v" id="c34">0</div></div>
+      </div>
+      <div class="note" id="cNote" hidden></div>
+    </div>
+    <div class="share"><button id="cReset">記録を消す</button></div>
+
+    <h2 class="app-h2">CPSテスト</h2>
+    <div class="row inline">
+      <label for="cpsSec">時間</label>
+      <select id="cpsSec"><option value="5">5秒</option><option value="10">10秒</option><option value="1">1秒</option></select>
+    </div>
+    <div class="pad small" id="cpsPad" tabindex="0" aria-label="CPSテストエリア">
+      <div class="pad-text" id="cpsText">最初のクリックで開始</div>
+    </div>
+    <div class="result"><p class="result-k">CPS</p><div class="big"><span id="cpsVal">-</span><span class="u">CPS</span></div><div class="verdict" id="cpsSub"></div></div>
+    <ul class="small-list">
+      <li>チャタリングは、1回押しただけなのに2回クリックされる故障のような症状です。30ms未満の連続クリックは、人間の操作ではまず起きません。</li>
+      <li>意図的にダブルクリックした場合も検出されます。1回ずつ、間をあけて押して確認してください。</li>
+    </ul>
+  </section>
+
+  <!-- DPI実測 -->
+  <section id="panelDpi" hidden>
+    <div class="card">
+      <div class="row">
+        <label for="dpiCm">マウスを動かす距離 (cm)</label>
+        <input id="dpiCm" type="number" inputmode="decimal" step="any" min="1" value="10">
+      </div>
+      <p class="small">定規を机に置き、カーソルを0cmの位置に合わせます。下の枠をクリックして計測を始め、まっすぐ横に動かしてください。もう一度クリックすると終了します(Escでも終了)。</p>
+    </div>
+    <div class="pad" id="dpiPad" tabindex="0" aria-label="DPI計測エリア">
+      <div class="pad-text" id="dpiText">クリックして計測開始</div>
+    </div>
+    <div class="result">
+      <p class="result-k">MEASURED DPI</p>
+      <div class="big"><span id="dpiVal">-</span><span class="u">DPI</span></div>
+      <div class="verdict" id="dpiSub">測定待ち</div>
+      <div class="grid4">
+        <div><div class="k">移動カウント</div><div class="v" id="dCounts">-</div></div>
+        <div><div class="k">近い設定値</div><div class="v" id="dNear">-</div></div>
+        <div><div class="k">計測モード</div><div class="v" id="dMode">-</div></div>
+        <div></div>
+      </div>
+      <div class="share" style="margin-bottom:0"><a class="linkbtn" id="toCalc" href="../aim-turn/" hidden>この DPI で振り向きを計算 →</a></div>
+    </div>
+    <ul class="small-list">
+      <li>実測値は、マウスの表示DPI(ソフト設定)と数%ずれることがあります。実際の動きに対する値なので、振り向き計算にはこちらを使うと正確です。</li>
+      <li>OSのポインター加速が働くと値がずれます。ブラウザが「加速なし」の計測に対応していればそれを使います(計測モードに表示)。</li>
+      <li>1回の測定はぶれやすいので、数回測って平均を見てください。</li>
+    </ul>
+  </section>
+
+  <section class="about prose">
+    <h2>マウス診断について</h2>
+    <p><b>ポーリングレート</b>は、マウスがPCに1秒間に何回位置を報告するかです。125Hz・500Hz・1000Hzなど、数字が大きいほど細かく滑らかに追従します。<b>チャタリング</b>は、スイッチの劣化で1回の押下が複数回の入力になる症状です。<b>DPI</b>は、マウスを1インチ動かしたときのカウント数で、振り向き(cm/360)の計算に必要です。</p>
+    <p>測定はすべてブラウザ上で行います。データはどこにも送信されません。ブラウザの仕様上、ゲーム内の入力そのものとは違う経路で測るため、結果は目安として使ってください。</p>
+  </section>
+
+<script src="js/analyze.js"></script>
+<script src="js/app.js"></script>

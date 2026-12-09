@@ -335,10 +335,10 @@ ACTIVE = set(SECTIONS)   # 記事が1本以上あるセクション(build で決
 
 # AIM UNIVERSITY のツール(app.u-aim.com)。記事の最後に必ず案内し、関係の深い記事では本文の中でも案内する
 TOOLS = [
-    dict(key="turn", name="振り向き計算・感度変換", en="SENSITIVITY", url="https://app.u-aim.com/aim-turn/", obj="crosshair", color="#FF9BC2",
+    dict(key="turn", name="振り向き計算・感度変換", en="SENSITIVITY", url="/app/aim-turn/", page="aim-turn", title="振り向き計算・FPS感度変換(cm/360)", lead="マウスを何cm動かすと何度回るか(cm/360)を計算し、ゲームが変わっても同じ振り向きになる感度に変換します。", obj="crosshair", color="#FF9BC2",
          desc="DPI とゲーム内感度から振り向き(cm/360)と eDPI を計算。VALORANT・CS2・Apex・OW2・フォートナイト・R6S の間で、同じ振り向きになる感度に変換できます。",
          words=["感度", "振り向き", "cm/360", "eDPI", "DPI", "センシ", "ローセンシ", "ハイセンシ", "加速"]),
-    dict(key="mouse", name="マウス診断", en="MOUSE CHECK", url="https://app.u-aim.com/mouse/", obj="mouse", color="#8CCBFF",
+    dict(key="mouse", name="マウス診断", en="MOUSE CHECK", url="/app/mouse/", page="mouse", title="マウス診断(ポーリングレート・チャタリング・DPI実測)", lead="ブラウザの中でマウスの状態を調べます。ポーリングレート、クリックのチャタリング、CPS、実際のDPIを測れます。データはどこにも送信されません。", obj="mouse", color="#8CCBFF",
          desc="ブラウザだけで、ポーリングレート(Hz)・チャタリング(クリックの二重入力)・クリック速度・実際の DPI を測れます。",
          words=["マウス", "ポーリングレート", "チャタリング", "クリック", "ソール", "センサー", "ワイヤレス", "持ち方"]),
 ]
@@ -350,7 +350,7 @@ def tool_scores(text):
 
 def tool_card(t, big=False):
     art = illus.tool_art(t["obj"])
-    return (f'<a class="tool{" tool-big" if big else ""}" href="{t["url"]}" rel="noopener"><span class="tool-art">{art}</span>'
+    return (f'<a class="tool{" tool-big" if big else ""}" href="{t["url"]}"><span class="tool-art">{art}</span>'
             f'<span class="tool-b"><span class="tool-k">FREE TOOL · {t["en"]}</span><span class="tool-t">{esc(t["name"])}</span>'
             f'<span class="tool-d">{esc(t["desc"])}</span><span class="tool-go">無料で使う →</span></span></a>')
 
@@ -548,6 +548,25 @@ def list_page(title, kicker, lead, posts, path, desc="", sec=None):
         write(pth, page(title if i == 0 else f"{title}({i + 1}ページ目)", body, desc or lead, pth))
 
 
+def app_page(t, posts):
+    """ツールのページ(/app/<name>/)。中身は content/apps/<name>.html、動きは app/<name>/js/ の JavaScript。"""
+    inner = open(os.path.join(ROOT, "content", "apps", t["page"] + ".html"), encoding="utf-8").read()
+    rel = sorted(posts, key=lambda p: -tool_scores(p["_md"])[t["key"]])[:4]
+    other = [o for o in TOOLS if o is not t]
+    body = f"""<section class="app-head"><div class="in app-head-in">
+  <div><nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/#tools">FREE TOOLS</a></nav>
+  <p class="kick">FREE TOOL · {t["en"]}</p><h1>{esc(t["name"])}</h1><p class="app-lead">{esc(t["lead"])}</p></div>
+  <div class="app-art">{illus.tool_art(t["obj"])}</div>
+</div></section>
+<div class="in app">
+{inner}
+</div>
+<section class="in sec">{sec_head("RELATED", "この設定に関係する記事")}{grid(rel)}</section>
+<section class="in sec">{sec_head("MORE TOOLS", "ほかの無料ツール")}<div class="tools">{"".join(tool_card(o, True) for o in other)}</div></section>"""
+    path = t["url"]
+    return page(t["title"], body, t["desc"], path)
+
+
 def static_page(pg, posts, by_id):
     h = render_body(pg["_md"], pg, by_id, posts)
     body = (f'<article class="post"><div class="in p-head"><h1>{esc(pg["title"])}</h1></div>'
@@ -628,6 +647,9 @@ def build():
         write(pg["path"], static_page(pg, posts, by_id))
         urls.append((pg["path"], None))
     write("/contact/", contact_page())
+    for t in TOOLS:
+        write(t["url"], app_page(t, posts))
+        urls.append((t["url"], None))
     write("/お問い合わせ/", redirect_page("/contact/"))
     write("/プライバシーポリシー/", redirect_page("/privacy/"))
     nf = page("ページが見つかりません", '<section class="in list-h"><p class="kick">404</p><h1>ページが見つかりません</h1>'

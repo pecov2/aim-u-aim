@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SLI設定がシングルGPUでも効果を発揮する理由を解説｜意外な最適化の仕組み｜AIM UNIVERSITY</title>
+<meta name="description" content="SLI設定とは？その役割を簡単に解説 SLI（Scalable Link Interface）は、NVIDIAが提供する複数GPUを連携させる技術で、主にゲームやグラフィック処理のパフォーマンス向上を目的としています。 ">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2558/">
+<meta property="og:title" content="SLI設定がシングルGPUでも効果を発揮する理由を解説｜意外な最適化の仕組み｜AIM UNIVERSITY">
+<meta property="og:description" content="SLI設定とは？その役割を簡単に解説 SLI（Scalable Link Interface）は、NVIDIAが提供する複数GPUを連携させる技術で、主にゲームやグラフィック処理のパフォーマンス向上を目的としています。 ">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2558/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta property="og:image" content="https://aim.u-aim.com/wp-content/uploads/2024/12/DALL%C2%B7E-2024-12-06-18.56.32-A-sleek-and-minimalistic-thumbnail-design-for-a-tech-focused-article-about-SLI-settings-working-on-single-GPUs.-The-design-features-a-modern-GPU-graph.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=f140c696">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "SLI設定がシングルGPUでも効果を発揮する理由を解説｜意外な最適化の仕組み", "datePublished": "2024-12-06", "dateModified": "2024-12-07", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2558/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/12/DALL·E-2024-12-06-18.56.32-A-sleek-and-minimalistic-thumbnail-design-for-a-tech-focused-article-about-SLI-settings-working-on-single-GPUs.-The-design-features-a-modern-GPU-graph.png"}</script>
+</head>
+<body>
+<header class="site"><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+</div></header>
+<main>
+<article class="post">
+<div class="in p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/pc/">PC SETTINGS</a></nav>
+  <h1>SLI設定がシングルGPUでも効果を発揮する理由を解説｜意外な最適化の仕組み</h1>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2024-12-06">2024.12.06</time></span><span>更新 <time datetime="2024-12-07">2024.12.07</time></span></div>
+</div>
+<div class="in p-wrap"><div class="p-main">
+<figure class="p-eye"><img src="/wp-content/uploads/2024/12/DALL·E-2024-12-06-18.56.32-A-sleek-and-minimalistic-thumbnail-design-for-a-tech-focused-article-about-SLI-settings-working-on-single-GPUs.-The-design-features-a-modern-GPU-graph.png" alt=""></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-c5d80a">SLI設定とは？その役割を簡単に解説</a></li><li class="toc-2"><a href="#h-155c80">なぜSLI設定がシングルGPUに影響を与えるのか？</a></li><li class="toc-3"><a href="#h-b1df44">ドライバーの共通最適化</a></li><li class="toc-3"><a href="#h-7e4e0a">レンダリングモードの変更</a></li><li class="toc-3"><a href="#h-b567bd">ゲームエンジンとの相性</a></li><li class="toc-2"><a href="#h-b1365e">SLI設定を変更することで得られる具体的な効果</a></li><li class="toc-3"><a href="#h-897955">フレームレートの向上</a></li><li class="toc-3"><a href="#h-eb96f9">カクつきやティアリングの減少</a></li><li class="toc-3"><a href="#h-8f8419">レンダリングのスムーズさの改善</a></li><li class="toc-2"><a href="#h-93ad46">注意点：SLI設定の変更が引き起こす可能性のある問題</a></li><li class="toc-3"><a href="#h-9f1ced">グラフィックの異常や不具合</a></li><li class="toc-3"><a href="#h-d92435">環境依存で効果が異なる</a></li><li class="toc-3"><a href="#h-d4acc3">システムの不安定化</a></li><li class="toc-2"><a href="#h-a16c27">SLI設定方法とおすすめのCompatibility Bits一覧</a></li><li class="toc-3"><a href="#h-d1a9b4">設定変更の手順</a></li><li class="toc-3"><a href="#h-5179da">SLI設定を試すべき数値</a></li><li class="toc-2"><a href="#h-609ca3">まとめ：シングルGPUでもSLI設定を試す価値はある？</a></li></ol></details>
+<div class="prose">
+<h2 id="h-c5d80a"><strong>SLI設定とは？その役割を簡単に解説</strong></h2>
+<p>SLI（Scalable Link Interface）は、NVIDIAが提供する複数GPUを連携させる技術で、主にゲームやグラフィック処理のパフォーマンス向上を目的としています。</p>
+<p>この仕組みは、2つ以上のGPUが互いに分担してタスクを処理することで、より高いフレームレートや解像度を実現します。</p>
+<p>SLI設定の中核を担うのが「<strong><em>*SLI Compatibility Bits</em></strong>*」です。これは、ゲームごとに最適なレンダリング方法やリソース分配を制御する数値で、NVIDIA Inspectorを用いてカスタマイズできます。</p>
+<p>しかし、興味深いのは、このSLI Compatibility Bitsが<mark><strong>シングルGPU環境でも効果を発揮する場合がある</strong></mark>という点です。</p>
+<p>複数GPUを使っていないにもかかわらず、なぜこの設定が意味を持つのか、その理由を深掘りしていきます。</p>
+<h2 id="h-155c80"><strong>なぜSLI設定がシングルGPUに影響を与えるのか？</strong></h2>
+<p>SLI Compatibility Bitsは、単に複数GPU間の通信を最適化するだけでなく、GPU全体の挙動やレンダリングの効率を調整する働きも持っています。</p>
+<p>以下に、シングルGPU環境に効果をもたらす具体的な要因を説明します。</p>
+<h3 id="h-b1df44"><strong>ドライバーの共通最適化</strong></h3>
+<p>NVIDIAのドライバーは、SLI設定に基づいてGPUのリソース管理やレンダリングキューを調整します。</p>
+<p>この最適化は、SLI環境だけでなく、単一GPU環境にも適用されることがあります。</p>
+<p>結果として、特定のSLI設定が有効になることで、シングルGPU環境でもパフォーマンスが向上するのです。</p>
+<h3 id="h-7e4e0a"><strong>レンダリングモードの変更</strong></h3>
+<p>SLI設定が有効になると、以下のようなレンダリング挙動が変更されることがあります：</p>
+<ul>
+<li><strong>プリレンダーフレーム数の調整</strong>
+  次のフレームを事前に準備する処理を効率化し、遅延を減少。</li>
+<li><strong>GPU負荷の分散</strong>
+  レンダリングタスクをGPUの中で適切に分配し、負荷のピークを抑える。</li>
+</ul>
+<h3 id="h-b567bd"><strong>ゲームエンジンとの相性</strong></h3>
+<p>一部のゲームでは、特定のSLI Compatibility Bitsが有効になることで、<mark>ゲームエンジン自体の動作が効率化</mark>される場合があります。</p>
+<p>これにより、シングルGPU環境でも間接的な効果が得られるのです。</p>
+<h2 id="h-b1365e"><strong>SLI設定を変更することで得られる具体的な効果</strong></h2>
+<p>SLI Compatibility Bitsを調整すると、シングルGPU環境でも以下のような改善が期待できます。</p>
+<h3 id="h-897955"><strong>フレームレートの向上</strong></h3>
+<p>GPUがより効率的にタスクを処理するため、平均フレームレートが向上することがあります。特に、最適化が不足しているゲームではその効果が顕著です。</p>
+<h3 id="h-eb96f9"><strong>カクつきやティアリングの減少</strong></h3>
+<p>SLI設定によるレンダリングキューの調整で、フレームの均一な描画が可能になり、画面のカクつきが緩和されます。</p>
+<h3 id="h-8f8419"><strong>レンダリングのスムーズさの改善</strong></h3>
+<p>描画処理が最適化されることで、視覚的な体験が向上し、特に高速なアクションゲームで恩恵を受けることができます。</p>
+<h2 id="h-93ad46"><strong>注意点：SLI設定の変更が引き起こす可能性のある問題</strong></h2>
+<p>ただし、SLI設定の変更は万能ではありません。以下のような問題が発生する可能性も考慮する必要があります。</p>
+<h3 id="h-9f1ced"><strong>グラフィックの異常や不具合</strong></h3>
+<p>不適切なSLI設定を適用すると、ゲームの描画が正しく行われず、画面がちらついたり、全体が表示されなくなることがあります。</p>
+<h3 id="h-d92435"><strong>環境依存で効果が異なる</strong></h3>
+<p>SLI Compatibility Bitsはゲームやドライバーバージョンによって挙動が異なるため、すべての環境で効果を保証するものではありません。</p>
+<h3 id="h-d4acc3"><strong>システムの不安定化</strong></h3>
+<p>特定の設定がOSや他のソフトウェアと競合し、システム全体のパフォーマンスが低下する可能性もあります。</p>
+<h2 id="h-a16c27"><strong>SLI設定方法と</strong><strong>おすすめのCompatibility Bits一覧</strong></h2>
+<h3 id="h-d1a9b4"><strong>設定変更の手順</strong></h3>
+<ol>
+<li>NVIDIA Inspectorをインストールし、起動します。</li>
+<li>ゲームのプロファイルを選択し、「SLI Compatibility Bits」を変更します。</li>
+<li>設定を保存して、ゲーム内で動作を確認します。</li>
+</ol>
+<p><mark>NVIDIA Inspectorについては</mark>以下の記事で詳しく解説しています。</p>
+<a class="lc" href="/archives/28/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/Nvidia-Profile-Inspector-1024x577-1-300x169.jpg" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">NVIDIA Inspectorの使い方ガイドとゲームのパフォーマンスを向上させる方法</span><span class="lc-d">NVIDIA Inspectorを使ってPCゲームのパフォーマンスを最適化する方法について解説する記事です。NVIDIA Inspector…</span><span class="lc-more">READ MORE →</span></span></a>
+<h3 id="h-5179da"><strong>SLI設定を試すべき数値</strong></h3>
+<p>以下は、シングルGPU環境でも効果が報告されているSLI Compatibility Bitsの数値です。</p>
+<p>特定のゲームや環境で試した結果、パフォーマンス向上が確認されています。</p>
+<h4 id="h-48fe91"><strong>Apex Legendsにおすすめの数値</strong></h4>
+<ul>
+<li><strong>0x080000F1</strong>：一般的に広く使われている設定で、パフォーマンス向上が期待できます。</li>
+<li><strong>0x2A0115F5</strong>：特定の環境で有効とされる設定。ティアリングの減少やフレームレートの安定化が報告されています。</li>
+</ul>
+<h4 id="h-71a2e0"><strong>その他のゲームや汎用的な設定</strong></h4>
+<ul>
+<li><strong>0x02400005</strong>：古いゲームやSLI非対応のタイトルで効果を発揮する場合がある汎用的な設定。</li>
+<li><strong>0x000000F0</strong>：動作が不安定なタイトルでクラッシュを軽減する目的で使用されることがある設定。</li>
+</ul>
+<p>これらの数値は、ゲームやドライバーのバージョンに応じて効果が変わるため、自分の環境で試しながら最適なものを見つけるのがポイントです。</p>
+<h2 id="h-609ca3"><strong>まとめ：シングルGPUでもSLI設定を試す価値はある？</strong></h2>
+<p>SLI Compatibility Bitsは本来複数GPUの連携を最適化するための設定ですが、シングルGPU環境でも間接的な恩恵を受ける場合があります。</p>
+<p>この現象は、NVIDIAのドライバー設計やゲームエンジンの特性に起因するものです。</p>
+<p>特に、古いタイトルや特定の最適化が不十分なゲームでは、SLI設定を試してみる価値があります。</p>
+<p>ただし、設定の変更にはリスクも伴うため、<mark>環境に応じて慎重に行うことが重要</mark>です。</p>
+<p>あなたのシステムで最適な設定を見つけ、ゲーム体験を向上させましょう。</p>
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
+<p>「<a href="/">AIM大学</a>」ではFPSゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark></p>
+<p>他の記事も参考に、より優れたエイム力を身につけてください。</p>
+<p class="btn-wrap"><a class="btn" href="/aim/">AIM大学完全版<span>→</span></a></p>
+<p>この記事が役に立った場合は、ぜひ <a href="https://x.com/intent/post?url=https%3A%2F%2Fu-aim.com%2F%3Fp%3D2451&amp;text=%E5%9E%82%E7%9B%B4%E5%90%8C%E6%9C%9F%E3%81%A8%E3%81%AF%EF%BC%9F%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%AA%E3%83%95%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%81%A8%E3%83%87%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%80%90%E5%88%9D%E5%BF%83%E8%80%85%E5%BF%85%E8%A6%8B%E3%80%91&amp;tw_p=tweetbutton" rel="noopener" target="_blank">X</a> などでシェアしてください！</p>
+</div>
+
+<div class="p-terms"><a href="/archives/category/pc/">PC</a><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/category/グラボ/">グラボ</a></div>
+<a class="tweak" href="https://u-aim.com/tweak"><span class="tweak-k">SERVICE</span><span class="tweak-t">ゲーミングPC 最適化サービス</span><span class="tweak-d">OS・ドライバー・回線・デバイスの設定を、遠隔でまとめて最適化します。</span><span class="tweak-go">詳しく見る →</span></a>
+</div></div>
+</article>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/14/"><div class="thumb"><img src="/wp-content/uploads/2023/04/00-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルでグラフィックス性能を最適化する方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/28/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Nvidia-Profile-Inspector-1024x577-1-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Inspectorの使い方ガイドとゲームのパフォーマンスを向上させる方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/41/"><div class="thumb"><img src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3-640x341.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-05">2023.04.05</time></div><h3 class="card-t">【ISLC】の効果と使い方を徹底解説！メモリを最適化しパフォーマンスを向上させよう</h3></div></a></article><article class="card"><a class="card-a" href="/archives/50/"><div class="thumb"><img src="/wp-content/uploads/2023/04/command-prompt-basic_image03b.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-06">2023.04.06</time></div><h3 class="card-t">【CMDコマンド】でPCの遅延を解消する方法を解説！”使える”コマンド一覧を紹介</h3></div></a></article><article class="card"><a class="card-a" href="/archives/59/"><div class="thumb"><img src="/wp-content/uploads/2023/04/parkcontrol_screenshot-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-07">2023.04.07</time></div><h3 class="card-t">【ParkControl】を使ってパソコンの動作をスムーズに！設定のポイントを解説</h3></div></a></article><article class="card"><a class="card-a" href="/archives/73/"><div class="thumb"><img src="/wp-content/uploads/2023/04/IMG_2761-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-08">2023.04.08</time></div><h3 class="card-t">プロゲーマーがフレームレートを237fpsに制限する理由とは？メリットを解説！</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="https://u-aim.com/tweak">PC最適化サービス</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>
+</body>
+</html>

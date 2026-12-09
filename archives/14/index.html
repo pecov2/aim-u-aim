@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NVIDIAコントロールパネルでグラフィックス性能を最適化する方法｜AIM UNIVERSITY</title>
+<meta name="description" content="NVIDIAコントロールパネルを使ってPCのグラフィックス性能を最適化する方法について解説する記事です。NVIDIAコントロールパネルの各種設定項目を紹介し、ゲームのFPSや画質を向上させるためのチューニング方法を詳しく解説します。PCゲームを快適にプレイしたい人にオススメの記事です！">
+<link rel="canonical" href="https://aim.u-aim.com/archives/14/">
+<meta property="og:title" content="NVIDIAコントロールパネルでグラフィックス性能を最適化する方法｜AIM UNIVERSITY">
+<meta property="og:description" content="NVIDIAコントロールパネルを使ってPCのグラフィックス性能を最適化する方法について解説する記事です。NVIDIAコントロールパネルの各種設定項目を紹介し、ゲームのFPSや画質を向上させるためのチューニング方法を詳しく解説します。PCゲームを快適にプレイしたい人にオススメの記事です！">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/14/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta property="og:image" content="https://aim.u-aim.com/wp-content/uploads/2023/04/00.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=f140c696">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "NVIDIAコントロールパネルでグラフィックス性能を最適化する方法", "datePublished": "2023-04-03", "dateModified": "2025-01-29", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/14/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/04/00.jpg"}</script>
+</head>
+<body>
+<header class="site"><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+</div></header>
+<main>
+<article class="post">
+<div class="in p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/pc/">PC SETTINGS</a></nav>
+  <h1>NVIDIAコントロールパネルでグラフィックス性能を最適化する方法</h1>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2023-04-03">2023.04.03</time></span><span>更新 <time datetime="2025-01-29">2025.01.29</time></span></div>
+</div>
+<div class="in p-wrap"><div class="p-main">
+<figure class="p-eye"><img src="/wp-content/uploads/2023/04/00.jpg" alt=""></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-7e2ec2">NVIDIAコントロールパネルとは</a></li><li class="toc-2"><a href="#h-8abb87">NVIDIAコントロールパネルのインストール方法</a></li><li class="toc-2"><a href="#h-f7b7da">NVIDIAコントロールパネルの設定方法（解像度、リフレッシュレートなど）</a></li><li class="toc-3"><a href="#h-fd2f82">解像度の設定</a></li><li class="toc-3"><a href="#h-69e067">3D設定の調整</a></li><li class="toc-3"><a href="#h-3695f4">ディスプレイの色の設定</a></li><li class="toc-2"><a href="#h-98a2f5">NVIDIAコントロールパネルでグラフィックス性能を最適化するおすすめ設定</a></li><li class="toc-3"><a href="#h-241f2e">プレビューによるイメージ設定の調整</a></li><li class="toc-3"><a href="#h-45d241">3D設定の管理</a></li><li class="toc-3"><a href="#h-c223d4">Surround、PhysXの設定</a></li><li class="toc-3"><a href="#h-6d9765">解像度の変更</a></li><li class="toc-3"><a href="#h-f9ddf2">デスクトップのサイズと位置の調整</a></li><li class="toc-2"><a href="#h-3f5448">NVIDIAコントロールパネルで解決できるトラブルと対処法</a></li><li class="toc-3"><a href="#h-8d33f9">ゲームのクラッシュや表示の問題</a></li><li class="toc-3"><a href="#h-b1e255">ディスプレイの表示がぼやけている</a></li><li class="toc-3"><a href="#h-4e525d">NVIDIAグラフィックスカードが認識されない</a></li><li class="toc-3"><a href="#h-1bfb36">インストールされているドライバーが古い</a></li><li class="toc-3"><a href="#h-986e53">NVIDIAコントロールパネルが起動しない</a></li><li class="toc-2"><a href="#h-316476">NVIDIAコントロールパネルのアップデート方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<div class="prose">
+<p>NVIDIAコントロールパネルとは、NVIDIAグラフィックスカードを搭載したコンピューターの<mark>グラフィックス設定をカスタマイズするための非常に重要なツールです。</mark>このツールを使用することで、解像度、リフレッシュレート、3D設定、映像設定など、多岐にわたる設定を変更することができます。</p>
+<p>さらに、NVIDIAコントロールパネルを使用することで、<mark>トラブルの解決にも大いに役立ちます。</mark>つまり、グラフィックスに関する問題を素早く解決することができるのです。</p>
+<p>本記事では、NVIDIAコントロールパネルの使い方や設定方法、グラフィックス性能の最適化方法、トラブルの解決方法など、興味深い情報を詳しく解説しています。ぜひ、この情報を活用して、<mark>より効果的なグラフィックス設定を行い、優れたパフォーマンスを実現してください。</mark></p>
+<a class="tweak" href="https://u-aim.com/tweak"><span class="tweak-k">SERVICE</span><span class="tweak-t">ゲーミングPC 最適化サービス</span><span class="tweak-d">OS・ドライバー・回線・デバイスの設定を、遠隔でまとめて最適化します。</span><span class="tweak-go">詳しく見る →</span></a>
+<h2 id="h-7e2ec2">NVIDIAコントロールパネルとは</h2>
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/04/img_2643.jpg" /></p>
+<p class="cap">NVIDIAコントロールパネルとは</p>
+
+<p>NVIDIAコントロールパネルは、NVIDIAグラフィックスカードを使っている人が、グラフィックスの設定を管理するためのツールです。</p>
+<p>このツールには、</p>
+<ul>
+<li>ディスプレイの設定（解像度、リフレッシュレート、多重ディスプレイなど）</li>
+<li>3Dの設定（アンチエイリアシング、テクスチャフィルタリング、垂直同期、GPUオーバークロック、シャドウマップ解像度など）</li>
+<li>ビデオの設定（色、視覚効果、映画モードなど）、</li>
+<li>プロファイルの作成や編集機能</li>
+</ul>
+<p>があります。<mark>プロファイル機能を使えば、ゲームごとに異なる設定を適用できます。</mark></p>
+<p>このツールは、Windows上で無料で使えますが、グラフィックスカードの設定を誤った操作によって破損させる可能性があるので、使用する際には十分に注意してください。</p>
+<h2 id="h-8abb87">NVIDIAコントロールパネルのインストール方法</h2>
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/04/4f62604a3b2c71d4516141b0da108109.png" /></p>
+<p class="cap">NVIDIAコントロールパネルのインストール方法</p>
+
+<p>NVIDIAコントロールパネルは、NVIDIAグラフィックスカードのドライバに含まれているため、<mark>通常は別途インストールする必要はありません。</mark>NVIDIAグラフィックスカードを使用している場合は、コントロールパネルの中にあるはずです。</p>
+<p>ただし、NVIDIAコントロールパネルが見つからない場合は、次の手順でインストールできます。</p>
+<ol>
+<li><a href="https://www.nvidia.co.jp/Download/index.aspx?lang=jp" rel="noopener" target="_blank">NVIDIAの公式サイト</a>にアクセスして、公式ドライバのダウンロードページを開きます。</li>
+<li>ドライバを検索するための情報を入力します。この際、正確な情報を入力することが重要です。自分のグラフィックスカードのモデルやOSの種類などを入力します。</li>
+<li>検索結果から、適切なドライバをダウンロードしてインストールします。</li>
+<li>ドライバのインストールが完了したら、コントロールパネルからNVIDIAコントロールパネルにアクセスできます。</li>
+</ol>
+<h2 id="h-f7b7da">NVIDIAコントロールパネルの設定方法（解像度、リフレッシュレートなど）</h2>
+<h3 id="h-fd2f82">解像度の設定</h3>
+<p>NVIDIAコントロールパネルで解像度を変更するには、以下の手順を実行します。</p>
+<ul>
+<li>NVIDIAコントロールパネルを開きます。</li>
+<li>「ディスプレイ」セクションを選択します。</li>
+<li>「解像度」をクリックします。</li>
+<li>使用可能な解像度のリストが表示されます。お使いのモニターの解像度を選択して、「適用」をクリックします。</li>
+</ul>
+<h3 id="h-69e067">3D設定の調整</h3>
+<p>NVIDIAコントロールパネルで3D設定を調整するには、以下の手順を実行します。</p>
+<ul>
+<li>NVIDIAコントロールパネルを開きます。</li>
+<li>「3D設定」セクションを選択します。</li>
+<li>「グローバル設定」タブまたは「プログラム設定」タブを選択します。</li>
+<li>各項目を調整します。たとえば、アンチエイリアシングの品質を変更するには、「アンチエイリアシングのモード」を変更します。</li>
+</ul>
+<h3 id="h-3695f4">ディスプレイの色の設定</h3>
+<p>NVIDIAコントロールパネルでディスプレイの色を調整するには、以下の手順を実行します。</p>
+<ul>
+<li>NVIDIAコントロールパネルを開きます。</li>
+<li>「ディスプレイ」セクションを選択します。</li>
+<li>「色の設定」をクリックします。</li>
+<li>ガンマ、明るさ、コントラストなど、各項目を調整します。</li>
+</ul>
+<h2 id="h-98a2f5">NVIDIAコントロールパネルでグラフィックス性能を最適化するおすすめ設定</h2>
+<div class="sc sc-talk">
+<p>以下はFPSに最適なおすすめの設定だ。ぜひ参考にしてみてくれ！</p>
+</div>
+<h3 id="h-241f2e">プレビューによるイメージ設定の調整</h3>
+<p>「詳細3Dイメージ設定を使用する」を選択し、パフォーマンス最大に</p>
+<h3 id="h-45d241">3D設定の管理</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>イメージスケーリング</td>
+<td>オフ</td>
+</tr>
+<tr>
+<td>CUDA-GPU</td>
+<td>すべて</td>
+</tr>
+<tr>
+<td>DSR-係数</td>
+<td>OFF</td>
+</tr>
+<tr>
+<td>DSR-滑らかさ</td>
+<td>オフ</td>
+</tr>
+<tr>
+<td>OpenGL GDIの互換性</td>
+<td>自動</td>
+</tr>
+<tr>
+<td>OpenGL レンダリングGPU</td>
+<td>メイングラボを選択</td>
+</tr>
+<tr>
+<td>Vulkan/OpenGLの既存の方法</td>
+<td>自動</td>
+</tr>
+<tr>
+<td>アンチエイリアシング‐FXAA</td>
+<td>オフ</td>
+</tr>
+<tr>
+<td>アンチエイリアシング‐ガンマ修正</td>
+<td>オン</td>
+</tr>
+<tr>
+<td>アンチエイリアシング‐トランスペアレンシー</td>
+<td>オフ</td>
+</tr>
+<tr>
+<td>アンチエイリアシング‐モード</td>
+<td>オフ</td>
+</tr>
+<tr>
+<td>アンチエイリアシング‐設定</td>
+<td>なし</td>
+</tr>
+<tr>
+<td>アンビエント オクルージョン</td>
+<td>オフ</td>
+</tr>
+<tr>
+<td>シェーダーキャッシュ</td>
+<td>100GB</td>
+</tr>
+<tr>
+<td>スレッドした最適化</td>
+<td>自動</td>
+</tr>
+<tr>
+<td>テクスチャフィルタリング‐クオリティ</td>
+<td>ハイパフォーマンス</td>
+</tr>
+<tr>
+<td>テクスチャフィルタリング‐トリリニア最適化</td>
+<td>オン</td>
+</tr>
+<tr>
+<td>テクスチャフィルタリング‐ネガティブLODバイアス</td>
+<td>許可</td>
+</tr>
+<tr>
+<td>テクスチャフィルタリング‐異方性サンプル最適化</td>
+<td>オン</td>
+</tr>
+<tr>
+<td>トリプルバッファリング</td>
+<td>オフ</td>
+</tr>
+<tr>
+<td>バックグラウンドアプリケーション最大フレームレート</td>
+<td>オフ</td>
+</tr>
+<tr>
+<td>バーチャルリアリティ‐可変レート スーパーサンプリング</td>
+<td>オフ</td>
+</tr>
+<tr>
+<td>バーチャルリアリティレンダリング前フレーム２</td>
+<td>1</td>
+</tr>
+<tr>
+<td>マルチフレーム サンプリングA4（MFAA）</td>
+<td>オフ</td>
+</tr>
+<tr>
+<td>モニターテクノロジ</td>
+<td>固定リフレッシュレート</td>
+</tr>
+<tr>
+<td>低遅延モード</td>
+<td>ウルトラ</td>
+</tr>
+<tr>
+<td>優先的に使用するリフレッシュレート</td>
+<td>利用可能な最高値</td>
+</tr>
+<tr>
+<td>垂直同期（Vsunc）</td>
+<td>オフ</td>
+</tr>
+<tr>
+<td>最大フレームレート</td>
+<td>モニターの最大値に合わせる</td>
+</tr>
+<tr>
+<td>異方性フィルタリング</td>
+<td>オフ</td>
+</tr>
+<tr>
+<td>電源管理モード</td>
+<td>パフォーマンス最大化を優先</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="h-c223d4">Surround、PhysXの設定</h3>
+<p>PhysXの設定のプロセッサを<mark>メイングラボに選択</mark></p>
+<h3 id="h-6d9765">解像度の変更</h3>
+<p>リフレッシュレートを最大値に選択</p>
+<h3 id="h-f9ddf2">デスクトップのサイズと位置の調整</h3>
+<p>スケーリングモードは全画面表示、スケーリングを実行するデバイスはディスプレイを選択。</p>
+<p>「ゲームとプログラムによって設定されているスケーリングモードを上書きする」は<mark>チェックを外す</mark>。</p>
+<div class="sc sc-talk">
+<p>AIM大学では他にもゲーム用に必要なPCの設定をわかりやすくまとめているぞ！</p>
+</div>
+<p class="btn-wrap"><a class="btn" href="/aim/">AIM大学完全版<span>→</span></a></p>
+<h2 id="h-3f5448">NVIDIAコントロールパネルで解決できるトラブルと対処法</h2>
+<p>NVIDIAコントロールパネルで解決できる一般的なトラブルとその対処法を紹介します。</p>
+<h3 id="h-8d33f9">ゲームのクラッシュや表示の問題</h3>
+<p>NVIDIAコントロールパネルを使用して、ゲームに最適なグラフィックス設定を構成することができます。まず、NVIDIAコントロールパネルを開き、「3D設定」&gt;「グローバル設定」に移動します。そこで、ゲーム用に最適化するために「パフォーマンス」を選択します。また、特定のゲームに対してカスタムプロファイルを作成し、必要なグラフィックス設定を構成することもできます。</p>
+<h3 id="h-b1e255">ディスプレイの表示がぼやけている</h3>
+<p>NVIDIAコントロールパネルを使用して、ディスプレイの解像度とリフレッシュレートを変更することができます。まず、NVIDIAコントロールパネルを開き、「ディスプレイ」&gt;「解像度」に移動します。そこで、ディスプレイに適した解像度を選択し、「適用」をクリックします。また、同じメニューでリフレッシュレートも変更することができます。</p>
+<h3 id="h-4e525d">NVIDIAグラフィックスカードが認識されない</h3>
+<p>デバイスマネージャーで、NVIDIAグラフィックスカードが正常にインストールされていることを確認します。また、BIOS設定でオンボードグラフィックスを無効にしていることを確認してください。NVIDIAコントロールパネルを開き、「3D設定」&gt;「グローバル設定」に移動し、「グラフィックスカードの設定」でNVIDIAグラフィックスカードを選択します。それでも問題が解決しない場合は、ドライバーの再インストールを試してください。</p>
+<h3 id="h-1bfb36">インストールされているドライバーが古い</h3>
+<p>NVIDIAコントロールパネルを使用して、最新のグラフィックスドライバーをインストールすることができます。NVIDIAコントロールパネルを開き、「ヘルプ」&gt;「ドライバーの更新」に移動します。それから「自動的にドライバーを検索する」を選択し、最新のドライバーがある場合はダウンロードとインストールを行います。</p>
+<h3 id="h-986e53">NVIDIAコントロールパネルが起動しない</h3>
+<p>NVIDIAコントロールパネルが起動しない場合、まずはシステムを再起動してみてください。それでも問題が解決しない場合は、グラフィックスドライバーを再インストールすることを試してください。また、Windows更新が必要かどうかも確認してください。</p>
+<h2 id="h-316476">NVIDIAコントロールパネルのアップデート方法</h2>
+<p>NVIDIAコントロールパネルは、通常、NVIDIAグラフィックスカードのドライバーソフトウェアに同梱されています。したがって、<mark>最新のグラフィックスドライバーソフトウェアをインストールすることで、NVIDIAコントロールパネルも自動的に更新されます。</mark></p>
+<p>以下は、NVIDIAコントロールパネルを最新のバージョンに更新するための手順です。</p>
+<ol>
+<li><a href="https://www.nvidia.co.jp/Download/index.aspx?lang=jp" rel="noopener" target="_blank">NVIDIAの公式ウェブサイト</a>にアクセスし、最新のグラフィックスドライバーをダウンロードします。</li>
+<li>インストールプロセス中に、NVIDIAコントロールパネルの更新オプションが表示される場合があります。更新オプションが表示された場合は、更新プロセスを完了します。</li>
+<li>NVIDIAコントロールパネルが更新されなかった場合は、Windowsの「コントロールパネル」を開き、「プログラムと機能」を選択します。</li>
+<li>リストから「NVIDIAグラフィックスドライバ」を選択し、右クリックして、「変更」を選択します。</li>
+<li>インストールウィザードが起動し、アップデートオプションが表示された場合は、更新プロセスを完了します。</li>
+<li>アップデートオプションが表示されなかった場合は、ドライバーの再インストールを行ってください。アンインストールが完了したら、先ほどダウンロードした最新のグラフィックスドライバーソフトウェアをインストールします。インストールプロセス中に、NVIDIAコントロールパネルの更新オプションが表示された場合は、更新プロセスを完了します。</li>
+</ol>
+<p>以上が、NVIDIAコントロールパネルを最新のバージョンに更新するための手順です。</p>
+<h2 id="h-c7887a">まとめ</h2>
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
+<div class="sc sc-talk">
+<p>NVIDIAコントロールパネルは、グラフィックス性能を最適化するために非常に有用なツールだ。最適化された設定を使用すれば、よりスムーズで高速なゲームプレイ体験を手に入れられるぞ。ただし、各設定はゲームやシステムによって異なる場合があるため、自分自身でも最適な設定を見つけるために試行錯誤することをお勧めするぞ。それでは、楽しいゲームプレイを目指して頑張ってくれ。GLHF！</p>
+</div>
+<p>「<a href="/">AIM大学</a>」ではPCでFPSゲームをプレイするゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark>他の記事も参考に、より優れたエイム力を身につけてください。</p>
+<p class="btn-wrap"><a class="btn" href="/aim/">AIM大学完全版<span>→</span></a></p>
+<p>この記事が役に立った場合は、ぜひ Twitter などでシェアしてください！</p>
+</div>
+
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/グラフィック/">#グラフィック</a></div>
+<a class="tweak" href="https://u-aim.com/tweak"><span class="tweak-k">SERVICE</span><span class="tweak-t">ゲーミングPC 最適化サービス</span><span class="tweak-d">OS・ドライバー・回線・デバイスの設定を、遠隔でまとめて最適化します。</span><span class="tweak-go">詳しく見る →</span></a>
+</div></div>
+</article>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/28/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Nvidia-Profile-Inspector-1024x577-1-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Inspectorの使い方ガイドとゲームのパフォーマンスを向上させる方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/73/"><div class="thumb"><img src="/wp-content/uploads/2023/04/IMG_2761-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-08">2023.04.08</time></div><h3 class="card-t">プロゲーマーがフレームレートを237fpsに制限する理由とは？メリットを解説！</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1741/"><div class="thumb"><img src="/wp-content/uploads/2024/03/gsync-logo-1-1-640x350.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-03-26">2024.03.26</time></div><h3 class="card-t">画面のちらつきを抑えるG-SyncとFreeSyncの比較と必要性について</h3></div></a></article><article class="card"><a class="card-a" href="/archives/41/"><div class="thumb"><img src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3-640x341.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-05">2023.04.05</time></div><h3 class="card-t">【ISLC】の効果と使い方を徹底解説！メモリを最適化しパフォーマンスを向上させよう</h3></div></a></article><article class="card"><a class="card-a" href="/archives/50/"><div class="thumb"><img src="/wp-content/uploads/2023/04/command-prompt-basic_image03b.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-06">2023.04.06</time></div><h3 class="card-t">【CMDコマンド】でPCの遅延を解消する方法を解説！”使える”コマンド一覧を紹介</h3></div></a></article><article class="card"><a class="card-a" href="/archives/59/"><div class="thumb"><img src="/wp-content/uploads/2023/04/parkcontrol_screenshot-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-07">2023.04.07</time></div><h3 class="card-t">【ParkControl】を使ってパソコンの動作をスムーズに！設定のポイントを解説</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="https://u-aim.com/tweak">PC最適化サービス</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>
+</body>
+</html>

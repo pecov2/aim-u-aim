@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aim.u-aim.com/sitemap.xml

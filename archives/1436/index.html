@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ネットワークパフォーマンスを向上させるための設定ガイド｜AIM UNIVERSITY</title>
+<meta name="description" content="FPSゲーマーにとって、一瞬の遅延も許されない戦場での勝利は、高速かつ安定したネットワーク接続に大きく依存しています。 この記事では、最適なネットワーク設定を通じて、ラグを最小限に抑え、ゲーム内での反応速度を最大化する方">
+<link rel="canonical" href="https://aim.u-aim.com/archives/1436/">
+<meta property="og:title" content="ネットワークパフォーマンスを向上させるための設定ガイド｜AIM UNIVERSITY">
+<meta property="og:description" content="FPSゲーマーにとって、一瞬の遅延も許されない戦場での勝利は、高速かつ安定したネットワーク接続に大きく依存しています。 この記事では、最適なネットワーク設定を通じて、ラグを最小限に抑え、ゲーム内での反応速度を最大化する方">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/1436/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta property="og:image" content="https://aim.u-aim.com/wp-content/uploads/2024/02/thomas-jensen-ISG-rUel0Uw-unsplash.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=f140c696">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ネットワークパフォーマンスを向上させるための設定ガイド", "datePublished": "2024-02-21", "dateModified": "2024-03-27", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1436/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/02/thomas-jensen-ISG-rUel0Uw-unsplash.jpg"}</script>
+</head>
+<body>
+<header class="site"><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+</div></header>
+<main>
+<article class="post">
+<div class="in p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/pc/">PC SETTINGS</a></nav>
+  <h1>ネットワークパフォーマンスを向上させるための設定ガイド</h1>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2024-02-21">2024.02.21</time></span><span>更新 <time datetime="2024-03-27">2024.03.27</time></span></div>
+</div>
+<div class="in p-wrap"><div class="p-main">
+<figure class="p-eye"><img src="/wp-content/uploads/2024/02/thomas-jensen-ISG-rUel0Uw-unsplash.jpg" alt=""></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-60a67c">イーサネット接続の詳細設定</a></li><li class="toc-3"><a href="#h-bcc7e4">おすすめ設定</a></li><li class="toc-2"><a href="#h-22b604">DNSサーバーの変更</a></li><li class="toc-3"><a href="#h-204847">DNSサーバーとは</a></li><li class="toc-3"><a href="#h-f7ea88">DNSサーバーを変更する方法</a></li><li class="toc-3"><a href="#h-892581">おすすめのDNSサーバー</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<div class="prose">
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2024/02/thomas-jensen-ISG-rUel0Uw-unsplash.jpg" /></p>
+<p>FPSゲーマーにとって、一瞬の遅延も許されない戦場での勝利は、高速かつ安定したネットワーク接続に大きく依存しています。</p>
+<p>この記事では、最適なネットワーク設定を通じて、ラグを最小限に抑え、ゲーム内での反応速度を最大化する方法を紹介します。</p>
+<h2 id="h-60a67c">イーサネット接続の詳細設定</h2>
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2024/02/network-settings-004-1-1024x478.png" /></p>
+<p>イーサネット接続の詳細設定とは、ネットワークインターフェイスカード(NIC)またはイーサネットアダプタのパフォーマンス、セキュリティ、および動作を管理および最適化するための一連のオプションやパラメータです。</p>
+<p>これらの設定を通じて、ユーザーはネットワーク接続の挙動を細かく調整し、特定のネットワーク環境やアプリケーションの要求に合わせることができます。</p>
+<p>以下の手順で、Windowsのコントロールパネルを使用して、イーサネット接続の詳細設定にアクセスする方法を説明します。</p>
+<ol>
+<li><strong>コントロールパネルを開く</strong>
+   スタートメニューから「コントロールパネル」を検索し、開きます。</li>
+<li><strong>「ネットワークと共有センター」に進む</strong>
+   コントロールパネル内で、「ネットワークとインターネット」のカテゴリを選択し、次に「ネットワークと共有センター」をクリックします。</li>
+<li><strong>イーサネット接続を選択</strong>
+   現在の接続一覧から、設定を変更したいイーサネット接続を見つけ、その名前をクリックします。</li>
+<li><strong>「プロパティ」にアクセス</strong>
+   イーサネットのステータスウィンドウが開いたら、「プロパティ」ボタンをクリックします。</li>
+<li><strong>アダプターの「構成」に進む</strong>
+   プロパティダイアログで、「構成」ボタンを見つけてクリックします。</li>
+<li><strong>「詳細設定」タブを選択</strong>
+   ネットワークアダプターの構成ウィンドウが開いたら、「詳細設定」タブを選択します。</li>
+</ol>
+<p>この「詳細設定」タブでは、ネットワークアダプターの各種詳細設定やオプションを調整することができます。パフォーマンスの改善、省エネ設定の調整、Wake-on-LANの設定など、さまざまな項目を変更することが可能です。設定を変更する際は、現在の設定を記録しておくことをお勧めします。</p>
+<a class="lc" href="/archives/155/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/Logo_Dark-300x169.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">ゲーム中のラグに悩まされている人必見！ExitLagで実現する究極のゲーム体験とは？</span><span class="lc-d">究極のゲーム体験を求めているあなたへ、ExitLaghttps//www.exitlag.com/refer/8616219の魅力を徹底解説…</span><span class="lc-more">READ MORE →</span></span></a>
+<h3 id="h-bcc7e4">おすすめ設定</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Advanced EED</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>ARP Offload</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>EEE Max Support Speed</td>
+<td>1.0 Gbps Full Duplex（一番高い値）</td>
+</tr>
+<tr>
+<td>Energy-Efficient Ethernet</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>Flow Control</td>
+<td>Rx &amp; Tx Enabled</td>
+</tr>
+<tr>
+<td>Gigabit Lite</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>Green Ethernet</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>Interrupt Moderation</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>IPv4 Checksum Offload</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>Jumbo Frame</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>Large Send Offload v2 (IPv4)</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>Large Send Offload v2 (IPv6)</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>Maximum Number of RSS Queues</td>
+<td>4 Queues（一番高い値）</td>
+</tr>
+<tr>
+<td>Network Address</td>
+<td>存在しない</td>
+</tr>
+<tr>
+<td>NS Offload</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>Power Saving Mode</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>Priority &amp; VLAN</td>
+<td>Priority &amp; VLAN Enabled</td>
+</tr>
+<tr>
+<td>Receive Buffers</td>
+<td>512（一番高い値）</td>
+</tr>
+<tr>
+<td>Receive Side Scaling</td>
+<td>Enabled</td>
+</tr>
+<tr>
+<td>Shutdown Wake-On-Lan</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>Speed &amp; Duplex</td>
+<td>Auto Negotiation</td>
+</tr>
+<tr>
+<td>TCP Checksum Offload (IPv4)</td>
+<td>Rx &amp; Tx Enabled</td>
+</tr>
+<tr>
+<td>TCP Checksum Offload (IPv6)</td>
+<td>Rx &amp; Tx Enabled</td>
+</tr>
+<tr>
+<td>Transmit Buffers</td>
+<td>512（Receive Buffersと同じ値）</td>
+</tr>
+<tr>
+<td>UDP Checksum Offload (IPv4)</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>UDP Checksum Offload (IPv6)</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>VLAN ID</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Wake on Magic Packet</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>Wake on magic packet when system</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>Wake on pattern match</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>WOL &amp; Shutdown Link Speed</td>
+<td>Not Speed Down</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="h-22b604">DNSサーバーの変更</h2>
+<h3 id="h-204847">DNSサーバーとは</h3>
+<p>DNSサーバーとは、「ドメイン・ネーム・システム(Domain Name System)の略で、インターネット上のドメイン名をIPアドレスへ変換する役割を担うシステム」のことを指します。</p>
+<p>要は、私たちがブラウザに入力する覚えやすいドメイン名（例えば、「<a href="http://www.google.com" rel="noopener" target="_blank">www.google.com</a>」）を、コンピューターが理解できる数列のIPアドレス（例えば、「192.0.2.1」）に変換してくれるサーバーです。</p>
+<p>インターネット上でウェブサイトにアクセスする際やメールを送信するときなど、ユーザーが直接IPアドレスを覚える必要はなく、DNSサーバーが背後でその変換作業を自動的に行ってくれるため、非常に便利です。</p>
+<p>また、DNSは階層的なシステムを持っており、世界中に分散して配置されたサーバーが連携して動作しています。</p>
+<h3 id="h-f7ea88">DNSサーバーを変更する方法</h3>
+<p>Windows 10では以下の手順でDNSサーバーを変更します。</p>
+<ol>
+<li>スタートメニューを開き、「設定」にアクセスします。</li>
+<li>「ネットワークとインターネット」を選択します。</li>
+<li>「ステータス」から「アダプターのオプションを変更する」を選びます。</li>
+<li>使用中のネットワークアダプターを右クリックし、「プロパティ」を選びます。</li>
+<li>「インターネット プロトコル バージョン 4TCP/IPv4)」または「インターネット プロトコル バージョン 6 (TCP/IPv6」を選び、「プロパティ」をクリックします。</li>
+<li>「次のDNSサーバーアドレスを使用する」を選択し、希望のDNSサーバーのアドレスを入力。</li>
+<li>設定を保存し、ダイアログを閉じます。</li>
+</ol>
+<h3 id="h-892581">おすすめのDNSサーバー</h3>
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2024/02/dns-1.png" /></p>
+<p>Cloudflareの提供するDNSサービス「1.1.1.1」と「1.0.0.1」がおすすめです。</p>
+<p>これらは覚えやすいIPアドレスで、プライマリDNSとセカンダリDNSに設定することができます。</p>
+<p>Cloudflareは新進気鋭のDNSプロバイダーであり、そのサービスは速度の面で非常に高いパフォーマンスを記録しています。</p>
+<p>さらに、ユーザーのプライバシー保護にも力を入れており、DNSクエリのログを24時間以上保持しないポリシーを採用しています。</p>
+<p>そのため、快適なインターネット利用を求める方には、これらのDNSアドレスの設定を推奨します。</p>
+<h2 id="h-c7887a">まとめ</h2>
+<p>この記事では、FPSゲーマーやその他の高速かつ安定したネットワーク接続を必要とするユーザー向けに、Ethernet接続の詳細設定とDNSサーバーの選択に関する最適化手法を紹介しました。</p>
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
+<p>「<a href="/">AIM大学</a>」ではPCでFPSゲームをプレイするゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark>他の記事も参考に、より優れたエイム力を身につけてください。</p>
+<p class="btn-wrap"><a class="btn" href="/aim/">AIM大学完全版<span>→</span></a></p>
+<p>この記事が役に立った場合は、ぜひ X などでシェアしてください！</p>
+</div>
+
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/回線/">#回線</a></div>
+<a class="tweak" href="https://u-aim.com/tweak"><span class="tweak-k">SERVICE</span><span class="tweak-t">ゲーミングPC 最適化サービス</span><span class="tweak-d">OS・ドライバー・回線・デバイスの設定を、遠隔でまとめて最適化します。</span><span class="tweak-go">詳しく見る →</span></a>
+</div></div>
+</article>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/259/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Desktop-Screenshot-2023.04.27-19.19.05.86-1.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-28">2023.04.28</time></div><h3 class="card-t">ネット速度を爆速に！SG TCP Optimizerで最適化する効果的な方法とは？</h3></div></a></article><article class="card"><a class="card-a" href="/archives/14/"><div class="thumb"><img src="/wp-content/uploads/2023/04/00-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルでグラフィックス性能を最適化する方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/28/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Nvidia-Profile-Inspector-1024x577-1-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Inspectorの使い方ガイドとゲームのパフォーマンスを向上させる方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/41/"><div class="thumb"><img src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3-640x341.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-05">2023.04.05</time></div><h3 class="card-t">【ISLC】の効果と使い方を徹底解説！メモリを最適化しパフォーマンスを向上させよう</h3></div></a></article><article class="card"><a class="card-a" href="/archives/50/"><div class="thumb"><img src="/wp-content/uploads/2023/04/command-prompt-basic_image03b.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-06">2023.04.06</time></div><h3 class="card-t">【CMDコマンド】でPCの遅延を解消する方法を解説！”使える”コマンド一覧を紹介</h3></div></a></article><article class="card"><a class="card-a" href="/archives/59/"><div class="thumb"><img src="/wp-content/uploads/2023/04/parkcontrol_screenshot-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-07">2023.04.07</time></div><h3 class="card-t">【ParkControl】を使ってパソコンの動作をスムーズに！設定のポイントを解説</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="https://u-aim.com/tweak">PC最適化サービス</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>
+</body>
+</html>

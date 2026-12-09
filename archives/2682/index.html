@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>「撃ち負けるのは回線のせい？」MTUを最適化してラグを軽減しよう！｜AIM UNIVERSITY</title>
+<meta name="description" content="MTUとは？ゲーマーにとって重要な理由 MTUは Maximum Transmission Unit 最大伝送単位の略称で、ネットワーク経由で一度に送ることができる最大データサイズバイトを指します。 MTUの設定を最適化">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2682/">
+<meta property="og:title" content="「撃ち負けるのは回線のせい？」MTUを最適化してラグを軽減しよう！｜AIM UNIVERSITY">
+<meta property="og:description" content="MTUとは？ゲーマーにとって重要な理由 MTUは Maximum Transmission Unit 最大伝送単位の略称で、ネットワーク経由で一度に送ることができる最大データサイズバイトを指します。 MTUの設定を最適化">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2682/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta property="og:image" content="https://aim.u-aim.com/wp-content/uploads/2025/01/DALL%C2%B7E-2025-01-31-04.48.43-A-very-simple-and-minimalistic-icon-style-illustration-of-a-Wi-Fi-router-with-signal-waves.-The-design-should-be-ultra-clean-with-no-text-or-labels-.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=f140c696">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "「撃ち負けるのは回線のせい？」MTUを最適化してラグを軽減しよう！", "datePublished": "2025-01-31", "dateModified": "2025-01-31", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2682/", "image": "https://aim.u-aim.com/wp-content/uploads/2025/01/DALL·E-2025-01-31-04.48.43-A-very-simple-and-minimalistic-icon-style-illustration-of-a-Wi-Fi-router-with-signal-waves.-The-design-should-be-ultra-clean-with-no-text-or-labels-.webp"}</script>
+</head>
+<body>
+<header class="site"><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+</div></header>
+<main>
+<article class="post">
+<div class="in p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/network/">NETWORK</a></nav>
+  <h1>「撃ち負けるのは回線のせい？」MTUを最適化してラグを軽減しよう！</h1>
+  <div class="p-meta"><a class="lbl-a" href="/network/"><span class="lbl" data-sec="network">NETWORK</span></a><span>公開 <time datetime="2025-01-31">2025.01.31</time></span></div>
+</div>
+<div class="in p-wrap"><div class="p-main">
+<figure class="p-eye"><img src="/wp-content/uploads/2025/01/DALL·E-2025-01-31-04.48.43-A-very-simple-and-minimalistic-icon-style-illustration-of-a-Wi-Fi-router-with-signal-waves.-The-design-should-be-ultra-clean-with-no-text-or-labels-.webp" alt=""></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-7c78ea">MTUとは？ゲーマーにとって重要な理由</a></li><li class="toc-2"><a href="#h-f83593">MTUを適切な値に設定するメリット</a></li><li class="toc-2"><a href="#h-dffe52">自分のネット環境の最適なMTUを調べる方法</a></li><li class="toc-3"><a href="#h-861791">主要回線の推奨MTU値一覧</a></li><li class="toc-3"><a href="#h-1f1abc">SpeedGuide.netのMTU Analyzerを使う（簡単）</a></li><li class="toc-3"><a href="#h-d650c8">MTU設定手順（IPv4/IPv6共通）</a></li><li class="toc-3"><a href="#h-ab151e">⚠ 注意点</a></li><li class="toc-3"><a href="#h-461a19">🔧 トラブルシューティング</a></li><li class="toc-3"><a href="#h-c7887a">まとめ</a></li><li class="toc-2"><a href="#h-09bfc4">MTUだけじゃない！通信環境を最適化する方法</a></li><li class="toc-3"><a href="#h-757dd3">ルーターのQoS（Quality of Service）設定を調整する</a></li><li class="toc-3"><a href="#h-528f17">DNS設定をGoogle DNS（8.8.8.8）に変更</a></li><li class="toc-3"><a href="#h-ae4010">ExitLagやGearUP Boosterを利用する</a></li><li class="toc-2"><a href="#h-c7887a_1">まとめ</a></li></ol></details>
+<div class="prose">
+<a class="tweak" href="https://u-aim.com/tweak"><span class="tweak-k">SERVICE</span><span class="tweak-t">ゲーミングPC 最適化サービス</span><span class="tweak-d">OS・ドライバー・回線・デバイスの設定を、遠隔でまとめて最適化します。</span><span class="tweak-go">詳しく見る →</span></a>
+<h2 id="h-7c78ea">MTUとは？ゲーマーにとって重要な理由</h2>
+<p>MTUは <strong>Maximum Transmission Unit</strong> (最大伝送単位)の略称で、ネットワーク経由で一度に送ることができる最大データサイズ(バイト)を指します。</p>
+<p>MTUの設定を最適化すると、データ通信の効率が向上し、ネットワークの安定性が高まります。</p>
+<p>特に、FPSやMOBAなどのリアルタイム性が求められるゲームでは、MTUを適切に設定することでラグの軽減や応答速度の向上が期待できます。</p>
+<h2 id="h-f83593">MTUを適切な値に設定するメリット</h2>
+<p>MTUを最適な値に調整することで、以下のメリットがあります。</p>
+<ul>
+<li><strong>パケットロスの低減</strong> ：データ送信がスムーズになり、通信の安定性が向上することで、意図しないラグや遅延が減少。</li>
+<li><strong>通信速度の最適化</strong> ：パケットの分割が抑えられ、データの伝送が効率化されるため、スムーズなゲームプレイが可能に。</li>
+<li><strong>VPNやPPPoE接続時の遅延低減</strong> ：適切なMTU設定により、VPN接続時のオーバーヘッドを最小限に抑え、通信の快適性を向上。</li>
+</ul>
+<p>適切なMTU値を設定することで、ゲームプレイ中のレスポンスが改善され、より快適なオンライン環境を実現できます。</p>
+<h2 id="h-dffe52">自分のネット環境の最適なMTUを調べる方法</h2>
+<p>最適なMTU（Maximum Transmission Unit）を設定すると、通信の効率が向上し、パケットロスや遅延を防ぐことができます。</p>
+<p>以下の方法で、自分のネット環境に適したMTU値を確認しましょう。</p>
+<h3 id="h-861791">主要回線の推奨MTU値一覧</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>アクセス回線</th>
+<th>MTU</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>フレッツ光(PPPoE)</td>
+<td>1454</td>
+</tr>
+<tr>
+<td>フレッツ光(v6プラス[IPoE])</td>
+<td>1460</td>
+</tr>
+<tr>
+<td>auひかり</td>
+<td>1492</td>
+</tr>
+<tr>
+<td>NURO光</td>
+<td>1500</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="h-1f1abc"><strong>SpeedGuide.netのMTU Analyzerを使う（簡単）</strong></h3>
+<p>Web上で現在のMTUやMSS（最大セグメントサイズ）を簡単に確認できます。<br />
+👉 <a href="https://www.speedguide.net/analyzer.php?DATA_OFFSET=40&amp;TCP_Options_string=0204058c01010402&amp;IP_MTU_DISCOVER=1&amp;WIN=65535&amp;RWIN=65535&amp;MSS=1420&amp;SCALE=0&amp;TTL=114&amp;TSOPT=0&amp;SACK_PERM=1&amp;IP_TOS=0&amp;IP=14.10.9.0&amp;timestamp=1738257936" rel="noopener" target="_blank"><strong>SpeedGuide.net MTU Analyzer</strong></a></p>
+<h3 id="h-d650c8"><strong>MTU設定手順（IPv4/IPv6共通）</strong></h3>
+<p>インターネットの通信速度を最適化するために、MTU（Maximum Transmission Unit）を適切な値に設定する方法を紹介します。</p>
+<h4 id="h-50bf38"><strong>1. 管理者権限でコマンドプロンプトを起動</strong></h4>
+<p>MTUを変更するには、<strong>管理者権限</strong>のコマンドプロンプトを使用する必要があります。</p>
+<p>✅ <strong>手順</strong></p>
+<ol>
+<li><strong>タスクバーの検索ボックス</strong>に「<code>cmd</code>」と入力</li>
+<li><strong>「コマンドプロンプト」</strong>を右クリック</li>
+<li><strong>「管理者として実行」</strong>を選択</li>
+</ol>
+<hr />
+<h4 id="h-e3e0d5"><strong>2. インターフェース番号を確認（どの接続を変更するか特定）</strong></h4>
+<p>まず、どのネットワークインターフェース（有線LAN・Wi-Fiなど）のMTUを変更するかを確認します。</p>
+<p>✅ <strong>コマンドを実行</strong></p>
+<p><code>netsh interface ipv4 show interface</code></p>
+<p>✅ <strong>表示例</strong></p>
+<pre><code>Idx   Met   MTU   状態       名前
+---   ---   ---   ---------  --------
+9     25    1500  Connected  イーサネット
+11    35    1500  Connected  Wi-Fi
+</code></pre>
+<p>ここで <strong>「Idx（インデックス番号）」</strong> が<strong>9</strong>なら、<strong>イーサネット</strong>の設定を変更できます。Wi-Fiを変更する場合は「11」を使用します。</p>
+<hr />
+<h4 id="h-c2ddc8"><strong>3. MTU値を変更（IPv4の場合）</strong></h4>
+<p>確認したインデックス番号（例：9）を使い、MTUの値を変更します。</p>
+<p>✅ <strong>コマンドを実行</strong></p>
+<p><code>netsh interface ipv4 set interface 9 mtu=1460</code></p>
+<p>🔹 <strong>「9」</strong> はインターフェース番号（環境によって異なる）<br />
+🔹 <strong>「1460」</strong> は新しいMTUの値（適切な数値に変更可能）</p>
+<hr />
+<h4 id="h-26302f"><strong>4. MTU値を変更（IPv6の場合）</strong></h4>
+<p>IPv6でも同じように設定できます。IPv4との唯一の違いは「ipv4」を「ipv6」に変更することです。</p>
+<p>✅ <strong>コマンドを実行</strong></p>
+<p><code>netsh interface ipv6 set interface 9 mtu=1460</code></p>
+<p>🔹 <strong>IPv4とIPv6のMTU値は同じにすることが推奨</strong>（特にV6プラス環境）</p>
+<hr />
+<h4 id="h-a5d995"><strong>5. 設定が正しく変更されたか確認</strong></h4>
+<p>✅ <strong>IPv4のMTUを確認</strong></p>
+<p><code>netsh interface ipv4 show interface</code></p>
+<p>✅ <strong>IPv6のMTUを確認</strong></p>
+<p><code>netsh interface ipv6 show interface</code></p>
+<p>🔹 <strong>変更後のMTU値が適用されていることを確認！</strong></p>
+<hr />
+<h3 id="h-ab151e"><strong>⚠ 注意点</strong></h3>
+<p>🔹 <strong>コマンドの違い</strong> → IPv4は「<code>ipv4</code>」、IPv6は「<code>ipv6</code>」にするだけでOK<br />
+🔹 <strong>インターフェース番号</strong> → IPv4とIPv6は同じIdx番号を使用（変更不要）<br />
+🔹 <strong>設定の即時反映</strong> → 変更はすぐに適用されるが、PCを再起動すると完全に定着</p>
+<p>✅ <strong>V6プラス環境の場合</strong><br />
+IPv4とIPv6で <strong>MTU値を統一</strong> することが推奨されています。（例：両方とも1460に設定）</p>
+<hr />
+<h3 id="h-461a19"><strong>🔧 トラブルシューティング</strong></h3>
+<p>✅ <strong>MTUを変更後にインターネット接続が不安定になった場合</strong><br />
+設定をリセットすることで、デフォルト値に戻せます。</p>
+<p>✅ <strong>IPv4の設定をリセット</strong></p>
+<p><code>netsh interface ipv4 reset</code></p>
+<p>✅ <strong>IPv6の設定をリセット</strong></p>
+<p><code>netsh interface ipv6 reset</code></p>
+<p><strong>このコマンドを管理者コマンドプロンプトで実行し、PCを再起動</strong>するとリセットが完了します。</p>
+<hr />
+<h3 id="h-c7887a"><strong>まとめ</strong></h3>
+<p>🛠 <strong>簡単な流れ</strong></p>
+<ol>
+<li><strong>管理者権限でCMDを起動</strong></li>
+<li><strong>インターフェース番号（Idx）を確認</strong></li>
+<li><strong>IPv4/IPv6のMTUを変更</strong></li>
+<li><strong>変更後のMTU値を確認</strong></li>
+<li><strong>問題があればリセット</strong></li>
+</ol>
+<h2 id="h-09bfc4"><strong>MTUだけじゃない！通信環境を最適化する方法</strong></h2>
+<p>MTUを適切に設定するだけでなく、他の要素も最適化することで、通信速度や安定性をさらに向上させることができます。</p>
+<p>以下の方法を試して、快適なネット環境を構築しましょう！</p>
+<hr />
+<h3 id="h-757dd3"><strong>ルーターのQoS（Quality of Service）設定を調整する</strong></h3>
+<p>QoS設定を適切に設定すると、ゲームや動画配信などの<strong>重要な通信を優先</strong>し、ラグや遅延を軽減できます。</p>
+<hr />
+<h3 id="h-528f17"><strong>DNS設定をGoogle DNS（8.8.8.8）に変更</strong></h3>
+<p>DNS（Domain Name System）の応答速度を改善すると、ウェブサイトやオンラインゲームの<strong>レスポンスが向上</strong>します。</p>
+<p>/archives/1722/</p>
+<hr />
+<h3 id="h-ae4010"><strong>ExitLagやGearUP Boosterを利用する</strong></h3>
+<p>オンラインゲームの<strong>ラグやPingを改善</strong>するために、ゲーム専用のVPNやルート最適化サービスを活用するのも有効です。</p>
+<p>/archives/155/</p>
+<h2 id="h-c7887a_1">まとめ</h2>
+<p>MTUを適切に設定することで、ゲーム中のラグや速度下降を大きく減らすことができる。</p>
+<p>ゲームのラグや遅延を減らすために、まずはMTUを調整してみよう！</p>
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
+<p>「<a href="/">AIM UNIVERSITY</a>」ではFPSゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark></p>
+<p><a href="https://lin.ee/TR1pnzB" rel="noopener" target="_blank"><img loading="lazy" decoding="async" alt="友だち追加" src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png" /></a></p>
+<p>他の記事も参考に、より優れたエイム力を身につけてください。</p>
+<p class="btn-wrap"><a class="btn" href="/aim/">AIM UNIVERSITY完全版<span>→</span></a></p>
+<p>この記事が役に立った場合は、ぜひ <a href="https://x.com/intent/post?url=https%3A%2F%2Fu-aim.com%2F%3Fp%3D2451&amp;text=%E5%9E%82%E7%9B%B4%E5%90%8C%E6%9C%9F%E3%81%A8%E3%81%AF%EF%BC%9F%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%AA%E3%83%95%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%81%A8%E3%83%87%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%80%90%E5%88%9D%E5%BF%83%E8%80%85%E5%BF%85%E8%A6%8B%E3%80%91&amp;tw_p=tweetbutton" rel="noopener" target="_blank">X</a> などでシェアしてください！</p>
+</div>
+
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/category/回線/">回線</a></div>
+<a class="tweak" href="https://u-aim.com/tweak"><span class="tweak-k">SERVICE</span><span class="tweak-t">ゲーミングPC 最適化サービス</span><span class="tweak-d">OS・ドライバー・回線・デバイスの設定を、遠隔でまとめて最適化します。</span><span class="tweak-go">詳しく見る →</span></a>
+</div></div>
+</article>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/155/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Logo_Dark-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2023-04-28">2023.04.28</time></div><h3 class="card-t">ゲーム中のラグに悩まされている人必見！ExitLagで実現する究極のゲーム体験とは？</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1192/"><div class="thumb"><img src="/wp-content/uploads/2023/11/claudio-schwarz-cKrpgejIZpU-unsplash.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2023-11-14">2023.11.14</time></div><h3 class="card-t">ゲーマー必見！オンラインゲームに最適なイーサネットケーブルの選び方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1474/"><div class="thumb"><img src="/wp-content/uploads/2024/03/0x0.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-03-04">2024.03.04</time></div><h3 class="card-t">【GearUP Booster】遅延無効化による無敵のゲーム体験</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1722/"><div class="thumb"><img src="/wp-content/uploads/2024/03/dns-jumper-icon.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-03-26">2024.03.26</time></div><h3 class="card-t">DNS Jumperでインターネット接続をアップグレードする方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2132/"><div class="thumb"><img src="/wp-content/uploads/2024/05/名称未設定のデザイン-3-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-05-04">2024.05.04</time></div><h3 class="card-t">Windowsでインターネット速度を向上させるための帯域幅制限の調整方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2570/"><div class="thumb"><img src="/wp-content/uploads/2024/12/images-1.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-12-16">2024.12.16</time></div><h3 class="card-t">【完全解説】NetLimiterでゲーマーがラグを撃退！通信最適化の秘訣</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="https://u-aim.com/tweak">PC最適化サービス</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>
+</body>
+</html>

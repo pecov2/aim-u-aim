@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSCP値を徹底解説！通信トラフィックの優先度をLocal Group Policy Editorで簡単設定｜AIM UNIVERSITY</title>
+<meta name="description" content="Specify DSCP Valueは、ネットワーク通信においてDSCP Differentiated Services Code Point 値を指定する設定です。 これは主に通信トラフィックの優先度を制御するために使">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2627/">
+<meta property="og:title" content="DSCP値を徹底解説！通信トラフィックの優先度をLocal Group Policy Editorで簡単設定｜AIM UNIVERSITY">
+<meta property="og:description" content="Specify DSCP Valueは、ネットワーク通信においてDSCP Differentiated Services Code Point 値を指定する設定です。 これは主に通信トラフィックの優先度を制御するために使">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2627/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta property="og:image" content="https://aim.u-aim.com/wp-content/uploads/2025/01/image-png-Feb-22-2021-09-04-15-98-PM.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=f140c696">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "DSCP値を徹底解説！通信トラフィックの優先度をLocal Group Policy Editorで簡単設定", "datePublished": "2025-01-18", "dateModified": "2025-01-29", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2627/", "image": "https://aim.u-aim.com/wp-content/uploads/2025/01/image-png-Feb-22-2021-09-04-15-98-PM.webp"}</script>
+</head>
+<body>
+<header class="site"><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+</div></header>
+<main>
+<article class="post">
+<div class="in p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/network/">NETWORK</a></nav>
+  <h1>DSCP値を徹底解説！通信トラフィックの優先度をLocal Group Policy Editorで簡単設定</h1>
+  <div class="p-meta"><a class="lbl-a" href="/network/"><span class="lbl" data-sec="network">NETWORK</span></a><span>公開 <time datetime="2025-01-18">2025.01.18</time></span><span>更新 <time datetime="2025-01-29">2025.01.29</time></span></div>
+</div>
+<div class="in p-wrap"><div class="p-main">
+<figure class="p-eye"><img src="/wp-content/uploads/2025/01/image-png-Feb-22-2021-09-04-15-98-PM.webp" alt=""></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-6c0060">DSCPとは？</a></li><li class="toc-3"><a href="#h-049638">主な用途</a></li><li class="toc-3"><a href="#h-8fe22e">よく使われるDSCP値</a></li><li class="toc-2"><a href="#h-6a1dd5">Local Group Policy EditorでDSCP値を設定する</a></li><li class="toc-2"><a href="#h-18f7ad">DSCP値の設定が適用される例</a></li><li class="toc-2"><a href="#h-f16908">注意点</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<div class="prose">
+<p><strong>Specify DSCP Value</strong>は、ネットワーク通信において<strong>DSCP (Differentiated Services Code Point)</strong> 値を指定する設定です。</p>
+<p>これは主に通信トラフィックの優先度を制御するために使用されます。</p>
+<a class="lc" href="/archives/155/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/Logo_Dark-300x169.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">ゲーム中のラグに悩まされている人必見！ExitLagで実現する究極のゲーム体験とは？</span><span class="lc-d">究極のゲーム体験を求めているあなたへ、ExitLaghttps//www.exitlag.com/refer/8616219の魅力を徹底解説…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-6c0060">DSCPとは？</h2>
+<p>DSCPは、IPヘッダー内の<strong>ToS (Type of Service)</strong> フィールドに含まれる値で、通信データパケットに優先度やサービスの品質（QoS: Quality of Service）を指定するために使用されます。</p>
+<p>この値によって、ネットワークデバイス（ルーターやスイッチなど）がトラフィックをどのように扱うかを決定します。</p>
+<h3 id="h-049638">主な用途</h3>
+<ul>
+<li><strong>優先順位付け</strong>：リアルタイム性が重要なアプリケーション（例：ビデオ通話やVoIP）は高い優先度に設定し、遅延に耐えられるデータ（例：ファイル転送）は低い優先度に設定する。</li>
+<li><strong>帯域幅管理</strong>：重要な通信がスムーズに行えるよう、ネットワークリソースを効率的に割り当てる。</li>
+<li><strong>トラフィック制御</strong>：特定の種類のトラフィックを優遇または制限する。</li>
+</ul>
+<h3 id="h-8fe22e">よく使われるDSCP値</h3>
+<p>DSCP値は0から63までの範囲で指定されます。以下は一般的に使用される値の例です：</p>
+<ul>
+<li><strong>0</strong>: Best Effort（デフォルトの優先度）</li>
+<li><strong>46</strong>: Expedited Forwarding (EF)、リアルタイム通信向け（例：VoIP）</li>
+<li><strong>18</strong>: Assured Forwarding (AF)、ミドルレンジの優先度</li>
+<li><strong>10</strong>: Background（低優先度のトラフィック）</li>
+</ul>
+<h2 id="h-6a1dd5"><strong>Local Group Policy EditorでDSCP値を設定する</strong></h2>
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2025/01/image-png-Feb-22-2021-09-04-15-98-PM.webp" /></p>
+<ol>
+<li><strong>Local Group Policy Editorを開く</strong></li>
+<li>キーボードで <strong>Win + R</strong> を押して「ファイル名を指定して実行」を開きます。</li>
+<li><code>gpedit.msc</code> と入力し、Enterを押します。</li>
+<li><strong>ポリシーの場所を移動</strong>
+   Local Group Policy Editorが開いたら、以下のパスに移動します：</li>
+</ol>
+<p><code>Computer Configuration
+   └── Windows Settings
+    └── Policy-based QoS</code>
+3. <strong>新しいQoSポリシーを作成する</strong>
+   1. <strong>Policy-based QoS</strong> を右クリックし、<strong>Create new policy...（新しいポリシーの作成）</strong> を選択します。
+   2. <strong>Policy Name（ポリシー名）</strong> に任意の名前を入力します（例：<code>DSCP Policy for VoIP</code>）。
+   3. <strong>Specify DSCP value（DSCP値の指定）</strong> を選択し、目的のDSCP値（例：46）を入力します。
+   4. 必要に応じて<strong>スロットリング</strong>（帯域幅制限）を設定できますが、設定しない場合はそのまま次へ進みます。
+4. <strong>ポリシーの適用範囲を設定</strong>
+   1. <strong>このポリシーを特定のアプリケーションに適用</strong>:
+      - 特定のアプリケーションに限定する場合、アプリケーションの実行ファイル（例：<code>skype.exe</code>）のパスを指定します。
+   2. <strong>このポリシーを特定のIPアドレスまたはポートに適用</strong>:
+      - 特定の送信元IP/宛先IPやポート番号を指定できます。これにより、特定の通信にだけポリシーを適用します。
+5. <strong>設定を確認して保存</strong>
+   - ポリシーの設定が完了したら、<strong>Finish（完了）</strong> をクリックします。
+6. <strong>ポリシーの適用を確認する</strong>
+   - 作成したQoSポリシーがリストに表示されていることを確認します。
+   - 必要に応じて、複数のポリシーを設定することも可能です。</p>
+<a class="tweak" href="https://u-aim.com/tweak"><span class="tweak-k">SERVICE</span><span class="tweak-t">ゲーミングPC 最適化サービス</span><span class="tweak-d">OS・ドライバー・回線・デバイスの設定を、遠隔でまとめて最適化します。</span><span class="tweak-go">詳しく見る →</span></a>
+<hr />
+<h2 id="h-18f7ad"><strong>DSCP値の設定が適用される例</strong></h2>
+<p>以下は、ポリシーの使用例です：</p>
+<ul>
+<li><strong>VoIPアプリケーション（例：SkypeやTeams）</strong> のトラフィックに高い優先度（EF, DSCP 46）を割り当てる。</li>
+<li><strong>バックグラウンドのファイルダウンロード</strong> に低い優先度（DSCP 10）を割り当てる。</li>
+</ul>
+<hr />
+<h2 id="h-f16908"><strong>注意点</strong></h2>
+<ol>
+<li><strong>管理者権限が必要</strong>
+   Local Group Policy Editorの設定には管理者権限が必要です。</li>
+<li><strong>ネットワークデバイスの対応</strong>
+   設定したDSCP値を有効にするには、ネットワーク内のルーターやスイッチがQoS（Quality of Service）に対応している必要があります。</li>
+<li><strong>ポリシーの適用範囲</strong>
+   この設定はローカルコンピュータにのみ適用されます。ドメイン環境では、グループポリシー管理ツール（GPMC）を使用して一括設定を行うことを検討してください。</li>
+</ol>
+<hr />
+<p>以上で、Local Group Policy EditorからDSCP値を設定する方法が完了です！</p>
+<p>この設定を活用して、ネットワークトラフィックの優先度を効果的に管理してください。</p>
+<h2 id="h-c7887a">まとめ</h2>
+<p>「Specify DSCP Value」は、ネットワーク通信におけるパケットの優先度や品質を明確に指定するための設定です。</p>
+<p>これを正しく設定することで、重要な通信の遅延を防ぎ、ネットワーク全体のパフォーマンスを最適化することが可能です。</p>
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
+<p>「<a href="/">AIM UNIVERSITY</a>」ではFPSゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark></p>
+<p>他の記事も参考に、より優れたエイム力を身につけてください。</p>
+<p class="btn-wrap"><a class="btn" href="/aim/">AIM UNIVERSITY完全版<span>→</span></a></p>
+<p>この記事が役に立った場合は、ぜひ <a href="https://x.com/intent/post?url=https%3A%2F%2Fu-aim.com%2F%3Fp%3D2451&amp;text=%E5%9E%82%E7%9B%B4%E5%90%8C%E6%9C%9F%E3%81%A8%E3%81%AF%EF%BC%9F%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%AA%E3%83%95%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%81%A8%E3%83%87%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%80%90%E5%88%9D%E5%BF%83%E8%80%85%E5%BF%85%E8%A6%8B%E3%80%91&amp;tw_p=tweetbutton" rel="noopener" target="_blank">X</a> などでシェアしてください！</p>
+</div>
+
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/category/回線/">回線</a></div>
+<a class="tweak" href="https://u-aim.com/tweak"><span class="tweak-k">SERVICE</span><span class="tweak-t">ゲーミングPC 最適化サービス</span><span class="tweak-d">OS・ドライバー・回線・デバイスの設定を、遠隔でまとめて最適化します。</span><span class="tweak-go">詳しく見る →</span></a>
+</div></div>
+</article>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/155/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Logo_Dark-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2023-04-28">2023.04.28</time></div><h3 class="card-t">ゲーム中のラグに悩まされている人必見！ExitLagで実現する究極のゲーム体験とは？</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1192/"><div class="thumb"><img src="/wp-content/uploads/2023/11/claudio-schwarz-cKrpgejIZpU-unsplash.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2023-11-14">2023.11.14</time></div><h3 class="card-t">ゲーマー必見！オンラインゲームに最適なイーサネットケーブルの選び方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1474/"><div class="thumb"><img src="/wp-content/uploads/2024/03/0x0.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-03-04">2024.03.04</time></div><h3 class="card-t">【GearUP Booster】遅延無効化による無敵のゲーム体験</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1722/"><div class="thumb"><img src="/wp-content/uploads/2024/03/dns-jumper-icon.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-03-26">2024.03.26</time></div><h3 class="card-t">DNS Jumperでインターネット接続をアップグレードする方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2132/"><div class="thumb"><img src="/wp-content/uploads/2024/05/名称未設定のデザイン-3-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-05-04">2024.05.04</time></div><h3 class="card-t">Windowsでインターネット速度を向上させるための帯域幅制限の調整方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2570/"><div class="thumb"><img src="/wp-content/uploads/2024/12/images-1.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-12-16">2024.12.16</time></div><h3 class="card-t">【完全解説】NetLimiterでゲーマーがラグを撃退！通信最適化の秘訣</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="https://u-aim.com/tweak">PC最適化サービス</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>
+</body>
+</html>

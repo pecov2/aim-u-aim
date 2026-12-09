@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ゲームパフォーマンスを最大化する鍵『ハードウェアアクセラレーション』の理解と活用方法｜AIM UNIVERSITY</title>
+<meta name="description" content="はじめに ハードウェアアクセラレーションは、ゲームや高度なグラフィックスアプリケーションのパフォーマンスを向上させる重要なテクノロジーです。 この技術により、CPUの負荷を軽減し、GPUなどの専用ハードウェアによる処理を">
+<link rel="canonical" href="https://aim.u-aim.com/archives/1362/">
+<meta property="og:title" content="ゲームパフォーマンスを最大化する鍵『ハードウェアアクセラレーション』の理解と活用方法｜AIM UNIVERSITY">
+<meta property="og:description" content="はじめに ハードウェアアクセラレーションは、ゲームや高度なグラフィックスアプリケーションのパフォーマンスを向上させる重要なテクノロジーです。 この技術により、CPUの負荷を軽減し、GPUなどの専用ハードウェアによる処理を">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/1362/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta property="og:image" content="https://aim.u-aim.com/wp-content/uploads/2024/02/thomas-foster-vWgoeEYdtIY-unsplash-1-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=f140c696">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ゲームパフォーマンスを最大化する鍵『ハードウェアアクセラレーション』の理解と活用方法", "datePublished": "2024-02-08", "dateModified": "2024-02-08", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1362/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/02/thomas-foster-vWgoeEYdtIY-unsplash-1-1.jpg"}</script>
+</head>
+<body>
+<header class="site"><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+</div></header>
+<main>
+<article class="post">
+<div class="in p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/pc/">PC SETTINGS</a></nav>
+  <h1>ゲームパフォーマンスを最大化する鍵『ハードウェアアクセラレーション』の理解と活用方法</h1>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2024-02-08">2024.02.08</time></span></div>
+</div>
+<div class="in p-wrap"><div class="p-main">
+<figure class="p-eye"><img src="/wp-content/uploads/2024/02/thomas-foster-vWgoeEYdtIY-unsplash-1-1.jpg" alt=""></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-761a80">はじめに</a></li><li class="toc-2"><a href="#h-539c6e">ハードウェアアクセラレーションの仕組み</a></li><li class="toc-2"><a href="#h-221948">ゲーム用途の最適化：Discord、Google Chrome、OBSのハードウェアアクセラレーションをオフにする</a></li><li class="toc-3"><a href="#h-8f5cc6">Discord</a></li><li class="toc-3"><a href="#h-76868a">Google Chrome</a></li><li class="toc-3"><a href="#h-961ac1">OBS</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<div class="prose">
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2024/02/thomas-foster-vWgoeEYdtIY-unsplash-1-1.jpg" /></p>
+<h2 id="h-761a80">はじめに</h2>
+<p>ハードウェアアクセラレーションは、ゲームや高度なグラフィックスアプリケーションのパフォーマンスを向上させる重要なテクノロジーです。</p>
+<p>この技術により、CPUの負荷を軽減し、GPUなどの専用ハードウェアによる処理を行うことで、より高速かつ効率的なデータ処理が可能になります。</p>
+<p>本記事では、ハードウェアアクセラレーションの基礎から、そのメリット、活用方法、そして設定方法について解説します。</p>
+<h2 id="h-539c6e">ハードウェアアクセラレーションの仕組み</h2>
+<p>ハードウェアアクセラレーションの仕組みを簡単に説明すると、コンピューターが特定のタスクを処理する際に、その作業の一部を専門のハードウェアに任せることです。これにより、コンピューターの主要なCPU（中央処理装置）の負荷を軽減し、全体の処理速度を向上させることができます。</p>
+<p>例えば、ゲームをプレイする際にグラフィックスを美しくスムーズに表示するには、大量の計算が必要になります。この計算をすべてCPUに任せてしまうと、CPUは他のタスクに時間を割くことができず、パフォーマンスが低下してしまいます。そこで、グラフィックスの計算を専門に行うGPU（グラフィックス処理装置）に任せることで、グラフィックスの表示が速くなり、ゲームがスムーズに動作するようになります。これがハードウェアアクセラレーションの基本的な仕組みです。</p>
+<p>簡単に言うと、ハードウェアアクセラレーションは、コンピューターの作業をより速く、より効率的にするために、特定のタスクをそのタスクを得意とする専用の部品に任せる方法です。</p>
+<a class="lc" href="/archives/1243/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/12/download.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">Windows Defenderのオフでパソコンが軽快に！簡単設定方法完全解説</span><span class="lc-d">はじめに Windows Defenderとは？ Windows Defenderは、Microsoftによって開発された組み込みのセキュリ…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-221948">ゲーム用途の最適化：Discord、Google Chrome、OBSのハードウェアアクセラレーションをオフにする</h2>
+<p>ゲームを快適に楽しむためには、システムリソースを効率的に利用し、最大限のパフォーマンスを引き出すことが重要です。</p>
+<p>特に、多くのプレイヤーがゲームプレイ中にディスコードやGoogle Chrome、OBS（Open Broadcaster Software）のようなアプリケーションをバックグラウンドで実行している場合、これらのアプリケーションのハードウェアアクセラレーション設定を見直すことは、ゲーム体験を向上させる鍵となります。</p>
+<h3 id="h-8f5cc6">Discord</h3>
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2024/02/image-1-300x300.png" /></p>
+<p>ディスコードは、ゲーマーにとって欠かせないコミュニケーションツールですが、ハードウェアアクセラレーションが有効になっていると、GPUのリソースの一部を使用し、ゲームのパフォーマンスに影響を与える可能性があります。</p>
+<p>ゲーム中にディスコードを使用している場合は、ハードウェアアクセラレーションをオフにすることで、GPUリソースをゲームに集中させ、よりスムーズなゲームプレイを実現できます。</p>
+<h4 id="h-b6dd5e">設定方法</h4>
+<p>Discordのハードウェアアクセラレーションをオフにする方法は以下の手順で行います。</p>
+<p>これにより、DiscordがGPUではなくCPUを使用してグラフィックスを処理するようになり、ゲームにGPUリソースをより多く割り当てることができます。</p>
+<ol>
+<li><strong>Discordを開く</strong></li>
+<li><strong>ユーザー設定にアクセスする</strong>：画面左下にある設定アイコン（歯車マーク）をクリックして、ユーザー設定に入ります。</li>
+<li><strong>「詳細設定」を探す</strong>：左側のサイドバーから「詳細設定」セクションをクリックします。</li>
+<li><strong>ハードウェアアクセラレーションをオフにする</strong>：「詳細設定」の中で、「ハードウェアアクセラレーション」の横にあるスイッチを見つけます。もしスイッチがオン（緑色）になっている場合は、クリックしてオフ（灰色）に切り替えます。</li>
+<li><strong>変更を適用する</strong>：ハードウェアアクセラレーションをオフにすると、Discordは再起動が必要になります。ポップアップが表示されたら、「はい」または「再起動」をクリックして、設定の変更を適用します。</li>
+</ol>
+<p>以上で、Discordのハードウェアアクセラレーションをオフにする設定が完了です。この変更により、特にゲームプレイ中にDiscordを使用している場合に、システムリソースの配分に関して少しでも改善が見られるかもしれません。もしゲームのパフォーマンスに差がない、またはDiscordの動作に問題が生じる場合は、同じ手順でハードウェアアクセラレーションを再びオンに戻すことができます。</p>
+<h3 id="h-76868a">Google Chrome</h3>
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2024/02/1200x630wa-1-1.png" /></p>
+<p>Google Chromeはリソースを大量に消費することで知られており、ハードウェアアクセラレーションがオンになっていると、その影響はさらに大きくなります。ゲームプレイ中にChromeをバックグラウンドで開いておく必要がある場合は、ハードウェアアクセラレーションをオフにすることで、メモリとGPUの負荷を軽減し、ゲームパフォーマンスを向上させることができます。</p>
+<h4 id="h-b6dd5e_1">設定方法</h4>
+<p>Google Chromeでハードウェアアクセラレーションをオフにする方法は以下の通りです。</p>
+<ol>
+<li><strong>Google Chromeを開く</strong>：まず、コンピューターでGoogle Chromeブラウザを開きます。</li>
+<li><strong>設定にアクセスする</strong>：画面右上にある3つのドット（縦に並んだメニューアイコン）をクリックし、「設定」を選択します。</li>
+<li><strong>「詳細設定」に移動する</strong>：設定ページの下部にスクロールし、「詳細設定を表示」または「詳細」をクリックして、追加の設定オプションを表示します。</li>
+<li><strong>「システム」セクションを見つける</strong>：「詳細設定」の中で、「システム」というセクションを探します。</li>
+<li><strong>ハードウェアアクセラレーションをオフにする</strong>：「システム」セクション内で、「ハードウェアアクセラレーションが使用可能な場合は使用する」というオプションを見つけ、その横にあるトグルスイッチがオン（青色）になっている場合は、クリックしてオフ（灰色）に切り替えます。</li>
+<li><strong>変更を適用する</strong>：ハードウェアアクセラレーションをオフにした後、変更を適用するためにはブラウザの再起動が必要です。「再起動」ボタンが表示されるので、それをクリックしてChromeを再起動します。</li>
+</ol>
+<p>以上で、Google Chromeのハードウェアアクセラレーションをオフにする設定が完了です。この変更により、特にリソースが限られているシステムや、特定のグラフィックス処理で問題が発生している場合にパフォーマンスの向上が見込めます。</p>
+<p>ただし、ビデオ再生など一部の作業においてはパフォーマンスが低下する可能性もあるため、変更後は慎重にパフォーマンスを監視することをお勧めします。</p>
+<h3 id="h-961ac1">OBS</h3>
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2024/02/1200px-OBS_Studio_Logo.svg-1-1-300x300.png" /></p>
+<p>OBSは、ゲームのストリーミングや録画に広く使用されていますが、ゲームのパフォーマンスを優先する場合、OBSのハードウェアアクセラレーションをオフにすることが推奨されます。これにより、ゲームとストリーミングの両方でバランスの取れたパフォーマンスを実現できます。</p>
+<h4 id="h-b6dd5e_2">設定方法</h4>
+<p>OBSでハードウェアアクセラレーションをオフにする方法は以下の通りです。</p>
+<ol>
+<li><strong>OBSを開く</strong>：まず、コンピューターでGoogle Chromeブラウザを開きます。</li>
+<li><strong>設定にアクセスする</strong>：画面右下から「設定」を選択します。</li>
+<li><strong>「詳細設定」に移動する</strong>：左側のサイドバーから「詳細」をクリックします。</li>
+<li><strong>「ソース」セクションを見つける</strong>：「詳細設定」の中で、「ソース」というセクションを探します。</li>
+<li><strong>ハードウェアアクセラレーションをオフにする</strong>：「ソース」セクション内で、「ブラウザソースのハードウェアアクセラレーションを有効にする」というオプションを見つけ、チェックを外します。</li>
+<li><strong>変更を適用する</strong>：ハードウェアアクセラレーションをオフにした後「適用」を押し、アプリを再起動します。</li>
+</ol>
+<h2 id="h-c7887a">まとめ</h2>
+<p>ハードウェアアクセラレーションは、ゲームや高度なグラフィックスアプリケーションのパフォーマンスを大幅に向上させることができる強力なテクノロジーです。</p>
+<p>しかし、ゲームプレイ中にバックグラウンドで動作している他のアプリケーションによって、この技術がゲームのパフォーマンスに否定的な影響を与えることもあります。特に、ディスコード、Google Chrome、OBSなどのアプリケーションでは、ハードウェアアクセラレーションを適切に管理することが重要です。</p>
+<ul>
+<li><strong>ディスコード</strong>では、ハードウェアアクセラレーションをオフにすることで、GPUリソースをゲームにより多く割り当てることが可能になります。</li>
+<li><strong>Google Chrome</strong>では、ハードウェアアクセラレーションをオフにすることで、ブラウザのメモリ使用量とGPU負荷を減らし、ゲームパフォーマンスを向上させることができます。</li>
+<li><strong>OBS</strong>においても、特定の設定を調整することで、ゲームとストリーミングのバランスを取り、システムリソースを最適に利用することができます。</li>
+</ul>
+<p>ゲーム用途において最高のパフォーマンスを得るためには、これらのアプリケーションの設定を見直し、必要に応じてハードウェアアクセラレーションをオフにすることが推奨されます。このように、ハードウェアアクセラレーションの利用を最適化することで、より快適なゲーム体験を実現し、システムリソースの配分を改善することが可能です。</p>
+<p>変更後は、ゲームのパフォーマンスが向上しているかどうかを確認し、問題が生じた場合は元の設定に戻すなど、適宜調整を行ってください。最終的には、個々のシステムと使用状況に最適なバランスを見つけることが重要です。</p>
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
+<p>「<a href="/">AIM大学</a>」ではPCでFPSゲームをプレイするゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark>他の記事も参考に、より優れたエイム力を身につけてください。</p>
+<p class="btn-wrap"><a class="btn" href="/aim/">AIM大学完全版<span>→</span></a></p>
+<p>この記事が役に立った場合は、ぜひ X などでシェアしてください！</p>
+</div>
+
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a></div>
+<a class="tweak" href="https://u-aim.com/tweak"><span class="tweak-k">SERVICE</span><span class="tweak-t">ゲーミングPC 最適化サービス</span><span class="tweak-d">OS・ドライバー・回線・デバイスの設定を、遠隔でまとめて最適化します。</span><span class="tweak-go">詳しく見る →</span></a>
+</div></div>
+</article>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/14/"><div class="thumb"><img src="/wp-content/uploads/2023/04/00-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルでグラフィックス性能を最適化する方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/28/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Nvidia-Profile-Inspector-1024x577-1-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Inspectorの使い方ガイドとゲームのパフォーマンスを向上させる方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/41/"><div class="thumb"><img src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3-640x341.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-05">2023.04.05</time></div><h3 class="card-t">【ISLC】の効果と使い方を徹底解説！メモリを最適化しパフォーマンスを向上させよう</h3></div></a></article><article class="card"><a class="card-a" href="/archives/50/"><div class="thumb"><img src="/wp-content/uploads/2023/04/command-prompt-basic_image03b.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-06">2023.04.06</time></div><h3 class="card-t">【CMDコマンド】でPCの遅延を解消する方法を解説！”使える”コマンド一覧を紹介</h3></div></a></article><article class="card"><a class="card-a" href="/archives/59/"><div class="thumb"><img src="/wp-content/uploads/2023/04/parkcontrol_screenshot-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-07">2023.04.07</time></div><h3 class="card-t">【ParkControl】を使ってパソコンの動作をスムーズに！設定のポイントを解説</h3></div></a></article><article class="card"><a class="card-a" href="/archives/73/"><div class="thumb"><img src="/wp-content/uploads/2023/04/IMG_2761-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-08">2023.04.08</time></div><h3 class="card-t">プロゲーマーがフレームレートを237fpsに制限する理由とは？メリットを解説！</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="https://u-aim.com/tweak">PC最適化サービス</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>
+</body>
+</html>

@@ -1,0 +1,555 @@
+#!/usr/bin/env python3
+"""AIM UNIVERSITY: content/posts/*.md から静的サイトを作る(Myon ミュオンと同じ仕組み)。
+
+使い方:
+  python3 build.py            サイトを作る
+  python3 build.py --next-id  新しい記事に使う ID(いちばん大きい ID + 1)を表示する
+
+- 記事: content/posts/YYYY-MM-DD-<ID>.md (先頭に YAML の front matter。項目は AUTOPOST.md を参照)
+- 記事の URL は WordPress 時代と同じ /archives/<ID>/
+- 出力: index.html, archives/<ID>/, archives/page/N/, archives/category/<slug>/, archives/tag/<slug>/,
+        pc/ fps/ network/ device/ journal/, aim/, privacy/, feed.xml, sitemap.xml
+"""
+import glob, hashlib, html, json, os, re, shutil, sys
+from datetime import datetime, timezone, timedelta
+from email.utils import format_datetime
+from urllib.parse import quote
+
+try:
+    import markdown, yaml
+except ImportError:
+    sys.exit("pip install markdown pyyaml --break-system-packages を実行してください")
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+JST = timezone(timedelta(hours=9))
+esc = lambda s: html.escape(str(s), quote=True)
+
+SITE = {
+    "name": "AIM UNIVERSITY",
+    "catch": "Focus on what matters.",
+    "tagline": "撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。",
+    "url": "https://aim.u-aim.com",
+    "author": "AIM UNIVERSITY",
+    "per_page": 24,
+    "portal": "https://u-aim.com/",                 # u-aim.com のトップ(各サイトの入り口)
+    "tweak": "https://u-aim.com/tweak",              # ゲーミングPC最適化サービスのページ
+    "contact": "",                                   # お問い合わせフォームの URL(Google フォームなど)。空ならページに案内だけ出す
+    "x": "",                                         # X のアカウント URL(できたら入れる)
+    "ga": "",                                        # Google アナリティクスの測定 ID(G-XXXXXXX)
+    "adsense": "ca-pub-8050823753741478",            # Google AdSense(自動広告)。空にすると広告を出さない
+    "site_verification": "",                         # Search Console の google-site-verification(HTML タグ方式のとき)
+    "aff": {   # 商品ボックスの紹介リンク(Myon と同じ公開用 ID)
+        "amazon_tag": "aim01-22",
+        "rakuten_id": "1d37b754.97b26f56.1d37b755.887edd0a",
+        "vc_sid": "3574134", "vc_pid": "887147799",
+    },
+}
+# セクション: キー → (英名, 日本語, 説明)
+SECTIONS = {
+    "pc": ("PC SETTINGS", "PC設定", "OS・ドライバー・パーツの設定を詰めて、入力遅延とフレームのブレを減らす。"),
+    "fps": ("FPS", "FPS", "感度・トレーニング・プロの設定。撃ち合いに勝つための考え方。"),
+    "network": ("NETWORK", "回線", "Ping・パケットロス・ルーター。ラグの原因を一つずつ消す。"),
+    "device": ("DEVICE", "デバイス", "マウス・キーボード・モニター・サウンドの選び方と設定。"),
+    "journal": ("JOURNAL", "ジャーナル", "ゲームの外の話。テック・暮らし・雑記。"),
+}
+SEC_ICON = {
+    "pc": '<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/>',
+    "fps": '<circle cx="12" cy="12" r="7.5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/>',
+    "network": '<path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.6 16a5 5 0 0 1 6.8 0"/><circle cx="12" cy="19.5" r="1.2" fill="currentColor"/>',
+    "device": '<rect x="7" y="2.5" width="10" height="19" rx="5"/><path d="M12 2.5v6M7 9h10"/>',
+    "journal": '<path d="M5 3.5h11l3 3v14H5z"/><path d="M8.5 10h7M8.5 13.5h7M8.5 17h4"/>',
+}
+
+
+def icon(key, cls="ico"):
+    return f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{SEC_ICON[key]}</svg>'
+
+
+# ---------- 読み込み ----------
+def read_md(path):
+    raw = open(path, encoding="utf-8").read()
+    m = re.match(r"^---\n(.*?)\n---\n(.*)$", raw, re.S)
+    if not m:
+        raise SystemExit(f"front matter がありません: {path}")
+    return yaml.safe_load(m.group(1)) or {}, m.group(2)
+
+
+TERMS = yaml.safe_load(open(os.path.join(ROOT, "content", "terms.yml"), encoding="utf-8"))
+CAT_NAMES = TERMS.get("categories") or {}   # slug → 表示名
+TAG_SLUGS = TERMS.get("tags") or {}         # 名前 → slug
+
+
+def tag_slug(name):
+    if name in TAG_SLUGS:
+        return TAG_SLUGS[name]
+    s = re.sub(r"[\s/?#%&]+", "-", name.strip().lower()).strip("-")
+    return s or "tag"
+
+
+def load_posts():
+    posts, ids = [], {}
+    for path in sorted(glob.glob(os.path.join(ROOT, "content", "posts", "*.md"))):
+        fn = os.path.basename(path)
+        meta, body = read_md(path)
+        for k in ("id", "title", "date", "description"):
+            if not meta.get(k):
+                raise SystemExit(f"{fn}: {k} がありません")
+        if meta.get("draft"):
+            continue
+        meta["id"] = int(meta["id"])
+        if meta["id"] in ids:
+            raise SystemExit(f"{fn}: id {meta['id']} が {ids[meta['id']]} とかぶっています")
+        ids[meta["id"]] = fn
+        meta["date"] = str(meta["date"])
+        meta["updated"] = str(meta.get("updated") or meta["date"])
+        meta["section"] = meta.get("section") or "journal"
+        if meta["section"] not in SECTIONS:
+            raise SystemExit(f"{fn}: section は {', '.join(SECTIONS)} のどれかにしてください")
+        meta["categories"] = meta.get("categories") or []
+        meta["tags"] = meta.get("tags") or []
+        meta["products"] = meta.get("products") or []
+        meta["sources"] = meta.get("sources") or []
+        meta["path"] = f"/archives/{meta['id']}/"
+        meta["_md"] = body
+        posts.append(meta)
+    posts.sort(key=lambda p: (p["date"], p["id"]), reverse=True)
+    return posts
+
+
+def load_pages():
+    pages = []
+    for path in sorted(glob.glob(os.path.join(ROOT, "content", "pages", "*.md"))):
+        meta, body = read_md(path)
+        meta["products"] = meta.get("products") or []
+        meta["_md"] = body
+        meta["_name"] = os.path.basename(path)[:-3]
+        pages.append(meta)
+    return pages
+
+
+# ---------- 部品 ----------
+def fmt_date(d):
+    y, m, dd = d.split("-")
+    return f"{y}.{m}.{dd}"
+
+
+def thumb_src(p, want=480):
+    """一覧用に、WordPress が作った小さめの画像があればそれを使う。"""
+    im = p.get("image")
+    if not im:
+        return None
+    full = os.path.join(ROOT, im.lstrip("/"))
+    stem, ext = os.path.splitext(full)
+    best = None
+    for f in glob.glob(glob.escape(stem) + "-*x*" + ext):
+        mm = re.search(r"-(\d+)x(\d+)" + re.escape(ext) + "$", f)
+        if mm and int(mm.group(1)) >= want and (best is None or int(mm.group(1)) < best[0]):
+            best = (int(mm.group(1)), f)
+    return im if not best else im[: im.rfind("/") + 1] + os.path.basename(best[1])
+
+
+def thumb(p, cls="thumb", want=480):
+    src = thumb_src(p, want)
+    if src:
+        return f'<div class="{cls}"><img src="{esc(src)}" alt="" loading="lazy" decoding="async"></div>'
+    s = p["section"]
+    return f'<div class="{cls} thumb-none" data-sec="{s}">{icon(s, "thumb-ico")}<span>{SECTIONS[s][0]}</span></div>'
+
+
+def sec_label(key, link=True):
+    inner = f'<span class="lbl" data-sec="{key}">{SECTIONS[key][0]}</span>'
+    return f'<a class="lbl-a" href="/{key}/">{inner}</a>' if link else inner
+
+
+def card(p, big=False):
+    return (f'<article class="card{" card-big" if big else ""}"><a class="card-a" href="{p["path"]}">{thumb(p, want=768 if big else 480)}'
+            f'<div class="card-b"><div class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["date"]}">{fmt_date(p["date"])}</time></div>'
+            f'<h3 class="card-t">{esc(p["title"])}</h3>'
+            + (f'<p class="card-d">{esc(p["description"][:80])}…</p>' if big else "") +
+            '</div></a></article>')
+
+
+def grid(posts, cls="grid"):
+    return f'<div class="{cls}">' + "".join(card(p) for p in posts) + "</div>"
+
+
+def link_card(q, label=""):
+    lab = f'<span class="lc-label">{esc(label)}</span>' if label else ""
+    return (f'<a class="lc" href="{q["path"]}">{lab}{thumb(q, "lc-thumb", 300)}<span class="lc-b">'
+            f'<span class="lc-t">{esc(q["title"])}</span><span class="lc-d">{esc(q["description"][:70])}…</span>'
+            f'<span class="lc-more">READ MORE →</span></span></a>')
+
+
+def aff_links(prod):
+    a = SITE["aff"]
+    kw = prod.get("keyword") or prod["name"]
+    q = quote(kw)
+    amazon = prod.get("amazon_url") or (f"https://www.amazon.co.jp/s?k={q}" + (f"&tag={quote(a['amazon_tag'])}" if a["amazon_tag"] else ""))
+    rs = f"https://search.rakuten.co.jp/search/mall/{q}/"
+    rakuten = prod.get("rakuten_url") or (f"https://hb.afl.rakuten.co.jp/hgc/{a['rakuten_id']}/?pc={quote(rs, safe='')}&m={quote(rs, safe='')}" if a["rakuten_id"] else rs)
+    ys = f"https://shopping.yahoo.co.jp/search?p={q}"
+    yahoo = (f"https://ck.jp.ap.valuecommerce.com/servlet/referral?sid={a['vc_sid']}&pid={a['vc_pid']}&vc_url={quote(ys, safe='')}"
+             if a["vc_sid"] and a["vc_pid"] else ys)
+    return amazon, rakuten, yahoo
+
+
+def product_box(prod):
+    amazon, rakuten, yahoo = aff_links(prod)
+    rel = 'rel="sponsored nofollow noopener" target="_blank"'
+    img = (f'<div class="prod-img"><img src="{esc(prod["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer"></div>'
+           if prod.get("image") else f'<div class="prod-img prod-noimg">{icon("device", "thumb-ico")}</div>')
+    return (f'<div class="prod"><span class="prod-pr">PR</span>{img}<div class="prod-body">'
+            f'<p class="prod-name">{esc(prod["name"])}</p>'
+            + (f'<p class="prod-note">{esc(prod["note"])}</p>' if prod.get("note") else "") +
+            f'<div class="prod-btns"><a class="pb pb-amazon" href="{esc(amazon)}" {rel}>Amazon</a>'
+            f'<a class="pb pb-rakuten" href="{esc(rakuten)}" {rel}>楽天市場</a>'
+            f'<a class="pb pb-yahoo" href="{esc(yahoo)}" {rel}>Yahoo!ショッピング</a></div></div></div>')
+
+
+def tweak_banner():
+    return (f'<a class="tweak" href="{esc(SITE["tweak"])}"><span class="tweak-k">SERVICE</span>'
+            '<span class="tweak-t">ゲーミングPC 最適化サービス</span>'
+            '<span class="tweak-d">OS・ドライバー・回線・デバイスの設定を、遠隔でまとめて最適化します。</span>'
+            '<span class="tweak-go">詳しく見る →</span></a>')
+
+
+def embed(url):
+    yt = re.search(r"(?:youtube\.com/watch\?v=|youtu\.be/)([\w-]{11})", url)
+    if yt:
+        v = yt.group(1)
+        return f'<div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/{v}" title="YouTube" loading="lazy" allowfullscreen></iframe></div>'
+    host = re.sub(r"^https?://(www\.)?", "", url).split("/")[0]
+    if host in ("twitter.com", "x.com"):
+        return (f'<blockquote class="twitter-tweet" data-dnt="true"><a href="{esc(url)}">{esc(url)}</a></blockquote>')
+    return f'<p class="ext"><a href="{esc(url)}" rel="noopener" target="_blank">{esc(url)}</a></p>'
+
+
+SC_TITLES = {"attention": "注意", "question": "Q", "answer": "A", "memo": "メモ", "talk": "", "box": ""}
+
+
+def render_body(md, ctx, by_id, posts):
+    """記事の Markdown を HTML にする。{{product}} {{card}} などの部品と :::box などの囲みをここで作る。"""
+    ph = []
+
+    def keep(h):
+        ph.append(h)
+        return f"\n\nZZPH{len(ph) - 1}ZZ\n\n"
+
+    used = set()
+
+    def sub(mm):
+        kind, arg = mm.group(1), (mm.group(2) or "").strip()
+        if kind == "product":
+            n = int(arg)
+            if n < len(ctx["products"]):
+                used.add(n)
+                return keep(product_box(ctx["products"][n]))
+            return ""
+        if kind == "card":
+            pid, _, label = arg.partition(" ")
+            q = by_id.get(int(pid)) if pid.isdigit() else None
+            return keep(link_card(q, label.strip())) if q else ""
+        if kind == "button":
+            url, _, t = arg.partition(" ")
+            ext = url.startswith("http")
+            return keep(f'<p class="btn-wrap"><a class="btn" href="{esc(url)}"{" rel=\"noopener\" target=\"_blank\"" if ext else ""}>{esc(t or url)}<span>→</span></a></p>')
+        if kind == "list":
+            what, _, slug = arg.partition(" ")
+            key = "categories" if what == "cat" else "tags"
+            hits = [q for q in posts if (slug in q[key] if key == "categories" else any(tag_slug(t) == slug for t in q[key]))
+                    and q.get("id") != ctx.get("id")][:9]
+            return keep('<div class="mini-grid">' + "".join(link_card(q) for q in hits) + "</div>") if hits else ""
+        if kind == "tweak":
+            return keep(tweak_banner())
+        if kind == "embed":
+            return keep(embed(arg))
+        return mm.group(0)
+
+    md = re.sub(r"\{\{(product|card|button|list|tweak|embed)(?:\s+([^}]*))?\}\}", sub, md)
+
+    # :::box タイトル … ::: の囲み
+    def box(mm):
+        kind, title, inner = mm.group(1), (mm.group(2) or "").strip(), mm.group(3)
+        title = title or SC_TITLES.get(kind, "")
+        t = f'<p class="sc-title">{esc(title)}</p>\n' if title else ""
+        return f'\n<div class="sc sc-{kind}" markdown="1">\n{t}\n{inner}\n</div>\n'
+    md = re.sub(r"(?ms)^:::(box|talk|memo|attention|question|answer)[ \t]*([^\n]*)\n(.*?)^:::[ \t]*$", box, md)
+
+    h = markdown.markdown(md, extensions=["extra", "md_in_html", "toc", "sane_lists"],
+                          extension_configs={"toc": {"slugify": lambda v, s: "h-" + hashlib.md5(v.encode()).hexdigest()[:6]}})
+    # 使われなかった商品は、最後の見出しの前にまとめて入れる
+    rest = [product_box(pr) for i, pr in enumerate(ctx["products"]) if i not in used]
+    if rest:
+        block = "".join(rest)
+        idx = h.rfind("<h2")
+        h = h[:idx] + block + h[idx:] if idx > 0 else h + block
+    h = re.sub(r"<p>ZZPH(\d+)ZZ</p>", lambda m: ph[int(m.group(1))], h)
+    h = re.sub(r"ZZPH(\d+)ZZ", lambda m: ph[int(m.group(1))], h)
+    # 表は横スクロールできる枠に入れる。画像は遅延読み込み
+    h = re.sub(r"<table>", '<div class="tbl"><table>', h).replace("</table>", "</table></div>")
+    h = re.sub(r'<img (?![^>]*loading=)', '<img loading="lazy" decoding="async" ', h)
+    # 外部リンクは新しいタブ
+    h = re.sub(r'<a href="(https?://(?!aim\.u-aim\.com)[^"]+)">', r'<a href="\1" rel="noopener" target="_blank">', h)
+    return h
+
+
+def toc(h):
+    items = re.findall(r'<h([23]) id="([^"]+)">(.*?)</h\1>', h)
+    if sum(1 for lv, _, _ in items if lv == "2") < 3:
+        return ""
+    li = "".join(f'<li class="toc-{lv}"><a href="#{i}">{re.sub(r"<[^>]+>", "", t)}</a></li>' for lv, i, t in items)
+    return f'<details class="toc" open><summary>目次</summary><ol>{li}</ol></details>'
+
+
+# ---------- ページの枠 ----------
+CSS_V = hashlib.md5(open(os.path.join(ROOT, "assets", "style.css"), "rb").read()).hexdigest()[:8]
+
+
+def header():
+    nav = "".join(f'<a href="/{k}/">{lab}</a>' for k, lab in [("pc", "PC Settings"), ("fps", "FPS"), ("network", "Network"), ("device", "Device"), ("journal", "Journal")])
+    return f"""<header class="site"><div class="in">
+  <a class="logo" href="/" aria-label="{SITE['name']} トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
+  <nav aria-label="メイン">{nav}<a href="/aim/" class="nav-guide">設定大全</a></nav>
+</div></header>"""
+
+
+def footer():
+    secs = "".join(f'<li><a href="/{k}/">{v[1]}</a></li>' for k, v in SECTIONS.items())
+    x = f'<li><a href="{esc(SITE["x"])}" rel="noopener" target="_blank">X</a></li>' if SITE["x"] else ""
+    return f"""<footer class="site"><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
+    <p>{esc(SITE['tagline'])}</p></div>
+  <div><h2>SECTIONS</h2><ul>{secs}</ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="{esc(SITE['tweak'])}">PC最適化サービス</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li>{x}</ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="{esc(SITE['portal'])}">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><p class="copy">&copy; {datetime.now(JST).year} AIM UNIVERSITY</p></footer>"""
+
+
+def page(title, body, desc="", path="/", og_type="website", image=None, extra_head=""):
+    full = f"{title}｜{SITE['name']}" if title != SITE["name"] else f"{SITE['name']}｜{SITE['catch']}"
+    url = SITE["url"] + quote(path)
+    d = desc or SITE["tagline"]
+    img = f'<meta property="og:image" content="{esc(SITE["url"] + quote(image))}">\n' if image else ""
+    ga = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={SITE["ga"]}"></script>'
+          f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{SITE['ga']}');</script>\n") if SITE["ga"] else ""
+    ads = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={SITE["adsense"]}" crossorigin="anonymous"></script>\n'
+           if SITE["adsense"] else "")
+    ver = f'<meta name="google-site-verification" content="{esc(SITE["site_verification"])}">\n' if SITE["site_verification"] else ""
+    return f"""<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(full)}</title>
+<meta name="description" content="{esc(d)}">
+{ver}<link rel="canonical" href="{esc(url)}">
+<meta property="og:title" content="{esc(full)}">
+<meta property="og:description" content="{esc(d)}">
+<meta property="og:type" content="{og_type}">
+<meta property="og:url" content="{esc(url)}">
+<meta property="og:site_name" content="{SITE['name']}">
+{img}<meta name="twitter:card" content="{'summary_large_image' if image else 'summary'}">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{SITE['name']}" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v={CSS_V}">
+{ga}{ads}{extra_head}</head>
+<body>
+{header()}
+<main>
+{body}
+</main>
+{footer()}
+</body>
+</html>
+"""
+
+
+def out_path(path):
+    return os.path.join(ROOT, path.strip("/"), "index.html") if path.strip("/") else os.path.join(ROOT, "index.html")
+
+
+def write(path, text):
+    full = out_path(path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    open(full, "w", encoding="utf-8").write(text)
+
+
+# ---------- 各ページ ----------
+def home(posts):
+    latest = posts[:7]
+    hero = f"""<section class="hero"><div class="in">
+  <p class="hero-k">{SITE['catch']}</p>
+  <h1 class="hero-t">AIM<br>UNIVERSITY</h1>
+  <p class="hero-d">撃ち勝つ環境は、設定で作る。<br>PC設定・回線・デバイスを、勝ちに直結する順番で。</p>
+  <div class="hero-nav">{"".join(f'<a href="/{k}/">{icon(k)}<span>{v[0]}</span><small>{v[1]}</small></a>' for k, v in SECTIONS.items() if k != "journal")}</div>
+</div><svg class="hero-x" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="90"/><path d="M200 20v120M200 260v120M20 200h120M260 200h120"/></svg></section>"""
+    lead = f"""<section class="in sec"><div class="sec-h"><p class="kick">LATEST</p><h2>新着記事</h2><a class="more" href="/archives/">すべての記事 →</a></div>
+<div class="lead">{card(latest[0], big=True)}<div class="grid grid-side">{"".join(card(p) for p in latest[1:7])}</div></div></section>"""
+    guide = f"""<section class="in sec"><a class="guide" href="/aim/"><span class="kick">COMPLETE GUIDE</span><span class="guide-t">勝ちに直結する<br>PC設定大全</span><span class="guide-d">ゲーム内設定・Windows・パーツ・グラフィック・ネットワーク・デバイス・サウンド。プロが最初に詰める基礎を、順番にまとめました。</span><span class="guide-go">設定大全を読む →</span></a></section>"""
+    secs = ""
+    for k, v in SECTIONS.items():
+        ps = [p for p in posts if p["section"] == k]
+        if not ps:
+            continue
+        secs += (f'<section class="in sec" id="{k}"><div class="sec-h"><p class="kick">{icon(k)}{v[0]}</p><h2>{v[1]}</h2>'
+                 f'<a class="more" href="/{k}/">{len(ps)}本の記事 →</a></div><p class="sec-d">{v[2]}</p>{grid(ps[:4])}</section>')
+    body = hero + lead + guide + secs + f'<section class="in sec">{tweak_banner()}</section>'
+    ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": SITE["url"] + "/"}
+    write("/", page(SITE["name"], body, path="/", extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'))
+
+
+def post_page(p, posts, by_id):
+    h = render_body(p["_md"], p, by_id, posts)
+    sec = SECTIONS[p["section"]]
+    cats = "".join(f'<a href="/archives/category/{esc(c)}/">{esc(CAT_NAMES.get(c, c))}</a>' for c in p["categories"])
+    tags = "".join(f'<a href="/archives/tag/{esc(tag_slug(t))}/">#{esc(t)}</a>' for t in p["tags"])
+    rel = [q for q in posts if q is not p and q["section"] == p["section"]]
+    shared = lambda q: len(set(q["tags"]) & set(p["tags"])) * 2 + len(set(q["categories"]) & set(p["categories"]))
+    rel = sorted(rel, key=lambda q: (-shared(q), q["date"]), reverse=False)[:6]
+    src = ""
+    if p["sources"]:
+        src = '<section class="sources"><h2>参考にした情報</h2><ul>' + "".join(
+            f'<li><a href="{esc(s["url"])}" rel="noopener" target="_blank">{esc(s.get("title") or s["url"])}</a></li>' for s in p["sources"]) + "</ul></section>"
+    hero_img = f'<figure class="p-eye"><img src="{esc(p["image"])}" alt=""></figure>' if p.get("image") else ""
+    upd = f'<span>更新 <time datetime="{p["updated"]}">{fmt_date(p["updated"])}</time></span>' if p["updated"] != p["date"] else ""
+    pr = '<p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p>' if p["products"] or "amzn" in p["_md"] else ""
+    body = f"""<article class="post">
+<div class="in p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/{p['section']}/">{sec[0]}</a></nav>
+  <h1>{esc(p['title'])}</h1>
+  <div class="p-meta">{sec_label(p['section'])}<span>公開 <time datetime="{p['date']}">{fmt_date(p['date'])}</time></span>{upd}</div>
+</div>
+<div class="in p-wrap"><div class="p-main">
+{hero_img}{pr}{toc(h)}
+<div class="prose">
+{h}
+</div>
+{src}
+<div class="p-terms">{cats}{tags}</div>
+{tweak_banner()}
+</div></div>
+</article>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div>{grid(rel)}</section>"""
+    ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "datePublished": p["date"],
+          "dateModified": p["updated"], "author": {"@type": "Organization", "name": SITE["author"]},
+          "mainEntityOfPage": SITE["url"] + p["path"]}
+    if p.get("image"):
+        ld["image"] = SITE["url"] + p["image"]
+    extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
+    if "twitter-tweet" in h:
+        extra += '<script async src="https://platform.twitter.com/widgets.js"></script>\n'
+    write(p["path"], page(p["title"], body, p["description"], p["path"], "article", p.get("image"), extra))
+
+
+def list_page(title, kicker, lead, posts, path, desc=""):
+    n = SITE["per_page"]
+    pages = max(1, -(-len(posts) // n))
+    for i in range(pages):
+        chunk = posts[i * n:(i + 1) * n]
+        pth = path if i == 0 else f"{path}page/{i + 1}/"
+        nav = ""
+        if pages > 1:
+            nav = '<nav class="pager">' + "".join(
+                f'<a href="{path if j == 0 else f"{path}page/{j + 1}/"}"{" aria-current=page" if j == i else ""}>{j + 1}</a>' for j in range(pages)) + "</nav>"
+        body = (f'<section class="in list-h"><p class="kick">{kicker}</p><h1>{esc(title)}</h1>'
+                + (f'<p class="sec-d">{esc(lead)}</p>' if lead else "") + f'<p class="count">{len(posts)}本の記事</p></section>'
+                f'<section class="in sec">{grid(chunk)}{nav}</section>')
+        write(pth, page(title if i == 0 else f"{title}({i + 1}ページ目)", body, desc or lead, pth))
+
+
+def static_page(pg, posts, by_id):
+    h = render_body(pg["_md"], pg, by_id, posts)
+    body = (f'<article class="post"><div class="in p-head"><h1>{esc(pg["title"])}</h1></div>'
+            f'<div class="in p-wrap"><div class="p-main">{toc(h)}<div class="prose">{h}</div></div></div></article>')
+    return page(pg["title"], body, pg.get("description", ""), pg["path"])
+
+
+def contact_page():
+    if SITE["contact"]:
+        inner = f'<p>お問い合わせは、下のフォームからお送りください。</p><p class="btn-wrap"><a class="btn" href="{esc(SITE["contact"])}" rel="noopener" target="_blank">お問い合わせフォーム<span>→</span></a></p>'
+    else:
+        inner = "<p>お問い合わせフォームは現在準備中です。</p>"
+    body = f'<article class="post"><div class="in p-head"><h1>お問い合わせ</h1></div><div class="in p-wrap"><div class="p-main"><div class="prose">{inner}</div></div></div></article>'
+    return page("お問い合わせ", body, "AIM UNIVERSITY へのお問い合わせ", "/contact/")
+
+
+def redirect_page(to):
+    """旧 URL に置く転送ページ(GitHub Pages はサーバー側の転送ができないため)。"""
+    u = esc(to)
+    return (f'<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><title>移動しました</title>'
+            f'<link rel="canonical" href="{esc(SITE["url"] + quote(to))}"><meta name="robots" content="noindex">'
+            f'<meta http-equiv="refresh" content="0; url={u}"></head><body><p><a href="{u}">こちらへ移動しました</a></p></body></html>')
+
+
+def feed(posts):
+    items = ""
+    for p in posts[:30]:
+        dt = datetime.strptime(p["date"], "%Y-%m-%d").replace(hour=7, tzinfo=JST)
+        items += (f"<item><title>{esc(p['title'])}</title><link>{SITE['url']}{p['path']}</link><guid>{SITE['url']}{p['path']}</guid>"
+                  f"<pubDate>{format_datetime(dt)}</pubDate><description>{esc(p['description'])}</description></item>\n")
+    open(os.path.join(ROOT, "feed.xml"), "w", encoding="utf-8").write(
+        f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{SITE["name"]}</title><link>{SITE["url"]}/</link>'
+        f'<description>{esc(SITE["tagline"])}</description><language>ja</language>\n{items}</channel></rss>\n')
+
+
+def sitemap(urls):
+    body = "".join(f"<url><loc>{esc(SITE['url'] + quote(u))}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n" for u, d in urls)
+    open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(
+        f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}</urlset>\n')
+
+
+GENERATED = ["index.html", "archives", "pc", "fps", "network", "device", "journal", "aim", "privacy", "contact",
+             "プライバシーポリシー", "お問い合わせ", "404.html"]
+
+
+def build():
+    posts = load_posts()
+    by_id = {p["id"]: p for p in posts}
+    for g in GENERATED:   # 前回の出力を消してから作り直す(消した記事のページが残らないように)
+        full = os.path.join(ROOT, g)
+        if os.path.isdir(full):
+            shutil.rmtree(full)
+        elif os.path.exists(full):
+            os.remove(full)
+    urls = [("/", posts[0]["date"] if posts else None)]
+    home(posts)
+    for p in posts:
+        post_page(p, posts, by_id)
+        urls.append((p["path"], p["updated"]))
+    list_page("すべての記事", "ARCHIVE", "", posts, "/archives/")
+    urls.append(("/archives/", None))
+    for k, v in SECTIONS.items():
+        ps = [p for p in posts if p["section"] == k]
+        list_page(v[1], v[0], v[2], ps, f"/{k}/")
+        urls.append((f"/{k}/", None))
+    # WordPress 時代のカテゴリーとタグの URL をそのまま残す
+    for slug in sorted({c for p in posts for c in p["categories"]}):
+        ps = [p for p in posts if slug in p["categories"]]
+        list_page(CAT_NAMES.get(slug, slug), "CATEGORY", "", ps, f"/archives/category/{slug}/")
+    for name in sorted({t for p in posts for t in p["tags"]}):
+        ps = [p for p in posts if name in p["tags"]]
+        list_page(f"#{name}", "TAG", "", ps, f"/archives/tag/{tag_slug(name)}/")
+    for pg in load_pages():
+        write(pg["path"], static_page(pg, posts, by_id))
+        urls.append((pg["path"], None))
+    write("/contact/", contact_page())
+    write("/お問い合わせ/", redirect_page("/contact/"))
+    write("/プライバシーポリシー/", redirect_page("/privacy/"))
+    nf = page("ページが見つかりません", '<section class="in list-h"><p class="kick">404</p><h1>ページが見つかりません</h1>'
+              '<p class="sec-d">URL が変わったか、記事が削除された可能性があります。</p><p class="btn-wrap"><a class="btn" href="/">トップへ戻る<span>→</span></a></p></section>'
+              f'<section class="in sec"><div class="sec-h"><p class="kick">LATEST</p><h2>新着記事</h2></div>{grid(posts[:8])}</section>', "", "/404.html")
+    open(os.path.join(ROOT, "404.html"), "w", encoding="utf-8").write(nf)
+    feed(posts)
+    sitemap(urls)
+    print(f"{len(posts)} 本の記事からサイトを作りました")
+
+
+if __name__ == "__main__":
+    if "--next-id" in sys.argv:
+        print(max(p["id"] for p in load_posts()) + 1)
+    else:
+        build()

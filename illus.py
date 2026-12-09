@@ -88,7 +88,15 @@ def notebook(a=True):
             + (f'<path d="M40 -84V-40L50 -50 60 -40V-84" fill="{AC}" stroke="none"/>' if a else ""))
 
 
-OBJ = {"monitor": monitor, "mouse": mouse, "keyboard": keyboard, "headset": headset, "router": router,
+def pad(a=True):
+    return (f'<rect x="-104" y="-70" width="208" height="140" rx="12" fill="{W}"/>'
+            f'<path d="M-104 44H104" stroke-dasharray="4 6"/>'
+            f'<g transform="translate(30 -12) scale(.42)"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="{W}"/>'
+            f'<path d="M0 -86V-24M-56 -14H56"/></g>'
+            f'<path d="M-74 -20h40M-74 0h28" stroke="{AC if a else INK}"/>')
+
+
+OBJ = {"pad": pad, "monitor": monitor, "mouse": mouse, "keyboard": keyboard, "headset": headset, "router": router,
        "chip": chip, "crosshair": crosshair, "notebook": notebook}
 SEC_OBJ = {"pc": ["chip", "monitor"], "fps": ["crosshair", "monitor"], "network": ["router"],
            "device": ["mouse", "headset", "keyboard"], "journal": ["notebook"]}

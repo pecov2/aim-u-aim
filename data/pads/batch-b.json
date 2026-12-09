@@ -1,0 +1,459 @@
+[
+  {
+    "id": "zowie-g-sr-se",
+    "name": "G-SR-SE",
+    "brand": "ZOWIE",
+    "type": "balance",
+    "type_basis": "公式: ComfortGlide「smooth glide feel with steady control」(滑りの良さと安定した止めの両立)",
+    "surface": "cloth",
+    "surface_note": "耐湿・高耐久のカラープリント布。織りを詰めて使い込みによる滑りムラを抑えたとする",
+    "base": "高密度ラバー(medium softness)・新アンチスリップベース",
+    "hardness": "mid",
+    "hardness_note": "Uniform high-density rubber base with medium softness",
+    "sizes": [
+      {
+        "label": "L (G-SR-SE)",
+        "w": 470,
+        "d": 390,
+        "t": 3.5
+      },
+      {
+        "label": "XL (H-SR-SE)",
+        "w": 500,
+        "d": 500,
+        "t": 3.5
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "現行II世代のページに速さの段階表記なし(旧G-SR-SE DEEP BLUEは公式比較表で Speed ●●●●○ だったが現行版には流用しない)",
+    "humidity": "最上層の布が乾いた状態を保ち、湿気によるべたつきを防ぐ(公式)",
+    "edge": "縫製なし(Non-stitched edges)",
+    "release": null,
+    "url": "https://zowie.benq.com/en-us/mouse-pad/g-sr-se-bi-ii.html",
+    "sources": [
+      "https://zowie.benq.com/en-us/mouse-pad/g-sr-se-bi-ii.html",
+      "https://zowie.benq.eu/en-eu/mouse-pad/g-sr-se-blue-ii.html",
+      "https://zowie.benq.eu/en-eu/mouse-pad/h-sr-se-blue-ii.html",
+      "https://zowie.benq.eu/en-uk/mouse-pad/h-sr-se-rouge-ii.html"
+    ],
+    "note": "色違い(Orange / Blue II / Rouge II / Bi II)は1エントリにまとめた。XL(500x500)は H-SR-SE の名前で Blue II と Rouge II の公式ページを確認(Bi II・Orange の XL は未確認)。サイズは公式表記 ±10mm。Blue II は2025年9月発売(BenQ Japan 発表の転載記事による。公式ページで直接は未確認のため release は null)。"
+  },
+  {
+    "id": "zowie-g-sr",
+    "name": "G-SR",
+    "brand": "ZOWIE",
+    "type": "control",
+    "type_basis": "公式: Consistent and controlling glide / great stopping power(ページのキーワードに「Slow (Control)」)",
+    "surface": "cloth",
+    "surface_note": "布。滑らかで均一な織りで一貫した滑り",
+    "base": "高密度ラバー(Uniform high-density rubber base)",
+    "hardness": null,
+    "hardness_note": "公式に硬さ区分の明記なし",
+    "sizes": [
+      {
+        "label": "L",
+        "w": 470,
+        "d": 390,
+        "t": 3.5
+      }
+    ],
+    "speed_rating": 6.0,
+    "stop_rating": null,
+    "rating_note": "公式比較表 Speed ●●●○○ (3/5)。止めの段階表記はなし",
+    "humidity": null,
+    "edge": "ステッチ(Stitched edges)",
+    "release": null,
+    "url": "https://zowie.benq.com/en-us/mouse-pad/g-sr.html",
+    "sources": [
+      "https://zowie.benq.com/en-us/mouse-pad/g-sr.html",
+      "https://zowie.benq.com/en-in/mouse-pad/g-sr.html",
+      "https://zowie.benq.eu/en-uk/mouse-pad/g-sr.html"
+    ],
+    "note": "サイズは公式表記 470x390mm ±10mm。公式サイトの関連製品に後継の G-SR III (L) / H-SR III (XL) があるが、本エントリは無印 G-SR。"
+  },
+  {
+    "id": "lgg-saturn-pro-soft",
+    "name": "Saturn Pro (Soft)",
+    "brand": "Lethal Gaming Gear",
+    "type": "control",
+    "type_basis": "公式(LGG): Type: Control / Medium。Pulsar eS 版: Type: Slow / Control Focus",
+    "surface": "cloth",
+    "surface_note": "ポリエステル。ほぼ滑らかで軽い凹凸のある表面、中くらいの滑りと十分な止め(Pulsar eS 版は円編み生地 Circular Knit Fabric と表記)",
+    "base": "SlimFlex(旧 PORON)",
+    "hardness": "soft",
+    "hardness_note": "Soft(ほかに XSoft・Firm あり)",
+    "sizes": [
+      {
+        "label": "L",
+        "w": 420,
+        "d": 330,
+        "t": 4
+      },
+      {
+        "label": "XL",
+        "w": 490,
+        "d": 420,
+        "t": 4
+      },
+      {
+        "label": "XL SQ",
+        "w": 500,
+        "d": 500,
+        "t": 4
+      },
+      {
+        "label": "XXL",
+        "w": 1000,
+        "d": 500,
+        "t": 4
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "数値の公表なし。Pulsar eS のページは硬さ違いの相対比較として Soft を「制動 BALANCED・速さ BALANCED」(XSoft=制動 MOST・最も遅い、Firm=制動 LEAST・最も速い)と表記",
+    "humidity": null,
+    "edge": "薄型ステッチ(Low profile stitched edges)",
+    "release": null,
+    "url": "https://lethal.gg/products/saturn-pro",
+    "sources": [
+      "https://lethal.gg/products/saturn-pro",
+      "https://us.pulsar.gg/products/es-saturn-pro-gaming-mousepad-soft",
+      "https://eu.pulsar.gg/products/es-saturn-pro-gaming-mousepad-firm",
+      "https://www.pulsar.gg/blogs/news/pulsar-es-mousepad"
+    ],
+    "note": "Pulsar が LGG を買収し、2025年11月13日の公式発表で後継の「Pulsar eS Saturn Pro」として販売(LGG は小売に専念)。L(420x330)は Pulsar eS 版のページにのみ記載。ほかの硬さ: XSoft(4mm、L〜XXL)、Firm(3mm、L/XL/XLSQ)。実寸は素材の都合で約1cmずれることがあると公式に記載。"
+  },
+  {
+    "id": "lgg-venus-pro",
+    "name": "Venus Pro",
+    "brand": "Lethal Gaming Gear",
+    "type": "balance",
+    "type_basis": "公式: Type: Hybrid / Speed / Balanced(初動が軽く速いが全体としてバランス)",
+    "surface": "cloth",
+    "surface_note": "ポリエステル。手触りは滑らかだが軽くざらついた表面、初動の軽さと速さ重視",
+    "base": "XSoft PORON",
+    "hardness": "soft",
+    "hardness_note": "Xsoft",
+    "sizes": [
+      {
+        "label": "XL",
+        "w": 490,
+        "d": 410,
+        "t": 3.5
+      },
+      {
+        "label": "XL SQ",
+        "w": 500,
+        "d": 500,
+        "t": 3.5
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "公式ページに速さチャート画像はあるが文字で読める値なし",
+    "humidity": null,
+    "edge": "薄型ステッチ(Low profile stitched edges)",
+    "release": null,
+    "url": "https://lethal.gg/products/venus-pro-xl",
+    "sources": [
+      "https://lethal.gg/products/venus-pro-xl"
+    ],
+    "note": "公式の Type 表記が「Hybrid / Speed / Balanced」と複数のため type は balance とした(speed 寄りとも読める)。色は Black / Red。XSoft ベースのため実寸は約1cmずれることがあると公式に記載。Pulsar eS の発表ラインナップに Venus Pro は含まれていない。"
+  },
+  {
+    "id": "pulsar-paraspeed-v2",
+    "name": "ParaSpeed V2",
+    "brand": "Pulsar",
+    "type": "speed",
+    "type_basis": "公式: High Speed",
+    "surface": "cloth",
+    "surface_note": "ソフト CORDURA 生地。高耐久・液体に強い",
+    "base": "天然ラバー(滑り止め)",
+    "hardness": null,
+    "hardness_note": "公式に硬さ区分の明記なし",
+    "sizes": [
+      {
+        "label": "XL",
+        "w": 490,
+        "d": 420,
+        "t": 3
+      },
+      {
+        "label": "XXL",
+        "w": 900,
+        "d": 400,
+        "t": 3
+      }
+    ],
+    "speed_rating": 8.3,
+    "stop_rating": 5.0,
+    "rating_note": "公式 Speed ▶▶▶▶▶▷ High (5/6)・Stopping ▶▶▶▷▷▷ Good (3/6)",
+    "humidity": "Super strong against humidity and dirt(湿気と汚れに非常に強い)・液体に強い表面(公式)",
+    "edge": "360° ほつれ止めマイクロステッチ",
+    "release": null,
+    "url": "https://www.pulsar.gg/products/paraspeed-xl",
+    "sources": [
+      "https://www.pulsar.gg/products/paraspeed-xl",
+      "https://eu.pulsar.gg/pages/faq"
+    ],
+    "note": "製品ページの名前は「ParaSpeed Mouse Pad」(V2 の表記なし)。公式 FAQ の型番一覧では PMP12XLB / PMP12XXLB が「ParaSpeed V2」(旧 ParaSpeed は PMP02XL)。色は Black。"
+  },
+  {
+    "id": "pulsar-paracontrol-v2",
+    "name": "ParaControl V2",
+    "brand": "Pulsar",
+    "type": "balance",
+    "type_basis": "公式: Medium Speed / Precision(Speed・Stopping とも 3/6、「中〜高速の精密コントロール」)",
+    "surface": "cloth",
+    "surface_note": "Woven Poly Fabric。強い凹凸の独特な表面で、ソフトパッドとハードパッドの長所を合わせたとする",
+    "base": "天然ラバー(滑り止め)",
+    "hardness": null,
+    "hardness_note": "公式に硬さ区分の明記なし",
+    "sizes": [
+      {
+        "label": "S",
+        "w": 260,
+        "d": 210,
+        "t": 2
+      },
+      {
+        "label": "M",
+        "w": 330,
+        "d": 260,
+        "t": 4
+      },
+      {
+        "label": "L",
+        "w": 420,
+        "d": 330,
+        "t": 4
+      },
+      {
+        "label": "XL",
+        "w": 490,
+        "d": 420,
+        "t": 4
+      },
+      {
+        "label": "XLS",
+        "w": 500,
+        "d": 500,
+        "t": 4
+      },
+      {
+        "label": "XXL",
+        "w": 900,
+        "d": 400,
+        "t": 4
+      }
+    ],
+    "speed_rating": 5.0,
+    "stop_rating": 5.0,
+    "rating_note": "公式 Speed ▶▶▶▷▷▷ Medium (3/6)・Stopping ▶▶▶▷▷▷ Good (3/6)。日本語ページの一部に Stopping ▶▶▶▶▷▷ の表記もあり公式内で不一致",
+    "humidity": "湿気や摩耗に強い(韓国語公式ページ)",
+    "edge": "360° ほつれ止めマイクロステッチ",
+    "release": null,
+    "url": "https://www.pulsar.gg/products/paracontrol-v2-mouse-pad-xl-medium-speed",
+    "sources": [
+      "https://www.pulsar.gg/products/paracontrol-v2-mouse-pad-xl-medium-speed",
+      "https://jp.pulsar.gg/products/paracontrol-v2-mouse-pad-xl-medium-speed",
+      "https://kr.pulsar.gg/products/paracontrol-v2-mouse-pad-xl-medium-speed",
+      "https://eu.pulsar.gg/collections/para-series"
+    ],
+    "note": "公式は「Medium Speed」と書くだけで balance とは明言していない。Para シリーズ(Brake=Slow / Control=Medium / Speed=High)の中間なので balance とした。色は Black / Red、XXL は Blue もあり。S は厚さ 2mm。"
+  },
+  {
+    "id": "xraypad-aqua-control-ii",
+    "name": "Aqua Control II",
+    "brand": "X-raypad",
+    "type": "balance",
+    "type_basis": "公式: Type: Balance + Speed(speed and control balance mousepad)",
+    "surface": "cloth",
+    "surface_note": "ノンコーティングの粗めの Amundsen 生地(Precision Rougher fabric)。コーティングマットのような手触り、初動が軽い",
+    "base": "ラバー(滑り止め強化)",
+    "hardness": null,
+    "hardness_note": "公式に硬さ区分の明記なし",
+    "sizes": [
+      {
+        "label": "XL",
+        "w": 450,
+        "d": 400,
+        "t": 4
+      },
+      {
+        "label": "XL Square",
+        "w": 500,
+        "d": 500,
+        "t": 4
+      },
+      {
+        "label": "XL Extended",
+        "w": 600,
+        "d": 400,
+        "t": 4
+      },
+      {
+        "label": "700x300",
+        "w": 700,
+        "d": 300,
+        "t": 4
+      },
+      {
+        "label": "750x300",
+        "w": 750,
+        "d": 300,
+        "t": 4
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "公式に段階・数値の評価なし",
+    "humidity": "汗をかく手・湿気の多い天候に向く(公式)",
+    "edge": "フラットステッチ(表面と同じ高さ)",
+    "release": null,
+    "url": "https://shop.x-raypad.com/shop/x-raypad-aqua-control-ii-gaming-mouse-pads/",
+    "sources": [
+      "https://shop.x-raypad.com/shop/x-raypad-aqua-control-ii-gaming-mouse-pads/",
+      "https://us.x-raypad.com/product/x-raypad-aqua-control-ii-gaming-mouse-pads/",
+      "https://us.x-raypad.com/product/x-raypad-aqua-control-ii-black-galaxy-gaming-mouse-pads/",
+      "https://shop.x-raypad.com/shop/x-raypad-aqua-control-ii-sakura-night-gaming-mouse-pads/"
+    ],
+    "note": "公式ストアのページは本文を取得できず、検索結果に出た公式ページの抜粋で確認。標準品(Black/White)のサイズ一覧は抜粋が途中で切れており、ほかにもサイズがある可能性あり。柄違いのページでは 360x300 / 400x400 / 900x400 / 1000x400 / 1000x500 も4mmで販売。厚さは公式で 4mm。後継・派生に Aqua Control Plus / AC PRO(PORON ベース)/ Aqua Control Zero がある。"
+  },
+  {
+    "id": "xraypad-equate-plus",
+    "name": "Equate Plus",
+    "brand": "X-raypad",
+    "type": "balance",
+    "type_basis": "公式: Mouse pad Type: Speed and Control Balance(カテゴリページは Hybrid / Speed と表記)",
+    "surface": "cloth",
+    "surface_note": "硬めに仕上げた Amundsen 生地(Hardened Amundsen fabric)、ノンコーティングのマイクロコントロール。Equate より速い",
+    "base": "ソフトラバー(滑り止め)",
+    "hardness": null,
+    "hardness_note": "硬さ区分の明記なし(「Soft non-slip rubber base」の記述のみ)",
+    "sizes": [
+      {
+        "label": "340x280",
+        "w": 340,
+        "d": 280,
+        "t": 4
+      },
+      {
+        "label": "Large",
+        "w": 360,
+        "d": 300,
+        "t": 4
+      },
+      {
+        "label": "XL SQS",
+        "w": 400,
+        "d": 400,
+        "t": 4
+      },
+      {
+        "label": "XL",
+        "w": 450,
+        "d": 400,
+        "t": 4
+      },
+      {
+        "label": "XL Square",
+        "w": 500,
+        "d": 500,
+        "t": 4
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "公式に段階・数値の評価なし",
+    "humidity": "汗をかく手・湿気の多い天候に向く。温度変化の影響を受けない(公式)",
+    "edge": "フラットステッチ(表面と同じ高さ)",
+    "release": null,
+    "url": "https://shop.x-raypad.com/shop/x-raypad-equate-plus-gaming-mouse-pad-dazzling-curve/",
+    "sources": [
+      "https://shop.x-raypad.com/shop/x-raypad-equate-plus-gaming-mouse-pad-dazzling-curve/",
+      "https://shop.x-raypad.com/product-category/products/x-ray-gaming-mouse-pads/equate-plus-mousepads/"
+    ],
+    "note": "公式ストアのページは本文を取得できず、検索結果に出た公式ページの抜粋で確認。現在公式で売られている無印 Equate Plus は「Dazzling Curve」柄のみ。サイズ一覧は抜粋が途中で切れており、500x500 は商品写真の説明文で確認、XXXL もあるが寸法は未確認。厚さは公式 4mm(販売店 MaxGaming は 3mm と表記)。後継の Equate Plus V2(Kiwami)は別製品で、360x300 / 450x400 / 500x500 / 900x400、4mm。"
+  },
+  {
+    "id": "endgame-gear-em-c",
+    "name": "EM-C",
+    "brand": "Endgame Gear",
+    "type": "control",
+    "type_basis": "公式: Control + High Stopping Power / Control Surface",
+    "surface": "cloth",
+    "surface_note": "厳選したコントロール布。静止摩擦が低く動摩擦が高い",
+    "base": "PORON(日本製)",
+    "hardness": null,
+    "hardness_note": "公式に硬さ区分の明記なし(柔らかい手触りとクッション性と説明)",
+    "sizes": [
+      {
+        "label": "EM-C (490x410)",
+        "w": 490,
+        "d": 410,
+        "t": 3
+      },
+      {
+        "label": "EM-C Plus (500x500)",
+        "w": 500,
+        "d": 500,
+        "t": 3
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "公式に段階・数値の評価なし",
+    "humidity": null,
+    "edge": "サブサーフェスステッチ(パッドより薄く平らな縫い目)",
+    "release": null,
+    "url": "https://endgamegear.com/products/em-c-gaming-mousepad-1",
+    "sources": [
+      "https://endgamegear.com/products/em-c-gaming-mousepad-1",
+      "https://www.endgamegear.com/en-gb/mousepads/em-c",
+      "https://www.endgamegear.com/en-us/mousepads/em-c?attribute%5Bsize%5D=500x500mm&attribute%5Bcolor%5D=Black"
+    ],
+    "note": "500x500 は「EM-C Plus」の名前で同じページのサイズ選択で売られている(公式仕様欄は「4500 x 500 x 3mm」と誤記)。色は Black。新しい版の EM-C は公式で見つからず。"
+  },
+  {
+    "id": "skypad-glass-3-0",
+    "name": "Glass 3.0",
+    "brand": "SkyPAD",
+    "type": "speed",
+    "type_basis": "公式: HYPERSPEED(抵抗がほぼない滑り)。ガラスに焼き付けた模様でコントロールも得られるとする",
+    "surface": "glass",
+    "surface_note": "強化ガラスにレース模様を焼き付け。表面コーティングなし",
+    "base": null,
+    "hardness": null,
+    "hardness_note": "公式に硬さ表記なし(ガラス)",
+    "sizes": [
+      {
+        "label": "3.0",
+        "w": 350,
+        "d": 300,
+        "t": 3.6
+      },
+      {
+        "label": "3.0 XL",
+        "w": 500,
+        "d": 400,
+        "t": 3.6
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "公式に段階・数値の評価なし",
+    "humidity": null,
+    "edge": null,
+    "release": null,
+    "url": "https://skypad.gg/collections/glass-mousepad/products/mousepad-glass-3-0",
+    "sources": [
+      "https://skypad.gg/collections/glass-mousepad/products/mousepad-glass-3-0",
+      "https://skypad.gg/products/mousepad-glass-white-cloud",
+      "https://skypad.gg/collections/all",
+      "https://skypad.gg/pages/fastest-mouse-pad"
+    ],
+    "note": "skypad.gg は取得できず、検索結果に出た公式ページの抜粋で確認。公式の寸法表記は「30 x 35 x 0.36cm」「40 x 50 x 0.36cm」で、縦横の向きは書かれていない(XL は横500・奥400と判断)。紹介文では XL を「400mm x 500mm、厚さ 3.7mm」としており、厚さは 3.6/3.7mm で公式内でも不一致。柄は Black/White の Cloud と Text。ガラス用ソールは非推奨で、PTFE ソールを推奨。ブランドは WALLHACK に改名済みで、後継の SP-005 がある。"
+  }
+]

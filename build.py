@@ -357,6 +357,11 @@ TOOLS = [
          lead="ゲーミングマウスの大きさと形を重ねて比べ、重さ・センサー・ポーリングレート・スイッチなどのスペックを並べて確認できます。今のマウスに似た形の製品も探せます。",
          desc="ゲーミングマウスの形を上から・横から・3Dで重ねて比較。重さ・センサー・DPI・ポーリングレート・スイッチを並べ、今のマウスに似た形の製品も探せます。",
          words=["マウス", "形", "サイズ", "大きさ", "かぶせ", "つかみ", "つまみ", "軽量", "持ち方"]),
+    dict(key="pad", name="マウスパッド比較・診断", en="MOUSEPAD", url="/app/pad/", page="pad", obj="pad", color="",
+         title="マウスパッド比較・診断(スピード系・コントロール系・バランス系)",
+         lead="感度・ゲーム・好みに答えると、合いそうなマウスパッドのタイプと製品を出します。素材・硬さ・サイズでの絞り込みと、最大3枚の比較もできます。",
+         desc="スピード系・コントロール系・バランス系のマウスパッドを、素材・硬さ・サイズで比較。感度やゲームに答えて、自分に合うタイプと製品を探せます。",
+         words=["マウスパッド", "パッド", "滑り", "止め", "布", "ガラス", "Artisan", "コントロール", "スピード"]),
 ]
 
 # サイトとして推すラグ対策ツール(アフィリエイト)。記事・トップ・/lag/ に表示する
@@ -388,8 +393,10 @@ def partners_box(title="ラグ・Ping が気になるなら、経路を変える
             f'<div class="partners">{"".join(partner_card(pt) for pt in PARTNERS)}</div></aside>')
 
 
-if not os.path.exists(os.path.join(ROOT, "data", "mice", "READY")):  # マウスのデータを確かめ終えるまで比較ツールは出さない
-    TOOLS = [t for t in TOOLS if t["key"] != "mc"]
+# データを確かめ終える(data/<dir>/READY ができる)まで、そのツールは出さない
+_GATED = {"mc": "mice", "pad": "pads"}
+TOOLS = [t for t in TOOLS if t["key"] not in _GATED or os.environ.get("PREVIEW_TOOLS")
+         or os.path.exists(os.path.join(ROOT, "data", _GATED[t["key"]], "READY"))]
 
 
 def tool_scores(text):
@@ -706,6 +713,26 @@ def build_mice():
     return len(out)
 
 
+def build_pads():
+    """data/pads/*.json(公式仕様)をまとめて、マウスパッド比較ツールが読む JS にする。"""
+    src = os.environ.get("PREVIEW_PADS") or os.path.join(ROOT, "data", "pads")  # 確認用: 別の場所のデータで試せる
+    if not os.path.exists(os.path.join(src, "READY")):
+        return 0
+    out, seen = [], set()
+    for f in sorted(glob.glob(os.path.join(src, "*.json"))):
+        for p in json.load(open(f, encoding="utf-8")):
+            if p.get("id") and p.get("name") and p.get("sizes") and p["id"] not in seen:
+                if p["name"].lower().startswith(p["brand"].lower() + " "):
+                    p["name"] = p["name"][len(p["brand"]) + 1:]
+                seen.add(p["id"]); out.append(p)
+    keep = ["id", "name", "brand", "type", "type_basis", "surface", "surface_note", "base", "hardness", "hardness_note", "sizes",
+            "speed_rating", "stop_rating", "rating_note", "humidity", "edge", "release", "url"]
+    js = "window.PadData=" + json.dumps([{k: p.get(k) for k in keep} for p in out], ensure_ascii=False, separators=(",", ":")) + ";\n"
+    os.makedirs(os.path.join(ROOT, "app", "pad", "js"), exist_ok=True)
+    open(os.path.join(ROOT, "app", "pad", "js", "pads.js"), "w", encoding="utf-8").write(js)
+    return len(out)
+
+
 def app_page(t, posts):
     """ツールのページ(/app/<name>/)。中身は content/apps/<name>.html、動きは app/<name>/js/ の JavaScript。"""
     inner = open(os.path.join(ROOT, "content", "apps", t["page"] + ".html"), encoding="utf-8").read()
@@ -807,6 +834,7 @@ def build():
         urls.append((pg["path"], None))
     write("/contact/", contact_page())
     build_mice()
+    build_pads()
     for t in TOOLS:
         write(t["url"], app_page(t, posts))
         urls.append((t["url"], None))

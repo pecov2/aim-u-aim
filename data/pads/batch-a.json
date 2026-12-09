@@ -1,0 +1,520 @@
+[
+  {
+    "id": "artisan-zero-fx-mid",
+    "name": "NINJA FX 零 ZERO (MID)",
+    "brand": "ARTISAN",
+    "type": "balance",
+    "type_basis": "公式: Balanced Textured Cloth Surface / Keywords: Easy to Start, Easy to Stop / versatile and easy-to-handle",
+    "surface": "cloth",
+    "surface_note": "ポリエステル100%。日本語仕様欄は「丸編み生地」、同ページ本文は「撚糸編み特有の硬質な生地」と記載",
+    "base": "特殊構造単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+    "hardness": "mid",
+    "hardness_note": "MID",
+    "sizes": [
+      {
+        "label": "S",
+        "w": 240,
+        "d": 210,
+        "t": 3
+      },
+      {
+        "label": "M",
+        "w": 310,
+        "d": 240,
+        "t": 3
+      },
+      {
+        "label": "L",
+        "w": 420,
+        "d": 330,
+        "t": 3
+      },
+      {
+        "label": "XL",
+        "w": 490,
+        "d": 420,
+        "t": 3
+      },
+      {
+        "label": "XXL",
+        "w": 500,
+        "d": 490,
+        "t": 3
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "数値評価なし。日本語製品ページの硬さ比較表(自社製品内の相対評価)で MID はスピード◎・止めやすさ△・移動安定性◎(SOFT 〇〇〇、XSOFT △◎△)。硬さ間の比較のため 0〜10 換算はしていない",
+    "humidity": "公式: 滑りは手汗、湿度に左右されない",
+    "edge": "ステッチ(NINJA FX シリーズは縫製あり。CLASSIC シリーズは縫製なしと公式に記載)",
+    "release": null,
+    "url": "https://artisan-jp.com/global/fx-zero",
+    "sources": [
+      "https://artisan-jp.com/global/fx-zero",
+      "https://www.artisan-jp.com/fx-zero.html",
+      "https://artisan-jp.com/global/classic-zero",
+      "https://artisan-jp.com/global/faq"
+    ],
+    "note": "硬さは XSOFT / SOFT / MID の3種類を公式に販売(XSOFT・SOFT は厚さ 4mm、MID は 3mm)。本エントリは MID のみ。 公式は色によって滑りと手触りが異なる場合があると注記。TenZ RED / SAKURA など別エディションあり。発売年は公式ページで確認できず。"
+  },
+  {
+    "id": "artisan-hien-fx-mid",
+    "name": "NINJA FX 飛燕 HIEN (MID)",
+    "brand": "ARTISAN",
+    "type": "balance",
+    "type_basis": "公式: Balance-speed gaming mousepad / 「滑って、止まる」",
+    "surface": "cloth",
+    "surface_note": "アムンゼン織組織(ポリエステル100%)。公式: Hardened Rough Textured Cloth Surface、梨地",
+    "base": "特殊構造単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+    "hardness": "mid",
+    "hardness_note": "MID",
+    "sizes": [
+      {
+        "label": "S",
+        "w": 240,
+        "d": 210,
+        "t": 3
+      },
+      {
+        "label": "M",
+        "w": 310,
+        "d": 240,
+        "t": 3
+      },
+      {
+        "label": "L",
+        "w": 420,
+        "d": 330,
+        "t": 3
+      },
+      {
+        "label": "XL",
+        "w": 490,
+        "d": 420,
+        "t": 3
+      },
+      {
+        "label": "XXL",
+        "w": 500,
+        "d": 490,
+        "t": 3
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "数値評価なし。公式キーワード: Fast Start, Very Rough Texture。日本語ページに硬さ比較表(スピード/止めやすさ/移動安定性)の枠はあるが値は取得できず",
+    "humidity": "公式: 滑りは湿度・手汗に左右されない",
+    "edge": "ステッチ(NINJA FX シリーズは縫製あり。CLASSIC シリーズは縫製なしと公式に記載)",
+    "release": null,
+    "url": "https://artisan-jp.com/global/fx-hien",
+    "sources": [
+      "https://artisan-jp.com/global/fx-hien",
+      "https://www.artisan-jp.com/fx-hien.html",
+      "https://artisan-jp.com/global/faq"
+    ],
+    "note": "硬さは XSOFT / SOFT / MID の3種類を公式に販売(XSOFT・SOFT は厚さ 4mm、MID は 3mm)。本エントリは MID のみ。 発売年は公式で確認できず(販売店ツクモは 2018年3月発売と表記)。"
+  },
+  {
+    "id": "artisan-raiden-fx-mid",
+    "name": "NINJA FX 雷電 RAIDEN (MID)",
+    "brand": "ARTISAN",
+    "type": "speed",
+    "type_basis": "公式: lightning-fast, silky-smooth speed gaming mousepad / 選択ガイドで High-Speed Surfaces(Smooth knit fabric with extreme speed)",
+    "surface": "cloth",
+    "surface_note": "ハイゲージトリコット編み生地(ポリエステル)。布らしくない速く滑らかな滑り",
+    "base": "特殊構造単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+    "hardness": "mid",
+    "hardness_note": "MID",
+    "sizes": [
+      {
+        "label": "S",
+        "w": 240,
+        "d": 210,
+        "t": 3
+      },
+      {
+        "label": "M",
+        "w": 310,
+        "d": 240,
+        "t": 3
+      },
+      {
+        "label": "L",
+        "w": 420,
+        "d": 330,
+        "t": 3
+      },
+      {
+        "label": "XL",
+        "w": 490,
+        "d": 420,
+        "t": 3
+      },
+      {
+        "label": "XXL",
+        "w": 500,
+        "d": 490,
+        "t": 3
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "数値評価なし。公式選択ガイドの速度区分(Low-Speed / Medium Speed / High Speed の3段階)で High-Speed Surfaces に分類",
+    "humidity": null,
+    "edge": "ステッチ(NINJA FX シリーズは縫製あり。CLASSIC シリーズは縫製なしと公式に記載)",
+    "release": null,
+    "url": "https://artisan-jp.com/global/fx-raiden",
+    "sources": [
+      "https://artisan-jp.com/global/fx-raiden",
+      "https://www.artisan-jp.com/fx-raiden.html",
+      "https://artisan-jp.com/global/selection-guide/",
+      "https://artisan-jp.com/global/products/classic/raiden",
+      "https://artisan-jp.com/global/faq"
+    ],
+    "note": "硬さは XSOFT / SOFT / MID の3種類を公式に販売(XSOFT・SOFT は厚さ 4mm、MID は 3mm)。本エントリは MID のみ。 英語版製品ページは取得に失敗したため、サイズ表は artisan-jp.com の同ページの検索結果抜粋で確認。発売年は公式で確認できず(販売店ツクモは 2018年3月発売と表記)。"
+  },
+  {
+    "id": "artisan-shidenkai-v2-fx-mid",
+    "name": "NINJA FX 紫電改 SHIDENKAI V2 (MID)",
+    "brand": "ARTISAN",
+    "type": "speed",
+    "type_basis": "公式: glass-beads coated, speed focused gaming mousepad / 選択ガイドで High-Speed Surfaces(Glass beads coated extreme speed surface)",
+    "surface": null,
+    "surface_note": "ガラスビーズコーティング。V2 はコーティングを調整し耐久性と止めやすさを向上(公式)。基布の素材は確認できず",
+    "base": null,
+    "hardness": "mid",
+    "hardness_note": "MID",
+    "sizes": [
+      {
+        "label": "S",
+        "w": 240,
+        "d": 210,
+        "t": 3
+      },
+      {
+        "label": "M",
+        "w": 310,
+        "d": 240,
+        "t": 3
+      },
+      {
+        "label": "L",
+        "w": 420,
+        "d": 330,
+        "t": 3
+      },
+      {
+        "label": "XXL",
+        "w": 500,
+        "d": 490,
+        "t": 3
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "数値評価なし。公式選択ガイドの速度区分で High-Speed Surfaces に分類",
+    "humidity": null,
+    "edge": "ステッチ(NINJA FX シリーズは縫製あり。CLASSIC シリーズは縫製なしと公式に記載)",
+    "release": null,
+    "url": "https://artisan-jp.com/global/fx-shidenkai-v2",
+    "sources": [
+      "https://artisan-jp.com/global/fx-shidenkai-v2",
+      "https://artisan-jp.com/global/products/ninja-fx",
+      "https://artisan-jp.com/global/selection-guide/",
+      "https://artisan-jp.com/global/faq"
+    ],
+    "note": "硬さは XSOFT / SOFT / MID の3種類を公式に販売(XSOFT・SOFT は厚さ 4mm、MID は 3mm)。本エントリは MID のみ。 公式で販売終了(在庫限り・再入荷なし、Out of stock)。旧版 紫電改(V1)の公式ページは見つからず。製品ページは取得失敗のため artisan-jp.com の検索結果抜粋で確認。サイズは S/M/L/XXL のみ抜粋で確認(XL は抜粋が途切れ未確認)。中間層・ソールの記載は確認できず。"
+  },
+  {
+    "id": "artisan-hayate-otsu-v2-fx-mid",
+    "name": "NINJA FX 疾風乙 HAYATE-OTSU V2 (MID)",
+    "brand": "ARTISAN",
+    "type": "balance",
+    "type_basis": "公式: versatile, balanced-speed gaming mousepad / best balance between stopping power and fast glide",
+    "surface": "cloth",
+    "surface_note": "ジャガード編み生地(ポリエステル100%、導電糸入り)。公式: Textured Cloth Surface、若干の梨地感",
+    "base": "特殊構造単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+    "hardness": "mid",
+    "hardness_note": "MID",
+    "sizes": [
+      {
+        "label": "S",
+        "w": 240,
+        "d": 210,
+        "t": 3
+      },
+      {
+        "label": "M",
+        "w": 310,
+        "d": 240,
+        "t": 3
+      },
+      {
+        "label": "L",
+        "w": 420,
+        "d": 330,
+        "t": 3
+      },
+      {
+        "label": "XL",
+        "w": 490,
+        "d": 420,
+        "t": 3
+      },
+      {
+        "label": "XXL",
+        "w": 500,
+        "d": 490,
+        "t": 3
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "数値評価なし。公式キーワード: Easy to start and Stop, Moderately Rough Texture。選択ガイドで Medium-Speed Surfaces に分類",
+    "humidity": "公式: 導電糸(帯電防止)で特に低湿度環境でも滑りが安定",
+    "edge": "ステッチ(NINJA FX シリーズは縫製あり。CLASSIC シリーズは縫製なしと公式に記載)",
+    "release": null,
+    "url": "https://artisan-jp.com/global/fx-hayate-otsu-v2",
+    "sources": [
+      "https://artisan-jp.com/global/fx-hayate-otsu-v2",
+      "https://artisan-jp.com/global/fx-hayate-otsu",
+      "https://www.artisan-jp.com/fx-hayate-otsu.html",
+      "https://artisan-jp.com/global/selection-guide/",
+      "https://artisan-jp.com/global/faq"
+    ],
+    "note": "硬さは XSOFT / SOFT / MID の3種類を公式に販売(XSOFT・SOFT は厚さ 4mm、MID は 3mm)。本エントリは MID のみ。 旧版 疾風乙(V1)は公式で販売終了し V2 に置き換え。そのため現行の V2 を収録。生地・中間層・ソールは V1 の日本語公式ページの記載(V2 日本語ページは未確認)。"
+  },
+  {
+    "id": "artisan-hayate-kou-fx-mid",
+    "name": "NINJA FX 疾風甲 HAYATE-KOU (MID)",
+    "brand": "ARTISAN",
+    "type": "balance",
+    "type_basis": "公式: versatile, balanced-speed gaming mousepad / 選択ガイド: A versatile, balanced-speed surface with reinforced stopping power",
+    "surface": "cloth",
+    "surface_note": "ジャガード織り生地(ポリエステル)。適度にシャープで軽い滑り、若干の梨地感",
+    "base": "特殊構造単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+    "hardness": "mid",
+    "hardness_note": "MID",
+    "sizes": [
+      {
+        "label": "S",
+        "w": 240,
+        "d": 210,
+        "t": 3
+      },
+      {
+        "label": "M",
+        "w": 310,
+        "d": 240,
+        "t": 3
+      },
+      {
+        "label": "L",
+        "w": 420,
+        "d": 330,
+        "t": 3
+      },
+      {
+        "label": "XL",
+        "w": 490,
+        "d": 420,
+        "t": 3
+      },
+      {
+        "label": "XXL",
+        "w": 500,
+        "d": 490,
+        "t": 3
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "数値評価なし。選択ガイドで Medium-Speed Surfaces に分類。疾風乙より止めが強く、滑りは中程度(公式)",
+    "humidity": null,
+    "edge": "ステッチ(NINJA FX シリーズは縫製あり。CLASSIC シリーズは縫製なしと公式に記載)",
+    "release": null,
+    "url": "https://artisan-jp.com/global/fx-hayate-kou",
+    "sources": [
+      "https://artisan-jp.com/global/fx-hayate-kou",
+      "https://www.artisan-jp.com/fx-hayate-kou.html",
+      "https://artisan-jp.com/global/products/ninja-fx",
+      "https://artisan-jp.com/global/selection-guide/",
+      "https://artisan-jp.com/global/faq"
+    ],
+    "note": "硬さは XSOFT / SOFT / MID の3種類を公式に販売(XSOFT・SOFT は厚さ 4mm、MID は 3mm)。本エントリは MID のみ。 公式で販売終了(在庫限り・再入荷なし)。英語版製品ページは取得失敗のため、サイズ表は artisan-jp.com の検索結果抜粋で確認。"
+  },
+  {
+    "id": "logitech-g640",
+    "name": "G640",
+    "brand": "Logitech G",
+    "type": null,
+    "type_basis": "公式は speed/control の区分なし。「Moderate surface friction」「低DPIに適度な摩擦」と説明",
+    "surface": "cloth",
+    "surface_note": "布。端から端まで均一な表面テクスチャ、Logitech G センサーに最適化",
+    "base": "ラバー(布と接着)",
+    "hardness": null,
+    "hardness_note": "公式表記なし",
+    "sizes": [
+      {
+        "label": "Large",
+        "w": 460,
+        "d": 400,
+        "t": 3
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "公式の数値・段階評価なし",
+    "humidity": null,
+    "edge": null,
+    "release": null,
+    "url": "https://www.logitechg.com/en-us/shop/p/g640-cloth-gaming-mouse-pad",
+    "sources": [
+      "https://www.logitechg.com/en-us/shop/p/g640-cloth-gaming-mouse-pad",
+      "https://www.logitechg.com/en-us/products/gaming-mouse-pads/g640-cloth-gaming-mouse-pad.943-000088.943-000797.html",
+      "https://www.logitechg.com/en-eu/shop/p/g640-esport-26"
+    ],
+    "note": "公式仕様: 高さ 400mm・幅 460mm・厚さ 3mm・重量 約352g。G640 SE(G502 Anniversary Edition)や Esport LIMITED EDITION など柄違いの限定版あり。縁の処理と発売年は公式で確認できず。"
+  },
+  {
+    "id": "razer-gigantus-v2",
+    "name": "Gigantus V2",
+    "brand": "Razer",
+    "type": "control",
+    "type_basis": "公式選択ガイドで SOFT MATS に分類(Soft: Ideal for playstyles that favor precision and control)。製品自体のコピーは「Soft gaming mouse mat for speed and control」",
+    "surface": "cloth",
+    "surface_note": "Textured micro-weave cloth surface",
+    "base": "高密度ラバーフォーム+滑り止めベース",
+    "hardness": "soft",
+    "hardness_note": "Soft(公式: soft gaming mouse mat)",
+    "sizes": [
+      {
+        "label": "M",
+        "w": 360,
+        "d": 275,
+        "t": 3
+      },
+      {
+        "label": "L",
+        "w": 450,
+        "d": 400,
+        "t": 3
+      },
+      {
+        "label": "XXL",
+        "w": 940,
+        "d": 410,
+        "t": 4
+      },
+      {
+        "label": "3XL",
+        "w": 1200,
+        "d": 550,
+        "t": 4
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "公式の数値・段階評価なし(5段階の Speed Rating は別製品 Gigantus V2 Pro のみ)",
+    "humidity": null,
+    "edge": null,
+    "release": null,
+    "url": "https://www.razer.com/gaming-mouse-mats/razer-gigantus-v2",
+    "sources": [
+      "https://www.razer.com/gaming-mouse-mats/razer-gigantus-v2",
+      "https://mysupport.razer.com/app/answers/detail/a_id/2838/~/at-a-glance:-razer-gigantus-v2-%7C-rz02-03330",
+      "https://www.razer.com/gaming-mouse-mats/find-the-right-fit",
+      "https://www.razer.com/pc/gaming-mouse-mats/gigantus-line"
+    ],
+    "note": "公式は3XLまで4サイズ。寸法は公式で約(approx.)表記。公式 FAQ: V1 より低摩擦で止めも強い。縁の処理は公式で記載なし(Strider との比較 FAQ で Strider は縫製あり、と区別されている)。Gigantus V2 Pro(500x480mm、5段階 Speed Rating)は別製品。"
+  },
+  {
+    "id": "steelseries-qck-heavy",
+    "name": "QcK Heavy",
+    "brand": "SteelSeries",
+    "type": "control",
+    "type_basis": "公式: Exclusive QcK micro-woven cloth for maximum control",
+    "surface": "cloth",
+    "surface_note": "高スレッドカウントのマイクロウーブン布",
+    "base": "厚手の滑り止めラバー",
+    "hardness": null,
+    "hardness_note": "公式表記なし(Extra Thick とのみ)",
+    "sizes": [
+      {
+        "label": "Medium",
+        "w": 320,
+        "d": 270,
+        "t": 6
+      },
+      {
+        "label": "Large",
+        "w": 450,
+        "d": 400,
+        "t": 6
+      },
+      {
+        "label": "XXL",
+        "w": 900,
+        "d": 400,
+        "t": 4
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "公式の数値・段階評価なし",
+    "humidity": "公式: 洗える(耐久性が高く洗浄が容易)。湿気の記載なし",
+    "edge": null,
+    "release": null,
+    "url": "https://steelseries.com/gaming-mousepads/qck-heavy",
+    "sources": [
+      "https://steelseries.com/gaming-mousepads/qck-heavy",
+      "https://steelseries.com/gaming-mousepads/qck-heavy-series",
+      "https://steelseries.com/en-lv/gaming-mousepads/qck-heavy",
+      "https://steelseries.com/en-ee/gaming-mousepads/qck-heavy?color=black&mousepadSize=medium",
+      "https://steelseries.com/gaming-mousepads/qck-heavy?color=white&mousepadSize=xxl",
+      "https://steelseries.com/blog/which-mousepad-is-right-for-you"
+    ],
+    "note": "寸法は steelseries.com の仕様箇条書き(検索結果抜粋)から。直接取得したページには寸法の記載がなかった。XXL の厚さは公式内で食い違い: 仕様箇条書きと White XXL の画像説明は 4mm、他の画像説明は 6mm、公式ブログは「QcK Heavy は 4mm」。L/M は 6mm。色は黒のほか白・マゼンタ等の表記あり。縁の処理は公式で記載なし。"
+  },
+  {
+    "id": "razer-strider",
+    "name": "Strider",
+    "brand": "Razer",
+    "type": "balance",
+    "type_basis": "公式: Hybrid mouse mat / Crafted for the optimal balance of speed and control / Hybrid: Ideal for a balanced playstyle",
+    "surface": "hybrid",
+    "surface_note": "独自の織り目のポリエステル表面(Proprietary Weaved Surface)、防滴",
+    "base": "ラバー(溝付き滑り止め)",
+    "hardness": "mid",
+    "hardness_note": "Mid-to-firm base(中〜硬めのベース)",
+    "sizes": [
+      {
+        "label": "L",
+        "w": 450,
+        "d": 400,
+        "t": 3
+      },
+      {
+        "label": "XXL",
+        "w": 940,
+        "d": 410,
+        "t": 3
+      }
+    ],
+    "speed_rating": null,
+    "stop_rating": null,
+    "rating_note": "公式の数値・段階評価なし",
+    "humidity": "公式: 表面は防滴(Water-resistant)",
+    "edge": "ステッチ(Anti-fraying stitched edges)",
+    "release": null,
+    "url": "https://www.razer.com/ap-en/gaming/mouse/mats/razer-strider",
+    "sources": [
+      "https://www.razer.com/ap-en/gaming/mouse/mats/razer-strider",
+      "https://www2.razer.com/jp-jp/gaming-mouse-mats/razer-strider",
+      "https://mysupport.razer.com/app/answers/detail/a_id/5591/~/at-a-glance:-razer-strider-%7C-rz02-03810",
+      "https://www.razer.com/pc/gaming-mouse-mats/strider-line",
+      "https://www.razer.com/gaming-mouse-mats/find-the-right-fit"
+    ],
+    "note": "公式 FAQ: Gigantus V2 より滑らかで動摩擦が小さく、ベースが硬い。RGB 付きの Strider Chroma(900x390mm、厚さは 4mm/5mm と公式内で表記揺れ)は別製品。発売年は公式で確認できず。"
+  }
+]

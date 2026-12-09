@@ -1,0 +1,83 @@
+  <section class="app-sec" id="diag">
+    <h2>合うタイプを診断する</h2>
+    <form class="pd-q" id="padForm" onsubmit="return false">
+      <fieldset><legend>1. 振り向き(360°回るのにマウスを動かす距離)</legend>
+        <label><input type="radio" name="sens" value="high">25cm 未満(手首中心)</label>
+        <label><input type="radio" name="sens" value="mid" checked>25〜45cm</label>
+        <label><input type="radio" name="sens" value="low">45cm 以上(腕全体)</label>
+        <a class="pd-link" href="/app/aim-turn/">自分の振り向きを計算する →</a>
+      </fieldset>
+      <fieldset><legend>2. よく遊ぶゲーム</legend>
+        <label><input type="radio" name="game" value="tac" checked>VALORANT・CS2 など(止めて撃つ)</label>
+        <label><input type="radio" name="game" value="trk">Apex・オーバーウォッチ・フォートナイトなど(追いかけて撃つ)</label>
+        <label><input type="radio" name="game" value="mix">いろいろ</label>
+      </fieldset>
+      <fieldset><legend>3. 好きな操作感</legend>
+        <label><input type="radio" name="feel" value="stop">ピタッと止めたい</label>
+        <label><input type="radio" name="feel" value="any" checked>どちらでもない・わからない</label>
+        <label><input type="radio" name="feel" value="glide">軽く速く動かしたい</label>
+      </fieldset>
+      <fieldset><legend>4. 手汗・部屋の湿気</legend>
+        <label><input type="radio" name="hum" value="yes">気になる</label>
+        <label><input type="radio" name="hum" value="no" checked>あまり気にならない</label>
+      </fieldset>
+      <fieldset><legend>5. 机の奥行き(パッドを置ける幅)</legend>
+        <label><input type="radio" name="desk" value="350">40cm 未満</label>
+        <label><input type="radio" name="desk" value="500" checked>40〜60cm</label>
+        <label><input type="radio" name="desk" value="9999">60cm 以上</label>
+      </fieldset>
+      <fieldset><legend>6. パッドの硬さ</legend>
+        <label><input type="radio" name="hard" value="soft">やわらかめ</label>
+        <label><input type="radio" name="hard" value="mid">ふつう</label>
+        <label><input type="radio" name="hard" value="hard">かため</label>
+        <label><input type="radio" name="hard" value="any" checked>こだわらない</label>
+      </fieldset>
+    </form>
+    <div class="result pd-result" id="padResult" aria-live="polite"></div>
+    <ol class="pd-rank" id="padRank"></ol>
+    <p class="small">診断は、感度・ゲーム・好みから「止め寄り / 中間 / 滑り寄り」のどれが合いやすいかを出す目安です。同じタイプでも感触は製品ごとに違うので、最後は実際に触ってみるのがいちばん確かです。</p>
+  </section>
+
+  <section class="app-sec">
+    <h2>滑りと止めの位置</h2>
+    <div class="pd-spec" id="padSpectrum"></div>
+    <p class="small">● はメーカーが滑りと止めの両方を段階で公表している製品で、その値から位置を出しています。○ はメーカーの分類(スピード / バランス / コントロール)だけが分かる製品で、その帯の中に並べています。メーカーをまたいだ厳密な比較ではありません。</p>
+  </section>
+
+  <section class="app-sec">
+    <h2>一覧から探す</h2>
+    <div class="pd-filters" id="padFilters">
+      <div class="chips" data-k="type"><button data-v="" aria-pressed="true">すべて</button><button data-v="speed">スピード系</button><button data-v="balance">バランス系</button><button data-v="control">コントロール系</button></div>
+      <div class="chips" data-k="surface"><button data-v="" aria-pressed="true">素材すべて</button><button data-v="cloth">布</button><button data-v="hybrid">ハイブリッド</button><button data-v="glass">ガラス</button><button data-v="plastic">樹脂</button></div>
+      <div class="chips" data-k="hardness"><button data-v="" aria-pressed="true">硬さすべて</button><button data-v="soft">やわらかめ</button><button data-v="mid">ふつう</button><button data-v="hard">かため</button></div>
+    </div>
+    <div class="pd-cards" id="padCards"></div>
+  </section>
+
+  <section class="app-sec" id="padCompareSec">
+    <h2>くらべる</h2>
+    <div class="mc-pick">
+      <label><span class="dot" style="background:#17181C"></span><select id="p0" aria-label="パッド1"></select></label>
+      <label><span class="dot" style="background:#FF5A1F"></span><select id="p1" aria-label="パッド2"></select></label>
+      <label><span class="dot" style="background:#1F6FEB"></span><select id="p2" aria-label="パッド3"></select></label>
+    </div>
+    <div class="mc-view pd-size" id="padSize"></div>
+    <div class="tablewrap mc-specs" id="padTable"></div>
+    <p class="small">大きさの図は、各製品のいちばん大きいサイズを、左上をそろえて重ねたものです(1マス 10cm)。「価格を見る」は広告(アフィリエイトリンク)です。</p>
+  </section>
+
+  <section class="about prose">
+    <h2>スピード系・コントロール系・バランス系の違い</h2>
+    <p><b>コントロール系</b>は表面の抵抗が大きく、マウスを止めたい場所で止めやすいパッドです。細かい照準合わせがしやすい反面、大きく動かすときは少し力が要ります。<b>スピード系</b>は抵抗が小さく、軽い力で速く動かせるので、敵を追い続けるゲームや、大きく振り向く低感度の人に向きます。止めるのは自分の手の役目になります。<b>バランス系</b>はその中間です。</p>
+    <h2>素材と硬さ</h2>
+    <p>布のパッドは種類が多く、湿気や汗で滑りが少し変わります。ハイブリッド(布に樹脂コーティングなど)やガラスは、湿気の影響を受けにくく、滑りが速めのものが多いです。硬さは、やわらかいほどマウスが沈んで止まりやすく、かたいほど軽く滑ります。</p>
+    <p>マウスそのものを選ぶなら<a href="/app/mouse-compare/">マウス比較</a>、感度を決めるなら<a href="/app/aim-turn/">振り向き計算</a>もどうぞ。</p>
+    <h2>データについて</h2>
+    <ul>
+      <li>仕様は各メーカーの公式製品ページ・仕様表で確かめた値です。公式に記載がない項目は「—」にしています。</li>
+      <li>滑り・止めの数値は、メーカーが公表している場合だけ載せています。このサイトで測った値ではありません。</li>
+    </ul>
+  </section>
+
+<script src="js/pads.js"></script>
+<script src="js/pad.js"></script>

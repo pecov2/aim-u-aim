@@ -694,6 +694,8 @@ def build_mice():
                 mice.append(m)
     seen, out = set(), []
     for m in mice:
+        if m["name"].lower().startswith(m["brand"].lower() + " "):
+            m["name"] = m["name"][len(m["brand"]) + 1:]
         if m["id"] not in seen:
             seen.add(m["id"]); out.append(m)
     keep = ["id", "name", "brand", "length", "width", "height", "weight", "shape", "hand", "buttons", "sensor", "dpi_max", "ips_max",

@@ -1,0 +1,49 @@
+  <section id="compareTop">
+    <p class="small">収録 <b id="count">-</b> 機種。最大3つまで重ねて比べられます。</p>
+    <div class="mc-pick">
+      <label><span class="dot" style="background:#17181C"></span><select id="m0" aria-label="マウス1"></select></label>
+      <label><span class="dot" style="background:#FF5A1F"></span><select id="m1" aria-label="マウス2"></select></label>
+      <label><span class="dot" style="background:#1F6FEB"></span><select id="m2" aria-label="マウス3"></select></label>
+    </div>
+  </section>
+
+  <section class="app-sec">
+    <h2>形をくらべる</h2>
+    <div class="tabs three" id="viewTabs" role="tablist" aria-label="見る向き">
+      <button role="tab" data-v="top" aria-selected="true">上から</button>
+      <button role="tab" data-v="side" aria-selected="false">横から</button>
+      <button role="tab" data-v="3d" aria-selected="false">3D</button>
+    </div>
+    <div class="mc-legend" id="legend"></div>
+    <div class="mc-view" id="viewTop"></div>
+    <div class="mc-view" id="viewSide" hidden></div>
+    <div class="mc-view" id="view3d" hidden><canvas id="mc3d" class="mc-3d"></canvas></div>
+    <p class="small">形は、メーカーが公表している長さ・幅・高さと、形のタイプ(左右対称 / 右手用エルゴ)から作った<b>簡易モデル</b>です。大きさの違いはそのまま比べられますが、くびれ・こぶの位置・側面の角度など、実物の細かな形は再現していません。</p>
+  </section>
+
+  <section class="app-sec">
+    <h2>スペックをくらべる</h2>
+    <div class="tablewrap mc-specs" id="specs"></div>
+    <p class="small">「価格を見る」は広告(アフィリエイトリンク)です。オレンジの値は、選んだ中でいちばん軽い・大きい数値です。仕様はメーカー公式の公表値で、ポーリングレートは付属品で出せる最大値です(別売りのレシーバーが必要なものは注記しています)。</p>
+  </section>
+
+  <section class="app-sec">
+    <h2>似た形のマウスを探す</h2>
+    <div class="card"><div class="row"><label for="simBase">いま使っているマウス</label><select id="simBase"></select></div></div>
+    <ol class="sim-list" id="simList"></ol>
+    <p class="small">長さ・幅・高さの近さと、形のタイプ(左右対称 / エルゴ)が同じかどうかで計算した「似ている度」です。持ったときの感覚は、こぶの位置や側面の形でも変わります。</p>
+  </section>
+
+  <section class="about prose">
+    <h2>マウスの大きさの選び方</h2>
+    <p>マウスの大きさは、手の大きさと持ち方で合う・合わないが決まります。今のマウスに不満がないなら、「似た形のマウスを探す」で寸法の近いものから選ぶのが失敗しにくい方法です。持ち方の違いは<a href="/archives/671/">マウスの持ち方3種類</a>で、センサーや DPI の見方は<a href="/archives/2701/">ゲーミングマウスのセンサーの見方</a>で詳しく説明しています。</p>
+    <h2>データについて</h2>
+    <ul>
+      <li>仕様は各メーカーの公式製品ページ・仕様表で確かめた値です。公式に記載がない項目は「—」にしています。</li>
+      <li>同じ機種でも、色や販売地域で重さなどが少し違うことがあります。購入前に公式ページで確かめてください。</li>
+      <li>収録する機種は順に増やしていきます。</li>
+    </ul>
+  </section>
+
+<script src="js/mice.js"></script>
+<script src="js/mc.js"></script>

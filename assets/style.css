@@ -524,3 +524,5 @@ header nav .nav-lag{color:var(--ac)}
 .up-list li{grid-template-columns:52px 1fr auto auto;grid-template-areas:"k n f sh" "k s f sh"}
 .up-shop{grid-area:sh}
 @media (max-width:760px){.up-list li{grid-template-columns:52px 1fr auto;grid-template-areas:"k n f" "k s f" "k sh sh"}.up-shop{margin-top:6px}}
+.mc-view[hidden]{display:none}
+@media (max-width:760px){.mc-tbl tr th:first-child{width:70px;font-size:.74rem;padding:8px 6px}.mc-tbl td,.mc-tbl th{padding:8px}.mc-tbl{font-size:.82rem}}

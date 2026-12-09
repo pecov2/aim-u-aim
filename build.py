@@ -548,6 +548,44 @@ def home(posts):
     write("/", html_.replace("</body>", HOME_JS + "\n</body>"))
 
 
+TOC_JS = """<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+})();
+</script>"""
+
+
+def sidebar(posts, p=None, toc_html=""):
+    """記事ページの右のサイドバー: サイト紹介、ラグ対策(PR)、ツール、同じ分野の記事、セクション、目次(追従)。"""
+    rel = 'rel="sponsored nofollow noopener" target="_blank"'
+    about = (f'<div class="sb sb-about">{logo()}<p>{esc(SITE["tagline"])}</p>'
+             '<a class="sb-guide" href="/aim/">PC設定大全を読む →</a></div>')
+    lag = ('<div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p>'
+           '<p class="sb-lead">Ping・ラグが気になるなら、経路を変えるツールを無料体験で比べる</p>'
+           + "".join(f'<a class="sb-partner" href="{esc(pt["url"])}" {rel}><b>{esc(pt["name"])}</b><span>{esc(pt["catch"])}</span><em>無料体験を試す →</em></a>' for pt in PARTNERS)
+           + '<a class="sb-more" href="/lag/">2つの違いと選び方</a></div>')
+    tools = ('<div class="sb sb-desk"><p class="sb-h">FREE TOOLS</p><ul class="sb-tools">'
+             + "".join(f'<li><a href="{t["url"]}"><span class="sb-ico">{illus.tool_art(t["obj"])}</span><span>{esc(t["name"])}</span></a></li>' for t in TOOLS)
+             + '</ul></div>')
+    sec = p["section"] if p else None
+    pool = [q for q in posts if q is not p and (sec is None or q["section"] == sec)]
+    if p:
+        sc = lambda q: len(set(q["tags"]) & set(p["tags"])) * 2 + len(set(q["categories"]) & set(p["categories"]))
+        pool = sorted(pool, key=lambda q: (-sc(q), q["updated"]), reverse=False)
+    picks = pool[:5]
+    title = f"{SECTIONS[sec][1]}の記事" if sec else "新着記事"
+    lst = (f'<div class="sb sb-desk"><p class="sb-h">{"MORE IN " + SECTIONS[sec][0] if sec else "LATEST"}</p><p class="sb-t">{esc(title)}</p><ol class="sb-list">'
+           + "".join(f'<li><a href="{q["path"]}">{thumb(q, "sb-thumb", 300)}<span>{esc(q["title"])}</span></a></li>' for q in picks) + "</ol></div>")
+    secs = ('<div class="sb"><p class="sb-h">SECTIONS</p><ul class="sb-secs">'
+            + "".join(f'<li><a href="/{k}/">{v[1]}<span>{sum(1 for q in posts if q["section"] == k)}</span></a></li>' for k, v in SECTIONS.items() if k in ACTIVE)
+            + "</ul></div>")
+    sticky = f'<div class="sb-sticky">{toc_html.replace("<details class=\"toc\" open>", "<details class=\"toc sb-toc\" open>")}</div>' if toc_html else ""
+    return f'<aside class="side" aria-label="サイドバー">{about}{lag}{tools}{lst}{secs}{sticky}</aside>'
+
+
 def post_page(p, posts, by_id):
     h = render_body(p["_md"], p, by_id, posts)
     scores = tool_scores(p["_md"])
@@ -584,14 +622,15 @@ def post_page(p, posts, by_id):
                     + ' fetchpriority="high" decoding="async"></figure>')
     upd = f'<span>更新 <time datetime="{p["updated"]}">{fmt_date(p["updated"])}</time></span>' if p["updated"] != p["date"] else ""
     pr = '<p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p>' if p["products"] or "amzn" in p["_md"] else ""
-    body = f"""<article class="post">
-<div class="in p-head">
+    tc = toc(h)
+    body = f"""<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
   <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/{p['section']}/">{sec[1]}</a></nav>
   <h1>{esc(p['title'])}</h1>
   <div class="p-meta">{sec_label(p['section'])}<span>公開 <time datetime="{p['date']}">{fmt_date(p['date'])}</time></span>{upd}</div>
 </div>
-<div class="in p-wrap"><div class="p-main">
-{hero_img or f'<figure class="p-eye p-eye-art">{illus.scene(p["section"], p["id"], 960, 480)}</figure>'}{pr}{toc(h)}
+<div class="p-wrap"><div class="p-main">
+{hero_img or f'<figure class="p-eye p-eye-art">{illus.scene(p["section"], p["id"], 960, 480)}</figure>'}{pr}{tc}
 <div class="prose">
 {h}
 </div>
@@ -600,7 +639,7 @@ def post_page(p, posts, by_id):
 {srcs}
 <div class="p-terms">{cats}{tags}</div>
 </div></div>
-</article>
+</article>{sidebar(posts, p, tc)}</div>
 <section class="in sec">{sec_head("RELATED", "あわせて読みたい")}{grid(rel)}</section>"""
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "datePublished": p["date"],
           "dateModified": p["updated"], "author": {"@type": "Organization", "name": SITE["author"]},
@@ -610,7 +649,7 @@ def post_page(p, posts, by_id):
     extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
     if "twitter-tweet" in h:
         extra += '<script async src="https://platform.twitter.com/widgets.js"></script>\n'
-    write(p["path"], page(p["title"], body, p["description"], p["path"], "article", p.get("image"), extra))
+    write(p["path"], page(p["title"], body, p["description"], p["path"], "article", p.get("image"), extra).replace("</body>", TOC_JS + "\n</body>"))
 
 
 def list_page(title, kicker, lead, posts, path, desc="", sec=None):
@@ -651,8 +690,9 @@ def app_page(t, posts):
 
 def static_page(pg, posts, by_id):
     h = render_body(pg["_md"], pg, by_id, posts)
-    body = (f'<article class="post"><div class="in p-head"><h1>{esc(pg["title"])}</h1></div>'
-            f'<div class="in p-wrap"><div class="p-main">{toc(h)}<div class="prose">{h}</div></div></div></article>')
+    tc = toc(h)
+    body = (f'<div class="in p-layout"><article class="post p-col"><div class="p-head"><h1>{esc(pg["title"])}</h1></div>'
+            f'<div class="p-wrap"><div class="p-main">{tc}<div class="prose">{h}</div></div></div></article>{sidebar(posts, None, tc)}</div>')
     return page(pg["title"], body, pg.get("description", ""), pg["path"])
 
 

@@ -1,0 +1,109 @@
+# PC設定 図鑑(/aim/)の中身。
+# eff: 勝ちへの近さ(1〜3・編集部の目安) / lvl: 難しさ(1=やさしい 2=ふつう 3=上級) / risk: 0=安全 1=注意して 2=上級者向け
+# id は記事、url はツールなど記事以外へのリンク
+chapters:
+  - key: game
+    name: ゲーム内設定
+    en: IN-GAME
+    obj: crosshair
+    lead: 感度・fps・グラフィック。いちばん効いて、いちばんお金がかからない場所です。
+    items:
+      - {id: 1954, name: 感度(ハイセンシ・ローセンシ), eff: 3, lvl: 1, risk: 0, one: DPI・eDPI・振り向きで、自分の感度の土台を決める}
+      - {url: /app/aim-turn/, name: 振り向き計算, obj: crosshair, eff: 3, lvl: 1, risk: 0, one: ゲームが変わっても同じ振り向きに。無料ツール}
+      - {id: 1842, name: フォートナイトが重いとき, eff: 2, lvl: 1, risk: 0, one: 描画モードと設定の見直しで fps を取り戻す}
+      - {id: 1065, name: VALORANT の ini 編集, eff: 1, lvl: 2, risk: 1, one: 設定ファイルで画質を詰める。上書きされる点に注意}
+      - {id: 2034, name: PC で FPS を始める, eff: 2, lvl: 1, risk: 0, one: 必要な PC・デバイスと最初にやる設定}
+  - key: os
+    name: Windows の設定
+    en: WINDOWS
+    obj: monitor
+    lead: 入力遅延と「たまのカクつき」に効くのがここ。安全なものから順に。
+    items:
+      - {id: 153, name: Windows 11 をゲーム向けに, eff: 3, lvl: 1, risk: 0, one: ゲームモード・電源・通知。まず整える基本の設定}
+      - {id: 2776, name: AIM TUNER(無料診断), eff: 3, lvl: 1, risk: 0, one: ゲームに関わる設定を 19 項目まとめて自動で確認}
+      - {id: 1233, name: Windows Update とゲーム, eff: 2, lvl: 1, risk: 0, one: 試合中の再起動・裏の更新を避ける}
+      - {id: 2781, name: スタンバイメモリ, eff: 2, lvl: 1, risk: 0, one: カクつきがメモリ不足かどうかを見分ける}
+      - {id: 119, name: LatencyMon, eff: 2, lvl: 2, risk: 0, one: 遅延の原因になっているドライバーを探す}
+      - {id: 2668, name: Autoruns, eff: 2, lvl: 2, risk: 1, one: 不要な自動起動を止めて、常駐を減らす}
+      - {id: 1243, name: Windows Defender はオフにしない, eff: 1, lvl: 1, risk: 0, one: 守りを残したまま、ゲームを軽くする方法}
+      - {id: 1327, name: 仮想メモリ(ページファイル), eff: 1, lvl: 2, risk: 1, one: 無効にしてはいけない理由と、正しい設定}
+      - {id: 41, name: ISLC, eff: 1, lvl: 2, risk: 1, one: スタンバイリストの解放。効く環境は限られる}
+      - {id: 59, name: ParkControl, eff: 1, lvl: 2, risk: 1, one: CPU コアパーキングと電源プランの調整}
+      - {id: 1339, name: Chris Titus WinUtil, eff: 2, lvl: 3, risk: 2, one: 不要な機能をまとめて整理。必ずバックアップを}
+      - {id: 1720, name: Interrupt Affinity Tool, eff: 1, lvl: 3, risk: 2, one: 割り込みを処理するコアを指定する上級設定}
+      - {id: 149, name: GPU の MSI モード, eff: 1, lvl: 3, risk: 2, one: 割り込みの方式を確かめる。むやみに変えない}
+      - {id: 151, name: レジストリで軽量化, eff: 1, lvl: 3, risk: 2, one: 効くもの・効かないものと、危ない書き換え}
+      - {id: 50, name: CMD コマンドの最適化, eff: 1, lvl: 3, risk: 2, one: bcdedit・netsh。根拠のあるものだけ}
+  - key: parts
+    name: PC パーツ
+    en: HARDWARE
+    obj: chip
+    lead: 買ったパーツの性能を、きちんと出し切れているか。
+    items:
+      - {id: 1372, name: XMP・EXPO, eff: 3, lvl: 2, risk: 1, one: メモリを表示どおりの速度で動かす BIOS 設定}
+      - {id: 1997, name: CPU 温度, eff: 2, lvl: 1, risk: 0, one: 何度まで大丈夫か。熱で性能が落ちていないか}
+      - {id: 2713, name: グラボの選び方, eff: 2, lvl: 1, risk: 0, one: FPS ゲーマー向けの買い時と選び方}
+      - {url: /app/pc/, name: CPU・GPU 相性チェック, obj: chip, eff: 2, lvl: 1, risk: 0, one: ボトルネックと狙える Hz を確かめる無料ツール}
+      - {id: 1266, name: SSD の空き容量, eff: 1, lvl: 1, risk: 0, one: 空きが少ないと遅くなる理由と目安}
+      - {id: 1392, name: USB ポートの選び方, eff: 1, lvl: 1, risk: 0, one: マウス・キーボードをどこに挿すか}
+      - {id: 2745, name: タコ足配線と電源, eff: 1, lvl: 1, risk: 0, one: 電源タップの容量と安全な使い方}
+      - {id: 1951, name: CPU グリス交換, eff: 1, lvl: 2, risk: 1, one: 交換で何が変わるか、効果が出る条件}
+  - key: gfx
+    name: グラフィック・モニター
+    en: GRAPHICS
+    obj: monitor
+    lead: フレームの「速さ」と「安定」。見え方で勝負が決まる場面は多い。
+    items:
+      - {id: 14, name: NVIDIA の設定, eff: 3, lvl: 1, risk: 0, one: 低遅延モードと電源管理。NVIDIA App での設定}
+      - {id: 73, name: 240Hz で 237fps に制限, eff: 3, lvl: 1, risk: 0, one: G-SYNC 時の fps 上限。遅延を増やさない理由}
+      - {id: 1940, name: fps が安定しない, eff: 3, lvl: 1, risk: 0, one: 上限設定と原因の切り分け}
+      - {id: 1741, name: G-SYNC と FreeSync, eff: 2, lvl: 1, risk: 0, one: 違いと FPS での設定方法}
+      - {id: 1784, name: DirectX 11 と 12, eff: 2, lvl: 1, risk: 0, one: ゲーマー向けの選び方}
+      - {id: 2552, name: デュアルモニターのカクつき, eff: 2, lvl: 1, risk: 0, one: 2 画面で fps が落ちるときの直し方}
+      - {url: /app/hz/, name: Hz 比較, obj: monitor, eff: 2, lvl: 1, risk: 0, one: 60Hz と 240Hz の違いを目で見る無料ツール}
+      - {id: 2774, name: 24 インチ競技用モニター, eff: 2, lvl: 1, risk: 0, one: PG248QP と XL2586X+ の比較}
+      - {id: 1362, name: ハードウェアアクセラレーション, eff: 1, lvl: 1, risk: 0, one: ブラウザや Discord の設定はオンかオフか}
+      - {id: 28, name: NVIDIA Profile Inspector, eff: 1, lvl: 3, risk: 2, one: ゲームごとの設定を確認・バックアップする上級ツール}
+  - key: net
+    name: ネットワーク
+    en: NETWORK
+    obj: router
+    lead: Ping・パケットロス・経路。原因の場所を切り分けてから手を打つ。
+    items:
+      - {id: 1869, name: Wi-Fi の 2.4・5・6GHz, eff: 3, lvl: 1, risk: 0, one: 有線にできないときの、いちばんの近道}
+      - {id: 2779, name: パケットロスの調べ方, eff: 3, lvl: 2, risk: 0, one: ping と pathping で、どこで起きているかを探す}
+      - {id: 1192, name: LAN ケーブル, eff: 2, lvl: 1, risk: 0, one: CAT6A と CAT8 の違いと選び方}
+      - {id: 2759, name: Ping は低いのに撃ち負ける, eff: 2, lvl: 1, risk: 0, one: 回線の遅延と PC の遅延の違い}
+      - {id: 2777, name: Apex のラグ対策, eff: 2, lvl: 1, risk: 0, one: データセンター選びと原因の見分け方}
+      - {id: 2778, name: VALORANT のラグ対策, eff: 2, lvl: 1, risk: 0, one: ネットワーク統計の見方と対処}
+      - {id: 1474, name: GearUP Booster, eff: 2, lvl: 1, risk: 0, one: 経路が原因のラグに。無料体験で前後を比べる}
+      - {id: 155, name: ExitLag, eff: 2, lvl: 1, risk: 0, one: マルチパスでパケットロスに強い経路ツール}
+      - {id: 1722, name: DNS Jumper, eff: 1, lvl: 1, risk: 0, one: DNS を変えると Ping は下がるのか}
+      - {id: 2782, name: NIC の詳細設定, eff: 1, lvl: 2, risk: 1, one: 省電力・割り込みモデレーションの見直し}
+      - {id: 2736, name: RSS(受信側スケーリング), eff: 1, lvl: 2, risk: 0, one: 確認方法と、変える必要があるか}
+      - {id: 259, name: TCP Optimizer, eff: 1, lvl: 2, risk: 1, one: 効く場面・効かない場面と元に戻す方法}
+  - key: device
+    name: デバイス・USB
+    en: DEVICE
+    obj: mouse
+    lead: 手に触れるもの。センサー・持ち方・加速が、エイムの再現性を決める。
+    items:
+      - {id: 2780, name: マウス加速, eff: 3, lvl: 1, risk: 0, one: ポインターの精度・ゲーム内加速・Raw Accel の違い}
+      - {url: /app/mouse/, name: マウス診断, obj: mouse, eff: 2, lvl: 1, risk: 0, one: ポーリングレート・チャタリング・DPI を実測する無料ツール}
+      - {id: 2701, name: マウスのセンサー, eff: 2, lvl: 1, risk: 0, one: DPI・IPS・加速度の見方}
+      - {id: 671, name: マウスの持ち方, eff: 2, lvl: 1, risk: 0, one: かぶせ・つかみ・つまみと合う形}
+      - {url: /app/mouse-compare/, name: マウス比較, obj: mouse, eff: 2, lvl: 1, risk: 0, one: 形・サイズ・スペックを重ねて比べる無料ツール}
+      - {url: /app/pad/, name: マウスパッド診断, obj: pad, eff: 2, lvl: 1, risk: 0, one: 自分に合う滑りと止めを探す無料ツール}
+      - {id: 483, name: マウスソール, eff: 1, lvl: 1, risk: 0, one: PTFE・ガラスの違いと選び方}
+      - {id: 1312, name: 直線補正, eff: 1, lvl: 2, risk: 0, one: Angle Snapping の仕組みと向き不向き}
+      - {id: 81, name: Raw Accel, eff: 1, lvl: 3, risk: 2, one: 加速カーブを自分で作る上級ツール}
+      - {id: 147, name: hidusbf, eff: 1, lvl: 3, risk: 2, one: ポーリングレートを変える。署名とリスクに注意}
+  - key: sound
+    name: サウンド
+    en: SOUND
+    obj: headset
+    lead: 足音と方向。聞こえ方を整えると、見る前に気づける。
+    items:
+      - {id: 1815, name: ゲーミングヘッドセット, eff: 2, lvl: 1, risk: 0, one: FPS 向けの選び方}
+      - {id: 910, name: ミックスアンプ, eff: 1, lvl: 1, risk: 0, one: ゲーム音とボイスのバランスを手元で}
+      - {id: 1917, name: マイクの指向性, eff: 1, lvl: 1, risk: 0, one: ボイスチャットで声を届ける}

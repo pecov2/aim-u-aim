@@ -877,6 +877,73 @@ def static_page(pg, posts, by_id):
     return page(pg["title"], body, pg.get("description", ""), pg["path"])
 
 
+ZUKAN_JS = """<script>
+(function(){ /* 図鑑の絞り込み: 章・やさしい・効果が大きい・安全 */
+  var bs=[].slice.call(document.querySelectorAll('.zk-f button')), cards=[].slice.call(document.querySelectorAll('.zk-card')), chs=[].slice.call(document.querySelectorAll('.zk-ch'));
+  var st={ch:'',f:''};
+  function apply(){
+    cards.forEach(function(c){ var ok=(!st.ch||c.dataset.ch===st.ch)&&(!st.f||(st.f==='easy'&&c.dataset.lvl==='1')||(st.f==='big'&&c.dataset.eff==='3')||(st.f==='safe'&&c.dataset.risk==='0')); c.hidden=!ok; });
+    chs.forEach(function(s){ s.hidden=!s.querySelector('.zk-card:not([hidden])'); });
+    document.getElementById('zkCount').textContent=cards.filter(function(c){return !c.hidden}).length;
+  }
+  bs.forEach(function(b){ b.addEventListener('click',function(){ var k=b.dataset.k, v=b.dataset.v; st[k]=st[k]===v?'':v;
+    bs.forEach(function(x){ x.setAttribute('aria-pressed', st[x.dataset.k]===x.dataset.v && x.dataset.v!=='' ? 'true' : (x.dataset.v===''&&!st[x.dataset.k]?'true':'false')); }); apply(); }); });
+})();
+</script>"""
+
+
+def zukan_page(posts, by_id):
+    """PC設定大全(/aim/)を図鑑にする。中身は data/zukan.yml。"""
+    import yaml as _y
+    z = _y.safe_load(open(os.path.join(ROOT, "data", "zukan.yml"), encoding="utf-8"))
+    pg = next((x for x in load_pages() if x["path"] == "/aim/"), {"title": "勝ちに直結するPC設定大全", "description": ""})
+    LV = {1: "やさしい", 2: "ふつう", 3: "上級"}
+    RK = {0: ("安全", "ok"), 1: ("注意して", "warn"), 2: ("上級者向け", "adv")}
+    no = 0
+    chapters, starters = "", []
+    for ch in z["chapters"]:
+        cards = ""
+        for it in ch["items"]:
+            if "id" in it and it["id"] not in by_id:
+                continue
+            no += 1
+            p = by_id.get(it.get("id"))
+            href = p["path"] if p else it["url"]
+            pic = (thumb(p, "zk-pic", 480) if p and p.get("image") else
+                   (illus.scene(p["section"], p["id"], 480, 300) if p else illus.tool_art(it.get("obj", ch["obj"]))))
+            dots = lambda n: "".join(f'<i class="{"on" if i < n else ""}"></i>' for i in range(3))
+            rk = RK[it["risk"]]
+            kind = "記事" if p else "無料ツール"
+            card = (f'<a class="zk-card" href="{href}" data-ch="{ch["key"]}" data-eff="{it["eff"]}" data-lvl="{it["lvl"]}" data-risk="{it["risk"]}">'
+                    f'<span class="zk-no">No.{no:03d}</span><span class="zk-kind">{kind}</span>'
+                    f'<span class="zk-img">{pic}</span><span class="zk-name">{esc(it["name"])}</span><span class="zk-one">{esc(it["one"])}</span>'
+                    f'<span class="zk-stats"><span><em>効果</em><b class="zk-dots">{dots(it["eff"])}</b></span>'
+                    f'<span><em>難しさ</em><b>{LV[it["lvl"]]}</b></span>'
+                    f'<span><em>安全</em><b class="zk-rk zk-{rk[1]}">{rk[0]}</b></span></span></a>')
+            cards += card
+            if it["eff"] == 3 and it["lvl"] == 1 and it["risk"] == 0:
+                starters.append((no, it, href))
+        chapters += (f'<section class="zk-ch" id="ch-{ch["key"]}"><div class="zk-ch-h"><span class="zk-ch-ico">{illus.tool_art(ch["obj"])}</span>'
+                     f'<div><p class="kick">CHAPTER · {ch["en"]}</p><h2>{esc(ch["name"])}</h2><p>{esc(ch["lead"])}</p></div></div>'
+                     f'<div class="zk-grid">{cards}</div></section>')
+    start = "".join(f'<a href="{h}"><span>No.{n:03d}</span><b>{esc(it["name"])}</b></a>' for n, it, h in starters)
+    chips = '<button type="button" data-k="ch" data-v="" aria-pressed="true">すべて</button>' + "".join(
+        f'<button type="button" data-k="ch" data-v="{c["key"]}" aria-pressed="false">{esc(c["name"])}</button>' for c in z["chapters"])
+    chips2 = ('<button type="button" data-k="f" data-v="" aria-pressed="true">条件なし</button>'
+              '<button type="button" data-k="f" data-v="big" aria-pressed="false">効果が大きい</button>'
+              '<button type="button" data-k="f" data-v="easy" aria-pressed="false">やさしい</button>'
+              '<button type="button" data-k="f" data-v="safe" aria-pressed="false">安全なものだけ</button>')
+    body = (f'<section class="zk-hero"><div class="in"><p class="kick">THE PC SETTINGS ENCYCLOPEDIA</p><h1>{esc(pg["title"])}<span>図鑑</span></h1>'
+            f'<p class="zk-lead">FPS で勝つための PC 設定を、{no} 種類の図鑑にしました。それぞれに「効果」「難しさ」「安全」をつけています。'
+            '迷ったら、効果が大きくてやさしく安全な「まずはここから」の設定から順に試してください。効果は環境によって違うので、星の数は編集部の目安です。</p>'
+            f'<div class="zk-start"><p>まずはここから</p><div>{start}</div></div></div></section>'
+            f'<div class="in zk-body"><div class="zk-f" role="group" aria-label="絞り込み"><div>{chips}</div><div>{chips2}</div><p class="zk-count"><b id="zkCount">{no}</b> 種類</p></div>'
+            f'{chapters}'
+            '<p class="zk-note">「安全」の見かた: 安全=元に戻すのが簡単で壊れる心配がない / 注意して=手順どおりなら安全、変える前に元の値を控える / 上級者向け=復元ポイントを作ってから、意味が分かる人だけ。</p></div>')
+    html_ = page(pg["title"], body, pg.get("description", ""), "/aim/")
+    write("/aim/", html_.replace("</body>", ZUKAN_JS + "\n</body>"))
+
+
 def contact_page():
     if SITE["contact"]:
         inner = f'<p>お問い合わせは、下のフォームからお送りください。</p><p class="btn-wrap"><a class="btn" href="{esc(SITE["contact"])}" rel="noopener" target="_blank">お問い合わせフォーム<span>→</span></a></p>'
@@ -949,6 +1016,7 @@ def build():
     for pg in load_pages():
         write(pg["path"], static_page(pg, posts, by_id))
         urls.append((pg["path"], None))
+    zukan_page(posts, by_id)   # /aim/ は図鑑で上書きする
     write("/contact/", contact_page())
     build_mice()
     build_pads()

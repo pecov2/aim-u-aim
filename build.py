@@ -11,6 +11,8 @@
         pc/ fps/ network/ device/ journal/, aim/, privacy/, feed.xml, sitemap.xml
 """
 import glob, hashlib, html, json, os, re, shutil, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import illus  # noqa: E402
 from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime
 from urllib.parse import quote
@@ -177,24 +179,30 @@ def webp(src):
 
 
 def thumb(p, cls="thumb", want=480, eager=False):
+    """記事の絵。写真があれば写真、なければセクションに合うイラスト。"""
     src = thumb_src(p, want)
     if src:
         load = 'fetchpriority="high"' if eager else 'loading="lazy"'
         return f'<div class="{cls}"><img src="{esc(webp(src))}" alt="" {load} decoding="async"></div>'
-    s = p["section"]
-    return f'<div class="{cls} thumb-none" data-sec="{s}">{icon(s, "thumb-ico")}<span>{SECTIONS[s][0]}</span></div>'
+    return f'<div class="{cls} thumb-art">{illus.scene(p["section"], p["id"])}</div>'
 
 
 def sec_label(key, link=True):
-    inner = f'<span class="lbl" data-sec="{key}">{SECTIONS[key][0]}</span>'
+    inner = f'<span class="lbl" data-sec="{key}">{SECTIONS[key][1]}</span>'
     return f'<a class="lbl-a" href="/{key}/">{inner}</a>' if link else inner
 
 
 def card(p, big=False):
-    return (f'<article class="card{" card-big" if big else ""}"><a class="card-a" href="{p["path"]}">{thumb(p, want=768 if big else 480, eager=big)}'
-            f'<div class="card-b"><div class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["date"]}">{fmt_date(p["date"])}</time></div>'
+    """マガジン風の記事カード: 色つきの形の上に絵、大きな「“」、タイトル。"""
+    col = illus.SEC_COLOR[p["section"]]
+    blob = illus.blob_path(f"card{p['id']}", 54, 54, 58, 56, n=6, wob=.12)
+    return (f'<article class="card{" card-big" if big else ""}" style="--c:{col}"><a class="card-a" href="{p["path"]}">'
+            f'<div class="card-art"><svg class="card-blob" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="{blob}"/></svg>'
+            f'{thumb(p, want=768 if big else 480, eager=big)}</div>'
+            f'<div class="card-b"><span class="card-q" aria-hidden="true">“</span>'
             f'<h3 class="card-t">{esc(p["title"])}</h3>'
-            + (f'<p class="card-d">{esc(p["description"][:80])}…</p>' if big else "") +
+            + (f'<p class="card-d">{esc(p["description"][:90])}…</p>' if big else "") +
+            f'<div class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["date"]}">{fmt_date(p["updated"])}</time></div>'
             '</div></a></article>')
 
 
@@ -330,24 +338,32 @@ CSS_V = hashlib.md5(open(os.path.join(ROOT, "assets", "style.css"), "rb").read()
 ACTIVE = set(SECTIONS)   # 記事が1本以上あるセクション(build で決まる)
 
 
+def logo():
+    return ('<a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">'
+            f'<path d="{illus.blob_path("logo", 20, 20, 18, 17, n=6, wob=.1)}" fill="{illus.Y}"/>'
+            f'<circle cx="20" cy="20" r="9" fill="#fff" stroke="{illus.INK}" stroke-width="2.6"/>'
+            f'<path d="M20 5v8M20 27v8M5 20h8M27 20h8" stroke="{illus.INK}" stroke-width="2.6" stroke-linecap="round"/>'
+            f'<circle cx="20" cy="20" r="2.4" fill="{illus.INK}"/></svg><span class="logo-t">AIM<b>UNIVERSITY</b></span></a>')
+
+
 def header():
-    nav = "".join(f'<a href="/{k}/">{lab}</a>' for k, lab in [("pc", "PC Settings"), ("fps", "FPS"), ("network", "Network"), ("device", "Device"), ("journal", "Journal")] if k in ACTIVE)
+    nav = "".join(f'<a href="/{k}/" style="--c:{illus.SEC_COLOR[k]}">{v[1]}</a>' for k, v in SECTIONS.items() if k in ACTIVE)
     return f"""<header class="site"><div class="in">
-  <a class="logo" href="/" aria-label="{SITE['name']} トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
-  <nav aria-label="メイン">{nav}<a href="/aim/" class="nav-guide">設定大全</a></nav>
+  {logo()}
+  <nav aria-label="メイン">{nav}<a href="/aim/" class="nav-guide">PC設定大全</a></nav>
 </div></header>"""
 
 
 def footer():
     secs = "".join(f'<li><a href="/{k}/">{v[1]}</a></li>' for k, v in SECTIONS.items() if k in ACTIVE)
     x = f'<li><a href="{esc(SITE["x"])}" rel="noopener" target="_blank">X</a></li>' if SITE["x"] else ""
-    return f"""<footer class="site"><div class="in f-grid">
-  <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
+    return f"""<footer class="site"><svg class="f-wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C150 10 300 10 450 30S750 60 900 34 1100 8 1200 24V60H0Z"/></svg><div class="f-bg"><div class="in f-grid">
+  <div class="f-about">{logo()}
     <p>{esc(SITE['tagline'])}</p></div>
   <div><h2>SECTIONS</h2><ul>{secs}</ul></div>
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li>{x}</ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="{esc(SITE['portal'])}">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
-</div><p class="copy">&copy; {datetime.now(JST).year} AIM UNIVERSITY</p></footer>"""
+</div><p class="copy">&copy; {datetime.now(JST).year} AIM UNIVERSITY</p></div></footer>"""
 
 
 def page(title, body, desc="", path="/", og_type="website", image=None, extra_head=""):
@@ -374,13 +390,13 @@ def page(title, body, desc="", path="/", og_type="website", image=None, extra_he
 <meta property="og:url" content="{esc(url)}">
 <meta property="og:site_name" content="{SITE['name']}">
 {img}<meta name="twitter:card" content="{'summary_large_image' if image else 'summary'}">
-<meta name="theme-color" content="#0b0d10">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{SITE['name']}" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v={CSS_V}">
 {ga}{ads}{extra_head}</head>
 <body>
@@ -405,25 +421,32 @@ def write(path, text):
 
 
 # ---------- 各ページ ----------
+def sec_head(kicker, title, more="", badge=""):
+    m = f'<a class="more" href="{more[0]}">{more[1]} →</a>' if more else ""
+    return f'<div class="sec-h">{badge}<div><p class="kick">{kicker}</p><h2>{title}</h2></div>{m}</div>'
+
+
 def home(posts):
-    latest = posts[:7]
-    hero = f"""<section class="hero"><div class="in">
-  <p class="hero-k">{SITE['catch']}</p>
-  <h1 class="hero-t">AIM<br>UNIVERSITY</h1>
-  <p class="hero-d">撃ち勝つ環境は、設定で作る。<br>PC設定・回線・デバイスを、勝ちに直結する順番で。</p>
-  <div class="hero-nav">{"".join(f'<a href="/{k}/">{icon(k)}<span>{v[0]}</span><small>{v[1]}</small></a>' for k, v in SECTIONS.items() if k != "journal")}</div>
-</div><svg class="hero-x" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="90"/><path d="M200 20v120M200 260v120M20 200h120M260 200h120"/></svg></section>"""
-    lead = f"""<section class="in sec"><div class="sec-h"><p class="kick">LATEST</p><h2>新着記事</h2><a class="more" href="/archives/">すべての記事 →</a></div>
-<div class="lead">{card(latest[0], big=True)}<div class="grid grid-side">{"".join(card(p) for p in latest[1:7])}</div></div></section>"""
-    guide = f"""<section class="in sec"><a class="guide" href="/aim/"><span class="kick">COMPLETE GUIDE</span><span class="guide-t">勝ちに直結する<br>PC設定大全</span><span class="guide-d">ゲーム内設定・Windows・パーツ・グラフィック・ネットワーク・デバイス・サウンド。プロが最初に詰める基礎を、順番にまとめました。</span><span class="guide-go">設定大全を読む →</span></a></section>"""
+    hero = f"""<section class="hero"><div class="in hero-in">
+  <div class="hero-txt">
+    <p class="hero-k">FPS × PC SETTINGS MAGAZINE</p>
+    <h1 class="hero-t">撃ち勝つ環境は、<br><span class="mk">設定</span>で作る。</h1>
+    <p class="hero-d">PC設定・回線・デバイスを、勝ちに直結する順番で。理由までわかる、FPSのための教科書です。</p>
+    <div class="hero-nav">{"".join(f'<a href="/{k}/" style="--c:{illus.SEC_COLOR[k]}">{illus.section_badge(k, 40)}<span>{v[1]}</span></a>' for k, v in SECTIONS.items() if k in ACTIVE)}</div>
+  </div>
+  <div class="hero-art">{illus.hero()}</div>
+</div></section>"""
+    pick = f"""<section class="in sec">{sec_head("PICK UP", "いま読まれている記事", ("/archives/", "すべての記事"))}
+<div class="lead">{card(posts[0], big=True)}<div class="grid grid-side">{"".join(card(p) for p in posts[1:5])}</div></div></section>"""
+    guide = f"""<section class="in sec"><a class="guide" href="/aim/"><div class="guide-txt"><span class="kick">COMPLETE GUIDE</span><span class="guide-t">勝ちに直結する<br>PC設定大全</span><span class="guide-d">ゲーム内設定・Windows・パーツ・グラフィック・ネットワーク・デバイス・サウンド。プロが最初に詰める基礎を、順番にまとめました。</span><span class="btn">設定大全を読む<span>→</span></span></div><div class="guide-art">{illus.guide_art()}</div></a></section>"""
     secs = ""
     for k, v in SECTIONS.items():
         ps = [p for p in posts if p["section"] == k]
         if not ps:
             continue
-        secs += (f'<section class="in sec" id="{k}"><div class="sec-h"><p class="kick">{icon(k)}{v[0]}</p><h2>{v[1]}</h2>'
-                 f'<a class="more" href="/{k}/">{len(ps)}本の記事 →</a></div><p class="sec-d">{v[2]}</p>{grid(ps[:4])}</section>')
-    body = hero + lead + guide + secs
+        secs += (f'<section class="in sec" id="{k}">{sec_head(v[0], v[1], (f"/{k}/", f"{len(ps)}本の記事"), illus.section_badge(k, 64))}'
+                 f'<p class="sec-d">{v[2]}</p>{grid(ps[:4])}</section>')
+    body = hero + pick + guide + secs
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": SITE["url"] + "/"}
     write("/", page(SITE["name"], body, path="/", extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'))
 
@@ -436,34 +459,34 @@ def post_page(p, posts, by_id):
     rel = [q for q in posts if q is not p and q["section"] == p["section"]]
     shared = lambda q: len(set(q["tags"]) & set(p["tags"])) * 2 + len(set(q["categories"]) & set(p["categories"]))
     rel = sorted(rel, key=lambda q: (-shared(q), q["date"]), reverse=False)[:6]
-    src = ""
+    srcs = ""
     if p["sources"]:
-        src = '<section class="sources"><h2>参考にした情報</h2><ul>' + "".join(
+        srcs = '<section class="sources"><h2>参考にした情報</h2><ul>' + "".join(
             f'<li><a href="{esc(s["url"])}" rel="noopener" target="_blank">{esc(s.get("title") or s["url"])}</a></li>' for s in p["sources"]) + "</ul></section>"
     hero_img = ""
     if p.get("image"):
-        src = thumb_src(p, 1000)
-        wh = img_size(src)
-        hero_img = (f'<figure class="p-eye"><img src="{esc(webp(src))}" alt=""' + (f' width="{wh[0]}" height="{wh[1]}"' if wh else "")
+        isrc = thumb_src(p, 1000)
+        wh = img_size(isrc)
+        hero_img = (f'<figure class="p-eye"><img src="{esc(webp(isrc))}" alt=""' + (f' width="{wh[0]}" height="{wh[1]}"' if wh else "")
                     + ' fetchpriority="high" decoding="async"></figure>')
     upd = f'<span>更新 <time datetime="{p["updated"]}">{fmt_date(p["updated"])}</time></span>' if p["updated"] != p["date"] else ""
     pr = '<p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p>' if p["products"] or "amzn" in p["_md"] else ""
     body = f"""<article class="post">
 <div class="in p-head">
-  <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/{p['section']}/">{sec[0]}</a></nav>
+  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/{p['section']}/">{sec[1]}</a></nav>
   <h1>{esc(p['title'])}</h1>
   <div class="p-meta">{sec_label(p['section'])}<span>公開 <time datetime="{p['date']}">{fmt_date(p['date'])}</time></span>{upd}</div>
 </div>
 <div class="in p-wrap"><div class="p-main">
-{hero_img}{pr}{toc(h)}
+{hero_img or f'<figure class="p-eye p-eye-art">{illus.scene(p["section"], p["id"], 960, 480)}</figure>'}{pr}{toc(h)}
 <div class="prose">
 {h}
 </div>
-{src}
+{srcs}
 <div class="p-terms">{cats}{tags}</div>
 </div></div>
 </article>
-<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div>{grid(rel)}</section>"""
+<section class="in sec">{sec_head("RELATED", "あわせて読みたい")}{grid(rel)}</section>"""
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "datePublished": p["date"],
           "dateModified": p["updated"], "author": {"@type": "Organization", "name": SITE["author"]},
           "mainEntityOfPage": SITE["url"] + p["path"]}
@@ -475,7 +498,7 @@ def post_page(p, posts, by_id):
     write(p["path"], page(p["title"], body, p["description"], p["path"], "article", p.get("image"), extra))
 
 
-def list_page(title, kicker, lead, posts, path, desc=""):
+def list_page(title, kicker, lead, posts, path, desc="", sec=None):
     n = SITE["per_page"]
     pages = max(1, -(-len(posts) // n))
     for i in range(pages):
@@ -485,7 +508,8 @@ def list_page(title, kicker, lead, posts, path, desc=""):
         if pages > 1:
             nav = '<nav class="pager">' + "".join(
                 f'<a href="{path if j == 0 else f"{path}page/{j + 1}/"}"{" aria-current=page" if j == i else ""}>{j + 1}</a>' for j in range(pages)) + "</nav>"
-        body = (f'<section class="in list-h"><p class="kick">{kicker}</p><h1>{esc(title)}</h1>'
+        badge = illus.section_badge(sec, 84) if sec else ""
+        body = (f'<section class="in list-h">{badge}<p class="kick">{kicker}</p><h1>{esc(title)}</h1>'
                 + (f'<p class="sec-d">{esc(lead)}</p>' if lead else "") + f'<p class="count">{len(posts)}本の記事</p></section>'
                 f'<section class="in sec">{grid(chunk)}{nav}</section>')
         write(pth, page(title if i == 0 else f"{title}({i + 1}ページ目)", body, desc or lead, pth))
@@ -558,7 +582,7 @@ def build():
         ps = [p for p in posts if p["section"] == k]
         if not ps:
             continue
-        list_page(v[1], v[0], v[2], ps, f"/{k}/")
+        list_page(v[1], v[0], v[2], ps, f"/{k}/", sec=k)
         urls.append((f"/{k}/", None))
     # WordPress 時代のカテゴリーとタグの URL をそのまま残す
     for slug in sorted({c for p in posts for c in p["categories"]}):

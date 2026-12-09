@@ -21,7 +21,7 @@
   function record(key, score, detail) {
     (mem[key] = mem[key] || []).push({ t: Date.now(), s: score, d: detail });
     if (mem[key].length > 50) mem[key] = mem[key].slice(-50);
-    var ok = save(mem); renderRecords(); return ok;
+    var ok = save(mem); renderRecords(); renderShare(); return ok;
   }
   function best(key) {
     var a = mem[key] || []; if (!a.length) return null;
@@ -221,6 +221,79 @@
     }).join('');
   }
 
+
+  /* ---------- 共有 ---------- */
+  var SK = { reaction: 'r', tracking: 't', flick: 'f', precision: 'p' };
+  function bestAll() { var o = {}; Object.keys(TESTS).forEach(function (k) { var b = best(k); if (b) o[k] = b.s; }); return o; }
+  function shareUrl(o) {
+    var q = Object.keys(o).map(function (k) { return SK[k] + o[k]; }).join('_');
+    return location.origin + location.pathname + '?s=' + q;
+  }
+  function parseShare() {
+    var q = new URLSearchParams(location.search).get('s'); if (!q) return null;
+    var o = {};
+    q.split('_').forEach(function (part) {
+      var k = Object.keys(SK).filter(function (x) { return SK[x] === part[0]; })[0], v = parseFloat(part.slice(1));
+      if (k && isFinite(v) && v >= 0 && v < 100000) o[k] = v;
+    });
+    return Object.keys(o).length ? o : null;
+  }
+  function shareText(o) {
+    return 'エイムテストの自己ベスト\n' + Object.keys(TESTS).filter(function (k) { return o[k] != null; }).map(function (k) { return TESTS[k].name + ' ' + TESTS[k].fmt(o[k]); }).join(' / ') + '\n#AIMUNIVERSITY';
+  }
+  function card(o) {
+    var c = document.createElement('canvas'), w = 1200, h = 630; c.width = w; c.height = h;
+    var x = c.getContext('2d');
+    x.fillStyle = '#fff'; x.fillRect(0, 0, w, h);
+    x.fillStyle = INK; x.fillRect(0, 0, w, 14); x.fillStyle = AC; x.fillRect(0, 14, 260, 6);
+    x.font = '700 22px ui-monospace,Menlo,monospace'; x.fillStyle = MUTE; x.fillText('AIM UNIVERSITY ・ AIM TEST', 60, 80);
+    x.font = '900 64px "Archivo","Noto Sans JP",system-ui,sans-serif'; x.fillStyle = INK; x.fillText('エイムテスト 自己ベスト', 60, 160);
+    Object.keys(TESTS).forEach(function (k, i) {
+      var cx = 60 + (i % 2) * 560, cy = 230 + Math.floor(i / 2) * 170;
+      x.strokeStyle = '#E3E0DA'; x.lineWidth = 2; x.strokeRect(cx, cy, 520, 140);
+      x.font = '800 26px "Noto Sans JP",system-ui,sans-serif'; x.fillStyle = MUTE; x.fillText(TESTS[k].name, cx + 28, cy + 46);
+      x.font = '900 64px "Archivo","Noto Sans JP",system-ui,sans-serif'; x.fillStyle = o[k] != null ? AC : '#CFCBC2';
+      x.fillText(o[k] != null ? TESTS[k].fmt(o[k]) : '—', cx + 28, cy + 114);
+    });
+    x.font = '700 22px ui-monospace,Menlo,monospace'; x.fillStyle = MUTE; x.fillText('aim.u-aim.com/app/aim-test/', 60, h - 30);
+    return c;
+  }
+  function renderShare() {
+    var o = bestAll(), has = Object.keys(o).length;
+    $('atShare').hidden = !has;
+    if (!has) return;
+    var url = shareUrl(o);
+    $('atShareUrl').value = url;
+    $('atShareX').href = 'https://x.com/intent/post?text=' + encodeURIComponent(shareText(o)) + '&url=' + encodeURIComponent(url);
+    $('atShareNative').hidden = !navigator.share;
+  }
+  function showShared() {
+    var o = parseShare(); if (!o) return;
+    var mine = bestAll();
+    $('atShared').hidden = false;
+    $('atSharedBody').innerHTML = Object.keys(TESTS).filter(function (k) { return o[k] != null; }).map(function (k) {
+      var t = TESTS[k], m = mine[k], cmp = '';
+      if (m != null) { var win = t.lower ? m < o[k] : m > o[k]; cmp = '<small>あなた ' + t.fmt(m) + (m === o[k] ? '(同じ)' : win ? '(勝ち)' : '(負け)') + '</small>'; }
+      return '<div><span>' + t.name + '</span><b>' + t.fmt(o[k]) + '</b>' + cmp + '</div>';
+    }).join('');
+  }
+  $('atShareCopy').addEventListener('click', function () {
+    var b = this, v = $('atShareUrl').value;
+    (navigator.clipboard ? navigator.clipboard.writeText(v) : Promise.reject()).then(function () { b.textContent = 'コピーしました'; }, function () { $('atShareUrl').select(); b.textContent = '選択しました'; });
+    setTimeout(function () { b.textContent = 'リンクをコピー'; }, 2000);
+  });
+  $('atShareImg').addEventListener('click', function () {
+    var a = document.createElement('a'); a.download = 'aim-test.png'; a.href = card(bestAll()).toDataURL('image/png'); a.click();
+  });
+  $('atShareNative').addEventListener('click', function () {
+    var o = bestAll(), url = shareUrl(o);
+    card(o).toBlob(function (blob) {
+      var data = { title: 'エイムテスト', text: shareText(o), url: url };
+      try { var f = new File([blob], 'aim-test.png', { type: 'image/png' }); if (navigator.canShare && navigator.canShare({ files: [f] })) data.files = [f]; } catch (e) {}
+      navigator.share(data).catch(function () {});
+    });
+  });
+
   /* ---------- 操作 ---------- */
   function pos(e) { var r = cv.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; mouse.in = mouse.x >= 0 && mouse.y >= 0 && mouse.x <= W && mouse.y <= H; }
   cv.addEventListener('pointermove', pos);
@@ -240,10 +313,10 @@
   var armed = false;
   $('atReset').addEventListener('click', function () {
     if (!armed) { armed = true; this.textContent = 'もう一度押すと全部消えます'; var me = this; setTimeout(function () { armed = false; me.textContent = '記録をすべて消す'; }, 3000); return; }
-    mem = {}; save(mem); renderRecords(); armed = false; this.textContent = '記録をすべて消す';
+    mem = {}; save(mem); renderRecords(); renderShare(); armed = false; this.textContent = '記録をすべて消す';
   });
   $('atFull').addEventListener('click', function () { var el = $('atWrap'); (el.requestFullscreen || el.webkitRequestFullscreen || function () {}).call(el); });
   addEventListener('resize', function () { var c = cur; resize(); if (c && !done) { /* 途中で大きさが変わったらやり直し */ stop(); idle(); } });
   document.addEventListener('fullscreenchange', function () { setTimeout(resize, 50); });
-  resize(); renderRecords();
+  resize(); renderRecords(); renderShare(); showShared();
 })();

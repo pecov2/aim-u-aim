@@ -1,3 +1,9 @@
+  <section class="app-sec at-shared" id="atShared" hidden>
+    <h2>共有された記録</h2>
+    <div class="at-shared-body" id="atSharedBody"></div>
+    <p class="small">同じテストをやって、自分の記録と比べてみましょう。結果はこのページの下の「自分の記録」にたまります。</p>
+  </section>
+
   <section class="app-sec">
     <div class="tabs four" id="atTabs" role="tablist" aria-label="テストの種類">
       <button role="tab" data-t="reaction" aria-selected="true">反応速度</button>
@@ -15,6 +21,16 @@
   <section class="app-sec">
     <h2>自分の記録</h2>
     <div class="at-recs" id="atRecords"></div>
+    <div class="at-share" id="atShare" hidden>
+      <p class="at-share-h">自己ベストを共有する</p>
+      <div class="at-share-row"><input type="text" id="atShareUrl" readonly aria-label="共有リンク"><button type="button" class="kb-sub" id="atShareCopy">リンクをコピー</button></div>
+      <div class="at-share-row">
+        <a class="at-x" id="atShareX" href="#" target="_blank" rel="noopener">X でポストする</a>
+        <button type="button" class="kb-sub" id="atShareImg">画像を保存</button>
+        <button type="button" class="kb-sub" id="atShareNative" hidden>ほかのアプリで共有</button>
+      </div>
+      <p class="small">リンクを開いた人には、あなたの自己ベストが表示され、自分の記録と比べられます。リンクに入るのはスコアの数字だけです。</p>
+    </div>
     <p class="small">記録は、このブラウザの中にだけ保存されます(サーバーには送りません)。ブラウザのデータを消したり、別の端末・ブラウザで開いたりすると表示されません。<button type="button" class="at-reset" id="atReset">記録をすべて消す</button></p>
   </section>
 

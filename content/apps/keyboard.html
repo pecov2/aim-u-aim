@@ -1,0 +1,40 @@
+  <section class="app-sec">
+    <div class="kb-bar">
+      <button type="button" class="btn" id="kbStart">テストを始める</button>
+      <button type="button" class="kb-sub" id="kbReset">リセット</button>
+      <span class="small" id="kbHint">「テストを始める」を押すと、キー入力を受け付けます。</span>
+    </div>
+    <div class="kb-area" id="kbArea">
+      <div class="kb-board" id="kbBoard"></div>
+      <p class="kb-legend"><span class="kb-k on">押している</span><span class="kb-k seen">反応した</span><span class="kb-k">まだ</span></p>
+    </div>
+
+    <div class="kb-stats">
+      <div class="card"><span class="lbl">いま押しているキー</span><b id="kbNow">0</b></div>
+      <div class="card"><span class="lbl">同時押しの最大</span><b id="kbMax">0</b><small id="kbMaxSet">—</small></div>
+      <div class="card"><span class="lbl">反応したキーの数</span><b id="kbSeen">0</b></div>
+      <div class="card"><span class="lbl">押していた時間(平均)</span><b id="kbHold">—</b></div>
+    </div>
+    <div class="card kb-chat" id="kbChatBox"><span class="lbl">チャタリングの疑い(離してから 30ms 以内に同じキーが入力された)</span><p id="kbChat">なし</p></div>
+
+    <h2>連打テスト</h2>
+    <div class="kb-rapid"><button type="button" class="kb-sub" id="kbRapid">5 秒間の連打を測る</button><span id="kbRapidOut">好きなキー(1つでも複数でも)を 5 秒間連打します。</span></div>
+
+    <h2>入力の記録</h2>
+    <ol class="kb-log" id="kbLog"></ol>
+    <p class="small">「+○ms」は、1 つ前の入力からの間隔です。ブラウザが受け取った時刻なので、キーボード内部の遅延は含まれていません。</p>
+  </section>
+
+  <section class="about prose">
+    <h2>チェックのしかた</h2>
+    <ul>
+      <li><b>全部のキーが反応するか</b>: キーを 1 つずつ押して、灰色(反応した)に変わるか見ます。変わらないキーは、故障か、配列(US / JIS)の違いです。</li>
+      <li><b>同時押し(N キーロールオーバー)</b>: ゲームでよく使う組み合わせ(W + A + Shift + Space、W + D + Ctrl + C など)を同時に押して、全部が光るか確かめます。途中で増えなくなる数が、そのキーボードで同時に送れるキーの数です。安いキーボードは、特定の組み合わせだけ 3 キー目が入らないことがあります(ゴースト対策の制限)。</li>
+      <li><b>チャタリング</b>: 1 回しか押していないのに 2 回入力される故障です。疑いが続けて出るキーは、スイッチの清掃や交換、メーカーのソフトでチャタリング対策(デバウンス)の時間を延ばすことで直ることがあります。</li>
+    </ul>
+    <h2>入力遅延について</h2>
+    <p>キーボードの入力遅延は、キーの読み取り(スキャン)、チャタリング対策の待ち時間、USB で PC に送る間隔(ポーリングレート)などの合計です。どれもキーボードの中や USB の部分で起きるので、ブラウザからは測れません。ラピッドトリガーやポーリングレートの設定は、メーカーのソフトで確かめてください。このページの「押していた時間」や「連打」は、自分の押し方のくせを知る目安として使えます。</p>
+    <p>反応の速さを測るなら<a href="/app/aim-test/">エイムテスト</a>、マウスのクリックやチャタリングは<a href="/app/mouse/">マウス診断</a>で確かめられます。</p>
+  </section>
+
+<script src="js/keyboard.js"></script>

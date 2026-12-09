@@ -1,0 +1,52 @@
+  <section class="app-sec">
+    <div class="tabs" id="monTabs" role="tablist" aria-label="チェックの種類">
+      <button role="tab" data-v="hz" aria-selected="true">Hz・フレーム落ち</button>
+      <button role="tab" data-v="blur" aria-selected="false">残像・応答速度</button>
+      <button role="tab" data-v="skip" aria-selected="false">フレームスキップ</button>
+      <button role="tab" data-v="dot" aria-selected="false">ドット抜け</button>
+    </div>
+
+    <div id="mv-hz">
+      <div class="result"><span class="lbl">いまの表示(ブラウザで計測)</span><span class="big"><b id="hzVal">--</b> Hz</span><span class="sub" id="hzSub">計測中…(数秒そのままにしてください)</span></div>
+      <div class="mon-graph"><canvas id="hzGraph"></canvas></div>
+      <p class="mon-verdict" id="hzVerdict"></p>
+      <p class="small">黒い棒は 1 フレームごとの描画間隔、オレンジはフレーム落ち(ふだんの 1.5 倍以上かかったフレーム)です。マウスを動かしたり、ほかの操作をしたりすると増えることがあります。Hz の違いを目で見たいときは <a href="/app/hz/">Hz 比較</a>もどうぞ。</p>
+    </div>
+
+    <div id="mv-blur" hidden>
+      <div class="mon-ctl"><label for="blurSpeed">速さ <b id="blurSpeedV">960</b> px/秒</label><input type="range" id="blurSpeed" min="240" max="1920" step="240" value="960"><span class="small" id="blurInfo"></span></div>
+      <div class="mon-wrap" id="blurWrap"><canvas id="blurCv" class="mon-blur"></canvas><button type="button" class="at-full" id="blurFull">全画面</button></div>
+      <p class="small">動く物体を<b>目で追いかけて</b>見てください。物体の後ろに尾を引くようなぼやけが「残像(応答速度の遅れ)」、物体のふちに逆の色(白いふち・黒いふち)が出るのが「オーバーシュート(オーバードライブのかけすぎ)」です。グレーどうしの段(2 段目・3 段目)は液晶が苦手な色の組み合わせで、差が出やすい場所です。モニターの OSD で応答速度(オーバードライブ)の設定を変えながら見比べると、いちばん自然に見える設定を選べます。</p>
+    </div>
+
+    <div id="mv-skip" hidden>
+      <div class="mon-wrap"><canvas id="skipCv" class="mon-skip"></canvas></div>
+      <p class="small">10 個の箱が 1 フレームに 1 つずつ順番に光ります。<b>スマホのカメラで、シャッター速度を遅く(1/10 秒くらい)して</b>この画面を撮ると、正常なら光った箱が途切れずに連続して写ります。とびとびに抜けている箱があれば、そのモニター(またはケーブル・オーバークロック設定)はフレームを飛ばしています。モニターのリフレッシュレートをオーバークロックしているときに確かめておきたいチェックです。</p>
+    </div>
+
+    <div id="mv-dot" hidden>
+      <div class="mon-dots" id="dotBtns">
+        <button type="button" style="background:#000;color:#fff">黒</button>
+        <button type="button" style="background:#fff">白</button>
+        <button type="button" style="background:#f00;color:#fff">赤</button>
+        <button type="button" style="background:#0f0">緑</button>
+        <button type="button" style="background:#00f;color:#fff">青</button>
+      </div>
+      <p class="small">押すと画面いっぱいに 1 色が表示されます。クリックで次の色、Esc で戻ります。黒の画面で光ったままの点(輝点)、白の画面で黒いままの点(黒点)があれば、ドット抜けです。画面の汚れと見分けるには、柔らかい布で拭いてからもう一度見てください。</p>
+    </div>
+  </section>
+  <div class="dot-full" id="dotFull" hidden></div>
+
+  <section class="about prose">
+    <h2>このツールで分かること・分からないこと</h2>
+    <p>ブラウザから分かるのは、<b>画面がどの間隔で描き直されているか</b>(リフレッシュレートの目安とフレーム落ち)までです。応答速度(ms)や入力遅延のような数値は、専用の測定器(光センサーやハイスピードカメラ)がないと測れないので、このツールでは<b>目や写真で確かめる</b>形にしています。モニターのカタログにある応答速度は測り方がメーカーごとに違うので、見比べるときは同じテストで見てみるのが確かです。</p>
+    <h2>よくある原因</h2>
+    <ul>
+      <li><b>60Hz になっている</b>: Windows の表示設定、ケーブルの種類、GPU の出力端子(マザーボード側に挿している)を確かめてください。</li>
+      <li><b>残像が多い</b>: モニターの OSD で応答速度(オーバードライブ)を一段上げる。上げすぎると逆に白いふちが出ます。</li>
+      <li><b>フレームが抜ける</b>: リフレッシュレートのオーバークロックを戻す。ケーブルを規格に合うものに替える。</li>
+    </ul>
+    <p>マウスやキーボードの状態は<a href="/app/mouse/">マウス診断</a>・<a href="/app/keyboard/">キーボード診断</a>で確かめられます。</p>
+  </section>
+
+<script src="js/monitor.js"></script>

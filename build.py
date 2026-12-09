@@ -194,12 +194,26 @@ def sec_label(key, link=True):
 
 def card(p, big=False):
     """編集誌風の記事カード: 写真(またはイラスト)、セクション、タイトル。"""
-    return (f'<article class="card{" card-big" if big else ""}"><a class="card-a" href="{p["path"]}">'
+    return (f'<article class="card{" card-big" if big else ""}" data-sec="{p["section"]}"><a class="card-a" href="{p["path"]}">'
             f'{thumb(p, want=768 if big else 480, eager=big)}'
             f'<div class="card-b"><div class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["updated"]}">{fmt_date(p["updated"])}</time></div>'
             f'<h3 class="card-t">{esc(p["title"])}</h3>'
             + (f'<p class="card-d">{esc(p["description"][:90])}…</p>' if big else "") +
             '</div></a></article>')
+
+
+def card_row(p):
+    """雑誌の右段のような、小さな横長カード(写真+タイトル)。"""
+    return (f'<article class="crow" data-sec="{p["section"]}"><a href="{p["path"]}">{thumb(p, "crow-thumb", 300)}'
+            f'<span class="crow-b"><span class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["updated"]}">{fmt_date(p["updated"])}</time></span>'
+            f'<span class="crow-t">{esc(p["title"])}</span></span></a></article>')
+
+
+def mag(posts):
+    """雑誌風: 左に大きな1本、右に小さな3本。"""
+    if not posts:
+        return ""
+    return (f'<div class="mag">{card(posts[0], big=True)}<div class="mag-side">' + "".join(card_row(q) for q in posts[1:4]) + "</div></div>")
 
 
 def grid(posts, cls="grid"):
@@ -438,6 +452,26 @@ def tool_card(t, big=False):
             f'<span class="tool-d">{esc(t["desc"])}</span><span class="tool-go">無料で使う →</span></span></a>')
 
 
+TOOL_ONE = {"turn": "ゲームが変わっても同じ振り向きにする", "mouse": "ポーリングレート・チャタリング・DPI を実測",
+            "hz": "60Hz と 240Hz の違いを目で見る", "pc": "CPU と GPU の相性・ボトルネックを確認", "mc": "形・サイズ・スペックを重ねて比べる",
+            "at": "反応速度・トラッキング・フリックを測定", "mon": "Hz・フレーム落ち・残像をチェック", "kb": "同時押し・チャタリング・入力をテスト",
+            "pad": "自分に合う滑りと止めのパッドを診断"}
+TOOL_FEATURED = ["mouse", "at"]
+
+
+def tool_feature(t):
+    return (f'<a class="tf" href="{t["url"]}"><span class="tf-art">{illus.tool_art(t["obj"])}</span><span class="tf-b">'
+            f'<span class="tf-top"><span class="free">FREE</span><span class="tf-k">{t["en"]}</span></span>'
+            f'<span class="tf-t">{esc(t["name"])}</span><span class="tf-d">{esc(TOOL_ONE.get(t["key"], ""))}</span>'
+            '<span class="tf-go">いますぐ使う<span>→</span></span></span></a>')
+
+
+def tool_tile(t):
+    return (f'<a class="tt" href="{t["url"]}"><span class="tt-ico">{illus.tool_art(t["obj"])}</span>'
+            f'<span class="tt-b"><span class="free">FREE</span><b>{esc(t["name"])}</b><span>{esc(TOOL_ONE.get(t["key"], ""))}</span></span>'
+            '<span class="tt-go">使う →</span></a>')
+
+
 def tools_box(scores):
     order = sorted(TOOLS, key=lambda t: -scores.get(t["key"], 0))
     return ('<aside class="tools-box"><p class="tools-h">AIM UNIVERSITY の無料ツール</p><div class="tools">'
@@ -537,7 +571,7 @@ HOME_JS = """<script>
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.documentElement.classList.add('js');
   /* スクロールで、カードや見出しをふわっと出す(最初の画面に入っているものは、すぐ表示) */
-  var els=document.querySelectorAll('.sec .sec-h, .sec .card, .sec .partner, .sec .tool, .guide');
+  var els=document.querySelectorAll('.sec .sec-h, .sec .card, .sec .crow, .sec .partner, .sec .tool, .sec .tf, .sec .tt, .guide');
   els.forEach(function(e){ e.classList.add('rv'); if(e.getBoundingClientRect().top<innerHeight) e.classList.add('shown','now'); });
   if('IntersectionObserver' in window && !reduce){
     var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('shown');io.unobserve(x.target);}})},{rootMargin:'0px 0px -8% 0px'});
@@ -576,15 +610,21 @@ def home(posts):
 <div class="lead">{card(posts[0], big=True)}<div class="grid grid-side">{"".join(card(p) for p in posts[1:5])}</div></div></section>"""
     guide = f"""<section class="in sec"><a class="guide" href="/aim/"><div class="guide-txt"><span class="kick">COMPLETE GUIDE</span><span class="guide-t">勝ちに直結する<br>PC設定大全</span><span class="guide-d">ゲーム内設定・Windows・パーツ・グラフィック・ネットワーク・デバイス・サウンド。プロが最初に詰める基礎を、順番にまとめました。</span><span class="btn">設定大全を読む<span>→</span></span></div><div class="guide-art">{illus.guide_art()}</div></a></section>"""
     secs = ""
+    shown = {q["id"] for q in posts[:5]}
     for k, v in SECTIONS.items():
-        ps = [p for p in posts if p["section"] == k]
+        ps = [p for p in posts if p["section"] == k and p["id"] not in shown] or [p for p in posts if p["section"] == k]
         if not ps:
             continue
-        secs += (f'<section class="in sec" id="{k}">{sec_head(v[0], v[1], (f"/{k}/", f"{len(ps)}本の記事"), illus.section_badge(k, 64))}'
-                 f'<p class="sec-d">{v[2]}</p>{grid(ps[:4])}</section>')
-    tools = (f'<section class="in sec" id="tools">{sec_head("FREE TOOLS", "AIM UNIVERSITY の無料ツール")}'
-             '<p class="sec-d">感度の計算やマウスのチェックを、ブラウザだけで。インストールは要りません。</p>'
-             f'<div class="tools">{"".join(tool_card(t, True) for t in TOOLS)}</div></section>')
+        secs += (f'<section class="in sec sec-cat" id="{k}" data-sec="{k}">{sec_head(v[0], v[1], (f"/{k}/", f"{len(ps)}本の記事"), illus.section_badge(k, 64))}'
+                 f'<p class="sec-d">{v[2]}</p>{mag(ps[:4])}</section>')
+    feat = [t for t in TOOLS if t["key"] in TOOL_FEATURED]
+    rest = [t for t in TOOLS if t["key"] not in TOOL_FEATURED]
+    tools = (f'<section class="in sec sec-tools" id="tools">{sec_head("FREE TOOLS", f"{len(TOOLS)}個の無料ツール")}'
+             '<p class="sec-d">すべて無料・登録なし・インストールなし。ブラウザを開くだけで、マウスもモニターも、自分のエイムも測れます。</p>'
+             f'<div class="tf-row">{"".join(tool_feature(t) for t in feat)}</div>'
+             f'<div class="tt-grid">{"".join(tool_tile(t) for t in rest)}'
+             f'<a class="tt tt-tuner" href="{TUNER["article"]}"><span class="tt-ico">{illus.tool_art("monitor")}</span><span class="tt-b"><span class="free">FREE</span><b>AIM TUNER(Windows 用)</b><span>ゲームに関わる PC の設定を 19 項目まとめて診断</span></span><span class="tt-go">ダウンロード →</span></a>'
+             '</div></section>')
     lagsec = (f'<section class="in sec" id="lag">{sec_head("LAG SOLUTION", "ラグを減らすなら、経路を変える", ("/lag/", "2つの違いと選び方"))}'
               '<p class="sec-d">回線の速度は出ているのに Ping が高い・時間帯でラグが出るなら、ゲームサーバーまでの「通り道」を選び直すツールが効くことがあります。どちらも無料体験で、自分の回線で数字を比べられます。</p>'
               f'<div class="partners">{"".join(partner_card(pt) for pt in PARTNERS)}</div></section>')
@@ -592,7 +632,7 @@ def home(posts):
     run = "".join(f"<span>{w}</span><i>+</i>" for w in words)
     ticker = f'<div class="ticker" aria-hidden="true"><div class="ticker-in">{run}{run}</div></div>'
     tunersec = f'<section class="in sec" id="tuner">{sec_head("SOFTWARE", "AIM TUNER", (TUNER["article"], "詳しい説明"))}{tuner_box("ゲームの前に、PC の設定を 1 クリックで診断")}</section>'
-    body = hero + ticker + pick + tunersec + lagsec + guide + tools + secs
+    body = hero + tools + ticker + pick + secs + tunersec + lagsec + guide
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": SITE["url"] + "/"}
     html_ = page(SITE["name"], body, path="/", extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
     write("/", html_.replace("</body>", HOME_JS + "\n</body>"))

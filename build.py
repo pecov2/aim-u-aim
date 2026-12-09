@@ -418,8 +418,8 @@ def page(title, body, desc="", path="/", og_type="website", image=None, extra_he
 <link rel="alternate" type="application/rss+xml" title="{SITE['name']}" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v={CSS_V}">
 {ga}{ads}{extra_head}</head>
 <body>
@@ -453,7 +453,7 @@ def home(posts):
     hero = f"""<section class="hero"><div class="in hero-in">
   <div class="hero-txt">
     <p class="hero-k">FPS × PC SETTINGS MAGAZINE</p>
-    <h1 class="hero-t">撃ち勝つ環境は、<br><em>設定</em>で作る。</h1>
+    <h1 class="hero-t"><span>撃ち勝つ環境は、</span><span><em>設定</em>で作る。</span></h1>
     <p class="hero-d">PC設定・回線・デバイスを、勝ちに直結する順番で。理由までわかる、FPSのための教科書です。</p>
     <div class="hero-nav">{"".join(f'<a href="/{k}/" >{illus.section_badge(k, 40)}<span>{v[1]}</span></a>' for k, v in SECTIONS.items() if k in ACTIVE)}</div>
   </div>

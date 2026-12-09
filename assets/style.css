@@ -2,10 +2,10 @@
 :root{
   --bg:#fff; --paper:#F4F2EE; --ink:#17181C; --tx:#2A2B30; --mute:#6F717A; --line:#E3E0DA; --line2:#17181C;
   --ac:#FF5A1F; --ac-soft:#FFEDE5; --link:#1F4FD6; --w:1180px;
-  --serif:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP","Noto Serif CJK JP",serif;
-  --en:"Fraunces","Hiragino Mincho ProN","Yu Mincho",serif;
+  --hd:"Archivo","Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI",Meiryo,sans-serif;
+  --en:"Archivo","Hiragino Sans",system-ui,sans-serif;
   --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  --ja:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
+  --ja:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic",Meiryo,"Noto Sans CJK JP",sans-serif;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:90px}
@@ -20,7 +20,7 @@ header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);ba
 header.site .in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:66px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);white-space:nowrap}
 .logo-mark{width:30px;height:30px;flex:none}
-.logo-t{font-family:var(--en);font-weight:700;font-size:1.22rem;letter-spacing:.01em}
+.logo-t{font-family:var(--en);font-weight:900;font-size:1.22rem;letter-spacing:-.02em;text-transform:uppercase}
 header nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;align-items:center}
 header nav::-webkit-scrollbar{display:none}
 header nav a{font-weight:700;font-size:.86rem;text-decoration:none;color:var(--ink);padding:8px 12px;white-space:nowrap;border-bottom:2px solid transparent}
@@ -32,8 +32,8 @@ header nav .nav-guide:hover{background:var(--ac)}
 .hero{border-bottom:1px solid var(--ink)}
 .hero-in{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding-top:64px;padding-bottom:64px}
 .hero-k{font-family:var(--mono);font-size:.74rem;letter-spacing:.16em;color:var(--mute);margin:0 0 22px}
-.hero-t{font-family:var(--serif);font-size:clamp(2.2rem,4.8vw,3.9rem);line-height:1.32;font-weight:700;color:var(--ink);margin:0;letter-spacing:.01em}
-.hero-t em{font-style:normal;color:var(--ac)}
+.hero-t{font-family:var(--hd);font-size:clamp(2.6rem,6vw,5rem);line-height:1.16;font-weight:900;color:var(--ink);margin:0;letter-spacing:-.04em}
+.hero-t em{font-style:normal;color:#fff;background:var(--ac);padding:0 .08em;margin-right:.04em}
 .hero-d{color:var(--mute);font-size:1.02rem;margin:24px 0 32px;max-width:30em}
 .hero-nav{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--ink)}
 .hero-nav a{flex:1 1 25%;display:flex;align-items:center;gap:10px;padding:14px 10px 14px 0;text-decoration:none;font-weight:700;color:var(--ink);border-bottom:1px solid var(--line)}
@@ -45,13 +45,13 @@ header nav .nav-guide:hover{background:var(--ac)}
 .sec{padding-top:76px}
 .sec-h{display:flex;align-items:flex-end;gap:16px;margin-bottom:26px;padding-bottom:14px;border-bottom:1px solid var(--ink)}
 .sec-h svg{flex:none;width:52px;height:52px}
-.sec-h h2{font-family:var(--serif);margin:4px 0 0;font-size:clamp(1.5rem,2.6vw,2rem);font-weight:700;line-height:1.3;color:var(--ink)}
+.sec-h h2{font-family:var(--hd);margin:4px 0 0;font-size:clamp(1.5rem,2.6vw,2rem);font-weight:900;line-height:1.3;color:var(--ink)}
 .sec-h .more{margin-left:auto;font-weight:700;font-size:.86rem;color:var(--ink);text-decoration:none;white-space:nowrap;padding-bottom:4px}
 .sec-h .more:hover{color:var(--ac)}
 .sec-d{color:var(--mute);margin:-8px 0 28px;font-size:.95rem}
 .list-h{padding-top:56px;padding-bottom:6px;border-bottom:1px solid var(--ink)}
 .list-h svg{display:block;margin:0 0 16px;width:64px;height:64px}
-.list-h h1{font-family:var(--serif);font-size:clamp(2rem,4.2vw,3rem);margin:6px 0 10px;font-weight:700;line-height:1.3;color:var(--ink)}
+.list-h h1{font-family:var(--hd);font-size:clamp(2rem,4.2vw,3rem);margin:6px 0 10px;font-weight:900;line-height:1.3;color:var(--ink)}
 .list-h .sec-d{margin:0 0 6px;max-width:36em}
 .count{color:var(--mute);font-family:var(--mono);font-size:.8rem;margin:0 0 18px}
 
@@ -66,7 +66,7 @@ header nav .nav-guide:hover{background:var(--ac)}
 .card-b{padding:14px 0 0;display:flex;flex-direction:column;gap:8px}
 .card-t{margin:0;font-size:1rem;line-height:1.6;font-weight:700;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .card:hover .card-t{color:var(--ac)}
-.card-big .card-t{font-family:var(--serif);font-size:1.65rem;line-height:1.45;-webkit-line-clamp:4}
+.card-big .card-t{font-family:var(--hd);font-size:1.65rem;line-height:1.45;-webkit-line-clamp:4}
 .card-d{margin:0;color:var(--mute);font-size:.92rem;line-height:1.75}
 .card-meta{display:flex;align-items:center;gap:12px;font-size:.74rem;color:var(--mute);font-family:var(--mono);letter-spacing:.04em}
 .lbl{font-family:var(--mono);font-weight:700;font-size:.7rem;letter-spacing:.1em;color:var(--ac);white-space:nowrap;text-transform:uppercase}
@@ -76,7 +76,7 @@ header nav .nav-guide:hover{background:var(--ac)}
 /* guide */
 .guide{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:30px;text-decoration:none;color:var(--ink);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:40px 0}
 .guide-txt{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
-.guide-t{font-family:var(--serif);font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:700;line-height:1.3}
+.guide-t{font-family:var(--hd);font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:900;line-height:1.3}
 .guide-d{color:var(--mute);max-width:32em}
 .guide-art svg{width:100%;height:auto;display:block}
 
@@ -91,7 +91,7 @@ header nav .nav-guide:hover{background:var(--ac)}
 .p-head{padding-top:48px;max-width:820px}
 .crumb{display:flex;gap:8px;font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;color:var(--mute)}
 .crumb a{text-decoration:none}.crumb a:hover{color:var(--ac)}
-.p-head h1{font-family:var(--serif);font-size:clamp(1.75rem,3.6vw,2.5rem);line-height:1.5;font-weight:700;color:var(--ink);margin:16px 0 20px}
+.p-head h1{font-family:var(--hd);font-size:clamp(1.75rem,3.6vw,2.5rem);line-height:1.5;font-weight:900;color:var(--ink);margin:16px 0 20px}
 .p-meta{display:flex;flex-wrap:wrap;align-items:center;gap:16px;color:var(--mute);font-family:var(--mono);font-size:.76rem;padding-bottom:18px;border-bottom:1px solid var(--ink)}
 .p-wrap{max-width:820px}
 .p-eye{margin:30px 0 0;border-radius:4px;overflow:hidden;background:var(--paper)}
@@ -110,7 +110,7 @@ header nav .nav-guide:hover{background:var(--ac)}
 .prose{font-size:1.04rem;line-height:2;margin-top:30px;color:var(--tx)}
 .prose>*:first-child{margin-top:0}
 .prose p{margin:0 0 1.4em}
-.prose h2{font-family:var(--serif);font-size:1.6rem;line-height:1.5;font-weight:700;color:var(--ink);margin:3em 0 1em;padding-top:18px;border-top:1px solid var(--ink);position:relative}
+.prose h2{font-family:var(--hd);font-size:1.6rem;line-height:1.5;font-weight:900;color:var(--ink);margin:3em 0 1em;padding-top:18px;border-top:1px solid var(--ink);position:relative}
 .prose h2::before{content:"";position:absolute;left:0;top:-1px;width:56px;height:3px;background:var(--ac)}
 .prose h3{font-size:1.2rem;line-height:1.55;font-weight:700;color:var(--ink);margin:2.2em 0 .8em;padding-left:14px;border-left:3px solid var(--ac)}
 .prose h4{font-size:1.04rem;margin:1.8em 0 .6em;color:var(--ink)}
@@ -201,7 +201,7 @@ header nav .nav-guide:hover{background:var(--ac)}
 .tool-d{font-size:.82rem;color:var(--mute)}
 .tool-go{font-weight:700;font-size:.84rem;margin-top:4px;color:var(--ac)}
 .tool-big{grid-template-columns:170px 1fr;padding:18px}
-.tool-big .tool-t{font-family:var(--serif);font-size:1.35rem}
+.tool-big .tool-t{font-family:var(--hd);font-size:1.35rem}
 .tool-big .tool-d{font-size:.9rem}
 .tools-box{margin-top:3em;padding-top:18px;border-top:1px solid var(--ink)}
 .tools-h{font-family:var(--mono);font-size:.74rem;letter-spacing:.14em;color:var(--mute);margin:0 0 14px;font-weight:700}
@@ -243,3 +243,18 @@ footer ul a:hover{color:var(--ac)}
   .f-grid{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* ゴシックの太い見出しで、インパクトを強く */
+.sec-h h2,.list-h h1,.p-head h1,.guide-t,.card-big .card-t,.tool-big .tool-t,.prose h2{letter-spacing:-.02em}
+.sec-h h2{font-size:clamp(1.7rem,3vw,2.4rem)}
+.list-h h1{font-size:clamp(2.2rem,5vw,3.6rem)}
+.p-head h1{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.4}
+.guide-t{font-size:clamp(2rem,4vw,3rem)}
+.card-big .card-t{font-size:1.75rem;line-height:1.4}
+.card-t{font-weight:800}
+.prose h2{font-size:1.65rem}
+.prose h3{font-weight:900}
+.kick,.hero-k{color:var(--ink);font-weight:700}
+.hero-t span{display:block;white-space:nowrap}
+.hero-t{font-size:clamp(2.1rem,5.2vw,4.4rem)}
+@media (max-width:640px){.hero-t{font-size:clamp(1.9rem,9.4vw,2.6rem)}}

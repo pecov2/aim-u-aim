@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FPSゲームの開発におけるプログラミング言語：なぜC++が主流なのか？｜AIM UNIVERSITY</title>
-<meta name="description" content="FPS（ファーストパーソン・シューティング）ゲームは、精密な操作感やリアルタイムの応答性が求められるジャンルであり、その開発には適切なプログラミング言語が重要です。 本記事では、FPSゲームの開発においてC++が主流であ">
+<title>FPSゲームはなぜC++で作られる？ゲームエンジンと処理速度の関係をやさしく解説｜AIM UNIVERSITY</title>
+<meta name="description" content="競技 FPS の多くが C++ で作られる理由を、ゲームエンジン(Unreal Engine・Unity)の仕組みと、VALORANT のサーバーが 1フレームを何ミリ秒で処理しているかという実例から解説します。">
 <link rel="canonical" href="https://aim.u-aim.com/archives/2593/">
-<meta property="og:title" content="FPSゲームの開発におけるプログラミング言語：なぜC++が主流なのか？｜AIM UNIVERSITY">
-<meta property="og:description" content="FPS（ファーストパーソン・シューティング）ゲームは、精密な操作感やリアルタイムの応答性が求められるジャンルであり、その開発には適切なプログラミング言語が重要です。 本記事では、FPSゲームの開発においてC++が主流であ">
+<meta property="og:title" content="FPSゲームはなぜC++で作られる？ゲームエンジンと処理速度の関係をやさしく解説｜AIM UNIVERSITY">
+<meta property="og:description" content="競技 FPS の多くが C++ で作られる理由を、ゲームエンジン(Unreal Engine・Unity)の仕組みと、VALORANT のサーバーが 1フレームを何ミリ秒で処理しているかという実例から解説します。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://aim.u-aim.com/archives/2593/">
 <meta property="og:site_name" content="AIM UNIVERSITY">
@@ -21,145 +21,101 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=f85aae30">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "FPSゲームの開発におけるプログラミング言語：なぜC++が主流なのか？", "datePublished": "2024-12-24", "dateModified": "2024-12-24", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2593/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "FPSゲームはなぜC++で作られる？ゲームエンジンと処理速度の関係をやさしく解説", "datePublished": "2024-12-24", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2593/"}</script>
 </head>
 <body>
 <header class="site"><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
-  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
 </div></header>
 <main>
 <article class="post">
 <div class="in p-head">
   <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/fps/">FPS</a></nav>
-  <h1>FPSゲームの開発におけるプログラミング言語：なぜC++が主流なのか？</h1>
-  <div class="p-meta"><a class="lbl-a" href="/fps/"><span class="lbl" data-sec="fps">FPS</span></a><span>公開 <time datetime="2024-12-24">2024.12.24</time></span></div>
+  <h1>FPSゲームはなぜC++で作られる？ゲームエンジンと処理速度の関係をやさしく解説</h1>
+  <div class="p-meta"><a class="lbl-a" href="/fps/"><span class="lbl" data-sec="fps">FPS</span></a><span>公開 <time datetime="2024-12-24">2024.12.24</time></span><span>更新 <time datetime="2026-12-09">2026.12.09</time></span></div>
 </div>
 <div class="in p-wrap"><div class="p-main">
-<details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-88fa0a">なぜFPSゲームでC++が使われるのか？</a></li><li class="toc-3"><a href="#h-1c7f91">高パフォーマンス</a></li><li class="toc-3"><a href="#h-ddd901">ゲームエンジンとの親和性</a></li><li class="toc-3"><a href="#h-93855e">リアルタイム処理への強さ</a></li><li class="toc-3"><a href="#h-566b19">柔軟性</a></li><li class="toc-2"><a href="#h-a0a198">他に使用される言語</a></li><li class="toc-3"><a href="#h-0d61f8">C</a></li><li class="toc-3"><a href="#h-a7f5f3">Python</a></li><li class="toc-3"><a href="#h-76bd83">JavaScript/TypeScript</a></li><li class="toc-2"><a href="#h-1d5953">代表的なFPSゲームと使用言語</a></li><li class="toc-2"><a href="#h-0bcd17">なぜ他の言語ではなくC++なのか？</a></li><li class="toc-2"><a href="#h-406783">結論</a></li></ol></details>
+<details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-4d019f">そもそもゲームは「毎フレームの締め切り」との戦い</a></li><li class="toc-2"><a href="#h-b859ea">ゲームエンジンと言語の関係</a></li><li class="toc-3"><a href="#h-9870a6">Unreal Engine: C++ とブループリント</a></li><li class="toc-3"><a href="#h-ffdd15">Unity: C</a></li><li class="toc-2"><a href="#h-adff26">なぜ C++ は速くできるのか</a></li><li class="toc-2"><a href="#h-5d53bb">プレイヤーにとって何が関係あるのか</a></li><li class="toc-2"><a href="#h-1b7422">もっと知りたいとき・学びたいとき</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
 <div class="prose">
-<p>FPS（ファーストパーソン・シューティング）ゲームは、精密な操作感やリアルタイムの応答性が求められるジャンルであり、その開発には適切なプログラミング言語が重要です。</p>
-<p>本記事では、FPSゲームの開発においてC++が主流である理由を解説し、他に使用される言語との比較を交えながら、どのような技術的背景があるのかを掘り下げていきます。</p>
-<a class="lc" href="/archives/155/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/Logo_Dark-300x169.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">ゲーム中のラグに悩まされている人必見！ExitLagで実現する究極のゲーム体験とは？</span><span class="lc-d">究極のゲーム体験を求めているあなたへ、ExitLaghttps//www.exitlag.com/refer/8616219の魅力を徹底解説…</span><span class="lc-more">READ MORE →</span></span></a>
-<hr />
-<h2 id="h-88fa0a">なぜFPSゲームでC++が使われるのか？</h2>
-<h3 id="h-1c7f91">高パフォーマンス</h3>
-<p>FPSゲームは、リアルタイムで高フレームレートを維持する必要があります。</p>
-<p>C++はネイティブコードで動作し、ハードウェアリソースを効率的に活用できるため、高速な処理が求められる場面に最適です。</p>
-<p>具体的には、以下のような処理が挙げられます：</p>
-<ul>
-<li><strong>弾道計算や物理演算</strong>：銃弾の軌道や衝突判定。</li>
-<li><strong>リアルタイムAI</strong>：敵キャラクターの動きや戦略の計算。</li>
-<li><strong>グラフィックスレンダリング</strong>：高解像度で滑らかな映像を描画。</li>
-</ul>
-<h3 id="h-ddd901">ゲームエンジンとの親和性</h3>
-<p>多くのゲームエンジンがC++を基盤として構築されています。</p>
-<p>例えば：</p>
-<ul>
-<li><strong>Unreal Engine</strong>（VALORANTなど）</li>
-<li><strong>Source Engine</strong>（APEX LegendsやCounter-Strike）</li>
-<li><strong>CryEngine</strong>（Crysisなど）</li>
-<li><strong>Frostbite Engine</strong>（Battlefieldシリーズ）</li>
-</ul>
-<p>これらのエンジンでは、C++を使うことで高度なカスタマイズや最適化が可能です。</p>
-<h3 id="h-93855e">リアルタイム処理への強さ</h3>
-<p>FPSゲームでは、一瞬の遅延がプレイヤーの体験に大きな影響を与えます。</p>
-<p>C++は低レベルのメモリ管理やハードウェア制御が可能なため、リアルタイム処理に非常に適しています。</p>
-<h3 id="h-566b19">柔軟性</h3>
-<p>C++は、ハードウェアに近いレベルから抽象度の高い部分まで対応可能です。</p>
-<p>これにより、エンジンの最適化や新機能の追加をスムーズに行うことができます。</p>
-<hr />
-<h2 id="h-a0a198">他に使用される言語</h2>
-<p>FPS開発では主にC++が使われますが、補助的に他の言語が使用されることもあります。</p>
-<h3 id="h-0d61f8">C</h3>
-<p>Unityエンジンを使用する場合、C#が採用されます。</p>
-<p>主にインディーゲームや軽量なFPSで使われますが、大規模なFPSではC++に比べてパフォーマンスが劣るため、あまり採用されません。</p>
-<h3 id="h-a7f5f3">Python</h3>
-<p>Pythonはツール開発やプロトタイプ作成で補助的に使用されることがあります。</p>
-<p>例えば、スクリプトや自動化ツールで効率を上げる目的で活用されます。</p>
-<h3 id="h-76bd83">JavaScript/TypeScript</h3>
-<p>ブラウザベースのFPSゲームでは、これらの言語が使用されることがあります。</p>
-<p>代表例としては簡易的なオンラインFPSゲームが挙げられます。</p>
-<hr />
-<h2 id="h-1d5953">代表的なFPSゲームと使用言語</h2>
-<p>以下は、人気FPSゲームとその主な使用言語、採用エンジンをまとめた表です。</p>
+<p>結論から言うと、競技 FPS で C++ がよく使われるのは、決められた短い時間の中で、毎フレーム大量の計算を終わらせる必要があるからです。C++ はコンピューターが直接実行できる形に変換されるので、メモリの使い方や計算の順番を細かく管理でき、処理時間を詰めやすい言語です。</p>
+<p>この記事では、ゲームエンジンと言語の関係、そして VALORANT のサーバーが「1フレームを何ミリ秒で処理しているか」という実例から、なぜ速さがそこまで大事なのかを説明します。プレイヤーにとっても、fps や Ping の仕組みを理解する手がかりになります。</p>
+<h2 id="h-4d019f">そもそもゲームは「毎フレームの締め切り」との戦い</h2>
+<p>ゲームは、入力を受け取る、キャラクターや弾を動かす、当たり判定をする、画面を描く、という処理を1フレームごとに繰り返しています。240fps で遊ぶなら、1フレームに使える時間は約4.2ミリ秒です(1000 ÷ 240)。この時間に処理が終わらないと、fps が下がったり、カクついたりします。</p>
+<p>サーバーも同じです。VALORANT のサーバーは、1秒間に128回、ゲームの状態を更新する「128 tick」で動いています。Riot Games の技術記事によると、128 tick では1回の処理を 7.8125ミリ秒以内に終わらせる必要があります。さらに、1つの CPU コアで3試合を動かし、OS の分も考えると、1試合の1フレームに使える目標は 2.34ミリ秒でした。</p>
+<p>開発の初期には1フレームに約50ミリ秒かかっていたものを、コードの最適化やハードウェア、OS の調整で2ミリ秒を切るところまで縮めた、と紹介されています。数ミリ秒の単位で処理を削る作業が、128 tick のサーバーを支えています。</p>
+<h2 id="h-b859ea">ゲームエンジンと言語の関係</h2>
+<p>今の FPS の多くは、ゲームエンジンと呼ばれる土台の上で作られています。エンジンは、描画、物理、音、ネットワークなど、どのゲームにも必要な仕組みをまとめたものです。代表的なエンジンと言語の関係は次のとおりです。</p>
 <div class="tbl"><table>
 <thead>
 <tr>
-<th>ゲームタイトル</th>
-<th>主な使用言語</th>
-<th>ゲームエンジン</th>
+<th>エンジン</th>
+<th>主に使う言語</th>
+<th>特徴</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Call of Duty</td>
-<td>C++</td>
-<td>IWエンジン</td>
+<td>Unreal Engine</td>
+<td>C++ とブループリント</td>
+<td>C++ で土台を作り、ブループリントで組み立てる</td>
 </tr>
 <tr>
-<td>APEX Legends</td>
-<td>C++</td>
-<td>改良版Source Engine</td>
+<td>Unity</td>
+<td>C#</td>
+<td>スクリプトは C# で書く</td>
 </tr>
 <tr>
-<td>VALORANT</td>
-<td>C++</td>
-<td>Unreal Engine 4</td>
-</tr>
-<tr>
-<td>Overwatch</td>
-<td>C++</td>
-<td>改良版Blizzard Engine</td>
-</tr>
-<tr>
-<td>Counter-Strike</td>
-<td>C++</td>
-<td>Source Engine</td>
-</tr>
-<tr>
-<td>Battlefield</td>
-<td>C++</td>
-<td>Frostbite Engine</td>
-</tr>
-<tr>
-<td>Fortnite</td>
-<td>C++</td>
-<td>Unreal Engine 4</td>
+<td>各社の独自エンジン</td>
+<td>公開されていないことが多い</td>
+<td>自社のゲームに合わせて作る</td>
 </tr>
 </tbody>
 </table></div>
-<hr />
-<h2 id="h-0bcd17">なぜ他の言語ではなくC++なのか？</h2>
-<p>C++は、以下の点で他の言語よりも優れています：</p>
+<h3 id="h-9870a6">Unreal Engine: C++ とブループリント</h3>
+<p>Epic Games の公式ドキュメントによると、Unreal Engine は C++ のプログラマー向けの仕組みを持ち、C++ で作ったゲームのクラスがエディターに反映されます。あわせて、ブループリントという、ノードをつないで作る見た目でわかるスクリプトの仕組みもあります。公式の説明では、プログラマーが C++ で基本の仕組みを作り、デザイナーがブループリントでそれを広げる、という分担ができます。</p>
+<p>VALORANT も、Riot Games の技術記事の中で Unreal Engine 4(UE4)を使っていることに触れています。</p>
+<h3 id="h-ffdd15">Unity: C</h3>
+<p>Unity のマニュアルでは、アプリの動きを決めるスクリプトは C# で書くと説明されています。C# はメモリの片付けを自動で行うなど、C++ より手間の少ない書き方ができる言語です。</p>
+<h2 id="h-adff26">なぜ C++ は速くできるのか</h2>
+<p>C++ が処理時間を詰めやすい理由は、主に次の3つです。</p>
+<ol>
+<li><strong>実行前に機械語へ変換する</strong>: コードを、CPU が直接実行できる形にしてから配布します。</li>
+<li><strong>メモリを自分で管理できる</strong>: いつメモリを確保して、いつ解放するかをプログラマーが決められます。C# などでは、使わなくなったメモリを自動で片付ける仕組み(ガベージコレクション)があり、便利な反面、片付けのタイミングで処理が一瞬止まることがあります。</li>
+<li><strong>データの並べ方を工夫できる</strong>: CPU は、続けて読むデータがメモリ上で近くにあると速く処理できます。C++ では、この並べ方まで細かく決められます。</li>
+</ol>
+<p>ただし、C++ で書けば自動的に速くなるわけではありません。VALORANT の例でも、速くなったのは「言語のおかげ」ではなく、計測して遅い場所を見つけ、作り方を変えた結果です。技術記事では、一部の仕組みの作り方を変えて大幅に速くしたことや、キャラクターのアニメーションの計算を4フレームに1回にして負荷を約75%減らしたことが紹介されています。</p>
+<h2 id="h-5d53bb">プレイヤーにとって何が関係あるのか</h2>
+<p>言語やエンジンはプレイヤーが選べるものではありませんが、知っておくと役に立つことがあります。</p>
 <ul>
-<li><strong>パフォーマンスの最大化</strong>：リアルタイムでの処理を重視。</li>
-<li><strong>広範なゲームエンジンでの採用</strong>：C++を学ぶことで、多くのエンジンを活用可能。</li>
-<li><strong>低レベルアクセス</strong>：ハードウェアやメモリ管理の自由度が高い。</li>
+<li><strong>fps の上限は「1フレームの処理時間」で決まる</strong>: CPU が遅いと、グラフィック設定を下げても fps が伸びないことがあります。ゲーム側の処理(CPU の仕事)が締め切りに間に合っていないからです。</li>
+<li><strong>C++ で作られたゲームは実行用の部品が必要</strong>: Windows で C++ のゲームを動かすには「Visual C++ 再頒布可能パッケージ」が必要なことがあります。起動しないときの原因になることもあるので、次の記事も参考にしてください。</li>
 </ul>
-<p>例えばC#やPythonは開発効率が高いですが、ランタイム環境（例：.NETフレームワークやPythonインタープリタ）が必要であり、C++ほど高速ではありません。</p>
-<a class="lc" href="/archives/1396/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2024/02/Visual_Studio_Icon_2022.svg_-300x300.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">ゲームの動作をスムーズに！Visual C++ Redistributableパッケージの効果的な活用法</span><span class="lc-d">C++は、その高速性とメモリ管理の柔軟性から、リアルタイムで高度な要求を伴うゲーム開発の基盤として長年にわたり信頼されてきました。 特に、F…</span><span class="lc-more">READ MORE →</span></span></a>
-<hr />
-<h2 id="h-406783">結論</h2>
-<p>FPSゲームの開発において、C++が主流である理由は、パフォーマンスの高さやゲームエンジンとの親和性にあります。</p>
-<p>他の言語も補助的に使用されることがありますが、C++の柔軟性とリアルタイム処理への適応性は、競技性の高いFPSゲームにおいて特に重要です。</p>
-<p>FPSゲームの開発を目指す場合、C++の学習を始めるのが最適な選択といえるでしょう。</p>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
-<p>「<a href="/">AIM UNIVERSITY</a>」ではFPSゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark></p>
-<p>他の記事も参考に、より優れたエイム力を身につけてください。</p>
-<p class="btn-wrap"><a class="btn" href="/aim/">AIM UNIVERSITY完全版<span>→</span></a></p>
-<p>この記事が役に立った場合は、ぜひ <a href="https://x.com/intent/post?url=https%3A%2F%2Fu-aim.com%2F%3Fp%3D2451&amp;text=%E5%9E%82%E7%9B%B4%E5%90%8C%E6%9C%9F%E3%81%A8%E3%81%AF%EF%BC%9F%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%AA%E3%83%95%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%81%A8%E3%83%87%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%80%90%E5%88%9D%E5%BF%83%E8%80%85%E5%BF%85%E8%A6%8B%E3%80%91&amp;tw_p=tweetbutton" rel="noopener" target="_blank">X</a> などでシェアしてください！</p>
+<a class="lc" href="/archives/1396/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2024/02/Visual_Studio_Icon_2022.svg_-300x300.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">Visual C++ 再頒布可能パッケージとは:ゲームが起動しないときの入れ方と修復</span><span class="lc-d">Visual C++ 再頒布可能パッケージは、ゲームを動かすための部品です。fps は上がりませんが、DLL が見つからないエラーや起動直後…</span><span class="lc-more">READ MORE →</span></span></a>
+<ul>
+<li><strong>サーバーの tick と自分の fps は別のもの</strong>: 自分の PC の fps を上げても、サーバーの更新回数は変わりません。ただ、fps が高いほど入力が早く送られ、画面も新しい状態を早く表示できます。</li>
+</ul>
+<h2 id="h-1b7422">もっと知りたいとき・学びたいとき</h2>
+<p>FPS の開発に興味があるなら、まずは Unreal Engine か Unity を入れて、公式のチュートリアルを1つ最後までやってみるのがおすすめです。どちらも公式のドキュメントやサンプルが充実しています。いきなり C++ だけを勉強するより、エンジンの使い方と一緒に学ぶほうが、何のための知識かがわかりやすくなります。</p>
+<p>fps の上限と入力の遅れの関係を、プレイヤー目線で知りたい人は次の記事も参考になります。</p>
+<a class="lc" href="/archives/73/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/IMG_2761-300x169.jpg" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">240Hzで237fpsに制限する理由｜G-SYNC時のfps上限の決め方</span><span class="lc-d">240Hzモニターでfpsを237に制限するのは、G-SYNCやFreeSyncを使うときに垂直同期の遅延を避けるためです。どんな環境で意味…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>競技 FPS は、1フレームを数ミリ秒で処理する必要があり、処理時間を細かく管理できる C++ がよく使われます。</li>
+<li>Unreal Engine は C++ とブループリント、Unity は C# を使います。</li>
+<li>速さは言語だけで決まらず、計測と工夫の積み重ねで作られています。VALORANT のサーバーは1フレーム2ミリ秒以下まで詰められました。</li>
+</ul>
 </div>
-
-<div class="p-terms"><a href="/archives/category/fps/">FPS</a></div>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://www.riotgames.com/en/news/valorants-128-tick-servers" rel="noopener" target="_blank">VALORANT&#x27;s 128-Tick Servers(Riot Games)</a></li><li><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/programming-with-cplusplus-in-unreal-engine" rel="noopener" target="_blank">Programming with C++ in Unreal Engine(Epic Games 公式ドキュメント)</a></li><li><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprints-visual-scripting-in-unreal-engine" rel="noopener" target="_blank">Blueprints Visual Scripting in Unreal Engine(Epic Games 公式ドキュメント)</a></li><li><a href="https://docs.unity.com/en-us/engine/6000.6/manual/scripting" rel="noopener" target="_blank">Scripting(Unity マニュアル)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/category/fps/">FPS</a><a href="/archives/tag/プログラム/">#プログラム</a><a href="/archives/tag/valorant/">#VALORANT</a></div>
 </div></div>
 </article>
-<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/1065/"><div class="thumb"><img src="/wp-content/uploads/2023/08/007-scaled.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2023-08-14">2023.08.14</time></div><h3 class="card-t">【Varolant】ゲームファイルを書き換えてFPSを上げる方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2072/"><div class="thumb"><img src="/wp-content/uploads/2024/04/valorant-a-1.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-14">2024.04.14</time></div><h3 class="card-t">FPSゲームが苦手な理由とは？向いていない人の特徴を解説！</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2034/"><div class="thumb"><img src="/wp-content/uploads/2023/07/case-study-2_cursor-on-body-1-1-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-14">2024.04.14</time></div><h3 class="card-t">PCでFPSを始めよう！必要な機材から上達の近道までを徹底解説</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2599/"><div class="thumb thumb-none" data-sec="fps"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg><span>FPS</span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-12-24">2024.12.24</time></div><h3 class="card-t">FPSゲームでチーターがいなくならない理由を徹底解説</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2604/"><div class="thumb thumb-none" data-sec="fps"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg><span>FPS</span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-12-26">2024.12.26</time></div><h3 class="card-t">Blitz.gg完全ガイド｜ゲームプレイを次のレベルへ引き上げる最強ツール</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1842/"><div class="thumb"><img src="/wp-content/uploads/2024/04/12br-delay-social-news-header-02-1920x1080-119208936-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-01">2024.04.01</time></div><h3 class="card-t">フォートナイトが重い場合にチェックするべき項目とおすすめの設定</h3></div></a></article></div></section>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/2604/"><div class="thumb thumb-none" data-sec="fps"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg><span>FPS</span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-12-26">2024.12.26</time></div><h3 class="card-t">Blitz(Blitz.gg)の使い方|FPSの戦績分析とオーバーレイの注意点</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1065/"><div class="thumb"><img src="/wp-content/uploads/2023/08/007-scaled.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2023-08-14">2023.08.14</time></div><h3 class="card-t">VALORANTのGameUserSettings.ini編集でfpsを上げる手順と注意点</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2072/"><div class="thumb"><img src="/wp-content/uploads/2024/04/valorant-a-1.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-14">2024.04.14</time></div><h3 class="card-t">FPSが苦手な理由と向いていない人の特徴｜設定と練習で変えられること</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2599/"><div class="thumb thumb-none" data-sec="fps"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg><span>FPS</span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-12-24">2024.12.24</time></div><h3 class="card-t">FPSのチーターがいなくならない理由｜アンチチートの仕組みと限界</h3></div></a></article><article class="card"><a class="card-a" href="/archives/773/"><div class="thumb"><img src="/wp-content/uploads/2023/06/IMG_3019-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2023-06-05">2023.06.05</time></div><h3 class="card-t">FPSで使える英語フレーズ集|海外サーバーで通じる短いコールの基本</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1965/"><div class="thumb"><img src="/wp-content/uploads/2024/04/vlog-1-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-11">2024.04.11</time></div><h3 class="card-t">FPS用語「Diff」の意味とは？Skill Diff・Jungle Diffの使い方と注意点</h3></div></a></article></div></section>
 </main>
 <footer class="site"><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
     <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
-  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>

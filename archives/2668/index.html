@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ゲーマー必見！AutorunsでPCを軽量化して快適なゲーム環境を手に入れよう｜AIM UNIVERSITY</title>
-<meta name="description" content="ゲームをプレイしていると、PCのパフォーマンスが気になることはありませんか？ 今回は、無料で使える強力なツール「Autoruns」を使って、PCの軽量化を実現し、ゲームパフォーマンスを向上させる方法をご紹介します。 Au">
+<title>Autorunsの使い方｜不要な自動起動を止めてゲーム中の負荷を減らす｜AIM UNIVERSITY</title>
+<meta name="description" content="Microsoft の Sysinternals ツール「Autoruns」で、ゲームと関係ない自動起動を安全に止める方法を解説。まず試したい Windows 標準の方法、触ってはいけない項目、効果の確かめ方と元に戻す手順まで。">
 <link rel="canonical" href="https://aim.u-aim.com/archives/2668/">
-<meta property="og:title" content="ゲーマー必見！AutorunsでPCを軽量化して快適なゲーム環境を手に入れよう｜AIM UNIVERSITY">
-<meta property="og:description" content="ゲームをプレイしていると、PCのパフォーマンスが気になることはありませんか？ 今回は、無料で使える強力なツール「Autoruns」を使って、PCの軽量化を実現し、ゲームパフォーマンスを向上させる方法をご紹介します。 Au">
+<meta property="og:title" content="Autorunsの使い方｜不要な自動起動を止めてゲーム中の負荷を減らす｜AIM UNIVERSITY">
+<meta property="og:description" content="Microsoft の Sysinternals ツール「Autoruns」で、ゲームと関係ない自動起動を安全に止める方法を解説。まず試したい Windows 標準の方法、触ってはいけない項目、効果の確かめ方と元に戻す手順まで。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://aim.u-aim.com/archives/2668/">
 <meta property="og:site_name" content="AIM UNIVERSITY">
@@ -22,109 +22,121 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=f85aae30">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ゲーマー必見！AutorunsでPCを軽量化して快適なゲーム環境を手に入れよう", "datePublished": "2025-01-29", "dateModified": "2025-01-30", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2668/", "image": "https://aim.u-aim.com/wp-content/uploads/2025/01/2021-12-16-ts3_thumbs-dfe.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Autorunsの使い方｜不要な自動起動を止めてゲーム中の負荷を減らす", "datePublished": "2025-01-29", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2668/", "image": "https://aim.u-aim.com/wp-content/uploads/2025/01/2021-12-16-ts3_thumbs-dfe.png"}</script>
 </head>
 <body>
 <header class="site"><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
-  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
 </div></header>
 <main>
 <article class="post">
 <div class="in p-head">
   <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/pc/">PC SETTINGS</a></nav>
-  <h1>ゲーマー必見！AutorunsでPCを軽量化して快適なゲーム環境を手に入れよう</h1>
-  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2025-01-29">2025.01.29</time></span><span>更新 <time datetime="2025-01-30">2025.01.30</time></span></div>
+  <h1>Autorunsの使い方｜不要な自動起動を止めてゲーム中の負荷を減らす</h1>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2025-01-29">2025.01.29</time></span><span>更新 <time datetime="2026-12-09">2026.12.09</time></span></div>
 </div>
 <div class="in p-wrap"><div class="p-main">
-<figure class="p-eye"><img src="/wp-content/uploads/2025/01/2021-12-16-ts3_thumbs-dfe.png.webp" alt="" width="512" height="512" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-fc06a7">Autorunsとは？ゲーマーにとってのメリット</a></li><li class="toc-2"><a href="#h-4abc4e">なぜPCが重くなるのか？自動実行プロセスの影響を解説</a></li><li class="toc-2"><a href="#h-a261a3">Autorunsの導入方法</a></li><li class="toc-2"><a href="#h-e1f37e">ゲーマー向け！Autorunsを使ったPC軽量化ステップバイステップ</a></li><li class="toc-2"><a href="#h-7d6534">注意ポイント：軽量化と安定性のバランスを取る方法</a></li><li class="toc-2"><a href="#h-7d462f">PC軽量化の効果を確認する方法</a></li><li class="toc-2"><a href="#h-3885a6">さらに快適なゲーム環境を作るための追加のヒント</a></li><li class="toc-2"><a href="#h-bca177">まとめ：Autorunsでストレスフリーなゲーミング体験を手に入れよう</a></li></ol></details>
+<figure class="p-eye"><img src="/wp-content/uploads/2025/01/2021-12-16-ts3_thumbs-dfe.png.webp" alt="" width="512" height="512" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-5ecd6a">Autorunsとは:自動で動くものをすべて一覧にするツール</a></li><li class="toc-3"><a href="#h-256baf">なぜ自動起動を減らすと軽くなるのか</a></li><li class="toc-3"><a href="#h-20b2b6">まずはWindows標準の方法で十分なことも多い</a></li><li class="toc-2"><a href="#h-5cc652">Autorunsで不要な自動起動を止める手順</a></li><li class="toc-3"><a href="#h-8a7c97">止めてよいもの・触らないほうがよいもの</a></li><li class="toc-3"><a href="#h-fe2221">怪しい項目を見つけたとき</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-3"><a href="#h-04dca4">周辺機器やソフトが動かなくなった</a></li><li class="toc-3"><a href="#h-65f831">Windows の動作がおかしくなった</a></li><li class="toc-3"><a href="#h-0d279e">「Delete」で消してしまった</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
 <div class="prose">
 <p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2025/01/2021-12-16-ts3_thumbs-dfe-300x300.png" /></p>
-<p>ゲームをプレイしていると、PCのパフォーマンスが気になることはありませんか？</p>
-<p>今回は、無料で使える強力なツール「Autoruns」を使って、PCの軽量化を実現し、ゲームパフォーマンスを向上させる方法をご紹介します。</p>
-<h2 id="h-fc06a7"><strong>Autorunsとは？ゲーマーにとってのメリット</strong></h2>
-<p>Autorunsは、Microsoftが提供するSysinternals Suiteの一部で、Windows起動時やログオン時に自動実行されるプログラムをすべて管理できるツールです。</p>
-<p>ゲーマーにとっての主なメリットは以下の通りです：</p>
-<ul>
-<li>不要なスタートアップ項目を削減してPCを軽量化</li>
-<li>ゲームの読み込み時間やFPSの向上</li>
-<li>セキュリティの向上（マルウェアや不要なプログラムを排除）</li>
-</ul>
-<h2 id="h-4abc4e"><strong>なぜPCが重くなるのか？自動実行プロセスの影響を解説</strong></h2>
-<p>PCが重くなる主な原因は、バックグラウンドで実行されるプログラムやサービスの増加です。</p>
-<p>以下のポイントがゲームパフォーマンスに影響します：</p>
-<ul>
-<li><strong>スタートアップ項目の増加</strong>：ゲームと関係のないプログラムがメモリを占有。</li>
-<li><strong>不要なバックグラウンドプロセス</strong>：CPUやGPUのリソースが消費される。</li>
-<li><strong>セキュリティリスク</strong>：意図しないプログラムが動作している可能性。</li>
-</ul>
-<h2 id="h-a261a3"><strong>Autorunsの導入方法</strong></h2>
-<p>Autorunsを使用するための準備手順は以下の通りです：</p>
+<p class="cap">Autoruns(Microsoft Sysinternals)</p>
+
+<p>結論から言うと、Autoruns で効果が出やすいのは「ゲーム中も裏で動き続けている、ゲームと関係ない常駐ソフト」を止めることです。PC の起動が速くなり、ゲーム中に CPU やメモリを奪うものが減ります。一方、すでに常駐ソフトが少ない PC では、fps はほとんど変わりません。</p>
+<p>Autoruns は Windows の深い部分まで表示できる分、間違えると不具合の原因にもなります。この記事では、まず試したい Windows 標準の方法、Autoruns で安全に止める手順、触らないほうがよい項目、効果の確かめ方と元に戻す方法をまとめます。</p>
+<h2 id="h-5ecd6a">Autorunsとは:自動で動くものをすべて一覧にするツール</h2>
+<p>Autoruns は、Microsoft の Sysinternals が無料で配布しているツールです。Windows の起動時やサインイン時に自動で動くものを、場所を問わず一覧にします。スタートアップフォルダーやレジストリの Run キーに加えて、エクスプローラーの拡張機能、自動起動するサービスなども表示されます。2026年6月にもバージョン 14.3 が公開されており、今も更新が続いています。</p>
+<h3 id="h-256baf">なぜ自動起動を減らすと軽くなるのか</h3>
+<p>ランチャー、チャット、周辺機器の設定ソフト、クラウドの同期などは、一度起動するとゲーム中もずっと裏で動きます。1つ1つは小さくても、数が増えると CPU の割り込みやメモリを少しずつ使い、ゲームの fps が安定しにくくなることがあります。</p>
+<p>ただし、効果の大きさは環境しだいです。止めて意味があるのは「ゲーム中に実際に動いているもの」で、起動時に一度動いて終わるものを止めても、ゲーム中の動作は変わりません。</p>
+<h3 id="h-20b2b6">まずはWindows標準の方法で十分なことも多い</h3>
+<p>よくある常駐ソフトは、Windows の機能だけで止められます。Autoruns を使う前に、こちらを試してください。</p>
 <ol>
-<li><strong>公式サイトからダウンロード</strong>： MicrosoftのSysinternals公式サイトからAutorunsをダウンロードします。</li>
-<li><strong>解凍して実行</strong>： ダウンロードしたZIPファイルを解凍し、<code>Autoruns.exe</code>（または<code>Autoruns64.exe</code>）を管理者権限で実行します。</li>
+<li>「Ctrl + Shift + Esc」でタスクマネージャーを開きます。</li>
+<li>左のメニューから「スタートアップ アプリ」を選びます。</li>
+<li>不要なアプリを右クリックして「無効にする」を選びます。</li>
 </ol>
-<h2 id="h-e1f37e"><strong>ゲーマー向け！Autorunsを使ったPC軽量化ステップバイステップ</strong></h2>
-<h5 id="h-edb11b"><strong>Step 1: 不要なスタートアッププログラムの確認と無効化</strong></h5>
+<p>ここに出てこない、スケジュールされたタスクや拡張機能まで確認したいときに、Autoruns の出番になります。</p>
+<h2 id="h-5cc652">Autorunsで不要な自動起動を止める手順</h2>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>Autoruns では、Windows やドライバーの動作に必要な項目も止められてしまいます。作業の前に、Windows の復元ポイントを作成してください(スタートメニューで「復元ポイントの作成」と検索 →「作成」)。項目は「削除」ではなく、チェックを外す「無効化」で止めます。元に戻す方法は、この記事の後半にまとめています。</p>
+</div>
 <ol>
-<li>Autorunsを起動し、"Logon"タブを開きます。</li>
-<li>スタートアップで実行されるプログラムの一覧を確認。</li>
-<li>ゲームと関係のない項目を右クリックし、<strong>Disable（無効化）</strong>を選択。</li>
+<li>Microsoft の Sysinternals の公式ページ(learn.microsoft.com)から Autoruns の ZIP をダウンロードし、展開します。同じ名前でほかのサイトに置かれているファイルは使わないでください。</li>
+<li>展開したフォルダーの Autoruns を右クリックし、「管理者として実行」を選びます。初回は使用許諾への同意を求められます。</li>
+<li>「Options」メニューで「Hide Signed Microsoft Entries」にチェックを入れます。Microsoft の署名がある Windows 本体の項目が隠れ、自分で入れたソフトの項目が見やすくなります。</li>
+<li>「Logon」タブを開きます。サインイン時に起動するソフトの一覧です。</li>
+<li>名前や「Publisher」(発行元)を見て、ゲーム中に要らないとはっきりわかる項目だけ、左のチェックを外します。チェックを外すと無効化され、チェックを入れ直せば元に戻ります。</li>
+<li>必要に応じて「Scheduled Tasks」タブも同じように確認します。ソフトの自動更新のタスクなどが並んでいます。</li>
+<li>パソコンを再起動して、問題なく動くか確かめます。</li>
 </ol>
-<h5 id="h-79e1a6"><strong>Step 2: タスクスケジューラの最適化</strong></h5>
+<h3 id="h-8a7c97">止めてよいもの・触らないほうがよいもの</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>区分</th>
+<th>例</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>止めやすい</td>
+<td>使っていないアプリのランチャー、アップデートの確認ツール、使わないクラウド同期</td>
+<td>無効化してよい。必要になったら戻す</td>
+</tr>
+<tr>
+<td>慎重に</td>
+<td>周辺機器の設定ソフト(マウス・キーボード・オーディオ)</td>
+<td>止めると DPI やライティング、音の設定が効かなくなることがある</td>
+</tr>
+<tr>
+<td>触らない</td>
+<td>「Services」「Drivers」タブの項目、セキュリティソフト、GPU ドライバー関連</td>
+<td>止めると起動しない・音が出ない・保護が切れるなどの原因になる</td>
+</tr>
+</tbody>
+</table></div>
+<p>セキュリティソフトや Windows Defender の項目は、軽くするために止めないでください。PC を守る仕組みが切れ、ゲームのアカウントが乗っ取られる危険が上がります。</p>
+<h3 id="h-fe2221">怪しい項目を見つけたとき</h3>
+<p>Autoruns には、デジタル署名の確認や、VirusTotal でファイルを調べる機能もあります。発行元が空欄で、何のソフトかわからない項目があれば、まず名前で調べてください。不審なときは、Autoruns で消すより、セキュリティソフトでスキャンするほうが確実です。</p>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<p>止める前と後で、同じ条件で比べます。</p>
 <ol>
-<li>"Scheduled Tasks"タブを開きます。</li>
-<li>不要なスケジュールされたタスクを確認し、無効化。</li>
+<li>止める前に、PC を再起動してから5分ほど待ち、タスクマネージャーの「パフォーマンス」で CPU とメモリの使用率をメモします。</li>
+<li>いつもの練習場やリプレイなど、同じ場面で fps の平均と 1% Low を記録します。</li>
+<li>項目を止めて再起動し、同じ手順で記録します。</li>
 </ol>
-<h5 id="h-48ce01"><strong>Step 3: サービスの整理</strong></h5>
-<ol>
-<li>"Services"タブを開き、不要なサービスを確認。</li>
-<li>必要ないものを無効化します（注意：システムに重要なサービスは変更しないように）。</li>
-</ol>
-<a class="lc" href="/archives/155/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/Logo_Dark-300x169.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">ゲーム中のラグに悩まされている人必見！ExitLagで実現する究極のゲーム体験とは？</span><span class="lc-d">究極のゲーム体験を求めているあなたへ、ExitLaghttps//www.exitlag.com/refer/8616219の魅力を徹底解説…</span><span class="lc-more">READ MORE →</span></span></a>
-<h2 id="h-7d6534"><strong>注意ポイント：軽量化と安定性のバランスを取る方法</strong></h2>
-<p>Autorunsを使用する際に注意すべきポイント：</p>
+<p>ゲームを起動していない状態の CPU 使用率やメモリ使用量が下がり、1% Low が上がっていれば効果が出ています。数字がほとんど変わらないなら、その PC はもともと常駐が少なかったということです。カクつきが残る場合は、ドライバーの処理の遅れを LatencyMon で調べてみてください。</p>
+<a class="lc" href="/archives/119/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/latencymon-9-300x236.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">LatencyMonの使い方:DPC・ISR遅延の原因ドライバーを見つける手順</span><span class="lc-d">LatencyMon で DPC・ISR の遅延を測り、カクつきや音の途切れの原因になっているドライバーを見つける手順を解説します。結果の読…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
+<h3 id="h-04dca4">周辺機器やソフトが動かなくなった</h3>
+<p>Autoruns を管理者として実行し、外したチェックを入れ直して再起動します。どれを外したか忘れたときは、チェックが外れている項目(無効化された項目)を順に見直してください。</p>
+<h3 id="h-65f831">Windows の動作がおかしくなった</h3>
+<p>起動はするが動作がおかしいときは、上と同じくチェックを入れ直します。それでも直らない、または起動しないときは、作業前に作った復元ポイントに戻します。Windows が起動しない場合は、回復環境(起動に何度か失敗すると表示される「自動修復」の画面)から「システムの復元」を選べます。</p>
+<h3 id="h-0d279e">「Delete」で消してしまった</h3>
+<p>削除した項目は、チェックを入れ直す方法では戻せません。そのソフトを入れ直すか、復元ポイントに戻してください。迷う項目は、削除ではなく無効化にとどめるのが安全です。</p>
+<p>Windows 全体の設定を見直したい人は、こちらも参考にしてください。</p>
+<a class="lc" href="/archives/153/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/05/01-2-1-1-jpg.webp" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">Windows 11をゲーム向けに整える設定｜リフレッシュレート・ゲームモード・電源</span><span class="lc-d">Windows 11 でゲームの快適さに効く設定を、効果の大きい順に整理。リフレッシュレート、マウスの加速、ゲーム モード、GPU スケジュ…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-c7887a">まとめ</h2>
 <ul>
-<li><strong>重要なシステムエントリを無効化しない</strong>：誤った変更はOSやアプリの動作不良を引き起こします。</li>
-<li><strong>バックアップを取る</strong>：変更前にシステム復元ポイントを作成。</li>
-<li><strong>エントリの署名を確認</strong>：信頼性の低いプログラムのみを対象に。</li>
+<li>Autoruns は、自動で動くものをすべて一覧にする Microsoft のツール。効果があるのは、ゲーム中も動き続ける不要な常駐ソフトを止めたとき。</li>
+<li>まずはタスクマネージャーの「スタートアップ アプリ」で試し、足りないときに Autoruns を使う。Services・Drivers・セキュリティ関連は触らない。</li>
+<li>復元ポイントを作ってから、削除ではなくチェックを外す無効化で止める。困ったらチェックを入れ直して再起動する。</li>
 </ul>
-<h2 id="h-7d462f"><strong>PC軽量化の効果を確認する方法</strong></h2>
-<p>軽量化後の効果を測定するために以下を試してください：</p>
-<ul>
-<li><strong>ゲーム内のFPSを計測</strong>：Before/Afterで比較。</li>
-<li><strong>読み込み時間を確認</strong>：ロード画面の短縮具合をチェック。</li>
-<li><strong>タスクマネージャーでリソース使用量を確認</strong>：CPUやメモリの負荷が減っているか確認。</li>
-</ul>
-<h2 id="h-3885a6"><strong>さらに快適なゲーム環境を作るための追加のヒント</strong></h2>
-<p>Autorunsを使った軽量化に加えて、以下の方法でさらにPCを最適化しましょう：</p>
-<ul>
-<li><strong>ハードウェアアップグレード</strong>：SSDやRAMの増設。</li>
-<li><strong>ディスククリーンアップ</strong>：不要なファイルを削除。</li>
-<li><strong>最適化ツールの活用</strong>：ゲーマー向けのユーティリティソフトを併用。</li>
-</ul>
-<h2 id="h-bca177"><strong>まとめ：Autorunsでストレスフリーなゲーミング体験を手に入れよう</strong></h2>
-<p>Autorunsを使えば、無料で簡単にPCを軽量化し、快適なゲーム環境を手に入れることができます。</p>
-<p>今回紹介した方法を試し、あなたのPCを最適化してみてください。</p>
-<p>快適なゲーミングライフをお楽しみください！</p>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
-<p>「<a href="/">AIM UNIVERSITY</a>」ではFPSゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark></p>
-<p><a href="https://lin.ee/TR1pnzB" rel="noopener" target="_blank"><img loading="lazy" decoding="async" alt="友だち追加" src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png" /></a></p>
-<p>他の記事も参考に、より優れたエイム力を身につけてください。</p>
 <p class="btn-wrap"><a class="btn" href="/aim/">AIM UNIVERSITY完全版<span>→</span></a></p>
-<p>この記事が役に立った場合は、ぜひ <a href="https://x.com/intent/post?url=https%3A%2F%2Fu-aim.com%2F%3Fp%3D2451&amp;text=%E5%9E%82%E7%9B%B4%E5%90%8C%E6%9C%9F%E3%81%A8%E3%81%AF%EF%BC%9F%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%AA%E3%83%95%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%81%A8%E3%83%87%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%80%90%E5%88%9D%E5%BF%83%E8%80%85%E5%BF%85%E8%A6%8B%E3%80%91&amp;tw_p=tweetbutton" rel="noopener" target="_blank">X</a> などでシェアしてください！</p>
-<h4 id="h-d41d8c"></h4>
 </div>
 /wp-content/uploads/2025/01/2021-12-16-ts3_thumbs-dfe.png
-<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a></div>
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/os/">#OS</a><a href="/archives/tag/プログラム/">#プログラム</a></div>
 </div></div>
 </article>
-<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/14/"><div class="thumb"><img src="/wp-content/uploads/2023/04/00-640x475.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルでグラフィックス性能を最適化する方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/28/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Nvidia-Profile-Inspector-1024x577-1-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Inspectorの使い方ガイドとゲームのパフォーマンスを向上させる方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/41/"><div class="thumb"><img src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3-640x341.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-05">2023.04.05</time></div><h3 class="card-t">【ISLC】の効果と使い方を徹底解説！メモリを最適化しパフォーマンスを向上させよう</h3></div></a></article><article class="card"><a class="card-a" href="/archives/50/"><div class="thumb"><img src="/wp-content/uploads/2023/04/command-prompt-basic_image03b.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-06">2023.04.06</time></div><h3 class="card-t">【CMDコマンド】でPCの遅延を解消する方法を解説！”使える”コマンド一覧を紹介</h3></div></a></article><article class="card"><a class="card-a" href="/archives/59/"><div class="thumb"><img src="/wp-content/uploads/2023/04/parkcontrol_screenshot-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-07">2023.04.07</time></div><h3 class="card-t">【ParkControl】を使ってパソコンの動作をスムーズに！設定のポイントを解説</h3></div></a></article><article class="card"><a class="card-a" href="/archives/73/"><div class="thumb"><img src="/wp-content/uploads/2023/04/IMG_2761-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-08">2023.04.08</time></div><h3 class="card-t">プロゲーマーがフレームレートを237fpsに制限する理由とは？メリットを解説！</h3></div></a></article></div></section>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/119/"><div class="thumb"><img src="/wp-content/uploads/2023/04/latencymon-9-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-25">2023.04.25</time></div><h3 class="card-t">LatencyMonの使い方:DPC・ISR遅延の原因ドライバーを見つける手順</h3></div></a></article><article class="card"><a class="card-a" href="/archives/151/"><div class="thumb"><img src="/wp-content/uploads/2023/04/78dfeb6ddceb6bbedf6fa613edba0488-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-27">2023.04.27</time></div><h3 class="card-t">レジストリでPC軽量化は効く？ゲーム向け定番設定を公式情報で検証</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1170/"><div class="thumb"><img src="/wp-content/uploads/2023/11/unnamed-512x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-11-10">2023.11.10</time></div><h3 class="card-t">Razer Cortexの使い方｜Game Boosterの効果と設定、注意点</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1339/"><div class="thumb"><img src="/wp-content/uploads/2024/01/c1cf2e0fd9cd4835df3764f2c930f34c-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-01-30">2024.01.30</time></div><h3 class="card-t">Chris Titus WinUtilの使い方｜Windowsの不要機能を整理する手順</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1396/"><div class="thumb"><img src="/wp-content/uploads/2024/02/Visual_Studio_Icon_2022.svg_-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-02-19">2024.02.19</time></div><h3 class="card-t">Visual C++ 再頒布可能パッケージとは:ゲームが起動しないときの入れ方と修復</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1615/"><div class="thumb"><img src="/wp-content/uploads/2024/03/logo-1.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-03-22">2024.03.22</time></div><h3 class="card-t">ReviOSとは？Windowsを軽くするPlaybookの中身と導入前に知るべきリスク</h3></div></a></article></div></section>
 </main>
 <footer class="site"><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
     <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
-  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>

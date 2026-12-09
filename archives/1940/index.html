@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ゲームのFPSを安定させる方法：プロのテクニックを公開｜AIM UNIVERSITY</title>
-<meta name="description" content="はじめに FPSとは何か？ FPS（Frames Per Second）は、1秒間に表示されるフレーム数を指します。 この指標は、ビデオゲーム、動画編集、映画制作など、動画やアニメーションが関わるあらゆる分野で使用されま">
+<title>fpsが安定しない原因と直し方｜上限設定・Reflex・温度の見直し順｜AIM UNIVERSITY</title>
+<meta name="description" content="ゲームの fps が上下してカクつくときに、何から確かめればよいかを順番に解説。GPU と CPU のどちらが限界かの見分け方、フレームレート上限と NVIDIA Reflex の使い方、温度やドライバーの確認、効果の測り方をまとめました。">
 <link rel="canonical" href="https://aim.u-aim.com/archives/1940/">
-<meta property="og:title" content="ゲームのFPSを安定させる方法：プロのテクニックを公開｜AIM UNIVERSITY">
-<meta property="og:description" content="はじめに FPSとは何か？ FPS（Frames Per Second）は、1秒間に表示されるフレーム数を指します。 この指標は、ビデオゲーム、動画編集、映画制作など、動画やアニメーションが関わるあらゆる分野で使用されま">
+<meta property="og:title" content="fpsが安定しない原因と直し方｜上限設定・Reflex・温度の見直し順｜AIM UNIVERSITY">
+<meta property="og:description" content="ゲームの fps が上下してカクつくときに、何から確かめればよいかを順番に解説。GPU と CPU のどちらが限界かの見分け方、フレームレート上限と NVIDIA Reflex の使い方、温度やドライバーの確認、効果の測り方をまとめました。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://aim.u-aim.com/archives/1940/">
 <meta property="og:site_name" content="AIM UNIVERSITY">
@@ -22,156 +22,90 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=f85aae30">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ゲームのFPSを安定させる方法：プロのテクニックを公開", "datePublished": "2024-04-09", "dateModified": "2024-04-10", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1940/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/07/glenn-carstens-peters-0woyPEJQ7jc-unsplash-1-1-jpg.webp"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "fpsが安定しない原因と直し方｜上限設定・Reflex・温度の見直し順", "datePublished": "2024-04-09", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1940/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/07/glenn-carstens-peters-0woyPEJQ7jc-unsplash-1-1-jpg.webp"}</script>
 </head>
 <body>
 <header class="site"><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
-  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
 </div></header>
 <main>
 <article class="post">
 <div class="in p-head">
   <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/pc/">PC SETTINGS</a></nav>
-  <h1>ゲームのFPSを安定させる方法：プロのテクニックを公開</h1>
-  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2024-04-09">2024.04.09</time></span><span>更新 <time datetime="2024-04-10">2024.04.10</time></span></div>
+  <h1>fpsが安定しない原因と直し方｜上限設定・Reflex・温度の見直し順</h1>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2024-04-09">2024.04.09</time></span><span>更新 <time datetime="2026-12-09">2026.12.09</time></span></div>
 </div>
 <div class="in p-wrap"><div class="p-main">
-<figure class="p-eye"><img src="/wp-content/uploads/2023/07/glenn-carstens-peters-0woyPEJQ7jc-unsplash-1-1-jpg.webp" alt="" width="451" height="300" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-761a80">はじめに</a></li><li class="toc-3"><a href="#h-f8cf5d">FPSとは何か？</a></li><li class="toc-3"><a href="#h-d8f205">FPSが安定しないとどうなるのか？</a></li><li class="toc-2"><a href="#h-39c380">FPSが安定しない主な原因</a></li><li class="toc-3"><a href="#h-290886">1. ハードウェアの制約</a></li><li class="toc-3"><a href="#h-35cbe0">2. ソフトウェアの問題</a></li><li class="toc-3"><a href="#h-aa033b">3. ネットワークの遅延</a></li><li class="toc-2"><a href="#h-ce804e">ハードウェアに関する解決策</a></li><li class="toc-3"><a href="#h-c73d1b">グラフィックカードのアップグレード</a></li><li class="toc-3"><a href="#h-4190af">CPUとメモリの最適化</a></li><li class="toc-3"><a href="#h-6ce90b">冷却システムの改善</a></li><li class="toc-2"><a href="#h-af3c70">ソフトウェアに関する解決策</a></li><li class="toc-3"><a href="#h-2a62cf">ドライバーの更新</a></li><li class="toc-3"><a href="#h-54688a">ゲーム設定の調整</a></li><li class="toc-3"><a href="#h-74b501">バックグラウンドプロセスの管理</a></li><li class="toc-2"><a href="#h-6477d1">ネットワーク最適化</a></li><li class="toc-3"><a href="#h-450b2c">有線接続への変更</a></li><li class="toc-3"><a href="#h-072198">ネットワーク速度の改善</a></li><li class="toc-3"><a href="#h-398567">パケットロスの対策</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<figure class="p-eye"><img src="/wp-content/uploads/2023/07/glenn-carstens-peters-0woyPEJQ7jc-unsplash-1-1-jpg.webp" alt="" width="451" height="300" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-1d1dd9">なぜ fps は上下するのか</a></li><li class="toc-2"><a href="#h-62518e">安定させる手順</a></li><li class="toc-3"><a href="#h-f84388">1. 今の状態を測る</a></li><li class="toc-3"><a href="#h-2947ce">2. ゲーム内の設定を整える</a></li><li class="toc-3"><a href="#h-2a8fbd">3. NVIDIA Reflex をオンにする</a></li><li class="toc-3"><a href="#h-6e131f">4. フレームレートの上限をかける</a></li><li class="toc-3"><a href="#h-66b50d">5. ドライバーを更新する</a></li><li class="toc-3"><a href="#h-43d5bc">6. 温度を確かめる</a></li><li class="toc-3"><a href="#h-c0cc6c">7. Windows とメモリを確認する</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
 <div class="prose">
-<h2 id="h-761a80">はじめに</h2>
-<h3 id="h-f8cf5d">FPSとは何か？</h3>
-<p>FPS（Frames Per Second）は、<mark>1秒間に表示されるフレーム数を指します。</mark></p>
-<p>この指標は、ビデオゲーム、動画編集、映画制作など、動画やアニメーションが関わるあらゆる分野で使用されます。</p>
-<p>高いFPSは、動きがスムーズで自然に見えることを意味し、特にアクションが速いビデオゲームや高品質の映像作品において重要です。</p>
-<p>一方、低いFPSは動きがカクカクして不自然に見え、視覚的な快適さや没入感に悪影響を与えます。</p>
-<h3 id="h-d8f205">FPSが安定しないとどうなるのか？</h3>
-<p>FPSが安定しない場合、いくつかの顕著な問題が発生します。</p>
-<p>主な影響として、<strong>ゲームやビデオの体験が著しく低下</strong>することが挙げられます。</p>
-<p>例えば、FPSが大きく変動すると、画面が一時的にフリーズしたり、動作が不連続になることがあります。</p>
-<p>このような状況は、特に反応速度が求められるゲームではプレイヤーにとって大きな不利益となり、勝敗に直接影響することもあります。</p>
-<p>また、FPSが安定していないと、視覚的な疲労が増大し、長時間のプレイや作業が困難になることもあります。</p>
-<p>動きのスムーズさが欠如することで、ユーザーはより多くの集中力を必要とし、それが疲労感の増大につながります。</p>
-<p>これは、ゲームだけでなく、動画編集や映画鑑賞など、さまざまなメディアの消費にも当てはまります。</p>
-<p>さらに、<mark>FPSの問題は技術的な不具合の兆候であることもあります。</mark></p>
-<p>ハードウェアが適切に機能していない、またはソフトウェアに互換性の問題がある場合、FPSの不安定さはこれらの問題を示唆している可能性があります。</p>
-<p>そのため、FPSの安定性は、システム全体の健全性を監視するための重要な指標ともなり得ます。</p>
-<p>FPSの安定性は、優れたデジタル体験を提供するための基礎となります。</p>
-<p>そのため、この問題を理解し、適切な対策を講じることが、ユーザーにとって快適な環境を確保する上で不可欠です。</p>
-<h2 id="h-39c380">FPSが安定しない主な原因</h2>
-<p>FPSの不安定性には、<mark>ハードウェアの制約、ソフトウェアの問題、そしてネットワークの遅延という三つの主要な原因</mark>があります。</p>
-<p>それぞれの原因を理解し、適切な対応を行うことで、FPSの安定性を改善し、より快適なデジタル体験を提供できます。</p>
-<h3 id="h-290886">1. ハードウェアの制約</h3>
-<p>ハードウェアの制約は、FPSの問題に直接影響を与える<strong>最も一般的な原因の一つ</strong>です。</p>
-<p>特に、以下のハードウェアコンポーネントがFPSに大きな影響を及ぼします。</p>
-<div class="sc sc-box">
+<p>結論から言うと、fps の上下を小さくするいちばん確実な方法は、「重い場面でも出せる値に、フレームレートの上限をかけること」です。上限より下に落ちる場面が減るので、画面の動きと操作の感触がそろいます。</p>
+<p>そのうえで、GPU と CPU のどちらが限界になっているかを見て、ゲーム内の設定、ドライバー、温度、Windows の順に確認します。この記事では、測り方から始めて、効く順番に手順をまとめます。</p>
+<h2 id="h-1d1dd9">なぜ fps は上下するのか</h2>
+<p>ゲームの1フレームを作る手間は、場面によって変わります。スモークや爆発が重なる場面、人が多い場面では、GPU や CPU の仕事が一気に増えます。上限をかけずに動かしていると、軽い場面では 300fps、重い場面では 150fps のように、場面ごとに大きく揺れます。</p>
+<p>平均の fps が高くても、この揺れが大きいと、照準の動きが急に重くなったように感じます。そこで見るべきなのは、平均よりも <strong>1% Low(下位1%の fps)</strong> です。1% Low が平均に近いほど、カクつきの少ない安定した状態です。</p>
+<p>もう1つ大事なのが、GPU が 100% 近くまで使われている状態(GPU が限界)では、入力から画面に出るまでの遅延も増えやすいことです。NVIDIA Reflex は、この待ち時間を減らすための機能です。</p>
+<h2 id="h-62518e">安定させる手順</h2>
+<h3 id="h-f84388">1. 今の状態を測る</h3>
+<p>まず、何が限界かを確かめます。</p>
+<ol>
+<li>NVIDIA なら NVIDIA App のオーバーレイ(Alt + Z)、AMD なら AMD Software のパフォーマンス表示、どちらでもなければ Xbox Game Bar(Win + G)の「パフォーマンス」で、fps、GPU 使用率、CPU 使用率を表示します。</li>
+<li>いつも遊ぶゲームの重い場面で、数分間プレイして様子を見ます。</li>
+<li>GPU 使用率がほぼ 100% なら GPU が限界、GPU 使用率に余裕があるのに fps が伸びないなら CPU(またはメモリ)が限界の可能性が高いです。</li>
+</ol>
+<h3 id="h-2947ce">2. ゲーム内の設定を整える</h3>
+<p>GPU が限界なら、影、ボリュメトリック(霧や光の表現)、アンチエイリアスなど、重い項目から下げます。DLSS や FSR などのアップスケーリングに対応したゲームなら、それを使うのも有効です。</p>
+<p>CPU が限界なら、描画距離や人・物の表示数など、CPU を使う項目を下げます。解像度を下げても、CPU が限界のときは fps がほとんど変わりません。</p>
+<h3 id="h-2a8fbd">3. NVIDIA Reflex をオンにする</h3>
+<p>対応するゲーム(VALORANT、Apex Legends、フォートナイトなど)では、ゲーム内のグラフィック設定に「NVIDIA Reflex 低遅延」があります。NVIDIA は、対応しているゲームではオンにすることを勧めています。fps そのものより、GPU が限界のときの遅延を減らす機能です。</p>
+<a class="lc" href="/archives/14/"><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/00-300x219.jpg" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">NVIDIAコントロールパネルの設定はNVIDIA Appへ｜FPS向けの項目と場所</span><span class="lc-d">旧NVIDIAコントロールパネルは2026年5月に提供終了し、設定はNVIDIA Appに移りました。FPSで効く低遅延モードや電源管理モー…</span><span class="lc-more">READ MORE →</span></span></a>
+<h3 id="h-6e131f">4. フレームレートの上限をかける</h3>
+<p>ゲーム内に上限設定(「最大フレームレート」「fps 制限」など)があれば、まずそれを使います。ない場合は、ドライバー側で設定します。</p>
 <ul>
-<li><strong>グラフィックカード (GPU)</strong>: ゲームや高解像度のビデオを処理する上で最も重要なコンポーネント。古いまたは性能の低いGPUは、要求の高いタスクを処理できず、FPSの低下を招きます。</li>
-<li><strong>中央処理装置 (CPU)</strong>: システムの全体的な処理能力に影響を与え、特に複数のプロセスが同時に実行される場合、その性能がFPSに影響します。</li>
-<li><strong>メモリ (RAM)</strong>: 不足すると、データの読み書きが遅くなり、結果的にFPSが低下します。</li>
-<li><strong>ストレージ</strong>: SSD（ソリッドステートドライブ）とHDD（ハードディスクドライブ）の違いも、ロード時間や一時的なFPSの低下に影響を及ぼすことがあります。</li>
+<li>NVIDIA: NVIDIA App の「グラフィックス」→「プログラム設定」でゲームを選び、「最大フレームレート」をオンにして値を入れます。</li>
+<li>AMD: AMD Software の「Radeon Chill」を使い、最小と最大を同じ値にすると上限として使えます。フルスクリーンのゲームでは「フレームレート ターゲット コントロール」も使えます。AMD の説明では、こちらは 30〜200fps の範囲で、変更はゲームを終了してから行う必要があります。</li>
 </ul>
-</div>
-<h3 id="h-35cbe0">2. ソフトウェアの問題</h3>
-<p>ソフトウェアの設定や互換性に関する問題も、FPSの安定性に影響を与えることがあります。</p>
-<div class="sc sc-box">
+<p>値の決め方は、手順1で見た重い場面の fps より少し低い値にするのが基本です。G-SYNC や FreeSync を使っている場合は、モニターのリフレッシュレートより少し下に収めます。NVIDIA によると、G-SYNC で垂直同期をオンにし、Reflex か低遅延モードを使うと、リフレッシュレートより下に自動で上限がかかります。</p>
+<p>上限の値の考え方は、プロの設定例を解説した記事も参考になります。</p>
+<a class="lc" href="/archives/73/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/IMG_2761-300x169.jpg" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">240Hzで237fpsに制限する理由｜G-SYNC時のfps上限の決め方</span><span class="lc-d">240Hzモニターでfpsを237に制限するのは、G-SYNCやFreeSyncを使うときに垂直同期の遅延を避けるためです。どんな環境で意味…</span><span class="lc-more">READ MORE →</span></span></a>
+<h3 id="h-66b50d">5. ドライバーを更新する</h3>
+<p>NVIDIA App または AMD Software を開き、ドライバーの更新を確認します。新しいゲームや大型アップデートの直後は、ドライバー側で修正が入ることがあります。</p>
+<h3 id="h-43d5bc">6. 温度を確かめる</h3>
+<p>長く遊んでいると fps が落ちてくる場合は、温度が原因のことがあります。CPU や GPU は熱くなりすぎると、自分を守るためにクロックを下げます。オーバーレイで温度とクロックを表示し、時間がたつとクロックが下がっていないかを見ます。ファンやフィルターのほこりの掃除だけで改善することもあります。</p>
+<a class="lc" href="/archives/1997/"><div class="lc-thumb"><img src="/wp-content/uploads/2024/04/91t48GBv8TL._SL1500_-1-300x295.jpg" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">CPU温度は何度まで大丈夫？上限の調べ方と、ゲーム中に下げる冷却対策</span><span class="lc-d">CPU の温度が高いと何が起きるのかを、Intel と AMD の公式情報をもとに解説。自分の CPU の上限温度の調べ方、温度の測り方、ほ…</span><span class="lc-more">READ MORE →</span></span></a>
+<h3 id="h-c0cc6c">7. Windows とメモリを確認する</h3>
+<p>Windows の「ゲーム モード」がオンになっているか、電源プランが省電力になっていないか、裏で重いアプリ(録画、ブラウザーの動画、アップデート)が動いていないかを確かめます。メモリが本来の速度で動いているか(XMP / EXPO が有効か)も、CPU が限界のときに効く項目です。</p>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<ol>
+<li>変える前に、同じ場面で平均 fps と 1% Low を記録します。NVIDIA の FrameView のような計測ツールを使うと、数字をファイルに残せます。</li>
+<li>設定を1つ変えるたびに、同じ場面で測り直します。</li>
+<li>上限をかけた場合は、平均 fps は下がって当然です。見るのは、1% Low が上限に近づいたか、オーバーレイのフレームタイム(1フレームにかかった時間)のグラフが平らになったか、です。</li>
+</ol>
+<h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
 <ul>
-<li><strong>ドライバーの互換性と更新</strong>: 特にグラフィックカードのドライバーは定期的に更新する必要があります。古いドライバーは性能の問題を引き起こす可能性があります。</li>
-<li><strong>ゲームやアプリケーションの設定</strong>: 解像度やグラフィックの詳細設定が高すぎると、ハードウェアが処理しきれず、FPSが低下することがあります。</li>
-<li><strong>バックグラウンドプロセス</strong>: システムリソースを大量に消費するプログラムがバックグラウンドで実行されていると、FPSに悪影響を与えます。</li>
+<li>上限をかけたら操作が重く感じる: 上限が低すぎる可能性があります。少しずつ上げて、1% Low とのバランスを見ます。</li>
+<li>ドライバー側の上限が効かない: ゲーム内の上限や垂直同期と重なっていないか確認します。どちらか一方にそろえてください。</li>
+<li>Ping が高い、敵がワープする: これは fps ではなく回線の問題です。fps は PC の中で決まり、回線の速さでは変わりません。有線接続やルーターを見直してください。</li>
+<li>元に戻す: NVIDIA App はプログラム設定の画面から設定を元に戻せます。AMD Software もグラフィック設定をリセットできます。ゲーム内の設定は、それぞれの「デフォルトに戻す」を使います。</li>
 </ul>
-</div>
-<h3 id="h-aa033b">3. ネットワークの遅延</h3>
-<p>オンラインゲームやストリーミングの場合、ネットワークの遅延（ラグ）はFPSの低下や不安定性に間接的に影響を及ぼすことがあります。</p>
-<p>特に以下の問題が原因となることがあります。</p>
-<div class="sc sc-box">
-<ul>
-<li><strong>インターネット接続の速度</strong>: 低速な接続は、データの送受信が遅れ、ゲーム内での動作が遅れたり、画面がフリーズしたりする原因になります。</li>
-<li><strong>Wi-Fiの信号強度</strong>: Wi-Fi接続は有線接続に比べて不安定なことが多く、信号の強度が弱いとデータパケットの損失や遅延が発生しやすくなります。</li>
-</ul>
-</div>
-<p>これらの原因を特定し、適切に対処することで、FPSの問題を解決し、よりスムーズで快適なデジタル体験を実現することが可能です。</p>
-<h2 id="h-ce804e">ハードウェアに関する解決策</h2>
-<p>FPSの不安定性を解決するためのハードウェア関連の対策は多岐にわたります。</p>
-<p>特に、グラフィックカードのアップグレード、CPUとメモリの最適化、そして冷却システムの改善が重要な役割を果たします。</p>
-<p>これらの改善策を実行することで、システムのパフォーマンスを向上させ、FPSの安定性を高めることができます。</p>
-<h3 id="h-c73d1b">グラフィックカードのアップグレード</h3>
-<ul>
-<li><strong>性能の選定</strong>: 現在のグラフィックカードが要求されるゲームやアプリケーションの性能要件を満たしていない場合、アップグレードが必要です。市場にはさまざまな性能レベルのグラフィックカードがありますので、自分の使用目的に合ったものを選ぶことが重要です。</li>
-<li><strong>将来性の考慮</strong>: 将来のゲームやアプリケーションも快適に動作させたい場合は、現時点での最高性能モデルを選択するか、少なくとも中〜上位クラスのグラフィックカードを選ぶことが望ましいです。</li>
-</ul>
-<h3 id="h-4190af">CPUとメモリの最適化</h3>
-<ul>
-<li><strong>CPUのアップグレード</strong>: CPUはシステムの脳のようなものであり、全体のパフォーマンスに大きく影響します。特に多くのコアやスレッドを持つCPUは、複数のプロセスを同時に効率的に処理できます。</li>
-<li><strong>メモリの増設</strong>: システムメモリ（RAM）は、アプリケーションやゲームが使用する一時的なデータの保存場所です。不足している場合は、特にメモリ要件が高いアプリケーションの実行時にパフォーマンスが低下します。メモリを増設することで、これらの問題を解決できます。</li>
-</ul>
-<h3 id="h-6ce90b">冷却システムの改善</h3>
-<ul>
-<li><strong>効率的な冷却</strong>: 高性能ハードウェアは多くの熱を発生させるため、適切な冷却が必要です。不十分な冷却はパフォーマンスの低下や、最悪の場合、ハードウェアの損傷を引き起こす可能性があります。</li>
-<li><strong>冷却システムの種類</strong>: エアクーリングと水冷クーリングがあります。エアクーリングはより一般的でコスト効率が高いですが、水冷クーリングはより高い冷却性能を提供し、特にオーバークロックする場合に適しています。</li>
-<li><strong>定期的な清掃</strong>: ダストは冷却効率を低下させるため、PC内部の清掃を定期的に行うことが重要です。ファンやヒートシンクに蓄積したホコリを清掃することで、冷却効率を向上させることができます。</li>
-</ul>
-<p>これらのハードウェアに関する改善策を適用することで、FPSの安定性と全体的なパフォーマンスを効果的に向上させることが可能です。</p>
-<h2 id="h-af3c70">ソフトウェアに関する解決策</h2>
-<p>ソフトウェアの最適化は、FPSの不安定性を改善し、より快適なデジタル体験を実現するための重要なステップです。</p>
-<p>ドライバーの更新、ゲーム設定の調整、そしてバックグラウンドプロセスの管理は、この目的を達成するための主要な手段です。</p>
-<h3 id="h-2a62cf">ドライバーの更新</h3>
-<ul>
-<li><strong>最新のドライバーへの更新</strong>: グラフィックカード、サウンドカード、マザーボードなど、システムの主要なコンポーネントのドライバーを常に最新の状態に保つことが重要です。最新のドライバーには、パフォーマンスの改善、バグの修正、新しい機能の追加などが含まれていることが多く、これによりFPSの安定性が向上します。</li>
-<li><strong>ドライバー更新ツールの利用</strong>: 多くのハードウェア製造業者は、ドライバーを自動で更新するツールを提供しています。これらのツールを活用することで、手動での更新の手間を省き、常に最適な状態を保つことができます。</li>
-</ul>
-<h3 id="h-54688a">ゲーム設定の調整</h3>
-<ul>
-<li><strong>グラフィック設定の最適化</strong>: ゲーム内のグラフィック設定を自分のシステムに合わせて調整することが、FPSを向上させる最も直接的な方法の一つです。解像度、シャドウの品質、テクスチャの詳細度など、特定の設定を下げることで、要求されるシステムリソースを減らし、FPSを安定させることができます。</li>
-<li><strong>適切な解像度の選択</strong>: ディスプレイのネイティブ解像度よりも低い解像度でゲームをプレイすることで、パフォーマンスを向上させることができますが、画質が低下する可能性があるため、バランスを見極める必要があります。</li>
-</ul>
-<h3 id="h-74b501">バックグラウンドプロセスの管理</h3>
-<ul>
-<li><strong>不要なプロセスの終了</strong>: ゲームプレイまたは重要なタスクを実行する前に、タスクマネージャーを使用してバックグラウンドで実行されている不要なプロセスを終了させます。これにより、システムリソースが解放され、FPSの安定性が向上します。</li>
-<li><strong>スタートアッププログラムの管理</strong>: システム起動時に自動的に起動するプログラムの数を減らすことで、システムの起動時間を短縮し、全体的なパフォーマンスを向上させることができます。設定またはタスクマネージャーで、必要ないスタートアッププログラムを無効にします。</li>
-</ul>
-<p>これらのソフトウェア関連の改善策を実行することで、FPSの安定性を大幅に向上させることができます。</p>
-<p>ハードウェアの性能を最大限に引き出すためにも、ソフトウェアの最適化は不可欠です。</p>
-<h2 id="h-6477d1">ネットワーク最適化</h2>
-<p>オンラインゲームやストリーミングサービスを利用する際、ネットワークのパフォーマンスは極めて重要です。</p>
-<p>遅延やパケットロスは、FPSの低下やゲームプレイの不安定性に直接的に影響を及ぼす可能性があります。</p>
-<p>以下のネットワーク最適化の手段を通じて、これらの問題を軽減し、よりスムーズなオンライン体験を実現することができます。</p>
-<h3 id="h-450b2c">有線接続への変更</h3>
-<ul>
-<li><strong>安定性の向上</strong>: Wi-Fi接続に比べて、有線のイーサネット接続は遥かに安定しており、遅延が少ないです。オンラインゲームや重要なビデオ会議など、安定した接続が必要なシナリオでは、有線接続への切り替えを検討してください。</li>
-<li><strong>速度の向上</strong>: 有線接続は一般的に、Wi-Fiよりも高速なデータ転送速度を提供します。これにより、特に大容量のデータをダウンロードする際や、高画質のストリーミングを行う際の体験が向上します。</li>
-</ul>
-<h3 id="h-072198">ネットワーク速度の改善</h3>
-<ul>
-<li><strong>ルーターのアップグレード</strong>: 古いモデルのルーターを使用している場合、最新の技術をサポートしていない可能性があります。新しいルーターにアップグレードすることで、ネットワーク速度と範囲が向上します。</li>
-<li><strong>帯域幅の管理</strong>: ネットワーク上で多数のデバイスが同時に活動している場合、帯域幅の競合が発生しやすくなります。重要なオンラインアクティビティを行う際は、他のデバイスのネットワーク使用を制限するか、帯域幅の優先順位を設定してください。</li>
-</ul>
-<h3 id="h-398567">パケットロスの対策</h3>
-<ul>
-<li><strong>品質の良いハードウェアとケーブルの使用</strong>: ネットワークの品質は使用するハードウェアやケーブルに大きく依存します。特に、安価なケーブルや古いハードウェアはパケットロスの原因となり得ますので、品質の高いものに交換してください。</li>
-<li><strong>QoS（Quality of Service）設定の利用</strong>: 多くのルーターにはQoS設定が搭載されており、特定のアプリケーションやデバイスへの帯域幅を優先的に割り当てることができます。オンラインゲームやビデオ会議など、遅延に敏感なアプリケーションに対しては、QoSを設定することでパフォーマンスを向上させることが可能です。</li>
-</ul>
-<p>これらのネットワーク最適化の手段を適用することで、FPSの安定性を含む全体的なオンライン体験の質を向上させることができます。</p>
-<a class="lc" href="/archives/1474/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2024/03/0x0-300x225.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">【GearUP Booster】遅延無効化による無敵のゲーム体験</span><span class="lc-d">GearUP Boosterはオンラインゲーム専用に開発されたブースティングサービスで、プレイヤーのゲーム…</span><span class="lc-more">READ MORE →</span></span></a>
-<p>特にオンラインゲームを楽しむユーザーにとって、これらの改善策はゲームプレイの品質を大きく向上させることが期待できます。</p>
 <h2 id="h-c7887a">まとめ</h2>
-<p>FPS（Frames Per Second）の安定性は、ゲーム、動画編集、映画鑑賞などのデジタル体験の質に大きく影響します。</p>
-<p>適切な改善策を講じることで、FPSの安定性を向上させ、快適で滑らかなデジタル体験を実現しましょう。</p>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
-<p>「<a href="/">AIM大学</a>」ではPCでFPSゲームをプレイするゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark>他の記事も参考に、より優れたエイム力を身につけてください。</p>
-<p class="btn-wrap"><a class="btn" href="/aim/">AIM大学完全版<span>→</span></a></p>
-<p>この記事が役に立った場合は、ぜひ X などでシェアしてください！</p>
+<ul>
+<li>fps を安定させる近道は、重い場面でも出せる値に上限をかけること。見るのは平均より 1% Low。</li>
+<li>まず GPU と CPU のどちらが限界かを測り、それに合った設定を下げる。対応ゲームでは NVIDIA Reflex をオンに。</li>
+<li>時間がたつと落ちるなら温度、Ping やワープは回線の問題。1つずつ変えて数字で比べる。</li>
+</ul>
+<p class="btn-wrap"><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></p>
 </div>
 /wp-content/uploads/2023/07/glenn-carstens-peters-0woyPEJQ7jc-unsplash-1-1-jpg.webp
-<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a></div>
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/グラフィック/">#グラフィック</a><a href="/archives/tag/gpu/">#GPU</a><a href="/archives/tag/cpu/">#CPU</a><a href="/archives/tag/nvidia-reflex/">#NVIDIA Reflex</a></div>
 </div></div>
 </article>
-<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/14/"><div class="thumb"><img src="/wp-content/uploads/2023/04/00-640x475.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルでグラフィックス性能を最適化する方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/28/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Nvidia-Profile-Inspector-1024x577-1-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Inspectorの使い方ガイドとゲームのパフォーマンスを向上させる方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/41/"><div class="thumb"><img src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3-640x341.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-05">2023.04.05</time></div><h3 class="card-t">【ISLC】の効果と使い方を徹底解説！メモリを最適化しパフォーマンスを向上させよう</h3></div></a></article><article class="card"><a class="card-a" href="/archives/50/"><div class="thumb"><img src="/wp-content/uploads/2023/04/command-prompt-basic_image03b.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-06">2023.04.06</time></div><h3 class="card-t">【CMDコマンド】でPCの遅延を解消する方法を解説！”使える”コマンド一覧を紹介</h3></div></a></article><article class="card"><a class="card-a" href="/archives/59/"><div class="thumb"><img src="/wp-content/uploads/2023/04/parkcontrol_screenshot-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-07">2023.04.07</time></div><h3 class="card-t">【ParkControl】を使ってパソコンの動作をスムーズに！設定のポイントを解説</h3></div></a></article><article class="card"><a class="card-a" href="/archives/73/"><div class="thumb"><img src="/wp-content/uploads/2023/04/IMG_2761-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-08">2023.04.08</time></div><h3 class="card-t">プロゲーマーがフレームレートを237fpsに制限する理由とは？メリットを解説！</h3></div></a></article></div></section>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/14/"><div class="thumb"><img src="/wp-content/uploads/2023/04/00-640x475.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルの設定はNVIDIA Appへ｜FPS向けの項目と場所</h3></div></a></article><article class="card"><a class="card-a" href="/archives/28/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Nvidia-Profile-Inspector-1024x577-1-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Profile Inspectorの使い方｜ゲームごとの設定を管理する</h3></div></a></article><article class="card"><a class="card-a" href="/archives/73/"><div class="thumb"><img src="/wp-content/uploads/2023/04/IMG_2761-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-08">2023.04.08</time></div><h3 class="card-t">240Hzで237fpsに制限する理由｜G-SYNC時のfps上限の決め方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1362/"><div class="thumb"><img src="/wp-content/uploads/2024/02/thomas-foster-vWgoeEYdtIY-unsplash-1-1.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-02-08">2024.02.08</time></div><h3 class="card-t">ハードウェアアクセラレーションはオフにすべき？Discord・Chrome・OBS設定</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1741/"><div class="thumb"><img src="/wp-content/uploads/2024/03/gsync-logo-1-1-640x350.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-03-26">2024.03.26</time></div><h3 class="card-t">G-SYNCとFreeSyncの違い｜FPSでの設定方法と入力遅延を増やさない使い方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1784/"><div class="thumb"><img src="/wp-content/uploads/2024/04/Microsoft-DirectX-Logo-wordmark.svg-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-04-03">2024.04.03</time></div><h3 class="card-t">DirectXとは?ゲーマー向けにDX11とDX12の選び方とバージョン確認を解説</h3></div></a></article></div></section>
 </main>
 <footer class="site"><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
     <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
-  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>

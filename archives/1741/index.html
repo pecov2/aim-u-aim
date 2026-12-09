@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>画面のちらつきを抑えるG-SyncとFreeSyncの比較と必要性について｜AIM UNIVERSITY</title>
-<meta name="description" content="はじめに 画面のちらつきと遅延の問題点 ゲーミング体験において、画面のちらつきや遅延は大きな障害となります。 これらの問題は、ゲームプレイの没入感を損ね、特に高速で動きの激しいゲームではプレイヤーのパフォーマンスに直接的">
+<title>G-SYNCとFreeSyncの違い｜FPSでの設定方法と入力遅延を増やさない使い方｜AIM UNIVERSITY</title>
+<meta name="description" content="G-SYNC と FreeSync の違いと今の認証区分、NVIDIA・AMD での有効化の手順、FPS で入力遅延を増やさないための fps 上限の考え方をまとめました。">
 <link rel="canonical" href="https://aim.u-aim.com/archives/1741/">
-<meta property="og:title" content="画面のちらつきを抑えるG-SyncとFreeSyncの比較と必要性について｜AIM UNIVERSITY">
-<meta property="og:description" content="はじめに 画面のちらつきと遅延の問題点 ゲーミング体験において、画面のちらつきや遅延は大きな障害となります。 これらの問題は、ゲームプレイの没入感を損ね、特に高速で動きの激しいゲームではプレイヤーのパフォーマンスに直接的">
+<meta property="og:title" content="G-SYNCとFreeSyncの違い｜FPSでの設定方法と入力遅延を増やさない使い方｜AIM UNIVERSITY">
+<meta property="og:description" content="G-SYNC と FreeSync の違いと今の認証区分、NVIDIA・AMD での有効化の手順、FPS で入力遅延を増やさないための fps 上限の考え方をまとめました。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://aim.u-aim.com/archives/1741/">
 <meta property="og:site_name" content="AIM UNIVERSITY">
@@ -22,171 +22,135 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=f85aae30">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "画面のちらつきを抑えるG-SyncとFreeSyncの比較と必要性について", "datePublished": "2024-03-26", "dateModified": "2024-03-27", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1741/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/03/gsync-logo-1-1.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "G-SYNCとFreeSyncの違い｜FPSでの設定方法と入力遅延を増やさない使い方", "datePublished": "2024-03-26", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1741/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/03/gsync-logo-1-1.jpg"}</script>
 </head>
 <body>
 <header class="site"><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
-  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
 </div></header>
 <main>
 <article class="post">
 <div class="in p-head">
   <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/pc/">PC SETTINGS</a></nav>
-  <h1>画面のちらつきを抑えるG-SyncとFreeSyncの比較と必要性について</h1>
-  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2024-03-26">2024.03.26</time></span><span>更新 <time datetime="2024-03-27">2024.03.27</time></span></div>
+  <h1>G-SYNCとFreeSyncの違い｜FPSでの設定方法と入力遅延を増やさない使い方</h1>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2024-03-26">2024.03.26</time></span><span>更新 <time datetime="2026-12-09">2026.12.09</time></span></div>
 </div>
 <div class="in p-wrap"><div class="p-main">
-<figure class="p-eye"><img src="/wp-content/uploads/2024/03/gsync-logo-1-1.jpg" alt="" width="928" height="350" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-761a80">はじめに</a></li><li class="toc-3"><a href="#h-0ae69c">画面のちらつきと遅延の問題点</a></li><li class="toc-3"><a href="#h-e200c9">アダプティブ同期技術の重要性</a></li><li class="toc-2"><a href="#h-36f999">アダプティブ同期技術とは</a></li><li class="toc-3"><a href="#h-672e47">アダプティブ同期の基本概念</a></li><li class="toc-3"><a href="#h-30c61d">G-SyncとFreeSyncの登場背景</a></li><li class="toc-2"><a href="#h-63e13b">G-Syncの紹介</a></li><li class="toc-3"><a href="#h-86c1f9">G-Syncの技術的特徴</a></li><li class="toc-3"><a href="#h-176aea">G-Syncを支えるNVIDIAの技術</a></li><li class="toc-3"><a href="#h-d45b47">G-Sync対応モニターのメリットとデメリット</a></li><li class="toc-2"><a href="#h-62a28d">FreeSyncの紹介</a></li><li class="toc-3"><a href="#h-0bd41a">FreeSyncの技術的特徴</a></li><li class="toc-3"><a href="#h-8661cc">AMDのFreeSync技術の展開</a></li><li class="toc-3"><a href="#h-e2a303">FreeSync対応モニターのメリットとデメリット</a></li><li class="toc-2"><a href="#h-88264d">G-SyncとFreeSyncの比較</a></li><li class="toc-3"><a href="#h-884684">技術的違いの詳細解説</a></li><li class="toc-3"><a href="#h-91826b">対応ハードウェアとの互換性</a></li><li class="toc-3"><a href="#h-e6f1cb">コストパフォーマンス</a></li><li class="toc-2"><a href="#h-da2954">実際のゲーム体験への影響</a></li><li class="toc-3"><a href="#h-c013c7">FPSゲームでのパフォーマンス</a></li><li class="toc-3"><a href="#h-112d6d">大規模なオープンワールドゲームでの体験</a></li><li class="toc-3"><a href="#h-65c281">競技ゲームと応答性</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<figure class="p-eye"><img src="/wp-content/uploads/2024/03/gsync-logo-1-1.jpg" alt="" width="928" height="350" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-54f905">そもそも可変リフレッシュレート(VRR)とは</a></li><li class="toc-2"><a href="#h-47b5d5">G-SYNC と FreeSync の違い</a></li><li class="toc-3"><a href="#h-25cb23">G-SYNC は「高いモジュール」だけではなくなった</a></li><li class="toc-3"><a href="#h-293ebd">NVIDIA の GPU で FreeSync モニターは使えるか</a></li><li class="toc-2"><a href="#h-648297">FPS での設定手順</a></li><li class="toc-3"><a href="#h-9f6647">NVIDIA の GPU の場合</a></li><li class="toc-3"><a href="#h-63047a">AMD の GPU の場合</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-f32b6e">うまくいかないとき / 元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
 <div class="prose">
-<h2 id="h-761a80">はじめに</h2>
-<h3 id="h-0ae69c">画面のちらつきと遅延の問題点</h3>
-<p>ゲーミング体験において、画面のちらつきや遅延は大きな障害となります。</p>
-<p>これらの問題は、ゲームプレイの没入感を損ね、特に高速で動きの激しいゲームではプレイヤーのパフォーマンスに直接的な影響を及ぼします。</p>
-<p>画面のちらつきは、モニターのリフレッシュレートとゲームのフレームレートが同期していない時に発生することが多く、これにより画面が不安定に見え、目に負担をかけることがあります。</p>
-<p>一方、遅延は画面上でのアクションがプレイヤーの入力に対して遅れて反応することを指し、特に反応速度が勝敗を左右する競技性の高いゲームで問題となります。</p>
-<h3 id="h-e200c9">アダプティブ同期技術の重要性</h3>
-<p>このような問題を解決するために、アダプティブ同期技術が開発されました。</p>
-<p>この技術は、モニターのリフレッシュレートを動的にゲームのフレームレートに合わせることで、画面のちらつきや遅延を大幅に減少させることが可能です。</p>
-<p>アダプティブ同期技術には主に二つの規格、NVIDIAのG-SyncとAMDのFreeSyncがあります。</p>
-<p>どちらも基本的に同じ問題に取り組んでいますが、技術的な実装や対応するハードウェア、コストの面で異なるアプローチを採っています。</p>
-<p>この技術の導入により、ゲーマーは画面のちらつきや遅延を気にすることなく、ゲームに集中することができるようになります。</p>
-<p>アダプティブ同期技術は、現代のゲーミングモニターにおいて必須の機能となりつつあり、その選択はゲーミング体験を大きく左右する重要な要素です。</p>
-<p>この記事では、G-SyncとFreeSyncの技術的な特徴、それぞれのメリットとデメリット、そして最終的な選択における考慮事項について詳しく解説していきます。</p>
-<h2 id="h-36f999">アダプティブ同期技術とは</h2>
-<p>アダプティブ同期技術は、ゲームプレイ中の画面のちらつきや断裂、遅延を減少させるために設計された革新的なソリューションです。</p>
-<p>この技術の核心は、モニターのリフレッシュレートをグラフィックカードが生成するフレームレートにリアルタイムで動的に調整し、両者を同期させることにあります。これにより、画面の滑らかさが大幅に向上し、よりリアルなゲーム体験が可能になります。</p>
-<h3 id="h-672e47">アダプティブ同期の基本概念</h3>
-<p>アダプティブ同期技術の目的は、モニターのリフレッシュレートをビデオカードが生成するフレームレートと一致させることで、画面のちらつきや断裂を防ぐことです。</p>
-<p>従来のモニターでは固定のリフレッシュレートが設定されており、ビデオカードのフレームレートがこの固定レートに一致しない場合、画面にちらつきや断裂が生じてしまいます。</p>
-<p>アダプティブ同期技術を使用することで、この問題を解消し、フレームレートの変動に関わらず、常に滑らかな画像を表示できるようになります。</p>
-<h3 id="h-30c61d">G-SyncとFreeSyncの登場背景</h3>
-<p>G-SyncとFreeSyncは、アダプティブ同期技術の二大規格として登場しました。</p>
-<p>それぞれの技術は、画面のちらつきや断裂、遅延という共通の問題を解決するために、異なる方法でアプローチしています。</p>
-<ul>
-<li><strong>G-Sync</strong>はNVIDIAが開発した技術で、専用のハードウェアモジュールをモニターに組み込むことで機能します。このモジュールがビデオカードとモニター間の通信を管理し、フレームレートの変動に応じてリフレッシュレートを調整します。G-Syncの導入は、高いコストとNVIDIAのグラフィックカードに限定されるというデメリットがありますが、一貫した品質と性能を提供します。</li>
-<li><strong>FreeSync</strong>はAMDによって開発された技術で、DisplayPort Adaptive-Sync規格に基づいています。FreeSyncはG-Syncと同様の目的を持ちますが、専用ハードウェアモジュールを必要とせず、より多くのモニターとグラフィックカードで使用できるように設計されています。このため、FreeSync対応製品は一般にG-Sync対応製品よりも低コストで提供されています。</li>
-</ul>
-<p>G-SyncとFreeSyncの登場は、ゲーマーがより高品質で快適なゲーム体験を享受できるようにするための重要なステップであり、それぞれの技術は独自の方法で画面表示の問題に対処しています。アダプティブ同期技術の発展は、ゲームプレイの品質向上に大きく貢献しています。</p>
-<h2 id="h-63e13b">G-Syncの紹介</h2>
 <p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2024/03/gsync-logo-1-1.jpg" /></p>
-<p>G-SyncはNVIDIAが開発したアダプティブ同期技術であり、ゲーミングモニターとグラフィックカード間でのフレームレートの同期を実現します。</p>
-<p>この技術は、ゲームプレイ中の画面のちらつき、断裂、そして遅延を効果的に減少させることで、より滑らかでリアルなビジュアル体験を提供します。</p>
-<h3 id="h-86c1f9">G-Syncの技術的特徴</h3>
-<ul>
-<li><strong>ハードウェアモジュール</strong>: G-Sync技術は、モニター内に専用のG-Syncハードウェアモジュールを組み込むことで機能します。このモジュールがグラフィックカードからの信号を直接処理し、モニターのリフレッシュレートをフレームレートに即時に同期させます。</li>
-<li><strong>リフレッシュレートの動的調整</strong>: G-Syncモニターは、1Hzからモニターの最大リフレッシュレートまで、任意のフレームレートに対応できるようにリフレッシュレートを動的に調整します。これにより、ゲームのフレームレートが変動しても、画面のちらつきや断裂が発生しません。</li>
-<li><strong>広範な互換性</strong>: NVIDIAのグラフィックカードに最適化されており、G-SyncはNVIDIAの最新のグラフィックスドライバと密接に連携しています。これにより、NVIDIAユーザーは最適なゲーム体験を享受できます。</li>
-</ul>
-<h3 id="h-176aea">G-Syncを支えるNVIDIAの技術</h3>
-<p>G-Sync技術の背後には、NVIDIAの高度なグラフィック処理技術があります。</p>
-<p>NVIDIAは、グラフィックカードのGPUアーキテクチャを継続的に革新しており、これらの進化したGPUはG-Sync技術と組み合わせることで、最高品質のビジュアルとパフォーマンスを提供します。</p>
-<p>また、NVIDIAはドライバの更新を通じて、G-Syncの性能を常に最適化し、新しいゲームやアプリケーションに対応させています。</p>
-<a class="lc" href="/archives/14/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/00-300x219.jpg" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">NVIDIAコントロールパネルでグラフィックス性能を最適化する方法</span><span class="lc-d">NVIDIAコントロールパネルを使ってPCのグラフィックス性能を最適化する方法について解説する記事です。NVIDIAコントロールパネルの各種…</span><span class="lc-more">READ MORE →</span></span></a>
-<h3 id="h-d45b47">G-Sync対応モニターのメリットとデメリット</h3>
-<p><strong>メリット</strong>:</p>
-<ul>
-<li><strong>高品質なゲーム体験</strong>: G-Syncは、ゲーム中の画面のちらつきや断裂をなくし、遅延を最小限に抑えることで、非常に滑らかなビジュアルを実現します。</li>
-<li><strong>互換性</strong>: NVIDIAのグラフィックカードと組み合わせることで最高の性能を発揮し、ゲーマーにとって最適化された体験を提供します。</li>
-<li><strong>技術的サポート</strong>: NVIDIAは技術的サポートが充実しており、定期的なドライバ更新により、新しいゲームやソフトウェアに対する互換性を保ちます。</li>
-</ul>
-<p><strong>デメリット</strong>:</p>
-<ul>
-<li>
-<ul>
-<li><strong>コスト</strong>: G-Sync対応モニターは、専用ハードウェアモジュールのために、FreeSync対応モニターよりも一般的に高価です。</li>
-</ul>
-</li>
-<li><strong>NVIDIA限定</strong>: G-SyncはNVIDIAのグラフィックカードに限定されており、AMDのグラフィックカードを使用しているユーザーはG-Syncのメリットを享受することができません。</li>
-</ul>
-<h2 id="h-62a28d">FreeSyncの紹介</h2>
+<p>結論から言うと、FPS でも G-SYNC や FreeSync は「オン」で使って問題ありません。ただし、fps(フレームレート)がモニターのリフレッシュレートを超えないように上限をかけることが条件です。こうすると、画面の裂け目(ティアリング)を防ぎながら、入力遅延の増え方をごく小さく抑えられます。</p>
+<p>逆に、fps が常にリフレッシュレートを大きく上回る環境で、少しでも遅延を削りたい人は、オフにしてティアリングを受け入れる選択もあります。この記事では、2つの技術の違い、今の認証の区分、NVIDIA と AMD での設定手順、効果の確かめ方を順に説明します。</p>
+<h2 id="h-54f905">そもそも可変リフレッシュレート(VRR)とは</h2>
+<p>モニターは、決まった間隔で画面を書き換えています。144Hz なら1秒に144回です。一方、GPU が絵を作る速さ(fps)はシーンによって変わります。</p>
+<p>この2つがずれると、書き換えの途中で次の絵が届き、画面が横に裂けて見えます。これがティアリングです。昔ながらの垂直同期(V-SYNC)は、GPU を待たせて書き換えのタイミングに合わせることで裂け目を防ぎますが、待たせる分だけ入力遅延が増えます。</p>
+<p>可変リフレッシュレート(VRR)は、発想が逆です。モニター側が、GPU から絵が届いたタイミングで書き換えます。待ち時間をほとんど作らずにティアリングを防げるのが利点です。NVIDIA の VRR の呼び名が G-SYNC、AMD の呼び名が FreeSync です。</p>
+<h2 id="h-47b5d5">G-SYNC と FreeSync の違い</h2>
+<p>どちらも目的は同じで、違いは「誰が認証しているか」と「対応する GPU」です。</p>
 <p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2024/03/AMD_FreeSync_logo-1.png" /></p>
-<p>FreeSyncは、AMDが開発したアダプティブ同期技術で、ゲームプレイ中の画面のちらつき、断裂、そして遅延を低減させることを目的としています。</p>
-<p>DisplayPort Adaptive-Sync規格を基にしており、グラフィックカードとモニター間でフレームレートを同期させることで、より滑らかなビジュアル体験を提供します。</p>
-<p>FreeSyncは、そのオープンスタンダードな特性とコストパフォーマンスの高さから、幅広いユーザーに受け入れられています。</p>
-<h3 id="h-0bd41a">FreeSyncの技術的特徴</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>区分</th>
+<th>主な条件・特徴</th>
+<th>使える GPU</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G-SYNC ULTIMATE</td>
+<td>NVIDIA の上位の G-SYNC プロセッサを搭載。HDR 性能も含めて認証</td>
+<td>NVIDIA</td>
+</tr>
+<tr>
+<td>G-SYNC</td>
+<td>NVIDIA の G-SYNC プロセッサを搭載。VRR の全範囲と可変オーバードライブに対応</td>
+<td>NVIDIA</td>
+</tr>
+<tr>
+<td>G-SYNC Compatible</td>
+<td>NVIDIA のプロセッサは使わないが、NVIDIA が VRR の動作を検証したもの</td>
+<td>NVIDIA</td>
+</tr>
+<tr>
+<td>FreeSync</td>
+<td>一般的なモニター(横 3,440 ドット未満)は 144Hz 以上</td>
+<td>AMD(多くは NVIDIA でも動作)</td>
+</tr>
+<tr>
+<td>FreeSync Premium</td>
+<td>横 3,440 ドット未満は 200Hz 以上、それ以上は 120Hz 以上</td>
+<td>AMD(多くは NVIDIA でも動作)</td>
+</tr>
+<tr>
+<td>FreeSync Premium Pro</td>
+<td>Premium の条件に加えて FreeSync HDR に対応</td>
+<td>AMD(多くは NVIDIA でも動作)</td>
+</tr>
+</tbody>
+</table></div>
+<p>FreeSync の条件は、AMD が2023年9月に引き上げたものです。それより前に認証されたモニターは、条件が低くても引き続きサポートされます。</p>
+<h3 id="h-25cb23">G-SYNC は「高いモジュール」だけではなくなった</h3>
+<p>以前の G-SYNC モニターは、NVIDIA の専用モジュールを積む必要があり、価格が高くなりがちでした。今は NVIDIA と MediaTek の協業で、G-SYNC の機能をモニターの制御チップ(スケーラー)に組み込めるようになっています。2026年1月には、この方式で、可変リフレッシュレートとバックライトの点滅を両立する「G-SYNC Pulsar」対応モニターが発売されました。</p>
+<h3 id="h-293ebd">NVIDIA の GPU で FreeSync モニターは使えるか</h3>
+<p>多くの場合は使えます。NVIDIA の検証を通ったものは G-SYNC Compatible として扱われ、通っていないモニターでも、手動で有効にして試せます。ただし、検証外のモニターでは、ちらつきや画面が一瞬消えるといった不具合が出ることがあります。</p>
+<h2 id="h-648297">FPS での設定手順</h2>
+<div class="sc sc-box">
+<p class="sc-title">ポイント</p>
+<p>VRR が働くのは、fps がモニターの対応範囲の中にあるときだけです。fps がリフレッシュレートを超えると、VRR は外れて、V-SYNC オフならティアリング、V-SYNC オンなら遅延の増加が起きます。そのため、fps の上限をリフレッシュレートより少し下にかけるのが基本です。</p>
+</div>
+<h3 id="h-9f6647">NVIDIA の GPU の場合</h3>
+<ol>
+<li>モニター本体のメニュー(OSD)で、Adaptive-Sync / FreeSync / VRR をオンにします。DisplayPort でつなぐのが確実です。</li>
+<li>デスクトップを右クリックし、NVIDIA コントロールパネルを開きます。</li>
+<li>左の「ディスプレイ」→「G-SYNC の設定」を開き、「G-SYNC/G-SYNC への互換性を有効化」にチェックを入れます。</li>
+<li>「全画面モード」か「ウィンドウ表示および全画面モード」を選びます。迷ったら全画面モードにして、ゲームもフルスクリーンで遊びます。</li>
+<li>検証外のモニターでは、ディスプレイを選んで「選択済みディスプレイモデルの設定を有効化」にチェックを入れます。</li>
+<li>「3D 設定の管理」で、「モニター テクノロジ」が「G-SYNC/G-SYNC への互換性」になっていることを確かめ、「適用」を押します。</li>
+</ol>
+<p>ゲーム内では、NVIDIA Reflex に対応していれば「オン」にします。Reflex は GPU の処理待ちを減らす機能で、G-SYNC と一緒に使えます。fps の上限は、ゲーム内の上限設定でリフレッシュレートより少し低い値にするのが手軽です。</p>
+<a class="lc" href="/archives/14/"><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/00-300x219.jpg" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">NVIDIAコントロールパネルの設定はNVIDIA Appへ｜FPS向けの項目と場所</span><span class="lc-d">旧NVIDIAコントロールパネルは2026年5月に提供終了し、設定はNVIDIA Appに移りました。FPSで効く低遅延モードや電源管理モー…</span><span class="lc-more">READ MORE →</span></span></a>
+<h3 id="h-63047a">AMD の GPU の場合</h3>
+<ol>
+<li>モニターの OSD で FreeSync / Adaptive-Sync をオンにします。</li>
+<li>AMD Software: Adrenalin Edition を開き、「ゲーム」→「ディスプレイ」で「AMD FreeSync」をオンにします。</li>
+<li>同じく「ゲーム」→「グラフィックス」で Radeon Anti-Lag をオンにします。fps の上限は、ゲーム内でリフレッシュレートより少し低い値にします。</li>
+</ol>
+<p>メニューの名前はドライバーの版によって少し変わることがあります。見つからないときは、AMD Software の検索欄で「FreeSync」と入力すると早いです。</p>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<ol>
+<li>モニターの OSD に「リフレッシュレート表示」や「VRR 表示」があればオンにします。ゲーム中に数字が fps に合わせて動けば、VRR が働いています。</li>
+<li>NVIDIA コントロールパネルの「ディスプレイ」メニューにある「G-SYNC インジケーター」をオンにすると、G-SYNC が効いているかが画面に表示されます。</li>
+<li>視点を左右に速く振って、画面の横の裂け目が消えているかを見ます。</li>
+</ol>
+<p>入力遅延そのものを見たい場合は、NVIDIA Reflex 対応ゲームなら、NVIDIA App のオーバーレイ(統計)で PC 側の遅延(PC レイテンシー)を表示できます。fps 上限ありとなしで比べてみてください。</p>
+<h2 id="h-f32b6e">うまくいかないとき / 元に戻す方法</h2>
 <ul>
-<li><strong>オープンスタンダード</strong>: FreeSync技術はオープンスタンダードに基づいており、特定のハードウェアモジュールを必要とせず、多くのメーカーが容易に採用できます。</li>
-<li><strong>広範な互換性</strong>: FreeSyncは、AMDのグラフィックカードに最適化されていますが、オープンスタンダードに基づくため、さまざまなメーカーのモニターで広くサポートされています。</li>
-<li><strong>動的なリフレッシュレート調整</strong>: FreeSync技術を採用したモニターは、グラフィックカードからのフレームレート出力に応じてリフレッシュレートを動的に調整し、画面のちらつきや断裂を抑制します。</li>
+<li>画面がちらつく、一瞬暗くなる: 検証外のモニターでよく起きます。モニターのファームウェアやケーブルを確認し、直らなければ VRR をオフにします。</li>
+<li>低い fps でカクつく: 対応範囲の下限を下回っている可能性があります。画質設定を下げて fps を上げるか、範囲の広いモニターを選びます。</li>
+<li>元に戻す: NVIDIA コントロールパネルの「G-SYNC の設定」でチェックを外す、AMD Software で FreeSync をオフにする、のどちらかです。モニターの OSD 側も戻しておくと確実です。</li>
 </ul>
-<h3 id="h-8661cc">AMDのFreeSync技術の展開</h3>
-<p>AMDはFreeSyncを、ゲーム愛好家だけでなく、一般のPCユーザーやプロフェッショナルにも利用しやすい技術として位置付けています。</p>
-<p>この技術は、ゲーミングモニターだけでなく、ノートPCやテレビなど、さまざまなディスプレイ製品にも拡大しています。</p>
-<p>AMDは、FreeSyncを通じて、オープンスタンダードに基づくアダプティブ同期技術の普及を推進し、より多くのユーザーに高品質なビジュアル体験を提供しています。</p>
-<h3 id="h-e2a303">FreeSync対応モニターのメリットとデメリット</h3>
-<p><strong>メリット</strong>:</p>
-<ul>
-<li><strong>アクセスの容易さ</strong>: FreeSync技術は、オープンスタンダードに基づいているため、多様なモニターで利用可能であり、ユーザーは比較的低コストでアダプティブ同期技術の恩恵を受けることができます。</li>
-<li><strong>広い互換性</strong>: FreeSyncは、AMDのグラフィックカードに最適化されていますが、互換性のある他のデバイスでも使用できるため、選択肢が広がります。</li>
-<li><strong>遅延の低減</strong>: ゲームプレイ中の遅延を有意に低減させ、特に競技性の高いゲームでプレイヤーのパフォーマンス向上に貢献します。</li>
-</ul>
-<p><strong>デメリット</strong>:</p>
-<ul>
-<li><strong>変動する品質</strong>: FreeSync技術は、採用されているモニターによって体験の質が異なる場合があります。特に、低価格帯の製品では、G-Sync対応モニターほどの性能や品質を提供できないこともあります。</li>
-<li><strong>最適化のバリエーション</strong>: AMDのグラフィックカードに最適化されているとはいえ、全てのFreeSync対応モニターが同じレベルのパフォーマンスを提供するわけではありません。特に、高リフレッシュレートをサポートする高性能モニターと、基本的なリフレッシュレートのみをサポートするエントリーレベルのモニターとの間には大きな差が存在します。</li>
-<li><strong>FreeSync PremiumとFreeSync Premium Pro</strong>: AMDは、より高度な機能を提供するFreeSync PremiumとFreeSync Premium Proを導入しました。これらのバージョンは、より厳しい性能基準を満たしていますが、同時に消費者にとっては選択肢が複雑になり、理解しにくい側面もあります。</li>
-</ul>
-<h2 id="h-88264d">G-SyncとFreeSyncの比較</h2>
-<p>G-SyncとFreeSyncは、ゲームプレイ中の画面のちらつき、断裂、そして遅延を軽減することを目的としたアダプティブ同期技術です。</p>
-<p>これらの技術は同じ問題に対処していますが、技術的な実装、対応ハードウェア、コストパフォーマンスの面で異なるアプローチを取っています。</p>
-<h3 id="h-884684">技術的違いの詳細解説</h3>
-<ul>
-<li><strong>実装の方法</strong>: G-SyncはNVIDIAによって開発された技術で、専用のハードウェアモジュールをモニターに組み込む必要があります。これに対してFreeSyncはAMDが開発した技術で、DisplayPort Adaptive-Sync規格を利用しており、特定のハードウェアモジュールを必要としません。これにより、FreeSyncはより多くのモニターで採用されやすくなっています。</li>
-<li><strong>対応範囲</strong>: G-Sync対応モニターは、リフレッシュレートが非常に低いフレームレート（例えば1Hz）からモニターの最大リフレッシュレートまで幅広く同期できます。FreeSyncも同様に幅広い同期範囲を提供しますが、対応範囲はモニターによって異なり、特に低フレームレートでの性能は製品によってバラつきがあります。</li>
-</ul>
-<h3 id="h-91826b">対応ハードウェアとの互換性</h3>
-<ul>
-<li><strong>G-Sync</strong>: NVIDIAのグラフィックカードを使用しているユーザー専用です。G-Sync技術はNVIDIAのグラフィックカードとの組み合わせで最適に機能し、AMDのグラフィックカードでは使用できません。</li>
-<li><strong>FreeSync</strong>: 主にAMDのグラフィックカードに最適化されていますが、オープンスタンダードに基づいているため、NVIDIAの最新のグラフィックカードでも「G-Sync Compatible」としてサポートされるFreeSyncモニターが増えています。これにより、FreeSyncはより広いユーザーベースにアピールできます。</li>
-</ul>
-<h3 id="h-e6f1cb">コストパフォーマンス</h3>
-<ul>
-<li>
-<ul>
-<li><strong>G-Syncモニター</strong>は専用のハードウェアモジュールのコストがかかるため、一般的にFreeSyncモニターよりも高価です。しかし、この追加コストは、特に低フレームレートでの滑らかな表示や品質の一貫性という形で、性能面でのメリットを提供します。</li>
-</ul>
-</li>
-<li><strong>FreeSyncモニター</strong>は、専用ハードウェアを必要としないため、よりコスト効率が良く、広範囲の価格帯で提供されています。しかし、FreeSync技術を採用しているモニターの品質にはばらつきがあり、特に安価なモデルではG-Sync対応モニターと比較して性能が劣ることがあります。</li>
-</ul>
-<h2 id="h-da2954">実際のゲーム体験への影響</h2>
-<p>アダプティブ同期技術、特にG-SyncとFreeSyncは、ゲームのジャンルやプレイスタイルに応じて、その効果が変わります。</p>
-<p>しかし、特定の状況では、これらの技術をオフにすることが推奨されます。</p>
-<h3 id="h-c013c7">FPSゲームでのパフォーマンス</h3>
-<p>FPS（ファーストパーソンシューティング）ゲームでは、瞬間的な判断と高速な反応が勝敗を左右します。</p>
-<p>このため、画面表示が滑らかであることは重要ですが、最も重要なのは入力遅延の最小化です。</p>
-<p>G-SyncやFreeSyncはフレームレートの変動を滑らかにすることで画面のちらつきや断裂を抑える一方で、PCの処理が完了してからモニターのリフレッシュレートが更新されるまでのわずかな待ち時間が発生する可能性があります。</p>
-<p>この微細な遅延が、特にFPSやTPS（サードパーソンシューティング）、格闘ゲームなど、一瞬の判断が重要なゲームでは致命的になることがあります。</p>
-<p>そのため、これらのゲームではG-SyncやFreeSyncをオフにして、より低遅延のゲーム体験を求めることがおすすめされます。</p>
-<h3 id="h-112d6d">大規模なオープンワールドゲームでの体験</h3>
-<p>大規模なオープンワールドゲームでは、フレームレートの変動に柔軟に対応し、滑らかな視覚体験を提供するG-SyncやFreeSyncの利点があります。</p>
-<p>しかし、画面の美しさや没入感を享受することが主な目的であれば有効ですが、入力遅延に敏感なプレイヤーにとっては、これらの技術をオフにすることでより即応性の高い操作感を得られる場合があります。</p>
-<h3 id="h-65c281">競技ゲームと応答性</h3>
-<p>競技ゲームでは、微細な遅延も勝敗の分かれ目となり得るため、応答性は最優先事項です。</p>
-<p>G-SyncやFreeSyncがフレームレートの変動をスムーズに補正するメリットがある一方で、リフレッシュレートの更新待ちによる入力遅延の影響も考慮する必要があります。</p>
-<p>高速に動くターゲットを正確に追跡する必要があるなど、反応速度が求められるシナリオでは、これらの技術をオフにすることで、よりリアルタイムに近い操作感を実現できます。</p>
-<p>結論として、G-SyncやFreeSyncは多くのシナリオでゲーム体験を向上させることができますが、一瞬の判断と反応が求められるゲームプレイにおいては、これらの技術をオフにすることで、より優れたパフォーマンスを発揮することが推奨されます。</p>
+<p>fps の上限をどこにするかは、競技シーンでの考え方も参考になります。</p>
+<a class="lc" href="/archives/73/"><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/IMG_2761-300x169.jpg" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">240Hzで237fpsに制限する理由｜G-SYNC時のfps上限の決め方</span><span class="lc-d">240Hzモニターでfpsを237に制限するのは、G-SYNCやFreeSyncを使うときに垂直同期の遅延を避けるためです。どんな環境で意味…</span><span class="lc-more">READ MORE →</span></span></a>
 <h2 id="h-c7887a">まとめ</h2>
-<p>アダプティブ同期技術、特にG-SyncとFreeSyncは、ゲーミング体験を大幅に改善することができますが、その効果はプレイするゲームのジャンルやプレイスタイルによって異なります。</p>
-<p>FPSや競技性の高いゲームでは、微細な入力遅延の削減が重要となるため、これらの技術をオフにすることが推奨される場合があります。</p>
-<p>一方で、大規模なオープンワールドゲームなど、画面の滑らかさや美しさが没入感に大きく寄与するゲームでは、G-SyncやFreeSyncの利用がゲーム体験を向上させます。</p>
-<p>最終的に、アダプティブ同期技術の使用は、個々のゲーマーのニーズや好みによって決定されるべきです。</p>
-<a class="lc" href="/archives/155/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/Logo_Dark-300x169.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">ゲーム中のラグに悩まされている人必見！ExitLagで実現する究極のゲーム体験とは？</span><span class="lc-d">究極のゲーム体験を求めているあなたへ、ExitLaghttps//www.exitlag.com/refer/8616219の魅力を徹底解説…</span><span class="lc-more">READ MORE →</span></span></a>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
-<p>「<a href="/">AIM大学</a>」ではPCでFPSゲームをプレイするゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark>他の記事も参考に、より優れたエイム力を身につけてください。</p>
-<p class="btn-wrap"><a class="btn" href="/aim/">AIM大学完全版<span>→</span></a></p>
-<p>この記事が役に立った場合は、ぜひ X などでシェアしてください！</p>
+<ul>
+<li>G-SYNC と FreeSync は、モニターが GPU に合わせて書き換える VRR の技術。違いは認証と対応 GPU で、FreeSync モニターも多くは NVIDIA で使える。</li>
+<li>FPS でも、fps 上限をリフレッシュレートより少し下にかければ、ティアリングを防ぎつつ遅延の増加をごく小さくできる。</li>
+<li>fps が常にリフレッシュレートを大きく超え、少しでも遅延を削りたいならオフも選択肢。どちらが合うかは、インジケーターと見え方で確かめて決める。</li>
+</ul>
+<p class="btn-wrap"><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></p>
 </div>
 /wp-content/uploads/2024/03/gsync-logo-1-1.jpg
-<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/グラフィック/">#グラフィック</a></div>
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/グラフィック/">#グラフィック</a><a href="/archives/tag/nvidia-reflex/">#NVIDIA Reflex</a><a href="/archives/tag/高リフレッシュレート/">#高リフレッシュレート</a></div>
 </div></div>
 </article>
-<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/14/"><div class="thumb"><img src="/wp-content/uploads/2023/04/00-640x475.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルでグラフィックス性能を最適化する方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/28/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Nvidia-Profile-Inspector-1024x577-1-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Inspectorの使い方ガイドとゲームのパフォーマンスを向上させる方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/73/"><div class="thumb"><img src="/wp-content/uploads/2023/04/IMG_2761-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-08">2023.04.08</time></div><h3 class="card-t">プロゲーマーがフレームレートを237fpsに制限する理由とは？メリットを解説！</h3></div></a></article><article class="card"><a class="card-a" href="/archives/41/"><div class="thumb"><img src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3-640x341.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-05">2023.04.05</time></div><h3 class="card-t">【ISLC】の効果と使い方を徹底解説！メモリを最適化しパフォーマンスを向上させよう</h3></div></a></article><article class="card"><a class="card-a" href="/archives/50/"><div class="thumb"><img src="/wp-content/uploads/2023/04/command-prompt-basic_image03b.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-06">2023.04.06</time></div><h3 class="card-t">【CMDコマンド】でPCの遅延を解消する方法を解説！”使える”コマンド一覧を紹介</h3></div></a></article><article class="card"><a class="card-a" href="/archives/59/"><div class="thumb"><img src="/wp-content/uploads/2023/04/parkcontrol_screenshot-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-07">2023.04.07</time></div><h3 class="card-t">【ParkControl】を使ってパソコンの動作をスムーズに！設定のポイントを解説</h3></div></a></article></div></section>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/73/"><div class="thumb"><img src="/wp-content/uploads/2023/04/IMG_2761-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-08">2023.04.08</time></div><h3 class="card-t">240Hzで237fpsに制限する理由｜G-SYNC時のfps上限の決め方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/14/"><div class="thumb"><img src="/wp-content/uploads/2023/04/00-640x475.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルの設定はNVIDIA Appへ｜FPS向けの項目と場所</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1940/"><div class="thumb"><img src="/wp-content/uploads/2023/07/glenn-carstens-peters-0woyPEJQ7jc-unsplash-1-1-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-04-09">2024.04.09</time></div><h3 class="card-t">fpsが安定しない原因と直し方｜上限設定・Reflex・温度の見直し順</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2552/"><div class="thumb"><img src="/wp-content/uploads/2023/08/IMG_3318-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-09-16">2024.09.16</time></div><h3 class="card-t">デュアルモニターでゲームがカクつくときの原因と確かめ方・直し方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/28/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Nvidia-Profile-Inspector-1024x577-1-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Profile Inspectorの使い方｜ゲームごとの設定を管理する</h3></div></a></article><article class="card"><a class="card-a" href="/archives/153/"><div class="thumb"><img src="/wp-content/uploads/2023/05/01-2-1-1-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-06-02">2023.06.02</time></div><h3 class="card-t">Windows 11をゲーム向けに整える設定｜リフレッシュレート・ゲームモード・電源</h3></div></a></article></div></section>
 </main>
 <footer class="site"><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
     <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
-  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>

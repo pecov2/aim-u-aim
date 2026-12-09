@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ネットワークパフォーマンスを向上させるための設定ガイド｜AIM UNIVERSITY</title>
-<meta name="description" content="FPSゲーマーにとって、一瞬の遅延も許されない戦場での勝利は、高速かつ安定したネットワーク接続に大きく依存しています。 この記事では、最適なネットワーク設定を通じて、ラグを最小限に抑え、ゲーム内での反応速度を最大化する方">
+<title>LANアダプターの詳細設定とDNS変更｜ゲーム向けに触る項目・触らない項目｜AIM UNIVERSITY</title>
+<meta name="description" content="有線 LAN アダプターの詳細設定(省電力・割り込みモデレーション・バッファー・オフロード)のうちゲーム向けに見直す価値がある項目と、DNS 変更で変わること・変わらないことを解説します。">
 <link rel="canonical" href="https://aim.u-aim.com/archives/1436/">
-<meta property="og:title" content="ネットワークパフォーマンスを向上させるための設定ガイド｜AIM UNIVERSITY">
-<meta property="og:description" content="FPSゲーマーにとって、一瞬の遅延も許されない戦場での勝利は、高速かつ安定したネットワーク接続に大きく依存しています。 この記事では、最適なネットワーク設定を通じて、ラグを最小限に抑え、ゲーム内での反応速度を最大化する方">
+<meta property="og:title" content="LANアダプターの詳細設定とDNS変更｜ゲーム向けに触る項目・触らない項目｜AIM UNIVERSITY">
+<meta property="og:description" content="有線 LAN アダプターの詳細設定(省電力・割り込みモデレーション・バッファー・オフロード)のうちゲーム向けに見直す価値がある項目と、DNS 変更で変わること・変わらないことを解説します。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://aim.u-aim.com/archives/1436/">
 <meta property="og:site_name" content="AIM UNIVERSITY">
@@ -22,223 +22,142 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=f85aae30">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ネットワークパフォーマンスを向上させるための設定ガイド", "datePublished": "2024-02-21", "dateModified": "2024-03-27", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1436/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/02/thomas-jensen-ISG-rUel0Uw-unsplash.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "LANアダプターの詳細設定とDNS変更｜ゲーム向けに触る項目・触らない項目", "datePublished": "2024-02-21", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1436/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/02/thomas-jensen-ISG-rUel0Uw-unsplash.jpg"}</script>
 </head>
 <body>
 <header class="site"><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
-  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
 </div></header>
 <main>
 <article class="post">
 <div class="in p-head">
-  <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/pc/">PC SETTINGS</a></nav>
-  <h1>ネットワークパフォーマンスを向上させるための設定ガイド</h1>
-  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2024-02-21">2024.02.21</time></span><span>更新 <time datetime="2024-03-27">2024.03.27</time></span></div>
+  <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/network/">NETWORK</a></nav>
+  <h1>LANアダプターの詳細設定とDNS変更｜ゲーム向けに触る項目・触らない項目</h1>
+  <div class="p-meta"><a class="lbl-a" href="/network/"><span class="lbl" data-sec="network">NETWORK</span></a><span>公開 <time datetime="2024-02-21">2024.02.21</time></span><span>更新 <time datetime="2026-12-09">2026.12.09</time></span></div>
 </div>
 <div class="in p-wrap"><div class="p-main">
-<figure class="p-eye"><img src="/wp-content/uploads/2024/02/thomas-jensen-ISG-rUel0Uw-unsplash.jpg.webp" alt="" width="640" height="426" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-60a67c">イーサネット接続の詳細設定</a></li><li class="toc-3"><a href="#h-bcc7e4">おすすめ設定</a></li><li class="toc-2"><a href="#h-22b604">DNSサーバーの変更</a></li><li class="toc-3"><a href="#h-204847">DNSサーバーとは</a></li><li class="toc-3"><a href="#h-f7ea88">DNSサーバーを変更する方法</a></li><li class="toc-3"><a href="#h-892581">おすすめのDNSサーバー</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<figure class="p-eye"><img src="/wp-content/uploads/2024/02/thomas-jensen-ISG-rUel0Uw-unsplash.jpg.webp" alt="" width="640" height="426" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-adbf52">なぜ設定で差が出るのか</a></li><li class="toc-2"><a href="#h-406645">詳細設定の開き方と、項目ごとの扱い</a></li><li class="toc-3"><a href="#h-42e135">詳細設定の開き方</a></li><li class="toc-3"><a href="#h-414a14">触る価値がある項目（省電力系）</a></li><li class="toc-3"><a href="#h-593410">様子を見て触る項目</a></li><li class="toc-3"><a href="#h-565ada">触らない項目</a></li><li class="toc-2"><a href="#h-8996fb">DNS サーバーの変更：変わること・変わらないこと</a></li><li class="toc-3"><a href="#h-31a4ee">Windows 11 での変更手順</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-3"><a href="#h-8b3029">通信が不安定になった・つながらなくなった</a></li><li class="toc-3"><a href="#h-829b39">DNS を戻したい</a></li><li class="toc-3"><a href="#h-3617ec">ドライバーを更新する</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
 <div class="prose">
 <p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2024/02/thomas-jensen-ISG-rUel0Uw-unsplash.jpg.webp" /></p>
-<p>FPSゲーマーにとって、一瞬の遅延も許されない戦場での勝利は、高速かつ安定したネットワーク接続に大きく依存しています。</p>
-<p>この記事では、最適なネットワーク設定を通じて、ラグを最小限に抑え、ゲーム内での反応速度を最大化する方法を紹介します。</p>
-<h2 id="h-60a67c">イーサネット接続の詳細設定</h2>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2024/02/network-settings-004-1-1024x478.png.webp" /></p>
-<p>イーサネット接続の詳細設定とは、ネットワークインターフェイスカード(NIC)またはイーサネットアダプタのパフォーマンス、セキュリティ、および動作を管理および最適化するための一連のオプションやパラメータです。</p>
-<p>これらの設定を通じて、ユーザーはネットワーク接続の挙動を細かく調整し、特定のネットワーク環境やアプリケーションの要求に合わせることができます。</p>
-<p>以下の手順で、Windowsのコントロールパネルを使用して、イーサネット接続の詳細設定にアクセスする方法を説明します。</p>
+<p>結論から言うと、LAN アダプターの詳細設定で見直す価値があるのは「省電力系の機能」です。回線が細切れに省電力モードへ入ったり、リンク速度が落ちたりするのを防げます。一方、ネットでよく見る「ほぼ全部を Disabled にする一覧表」は、CPU の負担を増やす項目も含んでいて、おすすめしません。</p>
+<p>DNS の変更は、Web ページの表示やゲームへの接続の「始まり」を速くすることはあっても、試合中の Ping は変えません。この記事では、触る項目・様子を見て触る項目・触らない項目を分けて説明し、DNS で変わること・変わらないことを整理します。</p>
+<h2 id="h-adbf52">なぜ設定で差が出るのか</h2>
+<p>LAN アダプター(NIC)は、届いたデータを受け取るたびに CPU へ「処理して」と合図(割り込み)を送ります。データが多いと合図が増えるので、ドライバーには負担を減らすための工夫が入っています。</p>
+<ul>
+<li>省電力機能: 通信が少ないときにアダプターや回線を低電力の状態にする</li>
+<li>割り込みモデレーション: 合図をまとめて送り、CPU の負担を減らす</li>
+<li>オフロード: チェックサム計算や大きなデータの分割を、CPU ではなくアダプターが行う</li>
+</ul>
+<p>どれも「効率」と「遅延」の取引です。Microsoft の資料でも、割り込みモデレーションを切ると遅延は減るが CPU 時間が増える、と取引であることがはっきり書かれています。逆に、オフロードは低遅延の環境でも有効にしておくよう勧められています。全部を切ればよい、という単純な話ではありません。</p>
+<h2 id="h-406645">詳細設定の開き方と、項目ごとの扱い</h2>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>変更する前に、今の値をすべて控えてください(スクリーンショットで十分です)。ドライバーによっては「既定値に戻す」ボタンがありません。下の「元に戻す方法」も先に読んでおくと安心です。</p>
+</div>
+<h3 id="h-42e135">詳細設定の開き方</h3>
 <ol>
-<li><strong>コントロールパネルを開く</strong>
-   スタートメニューから「コントロールパネル」を検索し、開きます。</li>
-<li><strong>「ネットワークと共有センター」に進む</strong>
-   コントロールパネル内で、「ネットワークとインターネット」のカテゴリを選択し、次に「ネットワークと共有センター」をクリックします。</li>
-<li><strong>イーサネット接続を選択</strong>
-   現在の接続一覧から、設定を変更したいイーサネット接続を見つけ、その名前をクリックします。</li>
-<li><strong>「プロパティ」にアクセス</strong>
-   イーサネットのステータスウィンドウが開いたら、「プロパティ」ボタンをクリックします。</li>
-<li><strong>アダプターの「構成」に進む</strong>
-   プロパティダイアログで、「構成」ボタンを見つけてクリックします。</li>
-<li><strong>「詳細設定」タブを選択</strong>
-   ネットワークアダプターの構成ウィンドウが開いたら、「詳細設定」タブを選択します。</li>
+<li>スタートボタンを右クリックし、「デバイス マネージャー」を開く</li>
+<li>「ネットワーク アダプター」を開き、使っている有線 LAN のアダプター(Realtek、Intel、Killer など)をダブルクリックする</li>
+<li>「詳細設定」タブを開く。左の「プロパティ」で項目を選び、右の「値」で変更する</li>
+<li>「OK」を押すと、数秒だけ通信が切れて設定が反映される</li>
 </ol>
-<p>この「詳細設定」タブでは、ネットワークアダプターの各種詳細設定やオプションを調整することができます。パフォーマンスの改善、省エネ設定の調整、Wake-on-LANの設定など、さまざまな項目を変更することが可能です。設定を変更する際は、現在の設定を記録しておくことをお勧めします。</p>
-<a class="lc" href="/archives/155/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/Logo_Dark-300x169.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">ゲーム中のラグに悩まされている人必見！ExitLagで実現する究極のゲーム体験とは？</span><span class="lc-d">究極のゲーム体験を求めているあなたへ、ExitLaghttps//www.exitlag.com/refer/8616219の魅力を徹底解説…</span><span class="lc-more">READ MORE →</span></span></a>
-<h3 id="h-bcc7e4">おすすめ設定</h3>
+<p>項目の名前と種類は、アダプターのメーカーやドライバーによって違います。日本語で表示されるドライバーもあります。ここに出てくる項目がない場合は、その機能自体がないと考えてかまいません。</p>
+<h3 id="h-414a14">触る価値がある項目（省電力系）</h3>
 <div class="tbl"><table>
 <thead>
 <tr>
-<th></th>
-<th></th>
+<th>項目の例</th>
+<th>おすすめ</th>
+<th>理由</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Advanced EED</td>
-<td>Disabled</td>
+<td>Energy-Efficient Ethernet / Advanced EEE</td>
+<td>無効</td>
+<td>通信が少ない瞬間に回線を省電力状態にする機能。復帰のわずかな遅れを避ける</td>
 </tr>
 <tr>
-<td>ARP Offload</td>
-<td>Disabled</td>
+<td>Green Ethernet / Power Saving Mode</td>
+<td>無効</td>
+<td>アダプターの省電力機能。メーカーにより名前が違う</td>
 </tr>
 <tr>
-<td>EEE Max Support Speed</td>
-<td>1.0 Gbps Full Duplex（一番高い値）</td>
-</tr>
-<tr>
-<td>Energy-Efficient Ethernet</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>Flow Control</td>
-<td>Rx &amp; Tx Enabled</td>
-</tr>
-<tr>
-<td>Gigabit Lite</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>Green Ethernet</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>Interrupt Moderation</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>IPv4 Checksum Offload</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>Jumbo Frame</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>Large Send Offload v2 (IPv4)</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>Large Send Offload v2 (IPv6)</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>Maximum Number of RSS Queues</td>
-<td>4 Queues（一番高い値）</td>
-</tr>
-<tr>
-<td>Network Address</td>
-<td>存在しない</td>
-</tr>
-<tr>
-<td>NS Offload</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>Power Saving Mode</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>Priority &amp; VLAN</td>
-<td>Priority &amp; VLAN Enabled</td>
-</tr>
-<tr>
-<td>Receive Buffers</td>
-<td>512（一番高い値）</td>
-</tr>
-<tr>
-<td>Receive Side Scaling</td>
-<td>Enabled</td>
-</tr>
-<tr>
-<td>Shutdown Wake-On-Lan</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>Speed &amp; Duplex</td>
-<td>Auto Negotiation</td>
-</tr>
-<tr>
-<td>TCP Checksum Offload (IPv4)</td>
-<td>Rx &amp; Tx Enabled</td>
-</tr>
-<tr>
-<td>TCP Checksum Offload (IPv6)</td>
-<td>Rx &amp; Tx Enabled</td>
-</tr>
-<tr>
-<td>Transmit Buffers</td>
-<td>512（Receive Buffersと同じ値）</td>
-</tr>
-<tr>
-<td>UDP Checksum Offload (IPv4)</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>UDP Checksum Offload (IPv6)</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>VLAN ID</td>
-<td>0</td>
-</tr>
-<tr>
-<td>Wake on Magic Packet</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>Wake on magic packet when system</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>Wake on pattern match</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>WOL &amp; Shutdown Link Speed</td>
-<td>Not Speed Down</td>
+<td>Gigabit Lite / Reduce Speed On Power Down</td>
+<td>無効</td>
+<td>状況によってリンク速度を落とす機能</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="h-22b604">DNSサーバーの変更</h2>
-<h3 id="h-204847">DNSサーバーとは</h3>
-<p>DNSサーバーとは、「ドメイン・ネーム・システム(Domain Name System)の略で、インターネット上のドメイン名をIPアドレスへ変換する役割を担うシステム」のことを指します。</p>
-<p>要は、私たちがブラウザに入力する覚えやすいドメイン名（例えば、「<a href="http://www.google.com" rel="noopener" target="_blank">www.google.com</a>」）を、コンピューターが理解できる数列のIPアドレス（例えば、「192.0.2.1」）に変換してくれるサーバーです。</p>
-<p>インターネット上でウェブサイトにアクセスする際やメールを送信するときなど、ユーザーが直接IPアドレスを覚える必要はなく、DNSサーバーが背後でその変換作業を自動的に行ってくれるため、非常に便利です。</p>
-<p>また、DNSは階層的なシステムを持っており、世界中に分散して配置されたサーバーが連携して動作しています。</p>
-<h3 id="h-f7ea88">DNSサーバーを変更する方法</h3>
-<p>Windows 10では以下の手順でDNSサーバーを変更します。</p>
+<p>あわせて、同じ画面の「電源の管理」タブで「電力の節約のために、コンピューターでこのデバイスの電源をオフにできるようにする」のチェックを外しておくと、スリープ明けなどの切断を防げます。</p>
+<h3 id="h-593410">様子を見て触る項目</h3>
+<ul>
+<li>割り込みモデレーション(Interrupt Moderation): 無効にすると遅延がわずかに減る可能性があり、そのぶん CPU の負担が増えます。CPU に余裕のある PC なら試す価値はありますが、体感できる差が出ることは少ないです</li>
+<li>受信バッファー・送信バッファー(Receive / Transmit Buffers): Microsoft は、受信が多い用途では受信バッファーを増やすことを勧めています。値が小さすぎると取りこぼしの原因になるためです。上限まで上げても害は少ない項目です</li>
+</ul>
+<h3 id="h-565ada">触らない項目</h3>
+<ul>
+<li>チェックサムのオフロード、Large Send Offload: 有効のまま。無効にすると、その計算を CPU が肩代わりすることになります</li>
+<li>Receive Side Scaling(RSS): 有効のまま。受信処理を複数の CPU コアに分ける機能です</li>
+<li>Speed &amp; Duplex: 「自動ネゴシエーション」のまま。固定すると、ルーターと食い違ってかえって遅くなることがあります</li>
+<li>Jumbo Frame: 無効のまま。インターネットの通信では使われません</li>
+<li>Wake on LAN 系: ゲームの遅延とは無関係。使っていなければ無効でもかまいません</li>
+</ul>
+<p>RSS について詳しくは、こちらで説明しています。</p>
+<a class="lc" href="/archives/2736/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2025/01/IMG_4428-300x169.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">Receive-Side Scaling(RSS)とは？確認方法とゲームのPingへの影響</span><span class="lc-d">RSS は受信の処理を複数の CPU コアに分ける Windows とネットワークアダプターの機能です。仕組みと今の状態の確かめ方、有効・無…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-8996fb">DNS サーバーの変更：変わること・変わらないこと</h2>
+<p>DNS は、<code>www.example.com</code> のような名前を、通信先の IP アドレスに変換する仕組みです。変換は接続の最初に1回行われ、結果はしばらく保存されます。</p>
+<p>そのため、DNS を変えて速くなる可能性があるのは、Web ページの表示開始や、ゲームの起動時・マッチング前の接続のような「名前を調べる場面」だけです。試合中のゲームサーバーとのやり取りは IP アドレスで直接行うので、Ping は変わりません。それでも、プロバイダーの DNS が遅い・不安定な場合は、変える価値があります。</p>
+<h3 id="h-31a4ee">Windows 11 での変更手順</h3>
 <ol>
-<li>スタートメニューを開き、「設定」にアクセスします。</li>
-<li>「ネットワークとインターネット」を選択します。</li>
-<li>「ステータス」から「アダプターのオプションを変更する」を選びます。</li>
-<li>使用中のネットワークアダプターを右クリックし、「プロパティ」を選びます。</li>
-<li>「インターネット プロトコル バージョン 4TCP/IPv4)」または「インターネット プロトコル バージョン 6 (TCP/IPv6」を選び、「プロパティ」をクリックします。</li>
-<li>「次のDNSサーバーアドレスを使用する」を選択し、希望のDNSサーバーのアドレスを入力。</li>
-<li>設定を保存し、ダイアログを閉じます。</li>
+<li>「スタート」→「設定」→「ネットワークとインターネット」を開く</li>
+<li>「イーサネット」を選ぶ(Wi-Fi の場合は「Wi-Fi」→ 接続中のネットワークのプロパティ)</li>
+<li>「DNS サーバーの割り当て」の横の「編集」を押す</li>
+<li>「手動」を選び、「IPv4」をオンにして、優先 DNS と代替 DNS を入力する</li>
+<li>IPv6 も使っている場合は「IPv6」もオンにして入力し、「保存」を押す</li>
 </ol>
-<h3 id="h-892581">おすすめのDNSサーバー</h3>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2024/02/dns-1.png" /></p>
-<p>Cloudflareの提供するDNSサービス「1.1.1.1」と「1.0.0.1」がおすすめです。</p>
-<p>これらは覚えやすいIPアドレスで、プライマリDNSとセカンダリDNSに設定することができます。</p>
-<p>Cloudflareは新進気鋭のDNSプロバイダーであり、そのサービスは速度の面で非常に高いパフォーマンスを記録しています。</p>
-<p>さらに、ユーザーのプライバシー保護にも力を入れており、DNSクエリのログを24時間以上保持しないポリシーを採用しています。</p>
-<p>そのため、快適なインターネット利用を求める方には、これらのDNSアドレスの設定を推奨します。</p>
+<p>Cloudflare の公開 DNS を使う場合の値は次のとおりです。</p>
+<ul>
+<li>IPv4: 優先 <code>1.1.1.1</code>、代替 <code>1.0.0.1</code></li>
+<li>IPv6: 優先 <code>2606:4700:4700::1111</code>、代替 <code>2606:4700:4700::1001</code></li>
+</ul>
+<p>Cloudflare は、問い合わせ元の IP アドレスを長期保存せず、ログは25時間以内に削除すると公開しています。Google の公開 DNS(<code>8.8.8.8</code> / <code>8.8.4.4</code>)も定番です。どちらが速いかは住んでいる地域とプロバイダーで変わるので、気になるなら比べてみてください。</p>
+<a class="lc" href="/archives/1722/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2024/03/dns-jumper-icon.webp" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">DNS Jumperの使い方｜DNSを変えるとPingは下がる？効果と戻し方</span><span class="lc-d">DNS Jumper で DNS サーバーを切り替える手順と、DNS を変えてもゲームの Ping はほぼ変わらない理由、Windows 1…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<p>LAN の設定は、体感では差がわかりにくい部分です。次のように数字で比べてください。</p>
+<ol>
+<li>コマンドプロンプトで <code>ping -n 100 &lt;ルーターの IP アドレス&gt;</code> を実行し、ルーターまでの応答時間とばらつきを見る(ルーターの IP は、上の設定画面の「デフォルト ゲートウェイ」に出ています)</li>
+<li>ゲーム内のネットワーク表示をオンにし、同じサーバーで Ping の平均と跳ね方、パケットロスを控える</li>
+<li>設定を変えたあと、同じ時間帯に同じ手順で比べる</li>
+</ol>
+<p>有線 LAN なら、ルーターまでの ping は通常ごく小さく、ほとんど揺れません。ここが跳ねるなら、設定よりケーブルや接続端子、ルーターを疑うほうが近道です。パケットの大きさが原因の不調は、<a href="/archives/2682/">MTU の最適化</a>で扱っています。</p>
+<h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
+<h3 id="h-8b3029">通信が不安定になった・つながらなくなった</h3>
+<p>まず、控えておいた値に戻します。どれを戻せばよいかわからない場合は、PowerShell を管理者として開き、次のコマンドで詳細設定をすべて既定値に戻せます(<code>イーサネット</code> の部分は、自分のアダプター名に置き換えてください。名前は PowerShell で <code>Get-NetAdapter</code> と入力すると一覧で確認できます)。</p>
+<pre><code>Reset-NetAdapterAdvancedProperty -Name &quot;イーサネット&quot; -DisplayName &quot;*&quot;
+</code></pre>
+<h3 id="h-829b39">DNS を戻したい</h3>
+<p>「DNS サーバーの割り当て」の「編集」で「自動(DHCP)」を選んで保存すれば、元のプロバイダーの DNS に戻ります。会社や学校のネットワークでは、管理者の指定した DNS 以外を使うと社内のサイトに届かなくなることがあるので、変更しないでください。</p>
+<h3 id="h-3617ec">ドライバーを更新する</h3>
+<p>不安定さが続く場合は、マザーボードメーカーか、アダプターのメーカー(Realtek、Intel など)の公式サイトから最新のドライバーを入れて、既定値のまま様子を見てください。</p>
 <h2 id="h-c7887a">まとめ</h2>
-<p>この記事では、FPSゲーマーやその他の高速かつ安定したネットワーク接続を必要とするユーザー向けに、Ethernet接続の詳細設定とDNSサーバーの選択に関する最適化手法を紹介しました。</p>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
-<p>「<a href="/">AIM大学</a>」ではPCでFPSゲームをプレイするゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark>他の記事も参考に、より優れたエイム力を身につけてください。</p>
-<p class="btn-wrap"><a class="btn" href="/aim/">AIM大学完全版<span>→</span></a></p>
-<p>この記事が役に立った場合は、ぜひ X などでシェアしてください！</p>
+<ul>
+<li>LAN アダプターの詳細設定で見直す価値があるのは、Energy-Efficient Ethernet などの省電力系。オフロードと RSS は有効のまま、速度は自動のままにする</li>
+<li>割り込みモデレーションやバッファーは「遅延と CPU 負担の取引」。変える前に値を控え、数字で比べて判断する</li>
+<li>DNS の変更で速くなるのは接続の始まりだけで、試合中の Ping は変わらない。Cloudflare なら <code>1.1.1.1</code> と <code>1.0.0.1</code></li>
+</ul>
 </div>
 /wp-content/uploads/2024/02/thomas-jensen-ISG-rUel0Uw-unsplash.jpg
-<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/回線/">#回線</a></div>
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/回線/">#回線</a><a href="/archives/tag/os/">#OS</a></div>
 </div></div>
 </article>
-<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/259/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Desktop-Screenshot-2023.04.27-19.19.05.86-1.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-28">2023.04.28</time></div><h3 class="card-t">ネット速度を爆速に！SG TCP Optimizerで最適化する効果的な方法とは？</h3></div></a></article><article class="card"><a class="card-a" href="/archives/14/"><div class="thumb"><img src="/wp-content/uploads/2023/04/00-640x475.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルでグラフィックス性能を最適化する方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/28/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Nvidia-Profile-Inspector-1024x577-1-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Inspectorの使い方ガイドとゲームのパフォーマンスを向上させる方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/41/"><div class="thumb"><img src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3-640x341.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-05">2023.04.05</time></div><h3 class="card-t">【ISLC】の効果と使い方を徹底解説！メモリを最適化しパフォーマンスを向上させよう</h3></div></a></article><article class="card"><a class="card-a" href="/archives/50/"><div class="thumb"><img src="/wp-content/uploads/2023/04/command-prompt-basic_image03b.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-06">2023.04.06</time></div><h3 class="card-t">【CMDコマンド】でPCの遅延を解消する方法を解説！”使える”コマンド一覧を紹介</h3></div></a></article><article class="card"><a class="card-a" href="/archives/59/"><div class="thumb"><img src="/wp-content/uploads/2023/04/parkcontrol_screenshot-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-07">2023.04.07</time></div><h3 class="card-t">【ParkControl】を使ってパソコンの動作をスムーズに！設定のポイントを解説</h3></div></a></article></div></section>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/259/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Desktop-Screenshot-2023.04.27-19.19.05.86-1.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2023-04-28">2023.04.28</time></div><h3 class="card-t">TCP Optimizerの使い方｜効く場面・効かない場面と元に戻す方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2132/"><div class="thumb"><img src="/wp-content/uploads/2024/05/名称未設定のデザイン-3-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-05-04">2024.05.04</time></div><h3 class="card-t">Windowsの「予約可能な帯域幅」は変えなくていい｜20%予約の誤解と本当に効く対策</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2627/"><div class="thumb"><img src="/wp-content/uploads/2025/01/image-png-Feb-22-2021-09-04-15-98-PM-640x475.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2025-01-18">2025.01.18</time></div><h3 class="card-t">DSCP値とは？ポリシーベースQoSでゲーム通信を優先する方法と限界</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2682/"><div class="thumb"><img src="/wp-content/uploads/2025/01/DALL·E-2025-01-31-04.48.43-A-very-simple-and-minimalistic-icon-style-illustration-of-a-Wi-Fi-router-with-signal-waves.-The-design-should-be-ultra-clean-with-no-text-or-labels--640x475.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2025-01-31">2025.01.31</time></div><h3 class="card-t">MTUとは？ゲームのラグとの関係と、Windowsで値を確かめる・変える手順</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2739/"><div class="thumb"><img src="/wp-content/uploads/2025/01/IMG_4428-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2025-02-20">2025.02.20</time></div><h3 class="card-t">ECNとは?ゲームのPingへの影響とnetshでの確認・変更方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1869/"><div class="thumb"><img src="/wp-content/uploads/2024/04/compare-fibre-hXVVNB6Qctg-unsplash-2.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-04-04">2024.04.04</time></div><h3 class="card-t">Wi-Fiの2.4GHz・5GHz・6GHzの違いとゲームに向く帯域の選び方</h3></div></a></article></div></section>
 </main>
 <footer class="site"><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
     <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
-  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>

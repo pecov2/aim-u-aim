@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>直線補正とは？プロゲーマーも愛用するマウスの精度を劇的に向上させる秘密の設定｜AIM UNIVERSITY</title>
-<meta name="description" content="直線補正（angle snapping）は、コンピューターマウスの動作精度を向上させるための技術です。 この記事では、直線補正がどのようにしてマウスのパフォーマンスを改善し、プロゲーマーたちがなぜこの技術を愛用しているの">
+<title>直線補正(Angle Snapping)とは?向き不向きとRaw Accelでの設定｜AIM UNIVERSITY</title>
+<meta name="description" content="マウスの直線補正(Angle Snapping)の仕組みと、FPS で使うときの向き不向きを解説。マウスのソフトでの切り替え方、Raw Accel で角度を細かく決める手順、効果の確かめ方と元に戻す方法をまとめます。">
 <link rel="canonical" href="https://aim.u-aim.com/archives/1312/">
-<meta property="og:title" content="直線補正とは？プロゲーマーも愛用するマウスの精度を劇的に向上させる秘密の設定｜AIM UNIVERSITY">
-<meta property="og:description" content="直線補正（angle snapping）は、コンピューターマウスの動作精度を向上させるための技術です。 この記事では、直線補正がどのようにしてマウスのパフォーマンスを改善し、プロゲーマーたちがなぜこの技術を愛用しているの">
+<meta property="og:title" content="直線補正(Angle Snapping)とは?向き不向きとRaw Accelでの設定｜AIM UNIVERSITY">
+<meta property="og:description" content="マウスの直線補正(Angle Snapping)の仕組みと、FPS で使うときの向き不向きを解説。マウスのソフトでの切り替え方、Raw Accel で角度を細かく決める手順、効果の確かめ方と元に戻す方法をまとめます。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://aim.u-aim.com/archives/1312/">
 <meta property="og:site_name" content="AIM UNIVERSITY">
@@ -22,84 +22,127 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=f85aae30">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "直線補正とは？プロゲーマーも愛用するマウスの精度を劇的に向上させる秘密の設定", "datePublished": "2024-01-07", "dateModified": "2024-03-27", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1312/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/01/kA090000000M9EZ_1.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "直線補正(Angle Snapping)とは?向き不向きとRaw Accelでの設定", "datePublished": "2024-01-07", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1312/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/01/kA090000000M9EZ_1.jpg"}</script>
 </head>
 <body>
 <header class="site"><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
-  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
 </div></header>
 <main>
 <article class="post">
 <div class="in p-head">
   <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/device/">DEVICE</a></nav>
-  <h1>直線補正とは？プロゲーマーも愛用するマウスの精度を劇的に向上させる秘密の設定</h1>
-  <div class="p-meta"><a class="lbl-a" href="/device/"><span class="lbl" data-sec="device">DEVICE</span></a><span>公開 <time datetime="2024-01-07">2024.01.07</time></span><span>更新 <time datetime="2024-03-27">2024.03.27</time></span></div>
+  <h1>直線補正(Angle Snapping)とは?向き不向きとRaw Accelでの設定</h1>
+  <div class="p-meta"><a class="lbl-a" href="/device/"><span class="lbl" data-sec="device">DEVICE</span></a><span>公開 <time datetime="2024-01-07">2024.01.07</time></span><span>更新 <time datetime="2026-12-09">2026.12.09</time></span></div>
 </div>
 <div class="in p-wrap"><div class="p-main">
-<figure class="p-eye"><img src="/wp-content/uploads/2024/01/kA090000000M9EZ_1.jpg" alt="" width="574" height="270" fetchpriority="high" decoding="async"></figure><p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-b95d4d">海外のトッププロも使用</a></li><li class="toc-2"><a href="#h-1808a4">直線補正に対する誤解</a></li><li class="toc-2"><a href="#h-269414">ソフトウェア</a></li><li class="toc-2"><a href="#h-36c17c">Raw Accelで直線補正を設定する方法</a></li><li class="toc-2"><a href="#h-fbb4b9">数値</a></li><li class="toc-2"><a href="#h-191ed7">PS5などのCS機器で直線補正を使用する方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<figure class="p-eye"><img src="/wp-content/uploads/2024/01/kA090000000M9EZ_1.jpg" alt="" width="574" height="270" fetchpriority="high" decoding="async"></figure><p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-238d78">直線補正とは</a></li><li class="toc-3"><a href="#h-9ad1d9">仕組み</a></li><li class="toc-3"><a href="#h-dfcef0">「誤解されている」と言われる理由</a></li><li class="toc-3"><a href="#h-ac7944">プロも使っている?</a></li><li class="toc-2"><a href="#h-e5d779">向いている人・向いていない人</a></li><li class="toc-2"><a href="#h-f7c140">マウスのソフトで試す</a></li><li class="toc-2"><a href="#h-22749b">Raw Accel で角度を細かく決める</a></li><li class="toc-3"><a href="#h-4957b2">角度の決め方</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-f32b6e">うまくいかないとき / 元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
 <div class="prose">
-<p>直線補正（angle snapping）は、コンピューターマウスの動作精度を向上させるための技術です。</p>
-<p>この記事では、直線補正がどのようにしてマウスのパフォーマンスを改善し、プロゲーマーたちがなぜこの技術を愛用しているのかを解説します。</p>
-<p>また、この秘密の設定を自分のマウスに適用する方法についても詳しく説明します。</p>
-<h2 id="h-b95d4d">海外のトッププロも使用</h2>
+<p>結論から言うと、直線補正(Angle Snapping)は「横や縦にまっすぐ動かしたつもりの手ぶれを、まっすぐに寄せる」機能です。横一直線にクロスヘアを置いて待つ場面が多い人には合うことがありますが、斜めの細かい調整はしにくくなります。<strong>エイムが必ず良くなる設定ではありません。</strong></p>
+<p>試すなら、マウスのソフトのオン・オフより、Raw Accel で弱い角度から少しずつ試すほうが判断しやすくなります。この記事では、直線補正の仕組み、向き不向き、Raw Accel での設定手順、効果の確かめ方と戻し方を説明します。</p>
+<h2 id="h-238d78">直線補正とは</h2>
 <p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2024/01/kA090000000M9EZ_1.jpg" /></p>
-<p class="cap">引用：https://landing.coolermaster.com/faq/angle-snapping/</p>
+<p class="cap">直線補正のイメージ(引用: Cooler Master)</p>
 
-<p>海外のプロゲーマーが直線補正の使用やその数値を公開しているわけではありませんが、彼らのプレイ動画を分析することで、直線補正の使用が推測できます。</p>
-<p>特に、視点が滑らかで落ち着いており、動きに直線的な特徴が見られる場合、直線補正が使用されている可能性が高いです。</p>
-<p>しかし、重要な点として、直線補正を使用しなくても、同様の特徴を示す優れたマウス操作技術を持つ選手も多く存在します。彼らの技術は、単なる設定以上のものであり、長年の練習と経験に裏打ちされた真の腕前の表れです。</p>
-<h2 id="h-1808a4">直線補正に対する誤解</h2>
-<p>多くのゲーミングマウスの標準ソフトウェアには、直線補正の機能が含まれておらず、含まれている場合であっても、「強」「中」「弱」といった限られた設定オプションしか提供されていません。</p>
-<p>このため、細かい調整ができておらず、直線補正が効果的でないとの誤解が広がっています。しかし、この認識は必ずしも正確ではありません。</p>
-<p>実際には、直線補正は適切な数値に設定すれば、マウスの精度と操作性を大幅に向上させることができる強力なツールです。</p>
-<p>そのため、多くのプロゲーマーは外部の専門ソフトウェアを利用して、より細かく、自分のプレイスタイルに合わせた直線補正設定を行っています。</p>
-<h2 id="h-269414">ソフトウェア</h2>
-<p>細かい直線補正を設定するためには、「<a href="/archives/81/">raw accel</a>」と「<a href="/archives/93/">intercept mouse accel</a>」という二つのソフトウェアが主に利用されます。</p>
-<p><img loading="lazy" decoding="async" alt="" src="https://assets.st-note.com/img/1703332224911-RhF8KTHJhC.png" /></p>
-<p>「intercept mouse accel」は比較的設定が簡単なため、初心者には使いやすい選択肢です。しかし、特定のゲームでの互換性の問題が存在するため、より安定したパフォーマンスを求めるプレイヤーには「raw accel」の使用を推奨します。</p>
-<p>このソフトウェアは幅広いゲームで効果的に機能し、カスタマイズ可能なオプションも豊富に備わっているため、プロゲーマーの間でも高い評価を受けています。</p>
-<p>それぞれソフトウェアについて以下の記事で詳しく解説しています。</p>
-<a class="lc" href="/archives/93/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/68747470733a2f2f692e696d6775722e636f6d2f347679375859662e706e67-300x223.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">究極のマウス操作！Intercept Mouse Accel徹底解説と設定方法</span><span class="lc-d">Intercept Mouse Accelについて徹底解説し、設定方法を紹介する記事です。このマウス操作技術を使えば、ゲームプレイ中にマウス…</span><span class="lc-more">READ MORE →</span></span></a>
-<a class="lc" href="/archives/81/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/FS_UVGlUsAEW4C_-300x148.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">Valorantプロ”TenZ”も使うRawAccel入門: 究極のマウス加速設定ソフトをマスターしよう</span><span class="lc-d">TenZも使うRawAccel入門 究極のマウス加速設定ソフトをマスターしよう ゲームプレイを最適化し、マウス操作をより快適にしたいと思った…</span><span class="lc-more">READ MORE →</span></span></a>
-<h2 id="h-36c17c">Raw Accelで直線補正を設定する方法</h2>
-<p>Raw Accelで直線補正を設定するにはアプリケーションからではなく、JSONファイルを編集する必要があります。</p>
+<h3 id="h-9ad1d9">仕組み</h3>
+<p>マウスを横に動かしたとき、手の動きはどうしても少し上下にぶれます。直線補正は、入力の向きが水平(または垂直)に近いとき、そのぶれを消して完全な横(縦)の動きとして扱います。</p>
+<p>どのくらいの角度までを「水平とみなすか」が補正の強さです。角度が大きいほど、多少斜めに動かしても横一直線になります。</p>
+<h3 id="h-dfcef0">「誤解されている」と言われる理由</h3>
+<p>多くのマウスのソフトでは、直線補正はオン・オフだけ、または数段階でしか選べません。強さを細かく決められないため、「使いにくい」「意味がない」と感じた人も多い機能です。角度を細かく決められるソフトを使うと、ほとんど気づかない程度の弱い補正も試せます。</p>
+<h3 id="h-ac7944">プロも使っている?</h3>
+<p>「海外のプロが使っている」という話はよく聞きますが、本人が設定を公開している例は多くありません。動画の視点の動きから推測されているだけのことがほとんどです。プロが使っているかどうかより、自分のプレイで合うかどうかで判断してください。</p>
+<h2 id="h-e5d779">向いている人・向いていない人</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th></th>
+<th>向いている</th>
+<th>向いていない</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ゲームの傾向</td>
+<td>頭の高さに置いて待つ場面が多い(VALORANT・CS2 など)</td>
+<td>上下の動きが多い(Apex・フォートナイトなど)</td>
+</tr>
+<tr>
+<td>エイムの癖</td>
+<td>横に振ったときに上下にぶれやすい</td>
+<td>斜めのトラッキングや細かい修正が多い</td>
+</tr>
+<tr>
+<td>感度</td>
+<td>中〜高感度で手ぶれが出やすい</td>
+<td>ローセンシで腕を大きく使う</td>
+</tr>
+</tbody>
+</table></div>
+<p>直線補正は、横にまっすぐ振る動きは安定させますが、その代わり「わずかに斜めに合わせる」動きを消してしまいます。頭の高さが少しずれている敵に合わせるとき、補正が強いと上下の微調整が効かなくなります。</p>
+<h2 id="h-f7c140">マウスのソフトで試す</h2>
+<p>いちばん手軽なのは、マウスメーカーのソフトにある直線補正の項目を使う方法です。</p>
 <ol>
-<li>Raw Accelをダウンロードし、インストールしたファイルの中から「settings.json」を見つけます。</li>
-<li>「settings.json」ファイルをメモ帳などのテキストエディタで開きます。</li>
-<li>Ctrl+Fキーを押して検索機能を使用し、「angle」と入力します。これにより「Degrees of angle snapping」という項目に移動します。</li>
-<li>「Degrees of angle snapping」の値を必要に応じて変更します。</li>
-<li>変更後、ファイルを上書き保存します。</li>
-<li>raw accelのアプリケーションを実行し、設定は完了です。</li>
+<li>マウスメーカーのソフト(SteelSeries GG、Logicool G HUB など)を開きます。</li>
+<li>マウスの設定画面で「Angle Snapping」「直線補正」などの項目を探し、オンにします。</li>
+<li>数日使って、合わなければオフに戻します。</li>
 </ol>
-<h2 id="h-fbb4b9">数値</h2>
-<p>直線補正の適切な数値は、プレイするゲームの種類や使用するマウス感度によって異なりますが、一般的には1から20の範囲内で調整されることが多いです。</p>
-<p>もし直線補正の効果が感じられない場合は、数値を30程度まで上げてみると良いでしょう。</p>
-<p>この設定では、カーソルの動きがカクカクとなり、直線補正の影響がより明確に感知できるようになります。この方法は、直線補正の影響を理解しやすくするための効果的な手段です。</p>
-<p>数値を過度に上げると、カーソルが上下方向にしか動かなくなることがあるので注意してください。</p>
-<h2 id="h-191ed7">PS5などのCS機器で直線補正を使用する方法</h2>
-<p>CS機器では、通常、これらの直線補正ソフトウェアは使用できません。しかし、直線補正機能を内蔵したオンボードメモリを持つマウスを選択することで、コンソールシステム上でも直線補正を活用することが可能です。</p>
-<p>この条件を満たす一例として、<a href="https://amzn.to/3TMt6Wh" rel="noopener" target="_blank">SteelSeriesのRival 3</a>などの製品が挙げられます。</p>
-<p>SteelSeriesのソフトウェア「Engine」では比較的細かい直線補正の調整が可能で、オンボードメモリを搭載しています。</p>
+<p>SteelSeries のマウスでは、GG の Engine で直線補正を切り替えられるモデルがあります。ただし、Rival 5 や Prime などでは、直線補正は GG が起動しているときだけ働く機能です。GG を終了すると補正もかからなくなります。マウス本体に保存されるかどうかはモデルごとに違うので、メーカーのサポートページで確かめてください。</p>
 <div class="prod"><span class="prod-pr">PR</span><div class="prod-img"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/kitcut/cabinet/item/124/p-351059.jpg?_ex=128x128" alt="" loading="lazy" referrerpolicy="no-referrer"></div><div class="prod-body"><p class="prod-name">SteelSeries Rival 3 有線 ゲーミングマウス # 62513 スティールシリーズ (マウス) sbf23</p><div class="prod-btns"><a class="pb pb-amazon" href="https://www.amazon.co.jp/s?k=SteelSeriesRival3&amp;tag=aim01-22" rel="sponsored nofollow noopener" target="_blank">Amazon</a><a class="pb pb-rakuten" href="https://hb.afl.rakuten.co.jp/hgc/g00puug8.3uhjo9ed.g00puug8.3uhjp045/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkitcut%2F482041%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Fkitcut%2Fi%2F10110299%2F&amp;rafcid=wsc_i_is_1022852054992484221" rel="sponsored nofollow noopener" target="_blank">楽天市場</a><a class="pb pb-yahoo" href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3574134&amp;pid=887147799&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DSteelSeriesRival3" rel="sponsored nofollow noopener" target="_blank">Yahoo!ショッピング</a></div></div></div>
+<h2 id="h-22749b">Raw Accel で角度を細かく決める</h2>
+<p>Raw Accel は、Windows 10・11 用のマウス加速ソフトで、直線補正の角度を数値で決められます。公式の配布元は GitHub だけです。名前の似たサイトから入手しないでください。Raw Accel の FAQ では、VALORANT や FACEIT の試合で使えているとされています(ただし、アンチチートの判断を将来にわたって保証するものではない、とも書かれています)。</p>
+<a class="lc" href="/archives/81/"><span class="lc-label">Raw Accel の導入と基本の使い方</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/FS_UVGlUsAEW4C_-300x148.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">Raw Accelの使い方：マウス加速カーブの入れ方と設定の考え方</span><span class="lc-d">Windows用のマウス加速ドライバー「Raw Accel」の入れ方、加速モードの選び方、最初に触る項目、元に戻す手順を解説。加速を入れると…</span><span class="lc-more">READ MORE →</span></span></a>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>Raw Accel はドライバーを入れるソフトです。導入前に復元ポイントを作成してください。設定ファイルを書き換える前には、<code>settings.json</code> をコピーしてバックアップを取っておくと、すぐに元に戻せます。</p>
+</div>
+<p>直線補正の項目は、Raw Accel の画面には出てこないため、設定ファイルを直接書き換えます。</p>
+<ol>
+<li>Raw Accel を起動し、一度「Apply」を押して <code>settings.json</code> を作ります(Raw Accel のフォルダーにできます)。</li>
+<li>Raw Accel を閉じ、<code>settings.json</code> をコピーしてバックアップを取ります。</li>
+<li><code>settings.json</code> をメモ帳で開き、<code>Ctrl + F</code> で「Degrees of angle snapping」を探します。</li>
+<li>数値(初期値は 0)を、試したい角度に書き換えて保存します。</li>
+<li>Raw Accel を起動し直すと、ファイルの設定がドライバーに渡されます。</li>
+</ol>
+<h3 id="h-4957b2">角度の決め方</h3>
+<p>決まった正解の数値はありません。小さい値から始めて、少しずつ上げるのが基本です。</p>
+<ul>
+<li><strong>まずは小さい値(数度)から</strong>: 横に振ったときの上下のぶれが減るかを見ます。斜めの動きにほとんど影響しない範囲です。</li>
+<li><strong>効果がわからないときは一度大きくしてみる</strong>: 一時的に大きな値にすると、斜めに動かしたときにカクッと横に吸い付く動きがはっきりわかります。補正の感覚をつかんだら、小さい値に戻してください。</li>
+<li><strong>大きくしすぎない</strong>: 角度を上げすぎると、斜めの動きの多くが横か縦に吸い付き、細かいエイムがほぼできなくなります。</li>
+</ul>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<ol>
+<li>ペイントを開き、目を閉じてマウスを左右にまっすぐ動かします。補正なしで線が上下にぶれる人ほど、補正の効果がはっきり出ます。</li>
+<li>練習ソフト(Aim Lab や KovaaK's など)で、横移動の多いシナリオと、トラッキングのシナリオのスコアを、補正なし・ありで数日ずつ比べます。</li>
+<li>横移動のスコアが上がり、トラッキングのスコアが下がらなければ、合っている可能性があります。</li>
+</ol>
+<p>初日は感覚が変わってスコアが下がりがちです。最低でも数日は続けてから判断してください。</p>
+<h2 id="h-f32b6e">うまくいかないとき / 元に戻す方法</h2>
+<ul>
+<li><strong>斜めにエイムが合わない</strong>: 角度が大きすぎます。数値を下げるか 0 に戻します。</li>
+<li><strong>設定が反映されない</strong>: <code>settings.json</code> を保存したあと、Raw Accel を起動し直したか確かめます。書き間違いがあると読み込めないので、バックアップと見比べてください。</li>
+<li><strong>完全に元に戻したい</strong>: 「Degrees of angle snapping」を 0 に戻すか、バックアップした <code>settings.json</code> に戻して Raw Accel を起動します。Raw Accel そのものを外すときは、フォルダー内の <code>uninstaller.exe</code> を実行して再起動します。</li>
+</ul>
+<p>InterAccel にも同じ直線補正の機能がありますが、VALORANT では使えないため、今から試すなら Raw Accel のほうが安全です。</p>
+<a class="lc" href="/archives/93/"><span class="lc-label">InterAccel(Intercept Mouse Accel)の注意点</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/68747470733a2f2f692e696d6775722e636f6d2f347679375859662e706e67-300x223.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">Intercept Mouse Accel(InterAccel)の使い方と注意点</span><span class="lc-d">マウス加速ソフト InterAccel(Intercept Mouse Accel)の仕組み、導入手順、設定の考え方を解説。VALORANT…</span><span class="lc-more">READ MORE →</span></span></a>
 <h2 id="h-c7887a">まとめ</h2>
-<p>直線補正（angle snapping）は、マウスの動きを正確にする技術であり、多くのプロゲーマーに採用されています。</p>
-<p>是非、この技術を活用してエイム力を高めましょう！</p>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
-<p>「<a href="/">AIM大学</a>」ではPCでFPSゲームをプレイするゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark>他の記事も参考に、より優れたエイム力を身につけてください。</p>
-<p class="btn-wrap"><a class="btn" href="/aim/">AIM大学完全版<span>→</span></a></p>
-<p>この記事が役に立った場合は、ぜひ X などでシェアしてください！</p>
+<ul>
+<li>直線補正は、横や縦の動きの手ぶれをまっすぐに寄せる機能。横に置いて待つ場面には合うことがありますが、斜めの微調整はしにくくなります。</li>
+<li>試すなら Raw Accel の <code>settings.json</code> で、小さい角度から少しずつ。バックアップと復元ポイントを先に用意しましょう。</li>
+<li>効果は練習ソフトのスコアで、数日かけて補正なしと比べて判断します。</li>
+</ul>
 </div>
 /wp-content/uploads/2024/01/kA090000000M9EZ_1.jpg
-<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/category/マウス/">マウス</a><a href="/archives/tag/デバイス/">#デバイス</a><a href="/archives/tag/マウス/">#マウス</a></div>
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/category/マウス/">マウス</a><a href="/archives/tag/マウス/">#マウス</a><a href="/archives/tag/感度/">#感度</a><a href="/archives/tag/デバイス/">#デバイス</a></div>
 </div></div>
 </article>
-<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/81/"><div class="thumb"><img src="/wp-content/uploads/2023/04/FS_UVGlUsAEW4C_-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">DEVICE</span><time datetime="2023-04-16">2023.04.16</time></div><h3 class="card-t">Valorantプロ”TenZ”も使うRawAccel入門: 究極のマウス加速設定ソフトをマスターしよう</h3></div></a></article><article class="card"><a class="card-a" href="/archives/93/"><div class="thumb"><img src="/wp-content/uploads/2023/04/68747470733a2f2f692e696d6775722e636f6d2f347679375859662e706e67-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">DEVICE</span><time datetime="2023-04-24">2023.04.24</time></div><h3 class="card-t">究極のマウス操作！Intercept Mouse Accel徹底解説と設定方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/483/"><div class="thumb"><img src="/wp-content/uploads/2023/05/51AjbZA7KqL._AC_SL1000_-1-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">DEVICE</span><time datetime="2023-05-02">2023.05.02</time></div><h3 class="card-t">驚愕のエイム力アップ！FPS勝利の鍵を握るマウスソール選びの極意＆おすすめマウスソール</h3></div></a></article><article class="card"><a class="card-a" href="/archives/651/"><div class="thumb"><img src="/wp-content/uploads/2023/06/IMG_2988-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">DEVICE</span><time datetime="2023-06-02">2023.06.02</time></div><h3 class="card-t">【Ninjutso Soraレビュー】軽量性と高性能を備えたゲーミングマウスの革命</h3></div></a></article><article class="card"><a class="card-a" href="/archives/671/"><div class="thumb"><img src="/wp-content/uploads/2023/06/IMG_2998-1-1-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">DEVICE</span><time datetime="2023-06-03">2023.06.03</time></div><h3 class="card-t">【完全ガイド】ゲーミングマウスの正しい持ち方とその効果について解説</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1141/"><div class="thumb"><img src="/wp-content/uploads/2023/11/keyswap2-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">DEVICE</span><time datetime="2023-11-06">2023.11.06</time></div><h3 class="card-t">ゲーマー必見！KeySwapを使って無変換キーをカスタマイズする方法</h3></div></a></article></div></section>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/81/"><div class="thumb"><img src="/wp-content/uploads/2023/04/FS_UVGlUsAEW4C_-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">DEVICE</span><time datetime="2023-04-16">2023.04.16</time></div><h3 class="card-t">Raw Accelの使い方：マウス加速カーブの入れ方と設定の考え方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/93/"><div class="thumb"><img src="/wp-content/uploads/2023/04/68747470733a2f2f692e696d6775722e636f6d2f347679375859662e706e67-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">DEVICE</span><time datetime="2023-04-24">2023.04.24</time></div><h3 class="card-t">Intercept Mouse Accel(InterAccel)の使い方と注意点</h3></div></a></article><article class="card"><a class="card-a" href="/archives/671/"><div class="thumb"><img src="/wp-content/uploads/2023/06/IMG_2998-1-1-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">DEVICE</span><time datetime="2023-06-03">2023.06.03</time></div><h3 class="card-t">マウスの持ち方3種類｜かぶせ・つかみ・つまみ持ちの違いとFPSでの選び方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/483/"><div class="thumb"><img src="/wp-content/uploads/2023/05/51AjbZA7KqL._AC_SL1000_-1-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">DEVICE</span><time datetime="2023-05-02">2023.05.02</time></div><h3 class="card-t">マウスソールの選び方:PTFE・ガラスの違いと交換手順、おすすめ5選</h3></div></a></article><article class="card"><a class="card-a" href="/archives/651/"><div class="thumb"><img src="/wp-content/uploads/2023/06/IMG_2988-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">DEVICE</span><time datetime="2023-06-02">2023.06.02</time></div><h3 class="card-t">Ninjutso Soraレビュー｜45gの軽量ワイヤレスマウスの特徴と後継モデル</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1501/"><div class="thumb"><img src="/wp-content/uploads/2024/03/sp-pm1-white-01-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">DEVICE</span><time datetime="2024-03-15">2024.03.15</time></div><h3 class="card-t">軽量ゲーミングマウスおすすめ5選｜重さ・形・ポーリングレートで選ぶ</h3></div></a></article></div></section>
 </main>
 <footer class="site"><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
     <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
-  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>

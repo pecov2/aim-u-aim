@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>カクつきを改善！？仮想メモリの設定でパソコンは変わる！｜AIM UNIVERSITY</title>
-<meta name="description" content="「パソコンの動作が重い」「ゲームがカクつく」と感じたことはありませんか？ 多くのユーザーが直面するこの問題の背後には、仮想メモリ（ページファイル）の設定が関係していることがあります。 仮想メモリは、パソコンのパフォーマン">
+<title>仮想メモリ(ページファイル)の設定｜ゲームのカクつき対策と適切なサイズ｜AIM UNIVERSITY</title>
+<meta name="description" content="Windows の仮想メモリ(ページファイル)の仕組みと、ゲーム用 PC での設定の考え方を解説。オフにしないほうがよい理由、自分の PC に必要なサイズの調べ方、設定と元に戻す手順をまとめました。">
 <link rel="canonical" href="https://aim.u-aim.com/archives/1327/">
-<meta property="og:title" content="カクつきを改善！？仮想メモリの設定でパソコンは変わる！｜AIM UNIVERSITY">
-<meta property="og:description" content="「パソコンの動作が重い」「ゲームがカクつく」と感じたことはありませんか？ 多くのユーザーが直面するこの問題の背後には、仮想メモリ（ページファイル）の設定が関係していることがあります。 仮想メモリは、パソコンのパフォーマン">
+<meta property="og:title" content="仮想メモリ(ページファイル)の設定｜ゲームのカクつき対策と適切なサイズ｜AIM UNIVERSITY">
+<meta property="og:description" content="Windows の仮想メモリ(ページファイル)の仕組みと、ゲーム用 PC での設定の考え方を解説。オフにしないほうがよい理由、自分の PC に必要なサイズの調べ方、設定と元に戻す手順をまとめました。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://aim.u-aim.com/archives/1327/">
 <meta property="og:site_name" content="AIM UNIVERSITY">
@@ -22,135 +22,92 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=f85aae30">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "カクつきを改善！？仮想メモリの設定でパソコンは変わる！", "datePublished": "2024-01-08", "dateModified": "2025-10-11", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1327/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/07/luan-gjokaj-y4_xZ3cs96w-unsplash-1-1-jpg.webp"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "仮想メモリ(ページファイル)の設定｜ゲームのカクつき対策と適切なサイズ", "datePublished": "2024-01-08", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1327/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/07/luan-gjokaj-y4_xZ3cs96w-unsplash-1-1-jpg.webp"}</script>
 </head>
 <body>
 <header class="site"><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
-  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
 </div></header>
 <main>
 <article class="post">
 <div class="in p-head">
   <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/pc/">PC SETTINGS</a></nav>
-  <h1>カクつきを改善！？仮想メモリの設定でパソコンは変わる！</h1>
-  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2024-01-08">2024.01.08</time></span><span>更新 <time datetime="2025-10-11">2025.10.11</time></span></div>
+  <h1>仮想メモリ(ページファイル)の設定｜ゲームのカクつき対策と適切なサイズ</h1>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2024-01-08">2024.01.08</time></span><span>更新 <time datetime="2026-12-09">2026.12.09</time></span></div>
 </div>
 <div class="in p-wrap"><div class="p-main">
-<figure class="p-eye"><img src="/wp-content/uploads/2023/07/luan-gjokaj-y4_xZ3cs96w-unsplash-1-1-jpg.webp" alt="" width="450" height="300" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-c93451">仮想メモリとは？</a></li><li class="toc-2"><a href="#h-110c72">仮想メモリのメリットとデメリット</a></li><li class="toc-3"><a href="#h-1ef7e2">メリット:</a></li><li class="toc-3"><a href="#h-b95539">デメリット:</a></li><li class="toc-2"><a href="#h-89c38c">「仮想メモリをオフにすれば速くなる」は誤解</a></li><li class="toc-2"><a href="#h-4bd4f5">大容量メモリ環境での仮想メモリ推奨設定（手動）</a></li><li class="toc-3"><a href="#h-bc3482">理由</a></li><li class="toc-3"><a href="#h-08859a">実際の運用上の目安</a></li><li class="toc-2"><a href="#h-13db2c">仮想メモリの設定方法（Windows）</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<figure class="p-eye"><img src="/wp-content/uploads/2023/07/luan-gjokaj-y4_xZ3cs96w-unsplash-1-1-jpg.webp" alt="" width="450" height="300" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-dcf6eb">仮想メモリとは:メモリの「上限」を広げる仕組み</a></li><li class="toc-3"><a href="#h-60e1c5">大事なのは「コミット制限」</a></li><li class="toc-3"><a href="#h-7aa0cc">クラッシュの記録にも使われる</a></li><li class="toc-2"><a href="#h-e62ee8">オフにしないほうがよい理由</a></li><li class="toc-3"><a href="#h-109a5b">「システム管理サイズ」なら必要に応じて広がる</a></li><li class="toc-2"><a href="#h-a2ae8e">必要なサイズの調べ方</a></li><li class="toc-2"><a href="#h-b509ca">設定の手順と元に戻す方法</a></li><li class="toc-3"><a href="#h-91db46">うまくいかないとき</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
 <div class="prose">
-<p>「パソコンの動作が重い」「ゲームがカクつく」と感じたことはありませんか？<br />
-多くのユーザーが直面するこの問題の背後には、<strong>仮想メモリ（ページファイル）の設定</strong>が関係していることがあります。</p>
-<p>仮想メモリは、パソコンのパフォーマンスと安定性の両方に関わる重要な要素です。<br />
-ただし、その仕組みを正しく理解していないと、逆に不安定化を招くこともあります。</p>
-<p>この記事では、仮想メモリの基本、メリットとデメリット、そして<strong>大量のRAMを搭載したPCでの正しい設定方針</strong>を分かりやすく解説します。</p>
-<h2 id="h-c93451">仮想メモリとは？</h2>
+<p>結論から言うと、ゲーム用の PC でも、仮想メモリ(ページファイル)は「システム管理サイズ」のままにしておくのがいちばん安全です。オフにしても速くはならず、メモリを使い切ったときにゲームが落ちたり固まったりする原因になります。手動でサイズを決めるのは、自分の PC で実際にどれだけ使われているかを測ってからで十分です。</p>
+<p>この記事では、仮想メモリの仕組み、オフにしないほうがよい理由、必要なサイズの調べ方、設定の手順と元に戻す方法をまとめます。</p>
+<h2 id="h-dcf6eb">仮想メモリとは:メモリの「上限」を広げる仕組み</h2>
 <p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/07/luan-gjokaj-y4_xZ3cs96w-unsplash-1-1-jpg.webp" /></p>
-<p>仮想メモリは、物理メモリ（RAM）が不足したときに、<strong>ストレージ（SSDやHDD）の一部を一時的なメモリとして使う仕組み</strong>です。<br />
-これにより、アプリが同時に多く起動しても、メモリ不足によるクラッシュを防げます。</p>
-<p>ただし、ストレージの読み書き速度はRAMよりはるかに遅いため、<strong>頻繁に仮想メモリへアクセスすると動作が重くなる</strong>ことがあります。</p>
-<h2 id="h-110c72">仮想メモリのメリットとデメリット</h2>
-<h3 id="h-1ef7e2">メリット:</h3>
+<p>仮想メモリは、物理メモリ(RAM)に加えて、SSD などに置いた「ページファイル」もメモリの一部として扱う仕組みです。しばらく使われていないデータをページファイルに移し、よく使うデータのために RAM を空けます。</p>
+<h3 id="h-60e1c5">大事なのは「コミット制限」</h3>
+<p>Microsoft の説明では、Windows がアプリに約束できるメモリの上限(コミット制限)は、「RAM の容量+ページファイルの合計」です。アプリが使うと宣言したメモリの合計(コミット済み)がこの上限に届くと、新しくメモリを確保できなくなり、フリーズやクラッシュなどの不具合が起きる、とされています。</p>
+<p>つまり、ページファイルは「遅いメモリ」というより、上限を広げておくための安全弁です。実際にページファイルへの読み書きがたくさん起きているなら、それは RAM が足りていないサインです。</p>
+<h3 id="h-7aa0cc">クラッシュの記録にも使われる</h3>
+<p>ブルースクリーンで止まったとき、原因を調べるための記録(メモリダンプ)を残すのにも、ページファイルが使われます。Windows の初期設定「自動メモリ ダンプ」では、必要に応じてページファイルの大きさが調整されます。</p>
+<h2 id="h-e62ee8">オフにしないほうがよい理由</h2>
+<p>以前は「メモリをたくさん積んでいるなら、仮想メモリはオフにしたほうが速い」と言われていました。ただ、オフにして速くなる仕組みはありません。RAM に余裕がある間は、ページファイルがあってもほとんど使われないからです。</p>
+<p>一方で、オフにすると次のようなことが起きえます。</p>
 <ul>
-<li><strong>安定性向上</strong>：メモリ不足時のクラッシュを防ぎ、システムを安全に保つ。</li>
-<li><strong>多アプリ同時実行</strong>：バックグラウンドで複数のソフトを動かす際に効果を発揮。</li>
-<li><strong>トラブル解析</strong>：ブルースクリーン発生時の「メモリダンプ」保存に必須。</li>
+<li>コミット制限が RAM の容量と同じになり、メモリを多く使うゲームや、ブラウザーを開いたままのプレイで上限に届きやすくなる</li>
+<li>上限に届いたとき、ゲームが落ちたり、「メモリが不足しています」と表示されたりする</li>
+<li>クラッシュしたときの記録が残らず、原因を調べにくくなる</li>
 </ul>
-<h3 id="h-b95539">デメリット:</h3>
-<ul>
-<li><strong>速度低下</strong>：SSDやHDDへのアクセスはRAMより遅い。</li>
-<li><strong>ストレージ負荷</strong>：特にHDDの場合、頻繁な書き込みが寿命を縮める可能性。</li>
-</ul>
-<h2 id="h-89c38c">「仮想メモリをオフにすれば速くなる」は誤解</h2>
-<p>かつては「大容量メモリを積んでいるなら仮想メモリは不要」と言われましたが、現在のWindowsでは<strong>完全オフは非推奨</strong>です。</p>
-<p>理由は、OSやアプリが<strong>仮想メモリの存在を前提として設計</strong>されているためです。<br />
-64GBのRAMを積んでいても、仮想メモリがゼロだと以下のようなトラブルが起きます。</p>
-<ul>
-<li>一部のゲームやAdobe系ソフトが「メモリ不足」と誤認して起動しない。</li>
-<li>メモリ断片化時に余裕がなく、システムがクラッシュする。</li>
-<li>クラッシュログ（メモリダンプ）が保存できず、原因追跡が困難になる。</li>
-</ul>
-<p>つまり、<strong>仮想メモリは“速度を落とす仕組み”ではなく、“安定性を保つ安全弁”</strong>なのです。</p>
-<h2 id="h-4bd4f5">大容量メモリ環境での仮想メモリ推奨設定（手動）</h2>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th>物理メモリ容量</th>
-<th>初期サイズ（MB）</th>
-<th>最大サイズ（MB）</th>
-<th>備考</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>16GB</td>
-<td>2048MB（2GB）</td>
-<td>8192MB（8GB）</td>
-<td>最低限の保険。ゲーム・動画編集向けでも安定。</td>
-</tr>
-<tr>
-<td>32GB</td>
-<td>3072MB（3GB）</td>
-<td>12288MB（12GB）</td>
-<td>高負荷アプリでも安定しやすく、SSD負担も軽い。</td>
-</tr>
-<tr>
-<td>64GB</td>
-<td>4096MB（4GB）</td>
-<td>16384MB（16GB）</td>
-<td>ほぼ使われないが、互換性・クラッシュ防止のため残す。</td>
-</tr>
-</tbody>
-</table></div>
-<hr />
-<h3 id="h-bc3482">理由</h3>
-<ul>
-<li><strong>初期サイズ</strong>は、Windowsが内部で一時的にページファイルを必要とする場面（クラッシュダンプやバックグラウンド処理）に備えるための“最低限の保険”。</li>
-<li><strong>最大サイズ</strong>は、異常なメモリ使用時（ゲームのバグやメモリリークなど）でも安全に退避できる上限。</li>
-<li><strong>自動管理を切る理由</strong>は、Windowsが勝手にページファイルを拡大・縮小することでSSD断片化や不安定化を起こすことがあるため。</li>
-</ul>
-<hr />
-<h3 id="h-08859a">実際の運用上の目安</h3>
-<ul>
-<li><strong>16GB搭載機</strong>：仮想メモリが実際に使われる場面が多い。オフは非推奨。</li>
-<li><strong>32GB搭載機</strong>：物理RAMでほぼ足りるが、クラッシュ防止目的で4～12GB程度を残す。</li>
-<li><strong>64GB以上</strong>：ほぼ使われないが、システム安定性とアプリ互換性のために4～16GB残すのが最適。</li>
-</ul>
-<h2 id="h-13db2c">仮想メモリの設定方法（Windows）</h2>
+<p>Microsoft も、RAM が大きければピーク時でもページファイルが要らない場合はあるとしつつ、クラッシュの記録のためにページファイルか専用のダンプファイルが必要になる場合がある、と説明しています。ゲーム用の PC で、あえてオフにする利点はほぼありません。</p>
+<h3 id="h-109a5b">「システム管理サイズ」なら必要に応じて広がる</h3>
+<p>初期設定の「システム管理サイズ」では、コミット済みのメモリが上限の 90% に達すると、ページファイルが自動で大きくなります。Microsoft によると、広がる上限は「RAM の3倍か 4GB の大きいほう」で、ドライブ容量の8分の1までです。足りなくなりそうなときだけ広がるので、ふだんの動作が重くなることはありません。</p>
+<h2 id="h-a2ae8e">必要なサイズの調べ方</h2>
+<p>手動でサイズを決めたい人は、まず自分の PC がどれだけメモリを使っているかを測ります。Microsoft も、必要なサイズは PC ごとに違い、一律には決められないとしています。</p>
+<ol>
+<li>いつも遊ぶゲームを起動し、配信ソフトやブラウザーなど、ふだん一緒に使うアプリも開いた状態で、しばらくプレイします。</li>
+<li>「Ctrl + Shift + Esc」でタスクマネージャーを開き、「パフォーマンス」→「メモリ」を選びます。</li>
+<li>「コミット済み」に表示される「使用中 / 上限」の数字を見ます。左がコミット済み、右がコミット制限です。</li>
+<li>プレイ中にいちばん大きくなったときの「使用中」の値を記録します。</li>
+</ol>
+<p>この最大値が、RAM の容量を大きく下回っているなら、メモリには十分な余裕があります。RAM の容量に近い、または超えているなら、ページファイルが実際に役立っている状態です。その場合は、ページファイルを小さくするより、メモリの増設を考えるほうが効果的です。</p>
+<p>手動で設定する場合は、「最大値 − RAM の容量」に余裕を足した大きさ以上を、最大サイズにしてください。小さすぎると、上限に届いたときに不具合が出ます。迷うならシステム管理サイズに戻すのが無難です。</p>
+<h2 id="h-b509ca">設定の手順と元に戻す方法</h2>
 <p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2024/01/bada06fd686b2073c9886068a9aface5.png" /></p>
+<p class="cap">仮想メモリの設定画面(画像は「ページング ファイルなし」になっている状態。おすすめは「システム管理サイズ」)</p>
+
 <ol>
-<li>
-<ol>
-<li>スタートメニューで「システムの詳細設定」と検索して開く。</li>
+<li>スタートメニューで「システムの詳細設定」と入力し、「システムの詳細設定の表示」を開きます。</li>
+<li>「詳細設定」タブの「パフォーマンス」欄にある「設定」を押します。</li>
+<li>開いた画面の「詳細設定」タブで、「仮想メモリ」欄の「変更」を押します。</li>
+<li>いちばん上の「すべてのドライブのページング ファイルのサイズを自動的に管理する」にチェックを入れます。これが初期設定で、ほとんどの人はこれで完了です。</li>
+<li>手動で決めたいときだけ、チェックを外し、Windows が入っているドライブ(ふつうは C:)を選んで「カスタム サイズ」に初期サイズと最大サイズを入れ、「設定」を押します。</li>
+<li>「OK」を押して、パソコンを再起動します。</li>
 </ol>
-</li>
-<li>「詳細設定」タブの「パフォーマンス」欄で「設定」をクリック。</li>
-<li>「詳細設定」タブ → 「仮想メモリ」 → 「変更」を選択。</li>
-<li>「すべてのドライブのページングファイルサイズを自動的に管理する」のチェックを外す。</li>
-<li>任意のドライブを選択し、上記の数値を入力。</li>
-<li>「設定」→「OK」→再起動。</li>
-</ol>
-<a class="lc" href="/archives/41/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3-300x136.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">【ISLC】の効果と使い方を徹底解説！メモリを最適化しパフォーマンスを向上させよう</span><span class="lc-d">最新版のISLCのダウンロード方法と設定方法を徹底解説する記事です。ISLCは、PCのメモリ管理を最適化し、フリーズやクラッシュの原因となる…</span><span class="lc-more">READ MORE →</span></span></a>
+<p>元に戻したいときは、同じ画面で4のチェックを入れ直し、「OK」を押して再起動すれば初期状態に戻ります。</p>
+<h3 id="h-91db46">うまくいかないとき</h3>
+<ul>
+<li>再起動後もゲームが落ちる: タスクマネージャーで「コミット済み」が上限に届いていないかを確かめます。届いているなら、ページファイルを広げるかメモリを増やします。</li>
+<li>C: ドライブの空きが少ない: システム管理サイズでは、ドライブの空きに応じて広がり方が制限されます。不要なファイルを整理して、C: の空きを確保してください。</li>
+<li>メモリの空きが少ないときに一瞬止まる: ページファイルとは別に、Windows のキャッシュの扱いが関わっていることもあります。</li>
+</ul>
+<a class="lc" href="/archives/41/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3-300x136.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">ISLCの使い方と効果｜スタンバイリスト解放とタイマー設定の注意点</span><span class="lc-d">ISLC(Intelligent Standby List Cleaner)の仕組み、公式サイトからの入れ方、2つの条件の決め方、タイマー解…</span><span class="lc-more">READ MORE →</span></span></a>
 <h2 id="h-c7887a">まとめ</h2>
-<p>仮想メモリは、単なる補助メモリではなく、<strong>システム全体の安定性を支える基盤</strong>です。<br />
-64GBのRAMを搭載しているPCでも、<strong>完全オフは避け、適度なサイズを確保することが最適解</strong>です。</p>
-<p>特にフォートナイトやApexなどのゲームでは、仮想メモリがないとクラッシュが発生するケースも確認されています。<br />
-安定したパフォーマンスを得るためには、ハードウェアだけでなく、こうした設定面の最適化も重要です。</p>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
-<p>「<a href="/">AIM大学</a>」ではPCでFPSゲームをプレイするゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark>他の記事も参考に、より優れたエイム力を身につけてください。</p>
+<ul>
+<li>仮想メモリは、メモリの上限(コミット制限)を広げる安全弁。オフにしても速くはならず、落ちる原因になりうる。</li>
+<li>ゲーム用の PC でも「システム管理サイズ」が基本。足りなくなりそうなときだけ自動で広がる。</li>
+<li>手動にするなら、タスクマネージャーの「コミット済み」でピークを測ってから。足りないなら、メモリの増設を考える。</li>
+</ul>
 <p class="btn-wrap"><a class="btn" href="/aim/">AIM大学完全版<span>→</span></a></p>
-<p>この記事が役に立った場合は、ぜひ X などでシェアしてください！</p>
 </div>
 /wp-content/uploads/2023/07/luan-gjokaj-y4_xZ3cs96w-unsplash-1-1-jpg.webp
-<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/パーツ/">#パーツ</a><a href="/archives/tag/メモリ/">#メモリ</a></div>
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/メモリ/">#メモリ</a><a href="/archives/tag/os/">#OS</a></div>
 </div></div>
 </article>
-<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/41/"><div class="thumb"><img src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3-640x341.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-05">2023.04.05</time></div><h3 class="card-t">【ISLC】の効果と使い方を徹底解説！メモリを最適化しパフォーマンスを向上させよう</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1372/"><div class="thumb"><img src="/wp-content/uploads/2024/02/927fbc84-2eee-4526-bbf0-223badd69a88-1-1-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-02-10">2024.02.10</time></div><h3 class="card-t">【メモリ最適化】XMPプロファイルの設定方法とメモリ性能向上の秘訣</h3></div></a></article><article class="card"><a class="card-a" href="/archives/59/"><div class="thumb"><img src="/wp-content/uploads/2023/04/parkcontrol_screenshot-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-07">2023.04.07</time></div><h3 class="card-t">【ParkControl】を使ってパソコンの動作をスムーズに！設定のポイントを解説</h3></div></a></article><article class="card"><a class="card-a" href="/archives/149/"><div class="thumb"><img src="/wp-content/uploads/2023/04/PjVdkkk-640x432.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-27">2023.04.27</time></div><h3 class="card-t">【Nvidiaユーザー専用】『MSI Utility v2』でパフォーマンスと安定性を最適化する方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1997/"><div class="thumb"><img src="/wp-content/uploads/2024/04/91t48GBv8TL._SL1500_-1.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-04-12">2024.04.12</time></div><h3 class="card-t">CPU温度が高いとパソコンはどうなる？パフォーマンスと安定性を維持するための冷却方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/14/"><div class="thumb"><img src="/wp-content/uploads/2023/04/00-640x475.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルでグラフィックス性能を最適化する方法</h3></div></a></article></div></section>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/41/"><div class="thumb"><img src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3-640x341.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-05">2023.04.05</time></div><h3 class="card-t">ISLCの使い方と効果｜スタンバイリスト解放とタイマー設定の注意点</h3></div></a></article><article class="card"><a class="card-a" href="/archives/50/"><div class="thumb"><img src="/wp-content/uploads/2023/04/command-prompt-basic_image03b.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-06">2023.04.06</time></div><h3 class="card-t">CMDコマンドで遅延は減る？bcdedit・netsh・powercfgの効果と戻し方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/59/"><div class="thumb"><img src="/wp-content/uploads/2023/04/parkcontrol_screenshot-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-07">2023.04.07</time></div><h3 class="card-t">ParkControlの使い方｜CPUコアパーキングと電源プランの設定と注意点</h3></div></a></article><article class="card"><a class="card-a" href="/archives/119/"><div class="thumb"><img src="/wp-content/uploads/2023/04/latencymon-9-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-25">2023.04.25</time></div><h3 class="card-t">LatencyMonの使い方:DPC・ISR遅延の原因ドライバーを見つける手順</h3></div></a></article><article class="card"><a class="card-a" href="/archives/151/"><div class="thumb"><img src="/wp-content/uploads/2023/04/78dfeb6ddceb6bbedf6fa613edba0488-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-27">2023.04.27</time></div><h3 class="card-t">レジストリでPC軽量化は効く？ゲーム向け定番設定を公式情報で検証</h3></div></a></article><article class="card"><a class="card-a" href="/archives/153/"><div class="thumb"><img src="/wp-content/uploads/2023/05/01-2-1-1-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-06-02">2023.06.02</time></div><h3 class="card-t">Windows 11をゲーム向けに整える設定｜リフレッシュレート・ゲームモード・電源</h3></div></a></article></div></section>
 </main>
 <footer class="site"><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
     <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
-  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Windowsでインターネット速度を向上させるための帯域幅制限の調整方法｜AIM UNIVERSITY</title>
-<meta name="description" content="Windows 10では、デフォルトでシステムの帯域幅の20%が保留されています。 この設定は、システムやアプリケーションがバックグラウンドでデータを送受信する際に、必要な帯域幅を保証することを目的としています。 しかし">
+<title>Windowsの「予約可能な帯域幅」は変えなくていい｜20%予約の誤解と本当に効く対策｜AIM UNIVERSITY</title>
+<meta name="description" content="Windows の「予約可能な帯域幅の制限」を 0% にしても回線は速くならない理由を、Microsoft の説明をもとに解説します。変えてしまった設定の戻し方と、ゲーム中の通信に効く配信の最適化の帯域制限も紹介します。">
 <link rel="canonical" href="https://aim.u-aim.com/archives/2132/">
-<meta property="og:title" content="Windowsでインターネット速度を向上させるための帯域幅制限の調整方法｜AIM UNIVERSITY">
-<meta property="og:description" content="Windows 10では、デフォルトでシステムの帯域幅の20%が保留されています。 この設定は、システムやアプリケーションがバックグラウンドでデータを送受信する際に、必要な帯域幅を保証することを目的としています。 しかし">
+<meta property="og:title" content="Windowsの「予約可能な帯域幅」は変えなくていい｜20%予約の誤解と本当に効く対策｜AIM UNIVERSITY">
+<meta property="og:description" content="Windows の「予約可能な帯域幅の制限」を 0% にしても回線は速くならない理由を、Microsoft の説明をもとに解説します。変えてしまった設定の戻し方と、ゲーム中の通信に効く配信の最適化の帯域制限も紹介します。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://aim.u-aim.com/archives/2132/">
 <meta property="og:site_name" content="AIM UNIVERSITY">
@@ -22,158 +22,102 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=f85aae30">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Windowsでインターネット速度を向上させるための帯域幅制限の調整方法", "datePublished": "2024-05-04", "dateModified": "2024-06-25", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2132/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/05/名称未設定のデザイン-3.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Windowsの「予約可能な帯域幅」は変えなくていい｜20%予約の誤解と本当に効く対策", "datePublished": "2024-05-04", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2132/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/05/名称未設定のデザイン-3.png"}</script>
 </head>
 <body>
 <header class="site"><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
-  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
 </div></header>
 <main>
 <article class="post">
 <div class="in p-head">
   <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/network/">NETWORK</a></nav>
-  <h1>Windowsでインターネット速度を向上させるための帯域幅制限の調整方法</h1>
-  <div class="p-meta"><a class="lbl-a" href="/network/"><span class="lbl" data-sec="network">NETWORK</span></a><span>公開 <time datetime="2024-05-04">2024.05.04</time></span><span>更新 <time datetime="2024-06-25">2024.06.25</time></span></div>
+  <h1>Windowsの「予約可能な帯域幅」は変えなくていい｜20%予約の誤解と本当に効く対策</h1>
+  <div class="p-meta"><a class="lbl-a" href="/network/"><span class="lbl" data-sec="network">NETWORK</span></a><span>公開 <time datetime="2024-05-04">2024.05.04</time></span><span>更新 <time datetime="2026-12-09">2026.12.09</time></span></div>
 </div>
 <div class="in p-wrap"><div class="p-main">
-<figure class="p-eye"><img src="/wp-content/uploads/2024/05/名称未設定のデザイン-3-1024x576.png.webp" alt="" width="1024" height="576" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-d0914a">予約可能な帯域幅の制限とは何か</a></li><li class="toc-3"><a href="#h-d0914a_1">予約可能な帯域幅の制限とは何か</a></li><li class="toc-3"><a href="#h-657641">帯域幅の「予約」という考え方</a></li><li class="toc-3"><a href="#h-e6610b">WindowsのQoSパケットスケジューラの役割</a></li><li class="toc-2"><a href="#h-3ffb1b">予約帯域幅がインターネット速度に与える影響</a></li><li class="toc-3"><a href="#h-7d946d">優先度の高いタスクと通常のインターネット使用</a></li><li class="toc-3"><a href="#h-7e7db0">帯域幅の20%予約の実際の意味</a></li><li class="toc-2"><a href="#h-df5e8b">帯域幅の制限を変更すべきか</a></li><li class="toc-3"><a href="#h-197bcf">予約帯域幅の変更が有効なケース</a></li><li class="toc-3"><a href="#h-d88bb3">変更しないほうが良い場合の理由</a></li><li class="toc-2"><a href="#h-97421d">帯域幅の制限を変更する方法</a></li><li class="toc-3"><a href="#h-692742">グループポリシーエディターを使用した方法</a></li><li class="toc-3"><a href="#h-040fa2">レジストリエディターを使用した方法</a></li><li class="toc-3"><a href="#h-6c0ab1">設定アプリを使用したWindows Updateの帯域幅の調整</a></li><li class="toc-2"><a href="#h-ea0c61">設定変更後の注意点とトラブルシューティング</a></li><li class="toc-3"><a href="#h-4863ce">設定変更後の潜在的な問題</a></li><li class="toc-3"><a href="#h-4f58c9">トラブルシューティング</a></li><li class="toc-3"><a href="#h-284b33">予約帯域幅を元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<figure class="p-eye"><img src="/wp-content/uploads/2024/05/名称未設定のデザイン-3-1024x576.png.webp" alt="" width="1024" height="576" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-fb1e97">「予約可能な帯域幅の制限」とは何か</a></li><li class="toc-3"><a href="#h-8b13d8">なぜ「20%取られている」と誤解されたのか</a></li><li class="toc-3"><a href="#h-758a0a">0% にしても速くならない理由</a></li><li class="toc-2"><a href="#h-9b009e">すでに設定を変えてしまった場合の戻し方</a></li><li class="toc-3"><a href="#h-56e6be">グループポリシーで変えた場合(Pro などのエディション)</a></li><li class="toc-3"><a href="#h-7572b3">レジストリで変えた場合</a></li><li class="toc-2"><a href="#h-46a77b">ゲーム中の通信に効く設定: 配信の最適化の帯域制限</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-91db46">うまくいかないとき</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
 <div class="prose">
-<p>Windows 10では、デフォルトでシステムの帯域幅の20%が保留されています。</p>
-<p>この設定は、システムやアプリケーションがバックグラウンドでデータを送受信する際に、必要な帯域幅を保証することを目的としています。</p>
-<p>しかし、この保留された帯域幅は、ユーザーにとってはインターネットの速度を低下させる原因にもなり得ます。</p>
-<p>この記事では、Windows 10環境で、この予約帯域幅の制限を変更し、インターネット速度を向上させる手順をご紹介します。</p>
-<h2 id="h-d0914a"><strong>予約可能な帯域幅の制限とは何か</strong></h2>
-<h3 id="h-d0914a_1">予約可能な帯域幅の制限とは何か</h3>
-<p>考え方としては、ある特定の活動（例えば、Windowsのアップデートなど）がスムーズに行えるように、ネットワークの使用量の一部を「取っておく」ことです。</p>
-<p>普段私たちがインターネットを使う時、動画を見たり、ウェブサイトを見たりするわけですが、その際にもスムーズに行えるように、事前に少し帯域幅（ネットの使用量の上限）を確保しています。</p>
-<h3 id="h-657641">帯域幅の「予約」という考え方</h3>
-<p>これは、レストランで席を予約するようなものです。</p>
-<p>大切な日にレストランが混雑していて入れないのを避けるために、事前に席を確保しておくわけですね。</p>
-<p>Windowsも大切な更新などをスムーズに行うために、インターネットの「席」を少し予約しておくのです。</p>
-<h3 id="h-e6610b">WindowsのQoSパケットスケジューラの役割</h3>
-<p>QoSパケットスケジューラは、この席予約を管理するウェイターのようなものです。</p>
-<p>どのプログラムがどれだけインターネットを使うかを見て、必要なときにはしっかりとそのプログラムが使えるように調整します。</p>
-<p>これにより、大事なプログラムが止まることなく動き続けることができます。</p>
-<p>この機能があるおかげで、大事な更新をする時でも他のインターネットの使用にあまり影響が出ないようになっています。</p>
-<p>つまり、Windowsが自動で「これは大事だからちょっと多めにネットを使わせてね」と管理してくれているわけです。</p>
-<h2 id="h-3ffb1b">予約帯域幅がインターネット速度に与える影響</h2>
-<p>Windowsが自動的にインターネットの使用量の一部を「予約」しておくと、それが速度にどう影響するかというと、通常は気になるほどの遅さは感じません。</p>
-<p>なぜかというと、この予約された帯域幅は、Windowsが何か重要な作業（アップデートなど）を行う時だけ使われます。</p>
-<p>それ以外の時は、普通にインターネットをフルで使うことができます。</p>
-<h3 id="h-7d946d">優先度の高いタスクと通常のインターネット使用</h3>
-<p>「優先度の高いタスク」とは、例えばシステムの安全を保つためのセキュリティアップデートや、オペレーティングシステムの重要な機能の更新などです。</p>
-<p>これらはシステムの安定性や安全性を保つために必要な作業なので、優先的にネットの帯域を使えるようにしています。</p>
-<p>普段私たちがYouTubeを見たり、ウェブサーフィンをしたりする「通常のインターネット使用」は、これらの重要なタスクが行われていない限り、影響を受けることはほとんどありません。</p>
-<h3 id="h-7e7db0">帯域幅の20%予約の実際の意味</h3>
-<p>Windowsがデフォルトで最大20%の帯域幅を予約するというのは、ネットワークの全体の使用量から<mark>最大で五分の一を重要なタスク用に確保しておく</mark>ということです。</p>
-<p>しかし、この20%が常に使われているわけではありません。</p>
-<p>重要なタスクがアクティブでない場合は、この部分も普通に使うことができます。</p>
-<p>つまり、実際にはほとんどの時間、この「予約」のおかげでインターネットが遅くなるということは少なく、むしろシステムが必要な時にしっかりと機能するように保証されています。</p>
-<p>これによって、大事なアップデート時でもシステムがスムーズに動き、安全が確保されます。</p>
-<h2 id="h-df5e8b">帯域幅の制限を変更すべきか</h2>
-<p>Windowsの「予約可能な帯域幅」の設定を変更することには、それぞれメリットとデメリットがあります。</p>
-<p>変更が有効なケースと、変更しない方が良い理由を見てみましょう。</p>
-<h3 id="h-197bcf">予約帯域幅の変更が有効なケース</h3>
+<p>結論から言うと、Windows の「予約可能な帯域幅の制限」を 0% に変えても、ふだんのネットの速さやゲームの Ping はまず変わりません。「Windows は回線の20%を常に取っておいている」という話は誤解で、Microsoft の開発者も、この設定を「プラシーボ(気休め)の設定」と説明しています。</p>
+<p>ゲーム中の通信を軽くしたいなら、効くのは別の設定です。Windows Update などの裏のダウンロードに上限をかける「配信の最適化」の帯域制限のほうが、はっきりした効果があります。この記事では、誤解が生まれた理由、すでに変えてしまった場合の戻し方、代わりにやるべきことをまとめます。</p>
+<h2 id="h-fb1e97">「予約可能な帯域幅の制限」とは何か</h2>
+<p>この設定は、Windows の「QoS パケット スケジューラ」という仕組みの一部です。QoS(Quality of Service)は、通信に優先度を付けるための仕組みです。</p>
+<p>QoS に対応したアプリは、Windows に「この通信には最低これだけの帯域が必要」と申し込む(予約する)ことができます。「予約可能な帯域幅の制限」は、その予約の合計の上限を決める設定です。Microsoft Learn の説明では、何も設定していない場合、予約できるのは回線の80%までです。</p>
+<h3 id="h-8b13d8">なぜ「20%取られている」と誤解されたのか</h3>
+<p>上限が80%なので、「残りの20%は Windows が取っている」と読み違えられたのが始まりです。実際には逆で、20%はどのアプリも予約できない分として残しておく、という意味の数字でした。</p>
+<p>Microsoft のレイモンド・チェン氏は、レストランの例えで説明しています。予約は席数の20%までしか受けない店でも、予約がなければ全部の席に予約なしの客が座れます。予約が入っていても、その客が来ていなければ、空いた席は使えます。</p>
+<h3 id="h-758a0a">0% にしても速くならない理由</h3>
+<ul>
+<li>予約が働くのは、QoS で帯域を申し込んだアプリがあるときだけ。ふだんはほとんど使われていない。</li>
+<li>予約があっても、そのアプリが実際に使っていない分は、ほかのアプリが使える。</li>
+<li>そのため、上限の数字を変えても、ほとんどの環境でダウンロード速度や Ping に違いは出ない。</li>
+</ul>
+<h2 id="h-9b009e">すでに設定を変えてしまった場合の戻し方</h2>
+<p>以前の解説を見て設定を変えた人は、元に戻しておくのがおすすめです。効果がない設定を残しておくと、あとで通信のトラブルを調べるときに原因の切り分けがしにくくなります。</p>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>グループポリシーやレジストリを変更する前に、復元ポイントを作ってください。スタートメニューで「復元ポイントの作成」を検索し、「システムの保護」タブの「作成」から作れます。</p>
+</div>
+<h3 id="h-56e6be">グループポリシーで変えた場合(Pro などのエディション)</h3>
 <ol>
-<li><strong>ネットワークの遅延が問題になる環境での作業</strong>:
-   - 例えば、リアルタイムでのビデオ会議やオンラインゲームなど、<mark>遅延に敏感なアプリケーションを使用する場合</mark>、帯域幅の予約を減らして通常のインターネット利用にもっと帯域を割り当てることが有効です。</li>
-<li><strong>ネットワークリソースが限られている環境</strong>:
-   - 帯域幅が非常に限られている場合（例えば、遠隔地でのインターネット接続など）、予約帯域幅を少なくして日常的なインターネット使用をスムーズにすることが有益です。</li>
+<li>スタートボタンを右クリックし、「ファイル名を指定して実行」を開きます。</li>
+<li>「gpedit.msc」と入力して Enter を押します。</li>
+<li>「コンピューターの構成」→「管理用テンプレート」→「ネットワーク」→「QoS パケット スケジューラ」を開きます。</li>
+<li>右側の「予約可能な帯域幅を制限する」(Limit reservable bandwidth)をダブルクリックします。</li>
+<li>「未構成」を選び、「OK」を押して PC を再起動します。</li>
 </ol>
-<h3 id="h-d88bb3">変更しないほうが良い場合の理由</h3>
+<h3 id="h-7572b3">レジストリで変えた場合</h3>
 <ol>
-<li><strong>システムの安全性とパフォーマンスの保証</strong>:
-   - Windowsは重要なシステムアップデートやセキュリティパッチをダウンロードするために予約帯域幅を使用します。この帯域幅を減らすと、これらの重要な更新が遅れ、セキュリティリスクが増大する可能性があります。</li>
-<li><strong>影響が限定的である</strong>:
-   - 通常、予約帯域幅はその他の活動に大きな影響を与えるものではありません。優先的なタスクがない場合は、予約された帯域幅も他のアプリケーションで使用することができます。</li>
-<li><strong>複雑な設定の可能性</strong>:
-   - 帯域幅の設定を変更するには、レジストリエディターやグループポリシーエディターを使用する必要があり、これらのツールは誤って使用するとシステムに悪影響を与える可能性があります。</li>
+<li>「ファイル名を指定して実行」で「regedit」と入力して開きます。</li>
+<li><code>HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Psched</code> を開きます。</li>
+<li>右側に <code>NonBestEffortLimit</code> という値があれば、右クリックして削除します。</li>
+<li>古い解説の手順で、別の場所に「Psched」という名前の値を作っていた場合も、同じように削除します。</li>
+<li>PC を再起動します。</li>
 </ol>
-<p>一般的には、特別なニーズがない限り、Windowsのデフォルトの帯域幅予約設定をそのままにしておくことが推奨されます。</p>
-<p>これにより、システムの安定性とセキュリティが保たれます。</p>
-<p>ただし、特定の要件や問題が発生している場合には、設定の調整を検討する価値があります。</p>
-<h2 id="h-97421d">帯域幅の制限を変更する方法</h2>
-<p>Windowsで帯域幅の制限を変更する方法はいくつかありますが、主にグループポリシーエディター、レジストリエディター、設定アプリの3つの方法が一般的です。</p>
-<p>それぞれの方法について説明します。</p>
-<h3 id="h-692742">グループポリシーエディターを使用した方法</h3>
-<p><strong>注意</strong>: グループポリシーエディターはWindowsのプロフェッショナル版やエンタープライズ版など、特定のエディションでのみ使用可能です。</p>
+<h2 id="h-46a77b">ゲーム中の通信に効く設定: 配信の最適化の帯域制限</h2>
+<p>ゲーム中に Ping が急に上がる原因として多いのは、Windows Update やストアのアプリが裏で大きなファイルをダウンロードしていることです。Windows の「配信の最適化」では、この裏のダウンロードに上限をかけられます。</p>
 <ol>
-<li><strong>スタートメニュー</strong>を開き、「gpedit.msc」と入力して<strong>Enter</strong>キーを押し、グループポリシーエディターを開きます。</li>
-<li>左側のパネルで、<strong>コンピュータの構成</strong> → <strong>管理用テンプレート</strong> → <strong>ネットワーク</strong> → <strong>QoSパケットスケジューラ</strong>を選択します。</li>
-<li>右側のパネルで「予約可能な帯域幅の制限」をダブルクリックします。</li>
-<li>「有効」を選択し、帯域幅の予約の割合を入力します。デフォルトは20%ですが、ここで0%に設定すると全ての帯域幅を利用可能にすることができます。</li>
-<li>設定を適用するために「OK」をクリックしてウィンドウを閉じます。</li>
+<li>「スタート」→「設定」→「Windows Update」→「詳細オプション」→「配信の最適化」を開きます。</li>
+<li>「詳細オプション」を開きます。</li>
+<li>「ダウンロードの設定」で、バックグラウンドでのダウンロードに使う帯域の上限を、割合か速さ(Mbps)で決めます。</li>
+<li>「アップロードの設定」では、ほかの PC への更新ファイルのアップロードに使う帯域と、月ごとのアップロード量の上限を決められます。</li>
 </ol>
-<h3 id="h-040fa2">レジストリエディターを使用した方法</h3>
-<p><strong>注意</strong>: レジストリエディターを使用する際は非常に注意が必要です。誤った変更はシステムに深刻な影響を与える可能性があります。</p>
+<a class="lc" href="/archives/1233/"><div class="lc-thumb"><img src="/wp-content/uploads/2023/05/01-2-1-1-jpg.webp" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">Windows Updateとゲームの関係|試合中の再起動を防ぐ設定と不具合時の対処</span><span class="lc-d">Windows Update がゲームに与える影響と、試合中の再起動や更新を避ける設定を解説。アクティブ時間、更新の一時停止(最大35日)、…</span><span class="lc-more">READ MORE →</span></span></a>
+<p>Microsoft によると、この上限は自動で行われる裏のダウンロードにだけかかります。自分で「更新プログラムのチェック」を押したときや、ストアで手動でアプリを入れたときは、上限なしでダウンロードされます。更新そのものを止めるわけではないので、セキュリティの面でも安心です。</p>
+<p>同じ画面の「ほかのデバイスからのダウンロードを許可する」をオフにすると、ほかの PC へのアップロードも止まります。上り回線が細い環境では、こちらも見直す価値があります。</p>
+<h2 id="h-34b440">効果の確かめ方</h2>
 <ol>
-<li><strong>スタートメニュー</strong>を開き、「regedit」と入力して<strong>Enter</strong>キーを押し、レジストリエディターを開きます。</li>
-<li>次のキーにナビゲートします: <code>HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows</code></li>
-<li>右クリックして新しい<strong>DWORD (32ビット) 値</strong>を作成し、「Psched」と名付けます。</li>
-<li>この新しい値をダブルクリックして、データフィールドに帯域幅の予約割合をパーセンテージで入力します（例: 予約なしの場合は0）。</li>
-<li>レジストリエディターを閉じて、変更を有効にするためにコンピュータを再起動します。</li>
+<li>ゲーム中に Ping が跳ねたら、タスクマネージャーの「パフォーマンス」タブで、イーサネットや Wi-Fi のグラフを見ます。</li>
+<li>「プロセス」タブの「ネットワーク」の列で並べ替え、どのアプリが通信しているかを確かめます。</li>
+<li>「配信の最適化」の画面にある「アクティビティ モニター」で、その月のダウンロード量とアップロード量を確認できます。</li>
 </ol>
-<h3 id="h-6c0ab1">設定アプリを使用したWindows Updateの帯域幅の調整</h3>
-<p>Windows Update専用の帯域幅を調整する場合、設定アプリを使用できます。</p>
-<ol>
-<li><strong>スタートメニュー</strong>から<strong>設定</strong>を開き、「更新とセキュリティ」を選択します。</li>
-<li>左側のメニューから「Windows Update」を選び、「詳細オプション」をクリックします。</li>
-<li>「配信の最適化」をクリックし、さらに「詳細オプション」を選択します。</li>
-<li>ここで、Windows Updateのダウンロードに利用できる帯域幅の最大割合を設定できます。また、バックグラウンドとフォアグラウンドの両方で利用可能な帯域幅の限度を設定できます。</li>
-</ol>
-<p>これらの方法により、自分の環境に合わせてWindowsの帯域幅の予約設定を調整することができます。</p>
-<h2 id="h-ea0c61">設定変更後の注意点とトラブルシューティング</h2>
-<p>設定変更後には注意が必要です。</p>
-<p>特にWindowsの予約帯域幅の設定を変更する場合、いくつかの潜在的な問題が生じる可能性があります。</p>
-<p>これらの問題への対処方法と、必要に応じて設定を元に戻す方法について説明します。</p>
-<h3 id="h-4863ce">設定変更後の潜在的な問題</h3>
-<ol>
-<li><strong>システムアップデートの遅延</strong>:
-   - 予約帯域幅を減らすと、Windows Updateなどの重要なアップデートが遅れる可能性があります。これにより、セキュリティリスクが増加することがあります。</li>
-<li><strong>ネットワークパフォーマンスの不安定</strong>:
-   - 予約帯域幅の調整が原因で、ネットワークのパフォーマンスが不安定になることがあります。特に、リアルタイム通信が必要なアプリケーション（ビデオ会議やオンラインゲームなど）に影響を与える可能性があります。</li>
-<li><strong>設定の誤りによるシステムエラー</strong>:
-   - レジストリエディターを使用した場合、誤った値を設定するとシステムが不安定になったり、最悪の場合、起動しなくなる可能性があります。</li>
-</ol>
-<h3 id="h-4f58c9">トラブルシューティング</h3>
-<ol>
-<li><strong>システムアップデートの確認</strong>:
-   - 設定変更後に問題が生じた場合、最初に行うべきは全てのシステムアップデートが適切にインストールされているかを確認することです。</li>
-<li><strong>ネットワークトラブルシューティングツールの利用</strong>:
-   - Windowsにはネットワークの問題を診断し、一般的な問題を修正するためのトラブルシューティングツールが備わっています。設定アプリの「更新とセキュリティ」からアクセスできます。</li>
-<li><strong>イベントビューアのチェック</strong>:
-   - イベントビューアを使用して、システムやアプリケーションのログをチェックし、エラーの原因を特定することができます。</li>
-</ol>
-<h3 id="h-284b33">予約帯域幅を元に戻す方法</h3>
-<ol>
-<li><strong>グループポリシーエディターで元に戻す</strong>:
-   - グループポリシーエディターで「予約可能な帯域幅の制限」の設定を「未設定」または元の値（通常は20%）に戻します。</li>
-<li><strong>レジストリエディターで元に戻す</strong>:
-   - レジストリエディターで、変更したレジストリ値を削除するか、デフォルトの値（20%）に再設定します。</li>
-<li><strong>設定アプリで元に戻す</strong>:
-   - 設定アプリの「配信の最適化」セクションで、帯域幅の割合をデフォルト値に戻します。</li>
-</ol>
-<p>これらのステップを実行することで、予約帯域幅の設定を元に戻すことができます。</p>
-<p>また、設定を変更した後には、システムの動作を注意深く観察し、問題が発生した場合には迅速に対処することが重要です。</p>
+<p>裏の通信が原因でなければ、回線そのものや宅内の機器を疑います。Wi-Fi から有線への切り替えや、ルーターの見直しのほうが効果は大きくなります。</p>
+<a class="lc" href="/archives/2759/"><div class="lc-thumb"><img src="/wp-content/uploads/2025/01/IMG_4428-300x169.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">Pingは低いのに撃ち負ける？回線遅延とPCの遅延の違いと見直し方</span><span class="lc-d">Ping(回線の遅延)と、マウスを動かしてから画面に映るまでの PC の遅延は別物です。PC スペックがどちらに効くのか、それぞれの確かめ方…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-91db46">うまくいかないとき</h2>
+<ul>
+<li>更新のダウンロードが遅すぎる: 配信の最適化の上限を少しゆるめるか、ゲームをしない時間に手動で「更新プログラムのチェック」を押します。手動の場合は上限がかかりません。</li>
+<li>グループポリシーエディターが開けない: Home エディションには含まれていません。レジストリ側を確認してください。</li>
+<li>戻したのに通信が不安定: この設定が原因ではない可能性が高いです。ドライバーやルーター、回線の状態を順に確認します。</li>
+</ul>
 <h2 id="h-c7887a">まとめ</h2>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
-<p>インターネット速度の最適化は、日々のコンピュータの使用体験に大きな影響を与えます。</p>
-<p>Windowsの予約帯域幅設定の調整は一つの方法ですが、常に全体のシステムパフォーマンスとセキュリティを考慮に入れることが重要です。</p>
-<p><a href="/archives/category/回線/">他の記事</a>で紹介している速度向上策と組み合わせることで、インターネットの使い心地をさらに改善することができます。</p>
-<p>日々のデジタルライフをより快適にするため、これらのヒントを活用して、最適なネット環境を実現しましょう。</p>
-<p class="btn-wrap"><a class="btn" href="/aim/">AIM大学完全版<span>→</span></a></p>
+<ul>
+<li>「予約可能な帯域幅の制限」は、QoS で予約できる帯域の上限を決めるだけ。0% にしても速くならず、Microsoft の開発者もプラシーボの設定と説明している。</li>
+<li>以前に変えてしまったなら、復元ポイントを作ってから「未構成」に戻す。</li>
+<li>ゲーム中の通信を軽くしたいなら、配信の最適化で裏のダウンロードとアップロードに上限をかけるほうが効く。</li>
+</ul>
+<p class="btn-wrap"><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></p>
 </div>
 /wp-content/uploads/2024/05/名称未設定のデザイン-3-1024x576.png
-<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/category/回線/">回線</a><a href="/archives/tag/回線/">#回線</a></div>
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/category/回線/">回線</a><a href="/archives/tag/回線/">#回線</a><a href="/archives/tag/os/">#OS</a></div>
 </div></div>
 </article>
-<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/155/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Logo_Dark-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2023-04-28">2023.04.28</time></div><h3 class="card-t">ゲーム中のラグに悩まされている人必見！ExitLagで実現する究極のゲーム体験とは？</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1192/"><div class="thumb"><img src="/wp-content/uploads/2023/11/claudio-schwarz-cKrpgejIZpU-unsplash.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2023-11-14">2023.11.14</time></div><h3 class="card-t">ゲーマー必見！オンラインゲームに最適なイーサネットケーブルの選び方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1474/"><div class="thumb"><img src="/wp-content/uploads/2024/03/0x0.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-03-04">2024.03.04</time></div><h3 class="card-t">【GearUP Booster】遅延無効化による無敵のゲーム体験</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1722/"><div class="thumb"><img src="/wp-content/uploads/2024/03/dns-jumper-icon.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-03-26">2024.03.26</time></div><h3 class="card-t">DNS Jumperでインターネット接続をアップグレードする方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2394/"><div class="thumb"><img src="/wp-content/uploads/2024/06/名称未設定のデザイン-1-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-06-24">2024.06.24</time></div><h3 class="card-t">ゲームの未来を変える！hi-ho ひかり with gamesの魅力と実力</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2570/"><div class="thumb"><img src="/wp-content/uploads/2024/12/images-1.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-12-16">2024.12.16</time></div><h3 class="card-t">【完全解説】NetLimiterでゲーマーがラグを撃退！通信最適化の秘訣</h3></div></a></article></div></section>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/2627/"><div class="thumb"><img src="/wp-content/uploads/2025/01/image-png-Feb-22-2021-09-04-15-98-PM-640x475.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2025-01-18">2025.01.18</time></div><h3 class="card-t">DSCP値とは？ポリシーベースQoSでゲーム通信を優先する方法と限界</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2682/"><div class="thumb"><img src="/wp-content/uploads/2025/01/DALL·E-2025-01-31-04.48.43-A-very-simple-and-minimalistic-icon-style-illustration-of-a-Wi-Fi-router-with-signal-waves.-The-design-should-be-ultra-clean-with-no-text-or-labels--640x475.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2025-01-31">2025.01.31</time></div><h3 class="card-t">MTUとは？ゲームのラグとの関係と、Windowsで値を確かめる・変える手順</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2739/"><div class="thumb"><img src="/wp-content/uploads/2025/01/IMG_4428-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2025-02-20">2025.02.20</time></div><h3 class="card-t">ECNとは?ゲームのPingへの影響とnetshでの確認・変更方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/259/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Desktop-Screenshot-2023.04.27-19.19.05.86-1.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2023-04-28">2023.04.28</time></div><h3 class="card-t">TCP Optimizerの使い方｜効く場面・効かない場面と元に戻す方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1436/"><div class="thumb"><img src="/wp-content/uploads/2024/02/thomas-jensen-ISG-rUel0Uw-unsplash.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-02-21">2024.02.21</time></div><h3 class="card-t">LANアダプターの詳細設定とDNS変更｜ゲーム向けに触る項目・触らない項目</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1869/"><div class="thumb"><img src="/wp-content/uploads/2024/04/compare-fibre-hXVVNB6Qctg-unsplash-2.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-04-04">2024.04.04</time></div><h3 class="card-t">Wi-Fiの2.4GHz・5GHz・6GHzの違いとゲームに向く帯域の選び方</h3></div></a></article></div></section>
 </main>
 <footer class="site"><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
     <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
-  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>

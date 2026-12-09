@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>【ParkControl】を使ってパソコンの動作をスムーズに！設定のポイントを解説｜AIM UNIVERSITY</title>
-<meta name="description" content="PCの動作が重いと感じたことはありませんか？そんなときに役立つ「ParkControl」の使い方や設定のポイントを解説します。CPUのパワーを最適化し、PCの動作をスムーズにする方法など、詳しく説明しています。この記事を参考にして、ParkControlを使ってPCのパフォーマンスを向上させましょう。">
+<title>ParkControlの使い方｜CPUコアパーキングと電源プランの設定と注意点｜AIM UNIVERSITY</title>
+<meta name="description" content="Bitsum の無料ソフト ParkControl で、CPU のコアパーキングと電源プランを切り替える手順を解説します。今の CPU で効果が出にくい理由、Ryzen X3D での注意点、元に戻す方法もまとめました。">
 <link rel="canonical" href="https://aim.u-aim.com/archives/59/">
-<meta property="og:title" content="【ParkControl】を使ってパソコンの動作をスムーズに！設定のポイントを解説｜AIM UNIVERSITY">
-<meta property="og:description" content="PCの動作が重いと感じたことはありませんか？そんなときに役立つ「ParkControl」の使い方や設定のポイントを解説します。CPUのパワーを最適化し、PCの動作をスムーズにする方法など、詳しく説明しています。この記事を参考にして、ParkControlを使ってPCのパフォーマンスを向上させましょう。">
+<meta property="og:title" content="ParkControlの使い方｜CPUコアパーキングと電源プランの設定と注意点｜AIM UNIVERSITY">
+<meta property="og:description" content="Bitsum の無料ソフト ParkControl で、CPU のコアパーキングと電源プランを切り替える手順を解説します。今の CPU で効果が出にくい理由、Ryzen X3D での注意点、元に戻す方法もまとめました。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://aim.u-aim.com/archives/59/">
 <meta property="og:site_name" content="AIM UNIVERSITY">
@@ -22,94 +22,126 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=f85aae30">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "【ParkControl】を使ってパソコンの動作をスムーズに！設定のポイントを解説", "datePublished": "2023-04-07", "dateModified": "2025-01-29", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/59/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/04/parkcontrol_screenshot.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ParkControlの使い方｜CPUコアパーキングと電源プランの設定と注意点", "datePublished": "2023-04-07", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/59/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/04/parkcontrol_screenshot.png"}</script>
 </head>
 <body>
 <header class="site"><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
-  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
 </div></header>
 <main>
 <article class="post">
 <div class="in p-head">
   <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/pc/">PC SETTINGS</a></nav>
-  <h1>【ParkControl】を使ってパソコンの動作をスムーズに！設定のポイントを解説</h1>
-  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2023-04-07">2023.04.07</time></span><span>更新 <time datetime="2025-01-29">2025.01.29</time></span></div>
+  <h1>ParkControlの使い方｜CPUコアパーキングと電源プランの設定と注意点</h1>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2023-04-07">2023.04.07</time></span><span>更新 <time datetime="2026-12-09">2026.12.09</time></span></div>
 </div>
 <div class="in p-wrap"><div class="p-main">
-<figure class="p-eye"><img src="/wp-content/uploads/2023/04/parkcontrol_screenshot-1024x606.png.webp" alt="" width="1024" height="606" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-3f627e">ParkControlとは何か？</a></li><li class="toc-2"><a href="#h-8021bd">ParkControlの使い方を分かりやすく解説</a></li><li class="toc-3"><a href="#h-168689">ParkControlのダウンロードとインストール</a></li><li class="toc-3"><a href="#h-bf0bfd">ParkControlの基本的な使い方</a></li><li class="toc-2"><a href="#h-22d59d">ParkControlの注意点とトラブルシューティング方法</a></li><li class="toc-2"><a href="#h-97253d">エラーで使えない場合</a></li><li class="toc-2"><a href="#h-c09338">まとめ：ParkControlでパソコンの動作を改善しよう</a></li></ol></details>
+<figure class="p-eye"><img src="/wp-content/uploads/2023/04/parkcontrol_screenshot-1024x606.png.webp" alt="" width="1024" height="606" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-45f1f4">コアパーキングとは何か</a></li><li class="toc-2"><a href="#h-b298a1">ParkControl でできること(無料版と Pro 版)</a></li><li class="toc-2"><a href="#h-fecfdb">ParkControl の設定手順</a></li><li class="toc-3"><a href="#h-30ba34">Windows 11 の「電源モード」との関係</a></li><li class="toc-2"><a href="#h-4e137f">触らないほうがいいケース</a></li><li class="toc-3"><a href="#h-50a0fa">Ryzen 9 の X3D(2CCD)モデル</a></li><li class="toc-3"><a href="#h-8756dd">Intel 第12世代以降(P コアと E コアがある CPU)</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-f32b6e">うまくいかないとき / 元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
 <div class="prose">
 <p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/04/img_2655.jpg.webp" /></p>
-<p class="cap">ParkControlを使ってパソコンの動作をスムーズに！設定のポイントを解説</p>
-
-<p>パソコンの動作が重くてストレスを感じたことはありませんか？そんなときは「ParkControl」というソフトウェアが役立ちます。本記事では、ParkControlの使い方や設定のポイントについて解説します。ParkControlを使えば、<mark>CPUのパワーを最適化し、パソコンの動作をスムーズに</mark>することができます。パソコンの動作が遅いと感じたら、ぜひこの記事を参考にして、ParkControlを使ってパソコンのパフォーマンスを向上させましょう。</p>
-<h2 id="h-3f627e">ParkControlとは何か？</h2>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/04/parkcontrol_screenshot.png.webp" /></p>
-<p class="cap">ParkControlとは何か？</p>
-
-<p>ParkControlは、WindowsパソコンのCPUの動作を管理するソフトウェアです。特に、マルチコアCPUを搭載したパソコンにおいて、<mark>複数のコアの使用状況を最適化</mark>することで、パソコンの動作をスムーズにすることができます。ParkControlは、ユーザーがCPUの使用状況を詳細に調整できるため、CPUのパフォーマンスを最大限に引き出すことができます。また、ParkControlは、システムリソースを管理することで、パソコンの安定性を高めることができます。ParkControlは、Windows 7/8/10/11に対応しています。</p>
-<h2 id="h-8021bd">ParkControlの使い方を分かりやすく解説</h2>
-<h3 id="h-168689">ParkControlのダウンロードとインストール</h3>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/04/Desktop-Screenshot-2023.04.27-18.43.01.68.png.webp" /></p>
-<p class="cap">ParkControlのダウンロードとインストール</p>
-
-<ol>
-<li>ParkControlの公式ウェブサイト（<a href="https://bitsum.com/parkcontrol/" rel="noopener" target="_blank">https://bitsum.com/parkcontrol/</a>）にアクセスし、[Download ParkControl] ボタンをクリックして、最新バージョンのParkControlをダウンロードします。</li>
-<li>ダウンロードしたParkControlのファイルを解凍します。</li>
-<li>解凍したファイルの中にある "ParkControl.exe" をダブルクリックし、インストールウィザードを開始します。</li>
-<li>ウィザードに従って、ParkControlをインストールします。デフォルト設定で進める場合は、[Next] ボタンをクリックします。</li>
-<li>インストール先のフォルダを変更する場合は、[Browse] ボタンをクリックして、適切なフォルダを選択します。</li>
-<li>インストールが完了すると、[Finish] ボタンをクリックして終了します。</li>
-</ol>
-<h3 id="h-bf0bfd">ParkControlの基本的な使い方</h3>
-<ol>
-<li>"CPU Setting for Power Profile"と書かれた下のバーを<mark>「究極のパフォーマンス」</mark>に変更し、[Make Active]ボタンをクリックします。</li>
-<li>"Parking AC"、"Parking DC"、"Freq Scaling AC"、"Freq Scaling DC" の<mark>全ての項目を "Disabled" に変更してください。</mark></li>
-<li>左下にある[Show Advanced]をクリックし、<mark>すべての項目を100％に変更します。</mark></li>
-<li>左下の3つの項目全てチェックを入れます。</li>
-<li>[Apply]をクリックして適用し、[OK]ボタンをクリックして終了します。</li>
-</ol>
-<h2 id="h-22d59d">ParkControlの注意点とトラブルシューティング方法</h2>
-<p>ParkControlを使用する際には、以下の注意点に留意する必要があります。</p>
-<ol>
-<li>ParkControlは、コンピューターのハードウェアやソフトウェアを変更するため、設定を変更する前には必ずシステムのバックアップを作成し、<mark>設定変更は自己責任でお願いします。</mark></li>
-<li>ParkControlの設定は、ハードウェアに依存するため、同じ設定がすべてのコンピュータで効果的であるとは限りません。必要に応じて、適切な設定を調整してください。</li>
-<li>ParkControlを使用する前に、<mark>最新のドライバとBIOS</mark>をインストールすることをお勧めします。これにより、システムの安定性が向上し、互換性の問題を回避することができます。</li>
-</ol>
-<p>ParkControlの使用中に問題が発生した場合は、以下のトラブルシューティング手順を試してみてください。</p>
-<ol>
-<li>ParkControlの設定をデフォルト値にリセット</li>
-<li>最新のバージョンにアップデート</li>
-<li>PCを再起動</li>
-<li>マルウェアやウイルスのスキャンを実行し、システムが感染していないかの確認</li>
-<li>アプリケーションやドライバーのインストール済みのものとの互換性を確認</li>
-</ol>
-<h2 id="h-97253d">エラーで使えない場合</h2>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/04/31768844.webp" /></p>
-<p class="cap">エラーで使えない場合</p>
-
-<p>上記のトラブルシューティングでも問題が解決しなかった場合は、<mark>同じ機能をもつ「<a href="https://quickcpu.net/" rel="noopener" target="_blank">QuickCPU</a>」がおすすめです。</mark></p>
-<p>こちらからダウンロードできます。：<a href="https://quickcpu.net/" rel="noopener" target="_blank">https://quickcpu.net/</a></p>
-<p>使い方は基本的にParkControlと同じです。</p>
-<h2 id="h-c09338">まとめ：ParkControlでパソコンの動作を改善しよう</h2>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
-<div class="sc sc-talk">
-<p>ParkControlは、CPUのパーキングを無効化することで、システムの応答性や処理速度を向上させることができる優れたユーティリティソフトウェアだ。適切に設定されたParkControlは、<mark>より高速でスムーズ</mark>なPCの動作を実現することができる。初心者でも簡単に扱えるため、使いやすいツールだ。君も今後、より快適なPCライフを送るために、ParkControlを上手く活用してほしい。</p>
+<p>結論から言うと、ParkControl でできるのは「CPU のコアを休ませる仕組み(コアパーキング)を止めて、電源プランを性能寄りにすること」です。負荷が急に上がった瞬間の立ち上がりが少し速くなる可能性はありますが、今の CPU では効果は小さく、環境しだいです。</p>
+<p>この記事では、ParkControl の仕組みと設定の手順、効果の確かめ方、そして Ryzen の X3D シリーズなど「触らないほうがいい」ケースと元に戻す方法をまとめます。</p>
+<h2 id="h-45f1f4">コアパーキングとは何か</h2>
+<p>コアパーキングは、Windows の電源管理の機能の1つです。負荷が軽いときに一部の CPU コアを「駐車(park)」させて仕事を割り当てず、消費電力と発熱を抑えます。Microsoft の説明では、Windows の電源管理は「どのコアを使うかを決めるコアパーキングのエンジン」と「コアごとのクロックを決めるエンジン」の2つで動いています。</p>
+<p>ゲーム中に問題になりうるのは、休んでいたコアが起きるまでのわずかな待ち時間です。負荷がはねたときに、使えるコアが一瞬足りないと、フレームの処理が遅れることがあります。ParkControl は、この休ませ方の設定を、Windows の奥にある項目まで開かずに変えられるソフトです。</p>
+<div class="sc sc-box">
+<p class="sc-title">ポイント</p>
+<p>開発元の Bitsum 自身も、Intel は Skylake(第6世代)から、AMD もその後に、CPU のクロック制御の多くをチップ側に移したと説明しています。そのため、昔ほどコアパーキングの影響は大きくありません。体感が変わらない環境も多いと考えてください。</p>
 </div>
-<p>「<a href="/">AIM大学</a>」ではPCでFPSゲームをプレイするゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark>他の記事も参考に、より優れたエイム力を身につけてください。</p>
-<p class="btn-wrap"><a class="btn" href="/aim/">AIM大学完全版<span>→</span></a></p>
-<p>この記事が役に立った場合は、ぜひ Twitter などでシェアしてください！</p>
+<h2 id="h-b298a1">ParkControl でできること(無料版と Pro 版)</h2>
+<p>ParkControl は Bitsum が配布している Windows 用のソフトで、今は無料版と有料の Pro 版に分かれています。公式サイトによると、主な機能は次のとおりです。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>機能</th>
+<th>内容</th>
+<th>無料版</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>コアパーキングの設定</td>
+<td>パーキングを止める、Windows の既定に戻す、強めに休ませる、を選ぶ</td>
+<td>使える</td>
+</tr>
+<tr>
+<td>電源プランの切り替え</td>
+<td>タスクトレイからプランを切り替える</td>
+<td>使える</td>
+</tr>
+<tr>
+<td>Advanced Core Parking</td>
+<td>隠れたプロセッサー設定の一覧と説明</td>
+<td>見るだけ(保存は Pro)</td>
+</tr>
+<tr>
+<td>Dynamic Boost</td>
+<td>使っている間は高性能プラン、離席中は省電力プランに自動で切り替える</td>
+<td>Pro のみ</td>
+</tr>
+</tbody>
+</table></div>
+<p>また、ParkControl と同じ Bitsum の Process Lasso は、「Bitsum Highest Performance」という独自の電源プランを入れられます。コアパーキングと周波数の下げ方を止め、CPU をいつでも動ける状態に保つプランです。</p>
+<h2 id="h-fecfdb">ParkControl の設定手順</h2>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>電源プランを変えると、消費電力と発熱が増えます。ノート PC ではバッテリーの持ちが悪くなり、ファンの音も大きくなります。作業の前に、今どの電源プラン・電源モードを使っているかをメモしておくと、すぐ元に戻せます。</p>
+</div>
+<ol>
+<li>公式サイト(bitsum.com/parkcontrol/)から ParkControl をダウンロードします。名前の似た配布サイトや改造版もあるので、必ず公式から入手してください。</li>
+<li>インストーラーを実行し、画面の案内に従ってインストールします。</li>
+<li>起動したら、上部で設定を変えたい電源プラン(「バランス」「高パフォーマンス」など)を選びます。</li>
+<li>コアパーキングの欄で、パーキングを止める設定(responsive / 0% パーキング)を選びます。「最小で起きているコアの割合」を 100% にするのと同じ意味です。</li>
+<li>設定を変えたプランを「アクティブ(使用中)」にします。</li>
+<li>必要なら「Show park settings in Windows Power Options」をオンにします。Windows のコントロールパネルの電源オプションに、コアパーキングの項目が表示されるようになります。</li>
+</ol>
+<p>画面の配置はバージョンで変わることがあります。項目名が違うときは、公式サイトの説明やツールチップ(マウスを当てると出る説明)を見て、同じ意味の項目を選んでください。</p>
+<h3 id="h-30ba34">Windows 11 の「電源モード」との関係</h3>
+<p>Windows 11 では、[設定] → [システム] → [電源とバッテリー]（デスクトップでは [電源]）→ [電源モード] で、「最適な電力効率」「バランス」「最適なパフォーマンス」を選べます。Microsoft によると、この電源モードは「バランス」のプランの上で動く仕組みで、独自のプランを選んでいると変更できません。</p>
+<p>つまり、ParkControl で別のプランを有効にすると、設定アプリの電源モードは使えなくなります。まずは「バランス」+「最適なパフォーマンス」を試し、それで足りないと感じたときだけ ParkControl を使う、という順番がおすすめです。</p>
+<h2 id="h-4e137f">触らないほうがいいケース</h2>
+<h3 id="h-50a0fa">Ryzen 9 の X3D(2CCD)モデル</h3>
+<p>Ryzen 9 7900X3D / 7950X3D / 9900X3D / 9950X3D は、2つのチップレット(CCD)のうち片方だけに 3D V-Cache が載っています。AMD のチップセットドライバー(3D V-Cache Performance Optimizer)は、ゲームを検知するとキャッシュのない側のコアを<strong>わざとパーキング</strong>させ、ゲームを V-Cache 側で動かします。</p>
+<p>この仕組みは「バランス」の電源プランと Xbox Game Bar のゲーム判定を前提にしているとされ、パーキングを止めたり高パフォーマンス系のプランにしたりすると、逆に fps が下がることがあります。このモデルを使っている人は、ParkControl でパーキングを止めないでください。</p>
+<h3 id="h-8756dd">Intel 第12世代以降(P コアと E コアがある CPU)</h3>
+<p>Bitsum のフォーラムでは、Windows 11 では P コアと E コアを分けてパーキングを細かく決める項目が触れない、と開発者が説明しています。全体のパーキングを止めることはできますが、どちらのコアを優先するかは Windows とスレッドディレクターに任せる形になります。</p>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<p>設定の前と後で、同じ条件で比べます。</p>
+<ol>
+<li>ゲーム内の同じ場所・同じ設定で、平均 fps と 1% Low(下位1%のフレームレート)を記録します。CapFrameX や PresentMon などの計測ツールが使えます。</li>
+<li>タスクマネージャーの [パフォーマンス] → [CPU] でグラフを「論理プロセッサ」表示にし、負荷の軽いときにもコアが動いているかを見ます。</li>
+<li>消費電力と温度もあわせて確認します。fps がほとんど変わらず、温度だけ上がるなら、元に戻すほうが得です。</li>
+</ol>
+<a class="lc" href="/archives/1997/"><div class="lc-thumb"><img src="/wp-content/uploads/2024/04/91t48GBv8TL._SL1500_-1-300x295.jpg" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">CPU温度は何度まで大丈夫？上限の調べ方と、ゲーム中に下げる冷却対策</span><span class="lc-d">CPU の温度が高いと何が起きるのかを、Intel と AMD の公式情報をもとに解説。自分の CPU の上限温度の調べ方、温度の測り方、ほ…</span><span class="lc-more">READ MORE →</span></span></a>
+<p>DPC の遅れなど、細かい引っかかりの原因を探したい場合は LatencyMon が役立ちます。</p>
+<a class="lc" href="/archives/119/"><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/latencymon-9-300x236.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">LatencyMonの使い方:DPC・ISR遅延の原因ドライバーを見つける手順</span><span class="lc-d">LatencyMon で DPC・ISR の遅延を測り、カクつきや音の途切れの原因になっているドライバーを見つける手順を解説します。結果の読…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-f32b6e">うまくいかないとき / 元に戻す方法</h2>
+<ul>
+<li>ParkControl で、選んだプランのコアパーキングを「Windows の既定(default)」に戻します。</li>
+<li>Bitsum Highest Performance などの追加プランは、ParkControl や Process Lasso の画面からアンインストールできます。</li>
+<li>Windows 側で戻すときは、[コントロールパネル] → [電源オプション] で「バランス」を選び、[プラン設定の変更] → [このプランの既定の設定を復元] を押します。</li>
+<li>それでも挙動がおかしいときは、ParkControl をアンインストールして再起動します。</li>
+</ul>
+<p>ParkControl が起動しない、または合わないと感じた場合は、CoderBag の「Quick CPU」でもコアパーキングや電源プランの設定を変えられます。こちらも公式サイト(coderbag.com)から入手してください。</p>
+<h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>ParkControl は、コアパーキングと電源プランを簡単に変えられる Bitsum のソフト。無料版で基本の設定ができ、Dynamic Boost などは Pro 版の機能。</li>
+<li>今の CPU ではクロック制御の多くがチップ側にあり、効果は小さめ。まずは Windows 11 の「バランス」+「最適なパフォーマンス」から試す。</li>
+<li>Ryzen 9 の X3D(2CCD)では、パーキングを止めると逆効果になりうる。変える前に今のプランをメモし、合わなければ既定に戻す。</li>
+</ul>
+<p class="btn-wrap"><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></p>
 </div>
 /wp-content/uploads/2023/04/parkcontrol_screenshot-1024x606.png
-<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/cpu/">#CPU</a><a href="/archives/tag/パーツ/">#パーツ</a></div>
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/cpu/">#CPU</a><a href="/archives/tag/os/">#OS</a><a href="/archives/tag/パーツ/">#パーツ</a></div>
 </div></div>
 </article>
-<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/1997/"><div class="thumb"><img src="/wp-content/uploads/2024/04/91t48GBv8TL._SL1500_-1.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-04-12">2024.04.12</time></div><h3 class="card-t">CPU温度が高いとパソコンはどうなる？パフォーマンスと安定性を維持するための冷却方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/41/"><div class="thumb"><img src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3-640x341.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-05">2023.04.05</time></div><h3 class="card-t">【ISLC】の効果と使い方を徹底解説！メモリを最適化しパフォーマンスを向上させよう</h3></div></a></article><article class="card"><a class="card-a" href="/archives/149/"><div class="thumb"><img src="/wp-content/uploads/2023/04/PjVdkkk-640x432.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-27">2023.04.27</time></div><h3 class="card-t">【Nvidiaユーザー専用】『MSI Utility v2』でパフォーマンスと安定性を最適化する方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1327/"><div class="thumb"><img src="/wp-content/uploads/2023/07/luan-gjokaj-y4_xZ3cs96w-unsplash-1-1-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-01-08">2024.01.08</time></div><h3 class="card-t">カクつきを改善！？仮想メモリの設定でパソコンは変わる！</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1372/"><div class="thumb"><img src="/wp-content/uploads/2024/02/927fbc84-2eee-4526-bbf0-223badd69a88-1-1-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-02-10">2024.02.10</time></div><h3 class="card-t">【メモリ最適化】XMPプロファイルの設定方法とメモリ性能向上の秘訣</h3></div></a></article><article class="card"><a class="card-a" href="/archives/14/"><div class="thumb"><img src="/wp-content/uploads/2023/04/00-640x475.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルでグラフィックス性能を最適化する方法</h3></div></a></article></div></section>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/1243/"><div class="thumb"><img src="/wp-content/uploads/2023/12/download.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-12-19">2023.12.19</time></div><h3 class="card-t">Windows Defenderはオフにしない｜ゲームが重いときの確かめ方と安全な対処法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1266/"><div class="thumb"><img src="/wp-content/uploads/2023/12/marc-pezin-uJMfXAdDMyE-unsplash.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-12-21">2023.12.21</time></div><h3 class="card-t">SSDの空き容量が少ないと遅くなる理由と対策｜Windows 11での確認手順</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1372/"><div class="thumb"><img src="/wp-content/uploads/2024/02/927fbc84-2eee-4526-bbf0-223badd69a88-1-1-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-02-10">2024.02.10</time></div><h3 class="card-t">XMP・EXPOとは?メモリを表示どおりの速度で動かすBIOS設定と注意点</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1951/"><div class="thumb"><img src="/wp-content/uploads/2024/04/francesco-vantini-ZavLsrP4CDI-unsplash.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-04-10">2024.04.10</time></div><h3 class="card-t">CPUグリス交換で何が変わる？効果が出る条件と正しい塗り方・選び方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1997/"><div class="thumb"><img src="/wp-content/uploads/2024/04/91t48GBv8TL._SL1500_-1.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-04-12">2024.04.12</time></div><h3 class="card-t">CPU温度は何度まで大丈夫？上限の調べ方と、ゲーム中に下げる冷却対策</h3></div></a></article><article class="card"><a class="card-a" href="/archives/41/"><div class="thumb"><img src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3-640x341.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-05">2023.04.05</time></div><h3 class="card-t">ISLCの使い方と効果｜スタンバイリスト解放とタイマー設定の注意点</h3></div></a></article></div></section>
 </main>
 <footer class="site"><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
     <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
-  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>

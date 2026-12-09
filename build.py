@@ -327,8 +327,11 @@ def toc(h):
 CSS_V = hashlib.md5(open(os.path.join(ROOT, "assets", "style.css"), "rb").read()).hexdigest()[:8]
 
 
+ACTIVE = set(SECTIONS)   # 記事が1本以上あるセクション(build で決まる)
+
+
 def header():
-    nav = "".join(f'<a href="/{k}/">{lab}</a>' for k, lab in [("pc", "PC Settings"), ("fps", "FPS"), ("network", "Network"), ("device", "Device"), ("journal", "Journal")])
+    nav = "".join(f'<a href="/{k}/">{lab}</a>' for k, lab in [("pc", "PC Settings"), ("fps", "FPS"), ("network", "Network"), ("device", "Device"), ("journal", "Journal")] if k in ACTIVE)
     return f"""<header class="site"><div class="in">
   <a class="logo" href="/" aria-label="{SITE['name']} トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
   <nav aria-label="メイン">{nav}<a href="/aim/" class="nav-guide">設定大全</a></nav>
@@ -336,7 +339,7 @@ def header():
 
 
 def footer():
-    secs = "".join(f'<li><a href="/{k}/">{v[1]}</a></li>' for k, v in SECTIONS.items())
+    secs = "".join(f'<li><a href="/{k}/">{v[1]}</a></li>' for k, v in SECTIONS.items() if k in ACTIVE)
     x = f'<li><a href="{esc(SITE["x"])}" rel="noopener" target="_blank">X</a></li>' if SITE["x"] else ""
     return f"""<footer class="site"><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
@@ -536,6 +539,8 @@ GENERATED = ["index.html", "archives", "pc", "fps", "network", "device", "journa
 def build():
     posts = load_posts()
     by_id = {p["id"]: p for p in posts}
+    ACTIVE.clear()
+    ACTIVE.update(p["section"] for p in posts)
     for g in GENERATED:   # 前回の出力を消してから作り直す(消した記事のページが残らないように)
         full = os.path.join(ROOT, g)
         if os.path.isdir(full):
@@ -551,6 +556,8 @@ def build():
     urls.append(("/archives/", None))
     for k, v in SECTIONS.items():
         ps = [p for p in posts if p["section"] == k]
+        if not ps:
+            continue
         list_page(v[1], v[0], v[2], ps, f"/{k}/")
         urls.append((f"/{k}/", None))
     # WordPress 時代のカテゴリーとタグの URL をそのまま残す

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DHCPリース時間を変更してIPv4接続の切断問題を解決する方法｜AIM UNIVERSITY</title>
-<meta name="description" content="はじめに インターネット接続が定期的に切れるという問題に悩まされていませんか？ 特に、WiFiでも有線LANでも同じようにIPv4の接続が途切れる場合、DHCP（Dynamic Host Configuration Pr">
+<title>DHCPリース時間とネットの定期的な切断：原因の見分け方と設定変更の手順｜AIM UNIVERSITY</title>
+<meta name="description" content="ネットが決まった間隔で切れるとき、DHCPのリース時間が関係するのかを見分ける方法と、ルーターでリース時間を延ばす手順を解説。IPv6を無効にしないほうがよい理由と、確かめ方・戻し方もわかります。">
 <link rel="canonical" href="https://aim.u-aim.com/archives/2708/">
-<meta property="og:title" content="DHCPリース時間を変更してIPv4接続の切断問題を解決する方法｜AIM UNIVERSITY">
-<meta property="og:description" content="はじめに インターネット接続が定期的に切れるという問題に悩まされていませんか？ 特に、WiFiでも有線LANでも同じようにIPv4の接続が途切れる場合、DHCP（Dynamic Host Configuration Pr">
+<meta property="og:title" content="DHCPリース時間とネットの定期的な切断：原因の見分け方と設定変更の手順｜AIM UNIVERSITY">
+<meta property="og:description" content="ネットが決まった間隔で切れるとき、DHCPのリース時間が関係するのかを見分ける方法と、ルーターでリース時間を延ばす手順を解説。IPv6を無効にしないほうがよい理由と、確かめ方・戻し方もわかります。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://aim.u-aim.com/archives/2708/">
 <meta property="og:site_name" content="AIM UNIVERSITY">
@@ -22,95 +22,111 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=f85aae30">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "DHCPリース時間を変更してIPv4接続の切断問題を解決する方法", "datePublished": "2025-02-03", "dateModified": "2025-02-03", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2708/", "image": "https://aim.u-aim.com/wp-content/uploads/2025/02/DALL·E-2025-02-03-12.22.59-A-very-simple-icon-style-graphic-of-a-Wi-Fi-router-with-a-small-clock-symbol-next-to-it-representing-DHCP-lease-time.-Minimalist-design-with-a-plain-.webp"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "DHCPリース時間とネットの定期的な切断：原因の見分け方と設定変更の手順", "datePublished": "2025-02-03", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2708/", "image": "https://aim.u-aim.com/wp-content/uploads/2025/02/DALL·E-2025-02-03-12.22.59-A-very-simple-icon-style-graphic-of-a-Wi-Fi-router-with-a-small-clock-symbol-next-to-it-representing-DHCP-lease-time.-Minimalist-design-with-a-plain-.webp"}</script>
 </head>
 <body>
 <header class="site"><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
-  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
 </div></header>
 <main>
 <article class="post">
 <div class="in p-head">
   <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/network/">NETWORK</a></nav>
-  <h1>DHCPリース時間を変更してIPv4接続の切断問題を解決する方法</h1>
-  <div class="p-meta"><a class="lbl-a" href="/network/"><span class="lbl" data-sec="network">NETWORK</span></a><span>公開 <time datetime="2025-02-03">2025.02.03</time></span></div>
+  <h1>DHCPリース時間とネットの定期的な切断：原因の見分け方と設定変更の手順</h1>
+  <div class="p-meta"><a class="lbl-a" href="/network/"><span class="lbl" data-sec="network">NETWORK</span></a><span>公開 <time datetime="2025-02-03">2025.02.03</time></span><span>更新 <time datetime="2026-12-09">2026.12.09</time></span></div>
 </div>
 <div class="in p-wrap"><div class="p-main">
-<figure class="p-eye"><img src="/wp-content/uploads/2025/02/DALL·E-2025-02-03-12.22.59-A-very-simple-icon-style-graphic-of-a-Wi-Fi-router-with-a-small-clock-symbol-next-to-it-representing-DHCP-lease-time.-Minimalist-design-with-a-plain-.webp" alt="" width="1024" height="1024" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-761a80">はじめに</a></li><li class="toc-2"><a href="#h-fdf047">DHCPとは？</a></li><li class="toc-2"><a href="#h-4af70b">DHCPリース時間が短いと起こる問題</a></li><li class="toc-2"><a href="#h-ec7901">DHCPリース時間を変更する方法</a></li><li class="toc-2"><a href="#h-4c0d42">その他の改善策</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<figure class="p-eye"><img src="/wp-content/uploads/2025/02/DALL·E-2025-02-03-12.22.59-A-very-simple-icon-style-graphic-of-a-Wi-Fi-router-with-a-small-clock-symbol-next-to-it-representing-DHCP-lease-time.-Minimalist-design-with-a-plain-.webp" alt="" width="1024" height="1024" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-f5b3ff">DHCP とリース時間の仕組み</a></li><li class="toc-3"><a href="#h-e36c18">リース時間が関係するのはどんなときか</a></li><li class="toc-2"><a href="#h-4b73b2">原因の見分け方</a></li><li class="toc-3"><a href="#h-8d4ffa">1. 切れる間隔と時刻を記録する</a></li><li class="toc-3"><a href="#h-eb9bdd">2. PC のリースの期限を確かめる</a></li><li class="toc-3"><a href="#h-7542a1">3. DHCP サーバーが2台ないかを確かめる</a></li><li class="toc-2"><a href="#h-569f1c">リース時間を延ばす手順</a></li><li class="toc-2"><a href="#h-32e6be">IPv6 は無効にしない</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-f32b6e">うまくいかないとき / 元に戻す方法</a></li><li class="toc-3"><a href="#h-db693a">元に戻す</a></li><li class="toc-3"><a href="#h-dfcca6">それでも切れる</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
 <div class="prose">
-<h2 id="h-761a80"><strong>はじめに</strong></h2>
-<p>インターネット接続が定期的に切れるという問題に悩まされていませんか？</p>
-<p>特に、Wi-Fiでも有線LANでも同じようにIPv4の接続が途切れる場合、DHCP（Dynamic Host Configuration Protocol）のリース時間が関係している可能性があります。</p>
-<p>本記事では、<strong>DHCPリース時間の設定を見直し、接続の安定性を向上させる方法</strong>について詳しく解説します。</p>
-<hr />
-<h2 id="h-fdf047"><strong>DHCPとは？</strong></h2>
-<p>DHCP（Dynamic Host Configuration Protocol）は、ネットワークに接続されたデバイスに自動的にIPアドレスを割り当てる仕組みです。</p>
-<p>通常、家庭用ルーターがDHCPサーバーとして機能し、各デバイスに動的にIPアドレスを割り当てます。</p>
-<p>このIPアドレスには<strong>「リース時間」</strong>が設定されており、一定時間ごとに更新されます。</p>
-<p><strong>リース時間が短いと、頻繁にIPアドレスが更新されるため、そのタイミングで接続が切れることがあります。</strong></p>
-<a class="lc" href="/archives/155/"><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/Logo_Dark-300x169.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">ゲーム中のラグに悩まされている人必見！ExitLagで実現する究極のゲーム体験とは？</span><span class="lc-d">究極のゲーム体験を求めているあなたへ、ExitLaghttps//www.exitlag.com/refer/8616219の魅力を徹底解説…</span><span class="lc-more">READ MORE →</span></span></a>
-<hr />
-<h2 id="h-4af70b"><strong>DHCPリース時間が短いと起こる問題</strong></h2>
-<p>DHCPリース時間が短いと、次のような問題が発生することがあります：</p>
-<p>✅ <strong>IPv4接続が定期的に切れる</strong> → IPアドレスの更新時に一時的な接続切断が発生</p>
-<p>✅ <strong>オンラインゲームやビデオ通話が不安定になる</strong> → 突然ラグや切断が発生</p>
-<p>✅ <strong>Wi-Fiと有線LANの両方で影響が出る</strong> → ルーター全体の問題となるため、すべてのデバイスに影響</p>
-<p>このような問題を解決するために、<strong>DHCPリース時間を延ばす</strong>設定を行います。</p>
-<hr />
-<h2 id="h-ec7901"><strong>DHCPリース時間を変更する方法</strong></h2>
-<p>DHCPリース時間の設定は、ルーターの管理画面から変更できます。</p>
-<h4 id="h-3eceb8"><strong>① ルーターの管理画面にアクセスする</strong></h4>
+<p>結論から言うと、DHCP のリース時間が短いだけでは、ふつうネットは切れません。リースは期限の半分の時点で、通信を続けたまま自動で更新されるからです。リース時間が切断の原因になるのは、この更新がうまくいかない環境に限られます。</p>
+<p>それでも、切れる間隔がリース時間とぴったり合うなら、リース時間を延ばすのは試す価値のある対策です。この記事では、原因の見分け方、ルーターでの変え方、やってはいけない対策(IPv6 の無効化)と、元に戻す方法を説明します。</p>
+<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2025/02/DALL·E-2025-02-03-12.22.59-A-very-simple-icon-style-graphic-of-a-Wi-Fi-router-with-a-small-clock-symbol-next-to-it-representing-DHCP-lease-time.-Minimalist-design-with-a-plain-.webp" /></p>
+<h2 id="h-f5b3ff">DHCP とリース時間の仕組み</h2>
+<p>DHCP は、ルーターが家の中の PC やゲーム機に、IP アドレスを自動で配る仕組みです。配られたアドレスには「リース時間」という使用期限が付いています。</p>
+<p>DHCP の規格(RFC 2131)では、更新の流れは次のようになっています。</p>
 <ol>
-<li><strong>ブラウザを開く</strong></li>
-<li><strong>ルーターのIPアドレスを入力</strong>（例：<code>192.168.1.1</code> または <code>192.168.0.1</code>）</li>
-<li><strong>管理者アカウントでログイン</strong>（IDとパスワードがわからない場合はルーターのマニュアルを確認）</li>
+<li>期限の半分が過ぎたころ、PC はアドレスをくれたルーターに更新を頼む</li>
+<li>返事がなければ、期限の 87.5% あたりで、ほかの DHCP サーバーにも更新を頼む</li>
+<li>それでも更新できないまま期限が切れたときに初めて、PC はそのアドレスでの通信をやめる</li>
 </ol>
-<h4 id="h-a10280"><strong>② DHCPリース時間の設定を変更する</strong></h4>
-<ol>
-<li>「ネットワーク設定」または「LAN設定」の項目を開く</li>
-<li>「DHCP設定」を探す</li>
-<li>「リース時間（Lease Time）」を<strong>24時間（86400秒）以上に設定</strong>する</li>
-<li>設定を保存してルーターを再起動</li>
-</ol>
-<h4 id="h-59556d"><strong>③ 設定変更後の確認</strong></h4>
+<p>つまり、更新がうまくいっていれば、同じアドレスのまま期限が延びるだけで、通信は途切れません。リース時間が1時間でも1日でも、正常な環境なら切断は起きないのがふつうです。</p>
+<h3 id="h-e36c18">リース時間が関係するのはどんなときか</h3>
+<p>切断の原因がリースにあるのは、たとえば次のような場合です。</p>
 <ul>
-<li>インターネット接続が安定しているか確認</li>
-<li>もし問題が続く場合は、<strong>ルーターのファームウェア更新</strong>や<strong>IPv6の無効化</strong>も検討</li>
+<li>ルーターの不具合で、更新の頼みに返事をしない</li>
+<li>家の中に DHCP サーバーが2台ある(ルーターを2台つないでいて、両方が DHCP を配っている)</li>
+<li>PC 側のネットワークアダプターの省電力機能などで、更新のやり取りがうまくいかない</li>
 </ul>
-<hr />
-<h2 id="h-4c0d42"><strong>その他の改善策</strong></h2>
-<p>もしDHCPリース時間を変更しても改善しない場合は、以下の対策も試してみましょう。</p>
-<p>✅ <strong>IPv6を無効にする</strong>（IPv4と競合している可能性）</p>
-<p>✅ <strong>Google DNS（8.8.8.8）やCloudflare DNS（1.1.1.1）に変更</strong></p>
-<p>✅ <strong>LANケーブルの交換</strong>（断線や接触不良の可能性）</p>
-<p>✅ <strong>ルーターの発熱対策</strong>（過熱による不安定化を防ぐ）</p>
-<p>✅ <strong>プロバイダーの障害情報を確認</strong></p>
-<hr />
-<h2 id="h-c7887a"><strong>まとめ</strong></h2>
-<p>インターネットが定期的に切れる問題は、<strong>DHCPリース時間が短いことが原因</strong>の可能性があります。</p>
-<p>✅ ルーターの管理画面で「DHCPリース時間」を24時間以上に設定する</p>
-<p>✅ 設定後、ルーターを再起動して接続の安定性を確認</p>
-<p>✅ 他のネットワーク設定（IPv6無効化、DNS変更など）も試す</p>
-<p>これらの方法を試せば、IPv4接続が安定し、ネットが途切れるストレスから解放されるでしょう。</p>
-<p>ぜひ試してみてください！</p>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
-<p>「<a href="/">AIM UNIVERSITY</a>」ではFPSゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark></p>
-<p><a href="https://lin.ee/TR1pnzB" rel="noopener" target="_blank"><img loading="lazy" decoding="async" alt="友だち追加" src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png" /></a></p>
-<p>他の記事も参考に、より優れたエイム力を身につけてください。</p>
-<p class="btn-wrap"><a class="btn" href="/aim/">AIM UNIVERSITY完全版<span>→</span></a></p>
-<p>この記事が役に立った場合は、ぜひ <a href="https://x.com/intent/post?url=https%3A%2F%2Fu-aim.com%2F%3Fp%3D2451&amp;text=%E5%9E%82%E7%9B%B4%E5%90%8C%E6%9C%9F%E3%81%A8%E3%81%AF%EF%BC%9F%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%AA%E3%83%95%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%81%A8%E3%83%87%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%80%90%E5%88%9D%E5%BF%83%E8%80%85%E5%BF%85%E8%A6%8B%E3%80%91&amp;tw_p=tweetbutton" rel="noopener" target="_blank">X</a> などでシェアしてください！</p>
+<p>このとき、リース時間を延ばすと、更新の回数が減るぶん、問題が起きる回数も減ります。ただし、根本の原因はリース時間ではないので、あくまで症状をやわらげる対策です。</p>
+<h2 id="h-4b73b2">原因の見分け方</h2>
+<h3 id="h-8d4ffa">1. 切れる間隔と時刻を記録する</h3>
+<p>まず、ネットが切れた時刻を何回分か記録します。1時間ごと、12時間ごとなど、間隔に規則性があるかを見ます。間隔がばらばらなら、リースが原因の可能性は低く、Wi-Fi の電波や回線側の問題を疑います。</p>
+<h3 id="h-eb9bdd">2. PC のリースの期限を確かめる</h3>
+<ol>
+<li>スタートボタンを右クリックして「ターミナル」を開く</li>
+<li><code>ipconfig /all</code> と入力して Enter を押す</li>
+<li>使っている接続(イーサネットや Wi-Fi)の欄で、「DHCP 有効」が「はい」になっているか、リースを取得した日時と、リースの有効期限の行を見る</li>
+</ol>
+<p>取得から期限までがリース時間です。手順1で記録した切断の間隔が、リース時間の半分や、期限の時刻と合っていれば、リースの更新が関係している可能性があります。</p>
+<h3 id="h-7542a1">3. DHCP サーバーが2台ないかを確かめる</h3>
+<p>ONU(光回線の終端装置)やホームゲートウェイにルーター機能があり、その先に市販の Wi-Fi ルーターもつないでいる場合、両方がアドレスを配っていることがあります。市販のルーター側を「ブリッジモード」や「アクセスポイントモード」にすると、配る役が1台にまとまります。</p>
+<h2 id="h-569f1c">リース時間を延ばす手順</h2>
+<p>ルーターの設定画面はメーカーごとに違います。ここでは大まかな流れを示します。</p>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>ルーターの設定を変える前に、今の設定値を画面ごとに写真に撮るか、設定の保存(バックアップ)機能があれば使ってください。まちがえてネットにつながらなくなっても、元の値に戻せます。</p>
+</div>
+<ol>
+<li>ルーターの設定画面にログインする。アドレスとログイン情報は、本体のラベルや説明書に書かれている</li>
+<li>「LAN 設定」「DHCP サーバー」などの項目を開く</li>
+<li>「リース時間」「リース期間」の値を確かめる</li>
+<li>短い値(1時間など)になっていたら、24時間など長めの値にする</li>
+<li>設定を保存し、必要ならルーターを再起動する</li>
+<li>PC で <code>ipconfig /renew</code> を実行するか、PC を再起動して、新しいリース時間でアドレスを取り直す</li>
+</ol>
+<p>リース時間を長くしすぎると、来客のスマートフォンなどが残したアドレスがなかなか空かず、機器が多い家ではアドレスが足りなくなることがあります。家庭では、24時間程度を目安にするとよいでしょう。</p>
+<a class="lc" href="/archives/2759/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2025/01/IMG_4428-300x169.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">Pingは低いのに撃ち負ける？回線遅延とPCの遅延の違いと見直し方</span><span class="lc-d">Ping(回線の遅延)と、マウスを動かしてから画面に映るまでの PC の遅延は別物です。PC スペックがどちらに効くのか、それぞれの確かめ方…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-32e6be">IPv6 は無効にしない</h2>
+<p>「IPv6 を無効にすると安定する」という情報を見かけますが、Microsoft は、IPv6 やその部品を無効にすることを勧めていません。Windows の一部の機能が正しく動かなくなるおそれがあるためです。</p>
+<p>また、v6プラスなどの IPv4 over IPv6 の接続では、IPv4 の通信も IPv6 の上を通っています。IPv6 を止めると、かえってネットにつながらなくなることがあります。</p>
+<p>IPv4 と IPv6 のどちらを使うかで問題が出ていると確かめられた場合に限り、Microsoft は「IPv6 を無効にする」のではなく、「IPv6 より IPv4 を優先する」設定を勧めています。これはレジストリを変更する作業なので、ここでは手順を省きます。必要な場合は、Microsoft Learn の公式ページで手順と注意点を確かめ、復元ポイントを作ってから行ってください。</p>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<ol>
+<li>リース時間を変えてから、数日間、切断の時刻を記録する</li>
+<li>変える前の記録と、切断の回数と間隔を比べる</li>
+<li><code>ipconfig /all</code> で、リースの有効期限が新しい値に合わせて延びているかを確かめる</li>
+</ol>
+<p>切断の回数が変わらないなら、原因はリースではありません。設定は元の値に戻してかまいません。</p>
+<h2 id="h-f32b6e">うまくいかないとき / 元に戻す方法</h2>
+<h3 id="h-db693a">元に戻す</h3>
+<p>ルーターの設定画面で、リース時間を、作業前に控えた値に戻して保存します。ほかの設定も変えてしまった場合は、保存しておいたバックアップを読み込みます。</p>
+<h3 id="h-dfcca6">それでも切れる</h3>
+<p>リース以外の原因を、順に確かめます。</p>
+<ul>
+<li>ルーターのファームウェアを最新にする</li>
+<li>有線なら別の LAN ケーブルで、Wi-Fi なら有線で試す</li>
+<li>デバイスマネージャーで、ネットワークアダプターの電源管理の「電力の節約のために、コンピューターでこのデバイスの電源をオフにできるようにする」を確かめる(項目の有無と名前は機器によって違う)</li>
+<li>プロバイダーの障害情報や、工事の予定を確かめる</li>
+</ul>
+<a class="lc" href="/archives/1192/"><div class="lc-thumb"><img src="/wp-content/uploads/2023/11/claudio-schwarz-cKrpgejIZpU-unsplash-300x200.jpg" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">ゲーム用LANケーブルの選び方：CAT6AとCAT8の違いとPingへの影響</span><span class="lc-d">LANケーブルのカテゴリー(CAT5e〜CAT8)の違いと、オンラインゲームに必要な規格を解説。カテゴリーを上げてもPingは下がらない理由…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>DHCP のリースは期限の半分で通信を続けたまま更新されるので、リース時間が短いだけでは、ふつう切断は起きない</li>
+<li>切断の間隔がリース時間と合うときだけ、ルーターでリース時間を24時間程度に延ばしてみる。DHCP サーバーが2台ないかも確かめる</li>
+<li>IPv6 は無効にしない。Microsoft はおすすめしておらず、v6プラスなどではかえってつながらなくなることがある</li>
+</ul>
 </div>
 /wp-content/uploads/2025/02/DALL·E-2025-02-03-12.22.59-A-very-simple-icon-style-graphic-of-a-Wi-Fi-router-with-a-small-clock-symbol-next-to-it-representing-DHCP-lease-time.-Minimalist-design-with-a-plain-.webp
-<div class="p-terms"><a href="/archives/category/回線/">回線</a></div>
+<div class="p-terms"><a href="/archives/category/回線/">回線</a><a href="/archives/tag/回線/">#回線</a><a href="/archives/tag/os/">#OS</a></div>
 </div></div>
 </article>
-<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/155/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Logo_Dark-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2023-04-28">2023.04.28</time></div><h3 class="card-t">ゲーム中のラグに悩まされている人必見！ExitLagで実現する究極のゲーム体験とは？</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1192/"><div class="thumb"><img src="/wp-content/uploads/2023/11/claudio-schwarz-cKrpgejIZpU-unsplash.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2023-11-14">2023.11.14</time></div><h3 class="card-t">ゲーマー必見！オンラインゲームに最適なイーサネットケーブルの選び方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1474/"><div class="thumb"><img src="/wp-content/uploads/2024/03/0x0.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-03-04">2024.03.04</time></div><h3 class="card-t">【GearUP Booster】遅延無効化による無敵のゲーム体験</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1722/"><div class="thumb"><img src="/wp-content/uploads/2024/03/dns-jumper-icon.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-03-26">2024.03.26</time></div><h3 class="card-t">DNS Jumperでインターネット接続をアップグレードする方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1869/"><div class="thumb"><img src="/wp-content/uploads/2024/04/compare-fibre-hXVVNB6Qctg-unsplash-2.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-04-04">2024.04.04</time></div><h3 class="card-t">Wi-Fiの選択: 2.4GHzと5GHzの違いとは？最適な接続方法を徹底解説</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2132/"><div class="thumb"><img src="/wp-content/uploads/2024/05/名称未設定のデザイン-3-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-05-04">2024.05.04</time></div><h3 class="card-t">Windowsでインターネット速度を向上させるための帯域幅制限の調整方法</h3></div></a></article></div></section>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/1869/"><div class="thumb"><img src="/wp-content/uploads/2024/04/compare-fibre-hXVVNB6Qctg-unsplash-2.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-04-04">2024.04.04</time></div><h3 class="card-t">Wi-Fiの2.4GHz・5GHz・6GHzの違いとゲームに向く帯域の選び方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2132/"><div class="thumb"><img src="/wp-content/uploads/2024/05/名称未設定のデザイン-3-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-05-04">2024.05.04</time></div><h3 class="card-t">Windowsの「予約可能な帯域幅」は変えなくていい｜20%予約の誤解と本当に効く対策</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2627/"><div class="thumb"><img src="/wp-content/uploads/2025/01/image-png-Feb-22-2021-09-04-15-98-PM-640x475.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2025-01-18">2025.01.18</time></div><h3 class="card-t">DSCP値とは？ポリシーベースQoSでゲーム通信を優先する方法と限界</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2682/"><div class="thumb"><img src="/wp-content/uploads/2025/01/DALL·E-2025-01-31-04.48.43-A-very-simple-and-minimalistic-icon-style-illustration-of-a-Wi-Fi-router-with-signal-waves.-The-design-should-be-ultra-clean-with-no-text-or-labels--640x475.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2025-01-31">2025.01.31</time></div><h3 class="card-t">MTUとは？ゲームのラグとの関係と、Windowsで値を確かめる・変える手順</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2739/"><div class="thumb"><img src="/wp-content/uploads/2025/01/IMG_4428-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2025-02-20">2025.02.20</time></div><h3 class="card-t">ECNとは?ゲームのPingへの影響とnetshでの確認・変更方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2736/"><div class="thumb"><img src="/wp-content/uploads/2025/01/IMG_4428-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2025-02-20">2025.02.20</time></div><h3 class="card-t">Receive-Side Scaling(RSS)とは？確認方法とゲームのPingへの影響</h3></div></a></article></div></section>
 </main>
 <footer class="site"><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
     <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
-  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>

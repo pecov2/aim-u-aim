@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ECN（Explicit Congestion Notification）完全解説｜ゲーム時は無効化？用途別おすすめ設定｜AIM UNIVERSITY</title>
-<meta name="description" content="ECN Capability Explicit Congestion Notification とは？ ECN Explicit Congestion Notification は、ネットワーク上の混雑（Congesti">
+<title>ECNとは?ゲームのPingへの影響とnetshでの確認・変更方法｜AIM UNIVERSITY</title>
+<meta name="description" content="Windows の ECN(Explicit Congestion Notification)の仕組みと、ゲームの Ping への影響を整理しました。netsh での確認・変更の手順、オフにする価値がある場面、元に戻す方法を解説します。">
 <link rel="canonical" href="https://aim.u-aim.com/archives/2739/">
-<meta property="og:title" content="ECN（Explicit Congestion Notification）完全解説｜ゲーム時は無効化？用途別おすすめ設定｜AIM UNIVERSITY">
-<meta property="og:description" content="ECN Capability Explicit Congestion Notification とは？ ECN Explicit Congestion Notification は、ネットワーク上の混雑（Congesti">
+<meta property="og:title" content="ECNとは?ゲームのPingへの影響とnetshでの確認・変更方法｜AIM UNIVERSITY">
+<meta property="og:description" content="Windows の ECN(Explicit Congestion Notification)の仕組みと、ゲームの Ping への影響を整理しました。netsh での確認・変更の手順、オフにする価値がある場面、元に戻す方法を解説します。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://aim.u-aim.com/archives/2739/">
 <meta property="og:site_name" content="AIM UNIVERSITY">
@@ -22,101 +22,124 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=f85aae30">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ECN（Explicit Congestion Notification）完全解説｜ゲーム時は無効化？用途別おすすめ設定", "datePublished": "2025-02-20", "dateModified": "2025-02-20", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2739/", "image": "https://aim.u-aim.com/wp-content/uploads/2025/01/IMG_4428.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ECNとは?ゲームのPingへの影響とnetshでの確認・変更方法", "datePublished": "2025-02-20", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2739/", "image": "https://aim.u-aim.com/wp-content/uploads/2025/01/IMG_4428.png"}</script>
 </head>
 <body>
 <header class="site"><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
-  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
 </div></header>
 <main>
 <article class="post">
 <div class="in p-head">
   <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/network/">NETWORK</a></nav>
-  <h1>ECN（Explicit Congestion Notification）完全解説｜ゲーム時は無効化？用途別おすすめ設定</h1>
-  <div class="p-meta"><a class="lbl-a" href="/network/"><span class="lbl" data-sec="network">NETWORK</span></a><span>公開 <time datetime="2025-02-20">2025.02.20</time></span></div>
+  <h1>ECNとは?ゲームのPingへの影響とnetshでの確認・変更方法</h1>
+  <div class="p-meta"><a class="lbl-a" href="/network/"><span class="lbl" data-sec="network">NETWORK</span></a><span>公開 <time datetime="2025-02-20">2025.02.20</time></span><span>更新 <time datetime="2026-12-09">2026.12.09</time></span></div>
 </div>
 <div class="in p-wrap"><div class="p-main">
-<figure class="p-eye"><img src="/wp-content/uploads/2025/01/IMG_4428-1024x576.png" alt="" width="1024" height="576" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-ab00a0">ECN Capability (Explicit Congestion Notification) とは？</a></li><li class="toc-2"><a href="#h-3d1a1e">ECNの仕組み</a></li><li class="toc-2"><a href="#h-4456ae">ゲームやリアルタイム通信でのECNの影響</a></li><li class="toc-3"><a href="#h-f123cd">✅ ECNを有効化した方が良いケース</a></li><li class="toc-3"><a href="#h-cc8a73">❌ ECNを無効化した方が良いケース</a></li><li class="toc-2"><a href="#h-bf8b1b">ECN設定の確認と変更方法</a></li><li class="toc-3"><a href="#h-7466b5">現在の設定を確認</a></li><li class="toc-3"><a href="#h-136f51">ECNを有効化する場合</a></li><li class="toc-3"><a href="#h-0a3922">ECNを無効化する場合</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<figure class="p-eye"><img src="/wp-content/uploads/2025/01/IMG_4428-1024x576.png" alt="" width="1024" height="576" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-154d32">ECNとは:混雑を「捨てずに知らせる」仕組み</a></li><li class="toc-3"><a href="#h-d8569f">ECNがないとき</a></li><li class="toc-3"><a href="#h-023120">ECNがあるとき</a></li><li class="toc-3"><a href="#h-4f8bf5">注意点:途中の機器との相性</a></li><li class="toc-2"><a href="#h-5bbcd2">ゲームへの影響:Pingはほぼ変わらない</a></li><li class="toc-2"><a href="#h-9a9b17">netshでの確認と変更の手順</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-3"><a href="#h-db693a">元に戻す</a></li><li class="toc-3"><a href="#h-9a5e1b">「要求された操作には管理者特権が必要です」と出る</a></li><li class="toc-3"><a href="#h-bbe15c">設定が元に戻ってしまう</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
 <div class="prose">
-<h2 id="h-ab00a0"><strong>ECN Capability (Explicit Congestion Notification) とは？</strong></h2>
-<p><strong>ECN (Explicit Congestion Notification)</strong> は、ネットワーク上の混雑（Congestion）を検出した際に、<strong>パケットロスを伴わずに通信速度を調整するための機能</strong>です。TCP/IPプロトコルの一部として、特に<strong>高帯域・低遅延が求められる環境</strong>で役立ちます。</p>
-<hr />
-<h2 id="h-3d1a1e"><strong>ECNの仕組み</strong></h2>
-<p>通常、ネットワークが混雑すると、<strong>ルーターやスイッチがパケットを破棄（ドロップ）</strong>することで、送信側に「混雑している」と知らせます。この場合、TCPは自動的に送信速度を落としますが、<strong>パケットロスが発生するため、遅延やラグの原因</strong>になります。</p>
-<p>ECNを有効にすると、以下のように動作します：</p>
-<ol>
-<li><strong>送信側と受信側がECNをサポートしている場合にのみ機能</strong>します。</li>
-<li>ルーターが混雑を検出すると、<strong>パケットを破棄せずにECNフラグを設定</strong>します。</li>
-<li>受信側はECNフラグを確認し、送信側に「混雑している」ことを通知します。</li>
-<li>送信側は<strong>通信速度を調整</strong>し、混雑を回避します。</li>
-</ol>
-<p>💡 <strong>メリット:</strong> パケットロスが発生しないため、<strong>遅延が最小限に抑えられ、通信の安定性が向上</strong>します。</p>
-<hr />
-<h2 id="h-4456ae"><strong>ゲームやリアルタイム通信でのECNの影響</strong></h2>
-<h3 id="h-f123cd">✅ <strong>ECNを有効化した方が良いケース</strong></h3>
-<ul>
-<li><strong>ストリーミングやビデオ会議</strong>など、<strong>パケットロスよりも遅延の低減を優先したい場合</strong>。</li>
-<li><strong>高帯域幅・低レイテンシが必要なプロフェッショナル用途</strong>（例えば、クラウド上のデータベース接続やVDI環境など）。</li>
-</ul>
-<h3 id="h-cc8a73">❌ <strong>ECNを無効化した方が良いケース</strong></h3>
-<ul>
-<li><strong>オンラインゲーム（特にFPSやリアルタイム対戦ゲーム）</strong>では、ECNが誤作動を起こし、<strong>意図しない遅延やラグが発生</strong>する可能性があります。</li>
-<li>特に、ゲームサーバーが<strong>ECNをサポートしていない場合、パケットがブロックされたり、通信が不安定になる</strong>ことがあります。</li>
-</ul>
-<hr />
-<h2 id="h-bf8b1b"><strong>ECN設定の確認と変更方法</strong></h2>
-<h3 id="h-7466b5"><strong>現在の設定を確認</strong></h3>
-<p><code>netsh int tcp show global</code></p>
-<p>例：</p>
-<p><code>ECN Capability : enabled</code></p>
-<h3 id="h-136f51"><strong>ECNを有効化する場合</strong></h3>
-<p><code>netsh int tcp set global ecncapability=enabled</code></p>
-<h3 id="h-0a3922"><strong>ECNを無効化する場合</strong></h3>
-<p><code>netsh int tcp set global ecncapability=disabled</code></p>
-<a class="lc" href="/archives/155/"><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/Logo_Dark-300x169.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">ゲーム中のラグに悩まされている人必見！ExitLagで実現する究極のゲーム体験とは？</span><span class="lc-d">究極のゲーム体験を求めているあなたへ、ExitLaghttps//www.exitlag.com/refer/8616219の魅力を徹底解説…</span><span class="lc-more">READ MORE →</span></span></a>
-<hr />
-<h2 id="h-c7887a"><strong>まとめ</strong></h2>
+<p>結論から言うと、Windows の「ECN Capability」をオン・オフしても、対戦ゲームの Ping はほとんど変わりません。Windows のこの設定が関わるのは TCP の通信で、多くの対戦ゲームのリアルタイム通信は UDP を使っているからです。オフにする価値があるのは、特定のサイトやサービスにだけつながりにくい、といった TCP 側の不具合が出ているときです。</p>
+<p>この記事では、ECN の仕組み、ゲームへの影響、netsh での確認と変更の手順、元に戻す方法をまとめます。</p>
+<h2 id="h-154d32">ECNとは:混雑を「捨てずに知らせる」仕組み</h2>
+<p>ECN(Explicit Congestion Notification)は、インターネットの標準を定める RFC 3168 で決められた仕組みです。ネットワークが混雑したときの知らせ方を変えます。</p>
+<h3 id="h-d8569f">ECNがないとき</h3>
+<p>ルーターは、混雑してさばききれなくなると、パケットを捨てます。送信側は「届かなかった」ことから混雑に気づき、送る速さを落とします。捨てられたパケットは送り直しになるので、そのぶん待ち時間が増えます。</p>
+<h3 id="h-023120">ECNがあるとき</h3>
+<p>ルーターは、パケットを捨てる代わりに、パケットの印(ヘッダーの ECN の欄)に「混雑している」と書き込んで先に送ります。受け取った側がそれを送信側に伝え、送信側はパケットが失われたときと同じように送る速さを落とします。パケットは届いているので、送り直しが減ります。</p>
+<p>ただし、ECN が働くのは、両端の機器が ECN を使うと合意し、途中のルーターも ECN に対応している場合だけです。TCP では、接続を始めるときのやり取りでこの合意をします。</p>
+<h3 id="h-4f8bf5">注意点:途中の機器との相性</h3>
+<p>RFC 3168 には、ファイアウォールなどの一部の機器が、ECN を使おうとする接続の要求を捨てたり、拒否したりする場合があると書かれています。その場合、パソコンは ECN なしでつなぎ直すことがあります。回線ソフトの TCP Optimizer の説明書でも、ECN は基本的にオフを推奨し、その理由として、ECN の印が付いたパケットを捨てるルーターがあることを挙げています。</p>
+<h2 id="h-5bbcd2">ゲームへの影響:Pingはほぼ変わらない</h2>
+<p>Windows の「ECN Capability」は、TCP の設定の一つです。TCP は、Web ページやダウンロード、ゲームのランチャーやログインなどに使われます。</p>
+<p>一方、対戦中の位置情報や撃ち合いのやり取りは、多くのゲームで UDP という別の方式で送られています。たとえば VALORANT の公式サポートでも、ゲームクライアントの通信は UDP のポートとして案内されています。そのため、ECN のオン・オフで対戦中の Ping が変わることは、まず期待できません。</p>
+<p>以前この記事では「ゲームでは ECN を無効化すべき」と書いていましたが、ゲームのラグの原因になると確かめられる公式の情報は見つかりませんでした。オフにするのは、次のような TCP 側の症状があるときに試す、という位置づけです。</p>
 <div class="tbl"><table>
 <thead>
 <tr>
-<th>設定</th>
-<th>特徴</th>
-<th>推奨するケース</th>
+<th>状況</th>
+<th>ECN の設定</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>ECN Enabled</strong></td>
-<td>パケットロスを防ぎ、混雑時でも通信を安定させる。</td>
-<td>ストリーミング、ビデオ会議、一般的なネットサーフィン</td>
+<td>特に問題なし</td>
+<td>変えない(今の設定のまま)</td>
 </tr>
 <tr>
-<td><strong>ECN Disabled</strong></td>
-<td>パケットロスが発生するが、ラグや遅延を防ぐことができる。</td>
-<td>オンラインゲーム（特にFPSやリアルタイム対戦ゲーム）</td>
+<td>特定のサイト・ランチャー・ログインだけつながりにくい</td>
+<td>オフ(disabled)を試す価値あり</td>
+</tr>
+<tr>
+<td>対戦中だけ Ping が跳ねる</td>
+<td>ECN ではなく、回線・ルーター・Wi-Fi を見直す</td>
 </tr>
 </tbody>
 </table></div>
-<p>🎯 <strong>オンラインゲームで回線が不安定な場合</strong>や、<strong>Pingが急激に跳ね上がる場合</strong>は、ECNを<strong>無効化</strong>してみるのが良いでしょう。<br />
-逆に、<strong>動画視聴やリモートワーク時の安定性を重視する場合</strong>は、ECNを<strong>有効化</strong>しておくのもアリです。</p>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
-<p>「<a href="/">AIM UNIVERSITY</a>」ではFPSゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark></p>
-<p><a href="https://lin.ee/TR1pnzB" rel="noopener" target="_blank"><img loading="lazy" decoding="async" alt="友だち追加" src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png" /></a></p>
-<p>他の記事も参考に、より優れたエイム力を身につけてください。</p>
+<a class="lc" href="/archives/259/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/Desktop-Screenshot-2023.04.27-19.19.05.86-1-300x214.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">TCP Optimizerの使い方｜効く場面・効かない場面と元に戻す方法</span><span class="lc-d">SG TCP Optimizer で何が変わり、何が変わらないのかを整理しました。Optimal 設定の入れ方、バックアップと元に戻す方法、…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-9a9b17">netshでの確認と変更の手順</h2>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>ネットワークの設定を変える前に、今の設定を記録しておいてください。下の手順1の表示を、メモ帳などに保存しておくと確実です。元に戻す方法は、この記事の後半にまとめています。</p>
+</div>
+<ol>
+<li>スタートメニューで「ターミナル」(またはコマンドプロンプト)を右クリックし、「管理者として実行」を選びます。</li>
+<li>次のコマンドを入力して、今の設定を表示します。</li>
+</ol>
+<pre><code>netsh int tcp show global
+</code></pre>
+<ol start="3">
+<li>表示された一覧の「ECN Capability」の行を見ます。enabled ならオン、disabled ならオフです。</li>
+<li>オフにしたいときは、次のコマンドを入力します。</li>
+</ol>
+<pre><code>netsh int tcp set global ecncapability=disabled
+</code></pre>
+<ol start="5">
+<li>「OK」と表示されたら、手順2のコマンドでもう一度表示し、「ECN Capability」が disabled になったことを確かめます。</li>
+</ol>
+<p>オンにしたいときは、手順4の disabled を enabled に変えて入力します。</p>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<p>ECN の設定が関わるのは TCP なので、確かめるのも TCP の通信が中心です。</p>
+<ol>
+<li>つながりにくかったサイトやランチャー、ログインを、変更の前後で何回か試します。</li>
+<li>速度テストのサイトで、ダウンロード速度と Ping を同じ時間帯に3回ずつ測り、平均を比べます。</li>
+<li>ゲーム内の統計表示で、同じサーバーの Ping も記録しておきます。</li>
+</ol>
+<p>つながりにくさが直ったなら、途中の機器と ECN の相性が原因だったと考えられます。何も変わらなければ、元の設定に戻して問題ありません。</p>
+<p>対戦中の Ping を下げたい、安定させたいときは、有線 LAN への切り替えや MTU、ルーターの見直しのほうが効果が見込めます。</p>
+<ul>
+<li><a href="/archives/2682/">MTUを最適化してラグを軽減する方法</a></li>
+<li><a href="/archives/2736/">Receive-Side Scaling (RSS) の設定</a></li>
+</ul>
+<h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
+<h3 id="h-db693a">元に戻す</h3>
+<p>管理者のターミナルで、次のコマンドを入力します。Microsoft のコマンドの説明では、default を指定するとシステムの設定に戻ります。</p>
+<pre><code>netsh int tcp set global ecncapability=default
+</code></pre>
+<p>最初にメモした値に合わせたい場合は、default の代わりに enabled か disabled を指定します。</p>
+<h3 id="h-9a5e1b">「要求された操作には管理者特権が必要です」と出る</h3>
+<p>ターミナルを「管理者として実行」で開き直してから、もう一度コマンドを入力してください。</p>
+<h3 id="h-bbe15c">設定が元に戻ってしまう</h3>
+<p>TCP Optimizer などのツールで設定を変えている場合、ツール側の設定が残っていることがあります。どのツールで何を変えたかを確認し、同じ項目を二重に変えないようにしてください。</p>
+<a class="lc" href="/archives/155/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/Logo_Dark-300x169.png" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">ExitLagの使い方と効果｜Pingが下がる仕組みと3日間無料体験の始め方</span><span class="lc-d">ゲーム用の経路最適化ツール ExitLag の仕組み、効果が出やすい環境と出にくい環境、インストールから「Apply Routes」までの手…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>ECN は、混雑時にパケットを捨てる代わりに印を付けて知らせる仕組み。Windows のこの設定が関わるのは TCP の通信。</li>
+<li>UDP で通信する対戦ゲームの Ping はほぼ変わらない。オフを試すのは、特定のサイトやログインだけつながりにくいとき。</li>
+<li>確認は「netsh int tcp show global」、元に戻すのは「netsh int tcp set global ecncapability=default」。</li>
+</ul>
 <p class="btn-wrap"><a class="btn" href="/aim/">AIM UNIVERSITY完全版<span>→</span></a></p>
-<p>この記事が役に立った場合は、ぜひ <a href="https://x.com/intent/post?url=https%3A%2F%2Fu-aim.com%2F%3Fp%3D2451&amp;text=%E5%9E%82%E7%9B%B4%E5%90%8C%E6%9C%9F%E3%81%A8%E3%81%AF%EF%BC%9F%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%AA%E3%83%95%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%81%A8%E3%83%87%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%80%90%E5%88%9D%E5%BF%83%E8%80%85%E5%BF%85%E8%A6%8B%E3%80%91&amp;tw_p=tweetbutton" rel="noopener" target="_blank">X</a> などでシェアしてください！</p>
 </div>
 /wp-content/uploads/2025/01/IMG_4428-1024x576.png
-<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/category/回線/">回線</a></div>
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/category/回線/">回線</a><a href="/archives/tag/回線/">#回線</a><a href="/archives/tag/os/">#OS</a></div>
 </div></div>
 </article>
-<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/155/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Logo_Dark-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2023-04-28">2023.04.28</time></div><h3 class="card-t">ゲーム中のラグに悩まされている人必見！ExitLagで実現する究極のゲーム体験とは？</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1192/"><div class="thumb"><img src="/wp-content/uploads/2023/11/claudio-schwarz-cKrpgejIZpU-unsplash.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2023-11-14">2023.11.14</time></div><h3 class="card-t">ゲーマー必見！オンラインゲームに最適なイーサネットケーブルの選び方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1474/"><div class="thumb"><img src="/wp-content/uploads/2024/03/0x0.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-03-04">2024.03.04</time></div><h3 class="card-t">【GearUP Booster】遅延無効化による無敵のゲーム体験</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1722/"><div class="thumb"><img src="/wp-content/uploads/2024/03/dns-jumper-icon.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-03-26">2024.03.26</time></div><h3 class="card-t">DNS Jumperでインターネット接続をアップグレードする方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2132/"><div class="thumb"><img src="/wp-content/uploads/2024/05/名称未設定のデザイン-3-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-05-04">2024.05.04</time></div><h3 class="card-t">Windowsでインターネット速度を向上させるための帯域幅制限の調整方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2570/"><div class="thumb"><img src="/wp-content/uploads/2024/12/images-1.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-12-16">2024.12.16</time></div><h3 class="card-t">【完全解説】NetLimiterでゲーマーがラグを撃退！通信最適化の秘訣</h3></div></a></article></div></section>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/2132/"><div class="thumb"><img src="/wp-content/uploads/2024/05/名称未設定のデザイン-3-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-05-04">2024.05.04</time></div><h3 class="card-t">Windowsの「予約可能な帯域幅」は変えなくていい｜20%予約の誤解と本当に効く対策</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2627/"><div class="thumb"><img src="/wp-content/uploads/2025/01/image-png-Feb-22-2021-09-04-15-98-PM-640x475.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2025-01-18">2025.01.18</time></div><h3 class="card-t">DSCP値とは？ポリシーベースQoSでゲーム通信を優先する方法と限界</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2682/"><div class="thumb"><img src="/wp-content/uploads/2025/01/DALL·E-2025-01-31-04.48.43-A-very-simple-and-minimalistic-icon-style-illustration-of-a-Wi-Fi-router-with-signal-waves.-The-design-should-be-ultra-clean-with-no-text-or-labels--640x475.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2025-01-31">2025.01.31</time></div><h3 class="card-t">MTUとは？ゲームのラグとの関係と、Windowsで値を確かめる・変える手順</h3></div></a></article><article class="card"><a class="card-a" href="/archives/259/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Desktop-Screenshot-2023.04.27-19.19.05.86-1.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2023-04-28">2023.04.28</time></div><h3 class="card-t">TCP Optimizerの使い方｜効く場面・効かない場面と元に戻す方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1436/"><div class="thumb"><img src="/wp-content/uploads/2024/02/thomas-jensen-ISG-rUel0Uw-unsplash.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-02-21">2024.02.21</time></div><h3 class="card-t">LANアダプターの詳細設定とDNS変更｜ゲーム向けに触る項目・触らない項目</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1869/"><div class="thumb"><img src="/wp-content/uploads/2024/04/compare-fibre-hXVVNB6Qctg-unsplash-2.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">NETWORK</span><time datetime="2024-04-04">2024.04.04</time></div><h3 class="card-t">Wi-Fiの2.4GHz・5GHz・6GHzの違いとゲームに向く帯域の選び方</h3></div></a></article></div></section>
 </main>
 <footer class="site"><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
     <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
-  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DirectX完全ガイド：ゲーミング体験を変革するテクノロジーの全貌｜AIM UNIVERSITY</title>
-<meta name="description" content="はじめに DirectXとは何か？ DirectXは、Windowsオペレーティングシステム上で高性能なマルチメディア体験を実現するためにマイクロソフトによって開発された一連のアプリケーションプログラミングインタフェース">
+<title>DirectXとは?ゲーマー向けにDX11とDX12の選び方とバージョン確認を解説｜AIM UNIVERSITY</title>
+<meta name="description" content="DirectX の役割、dxdiag でのバージョン確認、Windows 10/11 での更新の仕組み、ゲームで DirectX 11 と 12 のどちらを選ぶかの考え方と比べ方、起動しないときの戻し方をまとめました。">
 <link rel="canonical" href="https://aim.u-aim.com/archives/1784/">
-<meta property="og:title" content="DirectX完全ガイド：ゲーミング体験を変革するテクノロジーの全貌｜AIM UNIVERSITY">
-<meta property="og:description" content="はじめに DirectXとは何か？ DirectXは、Windowsオペレーティングシステム上で高性能なマルチメディア体験を実現するためにマイクロソフトによって開発された一連のアプリケーションプログラミングインタフェース">
+<meta property="og:title" content="DirectXとは?ゲーマー向けにDX11とDX12の選び方とバージョン確認を解説｜AIM UNIVERSITY">
+<meta property="og:description" content="DirectX の役割、dxdiag でのバージョン確認、Windows 10/11 での更新の仕組み、ゲームで DirectX 11 と 12 のどちらを選ぶかの考え方と比べ方、起動しないときの戻し方をまとめました。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://aim.u-aim.com/archives/1784/">
 <meta property="og:site_name" content="AIM UNIVERSITY">
@@ -22,111 +22,120 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=f85aae30">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "DirectX完全ガイド：ゲーミング体験を変革するテクノロジーの全貌", "datePublished": "2024-04-03", "dateModified": "2024-04-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1784/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/04/Microsoft-DirectX-Logo-wordmark.svg.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "DirectXとは?ゲーマー向けにDX11とDX12の選び方とバージョン確認を解説", "datePublished": "2024-04-03", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1784/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/04/Microsoft-DirectX-Logo-wordmark.svg.png"}</script>
 </head>
 <body>
 <header class="site"><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
-  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
 </div></header>
 <main>
 <article class="post">
 <div class="in p-head">
   <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/pc/">PC SETTINGS</a></nav>
-  <h1>DirectX完全ガイド：ゲーミング体験を変革するテクノロジーの全貌</h1>
-  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2024-04-03">2024.04.03</time></span><span>更新 <time datetime="2024-04-09">2024.04.09</time></span></div>
+  <h1>DirectXとは?ゲーマー向けにDX11とDX12の選び方とバージョン確認を解説</h1>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC SETTINGS</span></a><span>公開 <time datetime="2024-04-03">2024.04.03</time></span><span>更新 <time datetime="2026-12-09">2026.12.09</time></span></div>
 </div>
 <div class="in p-wrap"><div class="p-main">
-<figure class="p-eye"><img src="/wp-content/uploads/2024/04/Microsoft-DirectX-Logo-wordmark.svg-1024x422.png" alt="" width="1024" height="422" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-761a80">はじめに</a></li><li class="toc-3"><a href="#h-d63025">DirectXとは何か？</a></li><li class="toc-3"><a href="#h-ac070c">DirectXの歴史的背景</a></li><li class="toc-2"><a href="#h-eb48eb">DirectXのコンポーネント</a></li><li class="toc-3"><a href="#h-1cbfb5">Direct3D: グラフィックスとゲームのビジュアル</a></li><li class="toc-3"><a href="#h-bd8385">DirectX Raytracing (DXR): リアルタイムレイトレーシング</a></li><li class="toc-3"><a href="#h-7acccf">DirectCompute: ゲーム内の物理と計算</a></li><li class="toc-3"><a href="#h-57532f">DirectSound: 音響効果とオーディオの最適化</a></li><li class="toc-2"><a href="#h-cfd121">DirectXとゲーミングパフォーマンス</a></li><li class="toc-3"><a href="#h-e1739f">DirectXがゲームにどのように影響を与えるか</a></li><li class="toc-3"><a href="#h-c41297">ハードウェアとDirectXの相互作用</a></li><li class="toc-3"><a href="#h-643495">FPS（フレームレート）とレスポンスタイムの改善</a></li><li class="toc-2"><a href="#h-694f71">ゲーマーが知るべきDirectXの設定</a></li><li class="toc-3"><a href="#h-65a643">DirectXバージョンの確認と更新方法</a></li><li class="toc-3"><a href="#h-23b51f">ゲーム設定でのDirectX選択の最適化</a></li></ol></details>
+<figure class="p-eye"><img src="/wp-content/uploads/2024/04/Microsoft-DirectX-Logo-wordmark.svg-1024x422.png" alt="" width="1024" height="422" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-13a6a7">DirectXとは:ゲームとGPUの間の「共通語」</a></li><li class="toc-3"><a href="#h-53b49a">DirectX 11 と 12 の違い</a></li><li class="toc-3"><a href="#h-a70397">DirectX 12 Ultimate とは</a></li><li class="toc-2"><a href="#h-dbfc3b">バージョンの確認と更新の手順</a></li><li class="toc-3"><a href="#h-231c22">DirectXのバージョンを確かめる</a></li><li class="toc-3"><a href="#h-4aff35">DirectXを最新にする</a></li><li class="toc-2"><a href="#h-a6fbdd">DX11とDX12、どちらを選ぶか</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
 <div class="prose">
 <p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2024/04/Microsoft-DirectX-Logo-wordmark.svg-1024x422.png" /></p>
-<h2 id="h-761a80">はじめに</h2>
-<h3 id="h-d63025">DirectXとは何か？</h3>
-<p>DirectXは、Windowsオペレーティングシステム上で高性能なマルチメディア体験を実現するためにマイクロソフトによって開発された一連のアプリケーションプログラミングインタフェース(API)です。</p>
-<p>ビデオゲームをはじめとする多くのソフトウェアアプリケーションで使われており、特に3Dグラフィックスとサウンドの処理に関してその強力な機能を発揮します。</p>
-<p>DirectXは、ゲーム開発者がハードウェアの複雑さを抽象化し、様々なグラフィックスカードやサウンドカード上でソフトウェアをより簡単に動作させることを可能にします。</p>
-<p>これにより、開発者はゲームのビジュアルやオーディオ効果に集中でき、ユーザーにはよりリッチなゲーム体験が提供されます。</p>
-<h3 id="h-ac070c">DirectXの歴史的背景</h3>
-<p>DirectXは1995年にマイクロソフトによって発表され、開発者が様々なハードウェアでゲームを容易に開発できるようにすることを目的としています。</p>
-<p>当初はWindows 95でのゲーム性能向上を目指しましたが、その後、3Dグラフィックスやオーディオなど多岐にわたるマルチメディア機能をサポートするように進化しました。</p>
-<p>特にDirectX 12は、低レベルアクセスを通じてハードウェアの効率的な利用を可能にし、ゲーム業界の技術進化を牽引し続けています。</p>
-<h2 id="h-eb48eb">DirectXのコンポーネント</h2>
-<p>DirectXは、ビデオゲームや高度なグラフィックスアプリケーションの開発に不可欠な、いくつかの重要なコンポーネントやAPIから構成されています。</p>
-<p>これらのコンポーネントは、ゲームのビジュアル、音響、パフォーマンスの最適化を目的としており、開発者がよりリアルで没入感のある体験を創出できるように設計されています。</p>
-<h3 id="h-1cbfb5">Direct3D: グラフィックスとゲームのビジュアル</h3>
-<p>Direct3Dは、3Dグラフィックスを描画するためのDirectXのコアコンポーネントです。</p>
-<p>これは、テクスチャ、モデル、環境のレンダリングに関連する一連のAPIを提供し、ゲームや3Dアプリケーションが高度なグラフィックスを実現できるようにします。</p>
-<p>Direct3Dはハードウェアアクセラレーションを利用しており、GPUの力を最大限に引き出して、リアルタイムで複雑なシーンを描画することが可能です。</p>
-<p>また、シェーダーモデルと呼ばれるプログラム可能なパイプラインを通じて、開発者は光の効果、シャドウ、テクスチャのマッピングなど、高度なビジュアルエフェクトを作成できます。</p>
-<h3 id="h-bd8385">DirectX Raytracing (DXR): リアルタイムレイトレーシング</h3>
-<p>DXRはDirectX 12の一部として導入された新しい機能で、リアルタイムレイトレーシングを可能にします。レイトレーシングは、光の動きをシミュレートして、現実に近い光の反射、屈折、影を生成する技術です。</p>
-<p>これにより、ゲームのグラフィックスはより現実的で自然な外観を実現し、特に反射や透明なオブジェクト、複雑な光の効果を扱う際にその力を発揮します。</p>
-<p>DXRを活用することで、開発者は映画品質のビジュアルをリアルタイムでゲーム内に実装できるようになりました。</p>
-<h3 id="h-7acccf">DirectCompute: ゲーム内の物理と計算</h3>
-<p>DirectComputeは、GPU上で高速な計算を実行するためのAPIです。</p>
-<p>この技術は、ゲームの物理演算、AIの計算、または複雑な科学技術計算に使用されます。</p>
-<p>DirectComputeを利用することで、CPUに負荷をかけることなく、GPUの計算能力を活用して、よりリアルな物理効果や高度なシミュレーションをゲームに組み込むことが可能になります。</p>
-<p>例えば、衝突検出、流体の動き、布の揺れなど、ゲームのリアリズムを高める要素を効率的に処理できます。</p>
-<h3 id="h-57532f">DirectSound: 音響効果とオーディオの最適化</h3>
-<p>DirectSoundは、高品質なオーディオ再生と録音を提供するAPIです。</p>
-<p>3Dオーディオエフェクトのサポートにより、開発者は音源の位置や動きをシミュレートして、プレイヤーに空間的なオーディオ体験を提供できます。</p>
-<p>これにより、例えば敵の足音の方向を正確に把握したり、広大なオープンワールドでの環境音をリアルに再現したりすることが可能になります。</p>
-<p>DirectSoundは、オーディオの品質とパフォーマンスを最適化するための重要なツールです。</p>
-<p>これらのコンポーネントは、DirectXがビデオゲーム開発で広く採用されている理由の一部を示しています。</p>
-<p>DirectXのAPIは、開発者が技術的なハードルを越えて、創造性を最大限に発揮できるようにするための強力な基盤を提供しています。</p>
-<h2 id="h-cfd121">DirectXとゲーミングパフォーマンス</h2>
-<p>DirectXはゲーミング体験において中心的な役割を果たし、ゲームのビジュアル品質、パフォーマンス、そしてプレイヤーの没入感に直接的な影響を与えます。</p>
-<h3 id="h-e1739f">DirectXがゲームにどのように影響を与えるか</h3>
-<ul>
-<li><strong>ビジュアル品質の向上:</strong> DirectXは、ゲーム開発者がグラフィックスカードの先進的な機能を活用し、リアルなビジュアルと複雑な3D環境を作り出すことを可能にします。DirectX 12などの最新バージョンでは、より高度なグラフィック技術（例えば、リアルタイムレイトレーシング）がサポートされ、現実世界に近い光の挙動や影、反射を再現できます。</li>
-<li><strong>パフォーマンスの最適化:</strong> DirectXは、ゲームの実行時におけるCPUとGPUの間の通信を最適化し、ハードウェアリソースを効率的に活用します。これにより、ゲームはより高いフレームレートを実現し、滑らかなゲームプレイが可能になります。</li>
-</ul>
-<h3 id="h-c41297">ハードウェアとDirectXの相互作用</h3>
-<ul>
-<li><strong>ハードウェアの互換性:</strong> DirectXは、様々なハードウェアデバイス間での互換性を提供するために設計されています。これにより、異なるメーカーのグラフィックスカードやオーディオデバイスが、統一されたインターフェースを通じてゲームと通信できます。</li>
-<li><strong>ハードウェア能力のフル活用:</strong> DirectXの最新バージョンは、ハードウェアの新機能（例えば、多核CPUのサポートやGPUの並列計算能力）を活用することで、パフォーマンスを大幅に向上させます。ゲーム開発者はこれらの技術を利用して、より要求の高いゲームエンジンやグラフィックス処理を実現できます。</li>
-</ul>
-<h3 id="h-643495">FPS（フレームレート）とレスポンスタイムの改善</h3>
-<ul>
-<li><strong>フレームレートの向上:</strong> DirectXは、グラフィックスレンダリングの効率化を通じて、ゲームのフレームレートを向上させることができます。高いフレームレートは、ゲームの滑らかさと反応速度を向上させ、特にアクションが速いゲームや競技性の高いゲームで重要となります。</li>
-<li><strong>レスポンスタイムの短縮:</strong> DirectX 12などの最新バージョンでは、CPUのワークロードを複数のコアに分散させることができ、これによりゲームのレスポンスタイムが改善されます。また、GPUの処理能力を最大限に引き出し、入力から画面への反映までの遅延を最小限に抑えることができます。</li>
-</ul>
-<p>DirectXのこれらの特性は、ゲーマーにとってより良い体験を提供し、ゲームのパフォーマンスとビジュアル品質を高めるための鍵となります。適切なハードウェアと最新のDirectXバージョンを組み合わせることで、ゲームはその真のポテンシャルを発揮できるようになります。</p>
-<h2 id="h-694f71">ゲーマーが知るべきDirectXの設定</h2>
-<p>DirectXはゲームプレイの品質に大きく影響するため、最適な設定とチューニングを行うことが重要です。</p>
-<p>以下では、DirectXバージョンの確認と更新方法、ゲーム設定でのDirectX選択の最適化、パフォーマンス向上のためのヒントとトリックについて解説します。</p>
-<h3 id="h-65a643">DirectXバージョンの確認と更新方法</h3>
+<p class="cap">DirectX</p>
+
+<p>結論から言うと、Windows 10 と 11 では DirectX を自分で入れたり更新したりする必要はありません。DirectX は Windows に含まれていて、Windows Update で更新されます。ゲーマーが気にするのは、ゲームの設定で「DirectX 11」と「DirectX 12」のどちらを使うかの1点です。</p>
+<p>DirectX 12 は CPU の負担が重い場面で fps が落ちにくくなることがありますが、どちらが速いかは PC とゲームしだいです。この記事では、DirectX の役割、バージョンの確かめ方、DX11 と DX12 の選び方と比べ方、起動しなくなったときの戻し方をまとめます。</p>
+<h2 id="h-13a6a7">DirectXとは:ゲームとGPUの間の「共通語」</h2>
+<p>DirectX は、Microsoft が作っている、ゲームなどのソフトが GPU や音声の機器を直接使うための部品のまとまりです。ゲームは DirectX の決まった書き方で「この絵を描いて」と頼み、GPU のドライバーがそれを各社の GPU 向けに翻訳します。</p>
+<p>このおかげで、ゲームの開発者は NVIDIA・AMD・Intel の GPU ごとに別々の作り方をしなくて済みます。私たちから見ると、GPU のドライバーと DirectX がそろっていれば、たいていのゲームがそのまま動く、ということです。</p>
+<h3 id="h-53b49a">DirectX 11 と 12 の違い</h3>
+<p>DirectX 11 は、ドライバーが多くの処理を肩代わりしてくれる作りです。開発者が扱いやすい一方で、CPU の側の処理が重くなりやすい面があります。</p>
+<p>DirectX 12 は、より「低いレベル」で GPU と CPU の使い方を細かく決められる作りです。Microsoft の DirectX チームは、Fortnite の例で、DX12 は CPU をより効率よく使えるため、激しい場面で fps が落ち込みにくいと説明しています。同時に、DX11 も多くのゲームにとって今でも良い選択肢で、結果は PC・設定・遊び方によって変わるとも書いています。</p>
+<h3 id="h-a70397">DirectX 12 Ultimate とは</h3>
+<p>DirectX 12 Ultimate は、レイトレーシング(DXR 1.1)、可変レートシェーディング、メッシュシェーダー、サンプラーフィードバックの4つの機能をまとめた呼び名です。対応している GPU には「DX12 Ultimate」のロゴが付きます。画質を上げるための機能が中心で、競技向けに画質を下げて遊ぶ場合は、対応していなくても困る場面はあまりありません。</p>
+<h2 id="h-dbfc3b">バージョンの確認と更新の手順</h2>
+<h3 id="h-231c22">DirectXのバージョンを確かめる</h3>
 <ol>
-<li><strong>バージョンの確認:</strong>
-   - 「Windowsキー + R」を押して「実行」ダイアログを開きます。
-   - 「dxdiag」と入力して「OK」をクリックします。
-   - DirectX診断ツールが開き、システムタブにある「DirectXバージョン」で現在のバージョンを確認できます。</li>
-<li><strong>更新方法:</strong>
-   - DirectXはWindows Updateを通じて更新されるため、Windowsが最新の状態に保たれていることが重要です。
-   - 「設定」→「更新とセキュリティ」→「Windows Update」の順に進み、「更新のチェック」をクリックして最新の更新プログラムをインストールします。</li>
+<li>タスクバーの検索ボックスに「dxdiag」と入力し、結果の「dxdiag」を選びます。</li>
+<li>「DirectX 診断ツール」が開いたら、「システム」タブの「システム情報」にある「DirectX バージョン」を見ます。</li>
+<li>GPU が対応している機能のレベルは、「ディスプレイ」タブの「ドライバー」欄にある「機能レベル」で確かめられます。</li>
 </ol>
-<h3 id="h-23b51f">ゲーム設定でのDirectX選択の最適化</h3>
+<p>「DirectX バージョン」の表示は Windows に入っている DirectX の版です。GPU が DirectX 12 のどこまでに対応しているかは、「機能レベル」のほうで判断します。</p>
+<h3 id="h-4aff35">DirectXを最新にする</h3>
+<p>Microsoft の案内では、Windows 10 と 11 の DirectX は Windows Update で更新され、単体で入れるパッケージはありません。</p>
+<ol>
+<li>「スタート」→「設定」→「Windows Update」を開きます。</li>
+<li>「更新プログラムのチェック」を押し、表示された更新を入れます。</li>
+<li>あわせて、GPU のドライバーを NVIDIA・AMD・Intel の公式サイトやアプリから最新にします。DirectX の機能を実際に動かすのはドライバーなので、こちらも大事です。</li>
+</ol>
+<div class="sc sc-memo">
+<p class="sc-title">メモ</p>
+<p>古いゲームを起動したときに「d3dx9_35.dll が見つかりません」のように表示される場合は、そのゲームが古い DirectX 9 の部品を必要としています。Microsoft のサポートページでは、この場合に「DirectX End-User Runtime」を入れるよう案内しています。入れても、今の DirectX のバージョンは変わりません。Microsoft の公式サイトから入手してください。</p>
+</div>
+<h2 id="h-a6fbdd">DX11とDX12、どちらを選ぶか</h2>
+<p>ゲームのグラフィック設定に「DirectX バージョン」や「レンダリングモード」といった項目があれば、どちらを使うか選べます。選び方の目安は次のとおりです。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>状況</th>
+<th>試す価値があるほう</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GPU に余裕があり、CPU の使用率が高い(画質を下げて高 fps を狙っている)</td>
+<td>DirectX 12</td>
+</tr>
+<tr>
+<td>DX12 にするとカクつく、落ちる、起動しない</td>
+<td>DirectX 11</td>
+</tr>
+<tr>
+<td>ゲームが片方しか用意していない</td>
+<td>そのまま(選ぶ必要なし)</td>
+</tr>
+</tbody>
+</table></div>
+<p>競技向けに画質を下げて高い fps を狙う遊び方では、GPU より CPU が先に限界になりやすく、DX12 の利点が出やすい場面です。ただし、DX12 の作りの良さはゲームごとに違うので、最後は自分の PC で比べて決めてください。</p>
+<p>ゲームによっては、選択肢そのものが変わっていることもあります。たとえば Fortnite では、レンダリングモードの設定から DirectX 11 が削除され、Epic Games のサポートでは DirectX 12 とパフォーマンスモードが案内されています。</p>
+<a class="lc" href="/archives/1842/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2024/04/12br-delay-social-news-header-02-1920x1080-119208936-300x169.jpg" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">フォートナイトが重いときの確認項目｜パフォーマンスモードとおすすめ設定</span><span class="lc-d">フォートナイトが重い・カクつくときに、原因が PC の処理か回線かを切り分ける方法と、パフォーマンスモードやフレームレート上限など効果の大き…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<p>DX11 と DX12 を比べるときは、平均 fps だけでなく「一番落ち込んだときの fps」を見ます。Microsoft の Fortnite の例でも、平均の差より、遅いフレームの改善のほうが大きかったと報告されています。</p>
+<ol>
+<li>練習場やリプレイなど、毎回同じ動きを再現できる場面を決めます。</li>
+<li>片方の設定で、fps の平均と 1% Low(遅いほうから1%のフレームの fps)を記録します。GPU メーカーのオーバーレイや、ゲーム内の統計表示が使えます。</li>
+<li>もう片方に切り替え、ゲームを再起動してから同じ場面で記録します。</li>
+<li>1% Low が高く、体感でも引っかかりが少ないほうを選びます。</li>
+</ol>
+<p>切り替えた直後の1〜2回は、読み込みや準備の処理で数字がぶれることがあります。何回か試してから判断してください。</p>
+<h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
+<p>DX12 に切り替えたあと、ゲームが起動しなくなることがあります。設定画面に入れないときは、ランチャーの「起動オプション」から設定を戻します。</p>
+<p>Fortnite の場合、Epic Games のサポートでは次の方法が案内されています。</p>
+<ol>
+<li>Epic Games ランチャーの設定を開き、Fortnite の項目で追加のコマンドライン引数(英語表示では「Additional Command Line Arguments」)を有効にします。</li>
+<li>DirectX 12 で起動したいときは「-d3d12 -sm6」、パフォーマンスモードで起動したいときは「-d3d12 -FeatureLevelEs31」を入れます。</li>
+<li>問題が解決したら、引数を消して元に戻します。</li>
+</ol>
+<p>Steam のゲームでは、ライブラリでゲームを右クリック →「プロパティ」→「起動オプション」に、ゲームごとに決められた引数を入れる方法が使えることがあります。使える引数はゲームによって違うので、ゲームの公式サポートで確認してください。</p>
+<p>それでも直らない場合は、GPU のドライバーを入れ直し、Windows Update を最新にしてから、もう一度試します。</p>
+<a class="lc" href="/archives/14/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/00-300x219.jpg" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">NVIDIAコントロールパネルの設定はNVIDIA Appへ｜FPS向けの項目と場所</span><span class="lc-d">旧NVIDIAコントロールパネルは2026年5月に提供終了し、設定はNVIDIA Appに移りました。FPSで効く低遅延モードや電源管理モー…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-c7887a">まとめ</h2>
 <ul>
-<li>多くの現代のゲームでは、起動時または設定メニュー内でDirectXのバージョンを選択できます。DirectX 12は最新の機能と最適化を提供しますが、全てのシステムやゲームで最良の選択とは限りません。</li>
-<li>システムが新しく、DirectX 12をサポートしている場合は、より良いパフォーマンスを得るためにこれを選択することをお勧めします。しかし、互換性の問題やパフォーマンスの低下が発生する場合は、DirectX 11に切り替えると改善されることがあります。</li>
+<li>DirectX は Windows に含まれ、Windows 10/11 では Windows Update で更新される。単体で入れるものはない。</li>
+<li>dxdiag の「DirectX バージョン」は Windows 側、「機能レベル」は GPU 側の対応を示す。</li>
+<li>DX11 と DX12 は、同じ場面で 1% Low を比べて決める。起動しなくなったら、ランチャーの起動オプションで戻す。</li>
 </ul>
-<p>これらの設定とチューニングを適切に行うことで、ゲーム体験の質を向上させ、より快適にゲームを楽しむことができます。</p>
-<a class="lc" href="/archives/910/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/07/51Bn-dqdR5L._AC_SL1024_-1-jpg.webp" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">ゲーマー必見！おすすめのミックスアンプをご紹介！</span><span class="lc-d">ミックスアンプは、ゲームのオーディオ、チャット音声、外部デバイスからの音声を合わせ、最適なサウンドバランスを実現する装置です。 これにより、…</span><span class="lc-more">READ MORE →</span></span></a>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
-<p>「<a href="/">AIM大学</a>」ではPCでFPSゲームをプレイするゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark>他の記事も参考に、より優れたエイム力を身につけてください。</p>
 <p class="btn-wrap"><a class="btn" href="/aim/">AIM大学完全版<span>→</span></a></p>
-<p>この記事が役に立った場合は、ぜひ X などでシェアしてください！</p>
 </div>
 /wp-content/uploads/2024/04/Microsoft-DirectX-Logo-wordmark.svg-1024x422.png
-<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/プログラム/">#プログラム</a></div>
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/プログラム/">#プログラム</a><a href="/archives/tag/グラフィック/">#グラフィック</a><a href="/archives/tag/gpu/">#GPU</a></div>
 </div></div>
 </article>
-<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/1396/"><div class="thumb"><img src="/wp-content/uploads/2024/02/Visual_Studio_Icon_2022.svg_-640x475.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-02-19">2024.02.19</time></div><h3 class="card-t">ゲームの動作をスムーズに！Visual C++ Redistributableパッケージの効果的な活用法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/14/"><div class="thumb"><img src="/wp-content/uploads/2023/04/00-640x475.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルでグラフィックス性能を最適化する方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/28/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Nvidia-Profile-Inspector-1024x577-1-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Inspectorの使い方ガイドとゲームのパフォーマンスを向上させる方法</h3></div></a></article><article class="card"><a class="card-a" href="/archives/41/"><div class="thumb"><img src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3-640x341.png" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-05">2023.04.05</time></div><h3 class="card-t">【ISLC】の効果と使い方を徹底解説！メモリを最適化しパフォーマンスを向上させよう</h3></div></a></article><article class="card"><a class="card-a" href="/archives/50/"><div class="thumb"><img src="/wp-content/uploads/2023/04/command-prompt-basic_image03b.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-06">2023.04.06</time></div><h3 class="card-t">【CMDコマンド】でPCの遅延を解消する方法を解説！”使える”コマンド一覧を紹介</h3></div></a></article><article class="card"><a class="card-a" href="/archives/59/"><div class="thumb"><img src="/wp-content/uploads/2023/04/parkcontrol_screenshot-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-07">2023.04.07</time></div><h3 class="card-t">【ParkControl】を使ってパソコンの動作をスムーズに！設定のポイントを解説</h3></div></a></article></div></section>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/14/"><div class="thumb"><img src="/wp-content/uploads/2023/04/00-640x475.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルの設定はNVIDIA Appへ｜FPS向けの項目と場所</h3></div></a></article><article class="card"><a class="card-a" href="/archives/28/"><div class="thumb"><img src="/wp-content/uploads/2023/04/Nvidia-Profile-Inspector-1024x577-1-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Profile Inspectorの使い方｜ゲームごとの設定を管理する</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1362/"><div class="thumb"><img src="/wp-content/uploads/2024/02/thomas-foster-vWgoeEYdtIY-unsplash-1-1.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-02-08">2024.02.08</time></div><h3 class="card-t">ハードウェアアクセラレーションはオフにすべき？Discord・Chrome・OBS設定</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1940/"><div class="thumb"><img src="/wp-content/uploads/2023/07/glenn-carstens-peters-0woyPEJQ7jc-unsplash-1-1-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-04-09">2024.04.09</time></div><h3 class="card-t">fpsが安定しない原因と直し方｜上限設定・Reflex・温度の見直し順</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2552/"><div class="thumb"><img src="/wp-content/uploads/2023/08/IMG_3318-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-09-16">2024.09.16</time></div><h3 class="card-t">デュアルモニターでゲームがカクつくときの原因と確かめ方・直し方</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2558/"><div class="thumb"><img src="/wp-content/uploads/2024/12/DALL·E-2024-12-06-18.56.32-A-sleek-and-minimalistic-thumbnail-design-for-a-tech-focused-article-about-SLI-settings-working-on-single-GPUs.-The-design-features-a-modern-GPU-graph-640x475.png.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC SETTINGS</span><time datetime="2024-12-06">2024.12.06</time></div><h3 class="card-t">SLI Compatibility Bitsはシングルグラボで効く？根拠と試す前の注意点</h3></div></a></article></div></section>
 </main>
 <footer class="site"><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
     <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
-  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>

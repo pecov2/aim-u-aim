@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>【Varolant】ゲームファイルを書き換えてFPSを上げる方法｜AIM UNIVERSITY</title>
-<meta name="description" content="talk 今回は、Valorantでゲームファイルを書き換えてFPSを上げる方法を紹介するぞ！ ファイルを指定して実行 １.Windowsの下の検索バーに「run」と入力し、『ファイルを指定して実行』を選択。 ２.「ap">
+<title>VALORANTのGameUserSettings.ini編集でfpsを上げる手順と注意点｜AIM UNIVERSITY</title>
+<meta name="description" content="VALORANTの設定ファイル GameUserSettings.ini の画質の値を書き換える手順と、効果の限界、バックアップと元に戻す方法を解説。先にやるべきゲーム内のグラフィック設定もまとめます。">
 <link rel="canonical" href="https://aim.u-aim.com/archives/1065/">
-<meta property="og:title" content="【Varolant】ゲームファイルを書き換えてFPSを上げる方法｜AIM UNIVERSITY">
-<meta property="og:description" content="talk 今回は、Valorantでゲームファイルを書き換えてFPSを上げる方法を紹介するぞ！ ファイルを指定して実行 １.Windowsの下の検索バーに「run」と入力し、『ファイルを指定して実行』を選択。 ２.「ap">
+<meta property="og:title" content="VALORANTのGameUserSettings.ini編集でfpsを上げる手順と注意点｜AIM UNIVERSITY">
+<meta property="og:description" content="VALORANTの設定ファイル GameUserSettings.ini の画質の値を書き換える手順と、効果の限界、バックアップと元に戻す方法を解説。先にやるべきゲーム内のグラフィック設定もまとめます。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://aim.u-aim.com/archives/1065/">
 <meta property="og:site_name" content="AIM UNIVERSITY">
@@ -22,48 +22,74 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=f85aae30">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "【Varolant】ゲームファイルを書き換えてFPSを上げる方法", "datePublished": "2023-08-14", "dateModified": "2023-08-14", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1065/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/08/007-scaled.webp"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "VALORANTのGameUserSettings.ini編集でfpsを上げる手順と注意点", "datePublished": "2023-08-14", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1065/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/08/007-scaled.webp"}</script>
 </head>
 <body>
 <header class="site"><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
-  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/journal/">Journal</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
+  <nav aria-label="メイン"><a href="/pc/">PC Settings</a><a href="/fps/">FPS</a><a href="/network/">Network</a><a href="/device/">Device</a><a href="/aim/" class="nav-guide">設定大全</a></nav>
 </div></header>
 <main>
 <article class="post">
 <div class="in p-head">
   <nav class="crumb"><a href="/">HOME</a><span>/</span><a href="/fps/">FPS</a></nav>
-  <h1>【Varolant】ゲームファイルを書き換えてFPSを上げる方法</h1>
-  <div class="p-meta"><a class="lbl-a" href="/fps/"><span class="lbl" data-sec="fps">FPS</span></a><span>公開 <time datetime="2023-08-14">2023.08.14</time></span></div>
+  <h1>VALORANTのGameUserSettings.ini編集でfpsを上げる手順と注意点</h1>
+  <div class="p-meta"><a class="lbl-a" href="/fps/"><span class="lbl" data-sec="fps">FPS</span></a><span>公開 <time datetime="2023-08-14">2023.08.14</time></span><span>更新 <time datetime="2026-12-09">2026.12.09</time></span></div>
 </div>
 <div class="in p-wrap"><div class="p-main">
-<figure class="p-eye"><img src="/wp-content/uploads/2023/08/007-scaled.webp" alt="" width="2560" height="1440" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-9b08cd">ファイルを指定して実行</a></li><li class="toc-2"><a href="#h-647512">Appdata</a></li><li class="toc-2"><a href="#h-1a3fff">GameUserSettings</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<figure class="p-eye"><img src="/wp-content/uploads/2023/08/007-scaled.webp" alt="" width="2560" height="1440" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-09dc49">なぜ設定ファイルで fps が変わるのか</a></li><li class="toc-3"><a href="#h-92d8f4">効果は大きくない前提で</a></li><li class="toc-2"><a href="#h-ea095b">先にやること:ゲーム内のグラフィック設定</a></li><li class="toc-2"><a href="#h-d26e22">GameUserSettings.ini の書き換え手順</a></li><li class="toc-3"><a href="#h-cb12b7">1. 設定フォルダーを開く</a></li><li class="toc-3"><a href="#h-a38b6a">2. バックアップを取る</a></li><li class="toc-3"><a href="#h-f21335">3. 画質の値を書き換える</a></li><li class="toc-3"><a href="#h-869c80">4. ゲーム内で設定を変えると戻ることがある</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-f32b6e">うまくいかないとき / 元に戻す方法</a></li><li class="toc-3"><a href="#h-df08fb">起動しない・表示がおかしい</a></li><li class="toc-3"><a href="#h-a114cd">バックアップがない・それでも直らない</a></li><li class="toc-3"><a href="#h-8173a7">fps がまったく変わらない</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
 <div class="prose">
+<p>結論から言うと、VALORANT の fps を上げたいなら、まずゲーム内のグラフィック設定を下げるのが先です。設定ファイル(GameUserSettings.ini)の書き換えは、その後に試す「上乗せ」で、効果は環境しだいで小さいこともあります。</p>
+<p>この記事では、設定ファイルのどこを、なぜ書き換えるのかと、失敗したときの戻し方までを説明します。Riot Games が案内している方法ではないので、バックアップを取ってから試してください。</p>
 <p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/08/007-1024x576.webp" /></p>
-<div class="sc sc-talk">
-<p>今回は、Valorantでゲームファイルを書き換えてFPSを上げる方法を紹介するぞ！</p>
+<h2 id="h-09dc49">なぜ設定ファイルで fps が変わるのか</h2>
+<p>VALORANT は Unreal Engine で作られています。2025年7月のパッチ 11.02 で、エンジンは Unreal Engine 4.27 から 5.3 に更新されました。</p>
+<p>Unreal Engine には「Scalability(画質の段階)」という仕組みがあり、影、エフェクト、ポストプロセスなどの重さを、グループごとに段階で切り替えます。設定ファイルでは <code>sg.ShadowQuality</code> のような名前で保存され、Epic Games の資料では 0 が Low、3 が Epic(最高)にあたります。</p>
+<p>ゲーム内のメニューで変えられるのは、このうち一部です。メニューに出ていないグループの値が高いまま残っていると、その分だけ GPU の仕事が増えます。設定ファイルでその値を 0 にすれば、描く量が減って fps が上がる、というのがこの方法の考え方です。</p>
+<h3 id="h-92d8f4">効果は大きくない前提で</h3>
+<p>VALORANT はもともと比較的軽いゲームです。GPU に余裕がある PC では、もともと CPU 側が fps を決めていることが多く、画質の値を下げても数字はほぼ変わりません。</p>
+<p>差が出やすいのは、内蔵 GPU や古いグラフィックボードで、GPU の使用率が張り付いている環境です。UE5 への更新後に、このファイル編集の効果を Riot が確かめた情報はありません。試すなら、下で説明する方法で前後の fps を比べてください。</p>
+<h2 id="h-ea095b">先にやること:ゲーム内のグラフィック設定</h2>
+<p>設定ファイルを触る前に、ゲーム内の設定を見直します。Riot Games のサポートでも、fps を上げたいときはまずゲーム内の重い設定から下げるよう案内されています。</p>
+<ul>
+<li>「設定」→「グラフィック」→「グラフィック品質」: 「マテリアルの品質」「テクスチャの品質」「ディテールの品質」「UIの品質」を下げる</li>
+<li>同じ画面の追加エフェクト: 「明瞭度を上げる」「シャープネスの動的補正」「ブルーム」「ディストーション」「キャストシャドウ」をオフにする</li>
+<li>「設定」→「グラフィック」→「一般」: 表示モードをフルスクリーンにする</li>
+</ul>
+<p>一度に全部を下げてから、見え方が気になる項目だけ少しずつ戻すと、自分に合うバランスを見つけやすくなります。メニューの項目名はアップデートで変わることがあるので、見つからないときは似た名前の項目を探してください。</p>
+<a class="lc" href="/archives/14/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/00-300x219.jpg" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">NVIDIAコントロールパネルの設定はNVIDIA Appへ｜FPS向けの項目と場所</span><span class="lc-d">旧NVIDIAコントロールパネルは2026年5月に提供終了し、設定はNVIDIA Appに移りました。FPSで効く低遅延モードや電源管理モー…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-d26e22">GameUserSettings.ini の書き換え手順</h2>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>作業の前に、VALORANT と Riot クライアントを完全に終了してください。また、書き換えるファイルは必ずコピーを取ってから編集します。うまくいかなかったときは、このコピーを戻すか、後で説明する公式のリセット手順で元に戻せます。</p>
 </div>
-<h2 id="h-9b08cd">ファイルを指定して実行</h2>
-<p>１.Windowsの下の検索バーに「run」と入力し、『ファイルを指定して実行』を選択。</p>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/08/Desktop-Screenshot-2023.08.13-15.41.33.22-1.png" /></p>
-<p>２.「appdata」と入力し、OKを選択。</p>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/08/Desktop-Screenshot-2023.08.13-15.44.56.73-1.png" /></p>
-<h2 id="h-647512">Appdata</h2>
-<p>３.3つのファイルの中から「Local」を選択。</p>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/08/Desktop-Screenshot-2023.08.13-15.49.31.64-1.png" /></p>
-<p>４.下にスクロールし、「VALORANT」を選択。</p>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/08/Desktop-Screenshot-2023.08.14-00.01.43.26-1.png" /></p>
-<p>５.「Saved」を選択。</p>
-<p>６.「Config」を選択。</p>
-<p>７.一番上の英数字のフォルダを選択。</p>
+<h3 id="h-cb12b7">1. 設定フォルダーを開く</h3>
+<ol>
+<li>キーボードの Windows キー + R を押して「ファイル名を指定して実行」を開く</li>
+<li><code>%LOCALAPPDATA%</code> と入力して OK を押す</li>
+<li>「VALORANT」→「Saved」→「Config」の順に開く</li>
+</ol>
 <p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/08/Desktop-Screenshot-2023.08.14-00.04.32.85-1.png" /></p>
-<p>８.「Windows」を選択。</p>
-<h2 id="h-1a3fff">GameUserSettings</h2>
-<p>９.「GameUserSettings」を選択。</p>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/08/Desktop-Screenshot-2023.08.14-00.10.46.07-1.png" /></p>
-<p>１０.「ScalabilityGroups」の項目の数値が3のものを全て0に変更する。</p>
+<p class="cap">Config の中には、英数字の長い名前のフォルダーがあります</p>
+
+<ol start="4">
+<li>英数字の長い名前のフォルダーを開く。これはアカウントごとのフォルダーで、複数のアカウントでログインしたことがあると、いくつも並びます。ふだん使うアカウントのものを選びます(更新日時が新しいものが目安です)</li>
+<li>その中の「Windows」フォルダーを開く</li>
+</ol>
+<h3 id="h-a38b6a">2. バックアップを取る</h3>
+<p>「GameUserSettings.ini」をコピーして、デスクトップなど別の場所に貼り付けておきます。名前を「GameUserSettings_backup.ini」などにしておくと、後で迷いません。</p>
+<h3 id="h-f21335">3. 画質の値を書き換える</h3>
+<ol>
+<li>元の「GameUserSettings.ini」を右クリックして、メモ帳で開く</li>
+<li><code>[ScalabilityGroups]</code> という見出しの下にある、<code>sg.</code> で始まる行を探す</li>
+<li>数字が 0 より大きいものを 0 にする</li>
+</ol>
 <p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/08/Desktop-Screenshot-2023.08.14-00.12.04.96-1.png" /></p>
+<p class="cap">[ScalabilityGroups] の下にある sg. の行が対象です</p>
+
+<p>書き換える行の例は次のとおりです。ファイルにない行は、無理に書き足さないでください。</p>
 <div class="sc sc-box">
+<p class="sc-title">書き換える行の例</p>
 <ul>
 <li>sg.ViewDistanceQuality=0</li>
 <li>sg.AntiAliasingQuality=0</li>
@@ -74,27 +100,53 @@
 <li>sg.ShadingQuality=0</li>
 </ul>
 </div>
-<p>１１.左上のファイルから保存する。</p>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/08/Desktop-Screenshot-2023.08.14-00.12.18.02-1.png" /></p>
-<div class="sc sc-talk">
-<p>以上で設定は完了だ！</p>
-</div>
+<ol start="4">
+<li>メモ帳の「ファイル」→「保存」で上書きする</li>
+<li>VALORANT を起動する</li>
+</ol>
+<p>ほかの行(解像度やウィンドウの設定など)は触らないでください。値をまちがえると、起動時の画面がおかしくなる原因になります。</p>
+<h3 id="h-869c80">4. ゲーム内で設定を変えると戻ることがある</h3>
+<p>このファイルは、ゲーム内でグラフィック設定を変えたときに書き直されます。編集した後にゲーム内のグラフィックス設定を触ると、値が元に戻ることがあります。戻っていたら、同じ手順でもう一度書き換えてください。</p>
+<a class="lc" href="/archives/1940/"><div class="lc-thumb"><img src="/wp-content/uploads/2023/07/glenn-carstens-peters-0woyPEJQ7jc-unsplash-1-1-jpg.webp" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">fpsが安定しない原因と直し方｜上限設定・Reflex・温度の見直し順</span><span class="lc-d">ゲームの fps が上下してカクつくときに、何から確かめればよいかを順番に解説。GPU と CPU のどちらが限界かの見分け方、フレームレー…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<p>書き換えの前と後で、同じ条件で fps を比べます。</p>
+<ol>
+<li>書き換える前に、射撃場など毎回同じ場所で、同じ向きを見て fps を記録する。fps の表示は、ゲーム内の表示設定か、GPU メーカーのオーバーレイ機能を使う</li>
+<li>書き換えた後に、同じ場所・同じ向きで記録する</li>
+<li>平均だけでなく、撃ち合いやスキルのエフェクトが出たときの落ち込みも見る</li>
+</ol>
+<p>fps の上限を設定している場合は、比べる間だけ上限を外すか、上限より低い数字が出ている場面で比べてください。上限に張り付いていると、差が見えません。</p>
+<a class="lc" href="/archives/73/"><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/IMG_2761-300x169.jpg" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">240Hzで237fpsに制限する理由｜G-SYNC時のfps上限の決め方</span><span class="lc-d">240Hzモニターでfpsを237に制限するのは、G-SYNCやFreeSyncを使うときに垂直同期の遅延を避けるためです。どんな環境で意味…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-f32b6e">うまくいかないとき / 元に戻す方法</h2>
+<h3 id="h-df08fb">起動しない・表示がおかしい</h3>
+<p>ゲームと Riot クライアントを終了し、バックアップした「GameUserSettings_backup.ini」を元のフォルダーに戻して、名前を「GameUserSettings.ini」にします。これで書き換える前の状態に戻ります。</p>
+<h3 id="h-a114cd">バックアップがない・それでも直らない</h3>
+<p>Riot Games のサポートには、設定ファイルをリセットする手順が載っています。大まかな流れは次のとおりです。</p>
+<ol>
+<li>VALORANT と Riot クライアントを終了する</li>
+<li><code>%LOCALAPPDATA%</code> から「VALORANT」→「Saved」→「Config」を開き、中身をすべて削除する(必要なら先に別の場所へコピーしておく)</li>
+<li>Riot クライアントを開き、ログインし直す。ファイルが再び作られたら、手順に沿ってもう一度削除する</li>
+</ol>
+<p>公式の手順では、エージェントプロフィールを使っている場合は先に削除することや、カスタムゲームを少し遊んでから設定を初期化することも案内されています。作業する前に、公式ページで最新の手順を確かめてください。</p>
+<h3 id="h-8173a7">fps がまったく変わらない</h3>
+<p>GPU に余裕があり、CPU が fps を決めている状態だと考えられます。その場合は画質を下げても伸びないので、バックグラウンドのアプリを減らす、電源プランを見直すなど、CPU 側の負荷を減らす方向で考えてください。</p>
 <h2 id="h-c7887a">まとめ</h2>
-<p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/05/IMG_2955-1024x114.webp" /></p>
-<p>「<a href="/">AIM大学</a>」ではPCでFPSゲームをプレイするゲーマー向けに、<mark>エイム力を向上させるための役立つ情報を提供しています。</mark>他の記事も参考に、より優れたエイム力を身につけてください。</p>
-<p class="btn-wrap"><a class="btn" href="/aim/">AIM大学完全版<span>→</span></a></p>
-<p>この記事が役に立った場合は、ぜひ Twitter などでシェアしてください！</p>
+<ul>
+<li>fps を上げたいときは、まずゲーム内の「グラフィック品質」を下げる。設定ファイルの書き換えはその後の上乗せ</li>
+<li>GameUserSettings.ini の <code>[ScalabilityGroups]</code> にある sg. の値を 0 にすると、メニューに出ない画質の段階も下げられる。効果は GPU が苦しい環境ほど出やすい</li>
+<li>書き換える前に必ずコピーを取る。困ったときはコピーを戻すか、Riot 公式の設定ファイルのリセット手順で元に戻す</li>
+</ul>
 </div>
 /wp-content/uploads/2023/08/007-scaled.webp
-<div class="p-terms"><a href="/archives/category/fps/">FPS</a></div>
+<div class="p-terms"><a href="/archives/category/fps/">FPS</a><a href="/archives/tag/valorant/">#VALORANT</a><a href="/archives/tag/グラフィック/">#グラフィック</a></div>
 </div></div>
 </article>
-<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/2072/"><div class="thumb"><img src="/wp-content/uploads/2024/04/valorant-a-1.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-14">2024.04.14</time></div><h3 class="card-t">FPSゲームが苦手な理由とは？向いていない人の特徴を解説！</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2034/"><div class="thumb"><img src="/wp-content/uploads/2023/07/case-study-2_cursor-on-body-1-1-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-14">2024.04.14</time></div><h3 class="card-t">PCでFPSを始めよう！必要な機材から上達の近道までを徹底解説</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2599/"><div class="thumb thumb-none" data-sec="fps"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg><span>FPS</span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-12-24">2024.12.24</time></div><h3 class="card-t">FPSゲームでチーターがいなくならない理由を徹底解説</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2593/"><div class="thumb thumb-none" data-sec="fps"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg><span>FPS</span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-12-24">2024.12.24</time></div><h3 class="card-t">FPSゲームの開発におけるプログラミング言語：なぜC++が主流なのか？</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2604/"><div class="thumb thumb-none" data-sec="fps"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg><span>FPS</span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-12-26">2024.12.26</time></div><h3 class="card-t">Blitz.gg完全ガイド｜ゲームプレイを次のレベルへ引き上げる最強ツール</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1842/"><div class="thumb"><img src="/wp-content/uploads/2024/04/12br-delay-social-news-header-02-1920x1080-119208936-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-01">2024.04.01</time></div><h3 class="card-t">フォートナイトが重い場合にチェックするべき項目とおすすめの設定</h3></div></a></article></div></section>
+<section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div><div class="grid"><article class="card"><a class="card-a" href="/archives/2072/"><div class="thumb"><img src="/wp-content/uploads/2024/04/valorant-a-1.jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-14">2024.04.14</time></div><h3 class="card-t">FPSが苦手な理由と向いていない人の特徴｜設定と練習で変えられること</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2599/"><div class="thumb thumb-none" data-sec="fps"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg><span>FPS</span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-12-24">2024.12.24</time></div><h3 class="card-t">FPSのチーターがいなくならない理由｜アンチチートの仕組みと限界</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2593/"><div class="thumb thumb-none" data-sec="fps"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg><span>FPS</span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-12-24">2024.12.24</time></div><h3 class="card-t">FPSゲームはなぜC++で作られる？ゲームエンジンと処理速度の関係をやさしく解説</h3></div></a></article><article class="card"><a class="card-a" href="/archives/2604/"><div class="thumb thumb-none" data-sec="fps"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg><span>FPS</span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-12-26">2024.12.26</time></div><h3 class="card-t">Blitz(Blitz.gg)の使い方|FPSの戦績分析とオーバーレイの注意点</h3></div></a></article><article class="card"><a class="card-a" href="/archives/773/"><div class="thumb"><img src="/wp-content/uploads/2023/06/IMG_3019-jpg.webp" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2023-06-05">2023.06.05</time></div><h3 class="card-t">FPSで使える英語フレーズ集|海外サーバーで通じる短いコールの基本</h3></div></a></article><article class="card"><a class="card-a" href="/archives/1842/"><div class="thumb"><img src="/wp-content/uploads/2024/04/12br-delay-social-news-header-02-1920x1080-119208936-640x475.jpg" alt="" loading="lazy" decoding="async"></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-01">2024.04.01</time></div><h3 class="card-t">フォートナイトが重いときの確認項目｜パフォーマンスモードとおすすめ設定</h3></div></a></article></div></section>
 </main>
 <footer class="site"><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
     <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
-  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/journal/">ジャーナル</a></li></ul></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; 2026 AIM UNIVERSITY</p></footer>

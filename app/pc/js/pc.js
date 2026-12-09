@@ -14,6 +14,15 @@
   function nf(x, d) { return Number(x).toLocaleString('ja-JP', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); }
   function cap(c) { return CPU_ANCHOR * c.pct / 100; }
   function est(c, g, res) { var gf = g.fps[res], cf = cap(c); return { gpu: gf, cpu: cf, fps: Math.min(gf, cf), ratio: gf / cf }; }
+  /* 紹介リンク(アフィリエイト): 商品名で各ショップを検索する。ID はサイト共通の公開用 ID */
+  var AFF = { amazon: 'aim01-22', rakuten: '1d37b754.97b26f56.1d37b755.887edd0a', vcSid: '3574134', vcPid: '887147799' };
+  function shops(name) {
+    var q = encodeURIComponent(name), rs = 'https://search.rakuten.co.jp/search/mall/' + q + '/', ys = 'https://shopping.yahoo.co.jp/search?p=' + q;
+    var rel = ' rel="sponsored nofollow noopener" target="_blank"';
+    return '<span class="shops"><a class="s-am" href="https://www.amazon.co.jp/s?k=' + q + '&tag=' + AFF.amazon + '"' + rel + '>Amazon</a>' +
+      '<a class="s-rk" href="https://hb.afl.rakuten.co.jp/hgc/' + AFF.rakuten + '/?pc=' + encodeURIComponent(rs) + '&m=' + encodeURIComponent(rs) + '"' + rel + '>楽天</a>' +
+      '<a class="s-yh" href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=' + AFF.vcSid + '&pid=' + AFF.vcPid + '&vc_url=' + encodeURIComponent(ys) + '"' + rel + '>Yahoo!</a></span>';
+  }
   function byId(list, id) { for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i]; return null; }
 
   /* ---------- 選択肢 ---------- */
@@ -83,7 +92,7 @@
       });
     }
     $('upList').innerHTML = out.length ? out.map(function (u) {
-      return '<li><span class="up-k">' + u.kind + '</span><b>' + u.name + '</b><span class="up-n">' + u.note + '</span><span class="up-f">約 ' + nf(u.fps) + ' fps <em>(+' + nf((u.fps / e.fps - 1) * 100) + '%)</em></span></li>';
+      return '<li><span class="up-k">' + u.kind + '</span><b>' + u.name + '</b><span class="up-n">' + u.note + '</span><span class="up-f">約 ' + nf(u.fps) + ' fps <em>(+' + nf((u.fps / e.fps - 1) * 100) + '%)</em></span><span class="up-shop">' + shops(u.name) + '</span></li>';
     }).join('') : '<li class="up-none">この組み合わせは、すでに上位です。乗り換えより、設定の見直しで fps を安定させるのがおすすめです。</li>';
   }
 
@@ -93,10 +102,10 @@
     var gs = D.gpus.slice().sort(function (a, b) { return b.pct[gres] - a.pct[gres]; });
     var sel = $('gpu').value, selc = $('cpu').value;
     $('gpuTbl').innerHTML = gs.map(function (g) {
-      return '<tr class="' + (g.id === sel ? 'src' : '') + '"><td>' + g.name + '</td><td class="barcell"><span class="pbar"><i style="width:' + g.pct[gres] + '%"></i></span><b>' + nf(g.pct[gres], 1) + '%</b></td><td class="num">' + nf(g.fps[gres], 1) + '</td><td class="num">' + g.watt + 'W</td><td class="num">$' + nf(g.msrp) + '</td></tr>';
+      return '<tr class="' + (g.id === sel ? 'src' : '') + '"><td>' + g.name + '</td><td class="barcell"><span class="pbar"><i style="width:' + g.pct[gres] + '%"></i></span><b>' + nf(g.pct[gres], 1) + '%</b></td><td class="num">' + nf(g.fps[gres], 1) + '</td><td class="num">' + g.watt + 'W</td><td class="num">$' + nf(g.msrp) + '</td><td>' + shops(g.name) + '</td></tr>';
     }).join('');
     $('cpuTbl').innerHTML = D.cpus.map(function (c) {
-      return '<tr class="' + (c.id === selc ? 'src' : '') + '"><td>' + c.name + '</td><td class="barcell"><span class="pbar"><i style="width:' + c.pct + '%"></i></span><b>' + nf(c.pct, 1) + '%</b></td><td>' + c.arch + '</td><td class="num">' + c.cores + '</td><td class="num">' + c.watt + 'W</td></tr>';
+      return '<tr class="' + (c.id === selc ? 'src' : '') + '"><td>' + c.name + '</td><td class="barcell"><span class="pbar"><i style="width:' + c.pct + '%"></i></span><b>' + nf(c.pct, 1) + '%</b></td><td>' + c.arch + '</td><td class="num">' + c.cores + '</td><td class="num">' + c.watt + 'W</td><td>' + shops(c.name) + '</td></tr>';
     }).join('');
   }
   document.querySelectorAll('#gresTabs button').forEach(function (b) {

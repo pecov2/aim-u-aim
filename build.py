@@ -352,6 +352,11 @@ TOOLS = [
          lead="CPU とグラボを選ぶと、どちらが先に上限になるか(ボトルネック)、推定 fps、競技 FPS で狙える Hz、必要な電源の目安がわかります。GPU 48 種・CPU 30 種の性能表つき。",
          desc="CPU とグラボの組み合わせから、ボトルネック・推定 fps・競技 FPS で狙える Hz・電源容量の目安を表示。乗り換え候補と GPU・CPU の性能表も。",
          words=["CPU", "GPU", "グラボ", "グラフィックボード", "ボトルネック", "電源", "RTX", "Ryzen", "Core"]),
+    dict(key="mc", name="マウス比較(形・スペック・似たマウス)", en="MOUSE COMPARE", url="/app/mouse-compare/", page="mouse-compare", obj="mouse", color="",
+         title="マウス比較(形・サイズ・スペック・似たマウス探し)",
+         lead="ゲーミングマウスの大きさと形を重ねて比べ、重さ・センサー・ポーリングレート・スイッチなどのスペックを並べて確認できます。今のマウスに似た形の製品も探せます。",
+         desc="ゲーミングマウスの形を上から・横から・3Dで重ねて比較。重さ・センサー・DPI・ポーリングレート・スイッチを並べ、今のマウスに似た形の製品も探せます。",
+         words=["マウス", "形", "サイズ", "大きさ", "かぶせ", "つかみ", "つまみ", "軽量", "持ち方"]),
 ]
 
 # サイトとして推すラグ対策ツール(アフィリエイト)。記事・トップ・/lag/ に表示する
@@ -381,6 +386,10 @@ def partners_box(title="ラグ・Ping が気になるなら、経路を変える
             '<p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。'
             'どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p>'
             f'<div class="partners">{"".join(partner_card(pt) for pt in PARTNERS)}</div></aside>')
+
+
+if not glob.glob(os.path.join(ROOT, "data", "mice", "*.json")):  # マウスのデータがまだ無いうちは比較ツールを出さない
+    TOOLS = [t for t in TOOLS if t["key"] != "mc"]
 
 
 def tool_scores(text):
@@ -674,6 +683,25 @@ def list_page(title, kicker, lead, posts, path, desc="", sec=None):
         write(pth, page(title if i == 0 else f"{title}({i + 1}ページ目)", body, desc or lead, pth))
 
 
+def build_mice():
+    """data/mice/*.json(公式仕様)をまとめて、マウス比較ツールが読む JS にする。"""
+    mice = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "data", "mice", "*.json"))):
+        for m in json.load(open(f, encoding="utf-8")):
+            if all(m.get(k) for k in ("id", "name", "brand", "length", "width", "height")):
+                mice.append(m)
+    seen, out = set(), []
+    for m in mice:
+        if m["id"] not in seen:
+            seen.add(m["id"]); out.append(m)
+    keep = ["id", "name", "brand", "length", "width", "height", "weight", "shape", "hand", "buttons", "sensor", "dpi_max", "ips_max",
+            "polling_max", "polling_note", "switch", "switch_type", "encoder", "connection", "battery_h", "release", "url"]
+    js = "window.MiceData=" + json.dumps([{k: m.get(k) for k in keep} for m in out], ensure_ascii=False, separators=(",", ":")) + ";\n"
+    os.makedirs(os.path.join(ROOT, "app", "mouse-compare", "js"), exist_ok=True)
+    open(os.path.join(ROOT, "app", "mouse-compare", "js", "mice.js"), "w", encoding="utf-8").write(js)
+    return len(out)
+
+
 def app_page(t, posts):
     """ツールのページ(/app/<name>/)。中身は content/apps/<name>.html、動きは app/<name>/js/ の JavaScript。"""
     inner = open(os.path.join(ROOT, "content", "apps", t["page"] + ".html"), encoding="utf-8").read()
@@ -774,6 +802,7 @@ def build():
         write(pg["path"], static_page(pg, posts, by_id))
         urls.append((pg["path"], None))
     write("/contact/", contact_page())
+    build_mice()
     for t in TOOLS:
         write(t["url"], app_page(t, posts))
         urls.append((t["url"], None))

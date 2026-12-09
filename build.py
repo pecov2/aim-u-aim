@@ -36,7 +36,7 @@ SITE = {
     "x": "",                                         # X のアカウント URL(できたら入れる)
     "ga": "",                                        # Google アナリティクスの測定 ID(G-XXXXXXX)
     "adsense": "ca-pub-8050823753741478",            # Google AdSense(自動広告)。空にすると広告を出さない
-    "site_verification": "",                         # Search Console の google-site-verification(HTML タグ方式のとき)
+    "site_verification": "je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks",                         # Search Console の google-site-verification(HTML タグ方式のとき)
     "aff": {   # 商品ボックスの紹介リンク(Myon と同じ公開用 ID)
         "amazon_tag": "aim01-22",
         "rakuten_id": "1d37b754.97b26f56.1d37b755.887edd0a",

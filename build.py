@@ -450,7 +450,7 @@ def tuner_box(title="PC の設定、まとめて確かめませんか"):
     return (f'<aside class="tuner-box"><div class="tuner-art">{illus.tool_art("monitor")}</div><div class="tuner-txt">'
             '<p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p>'
             f'<p class="tuner-h">{esc(title)}</p>'
-            '<p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を19項目まとめて診断。直すところは理由と手順つきで出ます。診断は無料、変えた設定はいつでも元に戻せます。</p>'
+            '<p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p>'
             f'<div class="tuner-btns"><a class="btn" href="{TUNER["dl"]}">無料で診断する<span>→</span></a><a class="tuner-more" href="{TUNER["article"]}">AIM TUNER の詳しい説明</a></div>'
             '</div></aside>')
 

@@ -478,6 +478,36 @@ def sec_head(kicker, title, more="", badge=""):
     return f'<div class="sec-h">{badge}<div><p class="kick">{kicker}</p><h2>{title}</h2></div>{m}</div>'
 
 
+HOME_JS = """<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.documentElement.classList.add('js');
+  /* スクロールで、カードや見出しをふわっと出す(最初の画面に入っているものは、すぐ表示) */
+  var els=document.querySelectorAll('.sec .sec-h, .sec .card, .sec .partner, .sec .tool, .guide');
+  els.forEach(function(e){ e.classList.add('rv'); if(e.getBoundingClientRect().top<innerHeight) e.classList.add('shown','now'); });
+  if('IntersectionObserver' in window && !reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('shown');io.unobserve(x.target);}})},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){ if(!e.classList.contains('shown')) io.observe(e); });
+  } else els.forEach(function(e){e.classList.add('shown')});
+  /* ヒーローの照準が、マウスの方向へ少し動く */
+  var hero=document.querySelector('.hero'), ret=document.querySelector('.hero-art .reticle');
+  if(!hero||!ret||reduce) return;
+  var tx=0,ty=0,x=0,y=0,t0=performance.now(),last=0;
+  hero.addEventListener('pointermove',function(e){
+    var r=hero.querySelector('.hero-art svg').getBoundingClientRect();
+    var cx=r.left+r.width*.52, cy=r.top+r.height*.38;
+    tx=Math.max(-1,Math.min(1,(e.clientX-cx)/(r.width*.6)))*30; ty=Math.max(-1,Math.min(1,(e.clientY-cy)/(r.height*.6)))*16; last=performance.now();
+  });
+  (function loop(now){
+    if(now-last>1500){ var k=(now-t0)/1000; tx=Math.sin(k*.7)*18; ty=Math.sin(k*1.1)*8; }
+    x+=(tx-x)*.08; y+=(ty-y)*.08;
+    ret.setAttribute('transform','translate('+x.toFixed(2)+' '+y.toFixed(2)+')');
+    requestAnimationFrame(loop);
+  })(t0);
+})();
+</script>"""
+
+
 def home(posts):
     hero = f"""<section class="hero"><div class="in hero-in">
   <div class="hero-txt">
@@ -504,9 +534,13 @@ def home(posts):
     lagsec = (f'<section class="in sec" id="lag">{sec_head("LAG SOLUTION", "ラグを減らすなら、経路を変える", ("/lag/", "2つの違いと選び方"))}'
               '<p class="sec-d">回線の速度は出ているのに Ping が高い・時間帯でラグが出るなら、ゲームサーバーまでの「通り道」を選び直すツールが効くことがあります。どちらも無料体験で、自分の回線で数字を比べられます。</p>'
               f'<div class="partners">{"".join(partner_card(pt) for pt in PARTNERS)}</div></section>')
-    body = hero + pick + lagsec + guide + tools + secs
+    words = ["PING", "FPS", "DPI", "POLLING RATE", "INPUT LAG", "PACKET LOSS", "eDPI", "cm/360", "REFRESH RATE", "NVIDIA REFLEX", "JITTER", "LATENCY"]
+    run = "".join(f"<span>{w}</span><i>+</i>" for w in words)
+    ticker = f'<div class="ticker" aria-hidden="true"><div class="ticker-in">{run}{run}</div></div>'
+    body = hero + ticker + pick + lagsec + guide + tools + secs
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": SITE["url"] + "/"}
-    write("/", page(SITE["name"], body, path="/", extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'))
+    html_ = page(SITE["name"], body, path="/", extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
+    write("/", html_.replace("</body>", HOME_JS + "\n</body>"))
 
 
 def post_page(p, posts, by_id):

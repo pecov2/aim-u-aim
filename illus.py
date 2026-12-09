@@ -3,7 +3,7 @@
 白地に黒の細い線画 + 差し色のオレンジ1色、という落ち着いた編集誌風の絵をコードで作る。
 同じ seed からは毎回同じ絵ができる(ビルドし直しても変わらない)。
 """
-import hashlib, math, random
+import hashlib, math, random, re
 
 INK = "#17181C"
 AC = "#FF5A1F"          # 差し色(オレンジ)
@@ -41,8 +41,8 @@ def _g(x, y, s, inner, rot=0, sw=SW):
 def monitor(a=True):
     return (f'<rect x="-92" y="-82" width="184" height="122" rx="6" fill="{W}"/>'
             f'<rect x="-80" y="-70" width="160" height="98" rx="2"/>'
-            f'<circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/>'
-            f'<circle cx="0" cy="-22" r="4.5" fill="{AC if a else INK}" stroke="none"/>'
+            f'<g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/>'
+            f'<circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="{AC if a else INK}" stroke="none"/></g>'
             f'<path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/>')
 
 
@@ -123,17 +123,22 @@ def scene(section, seed, w=480, h=300, uid="a"):
 
 
 def hero():
-    """トップの大きな絵: 線画のデスク(モニター・キーボード・マウス・ヘッドセット)。"""
+    """トップの大きな絵: 線画のデスク(モニター・キーボード・マウス・ヘッドセット)。
+    線が描かれていくアニメーションのため、線に pathLength="1" を付け、まとまりごとに順番(--d)を持たせる。"""
     w, h = 640, 500
+
+    def drawable(svg, i):
+        svg = re.sub(r"<(path|rect|circle)(?![^>]*stroke=\"none\")", r'<\1 pathLength="1"', svg)
+        return f'<g class="dr" style="--d:{i}">{svg}</g>'
     parts = [
-        f'<circle cx="360" cy="205" r="172" fill="none" stroke="{AC}" stroke-width="1.8"/>',
-        f'<path d="M30 452H610" stroke="{INK}" stroke-width="1.6"/>',
-        _g(330, 225, 1.35, monitor(True), 0, 2.2),
-        _g(300, 400, 0.95, keyboard(False), -2, 2.6),
-        _g(515, 392, 0.55, mouse(True), 12, 4.2),
-        _g(112, 300, 0.7, headset(False), -10, 3.4),
-        _marks(rng("hero"), w, h, 7),
-        f'<text x="30" y="34" font-family="ui-monospace,Menlo,monospace" font-size="12" letter-spacing="2" fill="{INK}" opacity=".5">FIG.01 — YOUR SETUP</text>',
+        f'<circle class="ring" cx="360" cy="205" r="172" fill="none" stroke="{AC}" stroke-width="1.8" pathLength="1"/>',
+        drawable(f'<path d="M30 452H610" stroke="{INK}" stroke-width="1.6"/>', 0),
+        drawable(_g(330, 225, 1.35, monitor(True), 0, 2.2), 1),
+        drawable(_g(300, 400, 0.95, keyboard(False), -2, 2.6), 2),
+        drawable(_g(515, 392, 0.55, mouse(True), 12, 4.2), 3),
+        drawable(_g(112, 300, 0.7, headset(False), -10, 3.4), 4),
+        f'<g class="marks">{_marks(rng("hero"), w, h, 7)}</g>',
+        f'<text class="fig" x="30" y="34" font-family="ui-monospace,Menlo,monospace" font-size="12" letter-spacing="2" fill="{INK}" opacity=".5">FIG.01 — YOUR SETUP</text>',
     ]
     return f'<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">{"".join(parts)}</svg>'
 

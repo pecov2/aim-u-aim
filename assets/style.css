@@ -353,3 +353,39 @@ header nav .nav-lag{color:var(--ac)}
 .partners-d{font-size:.88rem;color:var(--mute);margin:0 0 16px!important;line-height:1.8}
 .partners-d a{color:var(--ac)!important;font-weight:700}
 @media (max-width:760px){.partners{grid-template-columns:1fr}}
+
+/* ---- トップページのアニメーション ---- */
+/* 見出し: 1行ずつ下から出る / 「設定」のオレンジがさっと塗られる */
+.hero-t span{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+.hero-t span:nth-child(2){animation-delay:.12s}
+.hero-t em{background:linear-gradient(var(--ac),var(--ac)) left/0 100% no-repeat;color:var(--ink);animation:paint .6s .55s cubic-bezier(.7,0,.2,1) forwards}
+.hero-d,.hero-nav,.hero-k{animation:fade .8s .3s ease both}
+@keyframes rise{from{transform:translateY(.45em);opacity:.01}}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+@keyframes paint{to{background-size:100% 100%;color:#fff}}
+/* 絵: 線が描かれていく → 差し色が出る → 円がゆっくり回る */
+.hero-art .dr [pathLength]{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.3s cubic-bezier(.6,0,.2,1) forwards;animation-delay:calc(.25s + var(--d) * .22s)}
+.hero-art .dr{--d:0}
+.hero-art .dr [pathLength] {animation-delay:calc(.25s + var(--d) * .22s)}
+.hero-art [stroke="none"]{animation:pop .5s calc(1.5s) cubic-bezier(.3,1.6,.5,1) both;transform-box:fill-box;transform-origin:center}
+.hero-art .ring{stroke-dasharray:1;stroke-dashoffset:1;transform-origin:360px 205px;animation:draw 1.6s .1s cubic-bezier(.6,0,.2,1) forwards,spin 40s 1.7s linear infinite}
+.hero-art .ring{stroke-dasharray:.82 .03 .1 .05}
+.hero-art .marks,.hero-art .fig{animation:fade 1s 1.4s ease both}
+.hero-art .reticle-dot{animation:pop .5s 1.5s cubic-bezier(.3,1.6,.5,1) both,blink 2.4s 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pop{from{transform:scale(0)}}
+@keyframes blink{50%{opacity:.35}}
+/* キーワードが流れる帯 */
+.ticker{overflow:hidden;border-bottom:1px solid var(--ink);background:var(--ink);color:#fff}
+.ticker-in{display:flex;width:max-content;animation:tick 38s linear infinite}
+.ticker span{font-family:var(--en);font-weight:900;font-size:1.05rem;letter-spacing:.02em;padding:12px 18px;white-space:nowrap}
+.ticker i{font-style:normal;color:var(--ac);padding:12px 0;font-weight:900}
+.ticker:hover .ticker-in{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(-50%)}}
+/* スクロールで出る */
+.js .rv{opacity:0;transform:translateY(18px)}
+.js .rv.shown{opacity:1;transform:none;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+.js .rv.now{transition:none}
+.grid .card.rv.shown:nth-child(2){transition-delay:.06s}.grid .card.rv.shown:nth-child(3){transition-delay:.12s}.grid .card.rv.shown:nth-child(4){transition-delay:.18s}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}.hero-art [pathLength]{stroke-dashoffset:0}.hero-t em{background-size:100% 100%;color:#fff}}

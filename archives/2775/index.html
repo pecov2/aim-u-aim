@@ -73,10 +73,12 @@
 <h2 id="h-fdd580">BIOSでTPM 2.0とセキュアブートを有効にする手順</h2>
 <div class="sc sc-attention">
 <p class="sc-title">注意</p>
-<p>BIOS の設定を間違えると、PC が起動しなくなることがあります。作業の前に次の3つを済ませてください。
-- 大事なデータのバックアップと、Windows の復元ポイントの作成
-- BitLocker(デバイスの暗号化)を使っている場合は、回復キーを控えるか、BitLocker を一時停止しておく。Riot のサポートは、TPM を切り替えると鍵が消え、回復キーがないと Windows に入れなくなると注意しています
-- 変更前の BIOS の画面をスマホで撮っておく。起動しなくなったら、同じ項目を元の値に戻せば元の状態に戻せます</p>
+<p>BIOS の設定を間違えると、PC が起動しなくなることがあります。作業の前に次の3つを済ませてください。</p>
+<ul>
+<li>大事なデータのバックアップと、Windows の復元ポイントの作成</li>
+<li>BitLocker(デバイスの暗号化)を使っている場合は、回復キーを控えるか、BitLocker を一時停止しておく。Riot のサポートは、TPM を切り替えると鍵が消え、回復キーがないと Windows に入れなくなると注意しています</li>
+<li>変更前の BIOS の画面をスマホで撮っておく。起動しなくなったら、同じ項目を元の値に戻せば元の状態に戻せます</li>
+</ul>
 </div>
 <h3 id="h-9998e3">1. BIOS(UEFI)の画面を開く</h3>
 <ul>
@@ -124,12 +126,14 @@
 <p>ディスクの形式は、管理者の PowerShell で <code>Get-Disk | ft -Auto</code> を実行し、「Partition Style」の列で確かめられます。MBR と出たら、Microsoft の MBR2GPT というツールで GPT に変換できます。</p>
 <div class="sc sc-attention">
 <p class="sc-title">注意</p>
-<p>MBR2GPT の変換は<strong>元に戻せません</strong>。変換したディスクは GPT 形式でしか起動できなくなります。必ずバックアップを取ってから行ってください。
-- まず <code>mbr2gpt /validate /allowFullOS</code> で、変換できるかだけを確かめる
-- 問題がなければ <code>mbr2gpt /convert /allowFullOS</code> で変換する
-- 変換が終わったら、BIOS で起動モードを UEFI に切り替える(切り替えないと起動しません)
-- BitLocker を使っている場合は、Microsoft の手順どおり、変換の後に保護の設定をやり直す
-不安がある場合は、この手順は無理に進めず、PC のメーカーやショップに相談するのが安全です。</p>
+<p>MBR2GPT の変換は<strong>元に戻せません</strong>。変換したディスクは GPT 形式でしか起動できなくなります。必ずバックアップを取ってから行ってください。</p>
+<ul>
+<li>まず <code>mbr2gpt /validate /allowFullOS</code> で、変換できるかだけを確かめる</li>
+<li>問題がなければ <code>mbr2gpt /convert /allowFullOS</code> で変換する</li>
+<li>変換が終わったら、BIOS で起動モードを UEFI に切り替える(切り替えないと起動しません)</li>
+<li>BitLocker を使っている場合は、Microsoft の手順どおり、変換の後に保護の設定をやり直す</li>
+</ul>
+<p>不安がある場合は、この手順は無理に進めず、PC のメーカーやショップに相談するのが安全です。</p>
 </div>
 <h3 id="h-fdd276">TPMの項目が見つからない・tpm.msc が開けない</h3>
 <p>Riot のサポートは、BIOS の更新をすすめています。古い BIOS では項目が出ないことがあります。BIOS の更新はマザーボードのメーカーの公式サイトからだけ行い、更新中は電源を切らないでください。</p>

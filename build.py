@@ -388,7 +388,7 @@ def partners_box(title="ラグ・Ping が気になるなら、経路を変える
             f'<div class="partners">{"".join(partner_card(pt) for pt in PARTNERS)}</div></aside>')
 
 
-if not glob.glob(os.path.join(ROOT, "data", "mice", "*.json")):  # マウスのデータがまだ無いうちは比較ツールを出さない
+if not os.path.exists(os.path.join(ROOT, "data", "mice", "READY")):  # マウスのデータを確かめ終えるまで比較ツールは出さない
     TOOLS = [t for t in TOOLS if t["key"] != "mc"]
 
 
@@ -684,6 +684,8 @@ def list_page(title, kicker, lead, posts, path, desc="", sec=None):
 
 
 def build_mice():
+    if not os.path.exists(os.path.join(ROOT, "data", "mice", "READY")):
+        return 0
     """data/mice/*.json(公式仕様)をまとめて、マウス比較ツールが読む JS にする。"""
     mice = []
     for f in sorted(glob.glob(os.path.join(ROOT, "data", "mice", "*.json"))):

@@ -452,3 +452,35 @@ header nav .nav-lag{color:var(--ac)}
 @media (max-width:640px){.side{grid-template-columns:1fr}}
 .sb-toc a.on{color:var(--ac)}.sb-toc li:has(a.on){font-weight:900}
 @media (max-width:1080px){.sb-desk{display:none}}
+
+/* ---- CPU・GPU 相性チェック ---- */
+.pc-form{margin-bottom:16px}
+.pc-res{display:flex;align-items:center}
+.pc-res .row{margin:0}
+.pc-bars{display:grid;gap:10px;margin:6px 0 16px}
+.pc-bar{display:grid;grid-template-columns:96px 1fr 84px;align-items:center;gap:12px;font-size:.84rem}
+.pc-l{color:#B9BAC0}
+.pc-track{height:14px;background:#2A2B31;border-radius:2px;overflow:hidden}
+.pc-track i{display:block;height:100%;background:#fff;transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.pc-track.gpu i{background:var(--ac)}
+.pc-v{font-family:var(--en);font-weight:800;text-align:right}
+.pc-verdict{font-weight:900;font-size:1.05rem;margin:0 0 4px;padding-left:12px;border-left:4px solid #fff}
+.pc-verdict.gpu,.pc-verdict.cpu{border-left-color:var(--ac)}
+.pc-cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pc-card .result-k{color:var(--mute)}
+.pc-big{font-family:var(--hd);font-weight:900;font-size:2rem;letter-spacing:-.02em;color:var(--ink);margin:2px 0 6px}
+.pc-link{font-weight:800;font-size:.86rem;color:var(--ac)}
+.up-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.up-list li{display:grid;grid-template-columns:52px 1fr auto;grid-template-areas:"k n f" "k s f";gap:0 12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.up-k{grid-area:k;font-family:var(--mono);font-size:.72rem;font-weight:700;text-align:center;border:1px solid var(--ink);border-radius:3px;padding:2px 0}
+.up-list b{grid-area:n;color:var(--ink)}
+.up-n{grid-area:s;font-size:.78rem;color:var(--mute)}
+.up-f{grid-area:f;font-family:var(--en);font-weight:800;color:var(--ink);text-align:right}
+.up-f em{font-style:normal;color:var(--ac);margin-left:4px}
+.up-none{display:block!important;color:var(--mute);font-size:.9rem}
+.barcell{min-width:200px}
+.barcell .pbar{display:inline-block;vertical-align:middle;width:120px;height:8px;background:var(--line);margin-right:8px;border-radius:2px;overflow:hidden}
+.barcell .pbar i{display:block;height:100%;background:var(--ink)}
+.app tr.src .pbar i{background:var(--ac)}
+.barcell b{font-family:var(--mono);font-size:.86rem}
+@media (max-width:760px){.pc-cards{grid-template-columns:1fr}.pc-bar{grid-template-columns:72px 1fr 70px}}

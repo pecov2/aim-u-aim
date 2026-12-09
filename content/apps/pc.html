@@ -1,0 +1,79 @@
+  <div class="app-form pc-form">
+    <section class="card">
+      <div class="row"><label for="cpu">CPU</label><select id="cpu"></select></div>
+    </section>
+    <section class="card">
+      <div class="row"><label for="gpu">グラフィックボード(GPU)</label><select id="gpu"></select></div>
+    </section>
+  </div>
+  <div class="card pc-res">
+    <div class="row inline"><label for="res">解像度</label>
+      <select id="res"><option value="1080">フルHD(1080p)</option><option value="1440">WQHD(1440p)</option><option value="2160">4K(2160p)</option></select>
+    </div>
+  </div>
+
+  <section class="result" aria-live="polite">
+    <p class="result-k">ESTIMATED FPS</p>
+    <div class="big"><span id="rFps">-</span><span class="u">fps</span></div>
+    <div class="verdict" id="rRes"></div>
+    <div class="pc-bars">
+      <div class="pc-bar"><span class="pc-l">CPU の上限</span><span class="pc-track"><i id="barCpu"></i></span><span class="pc-v" id="vCpu">-</span></div>
+      <div class="pc-bar"><span class="pc-l">GPU の上限</span><span class="pc-track gpu"><i id="barGpu"></i></span><span class="pc-v" id="vGpu">-</span></div>
+    </div>
+    <p class="pc-verdict" id="verdict"></p>
+    <p class="note" id="verdictNote"></p>
+  </section>
+
+  <div class="pc-cards">
+    <section class="card pc-card">
+      <p class="result-k">COMPETITIVE FPS</p>
+      <p class="pc-big" id="rHz">-</p>
+      <p class="small" id="rHzNote"></p>
+      <a class="pc-link" id="toHz" href="/app/hz/">Hz の違いを見る →</a>
+    </section>
+    <section class="card pc-card">
+      <p class="result-k">POWER SUPPLY</p>
+      <p class="pc-big" id="rPsu">-</p>
+      <p class="small" id="rPsuNote"></p>
+    </section>
+  </div>
+
+  <section class="app-sec">
+    <h2>乗り換えるなら</h2>
+    <p class="small">いまの組み合わせで先に上限になっている側を替えたとき、推定 fps がどれだけ伸びるかの目安です(上の解像度で計算)。</p>
+    <ul class="up-list" id="upList"></ul>
+  </section>
+
+  <section class="app-sec">
+    <h2>GPU の性能表</h2>
+    <div class="tabs" id="gresTabs" role="tablist" aria-label="解像度">
+      <button role="tab" data-r="1080" aria-selected="true">1080p</button>
+      <button role="tab" data-r="1440" aria-selected="false">1440p</button>
+      <button role="tab" data-r="2160" aria-selected="false">4K</button>
+    </div>
+    <div class="tablewrap">
+      <table><thead><tr><th>GPU</th><th>相対性能(RTX 5090 = 100%)</th><th>平均 fps</th><th>消費電力</th><th>発売時価格</th></tr></thead><tbody id="gpuTbl"></tbody></table>
+    </div>
+  </section>
+
+  <section class="app-sec">
+    <h2>CPU のゲーム性能表</h2>
+    <div class="tablewrap">
+      <table><thead><tr><th>CPU</th><th>1080p ゲーム性能(Ryzen 7 9850X3D = 100%)</th><th>世代</th><th>コア / スレッド</th><th>最大電力</th></tr></thead><tbody id="cpuTbl"></tbody></table>
+    </div>
+  </section>
+
+  <section class="about prose">
+    <h2>この数字について</h2>
+    <ul>
+      <li><b>性能(%)と平均 fps</b>は、米 Tom's Hardware が公開しているランキング(<a href="https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html" rel="noopener" target="_blank">GPU Benchmarks Hierarchy 2026</a>、<a href="https://www.tomshardware.com/reviews/cpu-hierarchy,4312.html" rel="noopener" target="_blank">CPU Benchmarks Hierarchy 2026</a>)の値です。GPU は重いゲーム19本を最高設定(Ultra)で、CPU は RTX 5090 を使って 1080p のゲーム17本で測った結果です。</li>
+      <li><b>推定 fps</b>は、GPU 側の平均 fps と、CPU 側の上限 fps の小さい方です。CPU 側の上限は「Ryzen 7 9800X3D + RTX 5090 の 1080p 平均(203.8fps)」を基準に、CPU の性能 % で比例させた当サイトの推定です。実際の fps は、ゲーム・設定・メモリ・ドライバーで大きく変わります。</li>
+      <li><b>競技 FPS の Hz の目安</b>は、測定値ではなく当サイトの目安です。VALORANT・CS2 などの軽いゲームは、重いゲームよりずっと高い fps が出ますが、上限は主に CPU で決まるため、CPU の順位から判断しています。</li>
+      <li><b>電源の目安</b>は、各メーカーが公表している GPU の消費電力と CPU の最大電力に、ほかのパーツの分と余裕を足した計算です。オーバークロックするモデルや、ほかのパーツが多い構成では余裕を増やしてください。</li>
+      <li>価格は米国での発売時の希望小売価格(ドル)で、日本の売価とは違います。ランキングに載っていない CPU・GPU は、近い世代・クラスのものを選んで目安にしてください。</li>
+    </ul>
+    <p>fps が出ているのに撃ち負ける、入力が遅い気がする、というときは、PC の遅延と回線の遅延を分けて考えると原因が見つけやすくなります。<a href="/archives/2759/">回線遅延とPCの遅延の違い</a>、<a href="/archives/1940/">fps が安定しない原因と直し方</a>、<a href="/archives/2713/">グラボの選び方</a>もあわせてどうぞ。</p>
+  </section>
+
+<script src="js/data.js"></script>
+<script src="js/pc.js"></script>

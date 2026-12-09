@@ -333,3 +333,23 @@ footer ul a:hover{color:var(--ac)}
   .grid4{grid-template-columns:1fr 1fr}
   .pad{height:240px}
 }
+
+/* ---- ラグ対策ツール(GearUP Booster / ExitLag) ---- */
+header nav .nav-lag{color:var(--ac)}
+.partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.partner{position:relative;display:flex;flex-direction:column;padding:24px 24px 22px;border:1px solid var(--ink);border-radius:4px;background:#fff;border-top:4px solid var(--ac)}
+.partner-pr{position:absolute;top:10px;right:12px;font-family:var(--mono);font-size:.64rem;color:var(--mute);border:1px solid var(--line);padding:0 6px}
+.partner-k{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;color:var(--ac);margin:0!important}
+.partner-t{font-family:var(--hd);font-weight:900;letter-spacing:-.02em;font-size:1.8rem;line-height:1.2;color:var(--ink);margin:6px 0 4px!important}
+.partner-c{font-weight:800;color:var(--ink);margin:0 0 12px!important;font-size:.95rem}
+.partner ul{margin:0 0 18px!important;padding-left:1.2em!important;font-size:.88rem;color:var(--tx);line-height:1.8}
+.partner li::marker{color:var(--ac)}
+.partner-btns{display:flex;align-items:center;gap:16px;margin-top:auto;flex-wrap:wrap}
+.partner-go{background:var(--ac)!important;padding:12px 22px}
+.partner-go:hover{background:var(--ink)!important}
+.partner-more{font-size:.86rem;font-weight:700;color:var(--ink)!important}
+.partners-box{margin:2.6em 0;padding:22px;background:var(--paper);border-radius:4px}
+.partners-h{font-family:var(--hd);font-weight:900;font-size:1.2rem;letter-spacing:-.01em;color:var(--ink);margin:0 0 6px!important}
+.partners-d{font-size:.88rem;color:var(--mute);margin:0 0 16px!important;line-height:1.8}
+.partners-d a{color:var(--ac)!important;font-weight:700}
+@media (max-width:760px){.partners{grid-template-columns:1fr}}

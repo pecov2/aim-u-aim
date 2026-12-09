@@ -290,6 +290,7 @@ def render_body(md, ctx, by_id, posts):
             return keep(embed(arg))
         return mm.group(0)
 
+    md = re.sub(r"\{\{partners\}\}", lambda m: keep(partners_box()), md)
     md = re.sub(r"\{\{(product|card|button|list|embed)(?:\s+([^}]*))?\}\}", sub, md)
 
     # :::box タイトル … ::: の囲み
@@ -343,6 +344,34 @@ TOOLS = [
          words=["マウス", "ポーリングレート", "チャタリング", "クリック", "ソール", "センサー", "ワイヤレス", "持ち方"]),
 ]
 
+# サイトとして推すラグ対策ツール(アフィリエイト)。記事・トップ・/lag/ に表示する
+PARTNERS = [
+    dict(key="gearup", name="GearUP Booster", url="https://aff.gearupglobal.com/product/download/0L7snzu52MgN", article=1474,
+         catch="独自技術 AIR で、つながりやすい経路に自動で切り替え",
+         points=["ゲームの通信だけを、条件の良い経路に乗せ替える", "PC・スマホに加えて、ルーター版でゲーム機にも", "対応3,000タイトル以上。無料体験あり"]),
+    dict(key="exitlag", name="ExitLag", url="https://www.exitlag.com/refer/8616219", article=155,
+         catch="複数の経路に同時に送って、パケットロスに強い",
+         points=["遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)", "マルチパスで、1本の経路の取りこぼしを防ぐ", "3日間の無料体験(カード登録不要)"]),
+]
+PARTNER_ARTICLES = {155, 1474, 2763}
+LAG_WORDS = ["Ping", "ping", "ラグ", "パケットロス", "回線", "遅延", "サーバー"]
+
+
+def partner_card(pt):
+    rel = 'rel="sponsored nofollow noopener" target="_blank"'
+    pts = "".join(f"<li>{esc(x)}</li>" for x in pt["points"])
+    return (f'<div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p>'
+            f'<p class="partner-t">{esc(pt["name"])}</p><p class="partner-c">{esc(pt["catch"])}</p><ul>{pts}</ul>'
+            f'<div class="partner-btns"><a class="btn partner-go" href="{esc(pt["url"])}" {rel}>無料体験を試す<span>→</span></a>'
+            f'<a class="partner-more" href="/archives/{pt["article"]}/">詳しい解説</a></div></div>')
+
+
+def partners_box(title="ラグ・Ping が気になるなら、経路を変えるツールを試す"):
+    return (f'<aside class="partners-box"><p class="partners-h">{esc(title)}</p>'
+            '<p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。'
+            'どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p>'
+            f'<div class="partners">{"".join(partner_card(pt) for pt in PARTNERS)}</div></aside>')
+
 
 def tool_scores(text):
     return {t["key"]: sum(text.count(w) for w in t["words"]) for t in TOOLS}
@@ -372,7 +401,7 @@ def header():
     nav = "".join(f'<a href="/{k}/" >{v[1]}</a>' for k, v in SECTIONS.items() if k in ACTIVE)
     return f"""<header class="site"><div class="in">
   {logo()}
-  <nav aria-label="メイン">{nav}<a href="/#tools">ツール</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+  <nav aria-label="メイン">{nav}<a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
 </div></header>"""
 
 
@@ -383,7 +412,7 @@ def footer():
   <div class="f-about">{logo()}
     <p>{esc(SITE['tagline'])}</p></div>
   <div><h2>SECTIONS</h2><ul>{secs}</ul></div>
-  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li>{x}</ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li>{x}</ul></div>
   <div><h2>TOOLS</h2><ul>{"".join(f'<li><a href="{t["url"]}">{esc(t["name"])}</a></li>' for t in TOOLS)}</ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="{esc(SITE['portal'])}">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; {datetime.now(JST).year} AIM UNIVERSITY</p></div></footer>"""
@@ -472,7 +501,10 @@ def home(posts):
     tools = (f'<section class="in sec" id="tools">{sec_head("FREE TOOLS", "AIM UNIVERSITY の無料ツール")}'
              '<p class="sec-d">感度の計算やマウスのチェックを、ブラウザだけで。インストールは要りません。</p>'
              f'<div class="tools">{"".join(tool_card(t, True) for t in TOOLS)}</div></section>')
-    body = hero + pick + guide + tools + secs
+    lagsec = (f'<section class="in sec" id="lag">{sec_head("LAG SOLUTION", "ラグを減らすなら、経路を変える", ("/lag/", "2つの違いと選び方"))}'
+              '<p class="sec-d">回線の速度は出ているのに Ping が高い・時間帯でラグが出るなら、ゲームサーバーまでの「通り道」を選び直すツールが効くことがあります。どちらも無料体験で、自分の回線で数字を比べられます。</p>'
+              f'<div class="partners">{"".join(partner_card(pt) for pt in PARTNERS)}</div></section>')
+    body = hero + pick + lagsec + guide + tools + secs
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": SITE["url"] + "/"}
     write("/", page(SITE["name"], body, path="/", extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'))
 
@@ -481,6 +513,16 @@ def post_page(p, posts, by_id):
     h = render_body(p["_md"], p, by_id, posts)
     scores = tool_scores(p["_md"])
     best = max(TOOLS, key=lambda t: scores[t["key"]])
+    lag = sum(p["_md"].count(w) for w in LAG_WORDS)
+    if p["id"] not in PARTNER_ARTICLES and (p["section"] == "network" or lag >= 4):
+        # 回線・ラグの記事では、まとめの前にラグ対策ツールを案内する
+        idx = h.rfind("<h2")
+        h = h[:idx] + partners_box() + h[idx:] if idx > 0 else h + partners_box()
+        end_partner = ""
+    elif p["id"] not in PARTNER_ARTICLES:
+        end_partner = partners_box("ラグ対策のおすすめツール")
+    else:
+        end_partner = ""
     if scores[best["key"]] >= 3:   # 関係の深い記事では、まとめの前にも1つ案内する
         idx = h.rfind("<h2")
         inline = f'<div class="tool-inline">{tool_card(best)}</div>'
@@ -514,6 +556,7 @@ def post_page(p, posts, by_id):
 <div class="prose">
 {h}
 </div>
+{end_partner}
 {tools_box(scores)}
 {srcs}
 <div class="p-terms">{cats}{tags}</div>

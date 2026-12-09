@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="同じ10cmでも、加速ありだと振り向く量が変わる">
+<title>同じ10cmでも、加速ありだと振り向く量が変わる</title>
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="13" fill="#6F717A" letter-spacing="1">FIG.02 — SAME DISTANCE (例)</text>
+<text x="40" y="76" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C">同じ10cmでも、加速ありだと振り向く量が変わる</text>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF5A1F"/></marker></defs>
+<text x="330.0" y="130.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C" text-anchor="middle" >ゆっくり 10cm</text>
+<text x="640.0" y="130.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C" text-anchor="middle" >速く 10cm</text>
+<rect x="40" y="150" width="880" height="140" rx="10" fill="#F4F2EE"/>
+<text x="60.0" y="228.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C" text-anchor="start" >加速なし</text>
+<circle cx="330" cy="220" r="55" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M330,220 L330,165 A55,55 0 0 1 385.0,220.0 Z" fill="#17181C" fill-opacity="0.25" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="330.0" y="305.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle" ></text>
+<circle cx="640" cy="220" r="55" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M640,220 L640,165 A55,55 0 0 1 695.0,220.0 Z" fill="#17181C" fill-opacity="0.25" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="640.0" y="305.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle" ></text>
+<text x="420.0" y="228.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C" text-anchor="start" >90°</text>
+<text x="730.0" y="228.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C" text-anchor="start" >90°</text>
+<text x="60.0" y="388.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C" text-anchor="start" >加速あり</text>
+<circle cx="330" cy="380" r="55" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M330,380 L330,325 A55,55 0 0 1 385.0,380.0 Z" fill="#17181C" fill-opacity="0.25" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="330.0" y="465.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle" ></text>
+<circle cx="640" cy="380" r="55" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M640,380 L640,325 A55,55 0 0 1 678.9,418.9 Z" fill="#FF5A1F" fill-opacity="0.25" stroke="#FF5A1F" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="640.0" y="465.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#FF5A1F" text-anchor="middle" ></text>
+<text x="420.0" y="388.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C" text-anchor="start" >90°</text>
+<text x="730.0" y="388.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#FF5A1F" text-anchor="start" >135°</text>
+<text x="800.0" y="228.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="400" fill="#6F717A" text-anchor="start" >いつも同じ</text>
+<text x="800.0" y="388.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="700" fill="#FF5A1F" text-anchor="start" >速さで変わる</text>
+<text x="40.0" y="500.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="15" font-weight="400" fill="#6F717A" text-anchor="start" >※角度は説明のための例です。加速なしなら「この距離でこの角度」が毎回そろい、体で覚えやすくなります。</text>
+</svg>

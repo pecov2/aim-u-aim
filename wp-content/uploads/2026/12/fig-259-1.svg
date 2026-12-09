@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#17181C"/>
+    </marker>
+  </defs>
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="40" y="40" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#6F717A">FIG.01 — TCP OPTIMIZER が触る範囲</text>
+  <text x="40" y="82" font-size="30" font-weight="900" fill="#17181C">変わるのは TCP の通り道だけ</text>
+
+  <!-- PC -->
+  <rect x="40" y="110" width="520" height="390" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+  <text x="60" y="142" font-size="20" font-weight="700" fill="#17181C">あなたの PC</text>
+
+  <rect x="60" y="160" width="230" height="74" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="175" y="192" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ダウンロード・</text>
+  <text x="175" y="218" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ブラウザーなど</text>
+
+  <rect x="310" y="160" width="230" height="74" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="425" y="192" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">対戦ゲーム</text>
+  <text x="425" y="218" font-size="15" fill="#6F717A" text-anchor="middle">(リアルタイム通信)</text>
+
+  <!-- TCP layer -->
+  <rect x="60" y="280" width="230" height="90" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+  <text x="175" y="302" font-size="15" font-weight="700" fill="#FF5A1F" text-anchor="middle">TCP Optimizer が変える</text>
+  <text x="175" y="331" font-size="20" font-weight="700" fill="#17181C" text-anchor="middle">TCP の設定</text>
+  <text x="175" y="356" font-size="15" fill="#6F717A" text-anchor="middle">受信ウィンドウ・Nagle など</text>
+
+  <line x1="175" y1="234" x2="175" y2="276" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="175" y1="370" x2="175" y2="406" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="190" y="258" font-size="15" fill="#6F717A">TCP</text>
+
+  <!-- UDP path -->
+  <line x1="425" y1="234" x2="425" y2="406" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="440" y="300" font-size="16" font-weight="700" fill="#17181C">UDP</text>
+  <text x="440" y="324" font-size="15" fill="#6F717A">TCP の設定を</text>
+  <text x="440" y="344" font-size="15" fill="#6F717A">通らない</text>
+
+  <rect x="60" y="410" width="480" height="66" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="300" y="450" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ネットワークアダプター(LAN / Wi-Fi)</text>
+
+  <!-- outside -->
+  <line x1="540" y1="443" x2="636" y2="443" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="640" y="410" width="280" height="66" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="780" y="450" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ルーター</text>
+
+  <line x1="780" y1="410" x2="780" y2="352" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="640" y="270" width="280" height="78" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+  <text x="780" y="304" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">インターネット</text>
+  <text x="780" y="330" font-size="15" fill="#6F717A" text-anchor="middle">サーバーまでの距離と経路</text>
+
+  <line x1="780" y1="270" x2="780" y2="208" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="640" y="140" width="280" height="64" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="780" y="179" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ゲームサーバー</text>
+
+  <text x="640" y="512" font-size="15" fill="#6F717A">Ping の大半は PC の外(距離と経路)で決まる</text>
+</svg>

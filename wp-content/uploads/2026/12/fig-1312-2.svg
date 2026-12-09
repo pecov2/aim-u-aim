@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="横に振ったときの軌跡:補正なしと補正あり">
+<title>横に振ったときの軌跡:補正なしと補正あり</title>
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="13" fill="#6F717A" letter-spacing="1">FIG.02 — PATH (例)</text>
+<text x="40" y="76" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C">横に振ったときの軌跡:補正なしと補正あり</text>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF5A1F"/></marker></defs>
+<rect x="30" y="110" width="430" height="330" rx="10" fill="#F4F2EE"/>
+<text x="50.0" y="146.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C" text-anchor="start" >補正なし</text>
+<rect x="500" y="110" width="430" height="330" rx="10" fill="#F4F2EE"/>
+<text x="520.0" y="146.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C" text-anchor="start" >補正あり(θ = 例 15°)</text>
+<polyline points="70.0,290.0 86.0,288.5 102.0,285.6 118.0,286.9 134.0,283.3 150.0,283.6 166.0,282.4 182.0,278.7 198.0,278.8 214.0,274.9 230.0,274.3 246.0,270.7 262.0,267.3 278.0,266.7 294.0,269.4 310.0,266.2 326.0,252.2 342.0,238.2 358.0,224.2 374.0,210.2 390.0,196.2 406.0,182.2 422.0,168.2" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="540.0,290.0 556.1,290.0 572.3,290.0 588.4,290.0 604.8,290.0 620.8,290.0 636.8,290.0 653.3,290.0 669.3,290.0 685.7,290.0 701.7,290.0 718.1,290.0 734.5,290.0 750.5,290.0 766.7,290.0 783.0,290.0 799.0,276.0 815.0,262.0 831.0,248.0 847.0,234.0 863.0,220.0 879.0,206.0 895.0,192.0" fill="none" stroke="#FF5A1F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="260.0" y="400.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="400" fill="#6F717A" text-anchor="middle" >横に振っても上下に少しぶれる</text>
+<text x="715.0" y="360.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="700" fill="#FF5A1F" text-anchor="middle" >ぶれは消えて横一直線に</text>
+<text x="715.0" y="400.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="400" fill="#6F717A" text-anchor="middle" >最後のはっきりした斜めの動きはそのまま</text>
+<text x="40.0" y="490.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="15" font-weight="400" fill="#6F717A" text-anchor="start" >※軌跡は説明のための例です。θ より小さい角度の斜めの微調整も横に吸われるため、</text>
+<text x="40.0" y="514.0" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="15" font-weight="400" fill="#6F717A" text-anchor="start" >  頭の高さへの小さな上下の合わせは効きにくくなります。</text>
+</svg>

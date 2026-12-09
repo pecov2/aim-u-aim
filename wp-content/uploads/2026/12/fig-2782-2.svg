@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="40" y="40" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#6F717A">FIG.02 — 割り込みモデレーション(イメージ)</text>
+  <text x="40" y="82" font-size="30" font-weight="900" fill="#17181C">1つずつ知らせるか、まとめて知らせるか</text>
+
+  <!-- legend -->
+  <rect x="560" y="104" width="16" height="16" fill="#17181C"/>
+  <text x="584" y="118" font-size="15" fill="#6F717A">パケットが届く</text>
+  <line x1="716" y1="102" x2="716" y2="124" stroke="#17181C" stroke-width="3"/>
+  <text x="728" y="118" font-size="15" fill="#6F717A">CPU への割り込み</text>
+
+  <!-- row off -->
+  <text x="40" y="186" font-size="20" font-weight="700" fill="#17181C">オフ</text>
+  <line x1="160" y1="200" x2="920" y2="200" stroke="#CFCBC2" stroke-width="2"/>
+  <g fill="#17181C">
+    <rect x="192" y="156" width="16" height="16"/><rect x="252" y="156" width="16" height="16"/><rect x="322" y="156" width="16" height="16"/>
+    <rect x="412" y="156" width="16" height="16"/><rect x="472" y="156" width="16" height="16"/><rect x="552" y="156" width="16" height="16"/>
+    <rect x="632" y="156" width="16" height="16"/><rect x="692" y="156" width="16" height="16"/><rect x="782" y="156" width="16" height="16"/>
+    <rect x="842" y="156" width="16" height="16"/>
+  </g>
+  <g stroke="#17181C" stroke-width="3">
+    <line x1="200" y1="180" x2="200" y2="220"/><line x1="260" y1="180" x2="260" y2="220"/><line x1="330" y1="180" x2="330" y2="220"/>
+    <line x1="420" y1="180" x2="420" y2="220"/><line x1="480" y1="180" x2="480" y2="220"/><line x1="560" y1="180" x2="560" y2="220"/>
+    <line x1="640" y1="180" x2="640" y2="220"/><line x1="700" y1="180" x2="700" y2="220"/><line x1="790" y1="180" x2="790" y2="220"/>
+    <line x1="850" y1="180" x2="850" y2="220"/>
+  </g>
+  <text x="160" y="254" font-size="16" fill="#17181C">割り込み 10回:待ちは最小。そのぶん CPU の仕事が増える</text>
+
+  <!-- row on -->
+  <text x="40" y="346" font-size="20" font-weight="700" fill="#17181C">オン</text>
+  <text x="40" y="370" font-size="15" fill="#6F717A">まとめる</text>
+  <line x1="160" y1="360" x2="920" y2="360" stroke="#CFCBC2" stroke-width="2"/>
+  <g fill="#17181C">
+    <rect x="192" y="316" width="16" height="16"/><rect x="252" y="316" width="16" height="16"/><rect x="322" y="316" width="16" height="16"/>
+    <rect x="412" y="316" width="16" height="16"/><rect x="472" y="316" width="16" height="16"/><rect x="552" y="316" width="16" height="16"/>
+    <rect x="632" y="316" width="16" height="16"/><rect x="692" y="316" width="16" height="16"/><rect x="782" y="316" width="16" height="16"/>
+    <rect x="842" y="316" width="16" height="16"/>
+  </g>
+  <g stroke="#FF5A1F" stroke-width="4">
+    <line x1="360" y1="336" x2="360" y2="384"/><line x1="590" y1="336" x2="590" y2="384"/><line x1="880" y1="336" x2="880" y2="384"/>
+  </g>
+  <path d="M200,396 L200,404 L360,404 L360,396" fill="none" stroke="#6F717A" stroke-width="2"/>
+  <text x="280" y="426" font-size="15" fill="#6F717A" text-anchor="middle">少し待ってまとめる</text>
+  <text x="160" y="462" font-size="16" fill="#17181C">割り込み 3回:CPU の仕事は減る。最初のパケットは少し待たされる</text>
+
+  <line x1="160" y1="496" x2="920" y2="496" stroke="#CFCBC2" stroke-width="2"/>
+  <text x="920" y="520" font-size="15" fill="#6F717A" text-anchor="end">時間 →(回数と間隔はイメージ)</text>
+</svg>

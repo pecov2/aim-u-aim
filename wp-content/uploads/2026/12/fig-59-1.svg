@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="48" y="44" font-size="13" fill="#6F717A" font-family="ui-monospace,Menlo,Consolas,monospace">FIG.01 — コアパーキングのオンとオフ(8コアの例)</text>
+<text x="48" y="86" font-size="30" font-weight="900" fill="#17181C">負荷が軽いとき、休むコアがあるかどうか</text>
+<text x="48" y="140" font-size="22" font-weight="700" fill="#17181C">パーキングあり(Windows default)</text>
+<text x="48" y="166" font-size="15" fill="#6F717A">使わないコアを休ませ、電力と発熱を抑える</text>
+<rect x="48" y="190" width="76" height="76" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/><text x="86" y="235" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">稼働</text>
+<rect x="140" y="190" width="76" height="76" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/><text x="178" y="235" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">稼働</text>
+<rect x="232" y="190" width="76" height="76" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/><text x="270" y="235" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="324" y="190" width="76" height="76" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/><text x="362" y="235" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="48" y="282" width="76" height="76" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 5"/><text x="86" y="327" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<rect x="140" y="282" width="76" height="76" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 5"/><text x="178" y="327" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<rect x="232" y="282" width="76" height="76" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 5"/><text x="270" y="327" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<rect x="324" y="282" width="76" height="76" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 5"/><text x="362" y="327" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<text x="520" y="140" font-size="22" font-weight="700" fill="#17181C">パーキングなし(Off)</text>
+<text x="520" y="166" font-size="15" fill="#6F717A">すべてのコアがすぐ仕事を受けられる</text>
+<rect x="520" y="190" width="76" height="76" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/><text x="558" y="235" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">稼働</text>
+<rect x="612" y="190" width="76" height="76" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/><text x="650" y="235" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">稼働</text>
+<rect x="704" y="190" width="76" height="76" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/><text x="742" y="235" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="796" y="190" width="76" height="76" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/><text x="834" y="235" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="520" y="282" width="76" height="76" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/><text x="558" y="327" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="612" y="282" width="76" height="76" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/><text x="650" y="327" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="704" y="282" width="76" height="76" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/><text x="742" y="327" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="796" y="282" width="76" height="76" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/><text x="834" y="327" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="512" y="182" width="376" height="192" rx="14" fill="none" stroke="#FF5A1F" stroke-width="3"/>
+<g font-size="15" fill="#6F717A">
+<rect x="48" y="410" width="22" height="22" rx="5" fill="#17181C"/><text x="80" y="427">稼働: 仕事をしている</text>
+<rect x="260" y="410" width="22" height="22" rx="5" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/><text x="292" y="427">待機: 起きていて、すぐ使える</text>
+<rect x="520" y="410" width="22" height="22" rx="5" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="4 3"/><text x="552" y="427">休止(パーキング): 起きるまで少し待つ</text>
+</g>
+<line x1="48" y1="458" x2="912" y2="458" stroke="#CFCBC2" stroke-width="2"/>
+<text x="48" y="490" font-size="16" fill="#17181C">急に負荷がはねたとき、右は待ちがない。そのかわり電力と発熱は増える</text>
+<text x="48" y="516" font-size="15" fill="#6F717A">※ コアの数と休む数は説明のための例です。実際の数は CPU と電源プランの設定で変わります</text>
+</svg>

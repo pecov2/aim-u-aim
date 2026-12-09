@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="48" y="44" font-size="13" fill="#6F717A" font-family="ui-monospace,Menlo,Consolas,monospace">FIG.02 — 電源モード・電源プラン・ParkControl の関係</text>
+<text x="48" y="86" font-size="30" font-weight="900" fill="#17181C">どこで、何が決まっているか</text>
+
+<text x="48" y="132" font-size="20" font-weight="700" fill="#17181C">A. 電源モードを使う PC(新しい PC に多い)</text>
+<rect x="48" y="150" width="420" height="72" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="68" y="182" font-size="18" font-weight="700" fill="#17181C">電源モード(設定アプリ)</text>
+<text x="68" y="206" font-size="15" fill="#6F717A">最適な電力効率 / バランス / 最適なパフォーマンス</text>
+<rect x="48" y="234" width="420" height="72" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="68" y="266" font-size="18" font-weight="700" fill="#17181C">土台:「バランス」のプラン</text>
+<text x="68" y="290" font-size="15" fill="#6F717A">モードはこの上に重なり、パーキングの値も変える</text>
+
+<text x="500" y="132" font-size="20" font-weight="700" fill="#17181C">B. 独自のプランを有効にした PC</text>
+<rect x="500" y="150" width="412" height="72" rx="12" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="520" y="182" font-size="18" font-weight="700" fill="#6F717A">電源モード: 選べなくなる</text>
+<text x="520" y="206" font-size="15" fill="#6F717A">戻すには電源オプションで「バランス」を選ぶ</text>
+<rect x="500" y="234" width="412" height="72" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="520" y="266" font-size="18" font-weight="700" fill="#17181C">高パフォーマンス / Bitsum HP など</text>
+<text x="520" y="290" font-size="15" fill="#6F717A">プランそのものの値で動く</text>
+
+<rect x="48" y="350" width="864" height="80" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="72" y="384" font-size="20" font-weight="700" fill="#17181C">ParkControl が変えるもの</text>
+<text x="72" y="412" font-size="15" fill="#6F717A">A ならモードごとの重ね設定、B ならそのプランの、パーキングと周波数の値(設定はプランに保存される)</text>
+<g stroke="#17181C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<line x1="258" y1="344" x2="258" y2="314"/><polyline points="248,326 258,312 268,326"/>
+<line x1="706" y1="344" x2="706" y2="314"/><polyline points="696,326 706,312 716,326"/>
+</g>
+<text x="48" y="472" font-size="16" font-weight="700" fill="#17181C">Ryzen 9 X3D(2CCD)の場合</text>
+<text x="48" y="498" font-size="15" fill="#6F717A">AMD のチップセットドライバーが、ゲーム中に V-Cache のない側のコアを休ませる。</text>
+<text x="48" y="520" font-size="15" fill="#6F717A">プランは「バランス」のまま使い、ParkControl でパーキングを止めない</text>
+</svg>

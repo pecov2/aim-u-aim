@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#17181C"/>
+    </marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#FF5A1F"/>
+    </marker>
+  </defs>
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="40" y="40" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#6F717A">FIG.01 — RECEIVE-SIDE SCALING</text>
+  <text x="40" y="82" font-size="30" font-weight="900" fill="#17181C">受信の処理を、接続ごとにコアへ分ける</text>
+
+  <!-- left panel -->
+  <rect x="40" y="108" width="420" height="340" rx="14" fill="#F4F2EE"/>
+  <text x="60" y="140" font-size="20" font-weight="700" fill="#17181C">RSS 無効</text>
+  <rect x="150" y="160" width="200" height="56" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="250" y="195" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">NIC(受信)</text>
+  <path d="M190,216 C190,290 103,290 103,352" fill="none" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+  <path d="M230,216 C230,295 108,295 108,352" fill="none" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+  <path d="M270,216 C270,300 113,300 113,352" fill="none" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+  <path d="M310,216 C310,305 118,305 118,352" fill="none" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="60" y="356" width="90" height="66" rx="8" fill="#CFCBC2" stroke="#17181C" stroke-width="2"/>
+  <text x="105" y="386" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">コア0</text>
+  <text x="105" y="408" font-size="15" fill="#17181C" text-anchor="middle">混雑</text>
+  <rect x="160" y="356" width="90" height="66" rx="8" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="205" y="394" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">コア1</text>
+  <rect x="260" y="356" width="90" height="66" rx="8" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="305" y="394" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">コア2</text>
+  <rect x="360" y="356" width="90" height="66" rx="8" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="405" y="394" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">コア3</text>
+
+  <!-- right panel -->
+  <rect x="500" y="108" width="420" height="340" rx="14" fill="#F4F2EE"/>
+  <text x="520" y="140" font-size="20" font-weight="700" fill="#17181C">RSS 有効</text>
+  <rect x="610" y="160" width="200" height="56" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="710" y="195" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">NIC(受信)</text>
+  <rect x="580" y="242" width="260" height="50" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="710" y="273" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">ハッシュ → 振り分け表</text>
+  <line x1="710" y1="216" x2="710" y2="238" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="600" y1="292" x2="565" y2="352" stroke="#FF5A1F" stroke-width="3" marker-end="url(#ao)"/>
+  <line x1="660" y1="292" x2="665" y2="352" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="760" y1="292" x2="765" y2="352" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="820" y1="292" x2="860" y2="352" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="520" y="356" width="90" height="66" rx="8" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+  <text x="565" y="386" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">コア0</text>
+  <text x="565" y="408" font-size="15" fill="#17181C" text-anchor="middle">ゲーム</text>
+  <rect x="620" y="356" width="90" height="66" rx="8" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="665" y="386" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">コア1</text>
+  <text x="665" y="408" font-size="15" fill="#17181C" text-anchor="middle">DL</text>
+  <rect x="720" y="356" width="90" height="66" rx="8" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="765" y="386" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">コア2</text>
+  <text x="765" y="408" font-size="15" fill="#17181C" text-anchor="middle">配信</text>
+  <rect x="820" y="356" width="90" height="66" rx="8" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="865" y="386" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">コア3</text>
+  <text x="865" y="408" font-size="15" fill="#17181C" text-anchor="middle">同期</text>
+
+  <text x="40" y="482" font-size="17" font-weight="700" fill="#17181C">同じ接続はいつも同じコアで処理される</text>
+  <text x="40" y="510" font-size="15" fill="#6F717A">ゲームの通信は1つの接続なので、RSS で分けても速くはならない。効くのは大量の受信が重なるとき。</text>
+</svg>

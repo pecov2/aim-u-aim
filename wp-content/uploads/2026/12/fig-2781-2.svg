@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <text x="48" y="44" font-size="13" fill="#6F717A" font-family="monospace">FIG.02 — カクつきがメモリ不足かどうかの見分け方</text>
+  <text x="48" y="86" font-size="30" font-weight="900" fill="#17181C">ゲーム中のカクつき、メモリのせい?</text>
+
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+    <rect x="48" y="124" width="430" height="110" rx="10" fill="#F4F2EE"/>
+    <rect x="48" y="300" width="430" height="110" rx="10" fill="#F4F2EE"/>
+  </g>
+  <text x="70" y="160" font-size="19" font-weight="700" fill="#17181C">① カクつく瞬間、「利用可能」が</text>
+  <text x="70" y="186" font-size="19" font-weight="700" fill="#17181C">　 ほとんど残っていない?</text>
+  <text x="70" y="214" font-size="15" fill="#6F717A">　 または「コミット済み」が上限に近い</text>
+  <text x="70" y="336" font-size="19" font-weight="700" fill="#17181C">② 同じ瞬間に「ハードフォールト/秒」</text>
+  <text x="70" y="362" font-size="19" font-weight="700" fill="#17181C">　 とディスクの読み書きが跳ね上がる?</text>
+  <text x="70" y="390" font-size="15" fill="#6F717A">　 リソースモニター →「メモリ」タブ</text>
+
+  <g stroke="#17181C" stroke-width="2" fill="none" stroke-linejoin="round">
+    <path d="M263 234 L263 292"/><path d="M255 282 L263 294 L271 282"/>
+  </g>
+  <text x="277" y="270" font-size="16" fill="#6F717A">はい</text>
+
+  <g stroke="#CFCBC2" stroke-width="2" fill="none" stroke-linejoin="round">
+    <path d="M478 178 L560 178"/><path d="M550 170 L562 178 L550 186"/>
+    <path d="M478 340 L524 340 L524 178"/>
+  </g>
+  <text x="488" y="166" font-size="16" fill="#6F717A">いいえ</text>
+  <text x="488" y="330" font-size="16" fill="#6F717A">いいえ</text>
+
+  <rect x="566" y="110" width="346" height="168" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="588" y="146" font-size="20" font-weight="700" fill="#17181C">メモリ以外を疑う</text>
+  <text x="588" y="180" font-size="16" fill="#17181C">・ドライバーの遅延 → LatencyMon</text>
+  <text x="588" y="208" font-size="16" fill="#17181C">・GPU / CPU の使用率が 100% 近い</text>
+  <text x="588" y="236" font-size="16" fill="#17181C">・温度、電源設定、常駐ソフト</text>
+  <text x="588" y="264" font-size="15" fill="#6F717A">ISLC を入れても変わらない可能性が高い</text>
+
+  <g stroke="#FF5A1F" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M263 410 L263 440 L540 440 L540 400 L558 400"/><path d="M548 392 L560 400 L548 408"/>
+  </g>
+  <text x="277" y="432" font-size="16" fill="#FF5A1F">はい</text>
+
+  <rect x="566" y="316" width="346" height="168" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+  <text x="588" y="352" font-size="20" font-weight="700" fill="#FF5A1F">メモリ不足の可能性が高い</text>
+  <text x="588" y="386" font-size="16" fill="#17181C">・同時に開くアプリを減らす</text>
+  <text x="588" y="414" font-size="16" fill="#17181C">・ページファイルを自動管理に戻す</text>
+  <text x="588" y="442" font-size="16" fill="#17181C">・メモリを増設する(根本の対処)</text>
+  <text x="588" y="470" font-size="15" fill="#6F717A">ISLC は増設までのつなぎとして試す程度</text>
+
+  <text x="48" y="524" font-size="15" fill="#6F717A">※ ② だけが多いときは、ゲームがファイルを読み込んでいるだけのこともあります(本文参照)</text>
+</svg>

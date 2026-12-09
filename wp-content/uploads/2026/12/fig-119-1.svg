@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="44" font-size="13" fill="#6F717A" font-family="monospace">FIG.01 — ISR・DPC が長引くと、何が待たされるか</text>
+  <text x="48" y="86" font-size="30" font-weight="900" fill="#17181C">割り込みの処理が長いと、ゲームと音声が待つ</text>
+
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+    <rect x="48" y="140" width="160" height="80" rx="10" fill="#F4F2EE"/>
+    <rect x="258" y="140" width="180" height="80" rx="10" fill="#FFFFFF"/>
+    <rect x="488" y="140" width="200" height="80" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+    <rect x="738" y="140" width="174" height="80" rx="10" fill="#17181C"/>
+  </g>
+  <text x="128" y="176" font-size="20" font-weight="700" fill="#17181C" text-anchor="middle">機器</text>
+  <text x="128" y="202" font-size="14" fill="#6F717A" text-anchor="middle">LAN・GPU・USB 等</text>
+  <text x="348" y="176" font-size="20" font-weight="700" fill="#17181C" text-anchor="middle">ISR</text>
+  <text x="348" y="202" font-size="15" fill="#6F717A" text-anchor="middle">割り込みの最初の処理</text>
+  <text x="588" y="176" font-size="20" font-weight="700" fill="#FF5A1F" text-anchor="middle">DPC</text>
+  <text x="588" y="202" font-size="15" fill="#6F717A" text-anchor="middle">後回しにした続きの処理</text>
+  <text x="825" y="176" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">ゲーム・音声</text>
+  <text x="825" y="202" font-size="15" fill="#CFCBC2" text-anchor="middle">ふつうのスレッド</text>
+
+  <g stroke="#17181C" stroke-width="2" fill="none" stroke-linejoin="round">
+    <path d="M208 180 L250 180"/><path d="M242 172 L254 180 L242 188"/>
+    <path d="M438 180 L480 180"/><path d="M472 172 L484 180 L472 188"/>
+    <path d="M688 180 L730 180"/><path d="M722 172 L734 180 L722 188"/>
+  </g>
+  <text x="233" y="128" font-size="14" fill="#6F717A" text-anchor="middle">割り込み</text>
+
+  <!-- ドライバーの範囲 -->
+  <path d="M258 236 L258 252 L688 252 L688 236" stroke="#CFCBC2" stroke-width="2" fill="none"/>
+  <text x="473" y="278" font-size="16" fill="#6F717A" text-anchor="middle">どちらも機器のドライバーが実行する(優先度が高い)</text>
+
+  <!-- timeline -->
+  <text x="48" y="336" font-size="18" font-weight="700" fill="#17181C">1つの CPU コアの時間の使い方(例)</text>
+  <line x1="48" y1="400" x2="912" y2="400" stroke="#CFCBC2" stroke-width="2"/>
+  <rect x="48" y="360" width="150" height="34" fill="#17181C"/>
+  <rect x="198" y="360" width="40" height="34" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <rect x="238" y="360" width="330" height="34" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+  <rect x="568" y="360" width="344" height="34" fill="#17181C"/>
+  <text x="123" y="383" font-size="15" fill="#FFFFFF" text-anchor="middle">ゲーム</text>
+  <text x="218" y="383" font-size="14" fill="#17181C" text-anchor="middle">ISR</text>
+  <text x="403" y="383" font-size="15" font-weight="700" fill="#FF5A1F" text-anchor="middle">長い DPC(この間ゲームは待つ)</text>
+  <text x="740" y="383" font-size="15" fill="#FFFFFF" text-anchor="middle">ゲーム再開</text>
+  <text x="912" y="424" font-size="15" fill="#6F717A" text-anchor="end">時間 →</text>
+
+  <rect x="48" y="448" width="864" height="64" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+  <text x="72" y="478" font-size="18" font-weight="700" fill="#17181C">LatencyMon は ISR・DPC の実行時間を測り、</text>
+  <text x="72" y="502" font-size="18" font-weight="700" fill="#17181C">どのドライバー(例: ndis.sys、nvlddmkm.sys)が長かったかを表示する</text>
+</svg>

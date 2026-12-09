@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="44" font-size="13" fill="#6F717A" font-family="monospace">FIG.02 — タイマー解像度の要求はどこまで届くか</text>
+  <text x="48" y="86" font-size="30" font-weight="900" fill="#17181C">Windows 10 2004 から、効く範囲が変わった</text>
+
+  <!-- column 1 -->
+  <rect x="48" y="122" width="270" height="330" rx="12" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+  <text x="183" y="160" font-size="20" font-weight="700" fill="#17181C" text-anchor="middle">Windows 10 1909 以前</text>
+  <rect x="78" y="186" width="210" height="46" rx="8" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="183" y="216" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ISLC が要求</text>
+  <path d="M183 236 L183 270" stroke="#17181C" stroke-width="2"/>
+  <path d="M175 262 L183 274 L191 262" stroke="#17181C" stroke-width="2" fill="none"/>
+  <rect x="78" y="280" width="210" height="46" rx="8" fill="#17181C"/>
+  <text x="183" y="310" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">PC 全体が細かく</text>
+  <text x="183" y="364" font-size="16" fill="#6F717A" text-anchor="middle">ゲームにも同じ刻みが</text>
+  <text x="183" y="388" font-size="16" fill="#6F717A" text-anchor="middle">適用されていた</text>
+
+  <!-- column 2 -->
+  <rect x="345" y="122" width="270" height="330" rx="12" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+  <text x="480" y="160" font-size="20" font-weight="700" fill="#17181C" text-anchor="middle">Windows 10 2004 以降</text>
+  <rect x="375" y="186" width="210" height="46" rx="8" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="480" y="216" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ISLC が要求</text>
+  <path d="M480 236 L480 270" stroke="#17181C" stroke-width="2"/>
+  <path d="M472 262 L480 274 L488 262" stroke="#17181C" stroke-width="2" fill="none"/>
+  <rect x="375" y="280" width="210" height="46" rx="8" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+  <text x="480" y="310" font-size="18" font-weight="700" fill="#FF5A1F" text-anchor="middle">要求したプロセスだけ</text>
+  <text x="480" y="364" font-size="16" fill="#6F717A" text-anchor="middle">要求していないプロセスは</text>
+  <text x="480" y="388" font-size="16" fill="#6F717A" text-anchor="middle">既定の刻みのまま(保証なし)</text>
+
+  <!-- column 3 -->
+  <rect x="642" y="122" width="270" height="330" rx="12" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+  <text x="777" y="160" font-size="20" font-weight="700" fill="#17181C" text-anchor="middle">Windows 11</text>
+  <rect x="672" y="186" width="210" height="46" rx="8" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="777" y="216" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">最小化・隠れた窓</text>
+  <path d="M777 236 L777 270" stroke="#17181C" stroke-width="2"/>
+  <path d="M769 262 L777 274 L785 262" stroke="#17181C" stroke-width="2" fill="none"/>
+  <rect x="672" y="280" width="210" height="46" rx="8" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="777" y="310" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">要求が守られない場合も</text>
+  <text x="777" y="364" font-size="16" fill="#6F717A" text-anchor="middle">見えない・聞こえない窓の</text>
+  <text x="777" y="388" font-size="16" fill="#6F717A" text-anchor="middle">プロセスは既定に戻りうる</text>
+
+  <text x="48" y="500" font-size="16" fill="#6F717A">出典: Microsoft Learn「timeBeginPeriod function」の説明をもとに作図</text>
+</svg>

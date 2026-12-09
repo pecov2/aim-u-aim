@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="44" font-size="13" fill="#6F717A" font-family="ui-monospace,Menlo,Consolas,monospace">FIG.01 — NVIDIA のドライバー設定が決まる順番</text>
+  <text x="48" y="86" font-size="30" font-weight="900" fill="#17181C">グローバルより、ゲーム別のプロファイルが優先</text>
+
+  <!-- layer 3: in-game -->
+  <rect x="48" y="120" width="560" height="104" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="2" stroke-dasharray="8 6" stroke-linejoin="round"/>
+  <text x="72" y="158" font-size="22" font-weight="700" fill="#17181C">③ ゲーム内の設定</text>
+  <text x="72" y="188" font-size="16" fill="#6F717A">垂直同期・fps 上限・Reflex など</text>
+  <text x="72" y="210" font-size="16" fill="#6F717A">ドライバー側が「アプリの設定を使用」ならこれが効く</text>
+
+  <!-- layer 2: game profile (emphasis) -->
+  <rect x="48" y="244" width="560" height="104" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3" stroke-linejoin="round"/>
+  <text x="72" y="282" font-size="22" font-weight="700" fill="#17181C">② ゲームごとのプロファイル</text>
+  <text x="72" y="312" font-size="16" fill="#6F717A">NVIDIA App「プログラム設定」/ Inspector のゲーム名</text>
+  <text x="72" y="334" font-size="16" fill="#6F717A">値を決めた項目はグローバルより優先</text>
+
+  <!-- layer 1: global -->
+  <rect x="48" y="368" width="560" height="104" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+  <text x="72" y="406" font-size="22" font-weight="700" fill="#17181C">① グローバルプロファイル</text>
+  <text x="72" y="436" font-size="16" fill="#6F717A">NVIDIA App「グローバル設定」/ Inspector の Base Profile</text>
+  <text x="72" y="458" font-size="16" fill="#6F717A">決めていない項目は、この値を引き継ぐ</text>
+
+  <!-- arrow up -->
+  <line x1="648" y1="460" x2="648" y2="268" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+  <polyline points="634,284 648,262 662,284" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <text font-size="18" font-weight="700" fill="#17181C" text-anchor="middle"><tspan x="678" y="334">上</tspan><tspan x="678" y="358">ほ</tspan><tspan x="678" y="382">ど</tspan><tspan x="678" y="406">優</tspan><tspan x="678" y="430">先</tspan></text>
+
+  <!-- notes -->
+  <rect x="704" y="120" width="216" height="352" rx="12" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+  <text x="722" y="156" font-size="18" font-weight="700" fill="#17181C">よくある勘違い</text>
+  <text x="722" y="192" font-size="15" fill="#6F717A">グローバルで</text>
+  <text x="722" y="214" font-size="15" fill="#6F717A">変えたのに効かない</text>
+  <text x="722" y="242" font-size="15" fill="#17181C">→ ②に別の値が</text>
+  <text x="722" y="264" font-size="15" fill="#17181C">　入っていないか確認</text>
+  <text x="722" y="310" font-size="15" fill="#6F717A">NVIDIA App と</text>
+  <text x="722" y="332" font-size="15" fill="#6F717A">Inspector の違い</text>
+  <text x="722" y="360" font-size="15" fill="#17181C">→ 同じ①②を書き換え</text>
+  <text x="722" y="382" font-size="15" fill="#17181C">　最後の保存が有効</text>
+  <text x="722" y="428" font-size="15" fill="#6F717A">Reflex オンなら</text>
+  <text x="722" y="450" font-size="15" fill="#17181C">→ 低遅延モードより優先</text>
+
+  <text x="48" y="510" font-size="15" fill="#6F717A">※ ドライバー側で値を強制すると、ゲーム内の設定を上書きする項目もあります</text>
+</svg>

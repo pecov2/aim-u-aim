@@ -32,7 +32,6 @@ SITE = {
     "author": "AIM UNIVERSITY",
     "per_page": 24,
     "portal": "https://u-aim.com/",                 # u-aim.com のトップ(各サイトの入り口)
-    "tweak": "https://u-aim.com/tweak",              # ゲーミングPC最適化サービスのページ
     "contact": "",                                   # お問い合わせフォームの URL(Google フォームなど)。空ならページに案内だけ出す
     "x": "",                                         # X のアカウント URL(できたら入れる)
     "ga": "",                                        # Google アナリティクスの測定 ID(G-XXXXXXX)
@@ -206,12 +205,6 @@ def product_box(prod):
             f'<a class="pb pb-yahoo" href="{esc(yahoo)}" {rel}>Yahoo!ショッピング</a></div></div></div>')
 
 
-def tweak_banner():
-    return (f'<a class="tweak" href="{esc(SITE["tweak"])}"><span class="tweak-k">SERVICE</span>'
-            '<span class="tweak-t">ゲーミングPC 最適化サービス</span>'
-            '<span class="tweak-d">OS・ドライバー・回線・デバイスの設定を、遠隔でまとめて最適化します。</span>'
-            '<span class="tweak-go">詳しく見る →</span></a>')
-
 
 def embed(url):
     yt = re.search(r"(?:youtube\.com/watch\?v=|youtu\.be/)([\w-]{11})", url)
@@ -259,13 +252,11 @@ def render_body(md, ctx, by_id, posts):
             hits = [q for q in posts if (slug in q[key] if key == "categories" else any(tag_slug(t) == slug for t in q[key]))
                     and q.get("id") != ctx.get("id")][:9]
             return keep('<div class="mini-grid">' + "".join(link_card(q) for q in hits) + "</div>") if hits else ""
-        if kind == "tweak":
-            return keep(tweak_banner())
         if kind == "embed":
             return keep(embed(arg))
         return mm.group(0)
 
-    md = re.sub(r"\{\{(product|card|button|list|tweak|embed)(?:\s+([^}]*))?\}\}", sub, md)
+    md = re.sub(r"\{\{(product|card|button|list|embed)(?:\s+([^}]*))?\}\}", sub, md)
 
     # :::box タイトル … ::: の囲み
     def box(mm):
@@ -320,7 +311,7 @@ def footer():
   <div class="f-about"><a class="logo" href="/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v6M12 16.5v6M1.5 12h6M16.5 12h6" stroke="currentColor" stroke-width="2"/></svg><span>AIM<b>UNIVERSITY</b></span></a>
     <p>{esc(SITE['tagline'])}</p></div>
   <div><h2>SECTIONS</h2><ul>{secs}</ul></div>
-  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="{esc(SITE['tweak'])}">PC最適化サービス</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li>{x}</ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li>{x}</ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="{esc(SITE['portal'])}">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; {datetime.now(JST).year} AIM UNIVERSITY</p></footer>"""
 
@@ -397,7 +388,7 @@ def home(posts):
             continue
         secs += (f'<section class="in sec" id="{k}"><div class="sec-h"><p class="kick">{icon(k)}{v[0]}</p><h2>{v[1]}</h2>'
                  f'<a class="more" href="/{k}/">{len(ps)}本の記事 →</a></div><p class="sec-d">{v[2]}</p>{grid(ps[:4])}</section>')
-    body = hero + lead + guide + secs + f'<section class="in sec">{tweak_banner()}</section>'
+    body = hero + lead + guide + secs
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": SITE["url"] + "/"}
     write("/", page(SITE["name"], body, path="/", extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'))
 
@@ -430,7 +421,6 @@ def post_page(p, posts, by_id):
 </div>
 {src}
 <div class="p-terms">{cats}{tags}</div>
-{tweak_banner()}
 </div></div>
 </article>
 <section class="in sec"><div class="sec-h"><p class="kick">RELATED</p><h2>あわせて読みたい</h2></div>{grid(rel)}</section>"""

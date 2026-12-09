@@ -337,6 +337,34 @@ CSS_V = hashlib.md5(open(os.path.join(ROOT, "assets", "style.css"), "rb").read()
 
 ACTIVE = set(SECTIONS)   # 記事が1本以上あるセクション(build で決まる)
 
+# AIM UNIVERSITY のツール(app.u-aim.com)。記事の最後に必ず案内し、関係の深い記事では本文の中でも案内する
+TOOLS = [
+    dict(key="turn", name="振り向き計算・感度変換", en="SENSITIVITY", url="https://app.u-aim.com/aim-turn/", obj="crosshair", color="#FF9BC2",
+         desc="DPI とゲーム内感度から振り向き(cm/360)と eDPI を計算。VALORANT・CS2・Apex・OW2・フォートナイト・R6S の間で、同じ振り向きになる感度に変換できます。",
+         words=["感度", "振り向き", "cm/360", "eDPI", "DPI", "センシ", "ローセンシ", "ハイセンシ", "加速"]),
+    dict(key="mouse", name="マウス診断", en="MOUSE CHECK", url="https://app.u-aim.com/mouse/", obj="mouse", color="#8CCBFF",
+         desc="ブラウザだけで、ポーリングレート(Hz)・チャタリング(クリックの二重入力)・クリック速度・実際の DPI を測れます。",
+         words=["マウス", "ポーリングレート", "チャタリング", "クリック", "ソール", "センサー", "ワイヤレス", "持ち方"]),
+]
+
+
+def tool_scores(text):
+    return {t["key"]: sum(text.count(w) for w in t["words"]) for t in TOOLS}
+
+
+def tool_card(t, big=False):
+    art = (f'<svg viewBox="0 0 160 120" aria-hidden="true"><path d="{illus.blob_path("tool" + t["key"], 80, 62, 62, 52, n=6, wob=.12)}" fill="{t["color"]}"/>'
+           f'{illus._g(80, 62, 0.42, illus.OBJ[t["obj"]]("#fff"))}{illus._g(132, 24, 0.3, illus.sparkle(illus.Y))}</svg>')
+    return (f'<a class="tool{" tool-big" if big else ""}" href="{t["url"]}" rel="noopener"><span class="tool-art">{art}</span>'
+            f'<span class="tool-b"><span class="tool-k">FREE TOOL · {t["en"]}</span><span class="tool-t">{esc(t["name"])}</span>'
+            f'<span class="tool-d">{esc(t["desc"])}</span><span class="tool-go">無料で使う →</span></span></a>')
+
+
+def tools_box(scores):
+    order = sorted(TOOLS, key=lambda t: -scores.get(t["key"], 0))
+    return ('<aside class="tools-box"><p class="tools-h">AIM UNIVERSITY の無料ツール</p><div class="tools">'
+            + "".join(tool_card(t) for t in order) + "</div></aside>")
+
 
 def logo():
     return ('<a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">'
@@ -350,7 +378,7 @@ def header():
     nav = "".join(f'<a href="/{k}/" style="--c:{illus.SEC_COLOR[k]}">{v[1]}</a>' for k, v in SECTIONS.items() if k in ACTIVE)
     return f"""<header class="site"><div class="in">
   {logo()}
-  <nav aria-label="メイン">{nav}<a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+  <nav aria-label="メイン">{nav}<a href="/#tools" style="--c:#FFD84D">ツール</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
 </div></header>"""
 
 
@@ -362,6 +390,7 @@ def footer():
     <p>{esc(SITE['tagline'])}</p></div>
   <div><h2>SECTIONS</h2><ul>{secs}</ul></div>
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li>{x}</ul></div>
+  <div><h2>TOOLS</h2><ul>{"".join(f'<li><a href="{t["url"]}">{esc(t["name"])}</a></li>' for t in TOOLS)}</ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="{esc(SITE['portal'])}">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
 </div><p class="copy">&copy; {datetime.now(JST).year} AIM UNIVERSITY</p></div></footer>"""
 
@@ -446,13 +475,22 @@ def home(posts):
             continue
         secs += (f'<section class="in sec" id="{k}">{sec_head(v[0], v[1], (f"/{k}/", f"{len(ps)}本の記事"), illus.section_badge(k, 64))}'
                  f'<p class="sec-d">{v[2]}</p>{grid(ps[:4])}</section>')
-    body = hero + pick + guide + secs
+    tools = (f'<section class="in sec" id="tools">{sec_head("FREE TOOLS", "AIM UNIVERSITY の無料ツール")}'
+             '<p class="sec-d">感度の計算やマウスのチェックを、ブラウザだけで。インストールは要りません。</p>'
+             f'<div class="tools">{"".join(tool_card(t, True) for t in TOOLS)}</div></section>')
+    body = hero + pick + guide + tools + secs
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": SITE["url"] + "/"}
     write("/", page(SITE["name"], body, path="/", extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'))
 
 
 def post_page(p, posts, by_id):
     h = render_body(p["_md"], p, by_id, posts)
+    scores = tool_scores(p["_md"])
+    best = max(TOOLS, key=lambda t: scores[t["key"]])
+    if scores[best["key"]] >= 3:   # 関係の深い記事では、まとめの前にも1つ案内する
+        idx = h.rfind("<h2")
+        inline = f'<div class="tool-inline">{tool_card(best)}</div>'
+        h = h[:idx] + inline + h[idx:] if idx > 0 else h + inline
     sec = SECTIONS[p["section"]]
     cats = "".join(f'<a href="/archives/category/{esc(c)}/">{esc(CAT_NAMES.get(c, c))}</a>' for c in p["categories"])
     tags = "".join(f'<a href="/archives/tag/{esc(tag_slug(t))}/">#{esc(t)}</a>' for t in p["tags"])
@@ -482,6 +520,7 @@ def post_page(p, posts, by_id):
 <div class="prose">
 {h}
 </div>
+{tools_box(scores)}
 {srcs}
 <div class="p-terms">{cats}{tags}</div>
 </div></div>

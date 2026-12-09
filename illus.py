@@ -1,16 +1,16 @@
 """AIM UNIVERSITY のイラスト(SVG)を描く部品。
 
-太い線(インク色)+ パステルの塗り + やわらかい形(blob)の、手描き風の絵をコードで作る。
+白地に黒の細い線画 + 差し色のオレンジ1色、という落ち着いた編集誌風の絵をコードで作る。
 同じ seed からは毎回同じ絵ができる(ビルドし直しても変わらない)。
 """
 import hashlib, math, random
 
-INK = "#1E1F24"
-Y, P, S, M, L, O = "#FFD84D", "#FF9BC2", "#8CCBFF", "#7FDDB9", "#C9B8FF", "#FF8D5C"
-CREAM = "#FFF6E5"
-PALETTE = [Y, P, S, M, L, O]
-SEC_COLOR = {"pc": M, "fps": P, "network": S, "device": Y, "journal": L}
-SEC_SOFT = {"pc": "#DDF6EC", "fps": "#FFE3EE", "network": "#E0F1FF", "device": "#FFF3C4", "journal": "#EEE8FF"}
+INK = "#17181C"
+AC = "#FF5A1F"          # 差し色(オレンジ)
+PAPER = "#F4F2EE"       # 絵の背景(あたたかいグレー)
+W = "#FFFFFF"
+SW = 3.2                # 線の太さ(200px 四方の絵に対して)
+SEC_LABEL = {"pc": "PC SETTINGS", "fps": "FPS", "network": "NETWORK", "device": "DEVICE", "journal": "JOURNAL"}
 
 
 def rng(seed):
@@ -32,70 +32,60 @@ def blob_path(seed, cx, cy, rx, ry, n=7, wob=0.22):
     return d + "Z"
 
 
-def _g(x, y, s, inner, rot=0):
-    return f'<g transform="translate({x:.1f} {y:.1f}) rotate({rot}) scale({s:.3f})" stroke="{INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">{inner}</g>'
+def _g(x, y, s, inner, rot=0, sw=SW):
+    return (f'<g transform="translate({x:.1f} {y:.1f}) rotate({rot}) scale({s:.3f})" stroke="{INK}" stroke-width="{sw:.2f}" '
+            f'stroke-linecap="round" stroke-linejoin="round" fill="none">{inner}</g>')
 
 
-# ---- もの(原点が中心、だいたい 200x200 の大きさ) ----
-def monitor(c=S, screen="crosshair"):
-    scr = ""
-    if screen == "crosshair":
-        scr = (f'<circle cx="0" cy="-22" r="26" fill="none"/><path d="M0 -62v18M0 0v18M-40 -22h18M22 -22h18" fill="none"/>'
-               f'<circle cx="0" cy="-22" r="4" fill="{INK}"/>')
-    elif screen == "bars":
-        scr = f'<path d="M-46 -2v-20M-28 -2v-34M-10 -2v-26M8 -2v-44M26 -2v-30M44 -2v-50" fill="none" stroke-width="9"/>'
-    return (f'<rect x="-92" y="-82" width="184" height="122" rx="14" fill="#fff"/>'
-            f'<rect x="-78" y="-68" width="156" height="94" rx="6" fill="{c}"/>{scr}'
-            f'<path d="M-14 40l-8 34M14 40l8 34" fill="none"/><path d="M-46 76h92" fill="none"/>')
+# ---- もの(原点が中心、だいたい 200x200 の大きさ)。a = 差し色を入れるか ----
+def monitor(a=True):
+    return (f'<rect x="-92" y="-82" width="184" height="122" rx="6" fill="{W}"/>'
+            f'<rect x="-80" y="-70" width="160" height="98" rx="2"/>'
+            f'<circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/>'
+            f'<circle cx="0" cy="-22" r="4.5" fill="{AC if a else INK}" stroke="none"/>'
+            f'<path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/>')
 
 
-def mouse(c=P):
-    return (f'<path d="M0 -86C44 -86 58 -50 58 -6V28C58 70 30 90 0 90S-58 70 -58 28V-6C-58 -50 -44 -86 0 -86Z" fill="{c}"/>'
-            f'<path d="M0 -86V-22M-58 -12H58" fill="none"/><rect x="-8" y="-60" width="16" height="26" rx="8" fill="#fff"/>')
+def mouse(a=True):
+    return (f'<path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="{W}"/>'
+            f'<path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="{AC if a else W}"/>')
 
 
-def keyboard(c=Y):
-    keys = "".join(f'<rect x="{-96 + 24 * i}" y="{-26 + 22 * j}" width="16" height="14" rx="3" fill="#fff" stroke-width="3.5"/>'
+def keyboard(a=True):
+    keys = "".join(f'<rect x="{-94 + 24 * i}" y="{-26 + 22 * j}" width="16" height="13" rx="2" fill="{AC if (a and i == 2 and j == 1) else W}"/>'
                    for j in range(3) for i in range(8) if not (j == 2 and 2 <= i <= 5))
-    return (f'<rect x="-110" y="-44" width="220" height="92" rx="14" fill="{c}"/>{keys}'
-            f'<rect x="-48" y="18" width="88" height="14" rx="3" fill="#fff" stroke-width="3.5"/>')
+    return (f'<rect x="-110" y="-44" width="220" height="90" rx="6" fill="{W}"/>{keys}'
+            f'<rect x="-46" y="18" width="88" height="13" rx="2" fill="{W}"/>')
 
 
-def headset(c=L):
-    return (f'<path d="M-62 10V-10C-62 -60 -32 -84 0 -84S62 -60 62 -10V10" fill="none" stroke-width="10"/>'
-            f'<rect x="-84" y="-6" width="40" height="66" rx="18" fill="{c}"/><rect x="44" y="-6" width="40" height="66" rx="18" fill="{c}"/>'
-            f'<path d="M-64 58C-60 82 -36 90 -14 88" fill="none"/><circle cx="-10" cy="88" r="7" fill="{INK}"/>')
+def headset(a=True):
+    return (f'<path d="M-62 10V-10C-62 -60 -32 -84 0 -84S62 -60 62 -10V10"/>'
+            f'<rect x="-82" y="-4" width="36" height="62" rx="12" fill="{W}"/><rect x="46" y="-4" width="36" height="62" rx="12" fill="{W}"/>'
+            f'<path d="M-64 56C-60 80 -36 88 -14 86"/><circle cx="-10" cy="86" r="6" fill="{AC if a else INK}" stroke="none"/>')
 
 
-def router(c=S):
-    return (f'<path d="M-44 -70V-6M44 -70V-6" fill="none" stroke-width="7"/>'
-            f'<rect x="-86" y="-8" width="172" height="62" rx="14" fill="{c}"/>'
-            f'<circle cx="-52" cy="24" r="6" fill="{INK}"/><circle cx="-30" cy="24" r="6" fill="#fff"/><circle cx="-8" cy="24" r="6" fill="#fff"/>'
-            f'<path d="M-30 -96a60 60 0 0 1 60 0M-18 -78a34 34 0 0 1 36 0" fill="none" transform="translate(0 6)"/>')
+def router(a=True):
+    return (f'<path d="M-44 -66V-6M44 -66V-6"/>'
+            f'<rect x="-86" y="-8" width="172" height="60" rx="6" fill="{W}"/>'
+            f'<circle cx="-52" cy="22" r="5" fill="{AC if a else INK}" stroke="none"/><circle cx="-32" cy="22" r="5"/><circle cx="-12" cy="22" r="5"/>'
+            f'<path d="M-30 -92a60 60 0 0 1 60 0M-17 -76a32 32 0 0 1 34 0"/>')
 
 
-def chip(c=M):
-    pins = "".join(f'<path d="M{-42 + 21 * i} -74v-16M{-42 + 21 * i} 74v16M-74 {-42 + 21 * i}h-16M74 {-42 + 21 * i}h16" fill="none"/>' for i in range(5))
-    return (f'{pins}<rect x="-74" y="-74" width="148" height="148" rx="16" fill="{c}"/>'
-            f'<rect x="-40" y="-40" width="80" height="80" rx="8" fill="#fff"/><path d="M-18 0h36M0 -18v36" fill="none"/>')
+def chip(a=True):
+    pins = "".join(f'<path d="M{-42 + 21 * i} -72v-14M{-42 + 21 * i} 72v14M-72 {-42 + 21 * i}h-14M72 {-42 + 21 * i}h14"/>' for i in range(5))
+    return (f'{pins}<rect x="-72" y="-72" width="144" height="144" rx="6" fill="{W}"/>'
+            f'<rect x="-36" y="-36" width="72" height="72" rx="2" fill="{AC if a else W}"/>')
 
 
-def crosshair(c=P):
-    return (f'<circle r="78" fill="{c}"/><circle r="50" fill="#fff"/>'
-            f'<path d="M0 -100v44M0 56v44M-100 0h44M56 0h44" fill="none" stroke-width="7"/><circle r="8" fill="{INK}"/>')
+def crosshair(a=True):
+    return (f'<circle r="76" fill="{W}"/><circle r="46"/>'
+            f'<path d="M0 -98v40M0 58v40M-98 0h40M58 0h40"/><circle r="7" fill="{AC if a else INK}" stroke="none"/>')
 
 
-def notebook(c=L):
-    lines = "".join(f'<path d="M-30 {-40 + 24 * i}h66" fill="none" stroke-width="4"/>' for i in range(4))
-    return (f'<rect x="-66" y="-86" width="140" height="176" rx="12" fill="#fff"/><rect x="-66" y="-86" width="30" height="176" rx="10" fill="{c}"/>{lines}')
-
-
-def sparkle(c=Y):
-    return f'<path d="M0 -40C4 -12 12 -4 40 0C12 4 4 12 0 40C-4 12 -12 4 -40 0C-12 -4 -4 -12 0 -40Z" fill="{c}" stroke-width="4"/>'
-
-
-def dot_ring(c=O):
-    return f'<circle r="22" fill="none" stroke="{c}" stroke-width="7" stroke-dasharray="2 12"/>'
+def notebook(a=True):
+    lines = "".join(f'<path d="M-30 {-40 + 24 * i}h64"/>' for i in range(4))
+    return (f'<rect x="-64" y="-84" width="136" height="172" rx="4" fill="{W}"/><path d="M-40 -84V88"/>{lines}'
+            + (f'<path d="M40 -84V-40L50 -50 60 -40V-84" fill="{AC}" stroke="none"/>' if a else ""))
 
 
 OBJ = {"monitor": monitor, "mouse": mouse, "keyboard": keyboard, "headset": headset, "router": router,
@@ -104,55 +94,65 @@ SEC_OBJ = {"pc": ["chip", "monitor"], "fps": ["crosshair", "monitor"], "network"
            "device": ["mouse", "headset", "keyboard"], "journal": ["notebook"]}
 
 
+def _marks(r, w, h, n=3):
+    """余白に置く小さな「+」の目盛り。"""
+    out = ""
+    for _ in range(n):
+        x, y = r.uniform(w * .06, w * .94), r.uniform(h * .1, h * .9)
+        if abs(x - w / 2) < w * .26 and abs(y - h / 2) < h * .34:
+            continue
+        out += f'<path d="M{x - 5:.1f} {y:.1f}h10M{x:.1f} {y - 5:.1f}v10" stroke="{INK}" stroke-width="1.4" opacity=".45"/>'
+    return out
+
+
 def scene(section, seed, w=480, h=300, uid="a"):
-    """記事の絵(写真がない記事のアイキャッチなど)。セクションに合うものを1つ、blob の上に描く。"""
+    """記事の絵(写真がない記事のアイキャッチなど)。セクションに合うものを1つ、線画で描く。"""
     r = rng(seed)
-    soft, col = SEC_SOFT[section], SEC_COLOR[section]
     objs = SEC_OBJ[section]
     obj = objs[r.randrange(len(objs))]
-    fill = PALETTE[r.randrange(len(PALETTE))]
-    if fill == col:
-        fill = PALETTE[(PALETTE.index(fill) + 2) % len(PALETTE)]
-    blob = blob_path(f"{seed}b", w * 0.5, h * 0.54, w * 0.3, h * 0.38)
     s = min(w, h) / 300
-    extra = ""
-    for i in range(r.randint(2, 3)):
-        x, y = r.uniform(w * 0.08, w * 0.92), r.uniform(h * 0.12, h * 0.88)
-        if abs(x - w / 2) < w * 0.24 and abs(y - h / 2) < h * 0.3:
-            x = w * (0.12 if x < w / 2 else 0.88)
-        extra += _g(x, y, s * r.uniform(0.32, 0.5), sparkle(PALETTE[r.randrange(6)]) if i % 2 == 0 else dot_ring(PALETTE[r.randrange(6)]), r.randint(-20, 20))
+    cx, cy = w / 2, h * .53
+    no = int(seed) % 1000 if str(seed).isdigit() else 0
     return (f'<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice">'
-            f'<rect width="{w}" height="{h}" fill="{soft}"/><path d="{blob}" fill="{col}" opacity=".55"/>{extra}'
-            f'{_g(w / 2, h * 0.53, s * 1.0, OBJ[obj](fill), r.randint(-8, 8))}</svg>')
+            f'<rect width="{w}" height="{h}" fill="{PAPER}"/>'
+            f'<path d="M0 {h * .84:.1f}H{w}" stroke="{INK}" stroke-width="1" opacity=".18"/>'
+            f'<circle cx="{cx + w * .08:.1f}" cy="{cy - h * .05:.1f}" r="{h * .3:.1f}" fill="none" stroke="{AC}" stroke-width="{1.6 * s:.2f}"/>'
+            f'{_marks(r, w, h)}'
+            f'<text x="{w * .05:.1f}" y="{h * .13:.1f}" font-family="ui-monospace,Menlo,monospace" font-size="{11 * s:.1f}" letter-spacing="2" fill="{INK}" opacity=".55">{SEC_LABEL[section]} / No.{no:03d}</text>'
+            f'{_g(cx, cy, s * .92, OBJ[obj](True), r.randint(-5, 5), SW / .92)}</svg>')
 
 
 def hero():
-    """トップの大きな絵: モニター・マウス・キーボード・ヘッドセットと飾り。"""
-    w, h = 640, 520
+    """トップの大きな絵: 線画のデスク(モニター・キーボード・マウス・ヘッドセット)。"""
+    w, h = 640, 500
     parts = [
-        f'<path d="{blob_path("hero1", 330, 270, 250, 210, n=8)}" fill="{Y}"/>',
-        f'<path d="{blob_path("hero2", 470, 150, 120, 100)}" fill="{P}" opacity=".9"/>',
-        f'<path d="{blob_path("hero3", 170, 400, 130, 90)}" fill="{S}" opacity=".9"/>',
-        _g(320, 230, 1.35, monitor(M, "crosshair")),
-        _g(300, 420, 0.95, keyboard("#fff"), -3),
-        _g(520, 390, 0.62, mouse(P), 14),
-        _g(120, 200, 0.7, headset(L), -12),
-        _g(560, 90, 0.5, sparkle(Y), 10), _g(90, 70, 0.4, sparkle(S)), _g(610, 250, 0.36, sparkle(M)),
-        _g(70, 330, 0.9, dot_ring(O)), _g(450, 40, 0.8, dot_ring(L)),
+        f'<circle cx="360" cy="205" r="172" fill="none" stroke="{AC}" stroke-width="1.8"/>',
+        f'<path d="M30 452H610" stroke="{INK}" stroke-width="1.6"/>',
+        _g(330, 225, 1.35, monitor(True), 0, 2.2),
+        _g(300, 400, 0.95, keyboard(False), -2, 2.6),
+        _g(515, 392, 0.55, mouse(True), 12, 4.2),
+        _g(112, 300, 0.7, headset(False), -10, 3.4),
+        _marks(rng("hero"), w, h, 7),
+        f'<text x="30" y="34" font-family="ui-monospace,Menlo,monospace" font-size="12" letter-spacing="2" fill="{INK}" opacity=".5">FIG.01 — YOUR SETUP</text>',
     ]
     return f'<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">{"".join(parts)}</svg>'
 
 
 def section_badge(section, size=56):
-    """セクションの丸いバッジ(見出しの横に置く)。"""
+    """セクションの小さな線画アイコン(見出しの横に置く)。"""
     obj = SEC_OBJ[section][0]
     return (f'<svg viewBox="0 0 120 120" width="{size}" height="{size}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">'
-            f'<path d="{blob_path("badge" + section, 60, 60, 54, 52, n=6, wob=.12)}" fill="{SEC_COLOR[section]}"/>'
-            f'{_g(60, 62, 0.34, OBJ[obj]("#fff"))}</svg>')
+            f'<rect x="1" y="1" width="118" height="118" rx="6" fill="{PAPER}"/>'
+            f'{_g(60, 60, 0.36, OBJ[obj](True), 0, 6)}</svg>')
 
 
 def guide_art():
     w, h = 420, 300
     return (f'<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">'
-            f'<path d="{blob_path("guide", 220, 160, 170, 120)}" fill="{M}"/>'
-            f'{_g(230, 150, 0.95, notebook(Y), -6)}{_g(330, 220, 0.55, chip(P), 10)}{_g(110, 90, 0.5, sparkle(S))}{_g(360, 60, 0.42, sparkle(Y))}</svg>')
+            f'<circle cx="236" cy="150" r="118" fill="none" stroke="{AC}" stroke-width="1.6"/>'
+            f'{_g(220, 150, 0.92, notebook(True), -4, 3.2)}{_g(332, 218, 0.5, chip(False), 8, 5)}{_marks(rng("guide"), w, h, 4)}</svg>')
+
+
+def tool_art(obj):
+    return (f'<svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="{PAPER}"/>'
+            f'<circle cx="88" cy="56" r="40" fill="none" stroke="{AC}" stroke-width="1.4"/>{_g(80, 62, 0.4, OBJ[obj](True), 0, 6)}</svg>')

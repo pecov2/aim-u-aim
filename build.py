@@ -193,16 +193,12 @@ def sec_label(key, link=True):
 
 
 def card(p, big=False):
-    """マガジン風の記事カード: 色つきの形の上に絵、大きな「“」、タイトル。"""
-    col = illus.SEC_COLOR[p["section"]]
-    blob = illus.blob_path(f"card{p['id']}", 54, 54, 58, 56, n=6, wob=.12)
-    return (f'<article class="card{" card-big" if big else ""}" style="--c:{col}"><a class="card-a" href="{p["path"]}">'
-            f'<div class="card-art"><svg class="card-blob" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="{blob}"/></svg>'
-            f'{thumb(p, want=768 if big else 480, eager=big)}</div>'
-            f'<div class="card-b"><span class="card-q" aria-hidden="true">“</span>'
+    """編集誌風の記事カード: 写真(またはイラスト)、セクション、タイトル。"""
+    return (f'<article class="card{" card-big" if big else ""}"><a class="card-a" href="{p["path"]}">'
+            f'{thumb(p, want=768 if big else 480, eager=big)}'
+            f'<div class="card-b"><div class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["updated"]}">{fmt_date(p["updated"])}</time></div>'
             f'<h3 class="card-t">{esc(p["title"])}</h3>'
             + (f'<p class="card-d">{esc(p["description"][:90])}…</p>' if big else "") +
-            f'<div class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["date"]}">{fmt_date(p["updated"])}</time></div>'
             '</div></a></article>')
 
 
@@ -353,8 +349,7 @@ def tool_scores(text):
 
 
 def tool_card(t, big=False):
-    art = (f'<svg viewBox="0 0 160 120" aria-hidden="true"><path d="{illus.blob_path("tool" + t["key"], 80, 62, 62, 52, n=6, wob=.12)}" fill="{t["color"]}"/>'
-           f'{illus._g(80, 62, 0.42, illus.OBJ[t["obj"]]("#fff"))}{illus._g(132, 24, 0.3, illus.sparkle(illus.Y))}</svg>')
+    art = illus.tool_art(t["obj"])
     return (f'<a class="tool{" tool-big" if big else ""}" href="{t["url"]}" rel="noopener"><span class="tool-art">{art}</span>'
             f'<span class="tool-b"><span class="tool-k">FREE TOOL · {t["en"]}</span><span class="tool-t">{esc(t["name"])}</span>'
             f'<span class="tool-d">{esc(t["desc"])}</span><span class="tool-go">無料で使う →</span></span></a>')
@@ -368,17 +363,16 @@ def tools_box(scores):
 
 def logo():
     return ('<a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">'
-            f'<path d="{illus.blob_path("logo", 20, 20, 18, 17, n=6, wob=.1)}" fill="{illus.Y}"/>'
-            f'<circle cx="20" cy="20" r="9" fill="#fff" stroke="{illus.INK}" stroke-width="2.6"/>'
-            f'<path d="M20 5v8M20 27v8M5 20h8M27 20h8" stroke="{illus.INK}" stroke-width="2.6" stroke-linecap="round"/>'
-            f'<circle cx="20" cy="20" r="2.4" fill="{illus.INK}"/></svg><span class="logo-t">AIM<b>UNIVERSITY</b></span></a>')
+            f'<circle cx="20" cy="20" r="11" fill="none" stroke="{illus.INK}" stroke-width="2.4"/>'
+            f'<path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="{illus.INK}" stroke-width="2.4" stroke-linecap="round"/>'
+            f'<circle cx="20" cy="20" r="3.2" fill="{illus.AC}"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>')
 
 
 def header():
-    nav = "".join(f'<a href="/{k}/" style="--c:{illus.SEC_COLOR[k]}">{v[1]}</a>' for k, v in SECTIONS.items() if k in ACTIVE)
+    nav = "".join(f'<a href="/{k}/" >{v[1]}</a>' for k, v in SECTIONS.items() if k in ACTIVE)
     return f"""<header class="site"><div class="in">
   {logo()}
-  <nav aria-label="メイン">{nav}<a href="/#tools" style="--c:#FFD84D">ツール</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+  <nav aria-label="メイン">{nav}<a href="/#tools">ツール</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
 </div></header>"""
 
 
@@ -424,8 +418,8 @@ def page(title, body, desc="", path="/", og_type="website", image=None, extra_he
 <link rel="alternate" type="application/rss+xml" title="{SITE['name']}" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v={CSS_V}">
 {ga}{ads}{extra_head}</head>
 <body>
@@ -459,9 +453,9 @@ def home(posts):
     hero = f"""<section class="hero"><div class="in hero-in">
   <div class="hero-txt">
     <p class="hero-k">FPS × PC SETTINGS MAGAZINE</p>
-    <h1 class="hero-t">撃ち勝つ環境は、<br><span class="mk">設定</span>で作る。</h1>
+    <h1 class="hero-t">撃ち勝つ環境は、<br><em>設定</em>で作る。</h1>
     <p class="hero-d">PC設定・回線・デバイスを、勝ちに直結する順番で。理由までわかる、FPSのための教科書です。</p>
-    <div class="hero-nav">{"".join(f'<a href="/{k}/" style="--c:{illus.SEC_COLOR[k]}">{illus.section_badge(k, 40)}<span>{v[1]}</span></a>' for k, v in SECTIONS.items() if k in ACTIVE)}</div>
+    <div class="hero-nav">{"".join(f'<a href="/{k}/" >{illus.section_badge(k, 40)}<span>{v[1]}</span></a>' for k, v in SECTIONS.items() if k in ACTIVE)}</div>
   </div>
   <div class="hero-art">{illus.hero()}</div>
 </div></section>"""

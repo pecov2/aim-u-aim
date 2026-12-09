@@ -516,8 +516,10 @@ def header():
     nav = "".join(f'<a href="/{k}/" >{v[1]}</a>' for k, v in SECTIONS.items() if k in ACTIVE)
     return f"""<header class="site"><div class="in">
   {logo()}
-  <nav aria-label="メイン">{nav}<a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
-</div></header>"""
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  <nav id="gnav" aria-label="メイン">{nav}<a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/games/" class="nav-games">ゲーム図鑑</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<script>(function(){{var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){{h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}}b.addEventListener("click",function(){{t(!h.classList.contains("open"))}});h.querySelectorAll("nav a").forEach(function(a){{a.addEventListener("click",function(){{t(false)}})}});document.addEventListener("keydown",function(e){{if(e.key==="Escape"&&h.classList.contains("open")){{t(false);b.focus()}}}});matchMedia("(min-width:861px)").addEventListener("change",function(m){{if(m.matches)t(false)}})}})();</script>"""
 
 
 def footer():

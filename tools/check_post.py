@@ -61,7 +61,7 @@ def check(path, ids):
     for src in re.findall(r"!\[[^\]]*\]\((/[^)\s]+)\)", body):
         if not os.path.exists(os.path.join(ROOT, src.lstrip("/"))):
             errs.append(f"画像がない: {src}")
-    bad = re.findall(r"\{\{(?!product \d+\}\}|card \d+(?: [^}]*)?\}\}|button \S+ [^}]+\}\}|list (?:cat|tag) \S+\}\}|embed https?://\S+\}\})[^}]*\}\}", body)
+    bad = re.findall(r"\{\{(?!product \d+\}\}|card \d+(?: [^}]*)?\}\}|button \S+ [^}]+\}\}|list (?:cat|tag) \S+\}\}|embed https?://\S+\}\}|partners\}\})[^}]*\}\}", body)
     if bad:
         errs.append(f"書き方の違う部品: {bad[:3]}")
     opens = re.findall(r"(?m)^:::(\w+)", body)

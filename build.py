@@ -711,7 +711,9 @@ def post_page(p, posts, by_id):
     scores = tool_scores(p["_md"])
     best = max(TOOLS, key=lambda t: scores[t["key"]])
     lag = sum(p["_md"].count(w) for w in LAG_WORDS)
-    if p["id"] not in PARTNER_ARTICLES and (p["section"] == "network" or lag >= 4):
+    if "{{partners}}" in p["_md"]:
+        end_partner = ""   # 本文に案内があるので、重ねて出さない
+    elif p["id"] not in PARTNER_ARTICLES and (p["section"] == "network" or lag >= 4):
         # 回線・ラグの記事では、まとめの前にラグ対策ツールを案内する
         idx = h.rfind("<h2")
         h = h[:idx] + partners_box() + h[idx:] if idx > 0 else h + partners_box()

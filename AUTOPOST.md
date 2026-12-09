@@ -66,7 +66,7 @@ sources:
 ```
 
 ## 4. ビルドと確認
-1. `python3 build.py` を実行(エラーが出たら直す。markdown / pyyaml が無ければ `pip install markdown pyyaml --break-system-packages`)。
+1. `python3 build.py` を実行(エラーが出たら直す。markdown / pyyaml / pillow が無ければ `pip install markdown pyyaml pillow --break-system-packages`)。重い JPG/PNG は、ビルドが自動で WebP 版(`.webp`)を作って使う。
 2. `archives/<id>/index.html` ができていて、タイトル・本文・商品ボックスが出ているか確認する。本文に `{{` や `:::` が残っていないか `grep` で確かめる。
 3. `topics.log` の末尾に `YYYY-MM-DD<TAB><id><TAB>テーマ` を1行追加する。
 

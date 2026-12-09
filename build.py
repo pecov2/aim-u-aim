@@ -147,10 +147,40 @@ def thumb_src(p, want=480):
     return im if not best else im[: im.rfind("/") + 1] + os.path.basename(best[1])
 
 
-def thumb(p, cls="thumb", want=480):
+def img_size(src):
+    """画像の幅と高さ(レイアウトのずれを防ぐため img に書く)。読めなければ None。"""
+    try:
+        from PIL import Image
+        with Image.open(os.path.join(ROOT, src.lstrip("/"))) as im:
+            return im.size
+    except Exception:
+        return None
+
+
+def webp(src):
+    """重い JPG/PNG は、軽い WebP 版(同じ場所に .webp を付けた名前)を作ってそちらを使う。作れなければ元の画像のまま。"""
+    if not src or not src.startswith("/wp-content/") or not src.lower().endswith((".jpg", ".jpeg", ".png")):
+        return src
+    full = os.path.join(ROOT, src.lstrip("/"))
+    out = full + ".webp"
+    if not os.path.exists(out):
+        try:
+            if os.path.getsize(full) < 40_000:
+                return src
+            from PIL import Image
+            with Image.open(full) as im:
+                im = im.convert("RGBA") if im.mode in ("P", "LA") else im
+                im.save(out, "WEBP", quality=80, method=6)
+        except Exception:
+            return src
+    return src + ".webp" if os.path.getsize(out) < os.path.getsize(full) * 0.9 else src
+
+
+def thumb(p, cls="thumb", want=480, eager=False):
     src = thumb_src(p, want)
     if src:
-        return f'<div class="{cls}"><img src="{esc(src)}" alt="" loading="lazy" decoding="async"></div>'
+        load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+        return f'<div class="{cls}"><img src="{esc(webp(src))}" alt="" {load} decoding="async"></div>'
     s = p["section"]
     return f'<div class="{cls} thumb-none" data-sec="{s}">{icon(s, "thumb-ico")}<span>{SECTIONS[s][0]}</span></div>'
 
@@ -161,7 +191,7 @@ def sec_label(key, link=True):
 
 
 def card(p, big=False):
-    return (f'<article class="card{" card-big" if big else ""}"><a class="card-a" href="{p["path"]}">{thumb(p, want=768 if big else 480)}'
+    return (f'<article class="card{" card-big" if big else ""}"><a class="card-a" href="{p["path"]}">{thumb(p, want=768 if big else 480, eager=big)}'
             f'<div class="card-b"><div class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["date"]}">{fmt_date(p["date"])}</time></div>'
             f'<h3 class="card-t">{esc(p["title"])}</h3>'
             + (f'<p class="card-d">{esc(p["description"][:80])}…</p>' if big else "") +
@@ -279,6 +309,7 @@ def render_body(md, ctx, by_id, posts):
     # 表は横スクロールできる枠に入れる。画像は遅延読み込み
     h = re.sub(r"<table>", '<div class="tbl"><table>', h).replace("</table>", "</table></div>")
     h = re.sub(r'<img (?![^>]*loading=)', '<img loading="lazy" decoding="async" ', h)
+    h = re.sub(r'(<img [^>]*src=")(/wp-content/[^"]+)"', lambda m: m.group(1) + webp(m.group(2)) + '"', h)
     # 外部リンクは新しいタブ
     h = re.sub(r'<a href="(https?://(?!aim\.u-aim\.com)[^"]+)">', r'<a href="\1" rel="noopener" target="_blank">', h)
     return h
@@ -345,7 +376,8 @@ def page(title, body, desc="", path="/", og_type="website", image=None, extra_he
 <link rel="alternate" type="application/rss+xml" title="{SITE['name']}" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v={CSS_V}">
 {ga}{ads}{extra_head}</head>
 <body>
@@ -405,7 +437,12 @@ def post_page(p, posts, by_id):
     if p["sources"]:
         src = '<section class="sources"><h2>参考にした情報</h2><ul>' + "".join(
             f'<li><a href="{esc(s["url"])}" rel="noopener" target="_blank">{esc(s.get("title") or s["url"])}</a></li>' for s in p["sources"]) + "</ul></section>"
-    hero_img = f'<figure class="p-eye"><img src="{esc(p["image"])}" alt=""></figure>' if p.get("image") else ""
+    hero_img = ""
+    if p.get("image"):
+        src = thumb_src(p, 1000)
+        wh = img_size(src)
+        hero_img = (f'<figure class="p-eye"><img src="{esc(webp(src))}" alt=""' + (f' width="{wh[0]}" height="{wh[1]}"' if wh else "")
+                    + ' fetchpriority="high" decoding="async"></figure>')
     upd = f'<span>更新 <time datetime="{p["updated"]}">{fmt_date(p["updated"])}</time></span>' if p["updated"] != p["date"] else ""
     pr = '<p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p>' if p["products"] or "amzn" in p["_md"] else ""
     body = f"""<article class="post">

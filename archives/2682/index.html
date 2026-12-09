@@ -18,8 +18,9 @@
 <link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=f140c696">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=f85aae30">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "「撃ち負けるのは回線のせい？」MTUを最適化してラグを軽減しよう！", "datePublished": "2025-01-31", "dateModified": "2025-01-31", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2682/", "image": "https://aim.u-aim.com/wp-content/uploads/2025/01/DALL·E-2025-01-31-04.48.43-A-very-simple-and-minimalistic-icon-style-illustration-of-a-Wi-Fi-router-with-signal-waves.-The-design-should-be-ultra-clean-with-no-text-or-labels-.webp"}</script>
 </head>
@@ -36,7 +37,7 @@
   <div class="p-meta"><a class="lbl-a" href="/network/"><span class="lbl" data-sec="network">NETWORK</span></a><span>公開 <time datetime="2025-01-31">2025.01.31</time></span></div>
 </div>
 <div class="in p-wrap"><div class="p-main">
-<figure class="p-eye"><img src="/wp-content/uploads/2025/01/DALL·E-2025-01-31-04.48.43-A-very-simple-and-minimalistic-icon-style-illustration-of-a-Wi-Fi-router-with-signal-waves.-The-design-should-be-ultra-clean-with-no-text-or-labels-.webp" alt=""></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-7c78ea">MTUとは？ゲーマーにとって重要な理由</a></li><li class="toc-2"><a href="#h-f83593">MTUを適切な値に設定するメリット</a></li><li class="toc-2"><a href="#h-dffe52">自分のネット環境の最適なMTUを調べる方法</a></li><li class="toc-3"><a href="#h-861791">主要回線の推奨MTU値一覧</a></li><li class="toc-3"><a href="#h-1f1abc">SpeedGuide.netのMTU Analyzerを使う（簡単）</a></li><li class="toc-3"><a href="#h-d650c8">MTU設定手順（IPv4/IPv6共通）</a></li><li class="toc-3"><a href="#h-ab151e">⚠ 注意点</a></li><li class="toc-3"><a href="#h-461a19">🔧 トラブルシューティング</a></li><li class="toc-3"><a href="#h-c7887a">まとめ</a></li><li class="toc-2"><a href="#h-09bfc4">MTUだけじゃない！通信環境を最適化する方法</a></li><li class="toc-3"><a href="#h-757dd3">ルーターのQoS（Quality of Service）設定を調整する</a></li><li class="toc-3"><a href="#h-528f17">DNS設定をGoogle DNS（8.8.8.8）に変更</a></li><li class="toc-3"><a href="#h-ae4010">ExitLagやGearUP Boosterを利用する</a></li><li class="toc-2"><a href="#h-c7887a_1">まとめ</a></li></ol></details>
+<figure class="p-eye"><img src="/wp-content/uploads/2025/01/DALL·E-2025-01-31-04.48.43-A-very-simple-and-minimalistic-icon-style-illustration-of-a-Wi-Fi-router-with-signal-waves.-The-design-should-be-ultra-clean-with-no-text-or-labels-.webp" alt="" width="1024" height="1024" fetchpriority="high" decoding="async"></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-7c78ea">MTUとは？ゲーマーにとって重要な理由</a></li><li class="toc-2"><a href="#h-f83593">MTUを適切な値に設定するメリット</a></li><li class="toc-2"><a href="#h-dffe52">自分のネット環境の最適なMTUを調べる方法</a></li><li class="toc-3"><a href="#h-861791">主要回線の推奨MTU値一覧</a></li><li class="toc-3"><a href="#h-1f1abc">SpeedGuide.netのMTU Analyzerを使う（簡単）</a></li><li class="toc-3"><a href="#h-d650c8">MTU設定手順（IPv4/IPv6共通）</a></li><li class="toc-3"><a href="#h-ab151e">⚠ 注意点</a></li><li class="toc-3"><a href="#h-461a19">🔧 トラブルシューティング</a></li><li class="toc-3"><a href="#h-c7887a">まとめ</a></li><li class="toc-2"><a href="#h-09bfc4">MTUだけじゃない！通信環境を最適化する方法</a></li><li class="toc-3"><a href="#h-757dd3">ルーターのQoS（Quality of Service）設定を調整する</a></li><li class="toc-3"><a href="#h-528f17">DNS設定をGoogle DNS（8.8.8.8）に変更</a></li><li class="toc-3"><a href="#h-ae4010">ExitLagやGearUP Boosterを利用する</a></li><li class="toc-2"><a href="#h-c7887a_1">まとめ</a></li></ol></details>
 <div class="prose">
 <h2 id="h-7c78ea">MTUとは？ゲーマーにとって重要な理由</h2>
 <p>MTUは <strong>Maximum Transmission Unit</strong> (最大伝送単位)の略称で、ネットワーク経由で一度に送ることができる最大データサイズ(バイト)を指します。</p>
@@ -175,7 +176,7 @@ IPv4とIPv6で <strong>MTU値を統一</strong> することが推奨されて�
 <p class="btn-wrap"><a class="btn" href="/aim/">AIM UNIVERSITY完全版<span>→</span></a></p>
 <p>この記事が役に立った場合は、ぜひ <a href="https://x.com/intent/post?url=https%3A%2F%2Fu-aim.com%2F%3Fp%3D2451&amp;text=%E5%9E%82%E7%9B%B4%E5%90%8C%E6%9C%9F%E3%81%A8%E3%81%AF%EF%BC%9F%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%AA%E3%83%95%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%81%A8%E3%83%87%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%80%90%E5%88%9D%E5%BF%83%E8%80%85%E5%BF%85%E8%A6%8B%E3%80%91&amp;tw_p=tweetbutton" rel="noopener" target="_blank">X</a> などでシェアしてください！</p>
 </div>
-
+/wp-content/uploads/2025/01/DALL·E-2025-01-31-04.48.43-A-very-simple-and-minimalistic-icon-style-illustration-of-a-Wi-Fi-router-with-signal-waves.-The-design-should-be-ultra-clean-with-no-text-or-labels-.webp
 <div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/category/回線/">回線</a></div>
 </div></div>
 </article>

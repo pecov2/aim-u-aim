@@ -6,7 +6,7 @@
   --pc:#c6ff3d; --fps:#ff4d5e; --network:#3dd6ff; --device:#ffb23d; --journal:#b69cff;
   --r:10px; --w:1180px;
   --en:"Chakra Petch",system-ui,sans-serif;
-  --ja:"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;
+  --ja:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:80px}
@@ -237,3 +237,5 @@ footer ul a:hover{color:var(--ac)}
   .prod{grid-template-columns:96px 1fr;gap:14px;padding:16px}
   .f-grid{grid-template-columns:1fr}
 }
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}

@@ -242,7 +242,8 @@ footer ul a:hover{color:var(--ac)}
   .tool,.tool-big{grid-template-columns:96px 1fr;padding:12px}
   .f-grid{grid-template-columns:1fr}
 }
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+/* 「アニメーションを減らす」設定の人には、画面が大きく動くもの(流れる帯・回転・浮き上がり)だけ止める。線を描く・色を塗る・ふわっと出る程度は残す */
+@media (prefers-reduced-motion:reduce){.ticker-in{animation:none!important}.hero-art .ring{animation:draw 1.6s .1s cubic-bezier(.6,0,.2,1) forwards!important}.hero-t span{animation:fade .6s ease both!important}.tf,.tt,.tf:hover,.tt:hover{transform:none!important}}
 
 /* ゴシックの太い見出しで、インパクトを強く */
 .sec-h h2,.list-h h1,.p-head h1,.guide-t,.card-big .card-t,.tool-big .tool-t,.prose h2{letter-spacing:-.02em}
@@ -388,7 +389,7 @@ header nav .nav-lag{color:var(--ac)}
 .js .rv.shown{opacity:1;transform:none;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
 .js .rv.now{transition:none}
 .grid .card.rv.shown:nth-child(2){transition-delay:.06s}.grid .card.rv.shown:nth-child(3){transition-delay:.12s}.grid .card.rv.shown:nth-child(4){transition-delay:.18s}
-@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}.hero-art [pathLength]{stroke-dashoffset:0}.hero-t em{background-size:100% 100%;color:#fff}}
+@media (prefers-reduced-motion:reduce){.js .rv{transform:none}}
 
 /* ---- Hz 比較ツール ---- */
 .tools{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}

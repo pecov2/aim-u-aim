@@ -730,3 +730,43 @@ header nav .nav-lag{color:var(--ac)}
 .tt-tuner{background:var(--paper)}
 .tt-tuner .free{background:var(--ink)}
 @media (max-width:760px){.hero-art{display:none}.hero-in{padding-bottom:20px}}
+
+/* ==== GearUP / ExitLag の案内を見やすく ==== */
+.offer{margin:28px 0 36px;padding:22px 24px;border:2px solid var(--ink);border-radius:6px;background:#fff;box-shadow:8px 8px 0 var(--ac)}
+.offer-top{display:flex;justify-content:space-between;align-items:center}
+.offer-k{font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:.1em;color:var(--ac)}
+.offer-t{margin:6px 0 2px;font-family:var(--hd);font-weight:900;font-size:1.7rem;line-height:1.2}
+.offer-c{margin:0 0 10px;font-weight:800}
+.offer-pts{margin:0 0 16px;padding:0;list-style:none;display:grid;gap:6px}
+.offer-pts li{position:relative;padding-left:24px;font-size:.95rem}
+.offer-pts li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:7px;border-left:3px solid var(--ac);border-bottom:3px solid var(--ac);transform:rotate(-45deg)}
+.offer-btns{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.offer-go{background:var(--ac)!important;border-color:var(--ac)!important;color:#fff!important;font-size:1rem;padding:14px 22px}
+.offer-alt{font-weight:800}
+.offer-note{margin:14px 0 0;font-size:.78rem;color:var(--mute)}
+.prose .offer ul{margin:0 0 16px}
+.lag-series{margin:36px 0;padding:22px 24px;background:var(--paper);border-radius:6px;border-top:4px solid #0E9F6E}
+.ls-k{margin:0;font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:.1em;color:#0E9F6E}
+.ls-h{margin:4px 0 14px;font-weight:900;font-size:1.25rem}
+.ls-lead{display:flex;flex-direction:column;gap:2px;padding:14px 16px;margin-bottom:14px;background:var(--ink);color:#fff!important;border-radius:4px;text-decoration:none!important}
+.ls-lead span{font-size:.82rem;opacity:.8}
+.ls-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ls-list a{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center;text-decoration:none!important;color:var(--ink)!important;font-weight:800;font-size:.86rem;line-height:1.5}
+.ls-list a>img,.ls-list a>svg,.ls-thumb{width:96px;aspect-ratio:16/10;object-fit:cover;border-radius:3px;display:block}
+.ls-list a svg{width:96px;height:auto}
+.ls-list a:hover span{color:var(--ac)}
+.sticky-cta{position:fixed;left:50%;bottom:16px;transform:translate(-50%,140%);z-index:40;display:flex;align-items:center;gap:14px;padding:10px 12px 10px 16px;background:var(--ink);color:#fff;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .3s ease;max-width:calc(100% - 24px)}
+.sticky-cta.on{transform:translate(-50%,0)}
+.sc-t{display:flex;flex-direction:column;font-weight:900;font-size:.95rem;line-height:1.3}
+.sc-t small{font-weight:400;font-size:.72rem;opacity:.75}
+.sticky-cta .btn{background:var(--ac);border-color:var(--ac);color:#fff;white-space:nowrap}
+@media (max-width:760px){.ls-list{grid-template-columns:1fr}.offer{box-shadow:5px 5px 0 var(--ac);padding:18px}.offer-t{font-size:1.4rem}.sc-t small{display:none}}
+.offer{position:relative}
+.offer .partner-pr,.sticky-cta .partner-pr{position:static;display:inline-block}
+.prose .offer p{margin:0}
+.prose .offer .offer-t{margin:6px 0 4px}.prose .offer .offer-c{margin:0 0 12px}
+.prose .offer ul.offer-pts{margin:0 0 18px;padding:0}
+.prose .offer ul.offer-pts li{margin:0}
+.prose .offer .offer-note{margin-top:14px}
+.prose .offer a{text-decoration:none}
+.prose .offer .offer-alt{text-decoration:underline}

@@ -403,6 +403,33 @@ PARTNERS = [
          points=["遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)", "マルチパスで、1本の経路の取りこぼしを防ぐ", "3日間の無料体験(カード登録不要)"]),
 ]
 PARTNER_ARTICLES = {155, 1474, 2763}
+PARTNER_OF = {1474: "gearup", 2763: "gearup", 155: "exitlag"}
+# ラグ対策シリーズ(この順で並べる。まだない記事は飛ばす)
+LAG_SERIES = [1474, 155, 2763, 2777, 2778, 2779]
+
+
+def offer_card(key, where="top"):
+    """GearUP / ExitLag の記事で目立たせる、ひと目でわかる案内。"""
+    pt = next(x for x in PARTNERS if x["key"] == key)
+    other = next(x for x in PARTNERS if x["key"] != key)
+    rel = 'rel="sponsored nofollow noopener" target="_blank"'
+    pts = "".join(f"<li>{esc(x)}</li>" for x in pt["points"])
+    head = "この記事のまとめ" if where == "top" else "まずは無料体験で、自分の回線で比べる"
+    return (f'<aside class="offer offer-{key}"><div class="offer-top"><span class="offer-k">{head}</span><span class="partner-pr">PR</span></div>'
+            f'<p class="offer-t">{esc(pt["name"])}</p><p class="offer-c">{esc(pt["catch"])}</p><ul class="offer-pts">{pts}</ul>'
+            f'<div class="offer-btns"><a class="btn offer-go" href="{esc(pt["url"])}" {rel}>{esc(pt["name"])} を無料で試す<span>→</span></a>'
+            f'<a class="offer-alt" href="/lag/">{esc(other["name"])} との違い →</a></div>'
+            '<p class="offer-note">効果は回線や遊ぶサーバーによって違います。無料体験の間に、使う前と後の Ping とパケットロスを比べてから決めてください。</p></aside>')
+
+
+def lag_series(by_id, current=None):
+    items = [by_id[i] for i in LAG_SERIES if i in by_id and i != current]
+    if not items:
+        return ""
+    lis = "".join(f'<li><a href="{q["path"]}">{thumb(q, "ls-thumb", 300)}<span>{esc(q["title"])}</span></a></li>' for q in items)
+    return ('<aside class="lag-series"><p class="ls-k">SERIES · ラグ・Ping 対策</p><p class="ls-h">ラグ・Ping の悩みを、順番に解決する</p>'
+            '<a class="ls-lead" href="/lag/"><b>GearUP Booster と ExitLag の違いと選び方</b><span>2つを比べて、自分に合う方を無料体験で確かめる →</span></a>'
+            f'<ul class="ls-list">{lis}</ul></aside>')
 LAG_WORDS = ["Ping", "ping", "ラグ", "パケットロス", "回線", "遅延", "サーバー"]
 
 
@@ -693,7 +720,19 @@ def post_page(p, posts, by_id):
         end_partner = partners_box("ラグ対策のおすすめツール")
     else:
         end_partner = ""
-    if scores[best["key"]] >= 3:   # 関係の深い記事では、まとめの前にも1つ案内する
+    offer_end = ""
+    sticky = ""
+    if p["id"] in PARTNER_OF:
+        key = PARTNER_OF[p["id"]]
+        i1 = h.find("<h2")
+        h = h[:i1] + offer_card(key) + h[i1:] if i1 > 0 else offer_card(key) + h
+        offer_end = offer_card(key, "end")
+        pt = next(x for x in PARTNERS if x["key"] == key)
+        sticky = (f'<div class="sticky-cta" id="stickyCta"><span class="partner-pr">PR</span><span class="sc-t">{esc(pt["name"])}<small>{esc(pt["catch"])}</small></span>'
+                  f'<a class="btn" href="{esc(pt["url"])}" rel="sponsored nofollow noopener" target="_blank">無料で試す →</a></div>'
+                  '<script>(function(){var s=document.getElementById("stickyCta");if(!s)return;addEventListener("scroll",function(){s.classList.toggle("on",scrollY>700&&scrollY<document.body.scrollHeight-innerHeight-500)},{passive:true})})();</script>')
+    series = lag_series(by_id, p["id"]) if (p["section"] == "network" or p["id"] in PARTNER_ARTICLES or p["id"] in LAG_SERIES) else ""
+    if scores[best["key"]] >= 3 and p["id"] not in PARTNER_OF:   # 関係の深い記事では、まとめの前にも1つ案内する
         idx = h.rfind("<h2")
         inline = f'<div class="tool-inline">{tool_card(best)}</div>'
         h = h[:idx] + inline + h[idx:] if idx > 0 else h + inline
@@ -714,7 +753,8 @@ def post_page(p, posts, by_id):
         hero_img = (f'<figure class="p-eye"><img src="{esc(webp(isrc))}" alt=""' + (f' width="{wh[0]}" height="{wh[1]}"' if wh else "")
                     + ' fetchpriority="high" decoding="async"></figure>')
     upd = f'<span>更新 <time datetime="{p["updated"]}">{fmt_date(p["updated"])}</time></span>' if p["updated"] != p["date"] else ""
-    pr = '<p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p>' if p["products"] or "amzn" in p["_md"] else ""
+    has_aff = p["products"] or "amzn" in p["_md"] or "{{partners}}" in p["_md"] or "gearupglobal" in p["_md"] or "exitlag.com" in p["_md"] or p["id"] in PARTNER_OF
+    pr = '<p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p>' if has_aff else ""
     tc = toc(h)
     body = f"""<div class="in p-layout"><article class="post p-col">
 <div class="p-head">
@@ -727,13 +767,15 @@ def post_page(p, posts, by_id):
 <div class="prose">
 {h}
 </div>
+{offer_end}
+{series}
 {tuner_box() if p["id"] != TUNER["id"] and p["section"] in ("pc", "fps", "device") else ""}
 {end_partner}
-{tools_box(scores)}
+{tools_box(scores) if p["id"] not in PARTNER_OF else ""}
 {srcs}
 <div class="p-terms">{cats}{tags}</div>
 </div></div>
-</article>{sidebar(posts, p, tc)}</div>
+</article>{sidebar(posts, p, tc)}</div>{sticky}
 <section class="in sec">{sec_head("RELATED", "あわせて読みたい")}{grid(rel)}</section>"""
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "datePublished": p["date"],
           "dateModified": p["updated"], "author": {"@type": "Organization", "name": SITE["author"]},
@@ -829,7 +871,7 @@ def static_page(pg, posts, by_id):
     h = render_body(pg["_md"], pg, by_id, posts)
     tc = toc(h)
     body = (f'<div class="in p-layout"><article class="post p-col"><div class="p-head"><h1>{esc(pg["title"])}</h1></div>'
-            f'<div class="p-wrap"><div class="p-main">{tc}<div class="prose">{h}</div></div></div></article>{sidebar(posts, None, tc)}</div>')
+            f'<div class="p-wrap"><div class="p-main">{tc}<div class="prose">{h}</div>{lag_series(by_id) if pg["path"] == "/lag/" else ""}</div></div></article>{sidebar(posts, None, tc)}</div>')
     return page(pg["title"], body, pg.get("description", ""), pg["path"])
 
 

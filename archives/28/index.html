@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=861b2f4c">
+<link rel="stylesheet" href="/assets/style.css?v=e783b083">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "NVIDIA Profile Inspectorの使い方｜入手先・設定の優先順位とバックアップ", "datePublished": "2023-04-04", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/28/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/04/Nvidia-Profile-Inspector-1024x577-1.jpg"}</script>
 </head>
@@ -56,7 +56,7 @@
 <a class="lc" href="/archives/14/"><span class="lc-label">NVIDIAコントロールパネルとNVIDIA Appの設定はこちら</span><div class="lc-thumb"><img src="/wp-content/uploads/2023/04/00-300x219.jpg" alt="" loading="lazy" decoding="async"></div><span class="lc-b"><span class="lc-t">NVIDIAコントロールパネルの設定はNVIDIA Appへ｜FPS向けの項目と場所</span><span class="lc-d">旧NVIDIAコントロールパネルは2026年5月に提供終了し、設定はNVIDIA Appに移りました。FPSで効く低遅延モードや電源管理モー…</span><span class="lc-more">READ MORE →</span></span></a>
 <h2 id="h-4155f2">設定はどれが優先される？ グローバル・ゲーム別・ゲーム内</h2>
 <p>Inspector を開くと、まず迷うのが「どこで変えた値が実際に効くのか」です。ドライバーの設定は、次の3つの層で決まります。</p>
-<p><img loading="lazy" decoding="async" alt="グローバルプロファイル、ゲームごとのプロファイル、ゲーム内設定の3層と、どれが優先されるかを示した図" src="/wp-content/uploads/2026/12/fig-28-1.svg" /></p>
+<figure class="fig"><img loading="lazy" decoding="async" alt="グローバルプロファイル、ゲームごとのプロファイル、ゲーム内設定の3層と、どれが優先されるかを示した図" src="/wp-content/uploads/2026/12/fig-28-1.svg" /><figcaption class="fig-hint">タップで拡大</figcaption></figure>
 <p class="cap">ゲーム別のプロファイルで決めた値は、グローバルの値より優先されます</p>
 
 <ol>
@@ -81,7 +81,7 @@
 </div>
 <h2 id="h-0658c1">先にバックアップ、次にゲームごとの設定を変える</h2>
 <p>変える前に、今の状態を書き出します。これがあれば、何をしても元に戻せます。</p>
-<p><img loading="lazy" decoding="async" alt="書き出し、1項目だけ変更、適用、計測、残すか戻すかの流れを示した図" src="/wp-content/uploads/2026/12/fig-28-2.svg" /></p>
+<figure class="fig"><img loading="lazy" decoding="async" alt="書き出し、1項目だけ変更、適用、計測、残すか戻すかの流れを示した図" src="/wp-content/uploads/2026/12/fig-28-2.svg" /><figcaption class="fig-hint">タップで拡大</figcaption></figure>
 <p class="cap">変更は1項目ずつ。差が出なければ戻す</p>
 
 <ol>
@@ -212,5 +212,11 @@
   Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
 })();
 </script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt;var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
 </body>
 </html>

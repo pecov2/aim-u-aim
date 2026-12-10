@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=861b2f4c">
+<link rel="stylesheet" href="/assets/style.css?v=e783b083">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ParkControlの使い方｜CPUコアパーキングの設定・効果と元に戻す方法", "datePublished": "2023-04-07", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/59/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/04/parkcontrol_screenshot.png"}</script>
 </head>
@@ -47,7 +47,7 @@
 <p>この記事では、コアパーキングの仕組み、ParkControl の設定手順、効果の確かめ方、元に戻す方法を順に説明します。</p>
 <h2 id="h-5832b0">コアパーキングとは：コアを「駐車」させて電力を抑える仕組み</h2>
 <p>コアパーキングは、Windows の電源管理の機能の1つです。負荷が軽いときに一部の CPU コアを「駐車(park)」させて仕事を割り当てず、消費電力と発熱を抑えます。どれだけのコアを起こしておくかは、電源プランの中の「最小で起きているコアの割合」などの設定で決まります。</p>
-<p><img loading="lazy" decoding="async" alt="コアパーキングがオンのときとオフのときで、起きているコアと休んでいるコアの数を比べた図" src="/wp-content/uploads/2026/12/fig-59-1.svg" /></p>
+<figure class="fig"><img loading="lazy" decoding="async" alt="コアパーキングがオンのときとオフのときで、起きているコアと休んでいるコアの数を比べた図" src="/wp-content/uploads/2026/12/fig-59-1.svg" /><figcaption class="fig-hint">タップで拡大</figcaption></figure>
 <p class="cap">パーキングを止めると、負荷が軽いときもすべてのコアが仕事を受けられる状態になります</p>
 
 <p>ゲーム中に気になるのは、休んでいたコアが起きるまでのわずかな待ち時間です。負荷が急にはねたとき、使えるコアが一瞬足りないと、フレームの処理が遅れることがあります。パーキングを止めればこの待ちはなくなりますが、そのぶん電力と発熱は増えます。</p>
@@ -96,7 +96,7 @@
 <p>ParkControl の設定は、Windows の電源プランそのものに保存されます。つまり ParkControl を常駐させなくても設定は残り、アンインストールしても、変えたプランの値はそのままです。戻すときは、後で説明する「Restore defaults」を使います。</p>
 <h2 id="h-0e44f8">設定の前に：Windows 11の電源モードとの関係</h2>
 <p>いまの Windows 11 では、電源プランを選ぶ代わりに「電源モード」を使う PC が増えています。電源モードは「バランス」のプランの上に重ねて動く仕組みで、モードごとにパーキングの値も変わります。</p>
-<p><img loading="lazy" decoding="async" alt="Windows 11 の電源モード、電源プラン、ParkControl がそれぞれどこを変えるかを示した図" src="/wp-content/uploads/2026/12/fig-59-2.svg" /></p>
+<figure class="fig"><img loading="lazy" decoding="async" alt="Windows 11 の電源モード、電源プラン、ParkControl がそれぞれどこを変えるかを示した図" src="/wp-content/uploads/2026/12/fig-59-2.svg" /><figcaption class="fig-hint">タップで拡大</figcaption></figure>
 <p class="cap">電源モードは「バランス」のプランの上に重なる。独自のプランを有効にすると、電源モードは選べなくなります</p>
 
 <p>電源モードは、[設定] → [システム] → <a href="デスクトップでは [電源]">電源とバッテリー</a>→ [電源モード] で、「最適な電力効率」「バランス」「最適なパフォーマンス」から選びます。Microsoft によると、独自の電源プランを使っているとこの電源モードは変えられず、コントロールパネルの電源オプションで「バランス」を選び直す必要があります。</p>
@@ -209,5 +209,11 @@
   Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
 })();
 </script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt;var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
 </body>
 </html>

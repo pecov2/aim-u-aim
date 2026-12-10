@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=861b2f4c">
+<link rel="stylesheet" href="/assets/style.css?v=e783b083">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Receive-Side Scaling(RSS)とは？確認方法とゲームのPingへの影響", "datePublished": "2025-02-20", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2736/"}</script>
 </head>
@@ -44,7 +44,7 @@
 <p>結論から言うと、Receive-Side Scaling(RSS)は「有効になっているか確かめて、有効ならそのままでよい」機能です。オンにしても、ゲームの Ping が目に見えて下がることはありません。</p>
 <p>RSS は、受け取ったデータの処理を複数の CPU コアに分けて、1つのコアに負荷が集中するのを防ぐ仕組みです。効くのは大量のデータを同時に受け取るときで、少ない量をやり取りするゲームの通信ではほとんど差が出ません。この記事では、仕組みと確認方法、切り替え方と元に戻し方をまとめます。</p>
 <h2 id="h-636660">RSS とは何か</h2>
-<p><img loading="lazy" decoding="async" alt="RSS が無効だと受信の処理が1つの CPU コアに集まり、有効だと接続ごとに別のコアへ振り分けられる様子を比べた図" src="/wp-content/uploads/2026/12/fig-2736-1.svg" /></p>
+<figure class="fig"><img loading="lazy" decoding="async" alt="RSS が無効だと受信の処理が1つの CPU コアに集まり、有効だと接続ごとに別のコアへ振り分けられる様子を比べた図" src="/wp-content/uploads/2026/12/fig-2736-1.svg" /><figcaption class="fig-hint">タップで拡大</figcaption></figure>
 <p class="cap">RSS は「接続ごと」に処理するコアを振り分ける</p>
 
 <h3 id="h-03898e">RSS がないとき</h3>
@@ -158,5 +158,11 @@
   Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
 })();
 </script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt;var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
 </body>
 </html>

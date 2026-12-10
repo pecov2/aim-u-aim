@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=861b2f4c">
+<link rel="stylesheet" href="/assets/style.css?v=e783b083">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "NetLimiterの使い方｜ゲーム中のラグを減らす帯域制限と優先度の設定", "datePublished": "2024-12-16", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2570/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/12/images-1.png"}</script>
 </head>
@@ -47,7 +47,7 @@
 <p>反対に、回線そのものが遅い、サーバーが遠い、家族のスマホが回線を使っている、といった原因には効きません。この記事では、仕組みと設定手順、料金、効果の確かめ方と元に戻し方をまとめます。</p>
 <h2 id="h-b25073">なぜ裏の通信でラグが起きるのか</h2>
 <p>家の回線には、一度に流せる量(帯域)の上限があります。大きなダウンロードやアップロードがその上限近くまで使うと、ルーターや回線の途中でデータが順番待ちになります。ゲームの通信は量が少ないものの、少しでも待たされると Ping が上がり、撃ち合いの結果に響きます。</p>
-<p><img loading="lazy" decoding="async" alt="裏のアップデートや同期が回線の帯域を使い切ってゲームの通信が待たされる状態と、NetLimiter でそれらを抑えてゲームの通り道を空けた状態を比べた図" src="/wp-content/uploads/2026/12/fig-2570-1.svg" /></p>
+<figure class="fig"><img loading="lazy" decoding="async" alt="裏のアップデートや同期が回線の帯域を使い切ってゲームの通信が待たされる状態と、NetLimiter でそれらを抑えてゲームの通り道を空けた状態を比べた図" src="/wp-content/uploads/2026/12/fig-2570-1.svg" /><figcaption class="fig-hint">タップで拡大</figcaption></figure>
 <p class="cap">裏の通信を抑えて、ゲームの通り道を空ける(イメージ)</p>
 
 <p>NetLimiter は、こうした裏の通信を PC の側で抑える Windows 用のソフトです。主な機能は次のとおりです。</p>
@@ -209,5 +209,11 @@
   Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
 })();
 </script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt;var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
 </body>
 </html>

@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=861b2f4c">
+<link rel="stylesheet" href="/assets/style.css?v=e783b083">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "スタンバイメモリとは?ゲーム中のメモリ不足とカクつきの見分け方", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2781/"}</script>
 </head>
@@ -51,7 +51,7 @@
 <li>スタンバイ: 今は使っていないが、データやプログラムが残っているキャッシュ</li>
 <li>空き: 何も入っておらず、すぐに使える部分</li>
 </ul>
-<p><img loading="lazy" decoding="async" alt="物理メモリの4つの区分(使用中・変更済み・スタンバイ・空き)と、利用可能・キャッシュ済みがどの区分の合計かを示す図" src="/wp-content/uploads/2026/12/fig-2781-1.svg" /></p>
+<figure class="fig"><img loading="lazy" decoding="async" alt="物理メモリの4つの区分(使用中・変更済み・スタンバイ・空き)と、利用可能・キャッシュ済みがどの区分の合計かを示す図" src="/wp-content/uploads/2026/12/fig-2781-1.svg" /><figcaption class="fig-hint">タップで拡大</figcaption></figure>
 <p>Microsoft の説明では、「利用可能」はスタンバイと空きの合計です。スタンバイはメモリが足りなくなれば解放できる部分なので、利用可能に数えられています。一方、タスクマネージャーの「キャッシュ済み」は、スタンバイと変更済みの合計です。</p>
 <p>ゲームを何本か起動したあとに「空き」が数百MBしかなくても、慌てる必要はありません。空いているメモリをキャッシュとして使い、次に同じファイルを読むときに速くする。Windows はわざとそう動いています。</p>
 <h2 id="h-de8d37">タスクマネージャーとリソースモニターでの見方</h2>
@@ -102,7 +102,7 @@
 </div>
 <h2 id="h-d5da50">メモリ不足かどうかの見分け方</h2>
 <p>いちばん確実なのは、カクつく瞬間の数字を見ることです。ゲームを起動した状態でタスクマネージャーかリソースモニターをもう1枚のモニターに出しておくか、カクついた直後に Alt + Tab で確認します。</p>
-<p><img loading="lazy" decoding="async" alt="カクつく瞬間に「利用可能」とハードフォールトを確かめ、メモリ不足かどうかを判断する流れ図" src="/wp-content/uploads/2026/12/fig-2781-2.svg" /></p>
+<figure class="fig"><img loading="lazy" decoding="async" alt="カクつく瞬間に「利用可能」とハードフォールトを確かめ、メモリ不足かどうかを判断する流れ図" src="/wp-content/uploads/2026/12/fig-2781-2.svg" /><figcaption class="fig-hint">タップで拡大</figcaption></figure>
 <ol>
 <li>カクつく瞬間に「利用可能」がほとんど残っていない、または「コミット済み」が上限に近い。</li>
 <li>同じ瞬間に、ゲームの「ハード フォールト/秒」とディスクの読み書きが大きく増えている。</li>
@@ -166,5 +166,11 @@
   Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
 })();
 </script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt;var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
 </body>
 </html>

@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=861b2f4c">
+<link rel="stylesheet" href="/assets/style.css?v=e783b083">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ネットワークアダプターの詳細設定｜ゲーム向けに見直す項目と元に戻す方法", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2782/"}</script>
 </head>
@@ -55,7 +55,7 @@
 Get-NetAdapterAdvancedProperty -Name &quot;イーサネット&quot; | Export-Csv &quot;$env:USERPROFILE\Desktop\nic-backup.csv&quot; -Encoding UTF8
 </code></pre>
 <h2 id="h-7cbefe">各項目は何をするのか</h2>
-<p><img loading="lazy" decoding="async" alt="ネットワークアダプターの4つの設定が、CPU と NIC のあいだ、LAN ケーブルの両端、ルーターとのあいだのどこで働くかを示した図" src="/wp-content/uploads/2026/12/fig-2782-1.svg" /></p>
+<figure class="fig"><img loading="lazy" decoding="async" alt="ネットワークアダプターの4つの設定が、CPU と NIC のあいだ、LAN ケーブルの両端、ルーターとのあいだのどこで働くかを示した図" src="/wp-content/uploads/2026/12/fig-2782-1.svg" /><figcaption class="fig-hint">タップで拡大</figcaption></figure>
 <p class="cap">4つの設定が働く場所</p>
 
 <h3 id="h-6e3538">省電力イーサネット(Energy Efficient Ethernet)</h3>
@@ -63,7 +63,7 @@ Get-NetAdapterAdvancedProperty -Name &quot;イーサネット&quot; | Export-Csv
 <p>ドライバーによっては、「Green Ethernet」や、ケーブルが抜けたときに電力を下げる項目など、似た省電力の項目が別に並びます。何を省電力にするかはドライバーごとに違うので、説明が見つからない項目は触らないのが無難です。</p>
 <h3 id="h-2b0c83">割り込みモデレーション(Interrupt Moderation)</h3>
 <p>データが届くたびに、アダプターは CPU に「割り込み」で知らせます。割り込みモデレーションは、この知らせをまとめて回数を減らす機能です。Intel は、まとめる度合いを強くすると CPU の負担は減るが、そのぶんパケットを処理するまでの遅れが増える、と説明しています。逆に、まとめるのをやめると遅れは減りますが、CPU の仕事は増えます。</p>
-<p><img loading="lazy" decoding="async" alt="割り込みモデレーションがオフだとパケットごとに CPU へ割り込みが入り、オンだと複数のパケットをまとめて1回の割り込みで知らせることを比べた図" src="/wp-content/uploads/2026/12/fig-2782-2.svg" /></p>
+<figure class="fig"><img loading="lazy" decoding="async" alt="割り込みモデレーションがオフだとパケットごとに CPU へ割り込みが入り、オンだと複数のパケットをまとめて1回の割り込みで知らせることを比べた図" src="/wp-content/uploads/2026/12/fig-2782-2.svg" /><figcaption class="fig-hint">タップで拡大</figcaption></figure>
 <p class="cap">割り込みをまとめるか、1つずつ知らせるか(イメージ)</p>
 
 <h3 id="h-681b22">フロー制御(Flow Control)</h3>
@@ -165,5 +165,11 @@ Get-NetAdapterAdvancedProperty -Name &quot;イーサネット&quot; | Export-Csv
   Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
 })();
 </script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt;var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
 </body>
 </html>

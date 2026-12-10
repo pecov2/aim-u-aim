@@ -231,15 +231,15 @@ footer ul a:hover{color:var(--ac)}
   header nav a{padding:6px 8px;font-size:.8rem}
   .hero-in{padding-top:36px;padding-bottom:40px;gap:20px}
   .hero-nav a{flex-basis:50%}
-  .grid,.grid-side{grid-template-columns:1fr 1fr;gap:28px 14px}
+  .grid,.grid-side{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}
   .card-t{font-size:.88rem}
   .card-big .card-t{font-size:1.3rem}
   .prose{font-size:1rem}
   .prose h2{font-size:1.32rem}
   .lc{grid-template-columns:108px 1fr}.lc-d{display:none}
   .prod{grid-template-columns:92px 1fr;gap:14px;padding:14px}
-  .tools{grid-template-columns:1fr}
-  .tool,.tool-big{grid-template-columns:96px 1fr;padding:12px}
+  .tools{grid-template-columns:minmax(0,1fr)}
+  .tool,.tool-big{grid-template-columns:96px minmax(0,1fr);padding:12px}
   .f-grid{grid-template-columns:1fr}
 }
 /* 「アニメーションを減らす」設定の人には、画面が大きく動くもの(流れる帯・回転・浮き上がり)だけ止める。線を描く・色を塗る・ふわっと出る程度は残す */
@@ -392,7 +392,7 @@ header nav .nav-lag{color:var(--ac)}
 @media (prefers-reduced-motion:reduce){.js .rv{transform:none}}
 
 /* ---- Hz 比較ツール ---- */
-.tools{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.tools{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
 .hz-canvas{display:block;width:100%;border:1px solid var(--ink);border-radius:4px;background:#fff}
 .hz-ctl{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:14px 0 6px}
 .hz-ctl label{font-weight:800;font-size:.88rem;color:var(--ink)}
@@ -444,7 +444,7 @@ header nav .nav-lag{color:var(--ac)}
 .sb-toc li{font-size:.84rem}
 .p-main>.toc{display:none}
 @media (max-width:1080px){
-  .p-layout{grid-template-columns:1fr;gap:0}
+  .p-layout{grid-template-columns:minmax(0,1fr);gap:0}
   .side{padding-top:40px}
   .sb-sticky{display:none}
   .p-main>.toc{display:block}
@@ -814,7 +814,7 @@ header nav .nav-lag{color:var(--ac)}
 .zk-ok{background:#E7F4EC;color:#1E8E5A}.zk-warn{background:#FFF1E0;color:#B35A00}.zk-adv{background:#FBE4E4;color:#B42318}
 .zk-note{margin-top:36px;padding:14px 16px;background:var(--paper);border-radius:6px;font-size:.84rem;color:var(--mute)}
 @media (max-width:1000px){.zk-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:760px){.zk-grid{grid-template-columns:1fr 1fr;gap:10px}.zk-f{top:56px}.zk-ch-ico svg{width:64px}.zk-ch-h h2{font-size:1.4rem}.zk-card{padding:10px}.zk-count{margin-left:0}}
+@media (max-width:760px){.zk-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.zk-f{top:56px}.zk-ch-ico svg{width:64px}.zk-ch-h h2{font-size:1.4rem}.zk-card{padding:10px}.zk-count{margin-left:0}}
 
 /* ==== FPSゲーム図鑑(/games/) ==== */
 .gm-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px;align-items:start}
@@ -871,3 +871,20 @@ header nav .nav-lag{color:var(--ac)}
 @media (max-width:640px){header.site nav{--hh:58px;top:58px}}
 @media (min-width:641px) and (max-width:860px){header.site nav{top:66px}}
 @media (max-width:860px){header.site.open{backdrop-filter:none;-webkit-backdrop-filter:none;background:#fff}}
+
+/* 長い URL や英単語で記事の幅が広がらないように */
+.prose,.p-head h1,.sources,.p-terms{overflow-wrap:anywhere}
+/* 図解。スマホでは左右の余白まで広げ、タップで拡大(FIG_JS) */
+.fig{margin:1.8em 0}
+.fig img{display:block;width:100%;height:auto;margin:0 auto}
+.fig-hint{display:none}
+@media (max-width:760px){
+  .fig{margin-left:-24px;margin-right:-24px}
+  .fig img{border-radius:0;cursor:zoom-in}
+  .fig-hint{display:block;text-align:center;font-size:.76rem;color:var(--mute);margin-top:6px;line-height:1.4}
+  .figbox{position:fixed;inset:0;z-index:300;display:flex;overflow:auto;background:#F4F2EE;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+  .figbox img{flex:none;width:900px;max-width:none;height:auto;margin:auto;padding:56px 16px;box-sizing:content-box;background:#FFFFFF;border-radius:0;background-clip:content-box}
+  .figbox-x{position:fixed;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:50%;background:#17181C;color:#FFFFFF;font-size:26px;line-height:44px;cursor:pointer}
+  .figbox-hint{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);margin:0;padding:8px 14px;border-radius:999px;background:#17181C;color:#FFFFFF;font-size:.8rem;white-space:nowrap;transition:opacity .4s}
+  .figbox-hint.off{opacity:0}
+}

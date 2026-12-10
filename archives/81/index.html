@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=861b2f4c">
+<link rel="stylesheet" href="/assets/style.css?v=e783b083">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Raw Accelの使い方：入れ方・加速カーブの設定・元に戻す方法", "datePublished": "2023-04-16", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/81/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/04/FS_UVGlUsAEW4C_.png"}</script>
 </head>
@@ -80,7 +80,7 @@
 <p>画面の中央には、マウスを動かす速さと感度の倍率の関係を表すグラフが出ます。最初は触る項目を絞ってください。</p>
 <h3 id="h-6b2ea3">1. 加速の形(Style)を選ぶ</h3>
 <p>公式のガイドにある形は、Linear、Classic、Power、Natural、Jump、Motivity、Look Up Table の7つです(v1.7.0 のリリースノートでは、Motivity 系の新しい形として Synchronous も追加されています)。よく使う3つの違いは、次の図のとおりです。</p>
-<p><img loading="lazy" decoding="async" alt="Raw Accel の加速の形の例。横軸がマウスを動かす速さ、縦軸が感度の倍率。Linear はまっすぐ、Classic は後半に急に、Natural は前半に上がって上限へなだらかに近づく" src="/wp-content/uploads/2026/12/fig-81-1.svg" /></p>
+<figure class="fig"><img loading="lazy" decoding="async" alt="Raw Accel の加速の形の例。横軸がマウスを動かす速さ、縦軸が感度の倍率。Linear はまっすぐ、Classic は後半に急に、Natural は前半に上がって上限へなだらかに近づく" src="/wp-content/uploads/2026/12/fig-81-1.svg" /><figcaption class="fig-hint">タップで拡大</figcaption></figure>
 <p class="cap">形を比べるための例。実際の倍率は各項目の値で決まります</p>
 
 <div class="tbl"><table>
@@ -132,7 +132,7 @@
 <p>迷ったら Linear から始めてください。形がまっすぐなので、どの数値を変えると何が起きるかがわかりやすいからです。</p>
 <h3 id="h-bdea34">2. Offset・Acceleration・Cap を決める</h3>
 <p>Linear で触るのは、主に次の3つです。</p>
-<p><img loading="lazy" decoding="async" alt="Linear の曲線で、Offset が加速の始まる速さ、Acceleration が傾き、Cap が倍率の上限を表すことを示した図" src="/wp-content/uploads/2026/12/fig-81-2.svg" /></p>
+<figure class="fig"><img loading="lazy" decoding="async" alt="Linear の曲線で、Offset が加速の始まる速さ、Acceleration が傾き、Cap が倍率の上限を表すことを示した図" src="/wp-content/uploads/2026/12/fig-81-2.svg" /><figcaption class="fig-hint">タップで拡大</figcaption></figure>
 <p class="cap">ふだんの細かい動き(グレーの点)が Offset より左にあれば、細かい調整は元の感度のままです</p>
 
 <ol>
@@ -212,5 +212,11 @@
   Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
 })();
 </script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt;var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
 </body>
 </html>

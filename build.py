@@ -329,6 +329,8 @@ def render_body(md, ctx, by_id, posts):
     h = re.sub(r"<table>", '<div class="tbl"><table>', h).replace("</table>", "</table></div>")
     h = re.sub(r'<img (?![^>]*loading=)', '<img loading="lazy" decoding="async" ', h)
     h = re.sub(r'(<img [^>]*src=")(/wp-content/[^"]+)"', lambda m: m.group(1) + webp(m.group(2)) + '"', h)
+    # 図解(fig-*.svg)は枠に入れる。スマホでは画面いっぱいに広げ、タップで拡大できるようにする(FIG_JS)
+    h = re.sub(r'<p>(<img [^>]*src="[^"]*/fig-[^"/]*\.svg"[^>]*>)</p>', r'<figure class="fig">\1<figcaption class="fig-hint">タップで拡大</figcaption></figure>', h)
     # 外部リンクは新しいタブ
     h = re.sub(r'<a href="(https?://(?!aim\.u-aim\.com)[^"]+)">', r'<a href="\1" rel="noopener" target="_blank">', h)
     return h
@@ -667,6 +669,15 @@ def home(posts):
     write("/", html_.replace("</body>", HOME_JS + "\n</body>"))
 
 
+# 図解の拡大表示(スマホのみ)。横スクロールとピンチで細かい文字まで読めるようにする
+FIG_JS = """<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt;var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="\u00d7";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>"""
+
+
 TOC_JS = """<script>
 (function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
   var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
@@ -789,7 +800,7 @@ def post_page(p, posts, by_id):
     extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
     if "twitter-tweet" in h:
         extra += '<script async src="https://platform.twitter.com/widgets.js"></script>\n'
-    write(p["path"], page(p["title"], body, p["description"], p["path"], "article", p.get("image"), extra).replace("</body>", TOC_JS + "\n</body>"))
+    write(p["path"], page(p["title"], body, p["description"], p["path"], "article", p.get("image"), extra).replace("</body>", TOC_JS + ("\n" + FIG_JS if 'class="fig"' in h else "") + "\n</body>"))
 
 
 def list_page(title, kicker, lead, posts, path, desc="", sec=None):

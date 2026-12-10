@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=861b2f4c">
+<link rel="stylesheet" href="/assets/style.css?v=e783b083">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "直線補正(Angle Snapping)とは?仕組みと向き不向き、Raw Accelでの設定", "datePublished": "2024-01-07", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1312/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/01/kA090000000M9EZ_1.jpg"}</script>
 </head>
@@ -49,11 +49,11 @@
 <p class="cap">直線補正のイメージ(引用: Cooler Master)</p>
 
 <p>マウスを横に動かしたつもりでも、手の動きは少し上下にぶれます。直線補正は、マウスから届く1回ぶんの入力ごとに向きを見て、水平から一定の角度(θ)以内なら上下の成分を 0 にします。垂直に近い動きも同じように、左右の成分を 0 にします。</p>
-<p><img loading="lazy" decoding="async" alt="直線補正の仕組み。水平から ±θ の範囲に入った入力は横一直線にそろえられ、範囲の外の斜めの入力はそのまま通る" src="/wp-content/uploads/2026/12/fig-1312-1.svg" /></p>
+<figure class="fig"><img loading="lazy" decoding="async" alt="直線補正の仕組み。水平から ±θ の範囲に入った入力は横一直線にそろえられ、範囲の外の斜めの入力はそのまま通る" src="/wp-content/uploads/2026/12/fig-1312-1.svg" /><figcaption class="fig-hint">タップで拡大</figcaption></figure>
 <p class="cap">塗った範囲に入った動きだけが、長さはそのままで向きを軸にそろえられます</p>
 
 <p>Raw Accel のソースコードを見ると、動かした量(長さ)は変えずに、向きだけを軸にそろえる処理になっています。θ を大きくするほど、多少斜めに動かしても横一直線として扱われます。</p>
-<p><img loading="lazy" decoding="async" alt="補正なしでは横に振った軌跡が上下にぶれ、補正ありでは横一直線になる。はっきりした斜めの動きは補正ありでもそのまま残る" src="/wp-content/uploads/2026/12/fig-1312-2.svg" /></p>
+<figure class="fig"><img loading="lazy" decoding="async" alt="補正なしでは横に振った軌跡が上下にぶれ、補正ありでは横一直線になる。はっきりした斜めの動きは補正ありでもそのまま残る" src="/wp-content/uploads/2026/12/fig-1312-2.svg" /><figcaption class="fig-hint">タップで拡大</figcaption></figure>
 <p class="cap">軌跡は説明のための例です</p>
 
 <h3 id="h-29fdff">「意味がない」と言われやすい理由</h3>
@@ -176,5 +176,11 @@
   Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
 })();
 </script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt;var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
 </body>
 </html>

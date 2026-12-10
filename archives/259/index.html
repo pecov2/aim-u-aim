@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=861b2f4c">
+<link rel="stylesheet" href="/assets/style.css?v=e783b083">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "TCP Optimizerの使い方｜ゲームのPingに効く場面・効かない場面と元に戻す方法", "datePublished": "2023-04-28", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/259/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/04/Desktop-Screenshot-2023.04.27-19.19.05.86-1.png"}</script>
 </head>
@@ -51,7 +51,7 @@
 <p>TCP Optimizer は、回線情報サイトの SpeedGuide.net が無料で配布している Windows 用のソフトです。受信ウィンドウ、MTU、QoS など、ふだんはコマンドやレジストリで変える TCP/IP の設定を1つの画面で変えられます。インストールは不要で、管理者として実行して使います。</p>
 <p>公式のダウンロードページに載っている最新版は、2021年1月8日に出たバージョン 4.1.1 です。それ以降、新しい版は出ていません。同じページでは、XP から Windows 11 までのほとんどの Windows で動くと案内されています。ただし、公式の説明書(TCP Optimizer 4 Documentation)は Windows 10 までの内容が中心で、Windows 11 向けの説明はありません。</p>
 <h2 id="h-d37d9b">なぜ対戦ゲームのPingは変わりにくいのか</h2>
-<p><img loading="lazy" decoding="async" alt="TCP Optimizer が変えるのは TCP の通信の設定だけで、対戦ゲームの UDP の通信はその設定を通らずにサーバーへ向かうことを表した図" src="/wp-content/uploads/2026/12/fig-259-1.svg" /></p>
+<figure class="fig"><img loading="lazy" decoding="async" alt="TCP Optimizer が変えるのは TCP の通信の設定だけで、対戦ゲームの UDP の通信はその設定を通らずにサーバーへ向かうことを表した図" src="/wp-content/uploads/2026/12/fig-259-1.svg" /><figcaption class="fig-hint">タップで拡大</figcaption></figure>
 <p class="cap">TCP Optimizer が触るのは TCP の通り道だけ</p>
 
 <p>TCP は、データを「確実に、順番どおりに」届けるための方式です。届いたかを確かめ合い、混んでいれば送る量を減らします。TCP Optimizer が変えるのは、この確かめ方や送る量の決め方です。大きなファイルを受け取るときの速さには関係しますが、サーバーまでの距離や経路は変わりません。</p>
@@ -189,5 +189,11 @@
   Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
 })();
 </script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt;var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
 </body>
 </html>

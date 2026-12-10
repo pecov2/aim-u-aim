@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="自分に合う値の詰め方">
+<title>自分に合う値の詰め方</title>
+<rect width="960" height="600" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="13" fill="#6F717A" letter-spacing="1">FIG.03 — TUNING FLOW</text>
+<text x="40" y="76" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="start">自分に合う値の詰め方</text>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF5A1F"/></marker></defs>
+<rect x="40" y="110" width="410" height="100" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="245.0" y="139" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="900" fill="#17181C" text-anchor="middle">① スタート</text>
+<text x="245.0" y="167" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">アクチュエーション 5前後</text>
+<text x="245.0" y="195" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ラピッドトリガー 左だけ・3</text>
+<rect x="510" y="110" width="410" height="100" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="715.0" y="139" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="900" fill="#17181C" text-anchor="middle">② 射撃場でタップ撃ち</text>
+<text x="715.0" y="167" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">同じ的・同じリズムで10発</text>
+<text x="715.0" y="195" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="400" fill="#6F717A" text-anchor="middle">前と後を比べる</text>
+<path d="M454,160 L504,160" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M715,214 L715,250 L160,250 L160,272 M440,250 L440,272" stroke="#17181C" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<path d="M160,270 L160,284" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M440,270 L440,284" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M715,248 L715,284" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="40" y="290" width="260" height="70" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="170.0" y="332" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">撃つ気のない弾が出る</text>
+<path d="M170,364 L170,392" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="40" y="400" width="260" height="84" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="170.0" y="435" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#FF5A1F" text-anchor="middle">アクチュエーションを</text>
+<text x="170.0" y="463" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#FF5A1F" text-anchor="middle">1段深く(値を大きく)</text>
+<rect x="320" y="290" width="260" height="70" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="450.0" y="332" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">連打が引っかかる</text>
+<path d="M450,364 L450,392" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="320" y="400" width="260" height="84" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="450.0" y="435" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ラピッドトリガーを</text>
+<text x="450.0" y="463" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">1段速く(値を小さく)</text>
+<rect x="600" y="290" width="260" height="70" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="730.0" y="332" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">クリックが勝手に切れる</text>
+<path d="M730,364 L730,392" stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="600" y="400" width="260" height="84" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="730.0" y="435" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ラピッドトリガーを</text>
+<text x="730.0" y="463" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">1段遅く、またはオフ</text>
+<path d="M200,488 L200,520 L880,520 L880,214" stroke="#CFCBC2" stroke-width="2.5" fill="none" stroke-linejoin="round" marker-end="url(#ah)" stroke-dasharray="7 6"/>
+<text x="480" y="548" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">1か所だけ変えて、もう一度②へ。問題がなければ実戦で数試合試す</text>
+<text x="40" y="584" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="15" font-weight="400" fill="#6F717A" text-anchor="start">段階の数は PRO X2 / X3 SUPERSTRIKE の場合(アクチュエーション10段階・ラピッドトリガー5段階)</text>
+</svg>

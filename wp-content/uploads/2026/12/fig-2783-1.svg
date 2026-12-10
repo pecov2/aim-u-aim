@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="ふつうのクリックと HITS のしくみの違い">
+<title>ふつうのクリックと HITS のしくみの違い</title>
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="13" fill="#6F717A" letter-spacing="1">FIG.01 — MICROSWITCH vs HITS</text>
+<text x="40" y="76" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="start">ふつうのクリックと HITS のしくみの違い</text>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF5A1F"/></marker></defs>
+<rect x="40" y="100" width="420" height="400" rx="12" fill="#F4F2EE"/>
+<text x="250" y="136" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C" text-anchor="middle">ふつうのマウス(マイクロスイッチ)</text>
+<path d="M100,190 L340,190 L340,214 L100,214 Z" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="220" y="182" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">クリックボタン</text>
+<rect x="500" y="100" width="420" height="400" rx="12" fill="#F4F2EE"/>
+<text x="710" y="136" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C" text-anchor="middle">HITS(PRO X2 / X3 SUPERSTRIKE)</text>
+<path d="M560,190 L800,190 L800,214 L560,214 Z" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="680" y="182" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">クリックボタン</text>
+<rect x="205" y="214" width="30" height="40" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<rect x="150" y="254" width="140" height="80" rx="6" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="220" y="300" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">スイッチ</text>
+<path d="M110,270 L390,270" stroke="#17181C" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="340" y="262" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="700" fill="#17181C" text-anchor="start">ここで入る</text>
+<path d="M110,290 L390,290" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="340" y="308" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="700" fill="#6F717A" text-anchor="start">ここで解除</text>
+<text x="70" y="390" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="start">入る位置・解除される位置は</text>
+<text x="70" y="420" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="start">スイッチの作りで決まっていて</text>
+<text x="70" y="450" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="start">自分では変えられない。</text>
+<text x="70" y="482" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="400" fill="#6F717A" text-anchor="start">押した感触はスイッチの「カチッ」</text>
+<rect x="610" y="270" width="140" height="44" rx="6" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<ellipse cx="628" cy="292" rx="9" ry="12" fill="none" stroke="#17181C" stroke-width="2"/>
+<ellipse cx="654" cy="292" rx="9" ry="12" fill="none" stroke="#17181C" stroke-width="2"/>
+<ellipse cx="680" cy="292" rx="9" ry="12" fill="none" stroke="#17181C" stroke-width="2"/>
+<ellipse cx="706" cy="292" rx="9" ry="12" fill="none" stroke="#17181C" stroke-width="2"/>
+<ellipse cx="732" cy="292" rx="9" ry="12" fill="none" stroke="#17181C" stroke-width="2"/>
+<text x="680" y="336" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">電磁気のセンサー</text>
+<path d="M830,196 L830,262" stroke="#17181C" stroke-width="2.5"/>
+<path d="M822,199.0 L838,199.0" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M822,205.6 L838,205.6" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M822,212.2 L838,212.2" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M822,218.8 L838,218.8" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M822,225.4 L838,225.4" stroke="#FF5A1F" stroke-width="3"/>
+<path d="M822,232.0 L838,232.0" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M822,238.6 L838,238.6" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M822,245.2 L838,245.2" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M822,251.8 L838,251.8" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M822,258.4 L838,258.4" stroke="#CFCBC2" stroke-width="2"/>
+<text x="846" y="214" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="15" font-weight="700" fill="#FF5A1F" text-anchor="start">入る深さを</text>
+<text x="846" y="234" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="15" font-weight="700" fill="#FF5A1F" text-anchor="start">10段階で</text>
+<text x="846" y="254" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="15" font-weight="700" fill="#FF5A1F" text-anchor="start">選べる</text>
+<path d="M680,220 L680,262" stroke="#17181C" stroke-width="2" stroke-dasharray="3 5" marker-end="url(#ah)"/>
+<text x="696" y="248" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="14" font-weight="700" fill="#6F717A" text-anchor="start">位置を読む</text>
+<rect x="530" y="222" width="60" height="34" rx="17" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<path d="M522,230 q-8,9 0,18 M598,230 q8,9 0,18" stroke="#17181C" stroke-width="2" fill="none"/>
+<text x="560" y="278" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="14" font-weight="700" fill="#6F717A" text-anchor="middle">振動モーター</text>
+<text x="530" y="390" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="start">ボタンの位置を連続して読むので</text>
+<text x="530" y="420" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="start">入る深さ・解除のタイミングを</text>
+<text x="530" y="450" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="start">G HUB で決められる。</text>
+<text x="530" y="482" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="400" fill="#6F717A" text-anchor="start">押した感触はモーターの振動で作る</text>
+</svg>

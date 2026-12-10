@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="ラピッドトリガーは「戻り始めた瞬間」に解除する">
+<title>ラピッドトリガーは「戻り始めた瞬間」に解除する</title>
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="13" fill="#6F717A" letter-spacing="1">FIG.02 — RAPID TRIGGER (例)</text>
+<text x="40" y="76" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="start">ラピッドトリガーは「戻り始めた瞬間」に解除する</text>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF5A1F"/></marker></defs>
+<path d="M130,130 L130,450 L900,450" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="116" y="136" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="700" fill="#6F717A" text-anchor="end">浅い</text>
+<text x="116" y="420" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="700" fill="#6F717A" text-anchor="end">深い</text>
+<text x="70" y="290" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle" transform="rotate(-90 70 290)">ボタンを押し込んだ深さ</text>
+<text x="900" y="484" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="700" fill="#6F717A" text-anchor="end">時間 →</text>
+<path d="M130,270 L900,270" stroke="#17181C" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="142" y="294" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="700" fill="#17181C" text-anchor="start">クリックが入る深さ</text>
+<path d="M130,220 L900,220" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="142" y="210" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="16" font-weight="700" fill="#6F717A" text-anchor="start">ふつうの解除位置</text>
+<path d="M130,150 L230,150 C300,150 330,400 400,400 C450,400 470,400 490,396 C560,340 620,150 700,150 L900,150" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="322" cy="270" r="8" fill="#17181C"/>
+<text x="340" y="260" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="start">① クリックが入る</text>
+<circle cx="490" cy="396" r="9" fill="#FF5A1F"/>
+<text x="500" y="434" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#FF5A1F" text-anchor="start">② ラピッドトリガー: 指が戻り始めた所で解除</text>
+<circle cx="620" cy="220" r="8" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="640" y="250" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="18" font-weight="700" fill="#17181C" text-anchor="start">③ ふつう: ここまで戻して解除</text>
+<path d="M500,360 L604,238" stroke="#FF5A1F" stroke-width="2" fill="none" marker-end="url(#ao)" stroke-dasharray="4 5"/>
+<text x="470" y="330" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="15" font-weight="700" fill="#FF5A1F" text-anchor="end">この差の分だけ</text>
+<text x="470" y="350" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="15" font-weight="700" fill="#FF5A1F" text-anchor="end">次の1発の準備が早い</text>
+<text x="40" y="516" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="15" font-weight="400" fill="#6F717A" text-anchor="start">線の位置は説明のための例です。実際の深さは設定やスイッチによって変わります。</text>
+</svg>

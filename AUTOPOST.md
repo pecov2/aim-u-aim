@@ -60,7 +60,8 @@ description: 要約
 section: pc
 categories: [pc設定]        # 旧カテゴリーの slug(content/terms.yml)。合うものがなければ省略してよい
 tags: [VALORANT, 感度]       # 2〜4個。既存のタグ(content/terms.yml の tags)をなるべく再利用
-image: /img/posts/xxx.jpg    # 任意。アイキャッチ画像。なければセクションのアイコンが出る
+image: /img/posts/xxx.jpg    # 任意。SNS で共有したときの画像(og:image)にだけ使う。サイト内の表紙は文字で自動で作る
+cover: 短い言葉             # 任意。表紙に大きく出す言葉(2〜12字ほど)。なければタイトルから自動で取る
 products:
   - name: 商品の一般名
     keyword: ショップで検索する言葉

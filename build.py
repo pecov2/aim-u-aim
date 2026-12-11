@@ -182,12 +182,39 @@ def webp(src):
 # 写真がない記事は、同じイラストを使い回さず、記事ごとに文字で組んだ表紙を作る。
 COVER_SUF = ["の意味とは", "の使い方と効果", "の使い方", "の設定方法", "の設定", "の選び方", "とは", "の違い", "の基本"]
 COVER_CUT = ["の原因", "の使い方", "の効果", "の違い", "の選び方", "の設定", "とき", "を", "で", "、", "！", "が"]
+def _m(*parts):
+    return "".join(parts)
+
+
+# 表紙の柄: セクションごとに3通り。記事ごとに柄・色・置き方を変えて、同じ表紙が並ばないようにする
 COVER_MOTIF = {
-    "pc": "".join(f'<rect x="{8 + c * 22}" y="{8 + r * 22}" width="16" height="16" rx="2"{" class=f" if (r, c) == (1, 2) else ""}/>' for r in range(4) for c in range(4)),
-    "fps": '<circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/>',
-    "network": "".join(f'<rect x="{6 + i * 19}" y="{90 - (i + 1) * 17}" width="12" height="{(i + 1) * 17}" rx="2"{" class=f" if i == 3 else ""}/>' for i in range(5)),
-    "device": "".join(f'<circle cx="{10 + c * 16}" cy="{10 + r * 16}" r="{5 if (r + c) % 3 else 2.5}"{" class=f" if (r, c) == (2, 3) else ""}/>' for r in range(6) for c in range(6)),
-    "journal": "".join(f'<path d="M4 {10 + i * 14}h{92 - (i % 3) * 22}"/>' for i in range(7)),
+    "pc": [
+        _m(*(f'<rect x="{8 + c * 22}" y="{8 + r * 22}" width="16" height="16" rx="2"{" class=f" if (r, c) == (1, 2) else ""}/>' for r in range(4) for c in range(4))),
+        _m('<rect x="24" y="24" width="52" height="52" rx="4"/><rect class="f" x="40" y="40" width="20" height="20" rx="2"/>',
+           *(f'<path d="M{30 + i * 10} 24V8M{30 + i * 10} 76v16M24 {30 + i * 10}H8M76 {30 + i * 10}h16"/>' for i in range(5))),
+        _m(*(f'<rect x="6" y="{10 + i * 20}" width="88" height="12" rx="2"/>' + "".join(f'<rect x="{12 + j * 14}" y="{13 + i * 20}" width="9" height="6"{" class=f" if (i, j) == (2, 4) else ""}/>' for j in range(5)) for i in range(4))),
+    ],
+    "fps": [
+        '<circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/>',
+        '<path d="M50 6v30M50 64v30M6 50h30M64 50h30M8 22V8h14M78 8h14v14M92 78v14H78M22 92H8V78"/><circle class="f" cx="50" cy="50" r="3.5"/>',
+        _m('<circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="20"/>',
+           *(f'<circle cx="{50 + dx}" cy="{50 + dy}" r="2.6"{" class=f" if k == 0 else ""}/>' for k, (dx, dy) in enumerate([(3, -2), (-8, 5), (11, 9), (-4, -13), (16, -6), (-15, -4), (6, 18), (-12, 15)]))),
+    ],
+    "network": [
+        _m(*(f'<rect x="{6 + i * 19}" y="{90 - (i + 1) * 17}" width="12" height="{(i + 1) * 17}" rx="2"{" class=f" if i == 3 else ""}/>' for i in range(5))),
+        '<path d="M2 60h14l6-30 8 52 8-40 6 18h12l5-26 7 44 6-18h24"/><circle class="f" cx="64" cy="34" r="4"/>',
+        '<path d="M18 22L50 50L84 26M50 50L28 82M50 50L80 74M18 22L28 82"/><circle cx="18" cy="22" r="7"/><circle cx="84" cy="26" r="7"/><circle cx="28" cy="82" r="7"/><circle cx="80" cy="74" r="7"/><circle class="f" cx="50" cy="50" r="9"/>',
+    ],
+    "device": [
+        _m(*(f'<circle cx="{10 + c * 16}" cy="{10 + r * 16}" r="{5 if (r + c) % 3 else 2.5}"{" class=f" if (r, c) == (2, 3) else ""}/>' for r in range(6) for c in range(6))),
+        '<rect x="28" y="6" width="44" height="88" rx="22"/><path d="M50 6v34M28 40h44"/><rect class="f" x="46" y="16" width="8" height="14" rx="4"/>',
+        _m(*(f'<rect x="{6 + c * 18 + (r % 2) * 6}" y="{14 + r * 18}" width="14" height="14" rx="3"{" class=f" if (r, c) == (1, 2) else ""}/>' for r in range(4) for c in range(4 if r % 2 else 5))),
+    ],
+    "journal": [
+        _m(*(f'<path d="M4 {10 + i * 14}h{92 - (i % 3) * 22}"/>' for i in range(7))),
+        _m(*(f'<rect x="{6 + i * 11}" y="{6 + i * 11}" width="{88 - i * 22}" height="{88 - i * 22}" rx="2"/>' for i in range(4)), '<rect class="f" x="44" y="44" width="12" height="12"/>'),
+        _m(*(f'<path d="M{-40 + i * 14} 100L{40 + i * 14} 0"/>' for i in range(9))),
+    ],
 }
 
 
@@ -210,6 +237,9 @@ def cover_phrase(p):
         if head.endswith(suf) and vlen(head[: -len(suf)]) >= 1.5:
             head = head[: -len(suf)]
             break
+    paren = re.sub(r"[（(][^()（）]*[)）]$", "", head).strip()
+    if paren != head and vlen(paren) >= 2:
+        head = paren
     if vlen(head) > 18:
         best = 0
         for mk in COVER_CUT:
@@ -234,20 +264,18 @@ def cover(p, cls="thumb", tag="div"):
     fs = 17 if n <= 4 else 13.5 if n <= 7 else 11 if n <= 10 else 9 if n <= 14 else 7.6 if n <= 20 else 6.4
     toks = re.findall(r"[ァ-ヴー]+|[A-Za-z0-9.+\-]+|[一-龥々]+", ph)
     fl = max([vlen(t) for t in toks] + [3])
-    v = int(p["id"]) % 3 if str(p["id"]).isdigit() else 0
+    h = int(hashlib.md5(str(p["id"]).encode()).hexdigest()[:8], 16)
+    v, m, pos = h % 3, (h // 3) % 3, ((h // 9) % 2 if n <= 9 else 0)
     sec = p["section"]
-    return (f'<{tag} class="{cls} cov cv{v}" data-sec="{sec}" style="--fs:{fs};--fl:{fl:.1f}" aria-hidden="true"><span class="cov-in">'
-            f'<svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true">{COVER_MOTIF.get(sec, COVER_MOTIF["journal"])}</svg>'
+    motif = COVER_MOTIF.get(sec, COVER_MOTIF["journal"])[m]
+    return (f'<{tag} class="{cls} cov cv{v} cp{pos}" data-sec="{sec}" style="--fs:{fs};--fl:{fl:.1f}" aria-hidden="true"><span class="cov-in">'
+            f'<svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true">{motif}</svg>'
             f'<span class="cov-k">{SECTIONS[sec][0]}</span><span class="cov-no">No.{esc(str(p["id"]))}</span>'
             f'<span class="cov-t" lang="ja">{cover_html(ph)}</span></span></{tag}>')
 
 
 def thumb(p, cls="thumb", want=480, eager=False):
-    """記事の絵。写真があれば写真、なければ記事ごとの文字の表紙。"""
-    src = thumb_src(p, want)
-    if src:
-        load = 'fetchpriority="high"' if eager else 'loading="lazy"'
-        return f'<div class="{cls}"><img src="{esc(webp(src))}" alt="" {load} decoding="async"></div>'
+    """記事の絵。写真の有無にかかわらず、記事ごとに文字で組んだ表紙でそろえる(写真は本文と SNS の画像に使う)。"""
     return cover(p, cls)
 
 
@@ -260,7 +288,7 @@ def card(p, big=False):
     """編集誌風の記事カード: 写真(またはイラスト)、セクション、タイトル。"""
     return (f'<article class="card{" card-big" if big else ""}" data-sec="{p["section"]}"><a class="card-a" href="{p["path"]}">'
             f'{thumb(p, want=768 if big else 480, eager=big)}'
-            f'<div class="card-b"><div class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["updated"]}">{fmt_date(p["updated"])}</time></div>'
+            f'<div class="card-b"><div class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["date"]}">{fmt_date(p["date"])}</time></div>'
             f'<h3 class="card-t">{esc(p["title"])}</h3>'
             + (f'<p class="card-d">{esc(p["description"][:90])}…</p>' if big else "") +
             '</div></a></article>')
@@ -269,7 +297,7 @@ def card(p, big=False):
 def card_row(p):
     """雑誌の右段のような、小さな横長カード(写真+タイトル)。"""
     return (f'<article class="crow" data-sec="{p["section"]}"><a href="{p["path"]}">{thumb(p, "crow-thumb", 300)}'
-            f'<span class="crow-b"><span class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["updated"]}">{fmt_date(p["updated"])}</time></span>'
+            f'<span class="crow-b"><span class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["date"]}">{fmt_date(p["date"])}</time></span>'
             f'<span class="crow-t">{esc(p["title"])}</span></span></a></article>')
 
 
@@ -398,6 +426,38 @@ def render_body(md, ctx, by_id, posts):
     # 外部リンクは新しいタブ
     h = re.sub(r'<a href="(https?://(?!aim\.u-aim\.com)[^"]+)">', r'<a href="\1" rel="noopener" target="_blank">', h)
     return h
+
+
+def title_html(t):
+    """記事の大見出し。「｜」で区切った後ろは次の行から始め、Chill・Boost のような語は途中で折り返さない。"""
+    parts = re.split(r"(?<=[｜|])", t)
+    def seg(x):
+        x = esc(x)
+        return re.sub(r"[A-Za-z0-9][A-Za-z0-9.+\-]*(?:・[A-Za-z0-9][A-Za-z0-9.+\-]*)+", lambda m: f'<span class="nw">{m.group(0)}</span>', x)
+    if len(parts) == 1:
+        return seg(t)
+    return "".join(f'<span class="tseg">{seg(x)}</span>' for x in parts)
+
+
+def inline_figs(h, pid):
+    """本文の図(サイト内の SVG)を img ではなく埋め込みにして、本文・見出しと同じ字体で描く。"""
+    def sub(m):
+        src = m.group(2)
+        path = os.path.join(ROOT, src.lstrip("/"))
+        if not (src.startswith("/wp-content/") and src.endswith(".svg") and os.path.exists(path)):
+            return m.group(0)
+        svg = open(path, encoding="utf-8").read()
+        svg = re.sub(r"<\?xml[^>]*>|<!DOCTYPE[^>]*>|<!--.*?-->", "", svg, flags=re.S).strip()
+        if re.search(r"<script|on[a-z]+\s*=|<foreignObject", svg, re.I):
+            return m.group(0)
+        key = re.sub(r"\W", "", os.path.basename(src)[:-4])
+        svg = re.sub(r'\bid="([^"]+)"', lambda x: f'id="{key}-{x.group(1)}"', svg)
+        svg = re.sub(r'url\(#([^)]+)\)', lambda x: f'url(#{key}-{x.group(1)})', svg)
+        svg = re.sub(r'href="#([^"]+)"', lambda x: f'href="#{key}-{x.group(1)}"', svg)
+        alt = m.group(1)
+        svg = svg.replace("<svg ", f'<svg role="img" aria-label="{alt}" ', 1)
+        return f'<div class="fig-svg" data-src="{esc(src)}">{svg}</div>'
+    return re.sub(r'<img [^>]*?alt="([^"]*)" src="([^"]+\.svg)"\s*/?>', sub, h)
 
 
 def toc(h):
@@ -569,10 +629,10 @@ def tool_tile(t):
             '<span class="tt-go">OPEN</span></a>')
 
 
-def tools_box(scores):
-    order = sorted(TOOLS, key=lambda t: -scores.get(t["key"], 0))
-    return ('<aside class="tools-box"><p class="tools-h">AIM UNIVERSITY の無料ツール</p><div class="tools">'
-            + "".join(tool_card(t) for t in order) + "</div></aside>")
+def tools_box(scores, skip=None):
+    order = [t for t in sorted(TOOLS, key=lambda t: -scores.get(t["key"], 0)) if t["key"] != skip][:3]
+    return ('<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div>'
+            '<div class="tt-grid tt-3">' + "".join(tool_tile(t) for t in order) + "</div></aside>")
 
 
 def logo():
@@ -712,7 +772,7 @@ HOME_JS = """<script>
   var els=document.querySelectorAll('main .sec-h, main .card, main .crow, main .partner, main .tf, main .tt, main .guide, main .sx-h, main .tb-txt, main .tb-shot');
   els.forEach(function(e){ e.classList.add('rv'); if(e.getBoundingClientRect().top<innerHeight) e.classList.add('shown','now'); });
   if('IntersectionObserver' in window && !reduce){
-    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('shown');io.unobserve(x.target);}})},{rootMargin:'0px 0px -8% 0px'});
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('shown');io.unobserve(x.target);}})},{rootMargin:'0px 0px 12% 0px'});
     els.forEach(function(e){ if(!e.classList.contains('shown')) io.observe(e); });
   } else els.forEach(function(e){e.classList.add('shown')});
   /* 無料ツールのカード: マウスの位置に光を寄せる */
@@ -827,14 +887,14 @@ def home(posts):
              '</div></div></section>')
     latest = (f'<section class="in sec" id="latest">{sec_head("LATEST", "新着記事", ("/archives/", f"すべての記事 {len(posts)}本"))}'
               f'<div class="lt">{card(posts[0], big=True)}<div class="lt-list">{"".join(card_row(q) for q in posts[1:5])}</div></div></section>')
-    shown = {q["id"] for q in posts[:5]}
+    shown = {q["id"] for q in posts[:5]} | {TUNER["id"]} | PARTNER_ARTICLES   # 新着・専用の枠で出す記事は、テーマの段でくり返さない
     sx = ""
     for i, (k, v) in enumerate(act, 1):
         ps = [p for p in posts if p["section"] == k and p["id"] not in shown] or [p for p in posts if p["section"] == k]
-        cards = card(ps[0], big=True) + "".join(card(p) for p in ps[1:3])
+        cards = "".join(card(p) for p in ps[:3])
         sx += (f'<div class="sx" id="{k}" data-sec="{k}"><div class="sx-h"><p class="sx-n">{i:02d} / {cnt[k]} ARTICLES</p>' +
                (f'<h3 class="sx-en">{v[0]}</h3>' if v[0] == v[1] else f'<p class="sx-en" aria-hidden="true">{v[0]}</p><h3 class="sx-ja">{v[1]}</h3>') + f'<p class="sx-d">{v[2]}</p>'
-               f'<a class="pill" href="/{k}/">{v[1]}の記事をすべて見る →</a></div><div class="grid">{cards}</div></div>')
+               f'<a class="pill" href="/{k}/">{v[1]}の記事をすべて見る →</a></div><div class="grid grid-3">{cards}</div></div>')
     secs = f'<section class="in sec" id="sections">{sec_head("SECTIONS", "テーマから読む")}{sx}</section>'
     shot = "/wp-content/uploads/2026/12/aim-tuner-diagnose.png"
     tunersec = (f'<section class="band band-dark" id="tuner"><div class="in tb"><div class="tb-txt">'
@@ -857,9 +917,9 @@ def home(posts):
 
 
 # 図解の拡大表示(スマホのみ)。横スクロールとピンチで細かい文字まで読めるようにする
-FIG_JS = """<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+FIG_JS = """<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
 function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
-var im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt;var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="\u00d7";
+var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="\u00d7";
 var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
 function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
 x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>"""
@@ -875,35 +935,22 @@ TOC_JS = """<script>
 </script>"""
 
 
-def sidebar(posts, p=None, toc_html=""):
-    """記事ページの右のサイドバー: サイト紹介、ラグ対策(PR)、ツール、同じ分野の記事、セクション、目次(追従)。"""
+def sidebar(posts, p=None, toc_html="", hide_lag=False):
+    """記事ページの右のサイドバー(PC): 目次を上に固定し、その下に AIM TUNER とラグ対策(PR)を小さく置く。
+    関連記事・ツール・セクションは本文の下とナビにあるので、ここでは重ねて出さない。"""
     rel = 'rel="sponsored nofollow noopener" target="_blank"'
-    about = (f'<div class="sb sb-about">{logo()}<p>{esc(SITE["tagline"])}</p>'
-             '<a class="sb-guide" href="/aim/">PC設定大全を読む →</a></div>')
     tun = ('<div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p>'
            '<p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p>'
            f'<a class="btn sb-btn" href="{TUNER["dl"]}">無料で診断する →</a><a class="sb-more" href="{TUNER["article"]}">AIM TUNER とは</a></div>')
     lag = ('<div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p>'
-           '<p class="sb-lead">Ping・ラグが気になるなら、経路を変えるツールを無料体験で比べる</p>'
            + "".join(f'<a class="sb-partner" href="{esc(pt["url"])}" {rel}><b>{esc(pt["name"])}</b><span>{esc(pt["catch"])}</span><em>無料体験を試す →</em></a>' for pt in PARTNERS)
            + '<a class="sb-more" href="/lag/">2つの違いと選び方</a></div>')
-    tools = ('<div class="sb sb-desk"><p class="sb-h">FREE TOOLS</p><ul class="sb-tools">'
-             + "".join(f'<li><a href="{t["url"]}"><span class="sb-ico">{illus.tool_art(t["obj"])}</span><span>{esc(t["name"])}</span></a></li>' for t in TOOLS)
-             + '</ul></div>')
-    sec = p["section"] if p else None
-    pool = [q for q in posts if q is not p and (sec is None or q["section"] == sec)]
-    if p:
-        sc = lambda q: len(set(q["tags"]) & set(p["tags"])) * 2 + len(set(q["categories"]) & set(p["categories"]))
-        pool = sorted(pool, key=lambda q: (-sc(q), q["updated"]), reverse=False)
-    picks = pool[:5]
-    title = f"{SECTIONS[sec][1]}の記事" if sec else "新着記事"
-    lst = (f'<div class="sb sb-desk"><p class="sb-h">{"MORE IN " + SECTIONS[sec][0] if sec else "LATEST"}</p><p class="sb-t">{esc(title)}</p><ol class="sb-list">'
-           + "".join(f'<li><a href="{q["path"]}">{thumb(q, "sb-thumb", 300)}<span>{esc(q["title"])}</span></a></li>' for q in picks) + "</ol></div>")
-    secs = ('<div class="sb"><p class="sb-h">SECTIONS</p><ul class="sb-secs">'
-            + "".join(f'<li><a href="/{k}/">{v[1]}<span>{sum(1 for q in posts if q["section"] == k)}</span></a></li>' for k, v in SECTIONS.items() if k in ACTIVE)
-            + "</ul></div>")
-    sticky = f'<div class="sb-sticky">{toc_html.replace("<details class=\"toc\" open>", "<details class=\"toc sb-toc\" open>")}</div>' if toc_html else ""
-    return f'<aside class="side" aria-label="サイドバー">{about}{tun if not (p and p["id"] == TUNER["id"]) else ""}{lag}{tools}{lst}{secs}{sticky}</aside>'
+    toc_s = toc_html.replace('<details class="toc" open>', '<details class="toc sb-toc" open>') if toc_html else ""
+    show_tun = not (p and p["id"] == TUNER["id"])
+    show_lag = not hide_lag and not (p and p["id"] in PARTNER_ARTICLES)
+    return (f'<aside class="side" aria-label="サイドバー"><div class="sb-sticky{" has-toc" if toc_s else ""}">{toc_s}'
+            f'{tun if show_tun else ""}{lag if (show_lag and not (toc_s and show_tun)) else ""}</div>'
+            f'{lag if (show_lag and toc_s and show_tun) else ""}</aside>')
 
 
 def post_page(p, posts, by_id):
@@ -934,7 +981,9 @@ def post_page(p, posts, by_id):
                   f'<a class="btn" href="{esc(pt["url"])}" rel="sponsored nofollow noopener" target="_blank">無料で試す →</a></div>'
                   '<script>(function(){var s=document.getElementById("stickyCta");if(!s)return;addEventListener("scroll",function(){s.classList.toggle("on",scrollY>700&&scrollY<document.body.scrollHeight-innerHeight-500)},{passive:true})})();</script>')
     series = lag_series(by_id, p["id"]) if (p["section"] == "network" or p["id"] in PARTNER_ARTICLES or p["id"] in LAG_SERIES) else ""
+    inline_key = None
     if scores[best["key"]] >= 3 and p["id"] not in PARTNER_OF:   # 関係の深い記事では、まとめの前にも1つ案内する
+        inline_key = best["key"]
         idx = h.rfind("<h2")
         inline = f'<div class="tool-inline">{tool_card(best)}</div>'
         h = h[:idx] + inline + h[idx:] if idx > 0 else h + inline
@@ -959,15 +1008,16 @@ def post_page(p, posts, by_id):
     upd = f'<span>更新 <time datetime="{p["updated"]}">{fmt_date(p["updated"])}</time></span>' if p["updated"] != p["date"] else ""
     has_aff = p["products"] or "amzn" in p["_md"] or "{{partners}}" in p["_md"] or "gearupglobal" in p["_md"] or "exitlag.com" in p["_md"] or p["id"] in PARTNER_OF
     pr = '<p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p>' if has_aff else ""
+    h = inline_figs(h, p["id"])
     tc = toc(h)
     body = f"""<div class="in p-layout"><article class="post p-col">
 <div class="p-head">
   <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/{p['section']}/">{sec[1]}</a></nav>
-  <h1>{esc(p['title'])}</h1>
+  <h1>{title_html(p['title'])}</h1>
   <div class="p-meta">{sec_label(p['section'])}<span>公開 <time datetime="{p['date']}">{fmt_date(p['date'])}</time></span>{upd}{rt}</div>
 </div>
 <div class="p-wrap"><div class="p-main">
-{hero_img or cover(p, "p-eye", "figure")}{pr}{tc}
+{cover(p, "p-eye", "figure")}{pr}{tc}
 <div class="prose">
 {h}
 </div>
@@ -975,7 +1025,7 @@ def post_page(p, posts, by_id):
 {series}
 {tuner_box() if p["id"] != TUNER["id"] and p["section"] in ("pc", "fps", "device") else ""}
 {end_partner}
-{tools_box(scores) if p["id"] not in PARTNER_OF else ""}
+{tools_box(scores, inline_key) if p["id"] not in PARTNER_OF else ""}
 {srcs}
 <div class="p-terms">{cats}{tags}</div>
 </div></div>
@@ -1085,7 +1135,7 @@ def static_page(pg, posts, by_id):
     h = render_body(pg["_md"], pg, by_id, posts)
     tc = toc(h)
     body = (f'<div class="in p-layout"><article class="post p-col"><div class="p-head"><nav class="crumb"><a href="/">HOME</a><span>›</span><span>{esc(pg["title"].split("｜")[0])}</span></nav><h1>{esc(pg["title"])}</h1></div>'
-            f'<div class="p-wrap"><div class="p-main">{tc}<div class="prose">{h}</div>{lag_series(by_id) if pg["path"] == "/lag/" else ""}</div></div></article>{sidebar(posts, None, tc)}</div>')
+            f'<div class="p-wrap"><div class="p-main">{tc}<div class="prose">{h}</div>{lag_series(by_id) if pg["path"] == "/lag/" else ""}</div></div></article>{sidebar(posts, None, tc, pg["path"] == "/lag/")}</div>')
     return page(pg["title"], body, pg.get("description", ""), pg["path"])
 
 

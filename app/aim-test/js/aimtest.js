@@ -7,6 +7,8 @@
   var $ = function (id) { return document.getElementById(id); };
   var cv = $('atStage'), ctx = cv.getContext('2d');
   var INK = '#17181C', AC = '#FF5A1F', PAPER = '#F4F2EE', MUTE = '#6F717A';
+  /* 計測の画面は暗い計器の色にする(共有画像は白のまま) */
+  var BG = '#0E0F12', FG = '#F4F2EE', DIM = '#8B8E98', WAIT = '#16181D';
   var W = 0, H = 0, S = 1;                     // CSS ピクセルでの大きさと、900px 幅を 1 とした倍率
   var mouse = { x: -1, y: -1, in: false };
   var cur = null, raf = 0, mode = 'reaction';
@@ -35,27 +37,35 @@
     cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     if (!cur) idle();
   }
-  function clear(bg) { ctx.fillStyle = bg || '#fff'; ctx.fillRect(0, 0, W, H); }
+  function clear(bg) {
+    ctx.fillStyle = bg || BG; ctx.fillRect(0, 0, W, H);
+    if (bg && bg !== BG && bg !== WAIT) return;
+    var g = Math.max(24, 48 * S); ctx.strokeStyle = 'rgba(255,255,255,.045)'; ctx.lineWidth = 1; ctx.beginPath();
+    for (var x = (W / 2) % g; x < W; x += g) { ctx.moveTo(Math.round(x) + .5, 0); ctx.lineTo(Math.round(x) + .5, H); }
+    for (var y = (H / 2) % g; y < H; y += g) { ctx.moveTo(0, Math.round(y) + .5); ctx.lineTo(W, Math.round(y) + .5); }
+    ctx.stroke();
+  }
   function text(t, x, y, size, color, weight) {
-    ctx.fillStyle = color || INK; ctx.font = (weight || 800) + ' ' + Math.round(size * Math.max(.7, S)) + 'px "Archivo","Noto Sans JP",system-ui,sans-serif';
+    ctx.fillStyle = color || FG; ctx.font = (weight || 800) + ' ' + Math.round(size * Math.max(.7, S)) + 'px "Archivo","Noto Sans JP",system-ui,sans-serif';
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(t, x, y);
   }
   function target(x, y, r, hot) {
-    ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = hot ? AC : INK; ctx.fill();
-    ctx.beginPath(); ctx.arc(x, y, r * .55, 0, Math.PI * 2); ctx.fillStyle = '#fff'; ctx.fill();
-    ctx.beginPath(); ctx.arc(x, y, r * .22, 0, Math.PI * 2); ctx.fillStyle = hot ? AC : INK; ctx.fill();
+    ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = hot ? AC : FG; ctx.fill();
+    ctx.beginPath(); ctx.arc(x, y, r * .55, 0, Math.PI * 2); ctx.fillStyle = BG; ctx.fill();
+    ctx.beginPath(); ctx.arc(x, y, r * .22, 0, Math.PI * 2); ctx.fillStyle = AC; ctx.fill();
   }
   function hud(left, right) {
-    ctx.fillStyle = 'rgba(23,24,28,.04)'; ctx.fillRect(0, 0, W, 34);
-    ctx.font = '700 13px ui-monospace,Menlo,monospace'; ctx.fillStyle = MUTE; ctx.textBaseline = 'middle';
-    ctx.textAlign = 'left'; ctx.fillText(left, 12, 17); ctx.textAlign = 'right'; ctx.fillText(right, W - 12, 17);
+    ctx.fillStyle = 'rgba(255,255,255,.05)'; ctx.fillRect(0, 0, W, 34);
+    ctx.font = '500 12px "JetBrains Mono",ui-monospace,Menlo,monospace'; ctx.fillStyle = DIM; ctx.textBaseline = 'middle';
+    ctx.textAlign = 'left'; ctx.fillText(left, 40, 17); ctx.textAlign = 'right'; ctx.fillText(right, W - 16, 17);
   }
   function idle() {
-    clear(PAPER);
+    clear();
     var t = TESTS[mode];
-    text(t.name, W / 2, H / 2 - 40 * S, 34, INK, 900);
-    text(t.how, W / 2, H / 2 + 6 * S, 15, MUTE, 500);
-    text('クリックでスタート', W / 2, H / 2 + 54 * S, 18, AC, 900);
+    var F = Math.max(.7, S);
+    text(t.name, W / 2, H / 2 - 40 * F, 34, FG, 900);
+    text(t.how, W / 2, H / 2 + 6 * F, 15, DIM, 500);
+    text('クリックでスタート', W / 2, H / 2 + 50 * F, 18, AC, 900);
   }
   function stop() { cancelAnimationFrame(raf); cur = null; }
   function loop(fn) { var last = performance.now(); function f(now) { var dt = Math.min(.05, (now - last) / 1000); last = now; if (fn(dt, now) !== false) raf = requestAnimationFrame(f); } raf = requestAnimationFrame(f); }
@@ -63,12 +73,12 @@
   function finish(key, score, detail, lines) {
     stop();
     var b0 = best(key), ok = record(key, score, detail), b1 = best(key), isBest = b1 && b1.s === score && (!b0 || b0.s !== score);
-    clear('#fff');
-    text(TESTS[key].name + ' の結果', W / 2, H / 2 - 92 * S, 16, MUTE, 700);
-    text(TESTS[key].fmt(score), W / 2, H / 2 - 40 * S, 58, INK, 900);
-    lines.forEach(function (l, i) { text(l, W / 2, H / 2 + (14 + i * 26) * S, 15, MUTE, 600); });
+    clear();
+    text(TESTS[key].name + ' の結果', W / 2, H / 2 - 92 * S, 16, DIM, 700);
+    text(TESTS[key].fmt(score), W / 2, H / 2 - 40 * S, 58, FG, 900);
+    lines.forEach(function (l, i) { text(l, W / 2, H / 2 + (14 + i * 26) * S, 15, DIM, 600); });
     text(isBest ? '自己ベスト更新!' : (b1 ? '自己ベスト ' + TESTS[key].fmt(b1.s) : ''), W / 2, H / 2 + (24 + lines.length * 26) * S, 16, AC, 900);
-    text('クリックでもう一度', W / 2, H - 30 * S, 14, MUTE, 700);
+    text('クリックでもう一度', W / 2, H - 30 * S, 14, DIM, 700);
     $('atLast').innerHTML = '<span class="lbl">' + TESTS[key].name + '</span><span class="big">' + TESTS[key].fmt(score) + '</span><span class="sub">' + lines.join(' ・ ') + (ok ? '' : '<br>この画面では記録を保存できませんでした') + '</span>';
     done = true;
   }
@@ -84,16 +94,16 @@
         loop(function (dt, now) {
           if (cur !== st) return false;
           if (st.phase === 'wait' && now >= st.goAt) { st.phase = 'go'; st.shown = now; }
-          if (st.phase === 'wait') { clear(INK); text('オレンジになったらクリック', W / 2, H / 2, 24, '#fff', 900); hud('反応速度  ' + (st.round + 1) + ' / 5', st.early ? 'フライング ' + st.early : ''); }
+          if (st.phase === 'wait') { clear(WAIT); text('オレンジになったらクリック', W / 2, H / 2, 24, FG, 900); hud('反応速度  ' + (st.round + 1) + ' / 5', st.early ? 'フライング ' + st.early : ''); }
           else if (st.phase === 'go') { clear(AC); text('クリック!', W / 2, H / 2, 44, '#fff', 900); }
           return st.phase !== 'shown';
         });
       }
       st.click = function (now) {
-        if (st.phase === 'wait') { st.early++; stop(); cur = st; clear('#fff'); text('早すぎ! もう一度', W / 2, H / 2, 26, AC, 900); setTimeout(function () { if (cur === st) next(); }, 900); return; }
+        if (st.phase === 'wait') { st.early++; stop(); cur = st; clear(); text('早すぎ! もう一度', W / 2, H / 2, 26, AC, 900); setTimeout(function () { if (cur === st) next(); }, 900); return; }
         if (st.phase === 'go') {
           var ms = now - st.shown; st.times.push(ms); st.round++; st.phase = 'shown'; stop(); cur = st;
-          clear('#fff'); text(nf(ms) + ' ms', W / 2, H / 2, 48, INK, 900);
+          clear(); text(nf(ms) + ' ms', W / 2, H / 2, 48, FG, 900);
           if (st.round >= 5) {
             var avg = st.times.reduce(function (a, b) { return a + b; }, 0) / st.times.length;
             setTimeout(function () { finish('reaction', Math.round(avg), { times: st.times.map(Math.round), early: st.early },
@@ -123,7 +133,7 @@
         if (st.y < top) { st.y = top; st.vy = Math.abs(st.vy); } if (st.y > H - r) { st.y = H - r; st.vy = -Math.abs(st.vy); }
         var hot = mouse.in && Math.hypot(mouse.x - st.x, mouse.y - st.y) <= r;
         if (hot) st.on += dt;
-        clear('#fff'); target(st.x, st.y, r, hot);
+        clear(); target(st.x, st.y, r, hot);
         hud('トラッキング  残り ' + Math.max(0, dur - st.t).toFixed(1) + ' 秒', '的の上 ' + nf(st.on / Math.max(.001, st.t) * 100) + '%');
         ctx.fillStyle = AC; ctx.fillRect(0, 34, W * Math.min(1, st.t / dur), 3);
         if (st.t >= dur) {
@@ -149,7 +159,7 @@
       }
       loop(function () {
         if (cur !== st) return false;
-        clear('#fff'); target(st.x, st.y, st.r, false);
+        clear(); target(st.x, st.y, st.r, false);
         hud('フリック  ' + (st.n + 1) + ' / ' + N, '命中 ' + st.hits + ' ・ ミス ' + st.miss);
       });
       st.click = function (now) {
@@ -179,7 +189,7 @@
       add(); add(); add();
       loop(function () {
         if (cur !== st) return false;
-        clear('#fff'); st.list.forEach(function (t) { target(t.x, t.y, t.r, false); });
+        clear(); st.list.forEach(function (t) { target(t.x, t.y, t.r, false); });
         hud('クリック精度  ' + Math.min(N, st.n + 1) + ' / ' + N, '命中 ' + st.hits);
       });
       st.click = function () {

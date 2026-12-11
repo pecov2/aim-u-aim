@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — GPU が詰まっているときの順番待ち(イメージ)</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">待ちが短いほど、新しい入力で描かれる</text>
+
+  <!-- Row 1: off -->
+  <text x="48" y="150" font-size="26" font-weight="700" fill="#17181C">Anti-Lag オフ</text>
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+    <rect x="48" y="170" width="150" height="80" rx="10" fill="#F4F2EE"/>
+    <rect x="238" y="170" width="90" height="80" rx="10" fill="#FFFFFF"/>
+    <rect x="338" y="170" width="90" height="80" rx="10" fill="#FFFFFF"/>
+    <rect x="438" y="170" width="90" height="80" rx="10" fill="#FFFFFF"/>
+    <rect x="610" y="170" width="150" height="80" rx="10" fill="#17181C"/>
+  </g>
+  <text x="123" y="220" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">CPU</text>
+  <text x="283" y="220" font-size="24" font-weight="700" fill="#6F717A" text-anchor="middle">待ち</text>
+  <text x="383" y="220" font-size="24" font-weight="700" fill="#6F717A" text-anchor="middle">待ち</text>
+  <text x="483" y="220" font-size="24" font-weight="700" fill="#6F717A" text-anchor="middle">待ち</text>
+  <text x="685" y="220" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">GPU</text>
+  <g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M540 210 L596 210"/><path d="M586 200 L600 210 L586 220"/>
+  </g>
+  <text x="790" y="206" font-size="22" fill="#17181C">古い入力で</text>
+  <text x="790" y="236" font-size="22" fill="#17181C">描かれる</text>
+  <path d="M238 262 L238 274 L528 274 L528 262" stroke="#CFCBC2" stroke-width="2" fill="none"/>
+  <text x="383" y="304" font-size="22" fill="#6F717A" text-anchor="middle">先に作ったフレームが並ぶ</text>
+
+  <line x1="48" y1="330" x2="912" y2="330" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+
+  <!-- Row 2: on -->
+  <text x="48" y="384" font-size="26" font-weight="700" fill="#FF5A1F">Anti-Lag オン</text>
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+    <rect x="48" y="404" width="150" height="80" rx="10" fill="#F4F2EE"/>
+    <rect x="610" y="404" width="150" height="80" rx="10" fill="#17181C"/>
+  </g>
+  <text x="123" y="454" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">CPU</text>
+  <text x="685" y="454" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">GPU</text>
+  <g stroke="#FF5A1F" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M210 444 L596 444"/><path d="M586 434 L600 444 L586 454"/>
+  </g>
+  <text x="404" y="430" font-size="22" fill="#6F717A" text-anchor="middle">GPU が空く直前に入力を読む</text>
+  <text x="790" y="440" font-size="22" font-weight="700" fill="#FF5A1F">新しい入力で</text>
+  <text x="790" y="470" font-size="22" font-weight="700" fill="#FF5A1F">描かれる</text>
+  <text x="48" y="524" font-size="20" fill="#6F717A">※ 仕組みのイメージ。待ちの数や時間はゲームと PC によって変わる</text>
+</svg>

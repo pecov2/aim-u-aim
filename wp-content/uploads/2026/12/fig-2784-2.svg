@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — Radeon の遅延対策の決め方</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">まず Anti-Lag、Chill はオフ</text>
+
+  <!-- question -->
+  <rect x="48" y="120" width="380" height="110" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+  <text x="238" y="166" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">ゲーム内に</text>
+  <text x="238" y="202" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">Anti-Lag 2 がある?</text>
+
+  <g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M428 150 L520 150"/><path d="M510 140 L524 150 L510 160"/>
+    <path d="M428 205 L470 205 L470 268 L520 268"/><path d="M510 258 L524 268 L510 278"/>
+  </g>
+  <text x="474" y="138" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">ある</text>
+  <text x="474" y="300" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">ない</text>
+
+  <rect x="530" y="112" width="382" height="76" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3" stroke-linejoin="round"/>
+  <text x="721" y="160" font-size="26" font-weight="700" fill="#FF5A1F" text-anchor="middle">ゲーム内でオン</text>
+  <rect x="530" y="230" width="382" height="76" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+  <text x="721" y="264" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">AMD Software で</text>
+  <text x="721" y="294" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">Radeon Anti-Lag をオン</text>
+
+  <line x1="48" y1="340" x2="912" y2="340" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+
+  <!-- Chill / Boost -->
+  <rect x="48" y="368" width="420" height="140" rx="12" fill="#17181C"/>
+  <text x="74" y="414" font-size="28" font-weight="900" fill="#FFFFFF">Radeon Chill → オフ</text>
+  <text x="74" y="452" font-size="22" fill="#FFFFFF">オンにすると Anti-Lag と</text>
+  <text x="74" y="484" font-size="22" fill="#FFFFFF">Boost がオフになる</text>
+
+  <rect x="492" y="368" width="420" height="140" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+  <text x="518" y="414" font-size="28" font-weight="900" fill="#17181C">Radeon Boost → 好みで</text>
+  <text x="518" y="452" font-size="22" fill="#6F717A">動かしている間は</text>
+  <text x="518" y="484" font-size="22" fill="#6F717A">解像度が下がる</text>
+</svg>

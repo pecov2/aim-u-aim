@@ -553,7 +553,11 @@ TOOL_FEATURED = ["mouse", "at"]
 
 
 def tool_feature(t):
-    return (f'<a class="tf" href="{t["url"]}"><span class="tf-art">{illus.tool_art(t["obj"])}</span><span class="tf-b">'
+    demo = {"mouse": ("mouse", "ここでマウスを動かす", "EVENTS/S"), "at": ("aim", "的をクリック", "HITS")}.get(t["key"])
+    live = (f'<span class="tf-demo" data-demo="{demo[0]}" aria-hidden="true"><canvas></canvas>'
+            f'<span class="tf-hud"><span class="tf-hud-k">{demo[2]}</span><b class="tf-hud-v">0</b><span class="tf-hud-s"></span></span>'
+            f'<span class="tf-hint">{demo[1]}</span></span>') if demo else ""
+    return (f'<a class="tf" href="{t["url"]}"><span class="tf-art">{illus.tool_art(t["obj"])}{live}</span><span class="tf-b">'
             f'<span class="tf-top"><span class="free">FREE</span><span class="tf-k">{t["en"]}</span></span>'
             f'<span class="tf-t">{esc(t["name"])}</span><span class="tf-d">{esc(TOOL_ONE.get(t["key"], ""))}</span>'
             '<span class="tf-go">いますぐ使う<span>→</span></span></span></a>')
@@ -680,7 +684,7 @@ SITE_FX = """<script>
   addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
     if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
     var t=e.target.closest?e.target:null;
-    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx')));
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
     if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
   document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
   document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
@@ -713,6 +717,45 @@ HOME_JS = """<script>
   } else els.forEach(function(e){e.classList.add('shown')});
   /* 無料ツールのカード: マウスの位置に光を寄せる */
   document.querySelectorAll('.tf').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')})});
+  /* 目玉ツールのカードで、その場で試せる小さな計器(マウスで見ているときだけ) */
+  if(matchMedia('(hover:hover) and (pointer:fine)').matches) document.querySelectorAll('.tf-demo').forEach(function(box){
+    var cv=box.querySelector('canvas'), cx=cv.getContext('2d'), v=box.querySelector('.tf-hud-v'), sub=box.querySelector('.tf-hud-s'), kind=box.dataset.demo, W=0, H=0, dpr=1, raf=0;
+    box.parentNode.classList.add('live');
+    function size(){ var r=box.getBoundingClientRect(); dpr=Math.min(2,devicePixelRatio||1); W=r.width; H=r.height; cv.width=W*dpr; cv.height=H*dpr; cx.setTransform(dpr,0,0,dpr,0,0); draw(performance.now()); }
+    var pts=[], stamps=[], tg={x:.6,y:.45,t:performance.now()}, hits=0, sum=0, miss=0;
+    function spawn(){ tg={x:.15+Math.random()*.7, y:.2+Math.random()*.6, t:performance.now()}; }
+    function draw(now){
+      cx.clearRect(0,0,W,H);
+      cx.strokeStyle='rgba(255,255,255,.06)'; cx.lineWidth=1;
+      for(var gx=W%24/2; gx<W; gx+=24){ cx.beginPath(); cx.moveTo(gx,0); cx.lineTo(gx,H); cx.stroke(); }
+      for(var gy=H%24/2; gy<H; gy+=24){ cx.beginPath(); cx.moveTo(0,gy); cx.lineTo(W,gy); cx.stroke(); }
+      if(kind==='mouse'){
+        pts=pts.filter(function(p){return now-p.t<700});
+        for(var i=1;i<pts.length;i++){ var a=1-(now-pts[i].t)/700; cx.strokeStyle='rgba(255,90,31,'+(a*.55)+')'; cx.lineWidth=1.5; cx.beginPath(); cx.moveTo(pts[i-1].x,pts[i-1].y); cx.lineTo(pts[i].x,pts[i].y); cx.stroke();
+          cx.fillStyle='rgba(255,255,255,'+a+')'; cx.fillRect(pts[i].x-1.5,pts[i].y-1.5,3,3); }
+        stamps=stamps.filter(function(t){return now-t<1000}); v.textContent=stamps.length;
+        return pts.length>1||stamps.length>0;
+      } else {
+        var px=tg.x*W, py=tg.y*H, age=(now-tg.t)/1000, R=Math.min(W,H)*.085*(1+.06*Math.sin(age*6));
+        cx.strokeStyle='#FF5A1F'; cx.lineWidth=1.5; [1,.62].forEach(function(k){ cx.beginPath(); cx.arc(px,py,R*k,0,7); cx.stroke(); });
+        cx.fillStyle='#FF5A1F'; cx.beginPath(); cx.arc(px,py,R*.22,0,7); cx.fill();
+        cx.strokeStyle='rgba(255,255,255,.5)'; cx.beginPath(); cx.moveTo(px-R*1.5,py); cx.lineTo(px-R*1.15,py); cx.moveTo(px+R*1.15,py); cx.lineTo(px+R*1.5,py); cx.moveTo(px,py-R*1.5); cx.lineTo(px,py-R*1.15); cx.moveTo(px,py+R*1.15); cx.lineTo(px,py+R*1.5); cx.stroke();
+        return true;
+      }
+    }
+    function loop(t){ raf=draw(t)?requestAnimationFrame(loop):0; }
+    function kick(){ if(!raf) raf=requestAnimationFrame(loop); }
+    new ResizeObserver(size).observe(box);
+    var vis=false; new IntersectionObserver(function(e){ vis=e[0].isIntersecting; if(vis&&kind==='aim') kick(); else if(!vis&&raf){ cancelAnimationFrame(raf); raf=0; } }).observe(box);
+    if(kind==='mouse') box.addEventListener('pointermove',function(e){ var r=box.getBoundingClientRect(), list=e.getCoalescedEvents?e.getCoalescedEvents():[e]; if(!list.length) list=[e];
+      list.forEach(function(q){ pts.push({x:q.clientX-r.left,y:q.clientY-r.top,t:performance.now()}); stamps.push(performance.now()); }); sub.textContent='1秒あたりの入力'; kick(); });
+    else {
+      box.addEventListener('pointerdown',function(e){ var r=box.getBoundingClientRect(), dx=e.clientX-r.left-tg.x*W, dy=e.clientY-r.top-tg.y*H, R=Math.min(W,H)*.1;
+        if(dx*dx+dy*dy<=R*R){ hits++; sum+=performance.now()-tg.t; v.textContent=hits; sub.textContent='平均 '+Math.round(sum/hits)+'ms'+(miss?' · MISS '+miss:''); spawn(); }
+        else { miss++; sub.textContent=(hits?'平均 '+Math.round(sum/hits)+'ms · ':'')+'MISS '+miss; } kick(); });
+    }
+    box.addEventListener('click',function(e){ e.preventDefault(); e.stopPropagation(); });
+  });
   /* このブラウザの画面のリフレッシュレートを、フレームの間隔から測る */
   var hz=document.getElementById('hxHz'), ms=document.getElementById('hxMs');
   if(hz){ var ds=[],p0=0; (function f(t){ if(p0) ds.push(t-p0); p0=t; if(ds.length<90) return requestAnimationFrame(f);

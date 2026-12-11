@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=0aa39cdf">
+<link rel="stylesheet" href="/assets/style.css?v=32e13f84">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "LatencyMonの使い方:DPC・ISR遅延の原因ドライバーを見つける手順", "datePublished": "2023-04-25", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/119/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/04/latencymon-9.png"}</script>
 </head>
@@ -195,7 +195,7 @@
   addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
     if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
     var t=e.target.closest?e.target:null;
-    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx')));
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
     if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
   document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
   document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });

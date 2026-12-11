@@ -178,13 +178,77 @@ def webp(src):
     return src + ".webp" if os.path.getsize(out) < os.path.getsize(full) * 0.9 else src
 
 
+# ---------- 写真のない記事の「表紙」 ----------
+# 写真がない記事は、同じイラストを使い回さず、記事ごとに文字で組んだ表紙を作る。
+COVER_SUF = ["の意味とは", "の使い方と効果", "の使い方", "の設定方法", "の設定", "の選び方", "とは", "の違い", "の基本"]
+COVER_CUT = ["の原因", "の使い方", "の効果", "の違い", "の選び方", "の設定", "とき", "を", "で", "、", "！", "が"]
+COVER_MOTIF = {
+    "pc": "".join(f'<rect x="{8 + c * 22}" y="{8 + r * 22}" width="16" height="16" rx="2"{" class=f" if (r, c) == (1, 2) else ""}/>' for r in range(4) for c in range(4)),
+    "fps": '<circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/>',
+    "network": "".join(f'<rect x="{6 + i * 19}" y="{90 - (i + 1) * 17}" width="12" height="{(i + 1) * 17}" rx="2"{" class=f" if i == 3 else ""}/>' for i in range(5)),
+    "device": "".join(f'<circle cx="{10 + c * 16}" cy="{10 + r * 16}" r="{5 if (r + c) % 3 else 2.5}"{" class=f" if (r, c) == (2, 3) else ""}/>' for r in range(6) for c in range(6)),
+    "journal": "".join(f'<path d="M4 {10 + i * 14}h{92 - (i % 3) * 22}"/>' for i in range(7)),
+}
+
+
+def vlen(s):
+    """見た目の長さ(全角を1、半角を約0.56として数える)。"""
+    import unicodedata
+    return sum(1 if unicodedata.east_asian_width(c) in "WF" else .56 for c in s)
+
+
+def cover_phrase(p):
+    """表紙に大きく置く言葉。front matter の cover があればそれ、なければタイトルから短く取り出す。"""
+    if p.get("cover"):
+        return str(p["cover"])
+    t = p["title"].strip()
+    m = re.search(r"「([^」]{2,16})」", t)
+    if m and vlen(m.group(1)) <= 12:
+        return m.group(1)
+    head = re.split(r"[｜|:：?？]", t)[0].strip()
+    for suf in COVER_SUF:
+        if head.endswith(suf) and vlen(head[: -len(suf)]) >= 1.5:
+            head = head[: -len(suf)]
+            break
+    if vlen(head) > 18:
+        best = 0
+        for mk in COVER_CUT:
+            for mm in re.finditer(re.escape(mk), head):
+                i = mm.start()
+                if 5 <= vlen(head[:i]) <= 20 and i > best:
+                    best = i
+        if best:
+            head = head[:best]
+    return head
+
+
+def cover_html(ph):
+    """英数字の語(Anti-Lag や 2.0 など)は途中で折り返さない。"""
+    return re.sub(r"[A-Za-z0-9][A-Za-z0-9.+\-]*[A-Za-z0-9+]", lambda m: f'<span class="nw">{m.group(0)}</span>' if "-" in m.group(0) or "." in m.group(0) else m.group(0), esc(ph))
+
+
+def cover(p, cls="thumb", tag="div"):
+    """文字で組んだ記事の表紙。色の組み合わせは記事ごとに3通りから選ぶ。"""
+    ph = cover_phrase(p)
+    n = vlen(ph)
+    fs = 17 if n <= 4 else 13.5 if n <= 7 else 11 if n <= 10 else 9 if n <= 14 else 7.6 if n <= 20 else 6.4
+    toks = re.findall(r"[ァ-ヴー]+|[A-Za-z0-9.+\-]+|[一-龥々]+", ph)
+    fl = max([vlen(t) for t in toks] + [3])
+    v = int(p["id"]) % 3 if str(p["id"]).isdigit() else 0
+    sec = p["section"]
+    return (f'<{tag} class="{cls} cov cv{v}" data-sec="{sec}" style="--fs:{fs};--fl:{fl:.1f}" aria-hidden="true"><span class="cov-in">'
+            f'<svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true">{COVER_MOTIF.get(sec, COVER_MOTIF["journal"])}</svg>'
+            f'<span class="cov-k">{SECTIONS[sec][0]}</span><span class="cov-no">No.{esc(str(p["id"]))}</span>'
+            f'<span class="cov-t" lang="ja">{cover_html(ph)}</span></span></{tag}>')
+
+
 def thumb(p, cls="thumb", want=480, eager=False):
-    """記事の絵。写真があれば写真、なければセクションに合うイラスト。"""
+    """記事の絵。写真があれば写真、なければ記事ごとの文字の表紙。"""
     src = thumb_src(p, want)
     if src:
         load = 'fetchpriority="high"' if eager else 'loading="lazy"'
         return f'<div class="{cls}"><img src="{esc(webp(src))}" alt="" {load} decoding="async"></div>'
-    return f'<div class="{cls} thumb-art">{illus.scene(p["section"], p["id"])}</div>'
+    return cover(p, cls)
 
 
 def sec_label(key, link=True):
@@ -498,7 +562,7 @@ def tool_feature(t):
 def tool_tile(t):
     return (f'<a class="tt" href="{t["url"]}"><span class="tt-ico">{illus.tool_art(t["obj"])}</span>'
             f'<span class="tt-b"><span class="free">FREE</span><b>{esc(t["name"])}</b><span>{esc(TOOL_ONE.get(t["key"], ""))}</span></span>'
-            '<span class="tt-go">使う →</span></a>')
+            '<span class="tt-go">OPEN</span></a>')
 
 
 def tools_box(scores):
@@ -538,7 +602,7 @@ def footer():
   <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li>{x}</ul></div>
   <div><h2>TOOLS</h2><ul>{"".join(f'<li><a href="{t["url"]}">{esc(t["name"])}</a></li>' for t in TOOLS)}</ul></div>
   <div><h2>U-AIM</h2><ul><li><a href="{esc(SITE['portal'])}">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
-</div><div class="in"><span class="f-mark" aria-hidden="true">AIM UNIVERSITY</span><p class="copy"><span>&copy; {datetime.now(JST).year} AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>"""
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; {datetime.now(JST).year} AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>"""
 
 
 def page(title, body, desc="", path="/", og_type="website", image=None, extra_head="", sec=None):
@@ -581,6 +645,7 @@ def page(title, body, desc="", path="/", og_type="website", image=None, extra_he
 {body}
 </main>
 {footer()}
+{"" if path.startswith("/app/") else SITE_FX}
 </body>
 </html>
 """
@@ -599,7 +664,40 @@ def write(path, text):
 # ---------- 各ページ ----------
 def sec_head(kicker, title, more="", badge=""):
     m = f'<a class="more" href="{more[0]}">{more[1]} →</a>' if more else ""
-    return f'<div class="sec-h">{badge}<div><p class="kick">{kicker}</p><h2>{title}</h2></div>{m}</div>'
+    return f'<div class="sec-h">{badge}<div><p class="kick">{kicker}</p><h2><span class="ln"><span>{title}</span></span></h2></div>{m}</div>'
+
+
+SITE_FX = """<script>
+/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
+  document.body.appendChild(c);
+  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
+  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
+  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
+  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
+    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
+    var t=e.target.closest?e.target:null;
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx')));
+    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
+  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
+  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
+})();
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+})();
+</script>"""
 
 
 HOME_JS = """<script>
@@ -682,7 +780,7 @@ def home(posts):
              '<p class="sec-d">すべて無料・登録なし・インストールなし。ブラウザを開くだけで、マウスもモニターも、自分のエイムも測れます。</p>'
              f'<div class="tf-row">{"".join(tool_feature(t) for t in feat)}</div>'
              f'<div class="tt-grid">{"".join(tool_tile(t) for t in rest)}'
-             f'<a class="tt tt-tuner" href="{TUNER["article"]}"><span class="tt-ico">{illus.tool_art("monitor")}</span><span class="tt-b"><span class="free">FREE</span><b>AIM TUNER(Windows 用)</b><span>PC の設定 20 項目と回線をまとめて診断</span></span><span class="tt-go">ダウンロード →</span></a>'
+             f'<a class="tt tt-tuner" href="{TUNER["article"]}"><span class="tt-ico">{illus.tool_art("monitor")}</span><span class="tt-b"><span class="free">FREE</span><b>AIM TUNER(Windows 用)</b><span>PC の設定 20 項目と回線をまとめて診断</span></span><span class="tt-go">DOWNLOAD</span></a>'
              '</div></div></section>')
     latest = (f'<section class="in sec" id="latest">{sec_head("LATEST", "新着記事", ("/archives/", f"すべての記事 {len(posts)}本"))}'
               f'<div class="lt">{card(posts[0], big=True)}<div class="lt-list">{"".join(card_row(q) for q in posts[1:5])}</div></div></section>')
@@ -826,7 +924,7 @@ def post_page(p, posts, by_id):
   <div class="p-meta">{sec_label(p['section'])}<span>公開 <time datetime="{p['date']}">{fmt_date(p['date'])}</time></span>{upd}{rt}</div>
 </div>
 <div class="p-wrap"><div class="p-main">
-{hero_img or f'<figure class="p-eye p-eye-art">{illus.scene(p["section"], p["id"], 960, 480)}</figure>'}{pr}{tc}
+{hero_img or cover(p, "p-eye", "figure")}{pr}{tc}
 <div class="prose">
 {h}
 </div>
@@ -980,8 +1078,7 @@ def zukan_page(posts, by_id):
             no += 1
             p = by_id.get(it.get("id"))
             href = p["path"] if p else it["url"]
-            pic = (thumb(p, "zk-pic", 480) if p and p.get("image") else
-                   (illus.scene(p["section"], p["id"], 480, 300) if p else illus.tool_art(it.get("obj", ch["obj"]))))
+            pic = thumb(p, "zk-pic", 480) if p else illus.tool_art(it.get("obj", ch["obj"]))
             dots = lambda n: "".join(f'<i class="{"on" if i < n else ""}"></i>' for i in range(3))
             rk = RK[it["risk"]]
             kind = "記事" if p else "無料ツール"

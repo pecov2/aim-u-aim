@@ -1,7 +1,7 @@
 {
   "version": "0.9.0",
   "notes": "無料の「ハードの健康」を追加しました。SSD の状態、熱による速度低下、ゲーム中の CPU・GPU・メモリ、エラーとクラッシュの記録、ドライバー、ストレージの速さ、割り込みの遅れ、マウスのポーリングレートを調べられます。",
-  "pub_date": "2026-12-09T12:30:00Z",
+  "pub_date": "2026-12-12T18:40:00Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTFRxN1FGdDNleURXNmtWbGVXNXNzRVJGZVgrZHQyRzZvNXVPYUFMd0h4MzdOK0ZZYVNidERFeFA2U2xtSkdiYVFJcCtndSs5UVE3blJUOUNSckRFTk4yaVRXSmt0TXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAwNjU0CWZpbGU6QUlNIFRVTkVSXzAuOS4wX3g2NC1zZXR1cC5leGUKaXFUb1U1QWZnMmNpUkJkcldKb1cvYlAwcjhyVThrYkRTZ2NheDlqbUZWZDh1Wm8zUU9hVzF5ZTY3ZndtdjlYVkFsVkRoYmVBWWxnWnVVd1hJak5VRFE9PQo=",

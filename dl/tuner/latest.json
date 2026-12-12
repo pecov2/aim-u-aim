@@ -1,11 +1,11 @@
 {
-  "version": "0.8.0",
-  "notes": "回線テスト・起動アプリ・オーバーレイ検出・自動アップデートを追加しました。",
+  "version": "0.9.0",
+  "notes": "無料の「ハードの健康」を追加しました。SSD の状態、熱による速度低下、ゲーム中の CPU・GPU・メモリ、エラーとクラッシュの記録、ドライバー、ストレージの速さ、割り込みの遅れ、マウスのポーリングレートを調べられます。",
   "pub_date": "2026-12-09T12:30:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTFRxN1FGdDNleUZBcUllcEVKZjBMR0NSUUkyVjlTRWQ0WUtZSW41b1A1Ym4rZmoza295SThaVmYxM0dJMllUMSt0OEUxZG42cjhvdXJOK1Q4Z0xUeGtyMjJaSXlDNVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE5NDc0CWZpbGU6QUlNLVRVTkVSXzAuOC4wX3g2NC1zZXR1cC5leGUKWmtoZU50MHIzbmtacis0bFEzclBZM3REbUFHZ3lYdXozeXdhSkNzcE8yR3NrSmo1ZGExNGhiOHpHQjNGd2Z4RnUrK0hIb1YrRGY4bkM0WjduMWJkQWc9PQo=",
-      "url": "https://aim.u-aim.com/dl/tuner/AIM-TUNER_0.8.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTFRxN1FGdDNleURXNmtWbGVXNXNzRVJGZVgrZHQyRzZvNXVPYUFMd0h4MzdOK0ZZYVNidERFeFA2U2xtSkdiYVFJcCtndSs5UVE3blJUOUNSckRFTk4yaVRXSmt0TXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAwNjU0CWZpbGU6QUlNIFRVTkVSXzAuOS4wX3g2NC1zZXR1cC5leGUKaXFUb1U1QWZnMmNpUkJkcldKb1cvYlAwcjhyVThrYkRTZ2NheDlqbUZWZDh1Wm8zUU9hVzF5ZTY3ZndtdjlYVkFsVkRoYmVBWWxnWnVVd1hJak5VRFE9PQo=",
+      "url": "https://aim.u-aim.com/dl/tuner/AIM-TUNER_0.9.0_x64-setup.exe"
     }
   }
 }

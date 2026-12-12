@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.03 — Static と Dynamic の違い(イメージ)</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">撃ち続けたとき、形が変わるかどうか</text>
+
+  <!-- column headers -->
+  <text x="330" y="140" font-size="24" font-weight="700" fill="#6F717A" text-anchor="middle">止まっている</text>
+  <text x="560" y="140" font-size="24" font-weight="700" fill="#6F717A" text-anchor="middle">撃ち続ける</text>
+  <text x="800" y="140" font-size="24" font-weight="700" fill="#6F717A" text-anchor="middle">もっと撃つ</text>
+
+  <!-- Static row, center y=225 -->
+  <text x="48" y="234" font-size="28" font-weight="700" fill="#17181C">Static</text>
+  <g fill="#17181C">
+    <rect x="296" y="222" width="24" height="6"/><rect x="340" y="222" width="24" height="6"/>
+    <rect x="327" y="191" width="6" height="24"/><rect x="327" y="235" width="6" height="24"/>
+    <rect x="526" y="222" width="24" height="6"/><rect x="570" y="222" width="24" height="6"/>
+    <rect x="557" y="191" width="6" height="24"/><rect x="557" y="235" width="6" height="24"/>
+    <rect x="766" y="222" width="24" height="6"/><rect x="810" y="222" width="24" height="6"/>
+    <rect x="797" y="191" width="6" height="24"/><rect x="797" y="235" width="6" height="24"/>
+  </g>
+  <text x="48" y="270" font-size="20" fill="#6F717A">形は変わらない</text>
+
+  <line x1="48" y1="300" x2="912" y2="300" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+
+  <!-- Dynamic row, center y=395 -->
+  <text x="48" y="404" font-size="28" font-weight="700" fill="#17181C">Dynamic</text>
+  <g fill="#17181C">
+    <!-- small spread -->
+    <rect x="296" y="392" width="24" height="6"/><rect x="340" y="392" width="24" height="6"/>
+    <rect x="327" y="361" width="6" height="24"/><rect x="327" y="405" width="6" height="24"/>
+    <!-- medium spread -->
+    <rect x="506" y="392" width="24" height="6"/><rect x="590" y="392" width="24" height="6"/>
+    <rect x="557" y="341" width="6" height="24"/><rect x="557" y="425" width="6" height="24"/>
+  </g>
+  <!-- at limit -->
+  <circle cx="800" cy="395" r="64" fill="none" stroke="#FF5A1F" stroke-width="2" stroke-dasharray="6 6"/>
+  <g fill="#17181C">
+    <rect x="736" y="392" width="24" height="6"/><rect x="840" y="392" width="24" height="6"/>
+    <rect x="797" y="331" width="6" height="24"/><rect x="797" y="435" width="6" height="24"/>
+  </g>
+  <text x="48" y="440" font-size="20" fill="#6F717A">撃つほど広がる</text>
+  <text x="800" y="490" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="middle">上限で止まる</text>
+  <text x="800" y="520" font-size="20" fill="#6F717A" text-anchor="middle">Dynamic Spread Limit</text>
+  <text x="48" y="520" font-size="20" fill="#6F717A">※ 広がる量は武器と設定で変わる</text>
+</svg>

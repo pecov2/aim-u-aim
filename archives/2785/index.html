@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS2の新しいクロスヘア設定｜ピクセル単位の数値とスタイルの決め方｜AIM UNIVERSITY</title>
+<meta name="description" content="CS2 のクロスヘアは2026年9月の更新でピクセル単位になり、スタイルや既定の形も変わりました。新しいタブの中身、数値の決め方、Dynamic と Static の選び方、共有コードの注意をまとめます。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2785/">
+<meta property="og:title" content="CS2の新しいクロスヘア設定｜ピクセル単位の数値とスタイルの決め方｜AIM UNIVERSITY">
+<meta property="og:description" content="CS2 のクロスヘアは2026年9月の更新でピクセル単位になり、スタイルや既定の形も変わりました。新しいタブの中身、数値の決め方、Dynamic と Static の選び方、共有コードの注意をまとめます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2785/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=99cc5ba9">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "CS2の新しいクロスヘア設定｜ピクセル単位の数値とスタイルの決め方", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "AIM UNIVERSITY"}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2785/"}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  <nav id="gnav" aria-label="メイン"><a href="/pc/">PC設定</a><a href="/fps/" aria-current="page">FPS</a><a href="/network/">回線</a><a href="/device/">デバイス</a><a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/games/" class="nav-games">ゲーム図鑑</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<script>(function(){var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}b.addEventListener("click",function(){t(!h.classList.contains("open"))});h.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){t(false)})});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){t(false);b.focus()}});matchMedia("(min-width:981px)").addEventListener("change",function(m){if(m.matches)t(false)});var a=document.querySelector(".prose");if(a){var f=0,u=function(){f=0;var r=a.getBoundingClientRect(),v=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/Math.max(1,r.height-innerHeight*.5)));h.style.setProperty("--p",v.toFixed(4))};addEventListener("scroll",function(){if(!f){f=1;requestAnimationFrame(u)}},{passive:true});u()}})();</script>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/fps/">FPS</a></nav>
+  <h1><span class="tseg">CS2の新しいクロスヘア設定｜</span><span class="tseg">ピクセル単位の数値とスタイルの決め方</span></h1>
+  <div class="p-meta"><a class="lbl-a" href="/fps/"><span class="lbl" data-sec="fps">FPS</span></a><span>公開 <time datetime="2026-12-12">2026.12.12</time></span><span class="rt">約7分で読めます</span></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<figure class="p-eye cov cv0 cp1" data-sec="fps" style="--fs:13.5;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2785</span><span class="cov-t" lang="ja">CS2クロスヘア</span></span></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-1ee6c4">9月の更新で何が変わったのか</a></li><li class="toc-3"><a href="#h-c42289">単位が「ピクセル」になった意味</a></li><li class="toc-3"><a href="#h-fac61f">解像度を変えても見た目の大きさは同じ</a></li><li class="toc-2"><a href="#h-794a83">新しいタブでの合わせ方</a></li><li class="toc-2"><a href="#h-9cf5fe">Dynamic と Static の選び方</a></li><li class="toc-3"><a href="#h-aed444">フリーズタイムのグレネード用クロスヘア</a></li><li class="toc-2"><a href="#h-0e7ec8">共有コードを使うときの注意</a></li><li class="toc-2"><a href="#h-4e49f5">うまくいかないとき・元に戻すとき</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<div class="prose">
+<p>結論から言うと、2026年9月の更新後の CS2 では、クロスヘアを<strong>昔の数値のまま使わず、見た目で合わせ直す</strong>のが近道です。太さ・長さ・すき間の単位がピクセルに変わり、既定のスタイルも「Dynamic Quad」になりました。</p>
+<p>この記事では、Valve のパッチノートで説明されている変更点を整理したうえで、新しい設定タブでの合わせ方、Dynamic と Static の選び方、共有コードを使うときの注意をまとめます。</p>
+<h2 id="h-1ee6c4">9月の更新で何が変わったのか</h2>
+<p>Valve は 2026年9月22日・23日・30日の3回の更新で、クロスヘアの仕組みを作り直しました。パッチノートに書かれている主な変更は次のとおりです。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>更新日</th>
+<th>主な変更</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9月22日</td>
+<td>クロスヘアが解像度に左右されない仕組みに。設定に「Crosshair/Scopes」タブが追加。既定のスタイルが「Dynamic Quad」に</td>
+</tr>
+<tr>
+<td>9月23日</td>
+<td>太さ・長さの単位がピクセルに。解像度を変えると自動で拡大・縮小。「Dynamic Spread Limit」の説明。半分だけのアウトライン、Static の四角いスタイルを追加</td>
+</tr>
+<tr>
+<td>9月30日</td>
+<td>アウトラインの色を追加。「Static Quadrant」を追加。フリーズタイム中のグレネード用クロスヘア。共有コードの形式を変更</td>
+</tr>
+</tbody>
+</table></div>
+<p>既定のスタイルを Dynamic Quad に変えた理由について、Valve は「武器の精度をよりよく表す」と説明しています。撃ったり動いたりして弾がばらけるとき、それがクロスヘアの広がりで見える形です。</p>
+<h3 id="h-c42289">単位が「ピクセル」になった意味</h3>
+<p>以前のクロスヘアの数値は、解像度に合わせて換算される独自の目盛りでした。新しい仕組みでは、太さと長さをピクセルで指定します。Valve のパッチノートでは「太さ 1、長さ 8、すき間 4」が例として挙がっています。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2785-1.svg"><svg role="img" aria-label="クロスヘアを拡大し、中心からのすき間、線の長さ、線の太さ、アウトラインがそれぞれどこを指すかを示した図。例として太さ1・長さ8・すき間4ピクセル" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — クロスヘアの各部の名前(拡大図)</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">数値はどこを指しているか</text>
+
+  
+  <rect x="96" y="116" width="408" height="408" rx="12" fill="#F4F2EE"/>
+  <g fill="#17181C">
+    <rect x="348" y="314" width="96" height="12"/>
+    <rect x="156" y="314" width="96" height="12"/>
+    <rect x="294" y="176" width="12" height="96"/>
+    <rect x="294" y="368" width="12" height="96"/>
+  </g>
+  
+  <circle cx="300" cy="320" r="5" fill="#FF5A1F"/>
+  
+  <g stroke="#FF5A1F" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M300 290 L348 290"/>
+    <path d="M300 280 L300 300"/><path d="M348 280 L348 300"/>
+  </g>
+  
+  <g stroke="#17181C" stroke-width="2" fill="none">
+    <path d="M348 352 L444 352"/>
+    <path d="M348 342 L348 362"/><path d="M444 342 L444 362"/>
+  </g>
+  
+  <g stroke="#17181C" stroke-width="2" fill="none">
+    <path d="M462 314 L462 326"/>
+    <path d="M454 314 L470 314"/><path d="M454 326 L470 326"/>
+  </g>
+
+  
+  <g stroke="#CFCBC2" stroke-width="2" fill="none">
+    <path d="M324 290 L324 250 L560 250"/>
+    <path d="M396 352 L396 400 L560 400"/>
+    <path d="M470 320 L560 320"/>
+  </g>
+
+  <text x="576" y="242" font-size="28" font-weight="700" fill="#FF5A1F">すき間</text>
+  <text x="576" y="274" font-size="22" fill="#6F717A">中心から線の始まりまで(例: 4)</text>
+  <text x="576" y="314" font-size="28" font-weight="700" fill="#17181C">太さ</text>
+  <text x="576" y="346" font-size="22" fill="#6F717A">線の幅(例: 1)</text>
+  <text x="576" y="408" font-size="28" font-weight="700" fill="#17181C">長さ</text>
+  <text x="576" y="440" font-size="22" fill="#6F717A">1本の線の長さ(例: 8)</text>
+  <text x="576" y="500" font-size="20" fill="#6F717A">単位はピクセル。例の値は</text>
+  <text x="576" y="526" font-size="20" fill="#6F717A">Valve のパッチノートより</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">数値は Valve のパッチノートにある例。自分の値は見た目で決める</p>
+
+<p>単位が変わったので、昔の設定を同じ数字で入れ直しても、同じ見た目になるとは限りません。メモしてある数値やプロの設定の数字をそのまま写すより、画面を見て合わせ直すほうが確実です。</p>
+<h3 id="h-fac61f">解像度を変えても見た目の大きさは同じ</h3>
+<p>ピクセルで指定するといっても、解像度を変えるたびに小さくなるわけではありません。Valve によると、新しい仕組みは解像度が変わるとピクセル数を自動で拡大・縮小します。例として、1280×720 で太さ 2 のクロスヘアは、2560×1440 では太さ 4 になります。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2785-2.svg"><svg role="img" aria-label="1280×720 では太さ2ピクセル、2560×1440 では太さ4ピクセルになり、画面に対する大きさは変わらないことを示す図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — 解像度が変わったときの自動の拡大・縮小</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">ピクセル数は変わり、見た目の大きさは同じ</text>
+
+  
+  <text x="48" y="150" font-size="28" font-weight="700" fill="#17181C">1280×720</text>
+  <rect x="48" y="166" width="384" height="216" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+  <g fill="#17181C">
+    <rect x="200" y="272" width="30" height="4"/>
+    <rect x="250" y="272" width="30" height="4"/>
+    <rect x="238" y="234" width="4" height="30"/>
+    <rect x="238" y="284" width="4" height="30"/>
+  </g>
+  <text x="48" y="424" font-size="26" font-weight="700" fill="#17181C">太さ 2 ピクセル</text>
+
+  
+  <g stroke="#FF5A1F" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M448 274 L508 274"/><path d="M496 262 L512 274 L496 286"/>
+  </g>
+
+  
+  <text x="528" y="150" font-size="28" font-weight="700" fill="#17181C">2560×1440</text>
+  <rect x="528" y="166" width="384" height="216" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+  <g fill="#17181C">
+    <rect x="680" y="272" width="30" height="4"/>
+    <rect x="730" y="272" width="30" height="4"/>
+    <rect x="718" y="234" width="4" height="30"/>
+    <rect x="718" y="284" width="4" height="30"/>
+  </g>
+  <text x="528" y="424" font-size="26" font-weight="700" fill="#FF5A1F">太さ 4 ピクセル</text>
+
+  <text x="48" y="478" font-size="22" fill="#17181C">画面のピクセルが2倍になるぶん、クロスヘアのピクセル数も2倍になる</text>
+  <text x="48" y="516" font-size="20" fill="#6F717A">※ 解像度と太さの組み合わせは Valve のパッチノートの例</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">画面に対する割合が保たれるので、解像度を変えても合わせ直しは少なくて済む</p>
+
+<p>つまり、数字は「基準の解像度でのピクセル数」と考えると分かりやすいです。低い解像度で遊んでいる人も、高い解像度に変えた人も、画面に対する大きさは同じに保たれます。</p>
+<h2 id="h-794a83">新しいタブでの合わせ方</h2>
+<p>設定は、設定メニューに追加された「Crosshair/Scopes」タブで行います。日本語表示では訳された名前になっていることがあるので、クロスヘアとスコープの設定がまとまったタブを探してください。</p>
+<ol>
+<li>メインメニューから設定を開き、「Crosshair/Scopes」タブを選びます。</li>
+<li>まずスタイルを決めます。迷ったら既定の Dynamic Quad のまま、撃ち合いで見やすいかを試します。</li>
+<li>太さを決めます。背景に溶けない範囲で、いちばん細い値から上げていきます。</li>
+<li>すき間を決めます。頭の位置に合わせたときに、相手の頭がすき間に隠れすぎない幅にします。</li>
+<li>長さを決めます。長すぎると相手の体を覆い、短すぎると見失います。</li>
+<li>色とアウトラインを決めます。マップの壁や空と同じ系統の色は避けます。9月30日の更新でアウトラインの色を選べるようになり、9月23日の更新では左上だけにアウトラインを描く「半分のアウトライン」も加わりました。</li>
+<li>練習用のマップや Bot 戦で、明るい場所と暗い場所の両方を見て確かめます。</li>
+</ol>
+<div class="sc sc-box">
+<p class="sc-title">決めるときの順番</p>
+<p>スタイル → 太さ → すき間 → 長さ → 色。見た目に大きく効くものから決めると、行ったり来たりが減ります。</p>
+</div>
+<p>細かい調整は、手順 3〜6 を1つずつ変えて、そのたびに同じ場所で見比べるのがコツです。一度に2つ以上変えると、どれが効いたのか分からなくなります。</p>
+<h2 id="h-9cf5fe">Dynamic と Static の選び方</h2>
+<p>スタイルは大きく分けて、撃ったり動いたりすると広がる「Dynamic」系と、形が変わらない「Static」系があります。どちらが正解というものではなく、何をクロスヘアに求めるかで選びます。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2785-3.svg"><svg role="img" aria-label="Static は撃っても形が変わらず、Dynamic は撃ち続けると広がり、Dynamic Spread Limit で決めた上限で広がりが止まることを示す図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.03 — Static と Dynamic の違い(イメージ)</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">撃ち続けたとき、形が変わるかどうか</text>
+
+  
+  <text x="330" y="140" font-size="24" font-weight="700" fill="#6F717A" text-anchor="middle">止まっている</text>
+  <text x="560" y="140" font-size="24" font-weight="700" fill="#6F717A" text-anchor="middle">撃ち続ける</text>
+  <text x="800" y="140" font-size="24" font-weight="700" fill="#6F717A" text-anchor="middle">もっと撃つ</text>
+
+  
+  <text x="48" y="234" font-size="28" font-weight="700" fill="#17181C">Static</text>
+  <g fill="#17181C">
+    <rect x="296" y="222" width="24" height="6"/><rect x="340" y="222" width="24" height="6"/>
+    <rect x="327" y="191" width="6" height="24"/><rect x="327" y="235" width="6" height="24"/>
+    <rect x="526" y="222" width="24" height="6"/><rect x="570" y="222" width="24" height="6"/>
+    <rect x="557" y="191" width="6" height="24"/><rect x="557" y="235" width="6" height="24"/>
+    <rect x="766" y="222" width="24" height="6"/><rect x="810" y="222" width="24" height="6"/>
+    <rect x="797" y="191" width="6" height="24"/><rect x="797" y="235" width="6" height="24"/>
+  </g>
+  <text x="48" y="270" font-size="20" fill="#6F717A">形は変わらない</text>
+
+  <line x1="48" y1="300" x2="912" y2="300" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+
+  
+  <text x="48" y="404" font-size="28" font-weight="700" fill="#17181C">Dynamic</text>
+  <g fill="#17181C">
+    
+    <rect x="296" y="392" width="24" height="6"/><rect x="340" y="392" width="24" height="6"/>
+    <rect x="327" y="361" width="6" height="24"/><rect x="327" y="405" width="6" height="24"/>
+    
+    <rect x="506" y="392" width="24" height="6"/><rect x="590" y="392" width="24" height="6"/>
+    <rect x="557" y="341" width="6" height="24"/><rect x="557" y="425" width="6" height="24"/>
+  </g>
+  
+  <circle cx="800" cy="395" r="64" fill="none" stroke="#FF5A1F" stroke-width="2" stroke-dasharray="6 6"/>
+  <g fill="#17181C">
+    <rect x="736" y="392" width="24" height="6"/><rect x="840" y="392" width="24" height="6"/>
+    <rect x="797" y="331" width="6" height="24"/><rect x="797" y="435" width="6" height="24"/>
+  </g>
+  <text x="48" y="440" font-size="20" fill="#6F717A">撃つほど広がる</text>
+  <text x="800" y="490" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="middle">上限で止まる</text>
+  <text x="800" y="520" font-size="20" fill="#6F717A" text-anchor="middle">Dynamic Spread Limit</text>
+  <text x="48" y="520" font-size="20" fill="#6F717A">※ 広がる量は武器と設定で変わる</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">Dynamic の広がりは、Dynamic Spread Limit で上限を決められる</p>
+
+<ul>
+<li><strong>Dynamic 系(Dynamic Quad など)</strong>: 弾のばらつきが目で見えるので、「いま撃っても当たりにくい」状態に気づきやすくなります。止まって撃つ、指切りで撃つといった基本を体で覚えたい人に向きます。</li>
+<li><strong>Static 系(Static Quadrant や四角いスタイルなど)</strong>: 形が変わらないので、照準の位置がいつも同じに見えます。撃ち合い中に線が動くのが気になる人に向きます。</li>
+</ul>
+<p>Dynamic 系で広がりすぎて見にくいときは、「Dynamic Spread Limit」を調整します。Valve の説明では、これは「いちばん不正確な状態で、クロスヘアがどこまで広がるか」の上限を決める設定です。弾がいちばんばらける武器に合わせて、64 ピクセルの基準の広がり幅が用意されています。</p>
+<p>以前の見た目に近い Dynamic を使いたい人向けには、クラシックな Dynamic のスタイルも残っています。9月30日の更新では、このスタイルですき間をマイナスにできるようになり、透明度も 0.01 刻みで変えられるようになりました。</p>
+<h3 id="h-aed444">フリーズタイムのグレネード用クロスヘア</h3>
+<p>9月30日の更新で、フリーズタイム(ラウンド開始前の待ち時間)中にグレネードを持って投げるボタンを押し続けると、グレネード用のクロスヘアが出るようになりました。開始直後にスモークを投げる位置を、待ち時間のうちに合わせられます。</p>
+<h2 id="h-0e7ec8">共有コードを使うときの注意</h2>
+<p>プロやフレンドのクロスヘアを、共有コードで読み込む人も多いはずです。ここで気をつけたいのは、9月30日の更新で<strong>共有コードの形式が変わった</strong>ことです。Valve によると、新しく加わった設定を入れるための変更で、スコープの点の大きさと色も新しいコードに含まれるようになりました。</p>
+<p>そのため、ネットで見つけたコードがいつ作られたものかで、入る情報が変わります。</p>
+<ol>
+<li>コードを読み込んだら、そのまま試合に行かず、練習用のマップで見た目を確かめます。</li>
+<li>9月30日より前に作られたコードなら、新しい仕組みで太さやすき間がどう見えるかを特に確かめます。</li>
+<li>自分の設定が決まったら、新しい形式のコードを書き出して、メモ帳などに残しておきます。</li>
+</ol>
+<p>プロの設定を参考にするときも、数字をそのまま信じるより「どのスタイルで、どのくらい細いか」という方向性だけを借りるほうが失敗しません。</p>
+<a class="lc" href="/archives/1954/"><span class="lc-label">感度もあわせて見直すなら</span><div class="lc-thumb cov cv0 cp0" data-sec="fps" style="--fs:9;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6v30M50 64v30M6 50h30M64 50h30M8 22V8h14M78 8h14v14M92 78v14H78M22 92H8V78"/><circle class="f" cx="50" cy="50" r="3.5"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.1954</span><span class="cov-t" lang="ja">ハイセンシとローセンシ</span></span></div><span class="lc-b"><span class="lc-t">ハイセンシとローセンシの違い｜DPIとeDPIで自分に合う感度を決める方法</span><span class="lc-d">ハイセンシとローセンシの違い、DPIとゲーム内感度の関係、eDPIと振り向きの測り方を解説。自分に合う感度を段階的に決める手順と、Windo…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-4e49f5">うまくいかないとき・元に戻すとき</h2>
+<ul>
+<li><strong>前の見た目に戻したい</strong>: 以前の数値を入れても同じにならないことがあるので、昔のスクリーンショットと並べて見ながら合わせるのが確実です。クラシックな Dynamic のスタイルを選ぶと近づけやすくなります。</li>
+<li><strong>線がにじむ・太さが左右で違って見える</strong>: 解像度を変えたときに自動で拡大・縮小されるため、値によっては見え方が変わります。太さを1つずつ変えて、くっきり見える値を探してください。</li>
+<li><strong>広がりが大きすぎて的が隠れる</strong>: Dynamic Spread Limit で上限を下げるか、Static 系のスタイルに変えます。</li>
+<li><strong>ゲーム内の表記が記事と違う</strong>: CS2 は更新の頻度が高く、項目の名前や並びは変わることがあります。この記事は 2026年12月時点で確認できたパッチノートをもとにしています。</li>
+</ul>
+<p>クロスヘアは見た目の好みが大きい設定なので、効果を数字で確かめるのは難しいです。同じマップ・同じ場所で、何本か撃ってみて「頭の位置に置きやすいか」「撃ったあとに見失わないか」で判断してください。</p>
+<div class="tool-inline"><a class="tool" href="/app/mouse-compare/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · MOUSE COMPARE</span><span class="tool-t">マウス比較(形・スペック・似たマウス)</span><span class="tool-d">ゲーミングマウスの形を上から・横から・3Dで重ねて比較。重さ・センサー・DPI・ポーリングレート・スイッチを並べ、今のマウスに似た形の製品も探せます。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>9月の更新で、CS2 のクロスヘアはピクセル単位になり、解像度を変えても画面に対する大きさが保たれる仕組みになった</li>
+<li>昔の数値やプロの数字をそのまま写すより、「スタイル → 太さ → すき間 → 長さ → 色」の順に見た目で合わせ直す</li>
+<li>共有コードは9月30日に形式が変わったので、読み込んだら練習用マップで確かめ、決まったら新しいコードを残しておく</li>
+</ul>
+</div>
+
+
+<aside class="tuner-box"><div class="tuner-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></div><div class="tuner-txt"><p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p><p class="tuner-h">PC の設定、まとめて確かめませんか</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p><div class="tuner-btns"><a class="btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する<span>→</span></a><a class="tuner-more" href="/archives/2776/">AIM TUNER の詳しい説明</a></div></div></aside>
+<aside class="partners-box"><p class="partners-h">ラグ対策のおすすめツール</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside>
+<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/aim-test/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle r="76" fill="#FFFFFF"/><circle r="46"/><path d="M0 -98v40M0 58v40M-98 0h40M58 0h40"/><circle r="7" fill="#FF5A1F" stroke="none"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>エイムテスト</b><span>反応速度・トラッキング・フリックを測定</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/hz/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>Hz 比較(リフレッシュレート)</b><span>60Hz と 240Hz の違いを目で見る</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/aim-turn/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle r="76" fill="#FFFFFF"/><circle r="46"/><path d="M0 -98v40M0 58v40M-98 0h40M58 0h40"/><circle r="7" fill="#FF5A1F" stroke="none"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>振り向き計算・感度変換</b><span>ゲームが変わっても同じ振り向きにする</span></span><span class="tt-go">OPEN</span></a></div></aside>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://op.gg/cs2/news/674006995886407685" rel="noopener" target="_blank">Counter-Strike 2 Update 2026.09.22(Valve のパッチノート。OP.GG の転載)</a></li><li><a href="https://op.gg/cs2/news/674006995886408819" rel="noopener" target="_blank">Counter-Strike 2 Update 2026.09.23(Valve のパッチノート。OP.GG の転載)</a></li><li><a href="https://www.steamanalyst.com/updates/counter-strike-2-update-2026-09-30" rel="noopener" target="_blank">Counter-Strike 2 Update 2026.09.30(SteamAnalyst の更新履歴)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/category/fps/">FPS</a><a href="/archives/tag/cs2/">#CS2</a><a href="/archives/tag/競技fps/">#競技FPS</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-1ee6c4">9月の更新で何が変わったのか</a></li><li class="toc-3"><a href="#h-c42289">単位が「ピクセル」になった意味</a></li><li class="toc-3"><a href="#h-fac61f">解像度を変えても見た目の大きさは同じ</a></li><li class="toc-2"><a href="#h-794a83">新しいタブでの合わせ方</a></li><li class="toc-2"><a href="#h-9cf5fe">Dynamic と Static の選び方</a></li><li class="toc-3"><a href="#h-aed444">フリーズタイムのグレネード用クロスヘア</a></li><li class="toc-2"><a href="#h-0e7ec8">共有コードを使うときの注意</a></li><li class="toc-2"><a href="#h-4e49f5">うまくいかないとき・元に戻すとき</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+<section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい</span></span></h2></div></div><div class="grid grid-3"><article class="card" data-sec="fps"><a class="card-a" href="/archives/2419/"><div class="thumb cov cv1 cp1" data-sec="fps" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2419</span><span class="cov-t" lang="ja">FPSとAIの今</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-06-25">2024.06.25</time></div><h3 class="card-t">FPSとAIの今:不正対策・チャット監視・AIチームメイトで何が変わったか</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/2072/"><div class="thumb cov cv1 cp0" data-sec="fps" style="--fs:7.6;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="20"/><circle cx="53" cy="48" r="2.6" class=f/><circle cx="42" cy="55" r="2.6"/><circle cx="61" cy="59" r="2.6"/><circle cx="46" cy="37" r="2.6"/><circle cx="66" cy="44" r="2.6"/><circle cx="35" cy="46" r="2.6"/><circle cx="56" cy="68" r="2.6"/><circle cx="38" cy="65" r="2.6"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2072</span><span class="cov-t" lang="ja">FPSが苦手な理由と向いていない人の特徴</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-14">2024.04.14</time></div><h3 class="card-t">FPSが苦手な理由と向いていない人の特徴｜設定と練習で変えられること</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/2034/"><div class="thumb cov cv2 cp0" data-sec="fps" style="--fs:11;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2034</span><span class="cov-t" lang="ja">PCでFPSを始めるには</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-14">2024.04.14</time></div><h3 class="card-t">PCでFPSを始めるには?必要なPC・デバイスと最初にやる設定</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/2599/"><div class="thumb cov cv2 cp0" data-sec="fps" style="--fs:7.6;--fl:4.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2599</span><span class="cov-t" lang="ja">FPSのチーターがいなくならない理由</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-12-24">2024.12.24</time></div><h3 class="card-t">FPSのチーターがいなくならない理由｜アンチチートの仕組みと限界</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/2604/"><div class="thumb cov cv1 cp1" data-sec="fps" style="--fs:17;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="20"/><circle cx="53" cy="48" r="2.6" class=f/><circle cx="42" cy="55" r="2.6"/><circle cx="61" cy="59" r="2.6"/><circle cx="46" cy="37" r="2.6"/><circle cx="66" cy="44" r="2.6"/><circle cx="35" cy="46" r="2.6"/><circle cx="56" cy="68" r="2.6"/><circle cx="38" cy="65" r="2.6"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2604</span><span class="cov-t" lang="ja">Blitz</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-12-26">2024.12.26</time></div><h3 class="card-t">Blitz(Blitz.gg)の使い方|FPSの戦績分析とオーバーレイの注意点</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/773/"><div class="thumb cov cv2 cp0" data-sec="fps" style="--fs:9;--fl:4.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.773</span><span class="cov-t" lang="ja">FPSで使える英語フレーズ集</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2023-06-05">2023.06.05</time></div><h3 class="card-t">FPSで使える英語フレーズ集|海外サーバーで通じる短いコールの基本</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>TOOLS</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/hz/">Hz 比較(リフレッシュレート)</a></li><li><a href="/app/pc/">CPU・GPU 性能表と相性チェック</a></li><li><a href="/app/mouse-compare/">マウス比較(形・スペック・似たマウス)</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/pad/">マウスパッド比較・診断</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2026 AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>
+<script>
+/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
+  document.body.appendChild(c);
+  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
+  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
+  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
+  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
+    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
+    var t=e.target.closest?e.target:null;
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
+    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
+  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
+  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
+})();
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+})();
+</script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
+</body>
+</html>

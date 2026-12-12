@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — 解像度が変わったときの自動の拡大・縮小</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">ピクセル数は変わり、見た目の大きさは同じ</text>
+
+  <!-- left screen 1280x720 -->
+  <text x="48" y="150" font-size="28" font-weight="700" fill="#17181C">1280×720</text>
+  <rect x="48" y="166" width="384" height="216" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+  <g fill="#17181C">
+    <rect x="200" y="272" width="30" height="4"/>
+    <rect x="250" y="272" width="30" height="4"/>
+    <rect x="238" y="234" width="4" height="30"/>
+    <rect x="238" y="284" width="4" height="30"/>
+  </g>
+  <text x="48" y="424" font-size="26" font-weight="700" fill="#17181C">太さ 2 ピクセル</text>
+
+  <!-- arrow -->
+  <g stroke="#FF5A1F" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M448 274 L508 274"/><path d="M496 262 L512 274 L496 286"/>
+  </g>
+
+  <!-- right screen 2560x1440 (same size on figure) -->
+  <text x="528" y="150" font-size="28" font-weight="700" fill="#17181C">2560×1440</text>
+  <rect x="528" y="166" width="384" height="216" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+  <g fill="#17181C">
+    <rect x="680" y="272" width="30" height="4"/>
+    <rect x="730" y="272" width="30" height="4"/>
+    <rect x="718" y="234" width="4" height="30"/>
+    <rect x="718" y="284" width="4" height="30"/>
+  </g>
+  <text x="528" y="424" font-size="26" font-weight="700" fill="#FF5A1F">太さ 4 ピクセル</text>
+
+  <text x="48" y="478" font-size="22" fill="#17181C">画面のピクセルが2倍になるぶん、クロスヘアのピクセル数も2倍になる</text>
+  <text x="48" y="516" font-size="20" fill="#6F717A">※ 解像度と太さの組み合わせは Valve のパッチノートの例</text>
+</svg>

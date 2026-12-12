@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — クロスヘアの各部の名前(拡大図)</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">数値はどこを指しているか</text>
+
+  <!-- enlarged crosshair: center (300,320), unit = 12px per pixel. gap 4 => 48, length 8 => 96, thickness 1 => 12 -->
+  <rect x="96" y="116" width="408" height="408" rx="12" fill="#F4F2EE"/>
+  <g fill="#17181C">
+    <rect x="348" y="314" width="96" height="12"/>
+    <rect x="156" y="314" width="96" height="12"/>
+    <rect x="294" y="176" width="12" height="96"/>
+    <rect x="294" y="368" width="12" height="96"/>
+  </g>
+  <!-- center mark -->
+  <circle cx="300" cy="320" r="5" fill="#FF5A1F"/>
+  <!-- gap dimension (center to line start), above right arm -->
+  <g stroke="#FF5A1F" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M300 290 L348 290"/>
+    <path d="M300 280 L300 300"/><path d="M348 280 L348 300"/>
+  </g>
+  <!-- length dimension, below right arm -->
+  <g stroke="#17181C" stroke-width="2" fill="none">
+    <path d="M348 352 L444 352"/>
+    <path d="M348 342 L348 362"/><path d="M444 342 L444 362"/>
+  </g>
+  <!-- thickness dimension, right of right arm -->
+  <g stroke="#17181C" stroke-width="2" fill="none">
+    <path d="M462 314 L462 326"/>
+    <path d="M454 314 L470 314"/><path d="M454 326 L470 326"/>
+  </g>
+
+  <!-- leader lines to labels -->
+  <g stroke="#CFCBC2" stroke-width="2" fill="none">
+    <path d="M324 290 L324 250 L560 250"/>
+    <path d="M396 352 L396 400 L560 400"/>
+    <path d="M470 320 L560 320"/>
+  </g>
+
+  <text x="576" y="242" font-size="28" font-weight="700" fill="#FF5A1F">すき間</text>
+  <text x="576" y="274" font-size="22" fill="#6F717A">中心から線の始まりまで(例: 4)</text>
+  <text x="576" y="314" font-size="28" font-weight="700" fill="#17181C">太さ</text>
+  <text x="576" y="346" font-size="22" fill="#6F717A">線の幅(例: 1)</text>
+  <text x="576" y="408" font-size="28" font-weight="700" fill="#17181C">長さ</text>
+  <text x="576" y="440" font-size="22" fill="#6F717A">1本の線の長さ(例: 8)</text>
+  <text x="576" y="500" font-size="20" fill="#6F717A">単位はピクセル。例の値は</text>
+  <text x="576" y="526" font-size="20" fill="#6F717A">Valve のパッチノートより</text>
+</svg>

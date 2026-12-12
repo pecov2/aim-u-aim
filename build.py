@@ -695,7 +695,9 @@ def page(title, body, desc="", path="/", og_type="website", image=None, extra_he
 <meta property="og:site_name" content="{SITE['name']}">
 {img}<meta name="twitter:card" content="{'summary_large_image' if image else 'summary'}">
 <meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="{SITE['name']}" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1298,6 +1300,7 @@ def redirect_page(to):
     u = esc(to)
     return (f'<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><title>移動しました</title>'
             f'<link rel="canonical" href="{esc(SITE["url"] + quote(to))}"><meta name="robots" content="noindex">'
+            '<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/img/favicon.svg" type="image/svg+xml">'
             f'<meta http-equiv="refresh" content="0; url={u}"></head><body><p><a href="{u}">こちらへ移動しました</a></p></body></html>')
 
 

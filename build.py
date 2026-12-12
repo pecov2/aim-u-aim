@@ -695,7 +695,9 @@ def page(title, body, desc="", path="/", og_type="website", image=None, extra_he
 <meta property="og:site_name" content="{SITE['name']}">
 {img}<meta name="twitter:card" content="{'summary_large_image' if image else 'summary'}">
 <meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="{SITE['name']}" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -911,7 +913,7 @@ def home(posts):
               f'<div class="partners">{"".join(partner_card(pt) for pt in PARTNERS)}</div></section>')
     guide = f"""<section class="in sec"><a class="guide" href="/aim/"><div class="guide-txt"><span class="kick">COMPLETE GUIDE</span><span class="guide-t">勝ちに直結する<br>PC設定大全</span><span class="guide-d">ゲーム内設定・Windows・パーツ・グラフィック・ネットワーク・デバイス・サウンド。プロが最初に詰める基礎を、順番にまとめました。</span><span class="btn">設定大全を読む<span>→</span></span></div><div class="guide-art">{illus.guide_art()}</div></a></section>"""
     body = hero + ticker + tools + latest + secs + tunersec + lagsec + guide
-    ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": SITE["url"] + "/"}
+    ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "alternateName": ["aim.u-aim.com"], "url": SITE["url"] + "/"}
     html_ = page(SITE["name"], body, path="/", extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
     write("/", html_.replace("</body>", HOME_JS + "\n</body>"))
 
@@ -1298,6 +1300,7 @@ def redirect_page(to):
     u = esc(to)
     return (f'<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><title>移動しました</title>'
             f'<link rel="canonical" href="{esc(SITE["url"] + quote(to))}"><meta name="robots" content="noindex">'
+            '<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/img/favicon.svg" type="image/svg+xml">'
             f'<meta http-equiv="refresh" content="0; url={u}"></head><body><p><a href="{u}">こちらへ移動しました</a></p></body></html>')
 
 

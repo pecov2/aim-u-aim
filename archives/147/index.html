@@ -27,7 +27,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "hidusbfの使い方｜Windows 11でポーリングレートを上げる手順と戻し方", "description": "hidusbfでマウスのポーリングレートを1000Hzなどに上げる手順を、公式GitHubに沿って解説。Windows 11で使う条件、メモリ整合性との関係、上がったかの確かめ方、外す順番と戻し方もまとめます。", "datePublished": "2023-04-26", "dateModified": "2026-12-13", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/147/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/04/Desktop-Screenshot-2023.04.26-14.18.55.82-1.png"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "PC設定", "item": "https://aim.u-aim.com/pc/"}, {"@type": "ListItem", "position": 3, "name": "hidusbfの使い方｜Windows 11でポーリングレートを上げる手順と戻し方", "item": "https://aim.u-aim.com/archives/147/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "VALORANT などのアンチチートで問題になりませんか?", "acceptedAnswer": {"@type": "Answer", "text": "hidusbf の公式の説明には、アンチチートについての記載がありません。各ゲームがどう扱うかも、公式の情報は見つかりませんでした。また、Riot Games は、VALORANT などのアンチチート(Vanguard)が環境によってメモリ整合性などの Windows のセキュリティ機能を有効にするよう求めることがある、と案内しています。メモリ整合性が有効だと、手を加えた版は使えません。不安なら、ポーリングレートを本体やソフトで変えられるマウスを使うのが確実です。"}}, {"@type": "Question", "name": "ゲーミングマウスでも入れたほうがいいですか?", "acceptedAnswer": {"@type": "Answer", "text": "メーカーのソフトで 1000Hz 以上を選べるなら、入れる必要はありません。ポーリングレート以外に、センサーの性能や LOD も操作感に関わります。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "VALORANT などのアンチチートで問題になりませんか？", "acceptedAnswer": {"@type": "Answer", "text": "hidusbf の公式の説明には、アンチチートについての記載がありません。各ゲームがどう扱うかも、公式の情報は見つかりませんでした。また、Riot Games は、VALORANT などのアンチチート(Vanguard)が環境によってメモリ整合性などの Windows のセキュリティ機能を有効にするよう求めることがある、と案内しています。メモリ整合性が有効だと、手を加えた版は使えません。不安なら、ポーリングレートを本体やソフトで変えられるマウスを使うのが確実です。"}}, {"@type": "Question", "name": "ゲーミングマウスでも入れたほうがいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "メーカーのソフトで 1000Hz 以上を選べるなら、入れる必要はありません。ポーリングレート以外に、センサーの性能や LOD も操作感に関わります。"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
@@ -41,7 +41,7 @@
 <div class="p-head">
   <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/pc/">PC設定</a></nav>
   <h1><span class="tseg">hidusbfの使い方｜</span><span class="tseg">Windows 11でポーリングレートを上げる手順と戻し方</span></h1>
-  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC設定</span></a><span>公開 <time datetime="2023-04-26">2023.04.26</time></span><span>更新 <time datetime="2026-12-13">2026.12.13</time></span><span class="rt">約8分で読めます</span></div>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC設定</span></a><span>公開 <time datetime="2023-04-26">2023.04.26</time></span><span>更新 <time datetime="2026-12-13">2026.12.13</time></span><span class="rt">約9分で読めます</span></div>
 </div>
 <div class="p-wrap"><div class="p-main">
 <figure class="p-eye cov cv1 cp0" data-sec="pc" style="--fs:17;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.147</span><span class="cov-t" lang="ja">hidusbf</span></span></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-1bb73d">ポーリングレートとhidusbfの仕組み</a></li><li class="toc-2"><a href="#h-bf4513">使う前に確かめること</a></li><li class="toc-3"><a href="#h-65bd53">メーカーのソフトで変えられないか</a></li><li class="toc-3"><a href="#h-3d70e1">機器の種類(Full Speed と Low Speed)</a></li><li class="toc-3"><a href="#h-e7b57c">Windows 11 で使えるか</a></li><li class="toc-3"><a href="#h-3cd971">メモリ整合性との関係</a></li><li class="toc-2"><a href="#h-6a1898">hidusbfの入れ方と設定の手順</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-3"><a href="#h-541b1f">何Hzまで上げられるか</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-3"><a href="#h-31ffa4">hidusbfを外す手順</a></li><li class="toc-3"><a href="#h-9dc6aa">マウスが動かなくなった</a></li><li class="toc-2"><a href="#h-6adf0d">よくある質問</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
@@ -49,7 +49,7 @@
 <p>結論から言うと、hidusbf が役に立つのは「メーカーのソフトではポーリングレートを上げられない、古いマウスやキーボード」を使っている場合です。今のゲーミングマウスの多くは、メーカーのソフトや本体のボタンで 1000Hz 以上に設定できるので、まずはそちらを確かめてください。</p>
 <p>hidusbf は Windows 11 でも使えます。ただし、古い安価なマウスに多い Low Speed の機器では Windows の守り(メモリ整合性)を切る必要があり、その使い方はおすすめしません。また、USB のドライバーを差し込んで動くツールなので、手順をまちがえるとマウスが動かなくなることがあります。この記事では、公式の GitHub に書かれている手順に沿って、入れ方・確かめ方・元に戻し方を説明します。</p>
 <h2 id="h-1bb73d">ポーリングレートとhidusbfの仕組み</h2>
-<p>ポーリングレートは、PC が USB 機器に「新しい入力はある?」と問い合わせる回数です。125Hz なら 8ms ごと、1000Hz なら 1ms ごとに位置やボタンの情報を受け取ります。間隔が短いほど、マウスを動かしてから PC に伝わるまでの待ち時間が短くなり、カーソルの動きも細かくなります。</p>
+<p>ポーリングレートは、PC が USB 機器に「新しい入力はある？」と問い合わせる回数です。125Hz なら 8ms ごと、1000Hz なら 1ms ごとに位置やボタンの情報を受け取ります。間隔が短いほど、マウスを動かしてから PC に伝わるまでの待ち時間が短くなり、カーソルの動きも細かくなります。</p>
 <p>ただし、差が大きいのは 125Hz から 500Hz・1000Hz に上げたときです。すでに 1000Hz で動いているマウスを、さらに上げたときの差は小さくなります。また、問い合わせが増えるぶん CPU の処理も増えるので、環境によってはかえってカクつくこともあります。</p>
 <p>hidusbf は、Windows の USB の仕組みに小さなドライバー(フィルター)を挟み込み、選んだ機器だけ問い合わせの間隔を変えるツールです。ほかの USB 機器には影響しません。</p>
 <a class="lc" href="/archives/1392/"><span class="lc-label">USBポートの選び方はこちら</span><div class="lc-thumb cov cv1 cp1" data-sec="pc" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="24" y="24" width="52" height="52" rx="4"/><rect class="f" x="40" y="40" width="20" height="20" rx="2"/><path d="M30 24V8M30 76v16M24 30H8M76 30h16"/><path d="M40 24V8M40 76v16M24 40H8M76 40h16"/><path d="M50 24V8M50 76v16M24 50H8M76 50h16"/><path d="M60 24V8M60 76v16M24 60H8M76 60h16"/><path d="M70 24V8M70 76v16M24 70H8M76 70h16"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1392</span><span class="cov-t" lang="ja">USBポート</span></span></div><span class="lc-b"><span class="lc-t">USBポートの選び方｜マウスは2.0と3.0どっち？5Gbps・10Gbpsの違いと挿し方</span><span class="lc-d">ゲーミングマウスは USB 2.0 と 3.0 のどちらに挿しても速さは同じで、大事なのは背面への直結です。5Gbps・10Gbps など今…</span><span class="lc-more">READ MORE →</span></span></a>
@@ -57,10 +57,10 @@
 <h3 id="h-65bd53">メーカーのソフトで変えられないか</h3>
 <p>ゲーミングマウスやキーボードは、メーカーのソフトや本体の切り替えボタンでポーリングレートを選べるものがほとんどです。メーカーの設定で足りるなら、hidusbf を入れる必要はありません。ドライバーを差し込まないぶん、トラブルも起きにくくなります。</p>
 <h3 id="h-3d70e1">機器の種類(Full Speed と Low Speed)</h3>
-<p>公式の説明では、USB の「Full Speed」で動く機器は、Windows のファイルに手を加えないドライバー(NOPATCH)で上げられるとされています。一方、古い安価なマウスに多い「Low Speed」の機器は、システムによっては上がらないことがあり、USB のドライバーに手を加える版が必要になります。</p>
+<p>公式の説明では、USB の「Full Speed」で動く機器は、Windows のファイルに手を加えないドライバー(NOPATCH フォルダーの版)で、いつでも上げられるとされています。一方、古い安価なマウスに多い「Low Speed」の機器は、USB のドライバーに手を加える版が必要になる場合があり、Microsoft 以外の USB ドライバーが入った環境では上がらないこともあります。</p>
 <h3 id="h-e7b57c">Windows 11 で使えるか</h3>
-<p>公式の GitHub では、Windows 11 を含む Windows 10 / 11(64ビット)が対応 OS に挙がっています。2024年の版からドライバーに署名が付いたため、64ビット版でもテストモードにする必要はなくなり、セキュアブートも問題にならなくなったと説明されています。2026年12月時点で、更新履歴のいちばん新しい項目は 2025年11月5日のものです。</p>
-<p>Full Speed の機器を NOPATCH 版で上げるだけなら、Windows のファイルにも手を加えません。</p>
+<p>公式の GitHub では、Windows 10 / 11(64ビット版を含む)が対応 OS に挙がっています。更新履歴によると、ドライバーには 2016年からカーネルモードの署名が付いていて、64ビット版でもテストモードは要りません。セキュアブートについても、2024年の版で「もう問題にならないはず」と説明されています。2026年12月時点で、更新履歴のいちばん新しい項目は 2025年11月5日のものです。</p>
+<p>Full Speed の機器を NOPATCH 版で上げるだけなら、Windows のファイルに手を加えません。2025年の更新では、NOPATCH の64ビット版がメモリ整合性の条件に合うよう作り直されたと書かれています。</p>
 <h3 id="h-3cd971">メモリ整合性との関係</h3>
 <p>一方、USB のドライバーに手を加える版を最近の Windows 10(64ビット)や Windows 11 で使うには、Windows セキュリティの「メモリ整合性」をオフにする必要がある、と公式に書かれています。メモリ整合性は、悪意のあるドライバーから Windows の中心部分を守る機能です。</p>
 <div class="sc sc-attention">
@@ -104,15 +104,15 @@
 <p>元に戻すときは、順番が大切です。</p>
 <ol>
 <li>SETUP.EXE を管理者として起動し、機器の「Filter On Device」のチェックを外して「Restart」を押します。</li>
-<li>「Install Service」を右クリックし、「UnInstall Service」を選んでサービスを削除します。</li>
+<li>SETUP.EXE の「UnInstall Service」で、サービスとドライバーのファイルを削除します。同梱の HIDUSBFU.INF を使って削除する方法も、公式に案内されています。</li>
 </ol>
 <p>先にフォルダーごと削除すると、フィルターだけが機器に残り、マウスが動かなくなることがあります。</p>
 <h3 id="h-9dc6aa">マウスが動かなくなった</h3>
-<p>キーボードで操作して、デバイスマネージャーを開きます。動かないマウスを削除し、「ハードウェア変更のスキャン」を実行すると、標準のドライバーで認識し直されます。それでも直らないときは、最初に作った復元ポイントに戻してください。</p>
+<p>キーボードで操作して、デバイスマネージャーを開きます。動かないマウスを削除し、「ハードウェア変更のスキャン」を実行すると、標準のドライバーで認識し直されます。SETUP.EXE がまだ残っているなら、その機器のチェックを外して「Restart」を押す方法でも戻せます。それでも直らないときは、最初に作った復元ポイントに戻してください。</p>
 <h2 id="h-6adf0d">よくある質問</h2>
 <div class="sc sc-question">
 <p class="sc-title">Q</p>
-<p>VALORANT などのアンチチートで問題になりませんか?</p>
+<p>VALORANT などのアンチチートで問題になりませんか？</p>
 </div>
 <div class="sc sc-answer">
 <p class="sc-title">A</p>
@@ -120,7 +120,7 @@
 </div>
 <div class="sc sc-question">
 <p class="sc-title">Q</p>
-<p>ゲーミングマウスでも入れたほうがいいですか?</p>
+<p>ゲーミングマウスでも入れたほうがいいですか？</p>
 </div>
 <div class="sc sc-answer">
 <p class="sc-title">A</p>

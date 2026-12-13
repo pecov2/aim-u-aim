@@ -26,7 +26,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "240Hzで237fpsに制限する理由｜G-SYNC時のfps上限の決め方", "description": "240Hzでfpsを237に制限するのは、G-SYNCやFreeSyncを使うときに垂直同期の遅延を避けるためです。144Hz・360Hz・480Hzでの値、不要な人、Reflexとの関係、無制限との遅延の差まで解説します。", "datePublished": "2023-04-08", "dateModified": "2026-12-13", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/73/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "PC設定", "item": "https://aim.u-aim.com/pc/"}, {"@type": "ListItem", "position": 3, "name": "240Hzで237fpsに制限する理由｜G-SYNC時のfps上限の決め方", "item": "https://aim.u-aim.com/archives/73/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "237fps 制限と、上限なしでは、どちらが遅延は少ないですか?", "acceptedAnswer": {"@type": "Answer", "text": "NVIDIA の説明では、遅延だけで比べると「上限なし+Reflex オン」のほうがわずかに少なくなります。G-SYNC と垂直同期をオンにして fps を抑える形は、そのぶんティアリングが出ないのが利点です。ティアリングが気にならなければ上限なし、気になるなら VRR+上限、と目的で選んでください。"}}, {"@type": "Question", "name": "360Hz や 480Hz のモニターでも「−3」でいいですか?", "acceptedAnswer": {"@type": "Answer", "text": "Blur Busters の検証では、天井を避けるのに必要な差はリフレッシュレートによって変わらないとされています。360Hz なら 357fps、480Hz なら 477fps が目安です。ただ、そもそも fps がそこまで出ていなければ、上限を置いても結果は変わりません。"}}, {"@type": "Question", "name": "AMD の GPU と FreeSync でも同じ考え方ですか?", "acceptedAnswer": {"@type": "Answer", "text": "はい。FreeSync も可変リフレッシュレートなので、fps がリフレッシュレートの天井に当たると範囲を外れる仕組みは同じです。上限はゲーム内の設定でかけるのがわかりやすく、ドライバー側の項目名は AMD Software の版によって違うため、画面で確かめてください。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "237fps 制限と、上限なしでは、どちらが遅延は少ないですか？", "acceptedAnswer": {"@type": "Answer", "text": "NVIDIA の説明では、遅延だけで比べると「上限なし+Reflex オン」のほうがわずかに少なくなります。G-SYNC と垂直同期をオンにして fps を抑える形は、そのぶんティアリングが出ないのが利点です。ティアリングが気にならなければ上限なし、気になるなら VRR+上限、と目的で選んでください。"}}, {"@type": "Question", "name": "AMD の GPU と FreeSync でも同じ考え方ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。FreeSync も可変リフレッシュレートなので、fps がリフレッシュレートの天井に当たると範囲を外れる仕組みは同じです。上限はゲーム内の設定でかけるのがわかりやすく、ドライバー側の項目名は AMD Software の版によって違うため、画面で確かめてください。"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
@@ -56,7 +56,7 @@
 <p>そこで、fps の上限をリフレッシュレートより少し下に置き、天井に当たらないようにします。これが「240Hz なら 237fps」の理由です。</p>
 <h3 id="h-977110">なぜ「−3」なのか</h3>
 <p>Blur Busters の計測では、リフレッシュレートより 2fps 下でも天井は避けられました。ただ、フレームレート制限の精度はツールや環境で少しずつ違うため、余裕をみて 3fps 下が無難、というのがこの数字の出どころです。同じ検証では、この「3」はリフレッシュレートが高くなっても変わらない、とされています。</p>
-<p>逆に、必要以上に下げても遅延は減りません。Blur Busters は 10fps 下げても天井を避ける意味では得がなく、フレームを捨てるだけだとしています。1 フレームにかかる時間が延びるぶん、リフレッシュレートが低いモニターほど、わずかに不利になることもあります。</p>
+<p>逆に、必要以上に下げても遅延は減りません。Blur Busters は 10fps 下げても得はなく、フレームを捨てるだけだとしています。1 フレームにかかる時間が延びるぶん、特にリフレッシュレートが低いモニターでは、かえって遅延がわずかに増えることもあります。</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -125,7 +125,7 @@
 <h2 id="h-6adf0d">よくある質問</h2>
 <div class="sc sc-question">
 <p class="sc-title">Q</p>
-<p>237fps 制限と、上限なしでは、どちらが遅延は少ないですか?</p>
+<p>237fps 制限と、上限なしでは、どちらが遅延は少ないですか？</p>
 </div>
 <div class="sc sc-answer">
 <p class="sc-title">A</p>
@@ -133,15 +133,7 @@
 </div>
 <div class="sc sc-question">
 <p class="sc-title">Q</p>
-<p>360Hz や 480Hz のモニターでも「−3」でいいですか?</p>
-</div>
-<div class="sc sc-answer">
-<p class="sc-title">A</p>
-<p>Blur Busters の検証では、天井を避けるのに必要な差はリフレッシュレートによって変わらないとされています。360Hz なら 357fps、480Hz なら 477fps が目安です。ただ、そもそも fps がそこまで出ていなければ、上限を置いても結果は変わりません。</p>
-</div>
-<div class="sc sc-question">
-<p class="sc-title">Q</p>
-<p>AMD の GPU と FreeSync でも同じ考え方ですか?</p>
+<p>AMD の GPU と FreeSync でも同じ考え方ですか？</p>
 </div>
 <div class="sc sc-answer">
 <p class="sc-title">A</p>

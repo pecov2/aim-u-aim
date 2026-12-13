@@ -27,7 +27,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ISLCのおすすめ設定と効果｜16GB・32GBの目安とタイマー解像度の注意点", "description": "ISLCの2つの設定値は初期値の1024MBから始めるのが基本。16GB・32GBでの考え方、効く環境と意味がない環境、タイマー解像度を触らなくてよい理由、効果の確かめ方と元に戻す方法を解説します。", "datePublished": "2023-04-05", "dateModified": "2026-12-13", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/41/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3.png"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "PC設定", "item": "https://aim.u-aim.com/pc/"}, {"@type": "ListItem", "position": 3, "name": "ISLCのおすすめ設定と効果｜16GB・32GBの目安とタイマー解像度の注意点", "item": "https://aim.u-aim.com/archives/41/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ISLC は意味がない、と言われるのはなぜですか?", "acceptedAnswer": {"@type": "Answer", "text": "多くの PC では、ゲーム中に空きメモリが条件の値を下回らず、ISLC が一度も動かないからです。Windows はスタンバイを必要に応じて自分で明け渡すので、メモリに余裕があれば ISLC の出番はありません。動いた回数が 0 のままなら、その PC では意味がないと判断してよいです。"}}, {"@type": "Question", "name": "ISLC を使うと危険ですか?BAN されませんか?", "acceptedAnswer": {"@type": "Answer", "text": "ISLC は Windows のキャッシュを空けるだけで、ゲームのファイルやゲームのメモリを書き換えるソフトではありません。ただし、各ゲームのアンチチートが ISLC をどう扱うかを公式に示した情報は見つかりませんでした。心配なら、ゲーム中だけ止めて差を比べてください。危険が大きいのは、公式以外から入手した改変版です。"}}, {"@type": "Question", "name": "メモリ 32GB でも入れたほうがいいですか?", "acceptedAnswer": {"@type": "Answer", "text": "ゲーム中に空きが 1024MB を下回らなければ ISLC は動かないので、入れても変わりません。「 of times Standby list was cleared」が増えないなら、外して構いません。"}}, {"@type": "Question", "name": "スタンバイが何GBもあるのは、メモリ不足ということですか?", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。スタンバイはすぐ明け渡せるキャッシュで、「利用可能」に含まれます。不足かどうかは、利用可能の残りと「コミット済み」、ハードフォールトの増え方で判断します。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ISLC は意味がない、と言われるのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "多くの PC では、ゲーム中に空きメモリが条件の値を下回らず、ISLC が一度も動かないからです。Windows はスタンバイを必要に応じて自分で明け渡すので、メモリに余裕があれば ISLC の出番はありません。動いた回数が 0 のままなら、その PC では意味がないと判断してよいです。"}}, {"@type": "Question", "name": "ISLC を使うと危険ですか？BAN されませんか？", "acceptedAnswer": {"@type": "Answer", "text": "ISLC は Windows のキャッシュを空けるだけで、ゲームのファイルやゲームのメモリを書き換えるソフトではありません。ただし、各ゲームのアンチチートが ISLC をどう扱うかを公式に示した情報は見つかりませんでした。心配なら、ゲーム中だけ止めて差を比べてください。危険が大きいのは、公式以外から入手した改変版です。"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
@@ -53,7 +53,7 @@
 <p>ISLC は、Windows がキャッシュとして持っている「スタンバイリスト」を、条件を満たしたときだけ自動で空けるソフトです。役に立つ可能性があるのは「メモリの空きが尽きかけたときに、ゲームがカクつく」環境だけで、メモリに余裕がある PC ではそもそも動かないので体感は変わりません。</p>
 <p>この記事では、ISLC の仕組み、公式サイトからの入れ方、16GB・32GB での値の考え方、効果の確かめ方と元に戻す方法を順に説明します。</p>
 <h2 id="h-bd4563">ISLCとは:スタンバイリストを条件つきで空けるソフト</h2>
-<p>ISLC は、ドライバー削除ツール DDU で知られる Wagnardsoft が無料で配布しているソフトです。2026年12月時点で公式サイトに載っている最新版は 1.0.4.8 です。2026年8月の 1.0.4.7 では、再起動後に設定が初期値に戻る不具合や、設定ファイルが壊れて起動しなくなる問題が直されています。</p>
+<p>ISLC は、ドライバー削除ツール DDU で知られる Wagnardsoft が無料で配布しているソフトです。2026年12月時点で、公式サイトのトップに載っている最新版は 1.0.4.8 です(1.0.4.8 で何が変わったかは、公式の ISLC のページには書かれていません)。その前の 1.0.4.7(2026年8月)では、再起動後に設定が初期値に戻る不具合や、設定ファイルが壊れて起動しなくなる問題が直されています。</p>
 <h3 id="h-4e4278">スタンバイリストとは</h3>
 <p>Windows は、一度読み込んだファイルの中身をメモリに残し、次に使うときにすぐ読めるようにしています。このキャッシュの置き場所が「スタンバイリスト」です。Microsoft の説明では、スタンバイはメモリが足りなくなれば解放できる部分で、「利用可能」なメモリに数えられます。</p>
 <p>つまり、スタンバイが大きいこと自体は異常ではありません。ISLC は、空きメモリが尽きる前に先回りしてスタンバイを空けておく、という考え方のソフトです。スタンバイとメモリ不足の見分け方は、こちらで詳しく説明しています。</p>
@@ -112,7 +112,7 @@
 </div>
 <h2 id="h-637942">ISLCの入れ方と設定手順</h2>
 <p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/04/intelligent-standby-list-cleaner-3.png" /></p>
-<p class="cap">ISLC の設定画面(画像は旧バージョン。項目の並びは今もほぼ同じです)</p>
+<p class="cap">ISLC の設定画面(画像は旧バージョンのものです)</p>
 
 <p>ISLC はインストール不要で、ダウンロードしたファイルを展開して使います。配布元は Wagnardsoft の公式サイトと公式フォーラムだけです。ほかのサイトに置かれている同名のファイルは、改変されているおそれがあるので使わないでください。</p>
 <div class="sc sc-attention">
@@ -227,7 +227,7 @@
 <h3 id="h-0a7bc4">一度最小化したら開けない</h3>
 <p>「ISLC is already running. Only one instance of this application is allowed」と出るのは、ISLC がすでに常駐しているときです。画面右下の「^」を押し、タスクトレイの ISLC のアイコンをダブルクリックすると画面が開きます。</p>
 <h3 id="h-6f782f">起動しない・設定が戻ってしまう</h3>
-<p>再起動のたびに設定が戻る、設定ファイルが壊れて起動しない、という不具合は 1.0.4.7 で直されています。古い版を使っているなら、公式の配布ページから最新版に入れ替えてください。</p>
+<p>再起動のたびに設定が戻る、設定ファイルが壊れて起動しない、という不具合は 1.0.4.7 で直されています。古い版を使っているなら、公式の配布ページから最新版に入れ替えてください。開発元は、ウイルス対策ソフトのスキャン対象から ISLC のフォルダーを外すことも勧めています。外す場合は、公式から入手したファイルだけを置いたフォルダーに限ってください。</p>
 <h3 id="h-87f213">使うのをやめる</h3>
 <ol>
 <li>「Launch ISLC on user logon.(TaskScheduler)」のチェックを外し、「Stop」を押します。念のため、タスクスケジューラーに ISLC のタスクが残っていないかも確認します。</li>
@@ -239,7 +239,7 @@
 <h2 id="h-6adf0d">よくある質問</h2>
 <div class="sc sc-question">
 <p class="sc-title">Q</p>
-<p>ISLC は意味がない、と言われるのはなぜですか?</p>
+<p>ISLC は意味がない、と言われるのはなぜですか？</p>
 </div>
 <div class="sc sc-answer">
 <p class="sc-title">A</p>
@@ -247,27 +247,11 @@
 </div>
 <div class="sc sc-question">
 <p class="sc-title">Q</p>
-<p>ISLC を使うと危険ですか?BAN されませんか?</p>
+<p>ISLC を使うと危険ですか？BAN されませんか？</p>
 </div>
 <div class="sc sc-answer">
 <p class="sc-title">A</p>
 <p>ISLC は Windows のキャッシュを空けるだけで、ゲームのファイルやゲームのメモリを書き換えるソフトではありません。ただし、各ゲームのアンチチートが ISLC をどう扱うかを公式に示した情報は見つかりませんでした。心配なら、ゲーム中だけ止めて差を比べてください。危険が大きいのは、公式以外から入手した改変版です。</p>
-</div>
-<div class="sc sc-question">
-<p class="sc-title">Q</p>
-<p>メモリ 32GB でも入れたほうがいいですか?</p>
-</div>
-<div class="sc sc-answer">
-<p class="sc-title">A</p>
-<p>ゲーム中に空きが 1024MB を下回らなければ ISLC は動かないので、入れても変わりません。「# of times Standby list was cleared」が増えないなら、外して構いません。</p>
-</div>
-<div class="sc sc-question">
-<p class="sc-title">Q</p>
-<p>スタンバイが何GBもあるのは、メモリ不足ということですか?</p>
-</div>
-<div class="sc sc-answer">
-<p class="sc-title">A</p>
-<p>いいえ。スタンバイはすぐ明け渡せるキャッシュで、「利用可能」に含まれます。不足かどうかは、利用可能の残りと「コミット済み」、ハードフォールトの増え方で判断します。</p>
 </div>
 <div class="tool-inline"><a class="tool" href="/app/pad/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-104" y="-70" width="208" height="140" rx="12" fill="#FFFFFF"/><path d="M-104 44H104" stroke-dasharray="4 6"/><g transform="translate(30 -12) scale(.42)"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/></g><path d="M-74 -20h40M-74 0h28" stroke="#FF5A1F"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · MOUSEPAD</span><span class="tool-t">マウスパッド比較・診断</span><span class="tool-d">スピード系・コントロール系・バランス系のマウスパッドを、素材・硬さ・サイズで比較。感度やゲームに答えて、自分に合うタイプと製品を探せます。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
 <ul>

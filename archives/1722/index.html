@@ -27,7 +27,6 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "DNS Jumperの使い方：DNSを変えるとPingは下がる？安全性と戻し方も", "description": "DNS Jumper は日本語にも対応した無料の DNS 切り替えツールです。使い方と安全に入手する方法、DNS を変えてもゲームの Ping はほぼ変わらない理由、Windows 11 だけで変える方法、元に戻す手順をまとめます。", "datePublished": "2024-03-26", "dateModified": "2026-12-13", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1722/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/03/dns-jumper-icon.webp"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "回線", "item": "https://aim.u-aim.com/network/"}, {"@type": "ListItem", "position": 3, "name": "DNS Jumperの使い方：DNSを変えるとPingは下がる？安全性と戻し方も", "item": "https://aim.u-aim.com/archives/1722/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "DNS を変えると、ダウンロードや回線の速度は上がりますか。", "acceptedAnswer": {"@type": "Answer", "text": "上がりません。DNS が関わるのは、接続先を調べる最初の一瞬だけです。ダウンロードの速さは、回線やサーバー側の混み具合で決まります。"}}, {"@type": "Question", "name": "DNS Jumper を閉じたり消したりすると、DNS は元に戻りますか。", "acceptedAnswer": {"@type": "Answer", "text": "戻りません。DNS Jumper は Windows の設定を書き換えるだけなので、閉じても削除しても、変えた DNS はそのまま残ります。元に戻すときは、上の「元に戻す方法」の手順で自動 (DHCP) に戻してください。"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
@@ -70,7 +69,7 @@
 <li>自分で選ぶ場合は、「DNSサーバを選択」の一覧から選び、「DNSを適用」を押します。</li>
 <li>最後に「DNSをフラッシュ」を押して、PC に残っている古い DNS の記録を消します。</li>
 </ol>
-<p>DNS Jumper は Windows の DNS 設定を書き換えるツールです。一度 DNS を変えたら、DNS Jumper を閉じても削除しても、設定はそのまま残ります。</p>
+<p>DNS Jumper は Windows の DNS 設定を書き換えるツールです。一度 DNS を変えたら、DNS Jumper を閉じても削除しても、設定はそのまま残ります。元に戻すときは、後の「元に戻す方法」の手順で行ってください。</p>
 <p>DNS Jumper の応答時間の測定は、ツール独自の方法です。数ミリ秒の差は、時間帯や混み具合で簡単に入れ替わります。上位のサーバーの中から、信頼できる大手のサービスを選ぶのが無難です。</p>
 <h3 id="h-a7ef9b">よく使われるパブリック DNS</h3>
 <p>自分でアドレスを入れる場合は、公式に案内されている次のアドレスを使います。</p>
@@ -125,7 +124,7 @@
 <a class="lc" href="/archives/2682/"><div class="lc-thumb cov cv2 cp1" data-sec="network" style="--fs:17;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2682</span><span class="cov-t" lang="ja">MTU</span></span></div><span class="lc-b"><span class="lc-t">MTUとは？ゲームのラグとの関係と、Windowsで値を確かめる・変える手順</span><span class="lc-d">MTU(一度に送れるデータの大きさ)とゲームのラグの関係を解説。多くの環境では初期値の1500のままでよい理由と、pingで適切な値を調べる…</span><span class="lc-more">READ MORE →</span></span></a>
 <h2 id="h-717997">うまくいかないとき／元に戻す方法</h2>
 <ul>
-<li>サイトが開けなくなった: 変える前に取ったバックアップを復元するか、DNS Jumper の一覧の先頭にある既定の項目(自動取得)を選んで適用するか、Windows の「DNS サーバーの割り当て」を「自動 (DHCP)」に戻します。</li>
+<li>サイトが開けなくなった: 変える前に取ったバックアップを復元するか、DNS Jumper の一覧から、プロバイダーの既定の DNS に戻す項目(公式の英語の説明では「Default (or Restore) DNS」)を選んで適用するか、Windows の「DNS サーバーの割り当て」を「自動 (DHCP)」に戻します。</li>
 <li>会社や学校のネットワーク、一部のプロバイダーの機能が使えなくなった: 内部の名前やフィルタリングがプロバイダーの DNS に依存していることがあります。その場合は自動に戻してください。</li>
 <li>変更が反映されない: 「DNSをフラッシュ」を押すか、コマンドプロンプトで <code>ipconfig /flushdns</code> を実行します。</li>
 </ul>
@@ -139,14 +138,6 @@
 <div class="sc sc-answer">
 <p class="sc-title">A</p>
 <p>上がりません。DNS が関わるのは、接続先を調べる最初の一瞬だけです。ダウンロードの速さは、回線やサーバー側の混み具合で決まります。</p>
-</div>
-<div class="sc sc-question">
-<p class="sc-title">Q</p>
-<p>DNS Jumper を閉じたり消したりすると、DNS は元に戻りますか。</p>
-</div>
-<div class="sc sc-answer">
-<p class="sc-title">A</p>
-<p>戻りません。DNS Jumper は Windows の設定を書き換えるだけなので、閉じても削除しても、変えた DNS はそのまま残ります。元に戻すときは、上の「元に戻す方法」の手順で自動 (DHCP) に戻してください。</p>
 </div>
 <aside class="partners-box"><p class="partners-h">ラグ・Ping が気になるなら、経路を変えるツールを試す</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside><div class="tool-inline"><a class="tool" href="/app/pad/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-104" y="-70" width="208" height="140" rx="12" fill="#FFFFFF"/><path d="M-104 44H104" stroke-dasharray="4 6"/><g transform="translate(30 -12) scale(.42)"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/></g><path d="M-74 -20h40M-74 0h28" stroke="#FF5A1F"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · MOUSEPAD</span><span class="tool-t">マウスパッド比較・診断</span><span class="tool-d">スピード系・コントロール系・バランス系のマウスパッドを、素材・硬さ・サイズで比較。感度やゲームに答えて、自分に合うタイプと製品を探せます。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
 <ul>

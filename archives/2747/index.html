@@ -26,7 +26,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Device Cleanup Toolの使い方｜古いデバイス履歴を安全に消す手順と効果", "description": "Device Cleanup Tool で、つながっていないデバイスの古い登録をまとめて消す手順を解説。消してよいもの・だめなもの、fps への効果の有無、デバイス マネージャーでの代わりの方法と戻し方もまとめます。", "datePublished": "2025-02-21", "dateModified": "2026-12-13", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2747/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "PC設定", "item": "https://aim.u-aim.com/pc/"}, {"@type": "ListItem", "position": 3, "name": "Device Cleanup Toolの使い方｜古いデバイス履歴を安全に消す手順と効果", "item": "https://aim.u-aim.com/archives/2747/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "一覧に出たものを全部消しても大丈夫ですか?", "acceptedAnswer": {"@type": "Answer", "text": "今つながっていないものだけが出るので、多くはもう一度つなげば登録し直されます。ただ、ドライバーを入れ直す必要がある機器や、正体のわからないものもあります。「最後に使った日時」が古いものから選び、迷うものは残してください。"}}, {"@type": "Question", "name": "fps は上がりますか?PC は軽くなりますか?", "acceptedAnswer": {"@type": "Answer", "text": "期待しないでください。つながっていないデバイスの登録はほとんど動いていないので、消しても fps や起動時間が目に見えて変わることは、作者の説明にも Microsoft の資料にも書かれていません。役立つのは、一覧の整理と、古いドライバーが絡むトラブルの切り分けです。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "fps は上がりますか？PC は軽くなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "期待しないでください。消して fps や起動時間が変わるとは、作者の説明にも Microsoft の資料にも書かれていません。"}}, {"@type": "Question", "name": "Bluetooth の古いペアリングも消せますか？", "acceptedAnswer": {"@type": "Answer", "text": "V1.5 からは「Tools」メニューの別の画面で扱います。コマンド版では -b(つながっていない Bluetooth 機器も消す)や -bo(Bluetooth 機器だけを消す)を使います。消した機器を使うときは、もう一度ペアリングが必要です。"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
@@ -76,13 +76,13 @@
 <li>作者の公式サイト(uwe-sieber.de)から、64bit 版の <code>DeviceCleanup_x64.zip</code> をダウンロードする。名前を似せた配布サイトもあるので、必ず公式サイトから入手してください</li>
 <li>ZIP を展開し、中の実行ファイル(DeviceCleanup.exe)を起動する(インストールは不要です)</li>
 <li>今つながっていないデバイスの一覧が出る。最後に使った日時を見て、しばらく使っていないものを選ぶ</li>
-<li>右クリックメニューなどから、選んだデバイスを削除する</li>
+<li>選んだデバイスを削除する。削除の操作は選んだ項目のメニューにあります。項目名は版によって変わることがあるので、画面の表記を確かめてから押してください</li>
 </ol>
-<p>最初の一覧には、ソフトウェア上の仮想的なデバイスなどは表示されない設定になっています。作者は、こうしたデバイスは消すと自動で再登録されないことがあると注意しています。設定で表示を増やすことはできますが、ふつうは初期設定のまま使ってください。</p>
-<p>Bluetooth 機器の古いペアリング情報は、V1.5 から別の画面(Tools メニュー)で扱うようになっています。</p>
+<p>コマンド版と違い、この画面版が削除の前に復元ポイントを自動で作るかどうかは、作者のサイトに書かれていません。上の注意のとおり、自分で作ってから始めてください。</p>
+<p>最初の一覧には、ソフトウェア上の仮想的なデバイスなどは表示されない設定になっています。作者は、こうしたデバイスは消すと自動で再登録されないことがあると注意しています。「Options」メニューで表示を増やすことはできますが、ふつうは初期設定のまま使ってください。</p>
 <h3 id="h-24f468">コマンド版で、消す前に一覧を確かめる</h3>
 <p>同じ作者のサイトでは、コマンドで動かす「Device Cleanup Cmd」(<code>DeviceCleanupCmd_x64.zip</code>)も配布されています。作者の説明では、<code>-t</code> を付けると実際には消さずに、消える予定のデバイスだけを表示します。<code>-m:</code> を付けると、最後に使ってから一定の期間がたったものだけに絞れます。</p>
-<pre><code>DeviceCleanupCmd * -m:1y -t
+<pre><code>DeviceCleanupCmd -t * -m:1y
 </code></pre>
 <p>上の例は「1年以上使っていない、つながっていないデバイス」を表示するだけです。中身を確かめてから <code>-t</code> を外すと削除されます。<code>DeviceCleanupCmd *</code> を <code>-t</code> なしで実行すると、つながっていないデバイスがすべて消えるので注意してください。コマンド版は、削除の前にシステムの復元ポイントを作ります(<code>-s</code> を付けると作りません)。また、「ROOT」や「SWD」などで始まるソフトウェア上のデバイスは、自動で再登録されないことがあるため、初期設定では消さない作りです。</p>
 <h3 id="h-589a09">方法3: pnputil で確認・削除する（上級者向け）</h3>
@@ -120,19 +120,19 @@
 <h2 id="h-6adf0d">よくある質問</h2>
 <div class="sc sc-question">
 <p class="sc-title">Q</p>
-<p>一覧に出たものを全部消しても大丈夫ですか?</p>
+<p>fps は上がりますか？PC は軽くなりますか？</p>
 </div>
 <div class="sc sc-answer">
 <p class="sc-title">A</p>
-<p>今つながっていないものだけが出るので、多くはもう一度つなげば登録し直されます。ただ、ドライバーを入れ直す必要がある機器や、正体のわからないものもあります。「最後に使った日時」が古いものから選び、迷うものは残してください。</p>
+<p>期待しないでください。消して fps や起動時間が変わるとは、作者の説明にも Microsoft の資料にも書かれていません。</p>
 </div>
 <div class="sc sc-question">
 <p class="sc-title">Q</p>
-<p>fps は上がりますか?PC は軽くなりますか?</p>
+<p>Bluetooth の古いペアリングも消せますか？</p>
 </div>
 <div class="sc sc-answer">
 <p class="sc-title">A</p>
-<p>期待しないでください。つながっていないデバイスの登録はほとんど動いていないので、消しても fps や起動時間が目に見えて変わることは、作者の説明にも Microsoft の資料にも書かれていません。役立つのは、一覧の整理と、古いドライバーが絡むトラブルの切り分けです。</p>
+<p>V1.5 からは「Tools」メニューの別の画面で扱います。コマンド版では <code>-b</code>(つながっていない Bluetooth 機器も消す)や <code>-bo</code>(Bluetooth 機器だけを消す)を使います。消した機器を使うときは、もう一度ペアリングが必要です。</p>
 </div>
 <div class="tool-inline"><a class="tool" href="/app/mouse/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · MOUSE CHECK</span><span class="tool-t">マウス診断</span><span class="tool-d">ブラウザだけで、ポーリングレート(Hz)・チャタリング(クリックの二重入力)・クリック速度・実際の DPI を測れます。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
 <ul>

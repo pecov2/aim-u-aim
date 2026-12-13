@@ -27,7 +27,6 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Visual C++ 再頒布可能パッケージはどれを入れる？消していい？入れ方と修復", "description": "Visual C++ 再頒布可能パッケージは、最新の v14 を x64 と x86 の両方入れれば多くのゲームに足ります。古い年版は消さずに残すのが安全です。DLL エラーの名前から必要な年版を見分ける方法と、修復の手順も解説します。", "datePublished": "2024-02-19", "dateModified": "2026-12-13", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1396/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/02/Visual_Studio_Icon_2022.svg_.png"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "PC設定", "item": "https://aim.u-aim.com/pc/"}, {"@type": "ListItem", "position": 3, "name": "Visual C++ 再頒布可能パッケージはどれを入れる？消していい？入れ方と修復", "item": "https://aim.u-aim.com/archives/1396/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "入れるとゲームが軽くなりますか。", "acceptedAnswer": {"@type": "Answer", "text": "なりません。足りない部品を補うだけなので、もともと動いているゲームの fps や読み込み時間は変わりません。動作を軽くしたいなら、グラフィック設定やドライバー、Windows の設定を見直すほうが効果があります。"}}, {"@type": "Question", "name": "2015 がサポート終了なら、2015 の行は消すべきですか。", "acceptedAnswer": {"@type": "Answer", "text": "消さないでください。サポート終了は「今後は更新されない」という意味で、使っているソフトが動かなくなるわけではありません。2015 で作られたソフトは最新の v14 でも動くと公式に説明されているので、最新版を入れておけば十分です。"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
@@ -41,7 +40,7 @@
 <div class="p-head">
   <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/pc/">PC設定</a></nav>
   <h1>Visual C++ 再頒布可能パッケージはどれを入れる？消していい？入れ方と修復</h1>
-  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC設定</span></a><span>公開 <time datetime="2024-02-19">2024.02.19</time></span><span>更新 <time datetime="2026-12-13">2026.12.13</time></span><span class="rt">約9分で読めます</span></div>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC設定</span></a><span>公開 <time datetime="2024-02-19">2024.02.19</time></span><span>更新 <time datetime="2026-12-13">2026.12.13</time></span><span class="rt">約8分で読めます</span></div>
 </div>
 <div class="p-wrap"><div class="p-main">
 <figure class="p-eye cov cv1 cp0" data-sec="pc" style="--fs:7.6;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1396</span><span class="cov-t" lang="ja">Visual C++ 再頒布可能パッケージはどれ</span></span></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-2be69c">Visual C++ 再頒布可能パッケージとは</a></li><li class="toc-3"><a href="#h-c54b25">今は「v14」にまとまっている</a></li><li class="toc-2"><a href="#h-d296d2">どれを入れる？エラーのDLL名で見分ける</a></li><li class="toc-3"><a href="#h-a901d0">x64 と x86 はどちらを入れるか</a></li><li class="toc-2"><a href="#h-f789af">入れ方の手順</a></li><li class="toc-3"><a href="#h-45b409">古い年版が必要なとき</a></li><li class="toc-2"><a href="#h-0e4da7">たくさん並んでいるけど、消してもいい？</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-91db46">うまくいかないとき</a></li><li class="toc-3"><a href="#h-2e52a6">修復する</a></li><li class="toc-3"><a href="#h-207136">インストールでエラーが出る</a></li><li class="toc-2"><a href="#h-6adf0d">よくある質問</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
@@ -109,7 +108,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>名前の数字は、Visual C++ の内部の版の番号です。「140」で終わるものは、2015 以降の v14 系にあたります。Microsoft の互換性の説明では、2015〜2026 で作られたアプリは、最新の再頒布可能パッケージ1つで動くとされています。140 系のエラーなら、最新の v14 を入れてください。</p>
+<p>名前の数字は、Visual C++ の版の番号を10倍したものです。Microsoft の公式ページでは、2013 は 12.0、2012 は 11.0、2010 は 10.0、2008 は 9.0 と示されていて、「140」は 2015 以降の v14(14.x)にあたります。Microsoft の互換性の説明では、2015〜2026 で作られたアプリは、最新の再頒布可能パッケージ1つで動くとされています。140 系のエラーなら、最新の v14 を入れてください。</p>
 <h3 id="h-a901d0">x64 と x86 はどちらを入れるか</h3>
 <p>公式ページでは、パッケージの種類(アーキテクチャ)はアプリ側に合わせる必要があると説明されています。64ビット版の Windows でも、32ビットで作られたゲームやツールは x86 版を使います。どちらを使うかは外から見てもわかりにくいので、ゲーム用の PC では<strong>両方入れておくのが確実</strong>です。</p>
 <p>Snapdragon などの ARM64 の PC では、x64 版のパッケージに ARM64 用のファイルも入っていると、公式ページに書かれています。</p>
@@ -129,7 +128,7 @@
 </div>
 <h2 id="h-0e4da7">たくさん並んでいるけど、消してもいい？</h2>
 <p>「設定」→「アプリ」→「インストールされているアプリ」で「Microsoft Visual C++」と検索すると、年版違い・x86 と x64 違いで、10個近く並ぶことがあります。これは、それぞれの年版を必要とするソフトを入れたためで、異常ではありません。</p>
-<p>古い年版は、新しい版に置き換わるのではなく、横に並んで入る仕組みです。Microsoft の公式ページも、古い年版を消すことは勧めていません。消すと、それを使っているゲームやツールが、ある日突然起動しなくなることがあります。</p>
+<p>古い年版は、新しい版に置き換わるのではなく、横に並んで入る仕組みです。Microsoft の公式ページでも、2013 以前の年版は新しい版と並んで入ったまま残ると説明されています。消すと、それを使っているゲームやツールが、ある日突然起動しなくなることがあります。</p>
 <ul>
 <li>消さない: 2005〜2013 の各年版、v14(2015〜2026)の x86・x64</li>
 <li>容量: 1つあたりは小さく、消しても空き容量はほとんど増えません</li>
@@ -167,14 +166,6 @@
 <p>それでも起動しない場合は、パッケージ以外が原因の可能性が高いです。ゲームのファイルの整合性チェック(Steam ならゲームのプロパティ →「インストール済みファイル」→「ゲームファイルの整合性を確認」)や、グラフィックスドライバーの更新を試してください。</p>
 <a class="lc" href="/archives/1638/"><span class="lc-label">ゲーム中にフリーズするときは</span><div class="lc-thumb cov cv2 cp0" data-sec="pc" style="--fs:11;--fl:4.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1638</span><span class="cov-t" lang="ja">PCがフリーズする</span></span></div><span class="lc-b"><span class="lc-t">ゲーム中にPCがフリーズする原因と直し方｜Windows 11/10の確認手順</span><span class="lc-d">ゲーム中にPCが固まる・音がループする・勝手に再起動するときの対処を順番に解説。固まった直後に試すキー操作、症状別の原因の見分け方、信頼性モ…</span><span class="lc-more">READ MORE →</span></span></a>
 <h2 id="h-6adf0d">よくある質問</h2>
-<div class="sc sc-question">
-<p class="sc-title">Q</p>
-<p>入れるとゲームが軽くなりますか。</p>
-</div>
-<div class="sc sc-answer">
-<p class="sc-title">A</p>
-<p>なりません。足りない部品を補うだけなので、もともと動いているゲームの fps や読み込み時間は変わりません。動作を軽くしたいなら、グラフィック設定やドライバー、Windows の設定を見直すほうが効果があります。</p>
-</div>
 <div class="sc sc-question">
 <p class="sc-title">Q</p>
 <p>2015 がサポート終了なら、2015 の行は消すべきですか。</p>

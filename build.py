@@ -476,7 +476,7 @@ ACTIVE = set(SECTIONS)   # 記事が1本以上あるセクション(build で決
 
 # AIM UNIVERSITY のツール(app.u-aim.com)。記事の最後に必ず案内し、関係の深い記事では本文の中でも案内する
 TOOLS = [
-    dict(key="turn", name="振り向き計算・感度変換", en="SENSITIVITY", url="/app/aim-turn/", page="aim-turn", title="振り向き計算・FPS感度変換(cm/360)", lead="マウスを何cm動かすと何度回るか(cm/360)を計算し、ゲームが変わっても同じ振り向きになる感度に変換します。", obj="crosshair", color="#FF9BC2",
+    dict(key="turn", name="振り向き計算・感度変換", en="SENSITIVITY", url="/app/aim-turn/", page="aim-turn", title="振り向き計算・感度変換ツール｜VALORANT・CS2・Apexの感度をcm/360で換算", lead="マウスを何cm動かすと何度回るか(cm/360)を計算し、ゲームが変わっても同じ振り向きになる感度に変換します。", obj="crosshair", color="#FF9BC2",
          desc="DPI とゲーム内感度から振り向き(cm/360)と eDPI を計算。VALORANT・CS2・Apex・OW2・フォートナイト・R6S の間で、同じ振り向きになる感度に変換できます。",
          words=["感度", "振り向き", "cm/360", "eDPI", "DPI", "センシ", "ローセンシ", "ハイセンシ", "加速"]),
     dict(key="mouse", name="マウス診断", en="MOUSE CHECK", url="/app/mouse/", page="mouse", title="マウス診断(ポーリングレート・チャタリング・DPI実測)", lead="ブラウザの中でマウスの状態を調べます。ポーリングレート、クリックのチャタリング、CPS、実際のDPIを測れます。データはどこにも送信されません。", obj="mouse", color="#8CCBFF",
@@ -503,7 +503,7 @@ TOOLS = [
          desc="反応速度・トラッキング・フリック・クリック精度をブラウザで測定。自己ベストと最近の記録を保存して、エイムの伸びを確かめられる無料のエイムテストです。",
          words=["エイム", "反応速度", "トラッキング", "フリック", "練習", "上達", "Aim Lab", "KovaaK"]),
     dict(key="mon", name="モニター診断", en="MONITOR CHECK", url="/app/monitor/", page="monitor", obj="monitor", color="",
-         title="モニター診断(リフレッシュレート・フレーム落ち・残像・フレームスキップ・ドット抜け)",
+         title="モニターテスト｜リフレッシュレート確認・フレームスキップ・残像・ドット抜けをブラウザで",
          lead="いまの画面が何 Hz で動いているか、フレーム落ちがないかをブラウザで測り、残像・オーバードライブ・フレームスキップ・ドット抜けを目で確かめられます。",
          desc="モニターのリフレッシュレートとフレーム落ちをブラウザで計測。残像・オーバードライブ・フレームスキップ・ドット抜けも確かめられる無料のモニター診断です。",
          words=["モニター", "リフレッシュレート", "Hz", "応答速度", "残像", "オーバードライブ", "フレーム", "ゲーミングモニター"]),
@@ -513,7 +513,7 @@ TOOLS = [
          desc="キーボードの入力テスト。全キーの反応、同時押しの最大数(Nキーロールオーバー)、チャタリング、押していた時間、連打の速さをブラウザで確かめられます。",
          words=["キーボード", "同時押し", "ロールオーバー", "チャタリング", "ラピッドトリガー", "キー", "入力"]),
     dict(key="pad", name="マウスパッド比較・診断", en="MOUSEPAD", url="/app/pad/", page="pad", obj="pad", color="",
-         title="マウスパッド比較・診断(スピード系・コントロール系・バランス系)",
+         title="マウスパッド診断・比較｜スピード系・コントロール系から自分に合うパッドを探す",
          lead="感度・ゲーム・好みに答えると、合いそうなマウスパッドのタイプと製品を出します。素材・硬さ・サイズでの絞り込みと、最大3枚の比較もできます。",
          desc="スピード系・コントロール系・バランス系のマウスパッドを、素材・硬さ・サイズで比較。感度やゲームに答えて、自分に合うタイプと製品を探せます。",
          words=["マウスパッド", "パッド", "滑り", "止め", "布", "ガラス", "Artisan", "コントロール", "スピード"]),
@@ -955,6 +955,41 @@ def sidebar(posts, p=None, toc_html="", hide_lag=False):
             f'{lag if (show_lag and toc_s and show_tun) else ""}</aside>')
 
 
+PUBLISHER = {"@type": "Organization", "name": SITE["name"], "url": SITE["url"] + "/",
+             "logo": {"@type": "ImageObject", "url": SITE["url"] + "/apple-touch-icon.png"}}
+
+
+def ld_tag(ld):
+    return f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
+
+
+def crumb_ld(items):
+    """パンくずの構造化データ。items は (名前, パス) の並び。"""
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE["url"] + quote(u)} for i, (n, u) in enumerate(items)]}
+
+
+def plain(t):
+    """Markdown や HTML の質問・答えを、構造化データ用の平文にする。"""
+    t = re.sub(r"\{\{[^}]*\}\}", "", t)
+    t = re.sub(r"<[^>]+>", "", t)
+    t = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", t)
+    t = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", t)
+    t = re.sub(r"[*`#>]", "", t)
+    t = re.sub(r"^\s*(?:[-+]|\d+\.)\s+", "", t, flags=re.M)
+    return html.unescape(re.sub(r"\s+", " ", t)).strip()
+
+
+def faq_ld(pairs):
+    """よくある質問(:::question / :::answer)の構造化データ。2問以上あるときだけ作る。"""
+    qa = [(plain(q), plain(a)) for q, a in pairs]
+    qa = [(q, a) for q, a in qa if q and a]
+    if len(qa) < 2:
+        return None
+    return {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
+
+
 def post_page(p, posts, by_id):
     h = render_body(p["_md"], p, by_id, posts)
     scores = tool_scores(p["_md"])
@@ -1033,12 +1068,16 @@ def post_page(p, posts, by_id):
 </div></div>
 </article>{sidebar(posts, p, tc)}</div>{sticky}
 <section class="in sec">{sec_head("RELATED", "あわせて読みたい")}{grid(rel, "grid grid-3")}</section>"""
-    ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "datePublished": p["date"],
-          "dateModified": p["updated"], "author": {"@type": "Organization", "name": SITE["author"]},
-          "mainEntityOfPage": SITE["url"] + p["path"]}
+    ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "description": p["description"],
+          "datePublished": p["date"], "dateModified": p["updated"], "inLanguage": "ja",
+          "author": {"@type": "Organization", "name": SITE["author"], "url": SITE["url"] + "/"},
+          "publisher": PUBLISHER, "mainEntityOfPage": SITE["url"] + p["path"]}
     if p.get("image"):
         ld["image"] = SITE["url"] + p["image"]
-    extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
+    extra = ld_tag(ld) + ld_tag(crumb_ld([("HOME", "/"), (sec[1], f"/{p['section']}/"), (p["title"], p["path"])]))
+    faq = faq_ld(re.findall(r"(?ms)^:::question[ \t]*\n(.*?)^:::[ \t]*$\s*^:::answer[ \t]*\n(.*?)^:::[ \t]*$", p["_md"]))
+    if faq:
+        extra += ld_tag(faq)
     if "twitter-tweet" in h:
         extra += '<script async src="https://platform.twitter.com/widgets.js"></script>\n'
     write(p["path"], page(p["title"], body, p["description"], p["path"], "article", p.get("image"), extra, sec=p["section"]).replace("</body>", TOC_JS + ("\n" + FIG_JS if 'class="fig"' in h else "") + "\n</body>"))
@@ -1130,7 +1169,15 @@ def app_page(t, posts):
 <section class="in sec">{sec_head("RELATED", "この設定に関係する記事")}{grid(rel)}</section>
 <section class="in sec">{sec_head("MORE TOOLS", "ほかの無料ツール")}<div class="tools">{"".join(tool_card(o, True) for o in other)}</div></section>"""
     path = t["url"]
-    return page(t["title"], body, t["desc"], path)
+    ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": t["name"], "description": t["desc"],
+          "url": SITE["url"] + path, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (Web browser)",
+          "browserRequirements": "JavaScript", "inLanguage": "ja", "isAccessibleForFree": True,
+          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "publisher": PUBLISHER}
+    extra = ld_tag(ld) + ld_tag(crumb_ld([("HOME", "/"), (t["name"], path)]))
+    faq = faq_ld(re.findall(r'(?s)<h3 class="faq-q">(.*?)</h3>\s*<div class="faq-a">(.*?)</div>', inner))
+    if faq:
+        extra += ld_tag(faq)
+    return page(t["title"], body, t["desc"], path, extra_head=extra)
 
 
 def static_page(pg, posts, by_id):

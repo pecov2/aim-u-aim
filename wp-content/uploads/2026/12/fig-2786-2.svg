@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="560" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — テスト結果の見方(数値は例)</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">見るのは「空いているときとの差」</text>
+<line x1="300" y1="130" x2="300" y2="440" stroke="#17181C" stroke-width="2"/>
+<line x1="300.0" y1="440" x2="300.0" y2="450" stroke="#17181C" stroke-width="2"/>
+<text x="300.0" y="478" font-size="20" fill="#6F717A" text-anchor="middle">0</text>
+<line x1="415.0" y1="440" x2="415.0" y2="450" stroke="#17181C" stroke-width="2"/>
+<line x1="415.0" y1="130" x2="415.0" y2="440" stroke="#CFCBC2" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="415.0" y="478" font-size="20" fill="#6F717A" text-anchor="middle">25</text>
+<line x1="530.0" y1="440" x2="530.0" y2="450" stroke="#17181C" stroke-width="2"/>
+<line x1="530.0" y1="130" x2="530.0" y2="440" stroke="#CFCBC2" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="530.0" y="478" font-size="20" fill="#6F717A" text-anchor="middle">50</text>
+<line x1="645.0" y1="440" x2="645.0" y2="450" stroke="#17181C" stroke-width="2"/>
+<line x1="645.0" y1="130" x2="645.0" y2="440" stroke="#CFCBC2" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="645.0" y="478" font-size="20" fill="#6F717A" text-anchor="middle">75</text>
+<line x1="760.0" y1="440" x2="760.0" y2="450" stroke="#17181C" stroke-width="2"/>
+<line x1="760.0" y1="130" x2="760.0" y2="440" stroke="#CFCBC2" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="760.0" y="478" font-size="20" fill="#6F717A" text-anchor="middle">100</text>
+<line x1="875.0" y1="440" x2="875.0" y2="450" stroke="#17181C" stroke-width="2"/>
+<line x1="875.0" y1="130" x2="875.0" y2="440" stroke="#CFCBC2" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="875.0" y="478" font-size="20" fill="#6F717A" text-anchor="middle">125</text>
+<text x="585.2" y="512" font-size="20" fill="#6F717A" text-anchor="middle">遅延(ms)</text>
+<text x="284" y="190" font-size="24" font-weight="700" fill="#17181C" text-anchor="end">空いているとき</text>
+<rect x="300" y="158" width="69.0" height="52" rx="6" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="383.0" y="192" font-size="24" font-weight="700" fill="#17181C">15 ms</text>
+<text x="284" y="285" font-size="24" font-weight="700" fill="#17181C" text-anchor="end">ダウンロード中</text>
+<rect x="300" y="253" width="436.99999999999994" height="52" rx="6" fill="#FF5A1F" stroke="#17181C" stroke-width="2"/>
+<text x="751.0" y="287" font-size="24" font-weight="700" fill="#17181C">95 ms</text>
+<text x="751.0" y="317" font-size="20" fill="#6F717A">差 +80 ms</text>
+<text x="284" y="380" font-size="24" font-weight="700" fill="#17181C" text-anchor="end">アップロード中</text>
+<rect x="300" y="348" width="184.0" height="52" rx="6" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="498.0" y="382" font-size="24" font-weight="700" fill="#17181C">40 ms</text>
+<text x="498.0" y="412" font-size="20" fill="#6F717A">差 +25 ms</text>
+<text x="48" y="540" font-size="20" fill="#6F717A">差が大きい側(この例では下り)の行列が長い。</text>
+</svg>

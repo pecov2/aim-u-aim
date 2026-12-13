@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>バッファブロートとは?家族の動画やDLでPingが跳ねる原因と調べ方｜AIM UNIVERSITY</title>
+<meta name="description" content="速度テストは速いのに、家族が動画を見たりダウンロードしたりするとPingが跳ねるならバッファブロートを疑います。負荷時の遅延を測るテストの使い方と、ルーターのQoS・SQMなど家の中でできる対策をまとめます。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2786/">
+<meta property="og:title" content="バッファブロートとは?家族の動画やDLでPingが跳ねる原因と調べ方｜AIM UNIVERSITY">
+<meta property="og:description" content="速度テストは速いのに、家族が動画を見たりダウンロードしたりするとPingが跳ねるならバッファブロートを疑います。負荷時の遅延を測るテストの使い方と、ルーターのQoS・SQMなど家の中でできる対策をまとめます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2786/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=99cc5ba9">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "バッファブロートとは?家族の動画やDLでPingが跳ねる原因と調べ方", "description": "速度テストは速いのに、家族が動画を見たりダウンロードしたりするとPingが跳ねるならバッファブロートを疑います。負荷時の遅延を測るテストの使い方と、ルーターのQoS・SQMなど家の中でできる対策をまとめます。", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2786/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "回線", "item": "https://aim.u-aim.com/network/"}, {"@type": "ListItem", "position": 3, "name": "バッファブロートとは?家族の動画やDLでPingが跳ねる原因と調べ方", "item": "https://aim.u-aim.com/archives/2786/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  <nav id="gnav" aria-label="メイン"><a href="/pc/">PC設定</a><a href="/fps/">FPS</a><a href="/network/" aria-current="page">回線</a><a href="/device/">デバイス</a><a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/games/" class="nav-games">ゲーム図鑑</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<script>(function(){var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}b.addEventListener("click",function(){t(!h.classList.contains("open"))});h.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){t(false)})});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){t(false);b.focus()}});matchMedia("(min-width:981px)").addEventListener("change",function(m){if(m.matches)t(false)});var a=document.querySelector(".prose");if(a){var f=0,u=function(){f=0;var r=a.getBoundingClientRect(),v=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/Math.max(1,r.height-innerHeight*.5)));h.style.setProperty("--p",v.toFixed(4))};addEventListener("scroll",function(){if(!f){f=1;requestAnimationFrame(u)}},{passive:true});u()}})();</script>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/network/">回線</a></nav>
+  <h1>バッファブロートとは?家族の動画やDLでPingが跳ねる原因と調べ方</h1>
+  <div class="p-meta"><a class="lbl-a" href="/network/"><span class="lbl" data-sec="network">回線</span></a><span>公開 <time datetime="2026-12-13">2026.12.13</time></span><span class="rt">約9分で読めます</span></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<figure class="p-eye cov cv1 cp0" data-sec="network" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2786</span><span class="cov-t" lang="ja">混むと遅れる</span></span></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-9a4035">バッファブロートとは</a></li><li class="toc-2"><a href="#h-a27ddc">バッファブロートが起きているか調べる</a></li><li class="toc-3"><a href="#h-a236f7">ブラウザーのテストで測る</a></li><li class="toc-3"><a href="#h-5d7df2">ping とダウンロードで確かめる</a></li><li class="toc-2"><a href="#h-ed5329">家の中でできる対策</a></li><li class="toc-3"><a href="#h-33e4e3">1. 重い通信をゲームの時間からずらす</a></li><li class="toc-3"><a href="#h-b28304">2. ルーターの QoS / SQM を使う</a></li><li class="toc-3"><a href="#h-584587">3. Wi-Fi なら有線にする</a></li><li class="toc-3"><a href="#h-73ad24">負荷なしでも Ping が高いとき</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<div class="prose">
+<p>結論から言うと、回線速度は十分なのに「家族が動画を見始めた」「Steam のダウンロードが走った」ときだけ Ping が跳ねるなら、原因は<strong>バッファブロート</strong>であることが多いです。ルーターなどが通信をため込みすぎて、ゲームのパケットが行列の後ろで待たされる現象です。</p>
+<p>ふつうの速度テストの Ping は、回線が空いているときの値です。バッファブロートは<strong>回線が混んでいるときの遅延(負荷時の遅延)</strong>を測らないと見えません。この記事では、その測り方と、重い通信の整理・ルーターの QoS / SQM・有線化といった家の中でできる対策を、効果が出る場面と出ない場面に分けてまとめます。</p>
+<h2 id="h-9a4035">バッファブロートとは</h2>
+<p>ルーターやモデムには、送りきれないパケットを一時的にためておく「バッファ(待ち行列)」があります。バッファブロートは、このバッファが大きすぎるために、<strong>パケットが長く待たされて遅延が増える</strong>現象です。遅延だけでなく、ジッター(Ping のばらつき)の原因にもなります。</p>
+<p>回線が空いているときは、行列がほぼ空なので問題は出ません。ところが、動画やダウンロードで回線の上限まで使われると、大きなバッファがいっぱいまで埋まります。ゲームのパケットは小さく数も少ないのに、その行列の最後尾に並ぶことになります。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2786-1.svg"><svg role="img" aria-label="回線が混むと、ルーターの大きな待ち行列にダウンロードのパケットがたまり、ゲームのパケットが最後尾で待たされる様子と、SQM で行列を短く保つとゲームのパケットが早く出られる様子を比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — ルーターの待ち行列(イメージ)</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">行列が長いと、ゲームの通信も待たされる</text>
+<text x="48" y="150" font-size="26" font-weight="700" fill="#17181C">混んでいるとき(行列が長い)</text>
+<rect x="48" y="166" width="540" height="72" rx="12" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="58" y="174" width="44" height="56" rx="8" fill="#FF5A1F" stroke="#17181C" stroke-width="2"/>
+<rect x="110" y="174" width="44" height="56" rx="8" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<rect x="162" y="174" width="44" height="56" rx="8" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<rect x="214" y="174" width="44" height="56" rx="8" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<rect x="266" y="174" width="44" height="56" rx="8" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<rect x="318" y="174" width="44" height="56" rx="8" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<rect x="370" y="174" width="44" height="56" rx="8" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<rect x="422" y="174" width="44" height="56" rx="8" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<rect x="474" y="174" width="44" height="56" rx="8" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<rect x="526" y="174" width="44" height="56" rx="8" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round"><path d="M616 202 L656 202"/><path d="M646 192 L660 202 L646 212"/></g>
+<rect x="672" y="174" width="130" height="56" rx="10" fill="#17181C"/><text x="737" y="211" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">回線へ</text>
+<text x="48" y="278" font-size="22" fill="#17181C">ゲームのパケットは、ダウンロードの行列の最後尾。</text>
+<text x="48" y="310" font-size="22" fill="#6F717A">前が全部出ていくまで待つので、Ping が跳ねる。</text>
+<line x1="48" y1="335" x2="912" y2="335" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+<text x="48" y="390" font-size="26" font-weight="700" fill="#17181C">SQM で行列を短く保つと</text>
+<rect x="48" y="406" width="176" height="72" rx="12" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="58" y="414" width="44" height="56" rx="8" fill="#FF5A1F" stroke="#17181C" stroke-width="2"/>
+<rect x="110" y="414" width="44" height="56" rx="8" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<rect x="162" y="414" width="44" height="56" rx="8" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round"><path d="M252 442 L292 442"/><path d="M282 432 L296 442 L282 452"/></g>
+<rect x="308" y="414" width="130" height="56" rx="10" fill="#17181C"/><text x="373" y="451" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">回線へ</text>
+<text x="48" y="518" font-size="22" fill="#17181C">行列が短いので、ゲームのパケットはすぐ出られる。</text>
+<text x="48" y="550" font-size="22" fill="#6F717A">代わりに、最大速度は少し下がる。</text>
+<rect x="640" y="114" width="26" height="32" rx="8" fill="#FF5A1F" stroke="#17181C" stroke-width="2"/>
+<text x="676" y="138" font-size="20" fill="#17181C">ゲーム</text>
+<rect x="760" y="114" width="26" height="32" rx="8" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="796" y="138" font-size="20" fill="#17181C">動画・DL</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">ゲームの通信は小さいので、行列が短いほど待ち時間が減る</p>
+
+<p>ポイントは、<strong>ゲーム側や PC 側の設定ではなく、家の出口(ルーターや回線の上り・下り)で起きている</strong>ことです。パケットが途中で消える「パケットロス」とは別の問題で、パケット自体は届くけれど遅れて届きます。パケットロスの調べ方は<a href="/archives/2779/">パケットロスの原因と調べ方</a>でまとめています。</p>
+<h2 id="h-a27ddc">バッファブロートが起きているか調べる</h2>
+<p>調べ方の基本は、「空いているときの遅延」と「回線をいっぱいに使っているときの遅延」を比べることです。ブラウザーで使えるテストが、この2つを自動で測ってくれます。</p>
+<h3 id="h-a236f7">ブラウザーのテストで測る</h3>
+<p>OpenWrt のフォーラムで 2025年にまとめられたおすすめでは、次の3つが挙げられています。どれも無料で、インストールは要りません。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>テスト</th>
+<th>見る項目</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Waveform Bufferbloat Test</td>
+<td>負荷なし・ダウンロード中・アップロード中の遅延と評価</td>
+</tr>
+<tr>
+<td>Cloudflare Speed Test(speed.cloudflare.com)</td>
+<td>空いているときの遅延と、負荷時の遅延(loaded latency)</td>
+</tr>
+<tr>
+<td>LibreQoS Bufferbloat Test</td>
+<td>空いているときと負荷時の遅延、用途ごとの評価(ゲームなど)</td>
+</tr>
+</tbody>
+</table></div>
+<p>一方、Ookla(speedtest.net)や fast.com は、同じフォーラムで「理想的ではないが、ないよりはよい」とされています。手順は次のとおりです。</p>
+<ol>
+<li>ゲーム用の PC を、ふだん遊ぶつなぎ方(有線なら有線)のまま使う。</li>
+<li>ほかの家族の通信はそのままにせず、まず<strong>家の中で誰も重い通信をしていない状態</strong>でテストを1回。</li>
+<li>結果の「負荷なし(アイドル)の遅延」と「ダウンロード中・アップロード中の遅延」をメモする。</li>
+<li>時間帯を変えて(夜の混む時間など)もう1回測る。</li>
+</ol>
+<p>Cloudflare のテストは、ダウンロードやアップロードで回線を使っている最中にも小さなリクエストを送り続け、そのときの遅延を「loaded latency」として出します。空いているときの値との差が、行列で待たされている時間の目安です。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2786-2.svg"><svg role="img" aria-label="速度テストの結果を、空いているときの遅延と、ダウンロード中・アップロード中の遅延に分けて比べる見方を示した図。数値は例" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="560" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — テスト結果の見方(数値は例)</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">見るのは「空いているときとの差」</text>
+<line x1="300" y1="130" x2="300" y2="440" stroke="#17181C" stroke-width="2"/>
+<line x1="300.0" y1="440" x2="300.0" y2="450" stroke="#17181C" stroke-width="2"/>
+<text x="300.0" y="478" font-size="20" fill="#6F717A" text-anchor="middle">0</text>
+<line x1="415.0" y1="440" x2="415.0" y2="450" stroke="#17181C" stroke-width="2"/>
+<line x1="415.0" y1="130" x2="415.0" y2="440" stroke="#CFCBC2" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="415.0" y="478" font-size="20" fill="#6F717A" text-anchor="middle">25</text>
+<line x1="530.0" y1="440" x2="530.0" y2="450" stroke="#17181C" stroke-width="2"/>
+<line x1="530.0" y1="130" x2="530.0" y2="440" stroke="#CFCBC2" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="530.0" y="478" font-size="20" fill="#6F717A" text-anchor="middle">50</text>
+<line x1="645.0" y1="440" x2="645.0" y2="450" stroke="#17181C" stroke-width="2"/>
+<line x1="645.0" y1="130" x2="645.0" y2="440" stroke="#CFCBC2" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="645.0" y="478" font-size="20" fill="#6F717A" text-anchor="middle">75</text>
+<line x1="760.0" y1="440" x2="760.0" y2="450" stroke="#17181C" stroke-width="2"/>
+<line x1="760.0" y1="130" x2="760.0" y2="440" stroke="#CFCBC2" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="760.0" y="478" font-size="20" fill="#6F717A" text-anchor="middle">100</text>
+<line x1="875.0" y1="440" x2="875.0" y2="450" stroke="#17181C" stroke-width="2"/>
+<line x1="875.0" y1="130" x2="875.0" y2="440" stroke="#CFCBC2" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="875.0" y="478" font-size="20" fill="#6F717A" text-anchor="middle">125</text>
+<text x="585.2" y="512" font-size="20" fill="#6F717A" text-anchor="middle">遅延(ms)</text>
+<text x="284" y="190" font-size="24" font-weight="700" fill="#17181C" text-anchor="end">空いているとき</text>
+<rect x="300" y="158" width="69.0" height="52" rx="6" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="383.0" y="192" font-size="24" font-weight="700" fill="#17181C">15 ms</text>
+<text x="284" y="285" font-size="24" font-weight="700" fill="#17181C" text-anchor="end">ダウンロード中</text>
+<rect x="300" y="253" width="436.99999999999994" height="52" rx="6" fill="#FF5A1F" stroke="#17181C" stroke-width="2"/>
+<text x="751.0" y="287" font-size="24" font-weight="700" fill="#17181C">95 ms</text>
+<text x="751.0" y="317" font-size="20" fill="#6F717A">差 +80 ms</text>
+<text x="284" y="380" font-size="24" font-weight="700" fill="#17181C" text-anchor="end">アップロード中</text>
+<rect x="300" y="348" width="184.0" height="52" rx="6" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="498.0" y="382" font-size="24" font-weight="700" fill="#17181C">40 ms</text>
+<text x="498.0" y="412" font-size="20" fill="#6F717A">差 +25 ms</text>
+<text x="48" y="540" font-size="20" fill="#6F717A">差が大きい側(この例では下り)の行列が長い。</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">見るのは速度ではなく「空いているときとの差」。数値はあくまで例</p>
+
+<h3 id="h-5d7df2">ping とダウンロードで確かめる</h3>
+<p>テストサイトを使わなくても、同じことは確かめられます。コマンドプロンプトで <code>ping -t 1.1.1.1</code> のように Ping を出し続け、その間に大きなファイルのダウンロードを数十秒だけ走らせて止めます。ダウンロード中だけ Ping の値がはっきり上がり、止めると戻るなら、バッファブロートが起きています。</p>
+<p>アップロード側も、クラウドへの大きなファイルの送信で同じように確かめられます。上りの帯域は下りより狭いことが多いので、<strong>配信や写真のバックアップ中にだけラグる</strong>ケースは、上り側を疑います。</p>
+<h2 id="h-ed5329">家の中でできる対策</h2>
+<p>バッファブロートは「行列が長くなる場所」で起きます。対策は、行列を作らない(重い通信を減らす)か、行列を賢く管理する(QoS / SQM)かのどちらかです。</p>
+<h3 id="h-33e4e3">1. 重い通信をゲームの時間からずらす</h3>
+<p>いちばん確実で、お金もかからない方法です。</p>
+<ol>
+<li>ゲーム機や PC、家族の端末で、ゲームの時間に大きなダウンロード・アップデート・クラウドへのバックアップが走っていないか確かめる。</li>
+<li>ゲームのランチャーやストアのダウンロードは、プレイ中に止めるか、速度制限の設定があれば下げる。</li>
+<li>動画の高画質再生など、家族の利用はゲームの時間と重ならないよう話し合う。</li>
+</ol>
+<p>PC の中だけの話なら、アプリごとに帯域を絞れるツールもあります。やり方は<a href="/archives/2570/">NetLimiterの使い方</a>を参考にしてください。</p>
+<h3 id="h-b28304">2. ルーターの QoS / SQM を使う</h3>
+<p>家族の通信を止められないときは、ルーター側で行列を管理します。</p>
+<ul>
+<li><strong>QoS(優先制御)</strong>: ゲームなど特定の通信を先に通す機能です。機能の名前や設定の場所はメーカーごとに違うので、お使いのルーターの説明書で確かめます。Windows 側でゲームの通信に印を付ける方法は<a href="/archives/2627/">DSCP値とポリシーベースQoS</a>で解説しています。</li>
+<li><strong>SQM(Smart Queue Management)</strong>: OpenWrt などで使える機能で、FQ-CoDel のような仕組みで行列を短く保ちます。Wikipedia でも、CoDel や FQ-CoDel といった待ち行列の管理(AQM)がバッファブロートの対策として挙げられています。</li>
+</ul>
+<p>SQM のコツは、<strong>ルーターで絞る速度を、実際の回線速度より低くする</strong>ことです。そうすると、行列ができる場所が「管理できない回線側の機器」から「SQM が働く自分のルーター」に移ります。OpenWrt のフォーラムでは、手軽な始め方として実測できる速度の半分ほどから設定し、様子を見ながら上げていく方法が紹介されています。上限を下げるぶん、最大速度は落ちることを覚えておいてください。</p>
+<a class="lc" href="/archives/2627/"><div class="lc-thumb cov cv0 cp1" data-sec="network" style="--fs:17;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2627</span><span class="cov-t" lang="ja">DSCP値</span></span></div><span class="lc-b"><span class="lc-t">DSCP値とは？ポリシーベースQoSでゲーム通信を優先する方法と限界</span><span class="lc-d">DSCP値は通信に付ける0〜63の優先度の目印です。Windows のローカル グループ ポリシー エディターでゲームに46を付ける手順と、…</span><span class="lc-more">READ MORE →</span></span></a>
+<h3 id="h-584587">3. Wi-Fi なら有線にする</h3>
+<p>Wi-Fi は、電波の状態や同じ電波を使う端末の数で、遅延が変わりやすいつなぎ方です。ルーター側の対策の前に、ゲームの PC だけでも有線 LAN にすると、問題を切り分けやすくなります。帯域の選び方は<a href="/archives/1869/">Wi-Fiの2.4GHz・5GHz・6GHzの違い</a>を見てください。</p>
+<h3 id="h-73ad24">負荷なしでも Ping が高いとき</h3>
+<p>ここまでの対策は、あくまで「混んだときだけ遅れる」場合のものです。誰も通信していないのに Ping が高い、特定のサーバーだけ遅いといった場合は、家の中ではなく<strong>ゲームサーバーまでの経路</strong>が原因のことがあります。その場合は、経路を変えるツールとして <a href="/archives/1474/">GearUP Booster</a> や <a href="/archives/155/">ExitLag</a> を無料体験で比べる方法もあります。効き方は環境しだいなので、使う前と後の Ping を同じ時間帯で比べて決めてください。比較は<a href="/lag/">ラグ対策ツールのまとめ</a>にあります。</p>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<p>対策のあとは、最初と同じテストを、同じ時間帯・同じつなぎ方で測り直します。</p>
+<ol>
+<li>負荷なしの遅延が、対策前と大きく変わっていないか確かめる(SQM の設定ミスで悪くなっていないか)。</li>
+<li>ダウンロード中・アップロード中の遅延と、負荷なしの値との差が小さくなったかを見る。</li>
+<li>実際に家族が動画を見ている時間に試合をして、ゲーム内の Ping 表示やネットワークのグラフで、跳ね方が減ったかを確かめる。</li>
+</ol>
+<p>数字は1回だけだとぶれるので、2〜3回測って傾向で判断します。差が縮まっていなければ、行列ができている場所が別(Wi-Fi や回線事業者側など)の可能性があります。</p>
+<h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>ルーターの設定を変える前に、管理画面の設定のバックアップ(保存機能があれば)を取るか、変更前の画面をスクリーンショットで残してください。OpenWrt を入れていないルーターに OpenWrt を書き込む作業は、失敗すると起動しなくなるおそれがあり、メーカーの保証の対象外になることがあります。手順に自信がなければ、市販ルーターの QoS 機能から試してください。</p>
+</div>
+<ul>
+<li><strong>速度が大きく落ちた</strong>: SQM や帯域制限の上限が低すぎます。少しずつ上げて、遅延が増え始める手前で止めます。</li>
+<li><strong>QoS をオンにしても変わらない</strong>: 行列が自分のルーターより先(回線の機器や事業者側)でできている可能性があります。SQM のように、ルーターで速度を絞る方式でないと効かないことがあります。</li>
+<li><strong>元に戻したい</strong>: QoS / SQM をオフにするか、保存しておいた設定を読み込みます。ほかの設定も変えた場合は、スクリーンショットを見ながら1つずつ戻します。</li>
+</ul>
+<p>ルーターを買い替えれば解決する、とは限りません。まずテストで「混んだときだけ遅れる」ことを確かめてから、対策を選ぶのが近道です。</p>
+<aside class="partners-box"><p class="partners-h">ラグ・Ping が気になるなら、経路を変えるツールを試す</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside><div class="tool-inline"><a class="tool" href="/app/pad/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-104" y="-70" width="208" height="140" rx="12" fill="#FFFFFF"/><path d="M-104 44H104" stroke-dasharray="4 6"/><g transform="translate(30 -12) scale(.42)"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/></g><path d="M-74 -20h40M-74 0h28" stroke="#FF5A1F"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · MOUSEPAD</span><span class="tool-t">マウスパッド比較・診断</span><span class="tool-d">スピード系・コントロール系・バランス系のマウスパッドを、素材・硬さ・サイズで比較。感度やゲームに答えて、自分に合うタイプと製品を探せます。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>速度は速いのに、家族の動画やダウンロード中だけ Ping が跳ねるなら、バッファブロートを疑う。</li>
+<li>Waveform・Cloudflare・LibreQoS のテストで、空いているときと負荷時の遅延の差を測る。</li>
+<li>対策は、重い通信をずらす → ルーターの QoS / SQM → 有線化の順に試し、同じテストで効果を確かめる。</li>
+</ul>
+</div>
+
+<aside class="lag-series"><p class="ls-k">SERIES · ラグ・Ping 対策</p><p class="ls-h">ラグ・Ping の悩みを、順番に解決する</p><a class="ls-lead" href="/lag/"><b>GearUP Booster と ExitLag の違いと選び方</b><span>2つを比べて、自分に合う方を無料体験で確かめる →</span></a><ul class="ls-list"><li><a href="/archives/1474/"><div class="ls-thumb cov cv0 cp1" data-sec="network" style="--fs:11;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 22L50 50L84 26M50 50L28 82M50 50L80 74M18 22L28 82"/><circle cx="18" cy="22" r="7"/><circle cx="84" cy="26" r="7"/><circle cx="28" cy="82" r="7"/><circle cx="80" cy="74" r="7"/><circle class="f" cx="50" cy="50" r="9"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.1474</span><span class="cov-t" lang="ja">GearUP Booster</span></span></div><span>GearUP Boosterとは?AIRの仕組みと効果が出る環境・出ない環境</span></a></li><li><a href="/archives/155/"><div class="ls-thumb cov cv1 cp0" data-sec="network" style="--fs:17;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.155</span><span class="cov-t" lang="ja">ExitLag</span></span></div><span>ExitLagの使い方と効果｜Pingが下がる仕組みと3日間無料体験の始め方</span></a></li><li><a href="/archives/2763/"><div class="ls-thumb cov cv2 cp0" data-sec="network" style="--fs:9;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 22L50 50L84 26M50 50L28 82M50 50L80 74M18 22L28 82"/><circle cx="18" cy="22" r="7"/><circle cx="84" cy="26" r="7"/><circle cx="28" cy="82" r="7"/><circle cx="80" cy="74" r="7"/><circle class="f" cx="50" cy="50" r="9"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2763</span><span class="cov-t" lang="ja">GearUP Boosterは危険</span></span></div><span>GearUP Boosterは危険？BANされる？運営会社と安全に使う確認ポイント</span></a></li><li><a href="/archives/2777/"><div class="ls-thumb cov cv2 cp0" data-sec="network" style="--fs:9;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M2 60h14l6-30 8 52 8-40 6 18h12l5-26 7 44 6-18h24"/><circle class="f" cx="64" cy="34" r="4"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2777</span><span class="cov-t" lang="ja">Apex LegendsのラグとPing</span></span></div><span>Apex LegendsのラグとPingを下げる方法｜データセンター選びと原因の見分け方</span></a></li><li><a href="/archives/2778/"><div class="ls-thumb cov cv1 cp0" data-sec="network" style="--fs:7.6;--fl:6.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2778</span><span class="cov-t" lang="ja">VALORANTのPingが高い・パケットロス</span></span></div><span>VALORANTのPingが高い・パケットロスが出るときの対処法と原因の見分け方</span></a></li><li><a href="/archives/2779/"><div class="ls-thumb cov cv0 cp0" data-sec="network" style="--fs:9;--fl:6.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2779</span><span class="cov-t" lang="ja">パケットロスの原因と調べ方</span></span></div><span>パケットロスの原因と調べ方｜pingとpathpingで場所を切り分けて直す方法</span></a></li></ul></aside>
+
+
+<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/hz/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>Hz 比較(リフレッシュレート)</b><span>60Hz と 240Hz の違いを目で見る</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/monitor/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>モニター診断</b><span>Hz・フレーム落ち・残像をチェック</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/aim-turn/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle r="76" fill="#FFFFFF"/><circle r="46"/><path d="M0 -98v40M0 58v40M-98 0h40M58 0h40"/><circle r="7" fill="#FF5A1F" stroke="none"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>振り向き計算・感度変換</b><span>ゲームが変わっても同じ振り向きにする</span></span><span class="tt-go">OPEN</span></a></div></aside>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://en.wikipedia.org/wiki/Bufferbloat" rel="noopener" target="_blank">Bufferbloat(Wikipedia)</a></li><li><a href="https://blog.cloudflare.com/how-does-cloudflares-speed-test-really-work/" rel="noopener" target="_blank">How does Cloudflare&#x27;s Speed Test really work?(Cloudflare Blog)</a></li><li><a href="https://forum.openwrt.org/t/2025-current-recommendations-for-bufferbloat-testing/241303" rel="noopener" target="_blank">2025: current recommendations for bufferbloat testing(OpenWrt Forum)</a></li><li><a href="https://libreqos.com/news/libreqos-bufferbloat-test-v2" rel="noopener" target="_blank">LibreQoS Bufferbloat Test v2(LibreQoS)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/category/回線/">回線</a><a href="/archives/tag/回線/">#回線</a><a href="/archives/tag/競技fps/">#競技FPS</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-9a4035">バッファブロートとは</a></li><li class="toc-2"><a href="#h-a27ddc">バッファブロートが起きているか調べる</a></li><li class="toc-3"><a href="#h-a236f7">ブラウザーのテストで測る</a></li><li class="toc-3"><a href="#h-5d7df2">ping とダウンロードで確かめる</a></li><li class="toc-2"><a href="#h-ed5329">家の中でできる対策</a></li><li class="toc-3"><a href="#h-33e4e3">1. 重い通信をゲームの時間からずらす</a></li><li class="toc-3"><a href="#h-b28304">2. ルーターの QoS / SQM を使う</a></li><li class="toc-3"><a href="#h-584587">3. Wi-Fi なら有線にする</a></li><li class="toc-3"><a href="#h-73ad24">負荷なしでも Ping が高いとき</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+<section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい</span></span></h2></div></div><div class="grid grid-3"><article class="card" data-sec="network"><a class="card-a" href="/archives/155/"><div class="thumb cov cv1 cp0" data-sec="network" style="--fs:17;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.155</span><span class="cov-t" lang="ja">ExitLag</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2023-04-28">2023.04.28</time></div><h3 class="card-t">ExitLagの使い方と効果｜Pingが下がる仕組みと3日間無料体験の始め方</h3></div></a></article><article class="card" data-sec="network"><a class="card-a" href="/archives/2394/"><div class="thumb cov cv1 cp0" data-sec="network" style="--fs:9;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2394</span><span class="cov-t" lang="ja"><span class="nw">hi-ho</span> ひかり with games</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2024-06-24">2024.06.24</time></div><h3 class="card-t">hi-ho ひかり with gamesとは：専用帯域の仕組みと料金、向いている人</h3></div></a></article><article class="card" data-sec="network"><a class="card-a" href="/archives/2589/"><div class="thumb cov cv2 cp1" data-sec="network" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2589</span><span class="cov-t" lang="ja">VPNとGPN</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2024-12-23">2024.12.23</time></div><h3 class="card-t">VPNとGPNの違い｜ゲームのPingを下げたいときに選ぶべきはどっち？</h3></div></a></article><article class="card" data-sec="network"><a class="card-a" href="/archives/2575/"><div class="thumb cov cv2 cp1" data-sec="network" style="--fs:17;--fl:3.4" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2575</span><span class="cov-t" lang="ja">WTFast</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2024-12-23">2024.12.23</time></div><h3 class="card-t">WTFastとは？GPNでPingが下がる仕組みと、効く人・効かない人</h3></div></a></article><article class="card" data-sec="network"><a class="card-a" href="/archives/2759/"><div class="thumb cov cv0 cp0" data-sec="network" style="--fs:9;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 22L50 50L84 26M50 50L28 82M50 50L80 74M18 22L28 82"/><circle cx="18" cy="22" r="7"/><circle cx="84" cy="26" r="7"/><circle cx="28" cy="82" r="7"/><circle cx="80" cy="74" r="7"/><circle class="f" cx="50" cy="50" r="9"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2759</span><span class="cov-t" lang="ja">Pingは低いのに撃ち負ける</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2025-05-23">2025.05.23</time></div><h3 class="card-t">Pingは低いのに撃ち負ける？回線遅延とPCの遅延の違いと見直し方</h3></div></a></article><article class="card" data-sec="network"><a class="card-a" href="/archives/2763/"><div class="thumb cov cv2 cp0" data-sec="network" style="--fs:9;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 22L50 50L84 26M50 50L28 82M50 50L80 74M18 22L28 82"/><circle cx="18" cy="22" r="7"/><circle cx="84" cy="26" r="7"/><circle cx="28" cy="82" r="7"/><circle cx="80" cy="74" r="7"/><circle class="f" cx="50" cy="50" r="9"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2763</span><span class="cov-t" lang="ja">GearUP Boosterは危険</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2025-08-12">2025.08.12</time></div><h3 class="card-t">GearUP Boosterは危険？BANされる？運営会社と安全に使う確認ポイント</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>TOOLS</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/hz/">Hz 比較(リフレッシュレート)</a></li><li><a href="/app/pc/">CPU・GPU 性能表と相性チェック</a></li><li><a href="/app/mouse-compare/">マウス比較(形・スペック・似たマウス)</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/pad/">マウスパッド比較・診断</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2026 AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>
+<script>
+/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
+  document.body.appendChild(c);
+  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
+  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
+  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
+  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
+    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
+    var t=e.target.closest?e.target:null;
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
+    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
+  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
+  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
+})();
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+})();
+</script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
+</body>
+</html>

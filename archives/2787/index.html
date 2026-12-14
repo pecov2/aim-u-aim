@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>モニターの残像低減とは?ULMB 2・Pulsar・DyAc 2の違いと選び方｜AIM UNIVERSITY</title>
+<meta name="description" content="バックライトを点滅させて動く物をくっきり見せる「残像低減」。ULMB 2・G-SYNC Pulsar・DyAc 2 の仕組みの違い、VRR と同時に使えるか、fps との関係、設定手順と合わないときの戻し方をまとめます。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2787/">
+<meta property="og:title" content="モニターの残像低減とは?ULMB 2・Pulsar・DyAc 2の違いと選び方｜AIM UNIVERSITY">
+<meta property="og:description" content="バックライトを点滅させて動く物をくっきり見せる「残像低減」。ULMB 2・G-SYNC Pulsar・DyAc 2 の仕組みの違い、VRR と同時に使えるか、fps との関係、設定手順と合わないときの戻し方をまとめます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2787/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=99cc5ba9">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "モニターの残像低減とは?ULMB 2・Pulsar・DyAc 2の違いと選び方", "description": "バックライトを点滅させて動く物をくっきり見せる「残像低減」。ULMB 2・G-SYNC Pulsar・DyAc 2 の仕組みの違い、VRR と同時に使えるか、fps との関係、設定手順と合わないときの戻し方をまとめます。", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2787/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "デバイス", "item": "https://aim.u-aim.com/device/"}, {"@type": "ListItem", "position": 3, "name": "モニターの残像低減とは?ULMB 2・Pulsar・DyAc 2の違いと選び方", "item": "https://aim.u-aim.com/archives/2787/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  <nav id="gnav" aria-label="メイン"><a href="/pc/">PC設定</a><a href="/fps/">FPS</a><a href="/network/">回線</a><a href="/device/" aria-current="page">デバイス</a><a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/games/" class="nav-games">ゲーム図鑑</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<script>(function(){var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}b.addEventListener("click",function(){t(!h.classList.contains("open"))});h.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){t(false)})});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){t(false);b.focus()}});matchMedia("(min-width:981px)").addEventListener("change",function(m){if(m.matches)t(false)});var a=document.querySelector(".prose");if(a){var f=0,u=function(){f=0;var r=a.getBoundingClientRect(),v=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/Math.max(1,r.height-innerHeight*.5)));h.style.setProperty("--p",v.toFixed(4))};addEventListener("scroll",function(){if(!f){f=1;requestAnimationFrame(u)}},{passive:true});u()}})();</script>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/device/">デバイス</a></nav>
+  <h1>モニターの残像低減とは?ULMB <span class="nw">2・Pulsar・DyAc</span> 2の違いと選び方</h1>
+  <div class="p-meta"><a class="lbl-a" href="/device/"><span class="lbl" data-sec="device">デバイス</span></a><span>公開 <time datetime="2026-12-14">2026.12.14</time></span><span class="rt">約9分で読めます</span></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<figure class="p-eye cov cv0 cp1" data-sec="device" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="10" cy="10" r="2.5"/><circle cx="26" cy="10" r="5"/><circle cx="42" cy="10" r="5"/><circle cx="58" cy="10" r="2.5"/><circle cx="74" cy="10" r="5"/><circle cx="90" cy="10" r="5"/><circle cx="10" cy="26" r="5"/><circle cx="26" cy="26" r="5"/><circle cx="42" cy="26" r="2.5"/><circle cx="58" cy="26" r="5"/><circle cx="74" cy="26" r="5"/><circle cx="90" cy="26" r="2.5"/><circle cx="10" cy="42" r="5"/><circle cx="26" cy="42" r="2.5"/><circle cx="42" cy="42" r="5"/><circle cx="58" cy="42" r="5" class=f/><circle cx="74" cy="42" r="2.5"/><circle cx="90" cy="42" r="5"/><circle cx="10" cy="58" r="2.5"/><circle cx="26" cy="58" r="5"/><circle cx="42" cy="58" r="5"/><circle cx="58" cy="58" r="2.5"/><circle cx="74" cy="58" r="5"/><circle cx="90" cy="58" r="5"/><circle cx="10" cy="74" r="5"/><circle cx="26" cy="74" r="5"/><circle cx="42" cy="74" r="2.5"/><circle cx="58" cy="74" r="5"/><circle cx="74" cy="74" r="5"/><circle cx="90" cy="74" r="2.5"/><circle cx="10" cy="90" r="5"/><circle cx="26" cy="90" r="2.5"/><circle cx="42" cy="90" r="5"/><circle cx="58" cy="90" r="5"/><circle cx="74" cy="90" r="2.5"/><circle cx="90" cy="90" r="5"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2787</span><span class="cov-t" lang="ja">点滅でくっきり</span></span></figure><p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-835cc7">残像低減(バックライトの点滅)とは</a></li><li class="toc-3"><a href="#h-48b16a">代わりに起きること</a></li><li class="toc-2"><a href="#h-514611">ULMB 2・G-SYNC Pulsar・DyAc 2 の違い</a></li><li class="toc-3"><a href="#h-6f5b9e">ULMB 2</a></li><li class="toc-3"><a href="#h-c6c5fd">G-SYNC Pulsar</a></li><li class="toc-3"><a href="#h-877eaa">DyAc 2</a></li><li class="toc-2"><a href="#h-e6f541">fps との関係で選ぶ</a></li><li class="toc-2"><a href="#h-edb14c">設定の手順</a></li><li class="toc-3"><a href="#h-6f5b9e_1">ULMB 2</a></li><li class="toc-3"><a href="#h-c6c5fd_1">G-SYNC Pulsar</a></li><li class="toc-3"><a href="#h-877eaa_1">DyAc 2</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<div class="prose">
+<p>結論から言うと、モニターの「残像低減」は、バックライトを短く点滅させて、視点を振ったときや敵が横切ったときの輪郭をくっきり見せる機能です。代わりに画面が暗くなり、ULMB 2 や DyAc 2 では VRR(G-SYNC / FreeSync)と同時に使えません。</p>
+<p>選び方の目安はシンプルです。<strong>fps がいつもリフレッシュレート以上に出るゲームなら ULMB 2 / DyAc 2</strong>、<strong>fps が上下するゲームなら G-SYNC Pulsar か、残像低減はオフにして VRR</strong> を使います。この記事では、3つの方式の違い、fps との関係、設定の手順、合わないときの戻し方をまとめます。</p>
+<h2 id="h-835cc7">残像低減(バックライトの点滅)とは</h2>
+<p>ふつうの液晶モニターは、1枚のフレームを次のフレームが来るまでずっと光らせています。ところが、私たちの目は動く敵を追いかけながら見ているので、止まって光り続ける像が網膜の上でずれて、にじんで見えます。これが「動きのぼやけ」です。応答速度(GtG)が速いモニターでも、この見え方のぼやけは残ります。</p>
+<p>残像低減は、フレームを<strong>ずっと光らせず、短い時間だけ光らせる</strong>ことで、このにじみを減らします。NVIDIA は ULMB 2 について、ピクセルの色が切り替わり終わったときだけバックライトを点けるので、切り替わる途中の色が見えなくなると説明しています。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2787-1.svg"><svg role="img" aria-label="ふつうの表示は1フレームの間ずっと光り続け、目で追うと像がにじむ。残像低減はフレームの終わりに短く光らせるので、光っている時間が短く像がくっきり見える。光らせる時間が短いぶん画面は暗くなる" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="光る時間を短くすると、動く物がくっきり見える">
+<title>光る時間を短くすると、動く物がくっきり見える</title>
+<rect width="960" height="600" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="16" fill="#6F717A" letter-spacing="1">FIG.01 — HOLD vs STROBE</text>
+<text x="40" y="80" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="34" font-weight="900" fill="#17181C">光る時間を短くすると、動く物がくっきり見える</text>
+<defs><marker id="fig27871-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker></defs>
+<text x="920" y="38" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="end">図は例</text>
+<text x="40" y="130" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="28" font-weight="900" fill="#17181C" text-anchor="start">ふつうの表示</text>
+<rect x="40" y="150" width="180" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<text x="130.0" y="270" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム1</text>
+<rect x="44" y="154" width="172" height="82" rx="3" fill="#17181C" opacity="0.85"/>
+<rect x="220" y="150" width="180" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<text x="310.0" y="270" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム2</text>
+<rect x="224" y="154" width="172" height="82" rx="3" fill="#17181C" opacity="0.85"/>
+<rect x="400" y="150" width="180" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<text x="490.0" y="270" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム3</text>
+<rect x="404" y="154" width="172" height="82" rx="3" fill="#17181C" opacity="0.85"/>
+<line x1="40" y1="290" x2="580" y2="290" stroke="#6F717A" stroke-width="2" stroke-linecap="round" marker-end="url(#fig27871-ah)"/>
+<text x="590" y="297" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="start">時間</text>
+<rect x="680" y="140" width="240" height="140" rx="8" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<g opacity="0.12"><circle cx="772" cy="188" r="16" fill="#17181C"/><rect x="752" y="208" width="40" height="56" rx="10" fill="#17181C"/></g>
+<g opacity="0.2"><circle cx="786" cy="188" r="16" fill="#17181C"/><rect x="766" y="208" width="40" height="56" rx="10" fill="#17181C"/></g>
+<g opacity="0.3"><circle cx="800" cy="188" r="16" fill="#17181C"/><rect x="780" y="208" width="40" height="56" rx="10" fill="#17181C"/></g>
+<g opacity="0.45"><circle cx="814" cy="188" r="16" fill="#17181C"/><rect x="794" y="208" width="40" height="56" rx="10" fill="#17181C"/></g>
+<g opacity="1"><circle cx="820" cy="188" r="16" fill="#17181C"/><rect x="800" y="208" width="40" height="56" rx="10" fill="#17181C"/></g>
+<text x="800" y="130" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">目で追うと…</text>
+<text x="40" y="380" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="28" font-weight="900" fill="#17181C" text-anchor="start">残像低減</text>
+<rect x="40" y="400" width="180" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<text x="130.0" y="520" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム1</text>
+<rect x="170" y="400" width="45" height="90" rx="4" fill="#FF5A1F"/>
+<rect x="220" y="400" width="180" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<text x="310.0" y="520" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム2</text>
+<rect x="350" y="400" width="45" height="90" rx="4" fill="#FF5A1F"/>
+<rect x="400" y="400" width="180" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<text x="490.0" y="520" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム3</text>
+<rect x="530" y="400" width="45" height="90" rx="4" fill="#FF5A1F"/>
+<line x1="40" y1="540" x2="580" y2="540" stroke="#6F717A" stroke-width="2" stroke-linecap="round" marker-end="url(#fig27871-ah)"/>
+<text x="590" y="547" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="start">時間</text>
+<rect x="680" y="390" width="240" height="140" rx="8" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<g opacity="1"><circle cx="820" cy="438" r="16" fill="#FF5A1F"/><rect x="800" y="458" width="40" height="56" rx="10" fill="#FF5A1F"/></g>
+<text x="800" y="380" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">目で追うと…</text>
+<text x="40" y="320" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" font-weight="700" fill="#17181C" text-anchor="start">1フレームの間ずっと光る → 像がにじむ</text>
+<text x="40" y="570" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" font-weight="700" fill="#FF5A1F" text-anchor="start">短く光る → くっきり。そのぶん暗くなる</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">光っている時間が短いほど、動く物はくっきり見える。そのぶん暗くなる</p>
+
+<p>NVIDIA は、光らせる時間の割合が 25%(1フレームの4分の1)なら、見え方のくっきりさはリフレッシュレートの4倍相当になると計算しています。たとえば 360Hz のモニターなら、約1,440Hz 相当です。ただし、これはぼやけ方の目安で、入力遅延やフレームレートが4倍になるわけではありません。</p>
+<h3 id="h-48b16a">代わりに起きること</h3>
+<ul>
+<li><strong>暗くなる</strong>: 光っている時間が短いので、明るさが落ちます。くっきりさと明るさは引き換えです。</li>
+<li><strong>二重像(クロストーク)</strong>: 液晶は画面の上から順に書き換えますが、バックライトは広い範囲を一度に光らせます。そのため、画面の一部で書き換え途中の像が重なって、輪郭が二重に見えることがあります。</li>
+<li><strong>ちらつき</strong>: 点滅なので、人によってはちらつきや目の疲れを感じます。スマホで画面を撮るとちらついて写るのは、ZOWIE も正常な動作だとしています。</li>
+</ul>
+<h2 id="h-514611">ULMB 2・G-SYNC Pulsar・DyAc 2 の違い</h2>
+<p>3つとも「バックライトを点滅させる」点は同じです。大きな違いは、<strong>VRR と同時に使えるか</strong>と、<strong>どの fps で使う前提か</strong>です。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th></th>
+<th>ULMB 2</th>
+<th>G-SYNC Pulsar</th>
+<th>DyAc 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>メーカー</td>
+<td>NVIDIA(対応モニター)</td>
+<td>NVIDIA(対応モニター)</td>
+<td>BenQ ZOWIE</td>
+</tr>
+<tr>
+<td>VRR と同時に使う</td>
+<td>できない</td>
+<td>できる</td>
+<td>できない</td>
+</tr>
+<tr>
+<td>点滅のしかた</td>
+<td>リフレッシュレートどおりに一定の間隔</td>
+<td>fps に合わせて間隔が変わる</td>
+<td>リフレッシュレートどおりに一定の間隔</td>
+</tr>
+<tr>
+<td>オンにする場所</td>
+<td>G-SYNC をオフにしてから OSD</td>
+<td>G-SYNC をオンにして OSD</td>
+<td>Adaptive-Sync をオフにして OSD</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="h-6f5b9e">ULMB 2</h3>
+<p>NVIDIA の G-SYNC 対応モニターの機能です。初代の ULMB はリフレッシュレートを下げて使う必要がありましたが、ULMB 2 は<strong>リフレッシュレートを最大にしたまま</strong>点滅できます。明るさも初代のほぼ2倍とされています。二重像を減らすために、画面の上下の位置に合わせて応答速度の補正(オーバードライブ)を変える工夫も入っています。</p>
+<p>使うには、NVIDIA コントロールパネルで G-SYNC をオフにする必要があります。点滅の間隔は固定なので、VRR とは同時に使えません。一部の 1440p・360Hz の G-SYNC モニターは、無料のファームウェア更新で ULMB 2 に対応しました。</p>
+<h3 id="h-c6c5fd">G-SYNC Pulsar</h3>
+<p>VRR と残像低減を<strong>同時に</strong>使えるようにした、新しい方式です。バックライトを横長のいくつかの区画に分けて、画面の書き換えに合わせて上から順に光らせます。fps に合わせて点滅の間隔が変わるので、fps が上下してもティアリング(画面の横ずれ)が出にくく、残像低減も続けられます。</p>
+<p>NVIDIA によると、対応モニターは 2026年1月7日から販売されていて、27インチ・2560×1440・IPS・360Hz の機種が中心です。ASUS のサポート情報では、使うには GeForce RTX 30 シリーズ以降と DisplayPort での接続が必要で、HDMI では使えません。また、fps が下がりすぎると点滅は一時的に止まります(NVIDIA の初期設定では 90fps から最大リフレッシュレートまでで動作)。</p>
+<h3 id="h-877eaa">DyAc 2</h3>
+<p>BenQ ZOWIE のモニターの機能で、DyAc / DyAc+ の後継です。バックライトを2系統に分けて、より細かく制御するとしています。ZOWIE の FAQ では、<strong>DyAc 2 と Adaptive-Sync / FreeSync Premium は両立しない</strong>とはっきり書かれていて、片方をオンにするともう片方はオフになります。</p>
+<p>対応モニターどうしの比べ方は、<a href="/archives/2774/">PG248QP と XL2586X+ の比較</a>でまとめています。</p>
+<h2 id="h-e6f541">fps との関係で選ぶ</h2>
+<p>ULMB 2 と DyAc 2 は、リフレッシュレートどおりに一定の間隔で光ります。このため、<strong>fps がリフレッシュレートに届かないと、同じフレームが2回以上光る</strong>ことになります。目で追っている物が2回光ると、ずれた位置に2回見えて、像が二重になります。残像低減の解説で知られる Blur Busters も、fps とリフレッシュレートと点滅の回数をそろえるのがいちばんきれいに見えると説明しています。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2787-2.svg"><svg role="img" aria-label="240Hz で点滅しているとき、240fps なら1フレームが1回だけ光り像は1つに見える。120fps だと同じフレームが2回光り、目で追うと像が2つに見える(例)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="固定の点滅で fps が足りないと、像が二重になる">
+<title>固定の点滅で fps が足りないと、像が二重になる</title>
+<rect width="960" height="560" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="16" fill="#6F717A" letter-spacing="1">FIG.02 — 240Hz STROBE</text>
+<text x="40" y="80" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="34" font-weight="900" fill="#17181C">固定の点滅で fps が足りないと、像が二重になる</text>
+<defs><marker id="fig27872-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker></defs>
+<text x="920" y="38" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="end">図は例</text>
+<text x="40" y="145" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="28" font-weight="900" fill="#17181C" text-anchor="start">240Hz で点滅 × 240fps</text>
+<rect x="40" y="165" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="133" y="165" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="86.5" y="222" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">A</text>
+<rect x="175" y="165" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="268" y="165" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="221.5" y="222" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">B</text>
+<rect x="310" y="165" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="403" y="165" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="356.5" y="222" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">C</text>
+<rect x="445" y="165" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="538" y="165" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="491.5" y="222" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">D</text>
+<line x1="40" y1="270" x2="580" y2="270" stroke="#6F717A" stroke-width="2" stroke-linecap="round" marker-end="url(#fig27872-ah)"/>
+<text x="590" y="277" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="start">時間</text>
+<rect x="680" y="155" width="240" height="140" rx="8" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<g opacity="1"><circle cx="800" cy="203" r="16" fill="#17181C"/><rect x="780" y="223" width="40" height="56" rx="10" fill="#17181C"/></g>
+<text x="860" y="235" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" font-weight="900" fill="#17181C" text-anchor="middle">1つ</text>
+<text x="40" y="360" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="28" font-weight="900" fill="#17181C" text-anchor="start">240Hz で点滅 × 120fps</text>
+<rect x="40" y="380" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="133" y="380" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="86.5" y="437" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">A</text>
+<rect x="175" y="380" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="268" y="380" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="221.5" y="437" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">A</text>
+<rect x="310" y="380" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="403" y="380" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="356.5" y="437" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">B</text>
+<rect x="445" y="380" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="538" y="380" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="491.5" y="437" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">B</text>
+<line x1="40" y1="485" x2="580" y2="485" stroke="#6F717A" stroke-width="2" stroke-linecap="round" marker-end="url(#fig27872-ah)"/>
+<text x="590" y="492" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="start">時間</text>
+<rect x="680" y="370" width="240" height="140" rx="8" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<g opacity="1"><circle cx="780" cy="418" r="16" fill="#17181C"/><rect x="760" y="438" width="40" height="56" rx="10" fill="#17181C"/></g>
+<g opacity="0.55"><circle cx="820" cy="418" r="16" fill="#17181C"/><rect x="800" y="438" width="40" height="56" rx="10" fill="#17181C"/></g>
+<text x="880" y="450" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" font-weight="900" fill="#FF5A1F" text-anchor="middle">2つ</text>
+<text x="40" y="307" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" font-weight="700" fill="#17181C" text-anchor="start">毎回ちがうフレームが光る → 像は1つ</text>
+<text x="40" y="522" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" font-weight="700" fill="#FF5A1F" text-anchor="start">同じフレームが2回光る → 目で追うと2つに見える</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">固定の点滅では、fps がリフレッシュレートを下回ると像が二重になりやすい</p>
+
+<p>ここから、使い分けは次のようになります。</p>
+<ol>
+<li><strong>fps がいつもリフレッシュレート以上に出る</strong>(軽い競技タイトルを、強い PC で遊ぶ): ULMB 2 / DyAc 2 が候補です。VRR が使えないので、fps をリフレッシュレート付近で安定させるか、大きく上回らせます。</li>
+<li><strong>fps がリフレッシュレートより下がる場面がある</strong>(重いゲーム、画質を上げている): 固定の点滅では二重像が出やすいので、G-SYNC Pulsar を使うか、残像低減はオフにして VRR を使います。</li>
+<li><strong>明るい部屋で暗さが気になる、ちらつきがつらい</strong>: 残像低減はオフで構いません。高いリフレッシュレートだけでも、ぼやけはかなり減ります。</li>
+</ol>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2787-3.svg"><svg role="img" aria-label="選び方の流れ。fps がいつもリフレッシュレート以上なら ULMB 2 か DyAc 2。下がる場面があり Pulsar 対応モニターなら Pulsar、そうでなければ残像低減はオフにして VRR。暗さやちらつきが気になるならどの場合もオフ" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="残像低減の選び方">
+<title>残像低減の選び方</title>
+<rect width="960" height="600" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="16" fill="#6F717A" letter-spacing="1">FIG.03 — HOW TO CHOOSE</text>
+<text x="40" y="80" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="34" font-weight="900" fill="#17181C">残像低減の選び方</text>
+<defs><marker id="fig27873-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker></defs>
+<rect x="40" y="120" width="400" height="100" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="240.0" y="162.4" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" font-weight="800" fill="#17181C" text-anchor="middle">fps はいつも</text>
+<text x="240.0" y="194.4" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" font-weight="800" fill="#17181C" text-anchor="middle">リフレッシュレート以上?</text>
+<rect x="560" y="120" width="360" height="100" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="740.0" y="162.4" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" font-weight="800" fill="#17181C" text-anchor="middle">ULMB 2 / DyAc 2</text>
+<text x="740.0" y="194.4" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" font-weight="800" fill="#17181C" text-anchor="middle">(VRR はオフ)</text>
+<line x1="440" y1="170" x2="552" y2="170" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" marker-end="url(#fig27873-ah)"/>
+<text x="496" y="158" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">はい</text>
+<line x1="240" y1="220" x2="240" y2="282" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" marker-end="url(#fig27873-ah)"/>
+<text x="258" y="258" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" font-weight="700" fill="#17181C" text-anchor="start">いいえ</text>
+<rect x="40" y="290" width="400" height="100" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="240.0" y="332.4" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" font-weight="800" fill="#17181C" text-anchor="middle">Pulsar 対応の</text>
+<text x="240.0" y="364.4" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" font-weight="800" fill="#17181C" text-anchor="middle">モニター?</text>
+<rect x="560" y="290" width="360" height="100" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="740.0" y="332.4" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" font-weight="800" fill="#17181C" text-anchor="middle">G-SYNC Pulsar</text>
+<text x="740.0" y="364.4" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" font-weight="800" fill="#17181C" text-anchor="middle">(VRR と同時)</text>
+<line x1="440" y1="340" x2="552" y2="340" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" marker-end="url(#fig27873-ah)"/>
+<text x="496" y="328" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">はい</text>
+<line x1="240" y1="390" x2="240" y2="452" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" marker-end="url(#fig27873-ah)"/>
+<text x="258" y="428" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" font-weight="700" fill="#17181C" text-anchor="start">いいえ</text>
+<rect x="40" y="460" width="400" height="100" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="240.0" y="502.4" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" font-weight="800" fill="#17181C" text-anchor="middle">残像低減はオフ</text>
+<text x="240.0" y="534.4" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" font-weight="800" fill="#17181C" text-anchor="middle">VRR を使う</text>
+<rect x="560" y="460" width="360" height="100" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<text x="740" y="500" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" font-weight="700" fill="#6F717A" text-anchor="middle">暗さ・ちらつきが</text>
+<text x="740" y="532" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" font-weight="700" fill="#6F717A" text-anchor="middle">気になるならどれもオフ</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">迷ったら、まず「fps がリフレッシュレートを下回るか」で分ける</p>
+
+<p>fps の上限をどう決めるかは、<a href="/archives/73/">240Hz で 237fps に制限する理由</a>が参考になります。これは VRR を使うときの考え方で、固定の点滅で使うときとは目的が違う点に気をつけてください。</p>
+<h2 id="h-edb14c">設定の手順</h2>
+<p>メニューの名前や場所は機種ごとに違います。ここでは公式に説明されている流れを紹介するので、細かい項目名はお使いのモニターの説明書で確かめてください。</p>
+<h3 id="h-6f5b9e_1">ULMB 2</h3>
+<ol>
+<li>デスクトップを右クリックし、NVIDIA コントロールパネルを開きます。</li>
+<li>「ディスプレイ」→「G-SYNC の設定」で、「G-SYNC/G-SYNC への互換性を有効化」のチェックを外して適用します。</li>
+<li>Windows の「設定」→「システム」→「ディスプレイ」→「ディスプレイの詳細設定」で、リフレッシュレートをモニターの最大値にします。</li>
+<li>モニターの OSD メニューを開き、ULMB 2 をオンにします。</li>
+</ol>
+<h3 id="h-c6c5fd_1">G-SYNC Pulsar</h3>
+<ol>
+<li>モニターと PC を DisplayPort でつなぎます(HDMI では使えません)。</li>
+<li>NVIDIA コントロールパネルの「ディスプレイ」→「G-SYNC の設定」で、G-SYNC を有効にします。</li>
+<li>リフレッシュレートを、モニターの仕様どおりの高い値にします。</li>
+<li>ASUS の XG27AQNGV の場合は、OSD の「G-SYNC Processor」で PULSAR をオンにし、モードを Performance か Standard にします。</li>
+<li>必要なら「Pulsar Low FPS」で、点滅を止める fps のしきい値を決めます。fps がこの値を下回ると、残像低減は自動で一時停止します。</li>
+</ol>
+<p>ASUS によると、PC 側で G-SYNC がオフのときは、OSD には Pulsar ではなく ULMB 2 が表示されます。</p>
+<h3 id="h-877eaa_1">DyAc 2</h3>
+<ol>
+<li>モニターの OSD で、Adaptive-Sync / FreeSync Premium をオフにします。</li>
+<li>同じく OSD で DyAc 2 をオンにします。</li>
+</ol>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<p>いちばんわかりやすいのは、ゲームの射撃場で、オンとオフを切り替えて同じ動きを見比べることです。</p>
+<ol>
+<li>fps 表示をオンにして、fps がリフレッシュレート以上出ているか確かめます(ULMB 2 / DyAc 2 の場合)。</li>
+<li>横に動く的を目で追う、または一定の速さで視点を左右に振ります。</li>
+<li>的の輪郭や、壁の模様・文字の読みやすさを、オンとオフで比べます。</li>
+<li>画面の上・中央・下で、輪郭が二重になっていないかも見ます。</li>
+</ol>
+<p>違いを感じにくい、または暗さのほうが気になるなら、オフのままで問題ありません。見え方の好みが大きく分かれる機能です。</p>
+<h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>ULMB 2 を使うためにモニターのファームウェアを更新するときは、メーカーの公式の手順どおりに進め、更新中はケーブルを抜いたり電源を切ったりしないでください。途中で止まると、モニターが正常に起動しなくなるおそれがあります。</p>
+</div>
+<ul>
+<li><strong>項目が選べない(グレーになる)</strong>: ULMB 2 / DyAc 2 は、VRR がオンだと選べません。Pulsar は、RTX 30 シリーズより前の GPU、HDMI 接続、リフレッシュレートが仕様の値でない、G-SYNC がオフ、のどれかで選べなくなります。</li>
+<li><strong>画面が暗い</strong>: モニターの明るさを上げます。それでも暗ければ、オフにするのが無難です。</li>
+<li><strong>輪郭が二重に見える</strong>: fps がリフレッシュレートを下回っていないか確かめます。画面の一部だけ二重に見えるのは、点滅の方式上ある程度は避けられません。気になるならオフにします。</li>
+<li><strong>ちらつきで目が疲れる</strong>: 無理に使わず、オフにしてください。</li>
+<li><strong>元に戻す</strong>: OSD で残像低減をオフにし、ULMB 2 / DyAc 2 で外した VRR(NVIDIA コントロールパネルの G-SYNC、または OSD の Adaptive-Sync)をオンに戻します。G-SYNC の設定の詳細は <a href="/archives/1741/">G-SYNC と FreeSync の違いと設定方法</a>にまとめています。</li>
+</ul>
+<div class="prod"><span class="prod-pr">PR</span><div class="prod-img prod-noimg"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="5"/><path d="M12 2.5v6M7 9h10"/></svg></div><div class="prod-body"><p class="prod-name">G-SYNC Pulsar 対応ゲーミングモニター</p><p class="prod-note">fps が上下するゲームでも、VRR と残像低減を同時に使いたい人向けです。</p><div class="prod-btns"><a class="pb pb-amazon" href="https://www.amazon.co.jp/s?k=G-SYNC%20Pulsar%20%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&amp;tag=aim01-22" rel="sponsored nofollow noopener" target="_blank">Amazon</a><a class="pb pb-rakuten" href="https://hb.afl.rakuten.co.jp/hgc/1d37b754.97b26f56.1d37b755.887edd0a/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FG-SYNC%2520Pulsar%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FG-SYNC%2520Pulsar%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%2F" rel="sponsored nofollow noopener" target="_blank">楽天市場</a><a class="pb pb-yahoo" href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3574134&amp;pid=887147799&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DG-SYNC%2520Pulsar%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC" rel="sponsored nofollow noopener" target="_blank">Yahoo!ショッピング</a></div></div></div><div class="prod"><span class="prod-pr">PR</span><div class="prod-img prod-noimg"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="5"/><path d="M12 2.5v6M7 9h10"/></svg></div><div class="prod-body"><p class="prod-name">DyAc 2 搭載ゲーミングモニター(BenQ ZOWIE)</p><p class="prod-note">fps をリフレッシュレート以上に保てる競技タイトル中心なら、固定リフレッシュでの残像低減が活きます。</p><div class="prod-btns"><a class="pb pb-amazon" href="https://www.amazon.co.jp/s?k=ZOWIE%20DyAc%202%20%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&amp;tag=aim01-22" rel="sponsored nofollow noopener" target="_blank">Amazon</a><a class="pb pb-rakuten" href="https://hb.afl.rakuten.co.jp/hgc/1d37b754.97b26f56.1d37b755.887edd0a/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FZOWIE%2520DyAc%25202%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FZOWIE%2520DyAc%25202%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%2F" rel="sponsored nofollow noopener" target="_blank">楽天市場</a><a class="pb pb-yahoo" href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3574134&amp;pid=887147799&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DZOWIE%2520DyAc%25202%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC" rel="sponsored nofollow noopener" target="_blank">Yahoo!ショッピング</a></div></div></div><div class="tool-inline"><a class="tool" href="/app/hz/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · REFRESH RATE</span><span class="tool-t">Hz 比較(リフレッシュレート)</span><span class="tool-d">60Hz・144Hz・240Hz・360Hz の動きの違いを並べて見比べ。お使いのモニターの Hz を自動で測り、1コマの時間や2つの Hz の差も計算します。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>残像低減は、バックライトを短く点滅させて動く物をくっきり見せる機能。代わりに暗くなり、二重像やちらつきが出ることがある。</li>
+<li>ULMB 2 と DyAc 2 は VRR と同時に使えない。fps がいつもリフレッシュレート以上に出るゲーム向け。</li>
+<li>G-SYNC Pulsar は VRR と同時に使える。fps が上下するゲームで残像低減を使いたいときの選択肢。</li>
+</ul>
+</div>
+
+
+<aside class="tuner-box"><div class="tuner-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></div><div class="tuner-txt"><p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p><p class="tuner-h">PC の設定、まとめて確かめませんか</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p><div class="tuner-btns"><a class="btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する<span>→</span></a><a class="tuner-more" href="/archives/2776/">AIM TUNER の詳しい説明</a></div></div></aside>
+<aside class="partners-box"><p class="partners-h">ラグ対策のおすすめツール</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside>
+<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/monitor/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>モニター診断</b><span>Hz・フレーム落ち・残像をチェック</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/pad/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-104" y="-70" width="208" height="140" rx="12" fill="#FFFFFF"/><path d="M-104 44H104" stroke-dasharray="4 6"/><g transform="translate(30 -12) scale(.42)"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/></g><path d="M-74 -20h40M-74 0h28" stroke="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>マウスパッド比較・診断</b><span>自分に合う滑りと止めのパッドを診断</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/pc/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-42 -72v-14M-42 72v14M-72 -42h-14M72 -42h14"/><path d="M-21 -72v-14M-21 72v14M-72 -21h-14M72 -21h14"/><path d="M0 -72v-14M0 72v14M-72 0h-14M72 0h14"/><path d="M21 -72v-14M21 72v14M-72 21h-14M72 21h14"/><path d="M42 -72v-14M42 72v14M-72 42h-14M72 42h14"/><rect x="-72" y="-72" width="144" height="144" rx="6" fill="#FFFFFF"/><rect x="-36" y="-36" width="72" height="72" rx="2" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>CPU・GPU 性能表と相性チェック</b><span>CPU と GPU の相性・ボトルネックを確認</span></span><span class="tt-go">OPEN</span></a></div></aside>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://www.nvidia.com/en-us/geforce/news/g-sync-ultra-low-motion-blur-2/" rel="noopener" target="_blank">Introducing G-SYNC Ultra Low Motion Blur 2(NVIDIA)</a></li><li><a href="https://www.nvidia.com/en-us/geforce/news/g-sync-pulsar-gaming-monitors-available-january-7-2026/" rel="noopener" target="_blank">G-SYNC Pulsar Gaming Monitors Available January 7(NVIDIA)</a></li><li><a href="https://www.asus.com/us/support/faq/1056460/" rel="noopener" target="_blank">[LCD Monitor] G-SYNC PULSAR function introduction(ASUS)</a></li><li><a href="https://zowie.benq.com/en-ca/support/products/monitor/xl2586x-plus/faq.html" rel="noopener" target="_blank">XL2586X+ FAQ(BenQ ZOWIE)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/category/モニター/">モニター</a><a href="/archives/tag/ストローブ低残像/">#ストローブ低残像</a><a href="/archives/tag/ulmb2/">#ULMB2</a><a href="/archives/tag/dyac2/">#DyAc2</a><a href="/archives/tag/高リフレッシュレート/">#高リフレッシュレート</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-835cc7">残像低減(バックライトの点滅)とは</a></li><li class="toc-3"><a href="#h-48b16a">代わりに起きること</a></li><li class="toc-2"><a href="#h-514611">ULMB 2・G-SYNC Pulsar・DyAc 2 の違い</a></li><li class="toc-3"><a href="#h-6f5b9e">ULMB 2</a></li><li class="toc-3"><a href="#h-c6c5fd">G-SYNC Pulsar</a></li><li class="toc-3"><a href="#h-877eaa">DyAc 2</a></li><li class="toc-2"><a href="#h-e6f541">fps との関係で選ぶ</a></li><li class="toc-2"><a href="#h-edb14c">設定の手順</a></li><li class="toc-3"><a href="#h-6f5b9e_1">ULMB 2</a></li><li class="toc-3"><a href="#h-c6c5fd_1">G-SYNC Pulsar</a></li><li class="toc-3"><a href="#h-877eaa_1">DyAc 2</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+<section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい</span></span></h2></div></div><div class="grid grid-3"><article class="card" data-sec="device"><a class="card-a" href="/archives/2774/"><div class="thumb cov cv0 cp0" data-sec="device" style="--fs:9;--fl:4.5" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2774</span><span class="cov-t" lang="ja">PG248QPとXL2586X+の比較</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2025-09-07">2025.09.07</time></div><h3 class="card-t">PG248QPとXL2586X+の比較：24インチ競技用モニターの選び方</h3></div></a></article><article class="card" data-sec="device"><a class="card-a" href="/archives/81/"><div class="thumb cov cv2 cp0" data-sec="device" style="--fs:7.6;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.81</span><span class="cov-t" lang="ja">Raw Accelの使い方とおすすめ設定</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2023-04-16">2023.04.16</time></div><h3 class="card-t">Raw Accelの使い方とおすすめ設定｜入れ方・加速カーブの決め方・戻し方</h3></div></a></article><article class="card" data-sec="device"><a class="card-a" href="/archives/93/"><div class="thumb cov cv2 cp0" data-sec="device" style="--fs:7.6;--fl:5.6" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.93</span><span class="cov-t" lang="ja">Intercept Mouse Accel(InterAccel)</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2023-04-24">2023.04.24</time></div><h3 class="card-t">Intercept Mouse Accel(InterAccel)の使い方と注意点</h3></div></a></article><article class="card" data-sec="device"><a class="card-a" href="/archives/483/"><div class="thumb cov cv2 cp1" data-sec="device" style="--fs:13.5;--fl:6.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.483</span><span class="cov-t" lang="ja">マウスソール</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2023-05-02">2023.05.02</time></div><h3 class="card-t">マウスソールの選び方:PTFE・ガラスの違いと交換手順、おすすめ5選</h3></div></a></article><article class="card" data-sec="device"><a class="card-a" href="/archives/651/"><div class="thumb cov cv0 cp0" data-sec="device" style="--fs:9;--fl:4.5" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.651</span><span class="cov-t" lang="ja">Ninjutso Soraレビュー</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2023-06-02">2023.06.02</time></div><h3 class="card-t">Ninjutso Soraレビュー｜45gの軽量ワイヤレスマウスの特徴と後継モデル</h3></div></a></article><article class="card" data-sec="device"><a class="card-a" href="/archives/707/"><div class="thumb cov cv2 cp1" data-sec="device" style="--fs:11;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="28" y="6" width="44" height="88" rx="22"/><path d="M50 6v34M28 40h44"/><rect class="f" x="46" y="16" width="8" height="14" rx="4"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.707</span><span class="cov-t" lang="ja">ふもっふのおみせ</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2023-06-03">2023.06.03</time></div><h3 class="card-t">ふもっふのおみせとは｜海外ゲーミングデバイスを国内で買う方法と注意点</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>TOOLS</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/hz/">Hz 比較(リフレッシュレート)</a></li><li><a href="/app/pc/">CPU・GPU 性能表と相性チェック</a></li><li><a href="/app/mouse-compare/">マウス比較(形・スペック・似たマウス)</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/pad/">マウスパッド比較・診断</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2026 AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>
+<script>
+/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
+  document.body.appendChild(c);
+  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
+  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
+  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
+  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
+    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
+    var t=e.target.closest?e.target:null;
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
+    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
+  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
+  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
+})();
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+})();
+</script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
+</body>
+</html>

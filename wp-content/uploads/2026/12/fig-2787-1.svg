@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="光る時間を短くすると、動く物がくっきり見える">
+<title>光る時間を短くすると、動く物がくっきり見える</title>
+<rect width="960" height="600" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="16" fill="#6F717A" letter-spacing="1">FIG.01 — HOLD vs STROBE</text>
+<text x="40" y="80" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="34" font-weight="900" fill="#17181C">光る時間を短くすると、動く物がくっきり見える</text>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker></defs>
+<text x="920" y="38" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="end">図は例</text>
+<text x="40" y="130" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="28" font-weight="900" fill="#17181C" text-anchor="start">ふつうの表示</text>
+<rect x="40" y="150" width="180" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<text x="130.0" y="270" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム1</text>
+<rect x="44" y="154" width="172" height="82" rx="3" fill="#17181C" opacity="0.85"/>
+<rect x="220" y="150" width="180" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<text x="310.0" y="270" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム2</text>
+<rect x="224" y="154" width="172" height="82" rx="3" fill="#17181C" opacity="0.85"/>
+<rect x="400" y="150" width="180" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<text x="490.0" y="270" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム3</text>
+<rect x="404" y="154" width="172" height="82" rx="3" fill="#17181C" opacity="0.85"/>
+<line x1="40" y1="290" x2="580" y2="290" stroke="#6F717A" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="590" y="297" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="start">時間</text>
+<rect x="680" y="140" width="240" height="140" rx="8" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<g opacity="0.12"><circle cx="772" cy="188" r="16" fill="#17181C"/><rect x="752" y="208" width="40" height="56" rx="10" fill="#17181C"/></g>
+<g opacity="0.2"><circle cx="786" cy="188" r="16" fill="#17181C"/><rect x="766" y="208" width="40" height="56" rx="10" fill="#17181C"/></g>
+<g opacity="0.3"><circle cx="800" cy="188" r="16" fill="#17181C"/><rect x="780" y="208" width="40" height="56" rx="10" fill="#17181C"/></g>
+<g opacity="0.45"><circle cx="814" cy="188" r="16" fill="#17181C"/><rect x="794" y="208" width="40" height="56" rx="10" fill="#17181C"/></g>
+<g opacity="1"><circle cx="820" cy="188" r="16" fill="#17181C"/><rect x="800" y="208" width="40" height="56" rx="10" fill="#17181C"/></g>
+<text x="800" y="130" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">目で追うと…</text>
+<text x="40" y="380" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="28" font-weight="900" fill="#17181C" text-anchor="start">残像低減</text>
+<rect x="40" y="400" width="180" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<text x="130.0" y="520" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム1</text>
+<rect x="170" y="400" width="45" height="90" rx="4" fill="#FF5A1F"/>
+<rect x="220" y="400" width="180" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<text x="310.0" y="520" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム2</text>
+<rect x="350" y="400" width="45" height="90" rx="4" fill="#FF5A1F"/>
+<rect x="400" y="400" width="180" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<text x="490.0" y="520" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム3</text>
+<rect x="530" y="400" width="45" height="90" rx="4" fill="#FF5A1F"/>
+<line x1="40" y1="540" x2="580" y2="540" stroke="#6F717A" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="590" y="547" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="start">時間</text>
+<rect x="680" y="390" width="240" height="140" rx="8" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<g opacity="1"><circle cx="820" cy="438" r="16" fill="#FF5A1F"/><rect x="800" y="458" width="40" height="56" rx="10" fill="#FF5A1F"/></g>
+<text x="800" y="380" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="middle">目で追うと…</text>
+<text x="40" y="320" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" font-weight="700" fill="#17181C" text-anchor="start">1フレームの間ずっと光る → 像がにじむ</text>
+<text x="40" y="570" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" font-weight="700" fill="#FF5A1F" text-anchor="start">短く光る → くっきり。そのぶん暗くなる</text>
+</svg>

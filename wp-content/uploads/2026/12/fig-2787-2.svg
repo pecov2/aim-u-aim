@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="固定の点滅で fps が足りないと、像が二重になる">
+<title>固定の点滅で fps が足りないと、像が二重になる</title>
+<rect width="960" height="560" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="16" fill="#6F717A" letter-spacing="1">FIG.02 — 240Hz STROBE</text>
+<text x="40" y="80" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="34" font-weight="900" fill="#17181C">固定の点滅で fps が足りないと、像が二重になる</text>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker></defs>
+<text x="920" y="38" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="end">図は例</text>
+<text x="40" y="145" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="28" font-weight="900" fill="#17181C" text-anchor="start">240Hz で点滅 × 240fps</text>
+<rect x="40" y="165" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="133" y="165" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="86.5" y="222" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">A</text>
+<rect x="175" y="165" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="268" y="165" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="221.5" y="222" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">B</text>
+<rect x="310" y="165" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="403" y="165" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="356.5" y="222" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">C</text>
+<rect x="445" y="165" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="538" y="165" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="491.5" y="222" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">D</text>
+<line x1="40" y1="270" x2="580" y2="270" stroke="#6F717A" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="590" y="277" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="start">時間</text>
+<rect x="680" y="155" width="240" height="140" rx="8" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<g opacity="1"><circle cx="800" cy="203" r="16" fill="#17181C"/><rect x="780" y="223" width="40" height="56" rx="10" fill="#17181C"/></g>
+<text x="860" y="235" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" font-weight="900" fill="#17181C" text-anchor="middle">1つ</text>
+<text x="40" y="360" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="28" font-weight="900" fill="#17181C" text-anchor="start">240Hz で点滅 × 120fps</text>
+<rect x="40" y="380" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="133" y="380" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="86.5" y="437" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">A</text>
+<rect x="175" y="380" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="268" y="380" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="221.5" y="437" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">A</text>
+<rect x="310" y="380" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="403" y="380" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="356.5" y="437" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">B</text>
+<rect x="445" y="380" width="135" height="90" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="538" y="380" width="38" height="90" rx="4" fill="#FF5A1F"/>
+<text x="491.5" y="437" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">B</text>
+<line x1="40" y1="485" x2="580" y2="485" stroke="#6F717A" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="590" y="492" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#6F717A" text-anchor="start">時間</text>
+<rect x="680" y="370" width="240" height="140" rx="8" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<g opacity="1"><circle cx="780" cy="418" r="16" fill="#17181C"/><rect x="760" y="438" width="40" height="56" rx="10" fill="#17181C"/></g>
+<g opacity="0.55"><circle cx="820" cy="418" r="16" fill="#17181C"/><rect x="800" y="438" width="40" height="56" rx="10" fill="#17181C"/></g>
+<text x="880" y="450" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" font-weight="900" fill="#FF5A1F" text-anchor="middle">2つ</text>
+<text x="40" y="307" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" font-weight="700" fill="#17181C" text-anchor="start">毎回ちがうフレームが光る → 像は1つ</text>
+<text x="40" y="522" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" font-weight="700" fill="#FF5A1F" text-anchor="start">同じフレームが2回光る → 目で追うと2つに見える</text>
+</svg>

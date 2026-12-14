@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — THE FINALS の PC 遅延(NVIDIA の測定)</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">Frame Warp で、さらに半分ほどに</text>
+  <!-- axis: x from 300 to 900 = 0..60 ms ; 10px per ms -->
+  <g stroke="#CFCBC2" stroke-width="2">
+    <line x1="300" y1="130" x2="300" y2="420"/>
+    <line x1="400" y1="130" x2="400" y2="420" stroke-dasharray="4 6"/>
+    <line x1="500" y1="130" x2="500" y2="420" stroke-dasharray="4 6"/>
+    <line x1="600" y1="130" x2="600" y2="420" stroke-dasharray="4 6"/>
+    <line x1="700" y1="130" x2="700" y2="420" stroke-dasharray="4 6"/>
+    <line x1="800" y1="130" x2="800" y2="420" stroke-dasharray="4 6"/>
+  </g>
+  <line x1="300" y1="420" x2="900" y2="420" stroke="#17181C" stroke-width="2"/>
+  <g font-size="20" fill="#6F717A" text-anchor="middle">
+    <text x="300" y="448">0</text><text x="400" y="448">10</text><text x="500" y="448">20</text>
+    <text x="600" y="448">30</text><text x="700" y="448">40</text><text x="800" y="448">50</text>
+  </g>
+  <text x="900" y="448" font-size="20" fill="#6F717A" text-anchor="end">ミリ秒</text>
+
+  <text x="280" y="188" font-size="24" font-weight="700" fill="#17181C" text-anchor="end">Reflex なし</text>
+  <rect x="300" y="152" width="500" height="54" rx="6" fill="#CFCBC2"/>
+  <text x="812" y="188" font-size="26" font-weight="700" fill="#17181C">約50</text>
+
+  <text x="280" y="268" font-size="24" font-weight="700" fill="#17181C" text-anchor="end">Low Latency</text>
+  <rect x="300" y="232" width="260" height="54" rx="6" fill="#17181C"/>
+  <text x="572" y="268" font-size="26" font-weight="700" fill="#17181C">約26</text>
+
+  <text x="280" y="348" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="end">+ Frame Warp</text>
+  <rect x="300" y="312" width="130" height="54" rx="6" fill="#FF5A1F"/>
+  <text x="442" y="348" font-size="26" font-weight="700" fill="#FF5A1F">約13</text>
+
+  <text x="48" y="490" font-size="20" fill="#6F717A">条件: 4K・GeForce RTX 5070・画質最高・DLSS 超解像 Quality(NVIDIA 公表値)</text>
+  <text x="48" y="518" font-size="20" fill="#6F717A">fps が高く GPU に余裕がある環境では、縮む幅はもっと小さい</text>
+</svg>

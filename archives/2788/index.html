@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NVIDIA Reflex 2(Frame Warp)とは?THE FINALSでの設定と効く条件｜AIM UNIVERSITY</title>
+<meta name="description" content="2026年12月に使えるようになった NVIDIA Reflex 2 の Frame Warp を解説。視点の動きだけを最後に描き直す仕組み、THE FINALS での設定手順、70fps 以上などの条件、効果の測り方と戻し方をまとめます。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2788/">
+<meta property="og:title" content="NVIDIA Reflex 2(Frame Warp)とは?THE FINALSでの設定と効く条件｜AIM UNIVERSITY">
+<meta property="og:description" content="2026年12月に使えるようになった NVIDIA Reflex 2 の Frame Warp を解説。視点の動きだけを最後に描き直す仕組み、THE FINALS での設定手順、70fps 以上などの条件、効果の測り方と戻し方をまとめます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2788/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=99cc5ba9">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "NVIDIA Reflex 2(Frame Warp)とは?THE FINALSでの設定と効く条件", "description": "2026年12月に使えるようになった NVIDIA Reflex 2 の Frame Warp を解説。視点の動きだけを最後に描き直す仕組み、THE FINALS での設定手順、70fps 以上などの条件、効果の測り方と戻し方をまとめます。", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2788/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "PC設定", "item": "https://aim.u-aim.com/pc/"}, {"@type": "ListItem", "position": 3, "name": "NVIDIA Reflex 2(Frame Warp)とは?THE FINALSでの設定と効く条件", "item": "https://aim.u-aim.com/archives/2788/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  <nav id="gnav" aria-label="メイン"><a href="/pc/" aria-current="page">PC設定</a><a href="/fps/">FPS</a><a href="/network/">回線</a><a href="/device/">デバイス</a><a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/games/" class="nav-games">ゲーム図鑑</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<script>(function(){var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}b.addEventListener("click",function(){t(!h.classList.contains("open"))});h.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){t(false)})});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){t(false);b.focus()}});matchMedia("(min-width:981px)").addEventListener("change",function(m){if(m.matches)t(false)});var a=document.querySelector(".prose");if(a){var f=0,u=function(){f=0;var r=a.getBoundingClientRect(),v=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/Math.max(1,r.height-innerHeight*.5)));h.style.setProperty("--p",v.toFixed(4))};addEventListener("scroll",function(){if(!f){f=1;requestAnimationFrame(u)}},{passive:true});u()}})();</script>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/pc/">PC設定</a></nav>
+  <h1>NVIDIA Reflex 2(Frame Warp)とは?THE FINALSでの設定と効く条件</h1>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC設定</span></a><span>公開 <time datetime="2026-12-14">2026.12.14</time></span><span class="rt">約9分で読めます</span></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<figure class="p-eye cov cv2 cp1" data-sec="pc" style="--fs:13.5;--fl:3.4" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2788</span><span class="cov-t" lang="ja">Reflex 2</span></span></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-fb7e63">Reflex 2 と Frame Warp の仕組み</a></li><li class="toc-3"><a href="#h-550a88">どれくらい速くなるのか</a></li><li class="toc-2"><a href="#h-cda814">何が縮んで、何が縮まないのか</a></li><li class="toc-2"><a href="#h-461ae6">THE FINALS での設定手順</a></li><li class="toc-2"><a href="#h-9940be">効く条件と、向かない場面</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<div class="prose">
+<p>結論から言うと、NVIDIA Reflex 2 の新しい部分「Frame Warp」は、<strong>マウスで視点を回したときの遅れ</strong>を縮める機能です。描き終わった絵を、画面に出す直前に「最新のマウスの位置に合わせて少しずらす」ことで、照準の動きが画面に出るまでの時間を短くします。</p>
+<p>2025年1月の発表から約2年、2026年12月にようやく THE FINALS で使えるようになりました。GeForce RTX の全シリーズが対象です。ただし、いま対応しているゲームは THE FINALS だけで、クリック(撃つ操作)の遅れは縮まりません。この記事では、仕組み、設定の手順、効く条件、効果の測り方と戻し方をまとめます。</p>
+<h2 id="h-fb7e63">Reflex 2 と Frame Warp の仕組み</h2>
+<p>これまでの Reflex(NVIDIA の説明では「Reflex Low Latency」)は、CPU と GPU の間にできるフレームの順番待ちを減らす機能です。GPU が詰まっているときに、CPU が先走って作ったフレームが並ぶのを防ぎ、新しい入力で描かせます。順番待ちが原因の遅れは、これでかなり減ります。</p>
+<p>それでも、1枚の絵を描くには時間がかかります。描き始めた瞬間のマウスの位置で絵を作るので、描き終わったときには、マウスはもう少し先へ動いています。Frame Warp は、この「描いている間に動いたぶん」を埋める仕組みです。</p>
+<p>NVIDIA の説明では、流れは次のとおりです。</p>
+<ol>
+<li>GPU がフレームを描いている間に、CPU が最新のマウス入力から、次のカメラ(視点)の位置を計算する。</li>
+<li>画面に送る直前に、描き終わったフレームを、その新しいカメラの位置に合わせてずらす(ワープする)。</li>
+<li>ずらしたことで画面の端などにできる「まだ描かれていない隙間」を、前のフレームの色・奥行き・カメラの情報から埋める。</li>
+</ol>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2788-1.svg"><svg role="img" aria-label="ふつうは描き始めた時点のマウス位置で作った絵がそのまま画面に出るが、Frame Warp では画面に出す直前に最新のマウス位置に合わせて絵をずらし、できた隙間を前のフレームの情報で埋める流れを示した図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="600" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — Frame Warp の流れ(イメージ)</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">出す直前に、視点だけを最新に合わせる</text>
+
+  
+  <text x="48" y="148" font-size="26" font-weight="700" fill="#17181C">ふつう</text>
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+    <rect x="48" y="166" width="190" height="84" rx="10" fill="#F4F2EE"/>
+    <rect x="310" y="166" width="230" height="84" rx="10" fill="#FFFFFF"/>
+    <rect x="720" y="166" width="190" height="84" rx="10" fill="#17181C"/>
+  </g>
+  <text x="143" y="200" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">マウス位置</text>
+  <text x="143" y="232" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">を読む</text>
+  <text x="425" y="216" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">GPU が描く</text>
+  <text x="815" y="216" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">画面に出る</text>
+  <g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M246 208 L296 208"/><path d="M286 198 L300 208 L286 218"/>
+    <path d="M548 208 L706 208"/><path d="M696 198 L710 208 L696 218"/>
+  </g>
+  <text x="48" y="292" font-size="22" fill="#6F717A">描いている間に動いたマウスの分は、次のフレームまで反映されない</text>
+
+  <line x1="48" y1="318" x2="912" y2="318" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+
+  
+  <text x="48" y="370" font-size="26" font-weight="700" fill="#FF5A1F">Frame Warp</text>
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+    <rect x="48" y="388" width="190" height="84" rx="10" fill="#F4F2EE"/>
+    <rect x="270" y="388" width="170" height="84" rx="10" fill="#FFFFFF"/>
+    <rect x="490" y="388" width="200" height="84" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+    <rect x="740" y="388" width="170" height="84" rx="10" fill="#17181C"/>
+  </g>
+  <text x="143" y="422" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">マウス位置</text>
+  <text x="143" y="454" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">を読む</text>
+  <text x="355" y="438" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">GPU が描く</text>
+  <text x="590" y="422" font-size="22" font-weight="700" fill="#FF5A1F" text-anchor="middle">最新の位置へ</text>
+  <text x="590" y="454" font-size="22" font-weight="700" fill="#FF5A1F" text-anchor="middle">ずらす</text>
+  <text x="825" y="438" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">画面に出る</text>
+  <g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M244 430 L258 430"/><path d="M250 422 L262 430 L250 438"/>
+    <path d="M446 430 L478 430"/><path d="M468 420 L482 430 L468 440"/>
+    <path d="M696 430 L728 430"/><path d="M718 420 L732 430 L718 440"/>
+  </g>
+  
+  <path d="M590 524 L590 484" stroke="#FF5A1F" stroke-width="3" fill="none"/>
+  <path d="M580 494 L590 480 L600 494" stroke="#FF5A1F" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <text x="610" y="530" font-size="22" font-weight="700" fill="#FF5A1F">直前のマウス入力</text>
+  <text x="48" y="512" font-size="22" fill="#6F717A">ずらしてできた隙間は、</text>
+  <text x="48" y="542" font-size="22" fill="#6F717A">前のフレームの情報で埋める</text>
+  <text x="48" y="582" font-size="20" fill="#6F717A">※ NVIDIA の説明をもとにした仕組みのイメージ</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">絵を描き直すのではなく、出す直前に視点のずれだけを合わせる</p>
+
+<p>つまり Frame Warp は、<strong>順番待ちを減らす Low Latency の上に重ねて、さらに視点の遅れを詰める</strong>機能です。NVIDIA も「Low Latency と組み合わせて働く」と説明しています。</p>
+<h3 id="h-550a88">どれくらい速くなるのか</h3>
+<p>NVIDIA が THE FINALS で測った例(4K、GeForce RTX 5070、画質は最高、DLSS 超解像は Quality)では、PC の遅延は次のように変わりました。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>設定</th>
+<th>PC の遅延</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reflex なし</td>
+<td>約50ミリ秒</td>
+</tr>
+<tr>
+<td>Reflex Low Latency</td>
+<td>約26ミリ秒</td>
+</tr>
+<tr>
+<td>Low Latency + Frame Warp</td>
+<td>約13ミリ秒</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2788-2.svg"><svg role="img" aria-label="NVIDIA が THE FINALS で測った PC の遅延の棒グラフ。Reflex なし約50ミリ秒、Low Latency 約26ミリ秒、Frame Warp を足すと約13ミリ秒" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — THE FINALS の PC 遅延(NVIDIA の測定)</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">Frame Warp で、さらに半分ほどに</text>
+  
+  <g stroke="#CFCBC2" stroke-width="2">
+    <line x1="300" y1="130" x2="300" y2="420"/>
+    <line x1="400" y1="130" x2="400" y2="420" stroke-dasharray="4 6"/>
+    <line x1="500" y1="130" x2="500" y2="420" stroke-dasharray="4 6"/>
+    <line x1="600" y1="130" x2="600" y2="420" stroke-dasharray="4 6"/>
+    <line x1="700" y1="130" x2="700" y2="420" stroke-dasharray="4 6"/>
+    <line x1="800" y1="130" x2="800" y2="420" stroke-dasharray="4 6"/>
+  </g>
+  <line x1="300" y1="420" x2="900" y2="420" stroke="#17181C" stroke-width="2"/>
+  <g font-size="20" fill="#6F717A" text-anchor="middle">
+    <text x="300" y="448">0</text><text x="400" y="448">10</text><text x="500" y="448">20</text>
+    <text x="600" y="448">30</text><text x="700" y="448">40</text><text x="800" y="448">50</text>
+  </g>
+  <text x="900" y="448" font-size="20" fill="#6F717A" text-anchor="end">ミリ秒</text>
+
+  <text x="280" y="188" font-size="24" font-weight="700" fill="#17181C" text-anchor="end">Reflex なし</text>
+  <rect x="300" y="152" width="500" height="54" rx="6" fill="#CFCBC2"/>
+  <text x="812" y="188" font-size="26" font-weight="700" fill="#17181C">約50</text>
+
+  <text x="280" y="268" font-size="24" font-weight="700" fill="#17181C" text-anchor="end">Low Latency</text>
+  <rect x="300" y="232" width="260" height="54" rx="6" fill="#17181C"/>
+  <text x="572" y="268" font-size="26" font-weight="700" fill="#17181C">約26</text>
+
+  <text x="280" y="348" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="end">+ Frame Warp</text>
+  <rect x="300" y="312" width="130" height="54" rx="6" fill="#FF5A1F"/>
+  <text x="442" y="348" font-size="26" font-weight="700" fill="#FF5A1F">約13</text>
+
+  <text x="48" y="490" font-size="20" fill="#6F717A">条件: 4K・GeForce RTX 5070・画質最高・DLSS 超解像 Quality(NVIDIA 公表値)</text>
+  <text x="48" y="518" font-size="20" fill="#6F717A">fps が高く GPU に余裕がある環境では、縮む幅はもっと小さい</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p>これは GPU が重い 4K・最高画質での数字です。GPU に余裕があり、CPU が先に限界になる場面では、順番待ちがもともと少ないので Low Latency はほとんど効きません。NVIDIA の別の測定(RTX 5090、1080p、平均246fps)では、Low Latency では変わらず、Frame Warp で約17ミリ秒から13ミリ秒ほどへ、<strong>約21%の短縮</strong>でした。</p>
+<p>競技設定で fps を高く出している人ほど、もともとの遅延が小さいので、縮む幅も数ミリ秒の単位になります。「何もしなくても勝てるようになる」ほどの差ではなく、視点の追従が少し軽くなる、くらいに考えるのが正直なところです。</p>
+<h2 id="h-cda814">何が縮んで、何が縮まないのか</h2>
+<p>ここは誤解されやすいところです。NVIDIA は、Frame Warp が縮めるのは「カメラの回転の遅延」で、<strong>マウスクリックの遅延は縮まない</strong>と明記しています。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2788-3.svg"><svg role="img" aria-label="Frame Warp で縮むのはマウスを動かして視点が回るまでの遅れで、クリックしてから弾が出るまでの遅れは Low Latency までの効果のまま変わらないことを比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.03 — Frame Warp が縮める遅れ</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">縮むのは「視点」、撃つ反応は同じ</text>
+
+  <g stroke-linejoin="round">
+    <rect x="48" y="122" width="420" height="340" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+    <rect x="492" y="122" width="420" height="340" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+  </g>
+  <text x="258" y="178" font-size="28" font-weight="700" fill="#FF5A1F" text-anchor="middle">縮む</text>
+  <text x="702" y="178" font-size="28" font-weight="700" fill="#17181C" text-anchor="middle">縮まない</text>
+
+  
+  <g stroke="#17181C" stroke-width="3" fill="none">
+    <circle cx="200" cy="262" r="34"/>
+    <line x1="200" y1="216" x2="200" y2="236"/><line x1="200" y1="288" x2="200" y2="308"/>
+    <line x1="154" y1="262" x2="174" y2="262"/><line x1="226" y1="262" x2="246" y2="262"/>
+  </g>
+  <g stroke="#FF5A1F" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M262 262 L318 262"/><path d="M306 250 L322 262 L306 274"/>
+  </g>
+  <text x="258" y="368" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">マウスを動かして</text>
+  <text x="258" y="400" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">視点が回るまで</text>
+  <text x="258" y="440" font-size="20" fill="#6F717A" text-anchor="middle">照準の追従が軽くなる</text>
+
+  
+  <g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round">
+    <rect x="664" y="212" width="76" height="110" rx="34"/>
+    <line x1="702" y1="212" x2="702" y2="252"/>
+    <line x1="664" y1="252" x2="740" y2="252"/>
+  </g>
+  <rect x="666" y="214" width="34" height="36" rx="10" fill="#17181C"/>
+  <text x="702" y="368" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">クリックして</text>
+  <text x="702" y="400" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">撃つ反応が出るまで</text>
+  <text x="702" y="440" font-size="20" fill="#6F717A" text-anchor="middle">Low Latency までの効果のまま</text>
+
+  <text x="48" y="510" font-size="20" fill="#6F717A">※ NVIDIA は「カメラの回転の遅延だけを縮め、クリックの遅延は縮めない」と説明</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p>絵をずらして合わせられるのは「どこを向いているか」だけです。撃った弾が当たったか、敵がどこへ動いたかといったゲームの中の出来事は、次に描かれるフレームを待つしかありません。そのため、照準を合わせる動きは軽く感じても、撃ってからの反応は Low Latency だけのときと同じです。</p>
+<h2 id="h-461ae6">THE FINALS での設定手順</h2>
+<p>NVIDIA の案内をもとにしています。対象は GeForce RTX の全シリーズです。</p>
+<ol>
+<li>NVIDIA App か NVIDIA の公式サイトから、最新の GeForce Game Ready ドライバーを入れます。</li>
+<li>THE FINALS を最新版に更新します(Reflex 2 は2026年12月のゲームの更新で入りました)。</li>
+<li>ゲーム中に Esc を押し、歯車のアイコン →「All Settings」を開きます。</li>
+<li>ビデオ設定の「NVIDIA Reflex Frame Warp」をオンにします。</li>
+<li>あわせて、次の設定にそろえます。</li>
+</ol>
+<p>NVIDIA の最適化ガイドがすすめている設定は、次のとおりです。</p>
+<ul>
+<li><strong>フレームレートの上限(Frame Rate Limit)は「Unlimited」</strong>。上限をかけると、Frame Warp がカメラの情報を受け取るタイミングが乱れることがあるためです。</li>
+<li><strong>垂直同期(V-Sync)は、ゲームと NVIDIA App の両方でオフ</strong>。</li>
+<li><strong>DLSS 超解像はオンでよい</strong>。最新の超解像モデルに対応しています。</li>
+<li><strong>DLSS フレーム生成は使えない</strong>。いまの Reflex 2 は、フレーム生成と一緒に動きません。</li>
+<li>NVIDIA App の電源管理モードは「パフォーマンス最大化を優先」。</li>
+</ul>
+<div class="sc sc-memo">
+<p class="sc-title">fps の上限をかけている人へ</p>
+<p>G-SYNC を使う人は、ティアリングを防ぐために fps をリフレッシュレートより少し下に抑えることがあります(<a href="/archives/73/">fps 上限の決め方</a>)。Frame Warp を使うときの NVIDIA のおすすめは「上限なし」なので、ここは両立しません。ティアリングが気にならないなら上限なし、気になるなら上限ありで Frame Warp の差を比べてみる、と試して決めてください。</p>
+</div>
+<a class="lc" href="/archives/73/"><div class="lc-thumb cov cv2 cp0" data-sec="pc" style="--fs:7.6;--fl:3.4" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.73</span><span class="cov-t" lang="ja">240Hzで237fpsに制限する理由</span></span></div><span class="lc-b"><span class="lc-t">240Hzで237fpsに制限する理由｜G-SYNC時のfps上限の決め方</span><span class="lc-d">240Hzでfpsを237に制限するのは、G-SYNCやFreeSyncを使うときに垂直同期の遅延を避けるためです。144Hz・360Hz・…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-9940be">効く条件と、向かない場面</h2>
+<p>NVIDIA は、<strong>70fps より上で使う</strong>ことをすすめています。ずらしたときにできる隙間は前のフレームの情報で埋めますが、fps が低いとフレームどうしの間隔が開き、埋めた部分の不自然さ(にじみやちらつき)が目立ちやすくなるためです。</p>
+<p>まとめると、効きやすいのは次のような人です。</p>
+<ul>
+<li>THE FINALS を、GeForce RTX で、70fps を十分に超えて遊んでいる</li>
+<li>マウスを大きく速く振る場面が多く、視点の追従を少しでも軽くしたい</li>
+</ul>
+<p>逆に、次の場合は無理に使わなくてかまいません。</p>
+<ul>
+<li>fps が 70 前後かそれ以下で、画面のにじみが気になる</li>
+<li>DLSS フレーム生成で fps を上げたい(同時には使えません)</li>
+<li>VALORANT など、ほかのゲーム(2026年12月の時点で、Frame Warp に対応しているのは THE FINALS だけです)</li>
+</ul>
+<p>VALORANT は、2025年の発表で「近く対応する」とされていました。ただ、2026年12月の NVIDIA の案内には対応時期が書かれていません。NVIDIA は Reflex 2 の SDK を開発者向けに公開すると説明しているので、対応ゲームは今後増える見込みです。ほかのゲームでは、これまでどおり Reflex の「オン+ブースト」や「オン」を使ってください。</p>
+<a class="lc" href="/archives/1940/"><div class="lc-thumb cov cv2 cp0" data-sec="pc" style="--fs:9;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1940</span><span class="cov-t" lang="ja">fpsが安定しない原因と直し方</span></span></div><span class="lc-b"><span class="lc-t">fpsが安定しない原因と直し方｜上限設定・Reflex・温度の見直し順</span><span class="lc-d">ゲームの fps が上下してカクつくときに、何から確かめればよいかを順番に解説。GPU と CPU のどちらが限界かの見分け方、フレームレー…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<p>体感だけで判断せず、数字で比べると迷いません。NVIDIA は THE FINALS での測り方を2つ挙げています。</p>
+<ol>
+<li><strong>NVIDIA App のパフォーマンスオーバーレイ</strong>: Alt+R で開き、「PC Latency(PC の遅延)」を表示します。</li>
+<li><strong>FrameView</strong>: NVIDIA の計測ソフトです。Frame Warp の効果を測るには、<strong>バージョン 2.0 以降</strong>が必要です。</li>
+</ol>
+<p>手順は次のとおりです。</p>
+<ol>
+<li>射撃場など、同じ場所・同じ向きで比べられる場面を用意します。</li>
+<li>Reflex をオフにして、PC の遅延と fps を書き留めます。</li>
+<li>Reflex の Low Latency をオンにして、同じ場所で測ります。</li>
+<li>Frame Warp もオンにして、もう一度測ります。</li>
+</ol>
+<p>fps が変わらないのに遅延の数字だけが下がっていれば、効いていると判断できます。fps が 70 を割るような重い設定のときは、まず画質を下げて fps を上げてから比べてください。</p>
+<h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
+<ul>
+<li><strong>「NVIDIA Reflex Frame Warp」の項目が見つからない</strong>: ドライバーとゲームの両方が最新か確かめます。Radeon や Intel Arc の GPU では使えません。</li>
+<li><strong>画面の端がにじむ・ちらつく</strong>: fps が足りていない可能性があります。画質を下げて 70fps を十分に超えるようにするか、Frame Warp をオフにします。</li>
+<li><strong>フレーム生成と両方オンにしたい</strong>: いまはできません。どちらか一方を選びます。</li>
+<li><strong>戻したいとき</strong>: ゲームのビデオ設定で「NVIDIA Reflex Frame Warp」をオフにするだけです。ドライバーや Windows の設定は変わらないので、ほかのゲームには影響しません。上限や垂直同期を変えた人は、元の値に戻してください。</li>
+</ul>
+<p>Reflex 以外の入力遅延の考え方は、<a href="/archives/2759/">Pingは低いのに撃ち負ける?回線遅延とPCの遅延の違い</a>でも整理しています。</p>
+<aside class="partners-box"><p class="partners-h">ラグ・Ping が気になるなら、経路を変えるツールを試す</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside><div class="tool-inline"><a class="tool" href="/app/hz/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · REFRESH RATE</span><span class="tool-t">Hz 比較(リフレッシュレート)</span><span class="tool-d">60Hz・144Hz・240Hz・360Hz の動きの違いを並べて見比べ。お使いのモニターの Hz を自動で測り、1コマの時間や2つの Hz の差も計算します。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>Reflex 2 の Frame Warp は、描き終えた絵を画面に出す直前に最新のマウス位置へずらし、視点の回転の遅れを縮める。クリックの遅れは縮まない。</li>
+<li>2026年12月時点の対応は THE FINALS だけ。GeForce RTX の全シリーズで、ビデオ設定の「NVIDIA Reflex Frame Warp」をオンにする。</li>
+<li>70fps 以上・上限なし・垂直同期オフ・フレーム生成なしが前提。NVIDIA App のオーバーレイか FrameView 2.0 以降で、オン・オフの遅延を比べて決める。</li>
+</ul>
+</div>
+
+
+<aside class="tuner-box"><div class="tuner-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></div><div class="tuner-txt"><p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p><p class="tuner-h">PC の設定、まとめて確かめませんか</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p><div class="tuner-btns"><a class="btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する<span>→</span></a><a class="tuner-more" href="/archives/2776/">AIM TUNER の詳しい説明</a></div></div></aside>
+
+<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/pc/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-42 -72v-14M-42 72v14M-72 -42h-14M72 -42h14"/><path d="M-21 -72v-14M-21 72v14M-72 -21h-14M72 -21h14"/><path d="M0 -72v-14M0 72v14M-72 0h-14M72 0h14"/><path d="M21 -72v-14M21 72v14M-72 21h-14M72 21h14"/><path d="M42 -72v-14M42 72v14M-72 42h-14M72 42h14"/><rect x="-72" y="-72" width="144" height="144" rx="6" fill="#FFFFFF"/><rect x="-36" y="-36" width="72" height="72" rx="2" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>CPU・GPU 性能表と相性チェック</b><span>CPU と GPU の相性・ボトルネックを確認</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/monitor/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>モニター診断</b><span>Hz・フレーム落ち・残像をチェック</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/mouse/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>マウス診断</b><span>ポーリングレート・チャタリング・DPI を実測</span></span><span class="tt-go">OPEN</span></a></div></aside>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://www.nvidia.com/en-us/geforce/news/reflex-2-frame-warp-available-now-in-the-finals/" rel="noopener" target="_blank">NVIDIA Reflex 2 with Frame Warp Available Now in THE FINALS(NVIDIA)</a></li><li><a href="https://www.nvidia.com/en-us/geforce/news/reflex-2-the-finals-pc-latency-optimization-guide/" rel="noopener" target="_blank">THE FINALS: Reflex 2 PC Latency Optimization Guide(NVIDIA)</a></li><li><a href="https://www.nvidia.com/en-us/geforce/news/reflex-2-even-lower-latency-gameplay-with-frame-warp/" rel="noopener" target="_blank">NVIDIA Reflex 2 With New Frame Warp Technology Reduces Latency In Games By Up To 75%(NVIDIA)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/nvidia-reflex/">#NVIDIA Reflex</a><a href="/archives/tag/gpu/">#GPU</a><a href="/archives/tag/競技fps/">#競技FPS</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-fb7e63">Reflex 2 と Frame Warp の仕組み</a></li><li class="toc-3"><a href="#h-550a88">どれくらい速くなるのか</a></li><li class="toc-2"><a href="#h-cda814">何が縮んで、何が縮まないのか</a></li><li class="toc-2"><a href="#h-461ae6">THE FINALS での設定手順</a></li><li class="toc-2"><a href="#h-9940be">効く条件と、向かない場面</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+<section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい</span></span></h2></div></div><div class="grid grid-3"><article class="card" data-sec="pc"><a class="card-a" href="/archives/14/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:7.6;--fl:9.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.14</span><span class="cov-t" lang="ja">NVIDIAコントロールパネルのFPS向け設定</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルのFPS向け設定｜消えた後のNVIDIA Appでの場所</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/1940/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:9;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1940</span><span class="cov-t" lang="ja">fpsが安定しない原因と直し方</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2024-04-09">2024.04.09</time></div><h3 class="card-t">fpsが安定しない原因と直し方｜上限設定・Reflex・温度の見直し順</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/2784/"><div class="thumb cov cv0 cp1" data-sec="pc" style="--fs:11;--fl:4.5" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="24" y="24" width="52" height="52" rx="4"/><rect class="f" x="40" y="40" width="20" height="20" rx="2"/><path d="M30 24V8M30 76v16M24 30H8M76 30h16"/><path d="M40 24V8M40 76v16M24 40H8M76 40h16"/><path d="M50 24V8M50 76v16M24 50H8M76 50h16"/><path d="M60 24V8M60 76v16M24 60H8M76 60h16"/><path d="M70 24V8M70 76v16M24 70H8M76 70h16"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2784</span><span class="cov-t" lang="ja">Radeon <span class="nw">Anti-Lag</span></span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2026-12-11">2026.12.11</time></div><h3 class="card-t">Radeon Anti-Lagの設定｜Chill・Boostとの違いとFPS向けの選び方</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/28/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:9;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.28</span><span class="cov-t" lang="ja">NVIDIA Profile Inspector</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Profile Inspectorの使い方｜入手先・設定の優先順位とバックアップ</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/73/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:7.6;--fl:3.4" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.73</span><span class="cov-t" lang="ja">240Hzで237fpsに制限する理由</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-08">2023.04.08</time></div><h3 class="card-t">240Hzで237fpsに制限する理由｜G-SYNC時のfps上限の決め方</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/149/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:11;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.149</span><span class="cov-t" lang="ja">GPUのMSIモード</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-27">2023.04.27</time></div><h3 class="card-t">GPUのMSIモードとは?MSI Utilityでの確かめ方と変更時の注意点</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>TOOLS</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/hz/">Hz 比較(リフレッシュレート)</a></li><li><a href="/app/pc/">CPU・GPU 性能表と相性チェック</a></li><li><a href="/app/mouse-compare/">マウス比較(形・スペック・似たマウス)</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/pad/">マウスパッド比較・診断</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2026 AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>
+<script>
+/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
+  document.body.appendChild(c);
+  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
+  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
+  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
+  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
+    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
+    var t=e.target.closest?e.target:null;
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
+    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
+  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
+  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
+})();
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+})();
+</script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
+</body>
+</html>

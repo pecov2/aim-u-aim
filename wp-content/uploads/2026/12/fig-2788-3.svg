@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.03 — Frame Warp が縮める遅れ</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">縮むのは「視点」、撃つ反応は同じ</text>
+
+  <g stroke-linejoin="round">
+    <rect x="48" y="122" width="420" height="340" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+    <rect x="492" y="122" width="420" height="340" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+  </g>
+  <text x="258" y="178" font-size="28" font-weight="700" fill="#FF5A1F" text-anchor="middle">縮む</text>
+  <text x="702" y="178" font-size="28" font-weight="700" fill="#17181C" text-anchor="middle">縮まない</text>
+
+  <!-- left: crosshair moving -->
+  <g stroke="#17181C" stroke-width="3" fill="none">
+    <circle cx="200" cy="262" r="34"/>
+    <line x1="200" y1="216" x2="200" y2="236"/><line x1="200" y1="288" x2="200" y2="308"/>
+    <line x1="154" y1="262" x2="174" y2="262"/><line x1="226" y1="262" x2="246" y2="262"/>
+  </g>
+  <g stroke="#FF5A1F" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M262 262 L318 262"/><path d="M306 250 L322 262 L306 274"/>
+  </g>
+  <text x="258" y="368" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">マウスを動かして</text>
+  <text x="258" y="400" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">視点が回るまで</text>
+  <text x="258" y="440" font-size="20" fill="#6F717A" text-anchor="middle">照準の追従が軽くなる</text>
+
+  <!-- right: click -->
+  <g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round">
+    <rect x="664" y="212" width="76" height="110" rx="34"/>
+    <line x1="702" y1="212" x2="702" y2="252"/>
+    <line x1="664" y1="252" x2="740" y2="252"/>
+  </g>
+  <rect x="666" y="214" width="34" height="36" rx="10" fill="#17181C"/>
+  <text x="702" y="368" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">クリックして</text>
+  <text x="702" y="400" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">撃つ反応が出るまで</text>
+  <text x="702" y="440" font-size="20" fill="#6F717A" text-anchor="middle">Low Latency までの効果のまま</text>
+
+  <text x="48" y="510" font-size="20" fill="#6F717A">※ NVIDIA は「カメラの回転の遅延だけを縮め、クリックの遅延は縮めない」と説明</text>
+</svg>

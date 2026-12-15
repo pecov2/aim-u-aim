@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="640" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" font-weight="400" fill="#6F717A" text-anchor="start" letter-spacing="1">FIG.01 — バッファリングの働き(例)</text>
+<text x="48" y="90" font-size="36" font-weight="900" fill="#17181C" text-anchor="start">少し待てば、遅れた情報も間に合う</text>
+<text x="48" y="150" font-size="26" font-weight="700" fill="#17181C" text-anchor="start">設定「なし」</text>
+<rect x="48" y="212" width="864" height="76" rx="12" fill="#F4F2EE"/>
+<path d="M72 250 H880" stroke="#CFCBC2" stroke-width="3"/>
+<circle cx="130" cy="250" r="17" fill="#17181C"/>
+<circle cx="210" cy="250" r="17" fill="#17181C"/>
+<circle cx="290" cy="250" r="17" fill="#17181C"/>
+<circle cx="530" cy="250" r="17" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="210" y="200" font-size="22" font-weight="400" fill="#6F717A" text-anchor="middle">時間どおりに届いた</text>
+<text x="530" y="200" font-size="22" font-weight="400" fill="#6F717A" text-anchor="middle">遅れて届いた</text>
+<path d="M400 182 V298" stroke="#FF5A1F" stroke-width="5"/>
+<text x="400" y="170" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">使う時刻</text>
+<text x="48" y="332" font-size="24" font-weight="700" fill="#17181C" text-anchor="start">使う時刻に間に合わず、取りこぼしになる</text>
+<path d="M48 360 H912" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+<text x="48" y="410" font-size="26" font-weight="700" fill="#17181C" text-anchor="start">設定「1」</text>
+<rect x="48" y="472" width="864" height="76" rx="12" fill="#F4F2EE"/>
+<path d="M72 510 H880" stroke="#CFCBC2" stroke-width="3"/>
+<circle cx="130" cy="510" r="17" fill="#17181C"/>
+<circle cx="210" cy="510" r="17" fill="#17181C"/>
+<circle cx="290" cy="510" r="17" fill="#17181C"/>
+<circle cx="530" cy="510" r="17" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="210" y="460" font-size="22" font-weight="400" fill="#6F717A" text-anchor="middle">時間どおりに届いた</text>
+<text x="530" y="460" font-size="22" font-weight="400" fill="#6F717A" text-anchor="middle">遅れて届いた</text>
+<path d="M690 442 V558" stroke="#FF5A1F" stroke-width="5"/>
+<text x="690" y="430" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">使う時刻</text>
+<text x="48" y="592" font-size="24" font-weight="700" fill="#17181C" text-anchor="start">間に合う。ただし全部が約15.6ミリ秒遅れる</text>
+</svg>

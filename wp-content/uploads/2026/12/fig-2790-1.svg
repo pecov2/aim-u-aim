@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — 1フレームにかかる時間(イメージ)</text>
+  <text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">初めての表示だけ、1コマが長くなる</text>
+  <text x="48" y="146" font-size="26" font-weight="700" fill="#17181C">1回目</text>
+  <text x="520" y="146" font-size="26" font-weight="700" fill="#FF5A1F" text-anchor="middle">ここで画面が止まって見える</text>
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round" fill="#F4F2EE">
+    <rect x="48" y="170" width="80" height="84" rx="8"/><rect x="136" y="170" width="80" height="84" rx="8"/><rect x="224" y="170" width="80" height="84" rx="8"/>
+    <rect x="736" y="170" width="80" height="84" rx="8"/><rect x="824" y="170" width="80" height="84" rx="8"/>
+    <rect x="312" y="170" width="416" height="84" rx="8" fill="#FF5A1F"/>
+  </g>
+  <text x="520" y="222" font-size="28" font-weight="700" fill="#17181C" text-anchor="middle">シェーダーを作る + 描く</text>
+  <path d="M312 270 L312 284 L728 284 L728 270" stroke="#FF5A1F" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <text x="520" y="318" font-size="22" fill="#6F717A" text-anchor="middle">初めて見るエフェクトや建物が出た瞬間</text>
+  <line x1="48" y1="346" x2="912" y2="346" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+  <text x="48" y="394" font-size="26" font-weight="700" fill="#17181C">2回目から</text>
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round" fill="#F4F2EE">
+    <rect x="48.0" y="414" width="78.4" height="70" rx="8"/><rect x="134.4" y="414" width="78.4" height="70" rx="8"/><rect x="220.8" y="414" width="78.4" height="70" rx="8"/><rect x="307.2" y="414" width="78.4" height="70" rx="8"/><rect x="393.6" y="414" width="78.4" height="70" rx="8"/><rect x="480.0" y="414" width="78.4" height="70" rx="8"/><rect x="566.4" y="414" width="78.4" height="70" rx="8"/><rect x="652.8" y="414" width="78.4" height="70" rx="8"/><rect x="739.2" y="414" width="78.4" height="70" rx="8"/><rect x="825.6" y="414" width="78.4" height="70" rx="8"/>
+  </g>
+  <text x="48" y="528" font-size="24" font-weight="700" fill="#17181C">保存したシェーダーを読むだけなので、間隔がそろう</text>
+</svg>

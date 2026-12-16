@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="640" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — シェーダーを作る場所とタイミング</text>
+  <text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">「いつ・どこで作るか」が違う</text>
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+    <rect x="48" y="160" width="400" height="84" rx="10" fill="#FF5A1F"/>
+    <rect x="512" y="160" width="400" height="84" rx="10" fill="#F4F2EE"/>
+    <rect x="48" y="326" width="400" height="84" rx="10" fill="#F4F2EE"/>
+    <rect x="512" y="326" width="400" height="84" rx="10" fill="#F4F2EE"/>
+    <rect x="48" y="492" width="400" height="84" rx="10" fill="#F4F2EE"/>
+    <rect x="512" y="492" width="400" height="84" rx="10" fill="#F4F2EE"/>
+  </g>
+  <g font-size="26" font-weight="700" fill="#17181C">
+    <text x="48" y="146">何もしない場合</text>
+    <text x="48" y="312">NVIDIA の自動コンパイル</text>
+    <text x="48" y="478">Advanced Shader Delivery</text>
+    <g text-anchor="middle">
+      <text x="248" y="211">試合中に自分の PC で作る</text>
+      <text x="712" y="211">作る瞬間にカクつく</text>
+      <text x="248" y="377">空き時間に PC で作り直す</text>
+      <text x="712" y="377">ドライバー更新後に効く</text>
+      <text x="248" y="543">先にクラウドで作る</text>
+      <text x="712" y="543">完成品をダウンロード</text>
+    </g>
+  </g>
+  <g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M458 202 L498 202"/><path d="M488 192 L502 202 L488 212"/>
+    <path d="M458 368 L498 368"/><path d="M488 358 L502 368 L488 378"/>
+    <path d="M458 534 L498 534"/><path d="M488 524 L502 534 L488 544"/>
+  </g>
+  <g stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"><line x1="48" y1="270" x2="912" y2="270"/><line x1="48" y1="436" x2="912" y2="436"/></g>
+  <text x="48" y="618" font-size="20" fill="#6F717A">※ Microsoft と NVIDIA の説明をもとにしたイメージ</text>
+</svg>

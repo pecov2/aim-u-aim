@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>フォートナイトの更新後だけカクつく原因は?シェーダーの仕組みと直し方｜AIM UNIVERSITY</title>
+<meta name="description" content="フォートナイトの大型更新やドライバー更新の直後だけカクつくのは、シェーダーの作成が原因かもしれません。v44.00 で一部の端末に入った Advanced Shader Delivery の条件、NVIDIA App の設定、キャッシュの消し方をまとめます。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2790/">
+<meta property="og:title" content="フォートナイトの更新後だけカクつく原因は?シェーダーの仕組みと直し方｜AIM UNIVERSITY">
+<meta property="og:description" content="フォートナイトの大型更新やドライバー更新の直後だけカクつくのは、シェーダーの作成が原因かもしれません。v44.00 で一部の端末に入った Advanced Shader Delivery の条件、NVIDIA App の設定、キャッシュの消し方をまとめます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2790/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=99cc5ba9">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "フォートナイトの更新後だけカクつく原因は?シェーダーの仕組みと直し方", "description": "フォートナイトの大型更新やドライバー更新の直後だけカクつくのは、シェーダーの作成が原因かもしれません。v44.00 で一部の端末に入った Advanced Shader Delivery の条件、NVIDIA App の設定、キャッシュの消し方をまとめます。", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2790/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "FPS", "item": "https://aim.u-aim.com/fps/"}, {"@type": "ListItem", "position": 3, "name": "フォートナイトの更新後だけカクつく原因は?シェーダーの仕組みと直し方", "item": "https://aim.u-aim.com/archives/2790/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  <nav id="gnav" aria-label="メイン"><a href="/pc/">PC設定</a><a href="/fps/" aria-current="page">FPS</a><a href="/network/">回線</a><a href="/device/">デバイス</a><a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/games/" class="nav-games">ゲーム図鑑</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<script>(function(){var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}b.addEventListener("click",function(){t(!h.classList.contains("open"))});h.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){t(false)})});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){t(false);b.focus()}});matchMedia("(min-width:981px)").addEventListener("change",function(m){if(m.matches)t(false)});var a=document.querySelector(".prose");if(a){var f=0,u=function(){f=0;var r=a.getBoundingClientRect(),v=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/Math.max(1,r.height-innerHeight*.5)));h.style.setProperty("--p",v.toFixed(4))};addEventListener("scroll",function(){if(!f){f=1;requestAnimationFrame(u)}},{passive:true});u()}})();</script>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/fps/">FPS</a></nav>
+  <h1>フォートナイトの更新後だけカクつく原因は?シェーダーの仕組みと直し方</h1>
+  <div class="p-meta"><a class="lbl-a" href="/fps/"><span class="lbl" data-sec="fps">FPS</span></a><span>公開 <time datetime="2026-12-16">2026.12.16</time></span><span class="rt">約10分で読めます</span></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<figure class="p-eye cov cv2 cp0" data-sec="fps" style="--fs:13.5;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2790</span><span class="cov-t" lang="ja">シェーダー</span></span></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-7e328c">なぜ更新の直後だけカクつくのか</a></li><li class="toc-2"><a href="#h-1b0656">v44.00 で入った Advanced Shader Delivery とは</a></li><li class="toc-3"><a href="#h-c24635">自分の PC が対象になりそうかの目安</a></li><li class="toc-2"><a href="#h-e2d709">今できる設定と手順</a></li><li class="toc-3"><a href="#h-3a79c4">1. 更新した日は、試合の前に数戦ならす</a></li><li class="toc-3"><a href="#h-061cce">2. NVIDIA App の Auto Shader Compilation を使う</a></li><li class="toc-3"><a href="#h-287881">3. レンダリングモードは「ならした後」に比べる</a></li><li class="toc-2"><a href="#h-15e9ed">シェーダーが原因かの確かめ方</a></li><li class="toc-2"><a href="#h-0d771a">何戦しても直らないとき</a></li><li class="toc-3"><a href="#h-6e9756">NVIDIA App の設定を戻したいとき</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<div class="prose">
+<p>結論から言うと、フォートナイトの更新や GPU ドライバーの更新の<strong>直後だけ</strong>カクつくなら、まず疑うのは「シェーダーの作成」です。設定を下げる前に数試合遊んでみて、カクつきが減っていくかを見てください。減っていくなら、故障や性能不足の心配はあまりいりません。</p>
+<p>2026年12月5日の v44.00(Fortnite Infinite)では、完成済みのシェーダーをダウンロードする「Advanced Shader Delivery」が、一部の端末で使えるようになりました。この記事では、カクつきの仕組み、自分の PC が対象になりそうかの確かめ方、NVIDIA App でできる対策、何試合遊んでも直らないときのキャッシュの消し方を順に説明します。</p>
+<h2 id="h-7e328c">なぜ更新の直後だけカクつくのか</h2>
+<p>シェーダーは、光や影、質感、爆発などを GPU に描かせるための小さなプログラムです。ゲームに入っているのは、そのままでは GPU が実行できない形なので、遊ぶ PC の側で、<strong>自分の GPU とドライバーに合わせた形に変換</strong>する必要があります。これがシェーダーのコンパイル(作成)です。</p>
+<p>この変換が試合中に起きると、その間だけ次のコマが遅れます。たとえば 144fps なら、1コマに使える時間は約6.9ミリ秒です。変換がそこに割り込んで間に合わなくなると、画面が一瞬止まったように見えます。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2790-1.svg"><svg role="img" aria-label="シェーダーを初めて作るときは1フレームだけ長くなって画面が止まって見え、2回目からは保存したシェーダーを読むだけなのでフレームの間隔がそろうことを示した図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — 1フレームにかかる時間(イメージ)</text>
+  <text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">初めての表示だけ、1コマが長くなる</text>
+  <text x="48" y="146" font-size="26" font-weight="700" fill="#17181C">1回目</text>
+  <text x="520" y="146" font-size="26" font-weight="700" fill="#FF5A1F" text-anchor="middle">ここで画面が止まって見える</text>
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round" fill="#F4F2EE">
+    <rect x="48" y="170" width="80" height="84" rx="8"/><rect x="136" y="170" width="80" height="84" rx="8"/><rect x="224" y="170" width="80" height="84" rx="8"/>
+    <rect x="736" y="170" width="80" height="84" rx="8"/><rect x="824" y="170" width="80" height="84" rx="8"/>
+    <rect x="312" y="170" width="416" height="84" rx="8" fill="#FF5A1F"/>
+  </g>
+  <text x="520" y="222" font-size="28" font-weight="700" fill="#17181C" text-anchor="middle">シェーダーを作る + 描く</text>
+  <path d="M312 270 L312 284 L728 284 L728 270" stroke="#FF5A1F" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <text x="520" y="318" font-size="22" fill="#6F717A" text-anchor="middle">初めて見るエフェクトや建物が出た瞬間</text>
+  <line x1="48" y1="346" x2="912" y2="346" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+  <text x="48" y="394" font-size="26" font-weight="700" fill="#17181C">2回目から</text>
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round" fill="#F4F2EE">
+    <rect x="48.0" y="414" width="78.4" height="70" rx="8"/><rect x="134.4" y="414" width="78.4" height="70" rx="8"/><rect x="220.8" y="414" width="78.4" height="70" rx="8"/><rect x="307.2" y="414" width="78.4" height="70" rx="8"/><rect x="393.6" y="414" width="78.4" height="70" rx="8"/><rect x="480.0" y="414" width="78.4" height="70" rx="8"/><rect x="566.4" y="414" width="78.4" height="70" rx="8"/><rect x="652.8" y="414" width="78.4" height="70" rx="8"/><rect x="739.2" y="414" width="78.4" height="70" rx="8"/><rect x="825.6" y="414" width="78.4" height="70" rx="8"/>
+  </g>
+  <text x="48" y="528" font-size="24" font-weight="700" fill="#17181C">保存したシェーダーを読むだけなので、間隔がそろう</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">平均の fps が高くても、この1コマだけで「カクッ」と感じる</p>
+
+<p>一度作ったシェーダーは、PC の中の「シェーダーキャッシュ」に保存されます。次からは読み込むだけなので、同じ場面ではカクつきにくくなります。</p>
+<p>つまり、カクつきやすいのは次のようなときです。</p>
+<ul>
+<li><strong>GPU ドライバーを更新した直後</strong>: ドライバーに合わせた変換なので、作り直しになる</li>
+<li><strong>ゲームの大型更新の直後</strong>: 新しいマップやエフェクトのぶん、初めて作るシェーダーが増える</li>
+<li><strong>キャッシュを消した直後</strong>: 保存していたものがなくなる</li>
+</ul>
+<p>「軽くするためにシェーダーキャッシュをこまめに消す」のは逆効果です。消すたびに、最初のカクつきをやり直すことになります。</p>
+<h2 id="h-1b0656">v44.00 で入った Advanced Shader Delivery とは</h2>
+<p>Advanced Shader Delivery(以下 ASD)は、Microsoft が Windows 向けに進めている仕組みです。シェーダーを各 PC で作る代わりに、GPU とドライバーの組み合わせごとに先にクラウドで作っておき、完成品を配ります。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2790-2.svg"><svg role="img" aria-label="何もしない場合は試合中に自分のPCで作るためカクつき、NVIDIA の自動コンパイルは空き時間に作り直し、Advanced Shader Delivery はクラウドで作った完成品をダウンロードするという3つの違いを比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="640" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — シェーダーを作る場所とタイミング</text>
+  <text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">「いつ・どこで作るか」が違う</text>
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+    <rect x="48" y="160" width="400" height="84" rx="10" fill="#FF5A1F"/>
+    <rect x="512" y="160" width="400" height="84" rx="10" fill="#F4F2EE"/>
+    <rect x="48" y="326" width="400" height="84" rx="10" fill="#F4F2EE"/>
+    <rect x="512" y="326" width="400" height="84" rx="10" fill="#F4F2EE"/>
+    <rect x="48" y="492" width="400" height="84" rx="10" fill="#F4F2EE"/>
+    <rect x="512" y="492" width="400" height="84" rx="10" fill="#F4F2EE"/>
+  </g>
+  <g font-size="26" font-weight="700" fill="#17181C">
+    <text x="48" y="146">何もしない場合</text>
+    <text x="48" y="312">NVIDIA の自動コンパイル</text>
+    <text x="48" y="478">Advanced Shader Delivery</text>
+    <g text-anchor="middle">
+      <text x="248" y="211">試合中に自分の PC で作る</text>
+      <text x="712" y="211">作る瞬間にカクつく</text>
+      <text x="248" y="377">空き時間に PC で作り直す</text>
+      <text x="712" y="377">ドライバー更新後に効く</text>
+      <text x="248" y="543">先にクラウドで作る</text>
+      <text x="712" y="543">完成品をダウンロード</text>
+    </g>
+  </g>
+  <g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M458 202 L498 202"/><path d="M488 192 L502 202 L488 212"/>
+    <path d="M458 368 L498 368"/><path d="M488 358 L502 368 L488 378"/>
+    <path d="M458 534 L498 534"/><path d="M488 524 L502 534 L488 544"/>
+  </g>
+  <g stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"><line x1="48" y1="270" x2="912" y2="270"/><line x1="48" y1="436" x2="912" y2="436"/></g>
+  <text x="48" y="618" font-size="20" fill="#6F717A">※ Microsoft と NVIDIA の説明をもとにしたイメージ</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p>Epic Games は v44.00 の更新情報で、ASD が「一部の端末」で使えるようになり、完成済みのシェーダーをダウンロードすることで CPU の負荷を下げると説明しています。特に効くのは <strong>Nanite と Lumen をオンにしているとき</strong>で、対象の端末は今後増やす予定です。</p>
+<p>ここで、期待しすぎないための注意が2つあります。</p>
+<ul>
+<li><strong>対象の端末の一覧は公表されていません</strong>(2026年12月16日時点で、Epic の更新情報には載っていません)。</li>
+<li><strong>fps が何%上がる、という数字も出ていません。</strong> シェーダーを作る負担を減らす仕組みなので、平均の fps を上げる設定とは役割が違います。</li>
+</ul>
+<p>Nanite は細かい形を、Lumen は光の反射を描く機能で、どちらも画質寄りの設定です。レンダリングモードを「パフォーマンス」にして遊んでいる人に、どれくらい差が出るかは示されていません。</p>
+<h3 id="h-c24635">自分の PC が対象になりそうかの目安</h3>
+<p>Microsoft は2026年10月21日の時点で、ASD に必要な環境を次のように案内しています。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OS</td>
+<td>Windows 11 24H2 以降</td>
+</tr>
+<tr>
+<td>NVIDIA</td>
+<td>GeForce RTX の全シリーズなど。ドライバー 621.01 以降</td>
+</tr>
+<tr>
+<td>AMD</td>
+<td>RDNA 1〜RDNA 4 の Radeon。Adrenalin 26.6.1 以降</td>
+</tr>
+<tr>
+<td>Intel</td>
+<td>Arc B570・B580、Core Ultra シリーズ2・3。ドライバー 32.0.101.9150 以降</td>
+</tr>
+</tbody>
+</table></div>
+<p>これは ASD という仕組み全体の条件で、<strong>フォートナイトで必ず有効になるという保証ではありません</strong>。それでも、条件から外れていれば対象になる見込みは低いので、目安として使えます。確かめ方は次のとおりです。</p>
+<ol>
+<li>Windows キー + R を押し、<code>winver</code> と入力して Enter。「バージョン 24H2」以降かを見ます。</li>
+<li>NVIDIA App や AMD Software を開き、ドライバーのバージョンを確かめます。古ければ更新します。</li>
+<li>フォートナイトを最新版にして、ふだんどおり遊びます。</li>
+</ol>
+<p>Epic の更新情報には、ASD をオンにするための設定項目の案内はありません。「ASD を有効にするツール」のような非公式のものを探して入れるのは避けてください。</p>
+<h2 id="h-e2d709">今できる設定と手順</h2>
+<h3 id="h-3a79c4">1. 更新した日は、試合の前に数戦ならす</h3>
+<p>いちばん簡単で、どの PC でもできる方法です。</p>
+<ol>
+<li>ゲームやドライバーを更新したら、ランクや大会の前に時間を取ります。</li>
+<li>ふだんと同じ画質とレンダリングモードで、ランクではない試合を数戦遊びます。</li>
+<li>撃ち合い、建築、移動をひととおり行い、カクつきが減っていくかを見ます。</li>
+</ol>
+<p>設定を途中で変えないのがコツです。描き方が変わると必要なシェーダーも変わり、ならした意味が薄れます。大会の当日に、急ぎでないドライバー更新をしないことも、同じ理由で役に立ちます。</p>
+<h3 id="h-061cce">2. NVIDIA App の Auto Shader Compilation を使う</h3>
+<p>GeForce の人は、NVIDIA App のベータ機能「Auto Shader Compilation」を試せます。PC を使っていない間に、<strong>DirectX 12 のシェーダーを作り直しておく</strong>機能で、ドライバー更新の後に試合中の作成が起きる回数を減らすのが目的です。最初はオフになっています。</p>
+<ol>
+<li>NVIDIA App を最新版にし、ドライバーが 595.97 以降かを確かめます。</li>
+<li>「グラフィックス」タブの「グローバル設定」を開きます。</li>
+<li>「シェーダーキャッシュ(Shader Cache)」を開き、Auto Shader Compilation をオンにします。</li>
+<li>すぐに作り直したいときは、同じ画面の「︙」(3つの点)から「Compile Now」を選びます。</li>
+</ol>
+<p>項目名は NVIDIA の英語の案内にもとづいています。日本語の画面では表記が違うことがあります。</p>
+<p>この機能にも限界があります。NVIDIA は、<strong>ゲームを入れて最初に遊ぶときのシェーダーは、ゲームの中で作る必要がある</strong>と説明しています。新しいシーズンの初日のカクつきまで消す機能ではなく、ドライバー更新後のやり直しを減らすもの、と考えてください。</p>
+<h3 id="h-287881">3. レンダリングモードは「ならした後」に比べる</h3>
+<p>v44.00 では、レンダリングモードを再起動なしで切り替えられるようになりました。ところが、その後 Epic は安定性の問題を理由に、この機能を一時的に止めています。更新情報の追記では、<strong>DirectX 12 とパフォーマンスを切り替えるときは、再びゲームの再起動が必要</strong>とされています。</p>
+<p>切り替えた直後の1試合だけで「こちらのモードは重い」と決めると、シェーダーを作っている時間を測ってしまうことがあります。それぞれ数戦ならしてから比べてください。同じ更新では、DirectX 12 での CPU の負荷を下げる改善も入っているので、以前パフォーマンスに変えた人も、比べ直す価値はあります。</p>
+<p>画質の各項目をどこまで下げるかは、こちらにまとめています。</p>
+<a class="lc" href="/archives/1842/"><div class="lc-thumb cov cv2 cp0" data-sec="fps" style="--fs:7.6;--fl:7.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.1842</span><span class="cov-t" lang="ja">フォートナイトが重い・カクつく</span></span></div><span class="lc-b"><span class="lc-t">フォートナイトが重い・カクつくときの直し方｜PC版のパフォーマンスモードと設定</span><span class="lc-d">PC版フォートナイトが重い・カクつくときは、まずレンダリングモードを「パフォーマンス」に。PCか回線かの見分け方、Epic公式が勧めるビデオ…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-15e9ed">シェーダーが原因かの確かめ方</h2>
+<p>見分けるポイントは、平均の fps ではなく「カクつきが減っていくか」です。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>症状</th>
+<th>疑うもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>更新の直後だけカクつき、数戦で減る</td>
+<td>シェーダーの作成。そのまま遊んでよい</td>
+</tr>
+<tr>
+<td>何戦しても同じように止まる</td>
+<td>キャッシュの不調、裏で動くアプリ、温度、メモリ不足</td>
+</tr>
+<tr>
+<td>画面はなめらかなのに、敵がワープする・建築が戻される</td>
+<td>回線(Ping やパケットロス)</td>
+</tr>
+</tbody>
+</table></div>
+<p>手順は次のとおりです。</p>
+<ol>
+<li>設定の「ビデオ」タブで「FPS表示」をオンにします。</li>
+<li>同じ画質のまま、3戦ほど続けて遊びます。</li>
+<li>1戦目と3戦目で、止まった回数をざっくり書き留めて比べます。</li>
+</ol>
+<p>回数が減っていれば、待つだけで落ち着く見込みが高いです。減らないなら、次の対処に進みます。</p>
+<h2 id="h-0d771a">何戦しても直らないとき</h2>
+<p>Epic のヘルプでは、DirectX 12 でシェーダーの作り直しが繰り返されて、ひどくカクつくことがあり、シェーダーキャッシュを消すと直る場合があると案内しています。ふだんのお手入れではなく、<strong>カクつきが続くときだけ</strong>使う方法です。</p>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>消すのは、下に書いた「DXCache」「DxCache」フォルダーの<strong>中のファイルだけ</strong>です。AppData の中のほかのフォルダーは、アプリの設定やデータが入っているので触らないでください。キャッシュは消しても遊ぶうちに自動で作り直されるため、元に戻す作業はいりませんが、直後は一時的にカクつきが増えます。不安な人は、先に Windows の復元ポイントを作っておいてください。</p>
+</div>
+<ol>
+<li>フォートナイトと Epic Games Launcher を終了します。</li>
+<li>Windows キー + R を押し、<code>%localappdata%</code> と入力して Enter。「Local」フォルダーが開きます。</li>
+<li>NVIDIA の人は「NVIDIA」の中の「DXCache」を開き、中のファイルを削除します。</li>
+<li>AMD の人は「AMD」→「DxCache」を開き、中のファイルを削除します。</li>
+<li>使用中で消せないファイルは、そのまま飛ばします。</li>
+<li>フォートナイトを起動して、1戦遊びます。</li>
+</ol>
+<p>Epic の案内では、NVIDIA は「NVIDIA」→「PerDriverVersion」→「DXCache」にもキャッシュがある場合があるとされています。英語版のヘルプでは、1つ上の「AppData」から「LocalLow」に入った先も対象です。見つからないフォルダーは、その PC では使われていないだけなので、飛ばしてかまいません。</p>
+<p>Epic も、<strong>消した後の最初の1戦は、新しいシェーダーを作るためカクつくことがある</strong>と説明しています。1戦目で判断せず、2〜3戦目で比べてください。</p>
+<p>それでも直らなければ、原因はシェーダー以外にありそうです。fps の上限、温度、裏で動くアプリの順に見直します。</p>
+<a class="lc" href="/archives/1940/"><div class="lc-thumb cov cv2 cp0" data-sec="pc" style="--fs:9;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1940</span><span class="cov-t" lang="ja">fpsが安定しない原因と直し方</span></span></div><span class="lc-b"><span class="lc-t">fpsが安定しない原因と直し方｜上限設定・Reflex・温度の見直し順</span><span class="lc-d">ゲームの fps が上下してカクつくときに、何から確かめればよいかを順番に解説。GPU と CPU のどちらが限界かの見分け方、フレームレー…</span><span class="lc-more">READ MORE →</span></span></a>
+<div class="sc sc-question">
+<p class="sc-title">Q</p>
+<p>シェーダーキャッシュのサイズは大きくしたほうがいいですか?</p>
+</div>
+<div class="sc sc-answer">
+<p class="sc-title">A</p>
+<p>まずは既定のままで十分です。ただし、C ドライブの空きが足りないと、キャッシュの保存にも影響します。空きが少ない人は、サイズを変える前に<a href="/archives/1266/">SSDの空き容量</a>を見直してください。</p>
+</div>
+<h3 id="h-6e9756">NVIDIA App の設定を戻したいとき</h3>
+<p>Auto Shader Compilation は、オンにしたのと同じ画面でオフにすれば元どおりです。ベータ機能なので、空き時間に PC の負荷が気になるようなら、オフにしてかまいません。</p>
+<div class="tool-inline"><a class="tool" href="/app/pc/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-42 -72v-14M-42 72v14M-72 -42h-14M72 -42h14"/><path d="M-21 -72v-14M-21 72v14M-72 -21h-14M72 -21h14"/><path d="M0 -72v-14M0 72v14M-72 0h-14M72 0h14"/><path d="M21 -72v-14M21 72v14M-72 21h-14M72 21h14"/><path d="M42 -72v-14M42 72v14M-72 42h-14M72 42h14"/><rect x="-72" y="-72" width="144" height="144" rx="6" fill="#FFFFFF"/><rect x="-36" y="-36" width="72" height="72" rx="2" fill="#FF5A1F"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · CPU × GPU</span><span class="tool-t">CPU・GPU 性能表と相性チェック</span><span class="tool-d">CPU とグラボの組み合わせから、ボトルネック・推定 fps・競技 FPS で狙える Hz・電源容量の目安を表示。乗り換え候補と GPU・CPU の性能表も。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>更新の直後だけのカクつきは、シェーダーの作成をまず疑う。画質を下げる前に、同じ設定で数戦遊んで減っていくかを見る。</li>
+<li>v44.00 の Advanced Shader Delivery は、完成済みのシェーダーを配る仕組み。対象は一部の端末で、一覧は未公表。Windows 11 24H2 以降と新しいドライバーにしておく。</li>
+<li>GeForce なら NVIDIA App の Auto Shader Compilation でドライバー更新後の作り直しを減らせる。キャッシュを消すのは、何戦しても直らないときだけにする。</li>
+</ul>
+</div>
+
+
+<aside class="tuner-box"><div class="tuner-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></div><div class="tuner-txt"><p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p><p class="tuner-h">PC の設定、まとめて確かめませんか</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p><div class="tuner-btns"><a class="btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する<span>→</span></a><a class="tuner-more" href="/archives/2776/">AIM TUNER の詳しい説明</a></div></div></aside>
+<aside class="partners-box"><p class="partners-h">ラグ対策のおすすめツール</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside>
+<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/hz/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>Hz 比較(リフレッシュレート)</b><span>60Hz と 240Hz の違いを目で見る</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/mouse-compare/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>マウス比較(形・スペック・似たマウス)</b><span>形・サイズ・スペックを重ねて比べる</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/keyboard/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-110" y="-44" width="220" height="90" rx="6" fill="#FFFFFF"/><rect x="-94" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-70" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-46" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-22" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="2" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="26" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="50" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="74" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-94" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-70" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-46" y="-4" width="16" height="13" rx="2" fill="#FF5A1F"/><rect x="-22" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="2" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="26" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="50" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="74" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-94" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-70" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="50" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="74" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-46" y="18" width="88" height="13" rx="2" fill="#FFFFFF"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>キーボード診断</b><span>同時押し・チャタリング・入力をテスト</span></span><span class="tt-go">OPEN</span></a></div></aside>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80" rel="noopener" target="_blank">v44.00 Fortnite Infinite Update Notes(Epic Games)</a></li><li><a href="https://devblogs.microsoft.com/directx/advanced-shader-delivery-is-available-now-across-hardware/" rel="noopener" target="_blank">Advanced Shader Delivery is Available Now Across Hardware and Coming Soon to Other Storefronts(Microsoft DirectX Developer Blog)</a></li><li><a href="https://www.nvidia.com/en-us/geforce/news/nvidia-app-dlss-4-5-dynamic-multi-frame-generation-available-now/" rel="noopener" target="_blank">NVIDIA App の Auto Shader Compilation ベータの案内(NVIDIA)</a></li><li><a href="https://epicgames.com/help/ja/c-Category_Fortnite/c-Fortnite_TechnicalSupport/directx-12-a000088950" rel="noopener" target="_blank">DirectX 12での『フォートナイト』がひどくカクつき、期待されるパフォーマンスを下回る。(Epic Games ヘルプ)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/category/フォートナイト/">フォートナイト</a><a href="/archives/tag/グラフィック/">#グラフィック</a><a href="/archives/tag/gpu/">#GPU</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-7e328c">なぜ更新の直後だけカクつくのか</a></li><li class="toc-2"><a href="#h-1b0656">v44.00 で入った Advanced Shader Delivery とは</a></li><li class="toc-3"><a href="#h-c24635">自分の PC が対象になりそうかの目安</a></li><li class="toc-2"><a href="#h-e2d709">今できる設定と手順</a></li><li class="toc-3"><a href="#h-3a79c4">1. 更新した日は、試合の前に数戦ならす</a></li><li class="toc-3"><a href="#h-061cce">2. NVIDIA App の Auto Shader Compilation を使う</a></li><li class="toc-3"><a href="#h-287881">3. レンダリングモードは「ならした後」に比べる</a></li><li class="toc-2"><a href="#h-15e9ed">シェーダーが原因かの確かめ方</a></li><li class="toc-2"><a href="#h-0d771a">何戦しても直らないとき</a></li><li class="toc-3"><a href="#h-6e9756">NVIDIA App の設定を戻したいとき</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+<section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい</span></span></h2></div></div><div class="grid grid-3"><article class="card" data-sec="fps"><a class="card-a" href="/archives/1842/"><div class="thumb cov cv2 cp0" data-sec="fps" style="--fs:7.6;--fl:7.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.1842</span><span class="cov-t" lang="ja">フォートナイトが重い・カクつく</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-01">2024.04.01</time></div><h3 class="card-t">フォートナイトが重い・カクつくときの直し方｜PC版のパフォーマンスモードと設定</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/1065/"><div class="thumb cov cv0 cp0" data-sec="fps" style="--fs:7.6;--fl:11.2" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="20"/><circle cx="53" cy="48" r="2.6" class=f/><circle cx="42" cy="55" r="2.6"/><circle cx="61" cy="59" r="2.6"/><circle cx="46" cy="37" r="2.6"/><circle cx="66" cy="44" r="2.6"/><circle cx="35" cy="46" r="2.6"/><circle cx="56" cy="68" r="2.6"/><circle cx="38" cy="65" r="2.6"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.1065</span><span class="cov-t" lang="ja">VALORANTの<span class="nw">GameUserSettings.ini</span>編集</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2023-08-14">2023.08.14</time></div><h3 class="card-t">VALORANTのGameUserSettings.ini編集でfpsを上げる手順と注意点</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/773/"><div class="thumb cov cv2 cp0" data-sec="fps" style="--fs:9;--fl:4.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.773</span><span class="cov-t" lang="ja">FPSで使える英語フレーズ集</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2023-06-05">2023.06.05</time></div><h3 class="card-t">FPSで使える英語フレーズ集|海外サーバーで通じる短いコールの基本</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/1457/"><div class="thumb cov cv2 cp0" data-sec="fps" style="--fs:9;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="20"/><circle cx="53" cy="48" r="2.6" class=f/><circle cx="42" cy="55" r="2.6"/><circle cx="61" cy="59" r="2.6"/><circle cx="46" cy="37" r="2.6"/><circle cx="66" cy="44" r="2.6"/><circle cx="35" cy="46" r="2.6"/><circle cx="56" cy="68" r="2.6"/><circle cx="38" cy="65" r="2.6"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.1457</span><span class="cov-t" lang="ja">LootBar(ルートバー)は安全</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-03-04">2024.03.04</time></div><h3 class="card-t">LootBar(ルートバー)は安全？ゲーム課金チャージの仕組みとアカウントを守る注意点</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/1879/"><div class="thumb cov cv0 cp1" data-sec="fps" style="--fs:11;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6v30M50 64v30M6 50h30M64 50h30M8 22V8h14M78 8h14v14M92 78v14H78M22 92H8V78"/><circle class="f" cx="50" cy="50" r="3.5"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.1879</span><span class="cov-t" lang="ja">FPSと視力の関係</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-05">2024.04.05</time></div><h3 class="card-t">FPSと視力の関係：目のトレーニングより先に見直す眼鏡・モニター・休憩</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/1965/"><div class="thumb cov cv2 cp1" data-sec="fps" style="--fs:17;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="20"/><circle cx="53" cy="48" r="2.6" class=f/><circle cx="42" cy="55" r="2.6"/><circle cx="61" cy="59" r="2.6"/><circle cx="46" cy="37" r="2.6"/><circle cx="66" cy="44" r="2.6"/><circle cx="35" cy="46" r="2.6"/><circle cx="56" cy="68" r="2.6"/><circle cx="38" cy="65" r="2.6"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.1965</span><span class="cov-t" lang="ja">Diff</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-11">2024.04.11</time></div><h3 class="card-t">FPS用語「Diff」の意味とは？Skill Diff・Jungle Diffの使い方と注意点</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>TOOLS</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/hz/">Hz 比較(リフレッシュレート)</a></li><li><a href="/app/pc/">CPU・GPU 性能表と相性チェック</a></li><li><a href="/app/mouse-compare/">マウス比較(形・スペック・似たマウス)</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/pad/">マウスパッド比較・診断</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2026 AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>
+<script>
+/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
+  document.body.appendChild(c);
+  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
+  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
+  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
+  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
+    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
+    var t=e.target.closest?e.target:null;
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
+    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
+  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
+  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
+})();
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+})();
+</script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
+</body>
+</html>

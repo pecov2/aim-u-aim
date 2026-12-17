@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="620" rx="0" fill="#FFFFFF" stroke="none" stroke-width="3"/>
+<text x="48" y="40" font-size="16" font-weight="400" fill="#6F717A" text-anchor="start">FIG.02 — オン・オフの見分け方</text>
+<text x="48" y="90" font-size="36" font-weight="900" fill="#17181C" text-anchor="start">A を押したまま、D を足してみる</text>
+<rect x="48" y="124" width="420" height="452" rx="16" fill="#F4F2EE" stroke="none" stroke-width="3"/>
+<text x="258" y="172" font-size="28" font-weight="900" fill="#17181C" text-anchor="middle">キャラが止まる</text>
+<rect x="154" y="200" width="76" height="76" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="192" y="251" font-size="36" font-weight="900" fill="#17181C" text-anchor="middle">A</text>
+<text x="258" y="250" font-size="36" font-weight="700" fill="#17181C" text-anchor="middle">+</text>
+<rect x="286" y="200" width="76" height="76" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="324" y="251" font-size="36" font-weight="900" fill="#17181C" text-anchor="middle">D</text>
+<text x="258" y="312" font-size="22" font-weight="400" fill="#6F717A" text-anchor="middle">両方を押している</text>
+<circle cx="258" cy="400" r="26" fill="#17181C"/><path d="M202 370 V430 M314 370 V430" stroke="#17181C" stroke-width="6"/>
+<text x="258" y="494" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">後押し優先はオフ</text>
+<text x="258" y="536" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">左右が打ち消し合う</text>
+<rect x="492" y="124" width="420" height="452" rx="16" fill="#F4F2EE" stroke="none" stroke-width="3"/>
+<text x="702" y="172" font-size="28" font-weight="900" fill="#17181C" text-anchor="middle">右へ動き出す</text>
+<rect x="598" y="200" width="76" height="76" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="636" y="251" font-size="36" font-weight="900" fill="#17181C" text-anchor="middle">A</text>
+<text x="702" y="250" font-size="36" font-weight="700" fill="#17181C" text-anchor="middle">+</text>
+<rect x="730" y="200" width="76" height="76" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="768" y="251" font-size="36" font-weight="900" fill="#17181C" text-anchor="middle">D</text>
+<text x="702" y="312" font-size="22" font-weight="400" fill="#6F717A" text-anchor="middle">両方を押している</text>
+<circle cx="632" cy="400" r="26" fill="#17181C"/><path d="M674 400 H786" stroke="#FF5A1F" stroke-width="10"/><path d="M776 374 L816 400 L776 426 Z" fill="#FF5A1F"/>
+<text x="702" y="494" font-size="30" font-weight="900" fill="#17181C" text-anchor="middle">後押し優先はオン</text>
+<text x="702" y="536" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">後から押した D が勝つ</text>
+</svg>

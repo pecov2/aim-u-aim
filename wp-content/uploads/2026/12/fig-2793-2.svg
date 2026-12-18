@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="680" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — DDU でのクリーンインストールの流れ</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">ネットを切っている間に入れ替える</text>
+
+  <!-- offline band -->
+  <rect x="300" y="122" width="612" height="318" rx="14" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="8 8"/>
+  <text x="606" y="156" font-size="22" font-weight="700" fill="#6F717A" text-anchor="middle">ネット接続を切っている間</text>
+
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+    <!-- column 1 (online) -->
+    <rect x="48" y="176" width="220" height="96" rx="10" fill="#FFFFFF"/>
+    <rect x="48" y="320" width="220" height="96" rx="10" fill="#FFFFFF"/>
+    <!-- offline steps -->
+    <rect x="330" y="176" width="260" height="96" rx="10" fill="#FFFFFF"/>
+    <rect x="330" y="320" width="260" height="96" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+    <rect x="622" y="320" width="260" height="96" rx="10" fill="#FFFFFF"/>
+    <rect x="622" y="476" width="260" height="96" rx="10" fill="#FFFFFF"/>
+  </g>
+
+  <text x="158" y="216" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">① 復元ポイント</text>
+  <text x="158" y="250" font-size="20" fill="#6F717A" text-anchor="middle">とバックアップ</text>
+  <text x="158" y="360" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">② 戻したい版を</text>
+  <text x="158" y="394" font-size="20" fill="#6F717A" text-anchor="middle">先にダウンロード</text>
+
+  <text x="460" y="216" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">③ ネットを切る</text>
+  <text x="460" y="250" font-size="20" fill="#6F717A" text-anchor="middle">自動で入るのを防ぐ</text>
+  <text x="460" y="360" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="middle">④ セーフモードで</text>
+  <text x="460" y="394" font-size="20" fill="#6F717A" text-anchor="middle">DDU を実行・再起動</text>
+  <text x="752" y="360" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">⑤ ②の版を</text>
+  <text x="752" y="394" font-size="20" fill="#6F717A" text-anchor="middle">インストール</text>
+  <text x="752" y="516" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">⑥ ネットに戻す</text>
+  <text x="752" y="550" font-size="20" fill="#6F717A" text-anchor="middle">設定を入れ直す</text>
+
+  <g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M158 276 L158 312"/><path d="M148 300 L158 314 L168 300"/>
+    <path d="M272 368 C 296 368 290 224 318 224"/><path d="M306 216 L320 224 L306 232"/>
+    <path d="M460 276 L460 312"/><path d="M450 300 L460 314 L470 300"/>
+    <path d="M594 368 L612 368"/><path d="M602 358 L616 368 L602 378"/>
+    <path d="M752 420 L752 466"/><path d="M742 454 L752 468 L762 454"/>
+  </g>
+
+  <text x="48" y="620" font-size="22" fill="#6F717A">DDU を使うと、NVIDIA App のグラフィックス設定も消えます。</text>
+  <text x="48" y="652" font-size="22" fill="#6F717A">低遅延モードなどの値は、先にメモしておきます。</text>
+</svg>

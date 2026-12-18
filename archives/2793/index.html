@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NVIDIAドライバーを前のバージョンに戻す方法｜更新後の不具合とDDUの使いどころ｜AIM UNIVERSITY</title>
+<meta name="description" content="NVIDIA ドライバーの更新後にクラッシュやカクつきが出たときの戻し方を、NVIDIA App・デバイスマネージャー・DDU の3段階で解説。どれを選ぶか、古い版の選び方、戻した後の確かめ方と注意点をまとめます。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2793/">
+<meta property="og:title" content="NVIDIAドライバーを前のバージョンに戻す方法｜更新後の不具合とDDUの使いどころ｜AIM UNIVERSITY">
+<meta property="og:description" content="NVIDIA ドライバーの更新後にクラッシュやカクつきが出たときの戻し方を、NVIDIA App・デバイスマネージャー・DDU の3段階で解説。どれを選ぶか、古い版の選び方、戻した後の確かめ方と注意点をまとめます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2793/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=99cc5ba9">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "NVIDIAドライバーを前のバージョンに戻す方法｜更新後の不具合とDDUの使いどころ", "description": "NVIDIA ドライバーの更新後にクラッシュやカクつきが出たときの戻し方を、NVIDIA App・デバイスマネージャー・DDU の3段階で解説。どれを選ぶか、古い版の選び方、戻した後の確かめ方と注意点をまとめます。", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2793/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "PC設定", "item": "https://aim.u-aim.com/pc/"}, {"@type": "ListItem", "position": 3, "name": "NVIDIAドライバーを前のバージョンに戻す方法｜更新後の不具合とDDUの使いどころ", "item": "https://aim.u-aim.com/archives/2793/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  <nav id="gnav" aria-label="メイン"><a href="/pc/" aria-current="page">PC設定</a><a href="/fps/">FPS</a><a href="/network/">回線</a><a href="/device/">デバイス</a><a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/games/" class="nav-games">ゲーム図鑑</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<script>(function(){var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}b.addEventListener("click",function(){t(!h.classList.contains("open"))});h.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){t(false)})});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){t(false);b.focus()}});matchMedia("(min-width:981px)").addEventListener("change",function(m){if(m.matches)t(false)});var a=document.querySelector(".prose");if(a){var f=0,u=function(){f=0;var r=a.getBoundingClientRect(),v=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/Math.max(1,r.height-innerHeight*.5)));h.style.setProperty("--p",v.toFixed(4))};addEventListener("scroll",function(){if(!f){f=1;requestAnimationFrame(u)}},{passive:true});u()}})();</script>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/pc/">PC設定</a></nav>
+  <h1><span class="tseg">NVIDIAドライバーを前のバージョンに戻す方法｜</span><span class="tseg">更新後の不具合とDDUの使いどころ</span></h1>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC設定</span></a><span>公開 <time datetime="2026-12-18">2026.12.18</time></span><span class="rt">約9分で読めます</span></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<figure class="p-eye cov cv1 cp0" data-sec="pc" style="--fs:11;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2793</span><span class="cov-t" lang="ja">ドライバーを戻す</span></span></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-876db6">なぜ「戻す」と切り分けられるのか</a></li><li class="toc-2"><a href="#h-78432e">どの戻し方を選ぶか</a></li><li class="toc-2"><a href="#h-3a6c03">手順1:NVIDIA App で1つ前の版に戻す</a></li><li class="toc-2"><a href="#h-1eae90">手順2:デバイスマネージャーで「ドライバーを元に戻す」</a></li><li class="toc-2"><a href="#h-4a1d8c">手順3:DDU で消して、古い版を入れ直す</a></li><li class="toc-3"><a href="#h-f03471">どの版に戻すか</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<div class="prose">
+<p>結論から言うと、ドライバーを更新した直後からゲームが落ちる・画面が暗転する・カクつくなら、まず<strong>1つ前のドライバーに戻して、症状が消えるかを確かめる</strong>のが近道です。戻し方は3つあり、NVIDIA App の再インストール → デバイスマネージャーの「ドライバーを元に戻す」→ DDU でのクリーンインストールの順に、軽いものから試します。</p>
+<p>2026年12月1日に出た Game Ready ドライバー 621.47 でも、一部の環境でブラックスクリーンやクラッシュ、カクつきが出たという報告が海外のメディアで取り上げられています。この記事では、そうした「更新してから調子が悪い」ときに、どの方法でどこまで戻すか、戻した後に何を確かめるかを順に説明します。</p>
+<h2 id="h-876db6">なぜ「戻す」と切り分けられるのか</h2>
+<p>グラフィックドライバーは、ゲームと GPU の間で描画の命令を橋渡しするソフトです。新しいドライバーには新作ゲーム向けの調整や不具合の修正が入りますが、そのぶん変更点も多く、特定のゲームや GPU の組み合わせだけで問題が出ることがあります。</p>
+<p>更新の直前まで安定していたなら、変わったのはドライバーだけです。前の版に戻して症状が消えれば、原因はほぼドライバーだと分かります。戻しても消えなければ、ドライバー以外(ゲームの更新、温度、メモリ設定など)を疑う番です。</p>
+<p>621.47 についての Notebookcheck の記事(2026年12月8日)では、RTX 3060 から RTX 5090 まで幅広い GPU で、Unreal Engine 5 の一部のゲームが起動時に落ちる、画面が真っ暗になるといった報告がまとめられています。記事の時点では NVIDIA からの公式な説明や修正版は出ておらず、ユーザーの間では前の版に戻す対処が取られていました。すべての PC で起きるわけではないので、<strong>自分の PC で症状が出ているときだけ</strong>戻せば十分です。</p>
+<div class="sc sc-memo">
+<p class="sc-title">メモ</p>
+<p>戻すと、新しいドライバーに入っていた新作ゲーム向けの調整や修正も一緒に外れます。問題が出ていないなら、戻す必要はありません。</p>
+</div>
+<h2 id="h-78432e">どの戻し方を選ぶか</h2>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2793-1.svg"><svg role="img" aria-label="ドライバーの戻し方の選び方。1. NVIDIA App で1つ前の版を再インストール、2. デバイスマネージャーで元に戻す、3. DDU で消して古い版を入れ直す、の順に軽い方法から試す流れ図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="600" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — ドライバーの戻し方の選び方</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">軽い方法から順に試す</text>
+
+  
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+    <rect x="48" y="122" width="864" height="112" rx="12" fill="#F4F2EE"/>
+    <rect x="48" y="282" width="864" height="112" rx="12" fill="#F4F2EE"/>
+    <rect x="48" y="442" width="864" height="112" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+  </g>
+
+  <text x="76" y="168" font-size="28" font-weight="900" fill="#17181C">1. NVIDIA App で「再インストール」</text>
+  <text x="76" y="208" font-size="22" fill="#6F717A">直前に入れていた1つ前のドライバーへ戻す</text>
+
+  <text x="76" y="328" font-size="28" font-weight="900" fill="#17181C">2. デバイスマネージャーで「元に戻す」</text>
+  <text x="76" y="368" font-size="22" fill="#6F717A">前のドライバーが PC に残っているときだけ押せる</text>
+
+  <text x="76" y="488" font-size="28" font-weight="900" fill="#FF5A1F">3. DDU で消して、古い版を入れ直す</text>
+  <text x="76" y="528" font-size="22" fill="#6F717A">2つ以上前に戻す・1と2で直らないとき</text>
+
+  
+  <g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M480 238 L480 274"/><path d="M470 262 L480 276 L490 262"/>
+    <path d="M480 398 L480 434"/><path d="M470 422 L480 436 L490 422"/>
+  </g>
+  <text x="500" y="264" font-size="20" fill="#6F717A">直らない・選べない</text>
+  <text x="500" y="424" font-size="20" fill="#6F717A">直らない・押せない</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">上から順に試し、直らない・選べないときに次へ進みます</p>
+
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>戻せる範囲</th>
+<th>手間</th>
+<th>設定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NVIDIA App の再インストール</td>
+<td>直前に入れていた1つ前の版</td>
+<td>少ない</td>
+<td>ほぼ残る</td>
+</tr>
+<tr>
+<td>デバイスマネージャー</td>
+<td>PC に残っている前の版</td>
+<td>少ない</td>
+<td>ほぼ残る</td>
+</tr>
+<tr>
+<td>DDU + 手動インストール</td>
+<td>どの版でも</td>
+<td>多い</td>
+<td>消える</td>
+</tr>
+</tbody>
+</table></div>
+<p>2つ以上前の版に戻したいときや、上書きで戻しても症状が残るときは、DDU を使ったクリーンインストールを選びます。</p>
+<h2 id="h-3a6c03">手順1:NVIDIA App で1つ前の版に戻す</h2>
+<p>いちばん手軽なのは NVIDIA App です。CORSAIR の解説によると、NVIDIA App では直前にインストールしていたドライバーを選んで入れ直せます。</p>
+<ol>
+<li>NVIDIA App を開く(NVIDIA コントロールパネルではありません)。</li>
+<li>左側の「ドライバー」タブを開く。</li>
+<li>下のほうにある、以前にインストールしたドライバー(英語表示では「Previously Installed Driver」)の欄を探す。</li>
+<li>右の「…」(3つの点)から「再インストール」を選ぶ。</li>
+<li>インストールが終わったら PC を再起動する。</li>
+</ol>
+<p>戻せるのは<strong>1つ前の版だけ</strong>です。この欄が見当たらない、または戻したい版がもっと古いときは、次の方法に進みます。NVIDIA App の画面はアップデートで変わることがあるので、表記が少し違っても同じ欄を探してください。</p>
+<a class="lc" href="/archives/14/"><span class="lc-label">NVIDIA App の設定の場所はこちら</span><div class="lc-thumb cov cv2 cp0" data-sec="pc" style="--fs:7.6;--fl:9.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.14</span><span class="cov-t" lang="ja">NVIDIAコントロールパネルのFPS向け設定</span></span></div><span class="lc-b"><span class="lc-t">NVIDIAコントロールパネルのFPS向け設定｜消えた後のNVIDIA Appでの場所</span><span class="lc-d">NVIDIAコントロールパネルは2026年5月のドライバーで同梱が終わり、設定はNVIDIA Appへ移りました。見つからないときの入手先、…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-1eae90">手順2:デバイスマネージャーで「ドライバーを元に戻す」</h2>
+<p>Windows にも、1つ前のドライバーに戻す機能があります。Microsoft の案内では、管理者のアカウントでサインインしている必要があります。</p>
+<ol>
+<li>スタートボタンを右クリックし、「デバイスマネージャー」を開く。</li>
+<li>「ディスプレイ アダプター」を開き、NVIDIA の GPU を右クリックして「プロパティ」を選ぶ。</li>
+<li>「ドライバー」タブで「ドライバーを元に戻す」を押す。</li>
+<li>理由を聞かれたら選び、「はい」で進める。</li>
+<li>再起動を求められたら再起動する。</li>
+</ol>
+<p>「ドライバーを元に戻す」が灰色で押せないときは、前のドライバーが PC に残っていません。前の版を消してから新しい版を入れた場合などがこれに当たります。その場合は手順3に進みます。</p>
+<h2 id="h-4a1d8c">手順3:DDU で消して、古い版を入れ直す</h2>
+<p>DDU(Display Driver Uninstaller)は、グラフィックドライバーを跡形なく消すための無料ソフトです。上書きでは残るファイルや設定も消せるので、上書きで戻しても直らないときや、2つ以上前の版に戻したいときに使います。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2793-2.svg"><svg role="img" aria-label="DDU を使ったクリーンインストールの流れ。復元ポイントとバックアップ、戻したい版のダウンロードを済ませてからネットを切り、セーフモードで DDU を実行して再起動、用意した版をインストールしてからネットに戻す" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="680" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — DDU でのクリーンインストールの流れ</text>
+  <text x="48" y="86" font-size="36" font-weight="900" fill="#17181C">ネットを切っている間に入れ替える</text>
+
+  
+  <rect x="300" y="122" width="612" height="318" rx="14" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="8 8"/>
+  <text x="606" y="156" font-size="22" font-weight="700" fill="#6F717A" text-anchor="middle">ネット接続を切っている間</text>
+
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+    
+    <rect x="48" y="176" width="220" height="96" rx="10" fill="#FFFFFF"/>
+    <rect x="48" y="320" width="220" height="96" rx="10" fill="#FFFFFF"/>
+    
+    <rect x="330" y="176" width="260" height="96" rx="10" fill="#FFFFFF"/>
+    <rect x="330" y="320" width="260" height="96" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+    <rect x="622" y="320" width="260" height="96" rx="10" fill="#FFFFFF"/>
+    <rect x="622" y="476" width="260" height="96" rx="10" fill="#FFFFFF"/>
+  </g>
+
+  <text x="158" y="216" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">① 復元ポイント</text>
+  <text x="158" y="250" font-size="20" fill="#6F717A" text-anchor="middle">とバックアップ</text>
+  <text x="158" y="360" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">② 戻したい版を</text>
+  <text x="158" y="394" font-size="20" fill="#6F717A" text-anchor="middle">先にダウンロード</text>
+
+  <text x="460" y="216" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">③ ネットを切る</text>
+  <text x="460" y="250" font-size="20" fill="#6F717A" text-anchor="middle">自動で入るのを防ぐ</text>
+  <text x="460" y="360" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="middle">④ セーフモードで</text>
+  <text x="460" y="394" font-size="20" fill="#6F717A" text-anchor="middle">DDU を実行・再起動</text>
+  <text x="752" y="360" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">⑤ ②の版を</text>
+  <text x="752" y="394" font-size="20" fill="#6F717A" text-anchor="middle">インストール</text>
+  <text x="752" y="516" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">⑥ ネットに戻す</text>
+  <text x="752" y="550" font-size="20" fill="#6F717A" text-anchor="middle">設定を入れ直す</text>
+
+  <g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M158 276 L158 312"/><path d="M148 300 L158 314 L168 300"/>
+    <path d="M272 368 C 296 368 290 224 318 224"/><path d="M306 216 L320 224 L306 232"/>
+    <path d="M460 276 L460 312"/><path d="M450 300 L460 314 L470 300"/>
+    <path d="M594 368 L612 368"/><path d="M602 358 L616 368 L602 378"/>
+    <path d="M752 420 L752 466"/><path d="M742 454 L752 468 L762 454"/>
+  </g>
+
+  <text x="48" y="620" font-size="22" fill="#6F717A">DDU を使うと、NVIDIA App のグラフィックス設定も消えます。</text>
+  <text x="48" y="652" font-size="22" fill="#6F717A">低遅延モードなどの値は、先にメモしておきます。</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">ネットを切っておくと、Windows Update が別のドライバーを自動で入れるのを防げます</p>
+
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>DDU はドライバーを丸ごと消すため、作業中は画面の解像度が下がったり、表示が一時的に乱れたりします。始める前に、次の2つを必ず済ませてください。</p>
+<ul>
+<li>「復元ポイントの作成」で復元ポイントを作り、大事なファイルをバックアップする。BitLocker を使っている PC は、回復キーを手元に用意する。</li>
+<li>DDU は、作者の公式サイト(wagnardsoft.com)か公式の GitHub からだけ入手する。名前の似た偽のダウンロードサイトに注意する。</li>
+</ul>
+<p>うまくいかなかったときは、作った復元ポイントに戻すか、NVIDIA の公式サイトから最新のドライバーを入れ直せば元の状態に戻せます。</p>
+</div>
+<ol>
+<li><strong>戻したい版を先にダウンロードする。</strong> NVIDIA 公式のドライバーのダウンロードページで GPU と OS を選んで検索し、過去のバージョンの一覧から目的の版を探します。DDU の後はネットを切るので、この時点でファイルを保存しておきます。</li>
+<li><strong>設定をメモする。</strong> DDU は GPU の設定やプロファイルも消します。NVIDIA App の低遅延モードや電源管理モードなどの値を、メモかスクリーンショットで残しておきます。</li>
+<li><strong>ネット接続を切る。</strong> LAN ケーブルを抜くか、Wi-Fi をオフにします。DDU の公式ガイドでも、Windows 10 以降では切っておくことが強く勧められています。消した直後に Windows Update が別のドライバーを入れてしまうのを防ぐためです。</li>
+<li><strong>DDU をセーフモードで実行する。</strong> 公式ガイドはセーフモードでの実行を強く勧めています。DDU を起動して GPU の種類で「NVIDIA」を選び、「Clean and restart」(消して再起動)を押します。</li>
+<li><strong>用意した版をインストールする。</strong> 再起動したら、手順1で保存したドライバーを実行してインストールします。</li>
+<li><strong>ネットに戻し、設定を入れ直す。</strong> メモした設定を NVIDIA App で戻します。</li>
+</ol>
+<p>DDU の公式ガイドは、ドライバーの更新に GeForce Experience のようなツールを使うと問題が起きることがあるとして、ドライバーは公式サイトから直接入れることを勧めています。戻した直後は、NVIDIA App の自動更新で新しい版がすぐ入らないよう、更新の通知が出ても少し様子を見てください。</p>
+<h3 id="h-f03471">どの版に戻すか</h3>
+<p>迷ったら、<strong>問題が出る直前まで使っていた版</strong>に戻します。番号が分からないときは、デバイスマネージャーの「ドライバー」タブでいまの版を確かめ、NVIDIA 公式の一覧でその1つ前の版を選ぶのが確実です。</p>
+<p>ネットの書き込みで「この版が安定している」と名指しされている版もありますが、相性は GPU やゲームによって違います。まずは自分の PC で安定していた版を優先してください。</p>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<p>戻した後は、<strong>症状が出ていた場面を、同じ条件でもう一度試します</strong>。1回だけでは偶然の可能性があるので、落ちる・暗転する場面なら3回ほど、同じ操作で再現するかを見ます。</p>
+<ol>
+<li>同じゲーム、同じグラフィック設定、同じマップや場面で試す。</li>
+<li>カクつきが症状なら、ゲーム内の fps 表示や NVIDIA App のオーバーレイで、平均だけでなく急に落ちる瞬間がないかを見る。</li>
+<li>新しい版のときに出ていた症状が、戻した版では出ないかを比べる。</li>
+</ol>
+<p>戻した版で症状が消えれば、原因はドライバーの可能性が高いと判断できます。次の新しいドライバーが出たら、リリースノートの修正一覧に同じ症状が載っているかを確かめてから更新すると安全です。</p>
+<a class="lc" href="/archives/1638/"><div class="lc-thumb cov cv2 cp0" data-sec="pc" style="--fs:11;--fl:4.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1638</span><span class="cov-t" lang="ja">PCがフリーズする</span></span></div><span class="lc-b"><span class="lc-t">ゲーム中にPCがフリーズする原因と直し方｜Windows 11/10の確認手順</span><span class="lc-d">ゲーム中にPCが固まる・音がループする・勝手に再起動するときの対処を順番に解説。固まった直後に試すキー操作、症状別の原因の見分け方、信頼性モ…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
+<p><strong>戻しても症状が変わらない</strong>ときは、ドライバー以外を疑います。同じ時期にゲーム本体の大型アップデートや Windows の更新が入っていないか、GPU や CPU の温度が上がりすぎていないかを確かめてください。フォートナイトのように、更新のたびにシェーダーを作り直すゲームは、更新直後だけカクつくこともあります。</p>
+<p><strong>画面が映らなくなった</strong>ときは、セーフモードで起動してから、NVIDIA の公式サイトで最新のドライバーを入れ直します。それでも戻らないときは、作業前に作った復元ポイントに戻します。</p>
+<p><strong>古い版を入れたら別のゲームの調子が悪くなった</strong>ときは、新しいゲームが新しいドライバーの調整を前提にしているのかもしれません。症状が軽いほうのゲームに合わせるか、修正版が出るまで遊ぶゲームによって使い分けを考えます。</p>
+<a class="lc" href="/archives/1945/"><span class="lc-label">映らないときの切り分けはこちら</span><div class="lc-thumb cov cv1 cp0" data-sec="pc" style="--fs:7.6;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="24" y="24" width="52" height="52" rx="4"/><rect class="f" x="40" y="40" width="20" height="20" rx="2"/><path d="M30 24V8M30 76v16M24 30H8M76 30h16"/><path d="M40 24V8M40 76v16M24 40H8M76 40h16"/><path d="M50 24V8M50 76v16M24 50H8M76 50h16"/><path d="M60 24V8M60 76v16M24 60H8M76 60h16"/><path d="M70 24V8M70 76v16M24 70H8M76 70h16"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1945</span><span class="cov-t" lang="ja">グラボが認識しない・映らないとき</span></span></div><span class="lc-b"><span class="lc-t">グラボが認識しない・映らないときの原因と対処法｜ファンは回るのに</span><span class="lc-d">ファンは回るのにグラボが認識されない、画面が映らないときに確かめる順番を、ケーブルの挿し先、補助電源(16ピン含む)、BIOS、ドライバーの…</span><span class="lc-more">READ MORE →</span></span></a>
+<div class="tool-inline"><a class="tool" href="/app/pc/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-42 -72v-14M-42 72v14M-72 -42h-14M72 -42h14"/><path d="M-21 -72v-14M-21 72v14M-72 -21h-14M72 -21h14"/><path d="M0 -72v-14M0 72v14M-72 0h-14M72 0h14"/><path d="M21 -72v-14M21 72v14M-72 21h-14M72 21h14"/><path d="M42 -72v-14M42 72v14M-72 42h-14M72 42h14"/><rect x="-72" y="-72" width="144" height="144" rx="6" fill="#FFFFFF"/><rect x="-36" y="-36" width="72" height="72" rx="2" fill="#FF5A1F"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · CPU × GPU</span><span class="tool-t">CPU・GPU 性能表と相性チェック</span><span class="tool-d">CPU とグラボの組み合わせから、ボトルネック・推定 fps・競技 FPS で狙える Hz・電源容量の目安を表示。乗り換え候補と GPU・CPU の性能表も。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>更新後に不具合が出たら、1つ前のドライバーに戻して、原因がドライバーかどうかを切り分ける。</li>
+<li>戻し方は NVIDIA App の再インストール → デバイスマネージャー → DDU の順に、軽い方法から試す。</li>
+<li>DDU は復元ポイントを作り、ネットを切って、公式サイトから入手した DDU をセーフモードで使う。設定は先にメモしておく。</li>
+</ul>
+</div>
+
+
+<aside class="tuner-box"><div class="tuner-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></div><div class="tuner-txt"><p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p><p class="tuner-h">PC の設定、まとめて確かめませんか</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p><div class="tuner-btns"><a class="btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する<span>→</span></a><a class="tuner-more" href="/archives/2776/">AIM TUNER の詳しい説明</a></div></div></aside>
+<aside class="partners-box"><p class="partners-h">ラグ対策のおすすめツール</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside>
+<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/mouse/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>マウス診断</b><span>ポーリングレート・チャタリング・DPI を実測</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/hz/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>Hz 比較(リフレッシュレート)</b><span>60Hz と 240Hz の違いを目で見る</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/mouse-compare/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>マウス比較(形・スペック・似たマウス)</b><span>形・サイズ・スペックを重ねて比べる</span></span><span class="tt-go">OPEN</span></a></div></aside>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://support.microsoft.com/en-us/windows/hardware/drivers/update-drivers-through-device-manager-in-windows" rel="noopener" target="_blank">Update drivers through Device Manager in Windows(Microsoft サポート)</a></li><li><a href="https://www.wagnardsoft.com/content/ddu-guide-tutorial" rel="noopener" target="_blank">How to use Display Driver Uninstaller (DDU) Guide / Tutorial(Wagnardsoft)</a></li><li><a href="https://www.corsair.com/us/en/explorer/gamer/gaming-pcs/how-to-roll-back-nvidia-drivers-to-a-previous-version-on-windows-1011/" rel="noopener" target="_blank">How to Roll Back Nvidia Drivers to a Previous Version on Windows 10/11(CORSAIR)</a></li><li><a href="https://www.notebookcheck.net/Nvidia-s-latest-GeForce-driver-triggers-black-screens-crashes-and-stutters-on-flagship-RTX-GPUs-in-Unreal-Engine-5-titles.1471375.0.html" rel="noopener" target="_blank">Nvidia&#x27;s latest GeForce driver triggers black screens, crashes, and stutters(Notebookcheck・2026年12月8日)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/gpu/">#GPU</a><a href="/archives/tag/グラフィック/">#グラフィック</a><a href="/archives/tag/プログラム/">#プログラム</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-876db6">なぜ「戻す」と切り分けられるのか</a></li><li class="toc-2"><a href="#h-78432e">どの戻し方を選ぶか</a></li><li class="toc-2"><a href="#h-3a6c03">手順1:NVIDIA App で1つ前の版に戻す</a></li><li class="toc-2"><a href="#h-1eae90">手順2:デバイスマネージャーで「ドライバーを元に戻す」</a></li><li class="toc-2"><a href="#h-4a1d8c">手順3:DDU で消して、古い版を入れ直す</a></li><li class="toc-3"><a href="#h-f03471">どの版に戻すか</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+<section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい</span></span></h2></div></div><div class="grid grid-3"><article class="card" data-sec="pc"><a class="card-a" href="/archives/1784/"><div class="thumb cov cv1 cp0" data-sec="pc" style="--fs:17;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1784</span><span class="cov-t" lang="ja">DirectX</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2024-04-03">2024.04.03</time></div><h3 class="card-t">DirectXとは?ゲーマー向けにDX11とDX12の選び方とバージョン確認を解説</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/14/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:7.6;--fl:9.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.14</span><span class="cov-t" lang="ja">NVIDIAコントロールパネルのFPS向け設定</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルのFPS向け設定｜消えた後のNVIDIA Appでの場所</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/28/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:9;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.28</span><span class="cov-t" lang="ja">NVIDIA Profile Inspector</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Profile Inspectorの使い方｜入手先・設定の優先順位とバックアップ</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/1362/"><div class="thumb cov cv0 cp0" data-sec="pc" style="--fs:7.6;--fl:15.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1362</span><span class="cov-t" lang="ja">ハードウェアアクセラレーション</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2024-02-08">2024.02.08</time></div><h3 class="card-t">ハードウェアアクセラレーションはオフにすべき？Discord・Chrome・OBS設定</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/1940/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:9;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1940</span><span class="cov-t" lang="ja">fpsが安定しない原因と直し方</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2024-04-09">2024.04.09</time></div><h3 class="card-t">fpsが安定しない原因と直し方｜上限設定・Reflex・温度の見直し順</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/2552/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:7.6;--fl:8.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2552</span><span class="cov-t" lang="ja">デュアルモニターでゲームがカクつくとき</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2024-09-16">2024.09.16</time></div><h3 class="card-t">デュアルモニターでゲームがカクつくときの原因と確かめ方・直し方</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>TOOLS</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/hz/">Hz 比較(リフレッシュレート)</a></li><li><a href="/app/pc/">CPU・GPU 性能表と相性チェック</a></li><li><a href="/app/mouse-compare/">マウス比較(形・スペック・似たマウス)</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/pad/">マウスパッド比較・診断</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2026 AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>
+<script>
+/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
+  document.body.appendChild(c);
+  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
+  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
+  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
+  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
+    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
+    var t=e.target.closest?e.target:null;
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
+    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
+  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
+  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
+})();
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+})();
+</script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
+</body>
+</html>

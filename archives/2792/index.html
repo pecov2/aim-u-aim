@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>オーバーウォッチのテクニカルテストとは?DX11の改善を試す手順とfpsの比べ方｜AIM UNIVERSITY</title>
+<meta name="description" content="2026年12月17日に始まったオーバーウォッチのテクニカルテストは、DirectX 11 の性能改善を本番より先に試せるテスト版です。切り替えと戻し方、DX12 ベータとの違い、FPS 表示とネットグラフで差を比べる手順をまとめます。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2792/">
+<meta property="og:title" content="オーバーウォッチのテクニカルテストとは?DX11の改善を試す手順とfpsの比べ方｜AIM UNIVERSITY">
+<meta property="og:description" content="2026年12月17日に始まったオーバーウォッチのテクニカルテストは、DirectX 11 の性能改善を本番より先に試せるテスト版です。切り替えと戻し方、DX12 ベータとの違い、FPS 表示とネットグラフで差を比べる手順をまとめます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2792/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=99cc5ba9">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "オーバーウォッチのテクニカルテストとは?DX11の改善を試す手順とfpsの比べ方", "description": "2026年12月17日に始まったオーバーウォッチのテクニカルテストは、DirectX 11 の性能改善を本番より先に試せるテスト版です。切り替えと戻し方、DX12 ベータとの違い、FPS 表示とネットグラフで差を比べる手順をまとめます。", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2792/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "FPS", "item": "https://aim.u-aim.com/fps/"}, {"@type": "ListItem", "position": 3, "name": "オーバーウォッチのテクニカルテストとは?DX11の改善を試す手順とfpsの比べ方", "item": "https://aim.u-aim.com/archives/2792/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  <nav id="gnav" aria-label="メイン"><a href="/pc/">PC設定</a><a href="/fps/" aria-current="page">FPS</a><a href="/network/">回線</a><a href="/device/">デバイス</a><a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/games/" class="nav-games">ゲーム図鑑</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<script>(function(){var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}b.addEventListener("click",function(){t(!h.classList.contains("open"))});h.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){t(false)})});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){t(false);b.focus()}});matchMedia("(min-width:981px)").addEventListener("change",function(m){if(m.matches)t(false)});var a=document.querySelector(".prose");if(a){var f=0,u=function(){f=0;var r=a.getBoundingClientRect(),v=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/Math.max(1,r.height-innerHeight*.5)));h.style.setProperty("--p",v.toFixed(4))};addEventListener("scroll",function(){if(!f){f=1;requestAnimationFrame(u)}},{passive:true});u()}})();</script>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/fps/">FPS</a></nav>
+  <h1>オーバーウォッチのテクニカルテストとは?DX11の改善を試す手順とfpsの比べ方</h1>
+  <div class="p-meta"><a class="lbl-a" href="/fps/"><span class="lbl" data-sec="fps">FPS</span></a><span>公開 <time datetime="2026-12-18">2026.12.18</time></span><span class="rt">約8分で読めます</span></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<figure class="p-eye cov cv0 cp1" data-sec="fps" style="--fs:11;--fl:8.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="20"/><circle cx="53" cy="48" r="2.6" class=f/><circle cx="42" cy="55" r="2.6"/><circle cx="61" cy="59" r="2.6"/><circle cx="46" cy="37" r="2.6"/><circle cx="66" cy="44" r="2.6"/><circle cx="35" cy="46" r="2.6"/><circle cx="56" cy="68" r="2.6"/><circle cx="38" cy="65" r="2.6"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2792</span><span class="cov-t" lang="ja">テクニカルテスト</span></span></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-c9286e">テクニカルテストとは</a></li><li class="toc-2"><a href="#h-4a7e25">DX11 と DX12 ベータ、どちらで試すか</a></li><li class="toc-2"><a href="#h-d2630f">テスト版に切り替える手順</a></li><li class="toc-2"><a href="#h-210bb3">fps の差を比べる手順</a></li><li class="toc-3"><a href="#h-b26589">FPS 表示を出す</a></li><li class="toc-3"><a href="#h-98e278">ネットグラフで処理の重さも見る</a></li><li class="toc-3"><a href="#h-d18cef">同じ条件で比べる</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<div class="prose">
+<p>結論から言うと、2026年12月17日に始まった「Overwatch Technical Test(テクニカルテスト)」は、新しいヒーローやマップではなく、<strong>DirectX 11 の性能改善だけを先に試すためのテスト版</strong>です。ふだん DX11 で遊んでいて、集団戦でfpsが落ちるのが気になる人は、テスト版と本番を同じ条件で比べると、自分の PC で効くかどうかが分かります。</p>
+<p>改善は、シーズン6の中盤アップデートで本番にも入る予定です。急いで乗り換える必要はありませんが、先に試して差を見ておけば、本番に入ったときに設定を見直す目安になります。この記事では、テスト版の中身、DX12 ベータとの関係、切り替えと戻し方、fps の比べ方を順に説明します。</p>
+<h2 id="h-c9286e">テクニカルテストとは</h2>
+<p>テクニカルテストは、Battle.net で本番とは別に入れる「テスト用のクライアント(ゲーム本体)」です。12月17日のパッチノートでは、次のように説明されています。</p>
+<ul>
+<li>中身は、クライアントの性能を上げるための <strong>DirectX 11 の更新</strong>だけで、追加のコンテンツはない</li>
+<li>改善は「一部の状況で」性能を上げる見込み、という書き方で、どれだけ fps が上がるかの数字は出ていない</li>
+<li>テストは<strong>シーズン6の中盤アップデートが来たら終わり</strong>、そのときに改善を本番に入れる予定</li>
+<li>不具合はフォーラムの「Bug Reports」に、本番では起きない問題として報告してほしい</li>
+<li>このテストの形そのものへの感想も歓迎していて、同じようなテストをまたやる可能性がある</li>
+</ul>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2792-1.svg"><svg role="img" aria-label="12月17日に本番とは別のテスト版が始まり、シーズン6の中盤アップデートでテストが終わって、DX11の改善が本番に入る予定という流れを示した図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — テクニカルテストの流れ</text>
+  <text x="48" y="90" font-size="36" font-weight="900" fill="#17181C">改善を、本番より先に試せる</text>
+  <text x="48" y="168" font-size="26" font-weight="700" fill="#17181C">本番</text>
+  <line x1="150" y1="160" x2="900" y2="160" stroke="#17181C" stroke-width="3"/>
+  <text x="48" y="318" font-size="26" font-weight="700" fill="#FF5A1F">テスト版</text>
+  <line x1="190" y1="310" x2="620" y2="310" stroke="#FF5A1F" stroke-width="3"/>
+  <path d="M620 310 C 700 310 700 160 760 160" stroke="#FF5A1F" stroke-width="3" fill="none" stroke-dasharray="10 8" stroke-linejoin="round"/>
+  <g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+    <circle cx="190" cy="310" r="12" fill="#FF5A1F"/>
+    <circle cx="620" cy="310" r="12" fill="#FFFFFF"/>
+    <circle cx="760" cy="160" r="12" fill="#FF5A1F"/>
+  </g>
+  <rect x="120" y="350" width="260" height="100" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+  <text x="250" y="392" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">12月17日</text>
+  <text x="250" y="428" font-size="22" fill="#6F717A" text-anchor="middle">テスト版が始まる</text>
+  <rect x="490" y="350" width="260" height="100" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+  <text x="620" y="392" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">S6 中盤の更新</text>
+  <text x="620" y="428" font-size="22" fill="#6F717A" text-anchor="middle">テストが終わる</text>
+  <rect x="600" y="196" width="320" height="76" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="760" y="244" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">DX11の改善が入る予定</text>
+  <text x="48" y="500" font-size="22" fill="#6F717A">中身は DirectX 11 の性能改善だけ。新しいヒーローやマップはない</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">テスト版は、本番に入る前の改善を先に試す場所</p>
+
+<p>一方で、だれが参加できるのか、対象の機種、ランクや進行がどう扱われるかは、パッチノートには書かれていません。案内が Battle.net での手順だけなので、PC 向けのテストと考えるのが自然ですが、細かい条件はゲーム内やランチャーの表示で確かめてください。</p>
+<div class="sc sc-memo">
+<p class="sc-title">メモ</p>
+<p>「一部の状況で性能が上がる」というのは、どの PC でも fps が上がるという意味ではありません。CPU が足を引っ張っている場面で効くのか、GPU が重い場面で効くのかも公表されていないので、自分の環境で比べるのがいちばん確かです。</p>
+</div>
+<h2 id="h-4a7e25">DX11 と DX12 ベータ、どちらで試すか</h2>
+<p>オーバーウォッチには、グラフィック API(ゲームが GPU に描画を頼むときの窓口)として DirectX 11 と、ベータ版の DirectX 12 があります。公式は「DirectX 11 を主要な API としてサポートする方針は変わらない」としていて、DX12 はあくまでベータの扱いです。</p>
+<p>DX12 を選べるのは、次の条件を満たす PC だけです。</p>
+<ul>
+<li>GPU が <strong>DirectX 12 Ultimate(機能レベル 12_2)</strong>に対応している</li>
+<li>Windows 10 バージョン 1909 以降</li>
+<li>条件を満たさない PC では、設定の欄自体が出ない</li>
+</ul>
+<p>公式は、環境によっては DX12 のほうが DX11 より性能が落ちることがある、とも書いています。今回のテクニカルテストは <strong>DX11 の改善</strong>がテーマなので、比べるときは本番もテスト版も DX11 にそろえてください。DX12 で遊んでいる人は、一度 DX11 に戻してから比べると、改善の分だけを見られます。</p>
+<p>API の切り替えは、ゲーム内の「オプション」→「ビデオ」→「グラフィック API」で選び、<strong>ゲームを再起動</strong>すると反映されます。DX11 と DX12 の一般的な違いは <a href="/archives/1784/">DirectX の選び方</a> で詳しく説明しています。</p>
+<h2 id="h-d2630f">テスト版に切り替える手順</h2>
+<p>パッチノートの案内どおり、Battle.net のランチャーから切り替えます。</p>
+<ol>
+<li>Battle.net を開き、オーバーウォッチを選ぶ</li>
+<li>「プレイ」ボタンの近くにある、ゲームのバージョンを選ぶ欄(英語では「Game Version」)を開く</li>
+<li>「Overwatch Technical Test」を選ぶ</li>
+<li>ダウンロードが終わったら「プレイ」を押す</li>
+</ol>
+<p>本番に戻すときは、同じ欄で「Overwatch」を選ぶだけです。テスト版は本番とは別のクライアントとしてダウンロードされるので、その分のストレージの空きが要ります。空きが少ない PC は、先に確かめておくと安心です。</p>
+<a class="lc" href="/archives/1940/"><span class="lc-label">こちらもCHECK</span><div class="lc-thumb cov cv2 cp0" data-sec="pc" style="--fs:9;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1940</span><span class="cov-t" lang="ja">fpsが安定しない原因と直し方</span></span></div><span class="lc-b"><span class="lc-t">fpsが安定しない原因と直し方｜上限設定・Reflex・温度の見直し順</span><span class="lc-d">ゲームの fps が上下してカクつくときに、何から確かめればよいかを順番に解説。GPU と CPU のどちらが限界かの見分け方、フレームレー…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-210bb3">fps の差を比べる手順</h2>
+<p>体感だけで「軽くなった気がする」と判断すると、その日の混み具合やマップの違いに引っぱられます。数字を見られるように、オーバーウォッチの表示機能を使います。</p>
+<h3 id="h-b26589">FPS 表示を出す</h3>
+<p>PC では <strong>Ctrl+Shift+R</strong> で FPS 表示のオンとオフを切り替えられます。画面の左上に、次の項目が出ます。</p>
+<ul>
+<li><strong>FPS</strong>: 1秒あたりのフレーム数。高いほどよい</li>
+<li><strong>TMP</strong>: GPU の温度</li>
+<li><strong>VRM</strong>: 使っているビデオメモリ(GPU のメモリ)。GPU の容量に近づくと、落ちたり固まったりする原因になる</li>
+<li><strong>LAT</strong>: サーバーとのやり取りにかかる時間の目安</li>
+<li><strong>IND</strong>: 補間の遅延。ふだんは 50〜60ms ほど</li>
+</ul>
+<p>比べたいのは、平均の FPS よりも<strong>集団戦やアルティメットが重なった場面での下がり方</strong>です。平均が同じでも、落ち込みが小さくなれば、カクつきは減ったと感じやすくなります。</p>
+<h3 id="h-98e278">ネットグラフで処理の重さも見る</h3>
+<p><strong>Ctrl+Shift+N</strong> で出るネットグラフ(ネットワークグラフ)には、<strong>SIM</strong> という項目があります。これは、サーバーから届いた1回分(1ティック)の情報を、PC が処理するのにかかった時間です。グラフに大きな白い棒が出るときは、PC 側の処理が追いついていない合図です。</p>
+<p>Blizzard のサポートは、キー操作でアビリティを誤って使わないよう、<strong>右の Shift</strong> を使うことを勧めています。ネットグラフは画面をふさぐので、確認が終わったら閉じてください。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2792-2.svg"><svg role="img" aria-label="本番とテスト版で、API、画質、解像度、fps上限、NVIDIA Reflex、マップとヒーローをそろえ、FPSの下がり方とSIMの値を見比べる手順を示した図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="600" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — 本番とテスト版の比べ方</text>
+  <text x="48" y="90" font-size="36" font-weight="900" fill="#17181C">条件をそろえて、下がり方を見る</text>
+  <rect x="48" y="124" width="420" height="400" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+  <text x="76" y="172" font-size="28" font-weight="900" fill="#17181C">そろえるもの</text>
+  <g font-size="24" font-weight="700" fill="#17181C">
+    <text x="76" y="226">・API は DX11</text>
+    <text x="76" y="276">・画質と解像度</text>
+    <text x="76" y="326">・fps の上限</text>
+    <text x="76" y="376">・NVIDIA Reflex</text>
+    <text x="76" y="426">・場所とヒーロー</text>
+    <text x="76" y="476">・同じ動きを1〜2分</text>
+  </g>
+  <path d="M488 324 L540 324" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M530 312 L546 324 L530 336" stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <rect x="560" y="124" width="352" height="400" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="588" y="172" font-size="28" font-weight="900" fill="#17181C">見るもの</text>
+  <rect x="588" y="196" width="296" height="140" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+  <text x="608" y="238" font-size="26" font-weight="700" fill="#FF5A1F">FPS の最低ライン</text>
+  <text x="608" y="278" font-size="22" fill="#6F717A">Ctrl+Shift+R</text>
+  <text x="608" y="314" font-size="22" fill="#6F717A">集団戦での落ち込み</text>
+  <rect x="588" y="356" width="296" height="140" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="608" y="398" font-size="26" font-weight="700" fill="#17181C">SIM の値</text>
+  <text x="608" y="438" font-size="22" fill="#6F717A">Ctrl+Shift+N</text>
+  <text x="608" y="474" font-size="22" fill="#6F717A">PC の処理の重さ</text>
+  <text x="48" y="568" font-size="22" fill="#6F717A">本番 → テスト版 → 本番 と交互に測ると、その日の差に引っぱられにくい</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">そろえる条件を先に決めてから、同じ動きで比べる</p>
+
+<h3 id="h-d18cef">同じ条件で比べる</h3>
+<p>次の手順で、本番とテスト版を交互に測ります。</p>
+<ol>
+<li>本番で、グラフィック API が DX11 になっているか確かめる</li>
+<li>画質、解像度、fps の上限、NVIDIA Reflex などのビデオ設定をメモしておく</li>
+<li>練習場など、毎回同じ場所で、同じヒーローで、同じ動き(同じルートを歩く、同じアビリティを使う)を1〜2分する</li>
+<li>その間の FPS の最低ラインと、SIM の値を見て書き留める</li>
+<li>テスト版に切り替え、<strong>同じ設定</strong>にして、3と4をくり返す</li>
+<li>もう一度本番に戻して同じように測り、1回目と大きくずれていないか確かめる</li>
+<li>余裕があれば、ふだんの試合でも数試合ずつ遊び、集団戦での下がり方を比べる</li>
+</ol>
+<p>fps の上限をモニターのリフレッシュレート付近にしていると、上限に張りついて差が見えません。比べるあいだだけ上限を上げると、差が分かりやすくなります。ただし、比べ終わったら元の値に戻してください。上限の決め方は <a href="/archives/73/">237fps に制限する理由</a> で説明しています。</p>
+<div class="sc sc-box">
+<p class="sc-title">ポイント</p>
+<p>NVIDIA Reflex は、オプションのビデオ設定で切り替えます。本番とテスト版で Reflex の設定が違うと、fps も遅延も別物になるので、どちらかにそろえてから比べてください。</p>
+</div>
+<h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
+<p>テスト版で困ったことが起きたら、無理に使い続けず、本番に戻せば元どおりです。</p>
+<ul>
+<li><strong>落ちる・固まる・映像が乱れる</strong>: Battle.net のバージョンの欄で「Overwatch」に戻す。テスト版だけで起きるなら、フォーラムの Bug Reports に、本番では起きないことを書いて報告する</li>
+<li><strong>テスト版のほうが遅い</strong>: 公式も「一部の状況で」改善するとしか言っていないので、環境によっては差が出ないこともあります。本番で遊び続けて問題ありません</li>
+<li><strong>どちらでも fps が低い</strong>: テスト版の問題ではない可能性が高いので、GPU ドライバーの更新、裏で動くアプリやオーバーレイの終了、温度の確認から見直す</li>
+<li><strong>DX12 に戻したい</strong>: 比べ終わったら、「オプション」→「ビデオ」→「グラフィック API」で DX12 を選び、再起動する</li>
+</ul>
+<p>fps は十分なのに撃ち合いが遅れて感じる場合は、回線の遅延のこともあります。ネットグラフの LAT や、パケットロスの LOSS の値も一緒に見てください。PC と回線のどちらが原因かの見分け方は <a href="/archives/2759/">Pingは低いのに撃ち負けるとき</a> にまとめています。</p>
+<aside class="partners-box"><p class="partners-h">ラグ・Ping が気になるなら、経路を変えるツールを試す</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside><div class="tool-inline"><a class="tool" href="/app/hz/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · REFRESH RATE</span><span class="tool-t">Hz 比較(リフレッシュレート)</span><span class="tool-d">60Hz・144Hz・240Hz・360Hz の動きの違いを並べて見比べ。お使いのモニターの Hz を自動で測り、1コマの時間や2つの Hz の差も計算します。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>テクニカルテストは、DX11 の性能改善を本番より先に試せるテスト版で、シーズン6の中盤アップデートで本番に入る予定</li>
+<li>切り替えは Battle.net のバージョンの欄で「Overwatch Technical Test」を選ぶだけ。「Overwatch」を選べば本番に戻る</li>
+<li>比べるときは DX11 と設定をそろえ、Ctrl+Shift+R の FPS と Ctrl+Shift+N の SIM で、集団戦での下がり方を見る</li>
+</ul>
+</div>
+
+
+<aside class="tuner-box"><div class="tuner-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></div><div class="tuner-txt"><p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p><p class="tuner-h">PC の設定、まとめて確かめませんか</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p><div class="tuner-btns"><a class="btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する<span>→</span></a><a class="tuner-more" href="/archives/2776/">AIM TUNER の詳しい説明</a></div></div></aside>
+
+<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/pc/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-42 -72v-14M-42 72v14M-72 -42h-14M72 -42h14"/><path d="M-21 -72v-14M-21 72v14M-72 -21h-14M72 -21h14"/><path d="M0 -72v-14M0 72v14M-72 0h-14M72 0h14"/><path d="M21 -72v-14M21 72v14M-72 21h-14M72 21h14"/><path d="M42 -72v-14M42 72v14M-72 42h-14M72 42h14"/><rect x="-72" y="-72" width="144" height="144" rx="6" fill="#FFFFFF"/><rect x="-36" y="-36" width="72" height="72" rx="2" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>CPU・GPU 性能表と相性チェック</b><span>CPU と GPU の相性・ボトルネックを確認</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/monitor/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>モニター診断</b><span>Hz・フレーム落ち・残像をチェック</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/mouse-compare/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>マウス比較(形・スペック・似たマウス)</b><span>形・サイズ・スペックを重ねて比べる</span></span><span class="tt-go">OPEN</span></a></div></aside>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/" rel="noopener" target="_blank">Overwatch パッチノート 2026年12月(Blizzard Entertainment)</a></li><li><a href="https://overwatch.blizzard.com/ja-jp/news/24173128/" rel="noopener" target="_blank">DirectX 12 ベータの準備をしよう(オーバーウォッチ公式)</a></li><li><a href="https://support.blizzard.com/en/article/7779" rel="noopener" target="_blank">Overwatch のパフォーマンス表示とネットグラフ(Blizzard サポート)</a></li><li><a href="https://www.nvidia.com/en-us/geforce/news/overwatch-reflex-out-now" rel="noopener" target="_blank">Overwatch の NVIDIA Reflex 対応の案内(NVIDIA)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/category/fps/">FPS</a><a href="/archives/tag/ow2/">#OW2</a><a href="/archives/tag/グラフィック/">#グラフィック</a><a href="/archives/tag/gpu/">#GPU</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-c9286e">テクニカルテストとは</a></li><li class="toc-2"><a href="#h-4a7e25">DX11 と DX12 ベータ、どちらで試すか</a></li><li class="toc-2"><a href="#h-d2630f">テスト版に切り替える手順</a></li><li class="toc-2"><a href="#h-210bb3">fps の差を比べる手順</a></li><li class="toc-3"><a href="#h-b26589">FPS 表示を出す</a></li><li class="toc-3"><a href="#h-98e278">ネットグラフで処理の重さも見る</a></li><li class="toc-3"><a href="#h-d18cef">同じ条件で比べる</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+<section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい</span></span></h2></div></div><div class="grid grid-3"><article class="card" data-sec="fps"><a class="card-a" href="/archives/1842/"><div class="thumb cov cv2 cp0" data-sec="fps" style="--fs:7.6;--fl:7.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.1842</span><span class="cov-t" lang="ja">フォートナイトが重い・カクつく</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-01">2024.04.01</time></div><h3 class="card-t">フォートナイトが重い・カクつくときの直し方｜PC版のパフォーマンスモードと設定</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/2790/"><div class="thumb cov cv2 cp0" data-sec="fps" style="--fs:13.5;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2790</span><span class="cov-t" lang="ja">シェーダー</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2026-12-16">2026.12.16</time></div><h3 class="card-t">フォートナイトの更新後だけカクつく原因は?シェーダーの仕組みと直し方</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/1065/"><div class="thumb cov cv0 cp0" data-sec="fps" style="--fs:7.6;--fl:11.2" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="20"/><circle cx="53" cy="48" r="2.6" class=f/><circle cx="42" cy="55" r="2.6"/><circle cx="61" cy="59" r="2.6"/><circle cx="46" cy="37" r="2.6"/><circle cx="66" cy="44" r="2.6"/><circle cx="35" cy="46" r="2.6"/><circle cx="56" cy="68" r="2.6"/><circle cx="38" cy="65" r="2.6"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.1065</span><span class="cov-t" lang="ja">VALORANTの<span class="nw">GameUserSettings.ini</span>編集</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2023-08-14">2023.08.14</time></div><h3 class="card-t">VALORANTのGameUserSettings.ini編集でfpsを上げる手順と注意点</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/1959/"><div class="thumb cov cv1 cp0" data-sec="fps" style="--fs:17;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6v30M50 64v30M6 50h30M64 50h30M8 22V8h14M78 8h14v14M92 78v14H78M22 92H8V78"/><circle class="f" cx="50" cy="50" r="3.5"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.1959</span><span class="cov-t" lang="ja">〇〇OTP</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-11">2024.04.11</time></div><h3 class="card-t">OTPとは？ゲーム用語の意味｜LoL・VALORANTで使う「〇〇OTP」とメインの違い</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/2072/"><div class="thumb cov cv1 cp0" data-sec="fps" style="--fs:7.6;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="20"/><circle cx="53" cy="48" r="2.6" class=f/><circle cx="42" cy="55" r="2.6"/><circle cx="61" cy="59" r="2.6"/><circle cx="46" cy="37" r="2.6"/><circle cx="66" cy="44" r="2.6"/><circle cx="35" cy="46" r="2.6"/><circle cx="56" cy="68" r="2.6"/><circle cx="38" cy="65" r="2.6"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2072</span><span class="cov-t" lang="ja">FPSが苦手な理由と向いていない人の特徴</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-14">2024.04.14</time></div><h3 class="card-t">FPSが苦手な理由と向いていない人の特徴｜設定と練習で変えられること</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/2034/"><div class="thumb cov cv2 cp0" data-sec="fps" style="--fs:11;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2034</span><span class="cov-t" lang="ja">PCでFPSを始めるには</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-14">2024.04.14</time></div><h3 class="card-t">PCでFPSを始めるには?必要なPC・デバイスと最初にやる設定</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>TOOLS</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/hz/">Hz 比較(リフレッシュレート)</a></li><li><a href="/app/pc/">CPU・GPU 性能表と相性チェック</a></li><li><a href="/app/mouse-compare/">マウス比較(形・スペック・似たマウス)</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/pad/">マウスパッド比較・診断</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2026 AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>
+<script>
+/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
+  document.body.appendChild(c);
+  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
+  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
+  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
+  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
+    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
+    var t=e.target.closest?e.target:null;
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
+    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
+  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
+  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
+})();
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+})();
+</script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
+</body>
+</html>

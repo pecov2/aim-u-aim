@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="600" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — 本番とテスト版の比べ方</text>
+  <text x="48" y="90" font-size="36" font-weight="900" fill="#17181C">条件をそろえて、下がり方を見る</text>
+  <rect x="48" y="124" width="420" height="400" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+  <text x="76" y="172" font-size="28" font-weight="900" fill="#17181C">そろえるもの</text>
+  <g font-size="24" font-weight="700" fill="#17181C">
+    <text x="76" y="226">・API は DX11</text>
+    <text x="76" y="276">・画質と解像度</text>
+    <text x="76" y="326">・fps の上限</text>
+    <text x="76" y="376">・NVIDIA Reflex</text>
+    <text x="76" y="426">・場所とヒーロー</text>
+    <text x="76" y="476">・同じ動きを1〜2分</text>
+  </g>
+  <path d="M488 324 L540 324" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M530 312 L546 324 L530 336" stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <rect x="560" y="124" width="352" height="400" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="588" y="172" font-size="28" font-weight="900" fill="#17181C">見るもの</text>
+  <rect x="588" y="196" width="296" height="140" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+  <text x="608" y="238" font-size="26" font-weight="700" fill="#FF5A1F">FPS の最低ライン</text>
+  <text x="608" y="278" font-size="22" fill="#6F717A">Ctrl+Shift+R</text>
+  <text x="608" y="314" font-size="22" fill="#6F717A">集団戦での落ち込み</text>
+  <rect x="588" y="356" width="296" height="140" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="608" y="398" font-size="26" font-weight="700" fill="#17181C">SIM の値</text>
+  <text x="608" y="438" font-size="22" fill="#6F717A">Ctrl+Shift+N</text>
+  <text x="608" y="474" font-size="22" fill="#6F717A">PC の処理の重さ</text>
+  <text x="48" y="568" font-size="22" fill="#6F717A">本番 → テスト版 → 本番 と交互に測ると、その日の差に引っぱられにくい</text>
+</svg>

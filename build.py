@@ -1047,6 +1047,10 @@ def post_page(p, posts, by_id):
     pr = '<p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p>' if has_aff else ""
     h = inline_figs(h, p["id"])
     tc = toc(h)
+    if tc:   # 本文前の目次は、結論(導入の段落)のあと、最初の見出しの前に置く。PC では右のサイドバーの目次を使う
+        i2 = h.find("<h2")
+        if i2 > 0:
+            h = h[:i2] + tc + h[i2:]
     body = f"""<div class="in p-layout"><article class="post p-col">
 <div class="p-head">
   <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/{p['section']}/">{sec[1]}</a></nav>
@@ -1054,7 +1058,7 @@ def post_page(p, posts, by_id):
   <div class="p-meta">{sec_label(p['section'])}<span>公開 <time datetime="{p['date']}">{fmt_date(p['date'])}</time></span>{upd}{rt}</div>
 </div>
 <div class="p-wrap"><div class="p-main">
-{cover(p, "p-eye", "figure")}{pr}{tc}
+{cover(p, "p-eye", "figure")}{pr}{"" if tc and h.find(tc) >= 0 else tc}
 <div class="prose">
 {h}
 </div>

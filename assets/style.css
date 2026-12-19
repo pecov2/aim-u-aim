@@ -1037,6 +1037,7 @@ header nav .nav-lag{color:var(--ac)}
   .prod{grid-template-columns:88px 1fr;gap:14px;padding:16px}
   .tool,.tool-big{grid-template-columns:92px minmax(0,1fr);padding:10px}
   .toc{padding:16px 18px}
+  .p-main>.toc .toc-3{display:none}  /* スマホでは本文前の目次を大見出しだけにして、結論を早く見せる */
 }
 .prose,.p-head h1,.sources,.p-terms{overflow-wrap:anywhere}
 

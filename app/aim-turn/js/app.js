@@ -113,6 +113,19 @@
     $('tSens').textContent = nf(tr.sens, tg.dec);
     $('tReal').textContent = '実際の振り向き ' + nf(tr.realCm, 1) + ' cm(' + diffStr(tr) + ')' + (Math.abs(tr.diffPct) >= 1.5 ? '。入力の桁が粗いので少しずれます' : '');
     $('tCopy').dataset.v = sensStr(tr);
+    /* 入力の桁が粗くてずれるときは、ズレが小さくなるDPIを探して提案する */
+    var fix = $('tFix'); fix.hidden = true;
+    if (Math.abs(tr.diffPct) >= 1.5) {
+      var best = null;
+      for (var d = 400; d <= 3200; d += 50) {
+        var c = C.convert(tg, cm, d), score = Math.abs(c.diffPct) + Math.abs(d - toDpi) / 4000;
+        if (!best || score < best.score) best = { d: d, c: c, score: score };
+      }
+      if (best && Math.abs(best.c.diffPct) < Math.abs(tr.diffPct) / 2 && best.d !== toDpi) {
+        fix.hidden = false;
+        fix.innerHTML = '変換先のDPIを <b>' + best.d + '</b> にすると、感度 ' + sensStr(best.c) + ' でズレ ' + diffStr(best.c) + ' まで合わせられます(マウスのソフトでDPIを50刻みで変えられる場合)。 <button type="button" class="tn-link" data-d="' + best.d + '">このDPIにする</button>';
+      }
+    }
     $('btnSwap').textContent = mode === 'sens' ? '⇄ 入れかえる' : '↑ この感度を入力にする';
 
     /* 全ゲーム表 */
@@ -147,7 +160,7 @@
     showMsg(msg || 'DPIと感度(または振り向き)に、0より大きい数値を入れてください。');
     ['rCm', 'r180', 'r90', 'rIn', 'rEdpi', 'tSens'].forEach(function (id) { $(id).textContent = '-'; });
     $('level').textContent = ''; $('padNote').hidden = true; $('gauge').hidden = true;
-    $('ruler').innerHTML = ''; $('tReal').textContent = ''; $('tCopy').dataset.v = '';
+    $('ruler').innerHTML = ''; $('tReal').textContent = ''; $('tFix').hidden = true; $('tCopy').dataset.v = '';
     $('tbl').querySelector('tbody').innerHTML = '';
     $('dpiTbl').querySelector('tbody').innerHTML = '';
     last = null;
@@ -226,6 +239,7 @@
     var p = e.target.closest('.tn-pick');
     if (p) { selTarget.value = p.dataset.g; update(); $('conv').scrollIntoView({ behavior: 'smooth', block: 'center' }); }
   });
+  $('tFix').addEventListener('click', function (e) { var b = e.target.closest('.tn-link'); if (b) { $('toDpi').value = b.dataset.d; update(); } });
   $('tCopy').onclick = function () { var b = this; if (b.dataset.v) copyText(b.dataset.v, function () { okBtn(b); }); };
   $('btnSwap').onclick = function () {
     if (!last) return;

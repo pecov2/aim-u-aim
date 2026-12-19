@@ -74,6 +74,7 @@
       <p class="tn-conv-k" id="tName">-</p>
       <div class="tn-conv-v"><span id="tSens">-</span><button type="button" class="copy" id="tCopy">コピー</button></div>
       <p class="small" id="tReal"></p>
+      <p class="small tn-fix" id="tFix" hidden></p>
       <button type="button" class="tn-swap" id="btnSwap" title="変換先を入力側にして、逆向きに計算します">⇄ 入れかえる</button>
     </div>
   </section>
@@ -83,7 +84,7 @@
     <p class="small tn-dpinote" id="tblNote"></p>
     <div class="tablewrap">
       <table id="tbl">
-        <thead><tr><th>ゲーム</th><th>感度</th><th>実際のcm/360</th><th></th></tr></thead>
+        <thead><tr><th>タイトル</th><th>感度</th><th>実際のcm/360</th><th></th></tr></thead>
         <tbody></tbody>
       </table>
     </div>
@@ -123,7 +124,7 @@
        <code>換算後の感度 = 360 × 2.54 ÷ (DPI × cm/360 × yaw)</code></p>
     <p>yawは、マウス1カウント・感度1あたりに視点が回る角度です。eDPIは「DPI × 感度」で、同じゲームの中で設定を比べるときの目安になります。ゲームが違うとeDPIは比べられないので、ゲーム間ではcm/360で比べます。</p>
     <h2>ゲームごとのyaw値</h2>
-    <div class="tablewrap"><table id="yawTbl"><thead><tr><th>ゲーム</th><th>yaw</th><th>入力の刻み</th></tr></thead><tbody></tbody></table></div>
+    <div class="tablewrap"><table id="yawTbl"><thead><tr><th>タイトル</th><th>yaw</th><th>入力の刻み</th></tr></thead><tbody></tbody></table></div>
     <p class="small">yawは、エンジンの初期値(Source系の m_yaw 0.022 など)か、複数の感度換算サイトで同じ値になっているものだけを載せています(2026年12月に確認)。PUBG・Battlefield・Rust・Halo Infinite のように、視野角(FOV)で変わる・感度が直線でない・資料によって値が違うゲームは、まだ載せていません。</p>
     <h2>よく使う換算の早見表</h2>
     <p>DPIを変えない場合、感度は次の倍率でそのまま換算できます(上の yaw 値の比です)。</p>

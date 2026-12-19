@@ -209,6 +209,57 @@ article.card{min-width:0}
   .pad{height:240px}
 }
 
+/* ---- 振り向き計算(/app/aim-turn/) ---- */
+.tn-unit{display:grid;grid-template-columns:1fr 96px;gap:8px}
+.tn-hint{margin:10px 0 0}
+.tn-gauge{margin:18px 0 0}
+.tn-gauge[hidden]{display:none}
+.tn-scale{position:relative;height:8px;border-radius:99px;background:linear-gradient(90deg,#FF5A1F 0%,#FF9A6B 20%,#E6E6EA 45%,#9AA3B5 80%,#5B6478 100%);opacity:.95}
+.tn-scale i{position:absolute;top:-3px;bottom:-3px;width:1px;background:rgba(14,15,18,.55)}
+.tn-scale b{position:absolute;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:#fff;border:4px solid var(--ac);box-shadow:0 0 0 3px rgba(14,15,18,.6);transition:left .45s var(--ease)}
+.tn-zones{display:grid;grid-template-columns:20fr 15fr 20fr 25fr 20fr;margin-top:8px;font-size:.7rem;color:#B9BAC0;text-align:center;line-height:1.4}
+.tn-ruler{position:relative;--tn-k:46px;--tn-v:82px;margin-top:18px;padding-top:4px}
+.tn-ruler:empty{display:none}
+.tn-ruler.has-pad{padding-top:26px}
+.tn-bar{display:grid;grid-template-columns:var(--tn-k) 1fr var(--tn-v);align-items:center;height:26px}
+.tn-bar-k{font-family:var(--mono);font-size:.74rem;color:#B9BAC0}
+.tn-bar-t{height:10px;background:rgba(255,255,255,.08);border-radius:2px;overflow:hidden}
+.tn-bar-t i{display:block;height:100%;background:#fff;border-radius:2px;transition:width .45s var(--ease)}
+.tn-bar:last-child .tn-bar-t i,.tn-bar:nth-child(3) .tn-bar-t i{background:var(--ac)}
+.tn-bar.over .tn-bar-t i{background:repeating-linear-gradient(135deg,var(--ac) 0 6px,#FF8A5C 6px 12px)}
+.tn-bar-v{font-family:var(--en);font-weight:800;font-size:.86rem;text-align:right}
+.tn-padline{position:absolute;top:0;bottom:0;border-left:2px dashed #8CCBFF;pointer-events:none}
+.tn-padline span{position:absolute;top:0;left:6px;white-space:nowrap;font-size:.7rem;font-weight:700;color:#8CCBFF}
+.tn-conv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0;border:1px solid var(--ink);border-radius:4px;overflow:hidden;margin:0 0 10px;scroll-margin-top:calc(var(--hh) + 40px)}
+.tn-conv-in{padding:18px 20px;background:var(--paper);border-right:1px solid var(--ink)}
+.tn-conv-out{padding:18px 22px;background:#fff;border-left:6px solid var(--ac);display:flex;flex-direction:column;justify-content:center}
+.tn-conv-k{margin:0;font-weight:800;font-size:.9rem;color:var(--ink)}
+.tn-conv-v{display:flex;align-items:center;gap:14px;margin:2px 0 4px}
+.tn-conv-v span{font-family:var(--en);font-weight:900;font-size:clamp(2.4rem,7vw,3.4rem);line-height:1.05;letter-spacing:-.03em;color:var(--ink);font-variant-numeric:tabular-nums}
+.tn-conv .small{margin:0}
+.tn-swap{align-self:flex-start;margin-top:12px;font:inherit;font-weight:800;font-size:.84rem;padding:7px 14px;border:1px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer}
+.tn-swap:hover{background:var(--ink);color:#fff}
+.app tr.tgt td{background:#FFF7F2;box-shadow:inset 0 -2px 0 var(--ac)}
+.app tr.tgt td:first-child{box-shadow:inset 4px -2px 0 var(--ac)}
+.tn-pick{font:inherit;font-weight:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+.tn-pick:hover{text-decoration-color:var(--ac)}
+.tn-dpinote{margin:-6px 0 10px;color:var(--ac);font-weight:700}
+.tn-dpinote:empty{display:none}
+#dpiTbl small{font-weight:400;color:var(--mute)}
+.share .tn-sub{background:#fff;color:var(--ink)!important;border:1px solid var(--ink)}
+.share .tn-sub:hover{background:var(--ink);color:#fff!important}
+.share{flex-wrap:wrap;margin-bottom:6px}
+.tn-save{margin:0 0 26px}
+@media (max-width:760px){
+  .tn-conv{grid-template-columns:1fr}
+  .tn-conv-in{border-right:0;border-bottom:1px solid var(--ink)}
+  .tn-conv-out{border-left:0;border-top:6px solid var(--ac)}
+  .tn-ruler{--tn-v:70px}
+  .app #tbl th,.app #tbl td{padding:9px 8px}
+  .app #tbl td:first-child{white-space:normal;min-width:7.5em}
+}
+@media (prefers-reduced-motion:reduce){.tn-scale b,.tn-bar-t i{transition:none}}
+
 /* ---- ラグ対策ツール(GearUP Booster / ExitLag) ---- */
 header nav .nav-lag{color:var(--ac)}
 .partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}

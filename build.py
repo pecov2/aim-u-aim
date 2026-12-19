@@ -476,8 +476,8 @@ ACTIVE = set(SECTIONS)   # 記事が1本以上あるセクション(build で決
 
 # AIM UNIVERSITY のツール(app.u-aim.com)。記事の最後に必ず案内し、関係の深い記事では本文の中でも案内する
 TOOLS = [
-    dict(key="turn", name="振り向き計算・感度変換", en="SENSITIVITY", url="/app/aim-turn/", page="aim-turn", title="振り向き計算・感度変換ツール｜VALORANT・CS2・Apexの感度をcm/360で換算", lead="マウスを何cm動かすと何度回るか(cm/360)を計算し、ゲームが変わっても同じ振り向きになる感度に変換します。", obj="crosshair", color="#FF9BC2",
-         desc="DPI とゲーム内感度から振り向き(cm/360)と eDPI を計算。VALORANT・CS2・Apex・OW2・フォートナイト・R6S の間で、同じ振り向きになる感度に変換できます。",
+    dict(key="turn", name="振り向き計算・感度変換", en="SENSITIVITY", url="/app/aim-turn/", page="aim-turn", title="振り向き計算・感度変換ツール｜VALORANT・CS2・Apex・Marvel Rivalsの感度をcm/360で換算", lead="マウスを何cm動かすと1周回るか(cm/360)を計算し、ゲームやDPIが変わっても同じ振り向きになる感度に変換します。15タイトル対応、入れた値はこのブラウザに保存されます。", obj="crosshair", color="#FF9BC2",
+         desc="DPI とゲーム内感度から振り向き(cm/360)と eDPI を計算。VALORANT・CS2・Apex・OW2・Marvel Rivals・フォートナイト・R6S・Deadlock など15タイトルの間で、同じ振り向きになる感度に変換。DPI を変えるときの感度もわかります。",
          words=["感度", "振り向き", "cm/360", "eDPI", "DPI", "センシ", "ローセンシ", "ハイセンシ", "加速"]),
     dict(key="mouse", name="マウス診断", en="MOUSE CHECK", url="/app/mouse/", page="mouse", title="マウス診断(ポーリングレート・チャタリング・DPI実測)", lead="ブラウザの中でマウスの状態を調べます。ポーリングレート、クリックのチャタリング、CPS、実際のDPIを測れます。データはどこにも送信されません。", obj="mouse", color="#8CCBFF",
          desc="ブラウザだけで、ポーリングレート(Hz)・チャタリング(クリックの二重入力)・クリック速度・実際の DPI を測れます。",

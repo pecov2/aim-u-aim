@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="560" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — PPPoE と IPoE の経路(イメージ)</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">混みやすい装置を通るかどうかの違い</text>
+<text x="48" y="150" font-size="28" font-weight="700" fill="#17181C">PPPoE</text>
+<g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+<rect x="48" y="172" width="150" height="72" rx="12" fill="#F4F2EE"/>
+<rect x="250" y="172" width="150" height="72" rx="12" fill="#F4F2EE"/>
+<rect x="452" y="172" width="170" height="72" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="4"/>
+<rect x="674" y="172" width="238" height="72" rx="12" fill="#F4F2EE"/>
+</g>
+<g font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">
+<text x="123" y="217">家</text>
+<text x="325" y="217">NTTの網</text>
+<text x="537" y="217" fill="#FF5A1F">網終端装置</text>
+<text x="793" y="217">ネットへ</text>
+</g>
+<g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round">
+<path d="M202 208 L244 208"/><path d="M234 199 L246 208 L234 217"/>
+<path d="M404 208 L446 208"/><path d="M436 199 L448 208 L436 217"/>
+<path d="M626 208 L668 208"/><path d="M658 199 L670 208 L658 217"/>
+</g>
+<text x="537" y="278" font-size="22" font-weight="700" fill="#FF5A1F" text-anchor="middle">夜に混みやすい</text>
+<line x1="48" y1="312" x2="912" y2="312" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+<text x="48" y="368" font-size="28" font-weight="700" fill="#17181C">IPoE(v6プラスなど)</text>
+<g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+<rect x="48" y="390" width="150" height="72" rx="12" fill="#F4F2EE"/>
+<rect x="250" y="390" width="150" height="72" rx="12" fill="#F4F2EE"/>
+<rect x="452" y="390" width="170" height="72" rx="12" fill="#F4F2EE"/>
+<rect x="674" y="390" width="238" height="72" rx="12" fill="#F4F2EE"/>
+</g>
+<g font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">
+<text x="123" y="435">家</text>
+<text x="325" y="435">NTTの網</text>
+<text x="537" y="435">VNEの設備</text>
+<text x="793" y="435">ネットへ</text>
+</g>
+<g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round">
+<path d="M202 426 L244 426"/><path d="M234 417 L246 426 L234 435"/>
+<path d="M404 426 L446 426"/><path d="M436 417 L448 426 L436 435"/>
+<path d="M626 426 L668 426"/><path d="M658 417 L670 426 L658 435"/>
+</g>
+<text x="48" y="510" font-size="22" fill="#17181C">網終端装置を通らないので、夜でも遅くなりにくい。</text>
+<text x="48" y="542" font-size="20" fill="#6F717A">ただし VNE の設備やその先が混めば遅くなることはある</text>
+</svg>

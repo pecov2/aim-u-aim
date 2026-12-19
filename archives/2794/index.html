@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPoE(v6プラス)とPPPoEの違い｜ゲームのラグとつながらない時の確かめ方｜AIM UNIVERSITY</title>
+<meta name="description" content="夜だけPingが跳ねるならPPPoEの混雑、v6プラスにしてから一部のゲームがつながらないならポートの制限を疑います。IPoEとPPPoEの違い、今の接続方式の確かめ方、困ったときの切り分け順をまとめます。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2794/">
+<meta property="og:title" content="IPoE(v6プラス)とPPPoEの違い｜ゲームのラグとつながらない時の確かめ方｜AIM UNIVERSITY">
+<meta property="og:description" content="夜だけPingが跳ねるならPPPoEの混雑、v6プラスにしてから一部のゲームがつながらないならポートの制限を疑います。IPoEとPPPoEの違い、今の接続方式の確かめ方、困ったときの切り分け順をまとめます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2794/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=99cc5ba9">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "IPoE(v6プラス)とPPPoEの違い｜ゲームのラグとつながらない時の確かめ方", "description": "夜だけPingが跳ねるならPPPoEの混雑、v6プラスにしてから一部のゲームがつながらないならポートの制限を疑います。IPoEとPPPoEの違い、今の接続方式の確かめ方、困ったときの切り分け順をまとめます。", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2794/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "回線", "item": "https://aim.u-aim.com/network/"}, {"@type": "ListItem", "position": 3, "name": "IPoE(v6プラス)とPPPoEの違い｜ゲームのラグとつながらない時の確かめ方", "item": "https://aim.u-aim.com/archives/2794/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  <nav id="gnav" aria-label="メイン"><a href="/pc/">PC設定</a><a href="/fps/">FPS</a><a href="/network/" aria-current="page">回線</a><a href="/device/">デバイス</a><a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/games/" class="nav-games">ゲーム図鑑</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<script>(function(){var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}b.addEventListener("click",function(){t(!h.classList.contains("open"))});h.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){t(false)})});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){t(false);b.focus()}});matchMedia("(min-width:981px)").addEventListener("change",function(m){if(m.matches)t(false)});var a=document.querySelector(".prose");if(a){var f=0,u=function(){f=0;var r=a.getBoundingClientRect(),v=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/Math.max(1,r.height-innerHeight*.5)));h.style.setProperty("--p",v.toFixed(4))};addEventListener("scroll",function(){if(!f){f=1;requestAnimationFrame(u)}},{passive:true});u()}})();</script>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/network/">回線</a></nav>
+  <h1><span class="tseg">IPoE(v6プラス)とPPPoEの違い｜</span><span class="tseg">ゲームのラグとつながらない時の確かめ方</span></h1>
+  <div class="p-meta"><a class="lbl-a" href="/network/"><span class="lbl" data-sec="network">回線</span></a><span>公開 <time datetime="2026-12-19">2026.12.19</time></span><span class="rt">約9分で読めます</span></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<figure class="p-eye cov cv0 cp0" data-sec="network" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2794</span><span class="cov-t" lang="ja">IPoEとPPPoE</span></span></figure><details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-8fe2c8">PPPoE と IPoE の違い</a></li><li class="toc-3"><a href="#h-005f38">IPv4 over IPv6 とは</a></li><li class="toc-2"><a href="#h-427529">v6プラスで「つながらない」が起きる理由</a></li><li class="toc-2"><a href="#h-affd81">今の接続方式を確かめる手順</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-6c5661">つながらない・ラグが残るときの切り分け</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details>
+<div class="prose">
+<p>結論から言うと、光回線で「夜だけ Ping が跳ねる・速度が落ちる」なら、PPPoE 接続の混雑を疑い、IPoE(v6プラスなどの IPv4 over IPv6)に切り替えると改善することがあります。混みやすい装置を通らなくなるためです。</p>
+<p>ただし、IPoE は「Ping そのものが下がる仕組み」ではありません。また v6プラスのような方式では、1つの IPv4 アドレスをほかの利用者と分け合うため、<strong>使えるポートが限られ、一部のゲームやサービスがつながらない</strong>ことがあります。この記事では、2つの方式の違い、自分がどちらでつながっているかの確かめ方、困ったときの切り分け順をまとめます。</p>
+<h2 id="h-8fe2c8">PPPoE と IPoE の違い</h2>
+<p>フレッツ光などの光回線では、家からインターネットに出るまでの道筋が2種類あります。</p>
+<ul>
+<li><strong>PPPoE</strong>: プロバイダーの ID とパスワードで接続する、昔からの方式。NTT の網からプロバイダーへ出る所で「網終端装置」を通ります。</li>
+<li><strong>IPoE</strong>: ID とパスワードを使わず、VNE(仮想通信事業者)と呼ばれる事業者の設備を通ってインターネットへ出る方式。網終端装置を通りません。</li>
+</ul>
+<p>NTT東日本の解説では、PPPoE は網終端装置を経由するため、利用者が集中する時間帯にこの装置が混雑しやすく、速度が落ちることがあると説明されています。IPoE はこの装置を通らないので、混雑(輻輳)が起こりにくい方式です。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2794-1.svg"><svg role="img" aria-label="PPPoE は NTT の網からプロバイダーへ出る所で網終端装置を通り、夜に混みやすい。IPoE は網終端装置を通らず VNE の設備からインターネットへ出る、という経路の違いを比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="560" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — PPPoE と IPoE の経路(イメージ)</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">混みやすい装置を通るかどうかの違い</text>
+<text x="48" y="150" font-size="28" font-weight="700" fill="#17181C">PPPoE</text>
+<g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+<rect x="48" y="172" width="150" height="72" rx="12" fill="#F4F2EE"/>
+<rect x="250" y="172" width="150" height="72" rx="12" fill="#F4F2EE"/>
+<rect x="452" y="172" width="170" height="72" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="4"/>
+<rect x="674" y="172" width="238" height="72" rx="12" fill="#F4F2EE"/>
+</g>
+<g font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">
+<text x="123" y="217">家</text>
+<text x="325" y="217">NTTの網</text>
+<text x="537" y="217" fill="#FF5A1F">網終端装置</text>
+<text x="793" y="217">ネットへ</text>
+</g>
+<g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round">
+<path d="M202 208 L244 208"/><path d="M234 199 L246 208 L234 217"/>
+<path d="M404 208 L446 208"/><path d="M436 199 L448 208 L436 217"/>
+<path d="M626 208 L668 208"/><path d="M658 199 L670 208 L658 217"/>
+</g>
+<text x="537" y="278" font-size="22" font-weight="700" fill="#FF5A1F" text-anchor="middle">夜に混みやすい</text>
+<line x1="48" y1="312" x2="912" y2="312" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+<text x="48" y="368" font-size="28" font-weight="700" fill="#17181C">IPoE(v6プラスなど)</text>
+<g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+<rect x="48" y="390" width="150" height="72" rx="12" fill="#F4F2EE"/>
+<rect x="250" y="390" width="150" height="72" rx="12" fill="#F4F2EE"/>
+<rect x="452" y="390" width="170" height="72" rx="12" fill="#F4F2EE"/>
+<rect x="674" y="390" width="238" height="72" rx="12" fill="#F4F2EE"/>
+</g>
+<g font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">
+<text x="123" y="435">家</text>
+<text x="325" y="435">NTTの網</text>
+<text x="537" y="435">VNEの設備</text>
+<text x="793" y="435">ネットへ</text>
+</g>
+<g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round">
+<path d="M202 426 L244 426"/><path d="M234 417 L246 426 L234 435"/>
+<path d="M404 426 L446 426"/><path d="M436 417 L448 426 L436 435"/>
+<path d="M626 426 L668 426"/><path d="M658 417 L670 426 L658 435"/>
+</g>
+<text x="48" y="510" font-size="22" fill="#17181C">網終端装置を通らないので、夜でも遅くなりにくい。</text>
+<text x="48" y="542" font-size="20" fill="#6F717A">ただし VNE の設備やその先が混めば遅くなることはある</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">混みやすいのは、PPPoE だけが通る網終端装置</p>
+
+<p>注意したいのは、IPoE でも混雑がゼロになるわけではないことです。同じ解説でも、VNE 側の設備やその先の回線が混めば遅くなりうると書かれています。「速くなる」というより、<strong>夜でも遅くなりにくい</strong>と考えるのが正確です。</p>
+<h3 id="h-005f38">IPv4 over IPv6 とは</h3>
+<p>IPoE は、もともと IPv6 の通信のための方式です。ところが、多くのゲームやサイトはいまも IPv4 で動いています。そこで、IPv4 の通信を IPv6 の中に包んで運ぶのが <strong>IPv4 over IPv6</strong> です。「v6プラス」「transix」「クロスパス」「OCN バーチャルコネクト」などは、この仕組みのサービス名です。使うには、対応したルーターと、対応サービスのある契約が必要です。</p>
+<h2 id="h-427529">v6プラスで「つながらない」が起きる理由</h2>
+<p>v6プラス(MAP-E という方式)では、1つの IPv4 アドレスを複数の利用者で分け合い、利用者ごとに使えるポート番号の範囲を割り当てます。ふつうの IPv4 なら約6万5,000のポートを使えますが、分け合うぶん、1人あたりの数は少なくなります。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2794-2.svg"><svg role="img" aria-label="ふつうの IPv4 では1つのアドレスのポートを1軒で使うが、v6プラスなどでは1つのアドレスを複数の家で分け、家ごとに決まった範囲のポートだけを使う、という違いを示した図。家の数とポートの範囲は例" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — IPv4 アドレスとポートの分け方(数は例)</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">アドレスを分け合うと、ポートも分ける</text>
+<text x="48" y="150" font-size="28" font-weight="700" fill="#17181C">ふつうの IPv4</text>
+<rect x="48" y="170" width="300" height="80" rx="12" fill="#17181C"/>
+<text x="198" y="220" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">IPv4 アドレス 1つ</text>
+<g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round"><path d="M352 210 L396 210"/><path d="M386 201 L398 210 L386 219"/></g>
+<rect x="406" y="170" width="506" height="80" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="430" y="206" font-size="24" font-weight="700" fill="#17181C">1軒で全部のポートを使える</text>
+<text x="430" y="236" font-size="20" fill="#6F717A">約6万5,000</text>
+<line x1="48" y1="282" x2="912" y2="282" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+<text x="48" y="338" font-size="28" font-weight="700" fill="#17181C">v6プラスなど(MAP-E)</text>
+<rect x="48" y="358" width="300" height="80" rx="12" fill="#17181C"/>
+<text x="198" y="408" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">IPv4 アドレス 1つ</text>
+<g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round"><path d="M352 398 L396 398"/><path d="M386 389 L398 398 L386 407"/></g>
+<g stroke="#17181C" stroke-width="2">
+<rect x="406" y="358" width="156" height="80" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="4"/>
+<rect x="581" y="358" width="156" height="80" rx="12" fill="#F4F2EE"/>
+<rect x="756" y="358" width="156" height="80" rx="12" fill="#F4F2EE"/>
+</g>
+<g font-size="24" font-weight="700" text-anchor="middle">
+<text x="484" y="394" fill="#FF5A1F">あなた</text>
+<text x="659" y="394" fill="#17181C">家 B</text>
+<text x="834" y="394" fill="#17181C">家 C</text>
+</g>
+<g font-size="20" fill="#6F717A" text-anchor="middle">
+<text x="484" y="424">範囲 A だけ</text>
+<text x="659" y="424">範囲 B だけ</text>
+<text x="834" y="424">範囲 C だけ</text>
+</g>
+<text x="48" y="500" font-size="22" fill="#17181C">ふつうの通信は、割り当てられた範囲で足りることが多い。</text>
+<text x="48" y="536" font-size="22" fill="#17181C">決まったポートを開けたいゲームでは、つながらないことがある。</text>
+<text x="48" y="572" font-size="20" fill="#6F717A">家の数と範囲は説明のための例</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">アドレスを分け合うので、使えるポートの範囲が決まる(数は例)</p>
+
+<p>ここから起きやすい問題は2つです。</p>
+<ol>
+<li><strong>ポートを指定するゲームやサービス</strong>: GMOとくとくBB の FAQ では、v6プラスで使えない場合があるものとして「利用可能なポート番号が制限されているため、オンラインゲームなどの特定のポートを使うサービス」や、「IPv4グローバルアドレスを共有するネットワークでは利用できないサービス」が挙げられています。ポート開放が前提のホスト役や、P2P でつなぐ機能で起きやすい問題です。</li>
+<li><strong>ポートが足りなくなる心配</strong>: ASCII.jp の記事(JPIX 監修)によると、JPIX の調べでは約90%の利用者が割り当てポートの5%ほどしか使っておらず、一般家庭で足りなくなることはまれです。不足しうるのは、学校や施設など家庭の何十倍も通信する場所とされています。</li>
+</ol>
+<p>つまり、ふつうにサーバーへつないで遊ぶ対戦ゲームなら、v6プラスでも問題なく遊べることが多いです。「ルームを立てられない」「フレンドと P2P でつながらない」「NAT の判定が厳しく出る」といった症状が出たときに、ポートの制限を疑います。</p>
+<div class="sc sc-box">
+<p class="sc-title">ポイント</p>
+<p>IPoE で良くなるのは「夜の混雑による遅れ」です。サーバーまでの距離や経路で決まる Ping は、接続方式を変えてもほぼ変わりません。</p>
+</div>
+<h2 id="h-affd81">今の接続方式を確かめる手順</h2>
+<p>まず、自分が PPPoE と IPoE のどちらでつながっているかを確かめます。契約で IPoE を申し込んでいても、ルーターの設定が古いままで、実際は PPPoE で通信していることがあるためです。</p>
+<ol>
+<li><strong>IPv6 のアドレスがあるか見る</strong>: Windows で「ターミナル」(またはコマンドプロンプト)を開き、<code>ipconfig</code> と入力します。使っているアダプターの欄に「IPv6 アドレス」(2400: などで始まるもの)があれば、IPv6 ではつながっています。</li>
+<li><strong>ルーターの管理画面で接続方式を見る</strong>: ブラウザーでルーターの設定画面を開き、「状態」「インターネット」などの欄で、動作モードが「v6プラス」「transix」などになっているか、「PPPoE」のままかを見ます。名前と場所はメーカーで違うので、ルーターの説明書で確かめてください。</li>
+<li><strong>PPPoE の設定が残っていないか見る</strong>: ASCII.jp の記事では、「速くならない」ときにまず確かめることとして、ルーターや PC に前の PPPoE 設定が残っていないか、乗り換え前の事業者の解約が終わっているかが挙げられています。PC の「設定」→「ネットワークとインターネット」→「ダイヤルアップ」に、プロバイダー名の接続が残っていないかも見てください。</li>
+<li><strong>v6プラスの診断を使う</strong>: 同じ記事では、v6プラスを提供する JPNE の診断ページ(kiriwake)で、v6プラス経由でつながっているかを確かめる方法が紹介されています。結果はプロバイダーへの問い合わせにも使えます。</li>
+</ol>
+<p>1 で IPv6 のアドレスがあっても、IPv4 の通信が IPoE を通っているとは限りません。IPv4 も IPoE で運ばれているかは、2 か 4 で確かめます。</p>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<p>IPoE で良くなるのは混雑の時間帯なので、<strong>同じ方法で、昼と夜を比べる</strong>のが確実です。</p>
+<ul>
+<li>ゲーム内の Ping 表示(またはネットグラフ)を、平日の昼と、いつも遅いと感じる夜の時間帯で比べる。</li>
+<li>同じ時間帯に、ブラウザーの速度テストで「遅延」と「速度」を記録する。</li>
+<li>切り替え前に数日ぶんの記録を取っておくと、前と後を比べられます。</li>
+</ul>
+<p>夜だけ遅延が増えていたのが減ったなら、PPPoE の混雑が原因だったと考えられます。昼も夜も同じように Ping が高いなら、接続方式ではなく、サーバーまでの距離や経路、家の中の問題です。家族が動画を見たときだけ跳ねるなら、<a href="/archives/2786/">バッファブロート</a>も疑ってください。</p>
+<a class="lc" href="/archives/2786/"><div class="lc-thumb cov cv1 cp0" data-sec="network" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2786</span><span class="cov-t" lang="ja">混むと遅れる</span></span></div><span class="lc-b"><span class="lc-t">バッファブロートとは?家族の動画やDLでPingが跳ねる原因と調べ方</span><span class="lc-d">速度テストは速いのに、家族が動画を見たりダウンロードしたりするとPingが跳ねるならバッファブロートを疑います。負荷時の遅延を測るテストの使…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-6c5661">つながらない・ラグが残るときの切り分け</h2>
+<p>v6プラスなどにしてから一部のゲームがつながらないときや、ラグが残るときは、次の順で見ていきます。</p>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>ルーターの設定を変える前に、管理画面で今の設定を保存(バックアップ)するか、画面を写真に撮っておいてください。プロバイダーの接続 ID とパスワードの書類も手元に用意します。おかしくなったら、保存した設定を読み込むか、元の動作モード(PPPoE など)に戻します。どうしても戻らないときはルーターを初期化して設定し直します。</p>
+</div>
+<ol>
+<li><strong>ルーターのファームウェアを最新にする</strong>: ASCII.jp の記事では、特定のルーターのファームウェアの不具合で、ゲームがうまく動かなかった例が紹介されています(修正済み)。まずメーカーの更新を当てます。</li>
+<li><strong>ルーターの UPnP を確かめる</strong>: ゲームが自動でポートを開ける仕組みです。たとえば NEC の Aterm には、IPv6 の通信でポートの開け閉めを自動で行う「使って快適ネット(UPnP IPv6連携)」機能があり、ゲーム側が対応していれば、中継サーバー経由だった接続が P2P に変わってつながりやすくなる場合があると説明されています。機能名と有無はメーカーごとに違います。</li>
+<li><strong>ゲームの公式サポートで必要なポートを見る</strong>: ポート開放が必要なゲームかどうかを確かめます。v6プラスでは、割り当てられた範囲の外のポートは開けられません。</li>
+<li><strong>プロバイダーに相談する</strong>: 症状と、手順 3 で調べたポートを伝えます。プロバイダーによっては、PPPoE を併用できたり、固定 IP のサービス(v6プラスの固定IPサービスなど)を用意していたりします。使えるかどうかと料金は契約先で確かめてください。</li>
+<li><strong>経路の問題を疑う</strong>: 接続方式を変えても Ping が高いままなら、サーバーまでの経路が遠回りしている可能性があります。経路が原因なら、<a href="/archives/1474/">GearUP Booster</a> や <a href="/archives/155/">ExitLag</a> を無料体験で比べる方法もあります。効果は環境しだいなので、使う前と後の Ping を比べて決めてください。比べ方は<a href="/lag/">ラグ対策ツールの比較</a>にまとめています。</li>
+</ol>
+<p>パケットが途中で消えている疑いがあるときは、<a href="/archives/2779/">パケットロスの原因と調べ方</a>で場所を切り分けられます。</p>
+<a class="lc" href="/archives/2682/"><div class="lc-thumb cov cv2 cp1" data-sec="network" style="--fs:17;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2682</span><span class="cov-t" lang="ja">MTU</span></span></div><span class="lc-b"><span class="lc-t">MTUとは？ゲームのラグとの関係と、Windowsで値を確かめる・変える手順</span><span class="lc-d">MTU(一度に送れるデータの大きさ)とゲームのラグの関係を解説。多くの環境では初期値の1500のままでよい理由と、pingで適切な値を調べる…</span><span class="lc-more">READ MORE →</span></span></a>
+<aside class="partners-box"><p class="partners-h">ラグ・Ping が気になるなら、経路を変えるツールを試す</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside><h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>PPPoE は網終端装置を通るため夜に混みやすく、IPoE はそこを通らないので「夜でも遅くなりにくい」。サーバーまでの Ping そのものは下がらない。</li>
+<li>v6プラスなどは IPv4 アドレスを分け合うため、ポートを指定するゲームや P2P の機能でつながらないことがある。ふつうの対戦ではまず問題にならない。</li>
+<li>切り替えたら、ルーターの画面で本当に IPoE で通信しているかを確かめ、昼と夜の Ping を比べる。困ったらファームウェア更新、UPnP、プロバイダーへの相談の順で切り分ける。</li>
+</ul>
+</div>
+
+<aside class="lag-series"><p class="ls-k">SERIES · ラグ・Ping 対策</p><p class="ls-h">ラグ・Ping の悩みを、順番に解決する</p><a class="ls-lead" href="/lag/"><b>GearUP Booster と ExitLag の違いと選び方</b><span>2つを比べて、自分に合う方を無料体験で確かめる →</span></a><ul class="ls-list"><li><a href="/archives/1474/"><div class="ls-thumb cov cv0 cp1" data-sec="network" style="--fs:11;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 22L50 50L84 26M50 50L28 82M50 50L80 74M18 22L28 82"/><circle cx="18" cy="22" r="7"/><circle cx="84" cy="26" r="7"/><circle cx="28" cy="82" r="7"/><circle cx="80" cy="74" r="7"/><circle class="f" cx="50" cy="50" r="9"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.1474</span><span class="cov-t" lang="ja">GearUP Booster</span></span></div><span>GearUP Boosterとは?AIRの仕組みと効果が出る環境・出ない環境</span></a></li><li><a href="/archives/155/"><div class="ls-thumb cov cv1 cp0" data-sec="network" style="--fs:17;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.155</span><span class="cov-t" lang="ja">ExitLag</span></span></div><span>ExitLagの使い方と効果｜Pingが下がる仕組みと3日間無料体験の始め方</span></a></li><li><a href="/archives/2763/"><div class="ls-thumb cov cv2 cp0" data-sec="network" style="--fs:9;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 22L50 50L84 26M50 50L28 82M50 50L80 74M18 22L28 82"/><circle cx="18" cy="22" r="7"/><circle cx="84" cy="26" r="7"/><circle cx="28" cy="82" r="7"/><circle cx="80" cy="74" r="7"/><circle class="f" cx="50" cy="50" r="9"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2763</span><span class="cov-t" lang="ja">GearUP Boosterは危険</span></span></div><span>GearUP Boosterは危険？BANされる？運営会社と安全に使う確認ポイント</span></a></li><li><a href="/archives/2777/"><div class="ls-thumb cov cv2 cp0" data-sec="network" style="--fs:9;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M2 60h14l6-30 8 52 8-40 6 18h12l5-26 7 44 6-18h24"/><circle class="f" cx="64" cy="34" r="4"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2777</span><span class="cov-t" lang="ja">Apex LegendsのラグとPing</span></span></div><span>Apex LegendsのラグとPingを下げる方法｜データセンター選びと原因の見分け方</span></a></li><li><a href="/archives/2778/"><div class="ls-thumb cov cv1 cp0" data-sec="network" style="--fs:7.6;--fl:6.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2778</span><span class="cov-t" lang="ja">VALORANTのPingが高い・パケットロス</span></span></div><span>VALORANTのPingが高い・パケットロスが出るときの対処法と原因の見分け方</span></a></li><li><a href="/archives/2779/"><div class="ls-thumb cov cv0 cp0" data-sec="network" style="--fs:9;--fl:6.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2779</span><span class="cov-t" lang="ja">パケットロスの原因と調べ方</span></span></div><span>パケットロスの原因と調べ方｜pingとpathpingで場所を切り分けて直す方法</span></a></li></ul></aside>
+
+
+<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/hz/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>Hz 比較(リフレッシュレート)</b><span>60Hz と 240Hz の違いを目で見る</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/keyboard/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-110" y="-44" width="220" height="90" rx="6" fill="#FFFFFF"/><rect x="-94" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-70" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-46" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-22" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="2" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="26" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="50" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="74" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-94" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-70" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-46" y="-4" width="16" height="13" rx="2" fill="#FF5A1F"/><rect x="-22" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="2" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="26" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="50" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="74" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-94" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-70" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="50" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="74" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-46" y="18" width="88" height="13" rx="2" fill="#FFFFFF"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>キーボード診断</b><span>同時押し・チャタリング・入力をテスト</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/aim-turn/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle r="76" fill="#FFFFFF"/><circle r="46"/><path d="M0 -98v40M0 58v40M-98 0h40M58 0h40"/><circle r="7" fill="#FF5A1F" stroke="none"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>振り向き計算・感度変換</b><span>ゲームが変わっても同じ振り向きにする</span></span><span class="tt-go">OPEN</span></a></div></aside>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://business.ntt-east.co.jp/column/service/flets-hikari/ipv6_ipoe.html" rel="noopener" target="_blank">IPoEとは?PPPoEやIPv6、IPv4との違いを比較(NTT東日本)</a></li><li><a href="https://gmobb.jp/lp/flets_v6plus/faq/" rel="noopener" target="_blank">v6プラス よくあるご質問(GMOとくとくBB)</a></li><li><a href="https://aterm.jp/function/3000d4ax/guide/upnp_ipv6.html" rel="noopener" target="_blank">使って快適ネット(UPnP IPv6連携)機能(NEC Aterm)</a></li><li><a href="https://ascii.jp/elem/000/004/119/4119250/" rel="noopener" target="_blank">続・v6プラスの“怪しいウワサ”は本当か? ファクトチェック(ASCII.jp)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/category/回線/">回線</a><a href="/archives/tag/回線/">#回線</a><a href="/archives/tag/競技fps/">#競技FPS</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-8fe2c8">PPPoE と IPoE の違い</a></li><li class="toc-3"><a href="#h-005f38">IPv4 over IPv6 とは</a></li><li class="toc-2"><a href="#h-427529">v6プラスで「つながらない」が起きる理由</a></li><li class="toc-2"><a href="#h-affd81">今の接続方式を確かめる手順</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-6c5661">つながらない・ラグが残るときの切り分け</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+<section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい</span></span></h2></div></div><div class="grid grid-3"><article class="card" data-sec="network"><a class="card-a" href="/archives/155/"><div class="thumb cov cv1 cp0" data-sec="network" style="--fs:17;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.155</span><span class="cov-t" lang="ja">ExitLag</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2023-04-28">2023.04.28</time></div><h3 class="card-t">ExitLagの使い方と効果｜Pingが下がる仕組みと3日間無料体験の始め方</h3></div></a></article><article class="card" data-sec="network"><a class="card-a" href="/archives/2394/"><div class="thumb cov cv1 cp0" data-sec="network" style="--fs:9;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2394</span><span class="cov-t" lang="ja"><span class="nw">hi-ho</span> ひかり with games</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2024-06-24">2024.06.24</time></div><h3 class="card-t">hi-ho ひかり with gamesとは：専用帯域の仕組みと料金、向いている人</h3></div></a></article><article class="card" data-sec="network"><a class="card-a" href="/archives/2589/"><div class="thumb cov cv2 cp1" data-sec="network" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2589</span><span class="cov-t" lang="ja">VPNとGPN</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2024-12-23">2024.12.23</time></div><h3 class="card-t">VPNとGPNの違い｜ゲームのPingを下げたいときに選ぶべきはどっち？</h3></div></a></article><article class="card" data-sec="network"><a class="card-a" href="/archives/2575/"><div class="thumb cov cv2 cp1" data-sec="network" style="--fs:17;--fl:3.4" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2575</span><span class="cov-t" lang="ja">WTFast</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2024-12-23">2024.12.23</time></div><h3 class="card-t">WTFastとは？GPNでPingが下がる仕組みと、効く人・効かない人</h3></div></a></article><article class="card" data-sec="network"><a class="card-a" href="/archives/2759/"><div class="thumb cov cv0 cp0" data-sec="network" style="--fs:9;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 22L50 50L84 26M50 50L28 82M50 50L80 74M18 22L28 82"/><circle cx="18" cy="22" r="7"/><circle cx="84" cy="26" r="7"/><circle cx="28" cy="82" r="7"/><circle cx="80" cy="74" r="7"/><circle class="f" cx="50" cy="50" r="9"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2759</span><span class="cov-t" lang="ja">Pingは低いのに撃ち負ける</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2025-05-23">2025.05.23</time></div><h3 class="card-t">Pingは低いのに撃ち負ける？回線遅延とPCの遅延の違いと見直し方</h3></div></a></article><article class="card" data-sec="network"><a class="card-a" href="/archives/2763/"><div class="thumb cov cv2 cp0" data-sec="network" style="--fs:9;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 22L50 50L84 26M50 50L28 82M50 50L80 74M18 22L28 82"/><circle cx="18" cy="22" r="7"/><circle cx="84" cy="26" r="7"/><circle cx="28" cy="82" r="7"/><circle cx="80" cy="74" r="7"/><circle class="f" cx="50" cy="50" r="9"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2763</span><span class="cov-t" lang="ja">GearUP Boosterは危険</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2025-08-12">2025.08.12</time></div><h3 class="card-t">GearUP Boosterは危険？BANされる？運営会社と安全に使う確認ポイント</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>TOOLS</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/hz/">Hz 比較(リフレッシュレート)</a></li><li><a href="/app/pc/">CPU・GPU 性能表と相性チェック</a></li><li><a href="/app/mouse-compare/">マウス比較(形・スペック・似たマウス)</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/pad/">マウスパッド比較・診断</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2026 AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>
+<script>
+/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
+  document.body.appendChild(c);
+  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
+  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
+  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
+  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
+    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
+    var t=e.target.closest?e.target:null;
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
+    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
+  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
+  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
+})();
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+})();
+</script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — IPv4 アドレスとポートの分け方(数は例)</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">アドレスを分け合うと、ポートも分ける</text>
+<text x="48" y="150" font-size="28" font-weight="700" fill="#17181C">ふつうの IPv4</text>
+<rect x="48" y="170" width="300" height="80" rx="12" fill="#17181C"/>
+<text x="198" y="220" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">IPv4 アドレス 1つ</text>
+<g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round"><path d="M352 210 L396 210"/><path d="M386 201 L398 210 L386 219"/></g>
+<rect x="406" y="170" width="506" height="80" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="430" y="206" font-size="24" font-weight="700" fill="#17181C">1軒で全部のポートを使える</text>
+<text x="430" y="236" font-size="20" fill="#6F717A">約6万5,000</text>
+<line x1="48" y1="282" x2="912" y2="282" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+<text x="48" y="338" font-size="28" font-weight="700" fill="#17181C">v6プラスなど(MAP-E)</text>
+<rect x="48" y="358" width="300" height="80" rx="12" fill="#17181C"/>
+<text x="198" y="408" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">IPv4 アドレス 1つ</text>
+<g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round"><path d="M352 398 L396 398"/><path d="M386 389 L398 398 L386 407"/></g>
+<g stroke="#17181C" stroke-width="2">
+<rect x="406" y="358" width="156" height="80" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="4"/>
+<rect x="581" y="358" width="156" height="80" rx="12" fill="#F4F2EE"/>
+<rect x="756" y="358" width="156" height="80" rx="12" fill="#F4F2EE"/>
+</g>
+<g font-size="24" font-weight="700" text-anchor="middle">
+<text x="484" y="394" fill="#FF5A1F">あなた</text>
+<text x="659" y="394" fill="#17181C">家 B</text>
+<text x="834" y="394" fill="#17181C">家 C</text>
+</g>
+<g font-size="20" fill="#6F717A" text-anchor="middle">
+<text x="484" y="424">範囲 A だけ</text>
+<text x="659" y="424">範囲 B だけ</text>
+<text x="834" y="424">範囲 C だけ</text>
+</g>
+<text x="48" y="500" font-size="22" fill="#17181C">ふつうの通信は、割り当てられた範囲で足りることが多い。</text>
+<text x="48" y="536" font-size="22" fill="#17181C">決まったポートを開けたいゲームでは、つながらないことがある。</text>
+<text x="48" y="572" font-size="20" fill="#6F717A">家の数と範囲は説明のための例</text>
+</svg>

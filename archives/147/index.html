@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>hidusbfの使い方｜Windows 11でポーリングレートを上げる手順と戻し方｜AIM UNIVERSITY</title>
-<meta name="description" content="hidusbfでマウスのポーリングレートを1000Hzなどに上げる手順を、公式GitHubに沿って解説。Windows 11で使う条件、メモリ整合性との関係、上がったかの確かめ方、外す順番と戻し方もまとめます。">
+<title>hidusbfの使い方｜Windows 11で1000Hzに上げる手順と戻し方｜AIM UNIVERSITY</title>
+<meta name="description" content="hidusbfでマウスのポーリングレートを上げる手順を公式GitHubに沿って解説。NOPATCH版の選び方、Full SpeedかLow Speedかの見分け方、上がらないときの直し方、安全な戻し方までわかります。">
 <meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
 <link rel="canonical" href="https://aim.u-aim.com/archives/147/">
-<meta property="og:title" content="hidusbfの使い方｜Windows 11でポーリングレートを上げる手順と戻し方｜AIM UNIVERSITY">
-<meta property="og:description" content="hidusbfでマウスのポーリングレートを1000Hzなどに上げる手順を、公式GitHubに沿って解説。Windows 11で使う条件、メモリ整合性との関係、上がったかの確かめ方、外す順番と戻し方もまとめます。">
+<meta property="og:title" content="hidusbfの使い方｜Windows 11で1000Hzに上げる手順と戻し方｜AIM UNIVERSITY">
+<meta property="og:description" content="hidusbfでマウスのポーリングレートを上げる手順を公式GitHubに沿って解説。NOPATCH版の選び方、Full SpeedかLow Speedかの見分け方、上がらないときの直し方、安全な戻し方までわかります。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://aim.u-aim.com/archives/147/">
 <meta property="og:site_name" content="AIM UNIVERSITY">
@@ -23,11 +23,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=3dbd6830">
+<link rel="stylesheet" href="/assets/style.css?v=9620344e">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "hidusbfの使い方｜Windows 11でポーリングレートを上げる手順と戻し方", "description": "hidusbfでマウスのポーリングレートを1000Hzなどに上げる手順を、公式GitHubに沿って解説。Windows 11で使う条件、メモリ整合性との関係、上がったかの確かめ方、外す順番と戻し方もまとめます。", "datePublished": "2023-04-26", "dateModified": "2026-12-13", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/147/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/04/Desktop-Screenshot-2023.04.26-14.18.55.82-1.png"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "PC設定", "item": "https://aim.u-aim.com/pc/"}, {"@type": "ListItem", "position": 3, "name": "hidusbfの使い方｜Windows 11でポーリングレートを上げる手順と戻し方", "item": "https://aim.u-aim.com/archives/147/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "VALORANT などのアンチチートで問題になりませんか？", "acceptedAnswer": {"@type": "Answer", "text": "hidusbf の公式の説明には、アンチチートについての記載がありません。各ゲームがどう扱うかも、公式の情報は見つかりませんでした。また、Riot Games は、VALORANT などのアンチチート(Vanguard)が環境によってメモリ整合性などの Windows のセキュリティ機能を有効にするよう求めることがある、と案内しています。メモリ整合性が有効だと、手を加えた版は使えません。不安なら、ポーリングレートを本体やソフトで変えられるマウスを使うのが確実です。"}}, {"@type": "Question", "name": "ゲーミングマウスでも入れたほうがいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "メーカーのソフトで 1000Hz 以上を選べるなら、入れる必要はありません。ポーリングレート以外に、センサーの性能や LOD も操作感に関わります。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "hidusbfの使い方｜Windows 11で1000Hzに上げる手順と戻し方", "description": "hidusbfでマウスのポーリングレートを上げる手順を公式GitHubに沿って解説。NOPATCH版の選び方、Full SpeedかLow Speedかの見分け方、上がらないときの直し方、安全な戻し方までわかります。", "datePublished": "2023-04-26", "dateModified": "2026-12-19", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/147/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/04/Desktop-Screenshot-2023.04.26-14.18.55.82-1.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "PC設定", "item": "https://aim.u-aim.com/pc/"}, {"@type": "ListItem", "position": 3, "name": "hidusbfの使い方｜Windows 11で1000Hzに上げる手順と戻し方", "item": "https://aim.u-aim.com/archives/147/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "VALORANT などのアンチチートで問題になりませんか？", "acceptedAnswer": {"@type": "Answer", "text": "hidusbf の README には各ゲームでの扱いの記載がなく、ゲーム側の公式の情報も見つかりませんでした。Riot Games は、Vanguard が環境によってメモリ整合性やセキュアブートなどを有効にするよう求めることがある、と案内しています。メモリ整合性がオンだと手を加える版は動かないので、使うなら NOPATCH 版だけにしてください。不安なら、メーカーのソフトでポーリングレートを変えられるマウスが確実です。"}}, {"@type": "Question", "name": "ゲーミングマウスでも入れたほうがいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "メーカーのソフトで 1000Hz 以上を選べるなら、入れる必要はありません。操作感には、ポーリングレートのほかセンサーの性能や LOD も関わります。"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
@@ -40,75 +40,168 @@
 <div class="in p-layout"><article class="post p-col">
 <div class="p-head">
   <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/pc/">PC設定</a></nav>
-  <h1><span class="tseg">hidusbfの使い方｜</span><span class="tseg">Windows 11でポーリングレートを上げる手順と戻し方</span></h1>
-  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC設定</span></a><span>公開 <time datetime="2023-04-26">2023.04.26</time></span><span>更新 <time datetime="2026-12-13">2026.12.13</time></span><span class="rt">約9分で読めます</span></div>
+  <h1><span class="tseg">hidusbfの使い方｜</span><span class="tseg">Windows 11で1000Hzに上げる手順と戻し方</span></h1>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC設定</span></a><span>公開 <time datetime="2023-04-26">2023.04.26</time></span><span>更新 <time datetime="2026-12-19">2026.12.19</time></span><span class="rt">約12分で読めます</span></div>
 </div>
 <div class="p-wrap"><div class="p-main">
 <figure class="p-eye cov cv1 cp0" data-sec="pc" style="--fs:17;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.147</span><span class="cov-t" lang="ja">hidusbf</span></span></figure>
 <div class="prose">
-<p>結論から言うと、hidusbf が役に立つのは「メーカーのソフトではポーリングレートを上げられない、古いマウスやキーボード」を使っている場合です。今のゲーミングマウスの多くは、メーカーのソフトや本体のボタンで 1000Hz 以上に設定できるので、まずはそちらを確かめてください。</p>
-<p>hidusbf は Windows 11 でも使えます。ただし、古い安価なマウスに多い Low Speed の機器では Windows の守り(メモリ整合性)を切る必要があり、その使い方はおすすめしません。また、USB のドライバーを差し込んで動くツールなので、手順をまちがえるとマウスが動かなくなることがあります。この記事では、公式の GitHub に書かれている手順に沿って、入れ方・確かめ方・元に戻し方を説明します。</p>
-<details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-1bb73d">ポーリングレートとhidusbfの仕組み</a></li><li class="toc-2"><a href="#h-bf4513">使う前に確かめること</a></li><li class="toc-3"><a href="#h-65bd53">メーカーのソフトで変えられないか</a></li><li class="toc-3"><a href="#h-3d70e1">機器の種類(Full Speed と Low Speed)</a></li><li class="toc-3"><a href="#h-e7b57c">Windows 11 で使えるか</a></li><li class="toc-3"><a href="#h-3cd971">メモリ整合性との関係</a></li><li class="toc-2"><a href="#h-6a1898">hidusbfの入れ方と設定の手順</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-3"><a href="#h-541b1f">何Hzまで上げられるか</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-3"><a href="#h-31ffa4">hidusbfを外す手順</a></li><li class="toc-3"><a href="#h-9dc6aa">マウスが動かなくなった</a></li><li class="toc-2"><a href="#h-6adf0d">よくある質問</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-1bb73d">ポーリングレートとhidusbfの仕組み</h2>
-<p>ポーリングレートは、PC が USB 機器に「新しい入力はある？」と問い合わせる回数です。125Hz なら 8ms ごと、1000Hz なら 1ms ごとに位置やボタンの情報を受け取ります。間隔が短いほど、マウスを動かしてから PC に伝わるまでの待ち時間が短くなり、カーソルの動きも細かくなります。</p>
-<p>ただし、差が大きいのは 125Hz から 500Hz・1000Hz に上げたときです。すでに 1000Hz で動いているマウスを、さらに上げたときの差は小さくなります。また、問い合わせが増えるぶん CPU の処理も増えるので、環境によってはかえってカクつくこともあります。</p>
-<p>hidusbf は、Windows の USB の仕組みに小さなドライバー(フィルター)を挟み込み、選んだ機器だけ問い合わせの間隔を変えるツールです。ほかの USB 機器には影響しません。</p>
-<a class="lc" href="/archives/1392/"><span class="lc-label">USBポートの選び方はこちら</span><div class="lc-thumb cov cv1 cp1" data-sec="pc" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="24" y="24" width="52" height="52" rx="4"/><rect class="f" x="40" y="40" width="20" height="20" rx="2"/><path d="M30 24V8M30 76v16M24 30H8M76 30h16"/><path d="M40 24V8M40 76v16M24 40H8M76 40h16"/><path d="M50 24V8M50 76v16M24 50H8M76 50h16"/><path d="M60 24V8M60 76v16M24 60H8M76 60h16"/><path d="M70 24V8M70 76v16M24 70H8M76 70h16"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1392</span><span class="cov-t" lang="ja">USBポート</span></span></div><span class="lc-b"><span class="lc-t">USBポートの選び方｜マウスは2.0と3.0どっち？5Gbps・10Gbpsの違いと挿し方</span><span class="lc-d">ゲーミングマウスは USB 2.0 と 3.0 のどちらに挿しても速さは同じで、大事なのは背面への直結です。5Gbps・10Gbps など今…</span><span class="lc-more">READ MORE →</span></span></a>
-<h2 id="h-bf4513">使う前に確かめること</h2>
-<h3 id="h-65bd53">メーカーのソフトで変えられないか</h3>
-<p>ゲーミングマウスやキーボードは、メーカーのソフトや本体の切り替えボタンでポーリングレートを選べるものがほとんどです。メーカーの設定で足りるなら、hidusbf を入れる必要はありません。ドライバーを差し込まないぶん、トラブルも起きにくくなります。</p>
-<h3 id="h-3d70e1">機器の種類(Full Speed と Low Speed)</h3>
-<p>公式の説明では、USB の「Full Speed」で動く機器は、Windows のファイルに手を加えないドライバー(NOPATCH フォルダーの版)で、いつでも上げられるとされています。一方、古い安価なマウスに多い「Low Speed」の機器は、USB のドライバーに手を加える版が必要になる場合があり、Microsoft 以外の USB ドライバーが入った環境では上がらないこともあります。</p>
-<h3 id="h-e7b57c">Windows 11 で使えるか</h3>
-<p>公式の GitHub では、Windows 10 / 11(64ビット版を含む)が対応 OS に挙がっています。更新履歴によると、ドライバーには 2016年からカーネルモードの署名が付いていて、64ビット版でもテストモードは要りません。セキュアブートについても、2024年の版で「もう問題にならないはず」と説明されています。2026年12月時点で、更新履歴のいちばん新しい項目は 2025年11月5日のものです。</p>
-<p>Full Speed の機器を NOPATCH 版で上げるだけなら、Windows のファイルに手を加えません。2025年の更新では、NOPATCH の64ビット版がメモリ整合性の条件に合うよう作り直されたと書かれています。</p>
-<h3 id="h-3cd971">メモリ整合性との関係</h3>
-<p>一方、USB のドライバーに手を加える版を最近の Windows 10(64ビット)や Windows 11 で使うには、Windows セキュリティの「メモリ整合性」をオフにする必要がある、と公式に書かれています。メモリ整合性は、悪意のあるドライバーから Windows の中心部分を守る機能です。</p>
-<div class="sc sc-attention">
-<p class="sc-title">注意</p>
-<p>メモリ整合性をオフにすると、PC の守りが弱くなります。この記事ではおすすめしません。Low Speed の機器で上がらない場合は、ポーリングレートを選べるマウスに買い替えるほうが安全で確実です。また、Microsoft は2026年10月の更新から、対応する PC で更新中にメモリ整合性を有効にできるようにしています。有効になれば、手を加えた版は読み込まれなくなります。</p>
+<p>結論から言うと、Windows 11 で hidusbf を使うなら、<strong>NOPATCH 版のドライバーで Full Speed の機器を上げる</strong>使い方だけにしてください。これなら Windows のファイルに手を加えず、メモリ整合性もオンのまま使えます。</p>
+<p>一方、Low Speed の機器を上げる場合や、2000Hz 以上にする場合は「USB のドライバーに手を加える版」が必要です。公式の説明どおり、この版はメモリ整合性をオフにしないと動きません。PC の守りが弱くなるのでおすすめせず、その場合はメーカーのソフトでポーリングレートを選べるマウスに替えるほうが確実です。</p>
+<p>この記事では、どの版を使うかの判断、手順、上がったかの確かめ方、上がらないときの直し方、元に戻す方法を、公式 GitHub(LordOfMice/hidusbf)の README と配布ファイルに沿って説明します。</p>
+<div class="sc sc-box">
+<p class="sc-title">30秒で判断</p>
+<ul>
+<li>メーカーのソフトや本体のボタンで 1000Hz を選べる → hidusbf は要りません</li>
+<li>古いマウスで、hidusbf の「Copy IDs」に出る BusSpeed が Full → NOPATCH 版で試す価値があります</li>
+<li>BusSpeed が Low、または 2000〜8000Hz にしたい → 手を加える版が必要です。Windows 11 ではメモリ整合性をオフにしないと動かないため、マウスの買い替えをおすすめします</li>
+</ul>
 </div>
-<p>なお、以前の記事で紹介していた「レジストリに値を追加してセキュアブートのまま使う」方法は、効果と安全性を確かめられないため削除しました。</p>
-<h2 id="h-6a1898">hidusbfの入れ方と設定の手順</h2>
+<details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-82b9ea">hidusbfとは・ポーリングレートが上がる仕組み</a></li><li class="toc-2"><a href="#h-da186c">使う版の選び方(NOPATCH版と手を加える版)</a></li><li class="toc-3"><a href="#h-8613d5">Full Speed か Low Speed かの見分け方</a></li><li class="toc-3"><a href="#h-794224">Windows 11・セキュアブートの今の状況</a></li><li class="toc-2"><a href="#h-800dc9">hidusbfの入れ方と設定の手順(NOPATCH版)</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c75b4a">2000〜8000Hzにしたいとき</a></li><li class="toc-2"><a href="#h-6e0695">上がらないときの直し方</a></li><li class="toc-2"><a href="#h-f72c31">元に戻す方法</a></li><li class="toc-3"><a href="#h-15b151">マウスが動かなくなったとき</a></li><li class="toc-3"><a href="#h-c8ab2d">外したあとにメモリ整合性を確かめる</a></li><li class="toc-2"><a href="#h-6adf0d">よくある質問</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-82b9ea">hidusbfとは・ポーリングレートが上がる仕組み</h2>
+<p>ポーリングレートは、PC が USB 機器に入力を問い合わせる回数です。125Hz なら 8ms ごと、1000Hz なら 1ms ごとに位置やボタンの情報を受け取ります。間隔が短いほど、動かしてから PC に伝わるまでの待ち時間が減り、カーソルの動きも細かくなります。</p>
+<p>差がはっきり出るのは 125Hz から 500Hz・1000Hz に上げたときです。すでに 1000Hz で動いているマウスをさらに上げても、体感できる差は小さくなります。問い合わせが増えるぶん CPU の処理も増えるため、環境によってはかえってカクつくこともあります。</p>
+<p>hidusbf は、Windows の USB の仕組みに小さなフィルタードライバーを挟み、選んだ機器だけ問い合わせの間隔を変えるツールです。公式の説明では、ほかの USB 機器には影響しないとされています。</p>
+<a class="lc" href="/archives/1392/"><div class="lc-thumb cov cv1 cp1" data-sec="pc" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="24" y="24" width="52" height="52" rx="4"/><rect class="f" x="40" y="40" width="20" height="20" rx="2"/><path d="M30 24V8M30 76v16M24 30H8M76 30h16"/><path d="M40 24V8M40 76v16M24 40H8M76 40h16"/><path d="M50 24V8M50 76v16M24 50H8M76 50h16"/><path d="M60 24V8M60 76v16M24 60H8M76 60h16"/><path d="M70 24V8M70 76v16M24 70H8M76 70h16"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1392</span><span class="cov-t" lang="ja">USBポート</span></span></div><span class="lc-b"><span class="lc-label">USBポートの選び方はこちら</span><span class="lc-t">USBポートの選び方｜マウスは2.0と3.0どっち？5Gbps・10Gbpsの違いと挿し方</span><span class="lc-d">ゲーミングマウスは USB 2.0 と 3.0 のどちらに挿しても速さは同じで、大事なのは背面への直結です。5Gbps・10Gbps など今…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-da186c">使う版の選び方(NOPATCH版と手を加える版)</h2>
+<p>hidusbf.zip には、ドライバーが大きく2種類入っています。違いは「Windows の USB ドライバーに手を加えるかどうか」です。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>版</th>
+<th>使う場面(公式の説明)</th>
+<th>Windows 11 でメモリ整合性オンのまま</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NOPATCH 版</td>
+<td>Full Speed の機器を上げる・どの機器でも下げる</td>
+<td>使える(2025年4月の更新で対応)</td>
+</tr>
+<tr>
+<td>手を加える版(1kHz)</td>
+<td>Low Speed の機器を上げる</td>
+<td>使えない</td>
+</tr>
+<tr>
+<td>手を加える版(2kHz-4kHz・4kHz-8kHz)</td>
+<td>2000〜8000Hz にする</td>
+<td>使えない</td>
+</tr>
+</tbody>
+</table></div>
+<p>公式の README には、最近の Windows 10(64ビット)と Windows 11 で手を加える版を読み込むには、メモリ整合性をオフにする必要があると書かれています。メモリ整合性は、悪意のあるドライバーから Windows の中心部分を守る機能です。</p>
+<p>注意したいのは、zip を展開したままの状態では、手を加える版(1kHz)が使われる配置になっていることです。NOPATCH 版を使うには、後の手順で説明する「nopatch.cmd」を先に実行します。</p>
+<h3 id="h-8613d5">Full Speed か Low Speed かの見分け方</h3>
+<p>hidusbf の設定画面(Setup.exe)で機器の行を選び、「Copy IDs」を押すと、その機器の情報がクリップボードにコピーされます。メモ帳に貼り付けて「BusSpeed:」の行を見てください。Full なら Full Speed、Low なら Low Speed の機器です。</p>
+<p>もう1つの目印は、Rate で値を選んだときに「Overclocking to higher USB Speed Class」で始まる確認が出るかどうかです。これは機器の速度の区分を超えて上げようとしているときの表示で、多くの場合は手を加える版が必要だと説明されています。NOPATCH 版のままこの確認が出たら、その値には上がらない可能性が高いと考えてください。</p>
+<h3 id="h-794224">Windows 11・セキュアブートの今の状況</h3>
+<p>公式の README では、Windows 10 / 11(64ビット版を含む)が対応 OS に挙がっています。作者が動作を確かめた一覧に入っている Windows 11 は 22H2 です。</p>
+<p>更新履歴によると、2024年7月から Microsoft の署名(Attestation Signing)付きのドライバーになり、セキュアブートは「もう問題にならないはず」とされています。2025年4月には、NOPATCH の64ビット版がメモリ整合性の条件に合うよう作り直されました。2026年12月時点で、更新履歴のいちばん新しい項目は 2026年10月3日のものです。中身は別の作者による xHCI ドライバー(xhci98)への対応で、Windows 11 での使い方は変わっていません。</p>
 <div class="sc sc-attention">
 <p class="sc-title">注意</p>
-<p>hidusbf はドライバーを追加するツールです。始める前に、Windows の「復元ポイントの作成」で復元ポイントを作っておいてください。また、作業中にマウスが動かなくなっても操作できるよう、キーボードを USB の別のポートにつないでおくと安心です。</p>
+<p>メモリ整合性をオフにする使い方はおすすめしません。Microsoft は 2026年10月28日の更新(KB5127936)から、対応する PC では、これまでのユーザーや管理者の選択を考慮しながら、更新中にメモリ整合性を有効にできるようにしています。オンになれば、手を加える版は読み込まれなくなります。</p>
+</div>
+<h2 id="h-800dc9">hidusbfの入れ方と設定の手順(NOPATCH版)</h2>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>hidusbf はドライバーを追加するツールです。始める前に、Windows の「復元ポイントの作成」で復元ポイントを作ってください。作業中にマウスが動かなくなっても操作できるよう、キーボードもつないでおきます。</p>
 </div>
 <ol>
-<li>配布元の GitHub(LordOfMice/hidusbf)を開き、最新のファイル一式をダウンロードします。名前の似た別サイトの配布物は使わないでください。</li>
-<li>ZIP を展開します。SETUP.EXE と同じフォルダーに、.INF や .SYS のファイルがそろっている必要があります。</li>
-<li>SETUP.EXE を右クリックして「管理者として実行」を選びます。</li>
-<li>「Install Service」を押します。処理は一瞬で終わるので、画面がほとんど変わらなくても問題ありません。</li>
-<li>一覧から、ポーリングレートを変えたい機器の行を選びます。</li>
+<li>公式の GitHub(LordOfMice/hidusbf)を開き、リポジトリにある hidusbf.zip をダウンロードします。名前の似た別サイトの配布物は使わないでください。</li>
+<li>zip をすべて展開します。zip の中から直接起動すると、補助のファイルが読めずに失敗することがあります。</li>
+<li>展開した DRIVER フォルダーの「nopatch.cmd」をダブルクリックします。NOPATCH 版のドライバーが、使われる場所にコピーされます。</li>
+<li>同じフォルダーの Setup.exe を右クリックし、「管理者として実行」を選びます。</li>
+<li>「Install Service」を押します。処理は一瞬で終わるので、画面が変わらなくても問題ありません。</li>
+<li>一覧から、ポーリングレートを変えたいマウスの行を選びます。</li>
 <li>「Filter On Device」にチェックを入れ、「Filter?」の欄が「Yes」になったことを確かめます。</li>
-<li>「Rate」から目的の値(例: 1000)を選び、「Restart」を押します。</li>
+<li>「Rate」で目的の値(例: 1000)を選び、「Restart」を押します。</li>
 </ol>
 <p><img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2023/04/Desktop-Screenshot-2023.04.26-15.15.44.64-1024x508.png.webp" /></p>
-<p class="cap">hidusbf の設定画面。機器を選んで「Filter On Device」にチェックを入れる</p>
+<p class="cap">hidusbf の設定画面。機器を選んで「Filter On Device」にチェックを入れ、Rate を選んで Restart を押す</p>
 
-<p>マウスとキーボードが一体になった無線レシーバーなど、1つの USB 機器に複数の役割がある場合は、設定がまとめて変わることがあります。</p>
+<p>以前に手を加える版で入れていた場合は、先に「元に戻す方法」の手順でサービスまで外してから、手順3から入れ直してください。</p>
+<p>無線レシーバーなど1つの USB 機器に複数の役割がある場合は、「Process Parent」にチェックを入れると設定できます。ただし公式の説明どおり、マウスだけでなく、その機器のすべての機能の値が変わります。</p>
 <h2 id="h-34b440">効果の確かめ方</h2>
-<p>設定したら、本当にその値で動いているかを確かめます。公式の説明では、Mouse Rate Checker のような計測ツールを使うよう案内されています。マウスを円を描くように動かし続けて、表示される値が設定に近いかを見ます。</p>
-<p>値が変わっていない場合は、次の順に試してください。</p>
+<p>設定したら、本当にその値で動いているかを測ります。公式の README では、Mouse Rate Checker などのツールで確かめるよう案内されています。ソフトを入れたくなければ、ブラウザで測れる当サイトの<a href="/app/mouse/">マウス診断</a>も使えます。どちらも、マウスを円を描くように動かし続けて、表示される値が設定に近いかを見ます。</p>
+<p>値が変わっていないときは、公式の案内に沿って次の順に試してください。</p>
 <ol>
 <li>マウスを抜き差しする</li>
-<li>デバイスマネージャーで、そのマウスを「無効」にしてから「有効」に戻す</li>
+<li>デバイスマネージャーで、そのマウスを無効にしてから有効に戻す</li>
 <li>PC を再起動する</li>
 </ol>
-<p>それでも 125Hz から上がらない場合は、その機器では上げられない可能性があります。公式の説明では、その場合はいったん 31Hz や 62Hz に下げて、変化するかを確かめる方法が紹介されています。下げられるなら、フィルター自体は効いています。</p>
-<p>ゲームでの差を見るときは、同じ射撃場で同じ動きを繰り返して比べます。1000Hz 以上どうしの差は体感しにくいので、カクつきが出ないかも合わせて確かめてください。</p>
-<h3 id="h-541b1f">何Hzまで上げられるか</h3>
-<p>hidusbf には 8000Hz までの設定を選べる版がありますが、実際に出せる値はマウスしだいだと公式に書かれています。設定した値と、計測ツールで測った値が合わないなら、測れた値か、その1つ下に戻すのが無難です。出せない値を選んでも、反応が良くなることはありません。</p>
-<a class="lc" href="/archives/119/"><span class="lc-label">LatencyMonで遅延を調べる</span><div class="lc-thumb cov cv1 cp0" data-sec="pc" style="--fs:13.5;--fl:5.6" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.119</span><span class="cov-t" lang="ja">LatencyMon</span></span></div><span class="lc-b"><span class="lc-t">LatencyMonの使い方:DPC・ISR遅延の原因ドライバーを見つける手順</span><span class="lc-d">LatencyMon で DPC・ISR の遅延を測り、カクつきや音の途切れの原因になっているドライバーを見つける手順を解説します。最新版の…</span><span class="lc-more">READ MORE →</span></span></a>
-<h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
-<h3 id="h-31ffa4">hidusbfを外す手順</h3>
+<p>ゲームで比べるときは、同じ射撃場で同じ動きを繰り返します。1000Hz 以上どうしの差は体感しにくいので、カクつきが出ないかも合わせて見てください。</p>
+<a class="lc" href="/archives/119/"><div class="lc-thumb cov cv1 cp0" data-sec="pc" style="--fs:13.5;--fl:5.6" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.119</span><span class="cov-t" lang="ja">LatencyMon</span></span></div><span class="lc-b"><span class="lc-label">LatencyMonで遅延を調べる</span><span class="lc-t">LatencyMonの使い方:DPC・ISR遅延の原因ドライバーを見つける手順</span><span class="lc-d">LatencyMon で DPC・ISR の遅延を測り、カクつきや音の途切れの原因になっているドライバーを見つける手順を解説します。最新版の…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-c75b4a">2000〜8000Hzにしたいとき</h2>
+<p>hidusbf には 2000〜8000Hz にする版も入っています。同梱の README.2kHz-8kHz.ENG.TXT によると、条件は USB 3.x のポートにつなぐことと、Microsoft 標準の USB 3.x ドライバーを使っていることです。2kHz-4kHz.cmd か 4kHz-8kHz.cmd を実行してから、サービスを入れて PC を再起動する手順になっています。</p>
+<p>このとき、Rate の「31」「62」は別の意味になります。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>版</th>
+<th>31 を選ぶと</th>
+<th>62 を選ぶと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1kHz 版</td>
+<td>31Hz</td>
+<td>62Hz</td>
+</tr>
+<tr>
+<td>2kHz-4kHz 版</td>
+<td>2000Hz</td>
+<td>4000Hz</td>
+</tr>
+<tr>
+<td>4kHz-8kHz 版</td>
+<td>4000Hz</td>
+<td>8000Hz</td>
+</tr>
+</tbody>
+</table></div>
+<p>ただし、2kHz-4kHz 版と 4kHz-8kHz 版はどちらも手を加える版なので、Windows 11 ではメモリ整合性をオフにしないと動きません。2000Hz 以上を使いたいなら、メーカーが対応をうたっているマウスを選ぶほうが安全です。なお、ブラウザでの計測は、2000Hz 以上だと実際より低く出ることがあります。</p>
+<h2 id="h-6e0695">上がらないときの直し方</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>症状</th>
+<th>考えられる原因と対処</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>エラー #193 が出る</td>
+<td>手を加える版のまま、メモリ整合性がオンになっています。サービスを外し、nopatch.cmd を実行して入れ直してください</td>
+</tr>
+<tr>
+<td>「Device doesn't restart after 10 seconds」と出る</td>
+<td>管理者として実行していない、zip を展開せずに起動した、ウイルス対策ソフトが補助ファイル(SX64.EXE)を止めた、などが考えられます。抜き差しか再起動も試してください</td>
+</tr>
+<tr>
+<td>Install Service が効かない</td>
+<td>DRIVER フォルダーの HIDUSBF_AS.INF(Windows 8.1 以降用)を右クリックして「インストール」を選ぶ方法が、公式に案内されています</td>
+</tr>
+<tr>
+<td>125Hz から上がらない</td>
+<td>いったん 31Hz か 62Hz に下げてみます。下がればフィルターは効いていて、その機器が上げられないか、手を加える版が必要です</td>
+</tr>
+</tbody>
+</table></div>
+<p>Setup.exe のエラーの説明には、セキュアブート、ウイルス対策ソフト、アンチチートなどが原因でフィルターが動かない場合がある、とも書かれています。</p>
+<h2 id="h-f72c31">元に戻す方法</h2>
 <p>元に戻すときは、順番が大切です。</p>
 <ol>
-<li>SETUP.EXE を管理者として起動し、機器の「Filter On Device」のチェックを外して「Restart」を押します。</li>
-<li>SETUP.EXE の「UnInstall Service」で、サービスとドライバーのファイルを削除します。同梱の HIDUSBFU.INF を使って削除する方法も、公式に案内されています。</li>
+<li>Setup.exe を管理者として起動し、マウスの「Filter On Device」のチェックを外して「Restart」を押します。</li>
+<li>「Install Service」を右クリックして「UnInstall Service」を選び、サービスとドライバーのファイルを削除します。DRIVER フォルダーの HIDUSBFU.INF を右クリックして「インストール」を選ぶ方法でも削除できます。</li>
 </ol>
-<p>先にフォルダーごと削除すると、フィルターだけが機器に残り、マウスが動かなくなることがあります。</p>
-<h3 id="h-9dc6aa">マウスが動かなくなった</h3>
-<p>キーボードで操作して、デバイスマネージャーを開きます。動かないマウスを削除し、「ハードウェア変更のスキャン」を実行すると、標準のドライバーで認識し直されます。SETUP.EXE がまだ残っているなら、その機器のチェックを外して「Restart」を押す方法でも戻せます。それでも直らないときは、最初に作った復元ポイントに戻してください。</p>
+<p>チェックを外す前にドライバーを削除すると、フィルターが機器に残ってマウスが動かなくなります。フォルダーごと消すのも、必ず2つの手順のあとにしてください。</p>
+<h3 id="h-15b151">マウスが動かなくなったとき</h3>
+<p>キーボードでデバイスマネージャーを開き、動かないマウスを削除してから「ハードウェア変更のスキャン」を実行します。標準のドライバーで認識し直されます。</p>
+<p>Setup.exe が残っているなら、一覧の表示を「All」「with Problem」「with HIDUSBF」のどれかにすると、動いていない機器も表示されます。その機器のチェックを外して「Restart」を押せば戻ります。マウスが使えないときは、Tab キーで項目を移り、スペースキーでチェックを切り替えられます。それでも直らなければ、最初に作った復元ポイントに戻してください。</p>
+<h3 id="h-c8ab2d">外したあとにメモリ整合性を確かめる</h3>
+<p>外したあとは、「Windows セキュリティ」→「デバイスのセキュリティ」→「コア分離の詳細」で、メモリ整合性の状態を見ておくと安心です。オンにできないときは、互換性のないドライバーが入っていると表示されることがあります。</p>
 <h2 id="h-6adf0d">よくある質問</h2>
 <div class="sc sc-question">
 <p class="sc-title">Q</p>
@@ -116,7 +209,7 @@
 </div>
 <div class="sc sc-answer">
 <p class="sc-title">A</p>
-<p>hidusbf の公式の説明には、アンチチートについての記載がありません。各ゲームがどう扱うかも、公式の情報は見つかりませんでした。また、Riot Games は、VALORANT などのアンチチート(Vanguard)が環境によってメモリ整合性などの Windows のセキュリティ機能を有効にするよう求めることがある、と案内しています。メモリ整合性が有効だと、手を加えた版は使えません。不安なら、ポーリングレートを本体やソフトで変えられるマウスを使うのが確実です。</p>
+<p>hidusbf の README には各ゲームでの扱いの記載がなく、ゲーム側の公式の情報も見つかりませんでした。Riot Games は、Vanguard が環境によってメモリ整合性やセキュアブートなどを有効にするよう求めることがある、と案内しています。メモリ整合性がオンだと手を加える版は動かないので、使うなら NOPATCH 版だけにしてください。不安なら、メーカーのソフトでポーリングレートを変えられるマウスが確実です。</p>
 </div>
 <div class="sc sc-question">
 <p class="sc-title">Q</p>
@@ -124,25 +217,25 @@
 </div>
 <div class="sc sc-answer">
 <p class="sc-title">A</p>
-<p>メーカーのソフトで 1000Hz 以上を選べるなら、入れる必要はありません。ポーリングレート以外に、センサーの性能や LOD も操作感に関わります。</p>
+<p>メーカーのソフトで 1000Hz 以上を選べるなら、入れる必要はありません。操作感には、ポーリングレートのほかセンサーの性能や LOD も関わります。</p>
 </div>
 <a class="lc" href="/archives/2701/"><div class="lc-thumb cov cv1 cp0" data-sec="device" style="--fs:7.6;--fl:8.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="28" y="6" width="44" height="88" rx="22"/><path d="M50 6v34M28 40h44"/><rect class="f" x="46" y="16" width="8" height="14" rx="4"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2701</span><span class="cov-t" lang="ja">ゲーミングマウスのセンサーの見方</span></span></div><span class="lc-b"><span class="lc-t">ゲーミングマウスのセンサーの見方：DPI・IPS・加速度・LODの意味と選び方</span><span class="lc-d">ゲーミングマウスのセンサーの仕様(DPI、IPS、加速度、ポーリングレート、LOD)が何を表すのかと、FPSで本当に差が出る項目を解説。最新…</span><span class="lc-more">READ MORE →</span></span></a>
-<div class="tool-inline"><a class="tool" href="/app/mouse/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · MOUSE CHECK</span><span class="tool-t">マウス診断</span><span class="tool-d">ブラウザだけで、ポーリングレート(Hz)・チャタリング(クリックの二重入力)・クリック速度・実際の DPI を測れます。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
+<div class="tool-inline"><a class="tool" href="/app/hz/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · REFRESH RATE</span><span class="tool-t">Hz 比較(リフレッシュレート)</span><span class="tool-d">60Hz・144Hz・240Hz・360Hz の動きの違いを並べて見比べ。お使いのモニターの Hz を自動で測り、1コマの時間や2つの Hz の差も計算します。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
 <ul>
-<li>ポーリングレートは、まずメーカーのソフトで変える。hidusbf はそれができない古い機器向け</li>
-<li>入手は GitHub の公式リポジトリから。復元ポイントを作り、外すときは「チェックを外す → サービス削除」の順番を守る</li>
-<li>メモリ整合性をオフにする使い方は勧めない。上がらない機器は買い替えを考える</li>
+<li>まずメーカーのソフトで変える。hidusbf はそれができない古い機器向けで、Windows 11 では nopatch.cmd を実行した NOPATCH 版だけを使う</li>
+<li>Copy IDs の BusSpeed が Full なら上げられる見込みがある。Low や 2000Hz 以上は手を加える版が必要で、メモリ整合性をオフにする使い方は勧めない</li>
+<li>入手は公式 GitHub から。復元ポイントを作り、外すときは「チェックを外して Restart → UnInstall Service」の順を守る</li>
 </ul>
 </div>
 
 
 <aside class="tuner-box"><div class="tuner-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></div><div class="tuner-txt"><p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p><p class="tuner-h">PC の設定、まとめて確かめませんか</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p><div class="tuner-btns"><a class="btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する<span>→</span></a><a class="tuner-more" href="/archives/2776/">AIM TUNER の詳しい説明</a></div></div></aside>
 <aside class="partners-box"><p class="partners-h">ラグ対策のおすすめツール</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside>
-<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/mouse-compare/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>マウス比較(形・スペック・似たマウス)</b><span>形・サイズ・スペックを重ねて比べる</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/hz/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>Hz 比較(リフレッシュレート)</b><span>60Hz と 240Hz の違いを目で見る</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/monitor/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>モニター診断</b><span>Hz・フレーム落ち・残像をチェック</span></span><span class="tt-go">OPEN</span></a></div></aside>
-<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://github.com/LordOfMice/hidusbf" rel="noopener" target="_blank">LordOfMice/hidusbf(GitHub)</a></li><li><a href="https://support.riotgames.com/riot/performance/vanguard-security-requirements" rel="noopener" target="_blank">Vanguard Security Requirements(Riot Games サポート)</a></li><li><a href="https://support.microsoft.com/ja-jp/windows/security/windows-security/device-security-in-the-windows-security-app" rel="noopener" target="_blank">Windows セキュリティ アプリのデバイス セキュリティ(Microsoft サポート)</a></li><li><a href="https://support.microsoft.com/ja-jp/servicing/os/windows-11/2026/10/kb5127936-windows-11-25h2-26h2-update" rel="noopener" target="_blank">2026 年 10 月 28 日 — KB5127936 プレビュー(Microsoft サポート)</a></li></ul></section>
+<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/monitor/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>モニター診断</b><span>Hz・フレーム落ち・残像をチェック</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/mouse/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>マウス診断</b><span>ポーリングレート・チャタリング・DPI を実測</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/mouse-compare/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>マウス比較(形・スペック・似たマウス)</b><span>形・サイズ・スペックを重ねて比べる</span></span><span class="tt-go">OPEN</span></a></div></aside>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://github.com/LordOfMice/hidusbf" rel="noopener" target="_blank">LordOfMice/hidusbf(GitHub・README と hidusbf.zip)</a></li><li><a href="https://support.microsoft.com/ja-jp/windows/security/windows-security/device-security-in-the-windows-security-app" rel="noopener" target="_blank">Windows セキュリティ アプリのデバイス セキュリティ(Microsoft サポート)</a></li><li><a href="https://support.microsoft.com/ja-jp/servicing/os/windows-11/2026/10/kb5127936-windows-11-25h2-26h2-update" rel="noopener" target="_blank">2026 年 10 月 28 日 — KB5127936 プレビュー(Microsoft サポート)</a></li><li><a href="https://support.riotgames.com/riot/performance/vanguard-security-requirements" rel="noopener" target="_blank">Vanguard Security Requirements(Riot Games サポート)</a></li></ul></section>
 <div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/デバイス/">#デバイス</a><a href="/archives/tag/マウス/">#マウス</a></div>
 </div></div>
-</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-1bb73d">ポーリングレートとhidusbfの仕組み</a></li><li class="toc-2"><a href="#h-bf4513">使う前に確かめること</a></li><li class="toc-3"><a href="#h-65bd53">メーカーのソフトで変えられないか</a></li><li class="toc-3"><a href="#h-3d70e1">機器の種類(Full Speed と Low Speed)</a></li><li class="toc-3"><a href="#h-e7b57c">Windows 11 で使えるか</a></li><li class="toc-3"><a href="#h-3cd971">メモリ整合性との関係</a></li><li class="toc-2"><a href="#h-6a1898">hidusbfの入れ方と設定の手順</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-3"><a href="#h-541b1f">何Hzまで上げられるか</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-3"><a href="#h-31ffa4">hidusbfを外す手順</a></li><li class="toc-3"><a href="#h-9dc6aa">マウスが動かなくなった</a></li><li class="toc-2"><a href="#h-6adf0d">よくある質問</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-82b9ea">hidusbfとは・ポーリングレートが上がる仕組み</a></li><li class="toc-2"><a href="#h-da186c">使う版の選び方(NOPATCH版と手を加える版)</a></li><li class="toc-3"><a href="#h-8613d5">Full Speed か Low Speed かの見分け方</a></li><li class="toc-3"><a href="#h-794224">Windows 11・セキュアブートの今の状況</a></li><li class="toc-2"><a href="#h-800dc9">hidusbfの入れ方と設定の手順(NOPATCH版)</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c75b4a">2000〜8000Hzにしたいとき</a></li><li class="toc-2"><a href="#h-6e0695">上がらないときの直し方</a></li><li class="toc-2"><a href="#h-f72c31">元に戻す方法</a></li><li class="toc-3"><a href="#h-15b151">マウスが動かなくなったとき</a></li><li class="toc-3"><a href="#h-c8ab2d">外したあとにメモリ整合性を確かめる</a></li><li class="toc-2"><a href="#h-6adf0d">よくある質問</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
 <section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい</span></span></h2></div></div><div class="grid grid-3"><article class="card" data-sec="pc"><a class="card-a" href="/archives/1392/"><div class="thumb cov cv1 cp1" data-sec="pc" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="24" y="24" width="52" height="52" rx="4"/><rect class="f" x="40" y="40" width="20" height="20" rx="2"/><path d="M30 24V8M30 76v16M24 30H8M76 30h16"/><path d="M40 24V8M40 76v16M24 40H8M76 40h16"/><path d="M50 24V8M50 76v16M24 50H8M76 50h16"/><path d="M60 24V8M60 76v16M24 60H8M76 60h16"/><path d="M70 24V8M70 76v16M24 70H8M76 70h16"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1392</span><span class="cov-t" lang="ja">USBポート</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2024-02-21">2024.02.21</time></div><h3 class="card-t">USBポートの選び方｜マウスは2.0と3.0どっち？5Gbps・10Gbpsの違いと挿し方</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/2747/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:9;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2747</span><span class="cov-t" lang="ja">Device Cleanup Tool</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2025-02-21">2025.02.21</time></div><h3 class="card-t">Device Cleanup Toolの使い方｜古いデバイス履歴を安全に消す手順と効果</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/2745/"><div class="thumb cov cv0 cp0" data-sec="pc" style="--fs:7.6;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="24" y="24" width="52" height="52" rx="4"/><rect class="f" x="40" y="40" width="20" height="20" rx="2"/><path d="M30 24V8M30 76v16M24 30H8M76 30h16"/><path d="M40 24V8M40 76v16M24 40H8M76 40h16"/><path d="M50 24V8M50 76v16M24 50H8M76 50h16"/><path d="M60 24V8M60 76v16M24 60H8M76 60h16"/><path d="M70 24V8M70 76v16M24 70H8M76 70h16"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2745</span><span class="cov-t" lang="ja">タコ足配線はゲーミングPCに悪い</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2025-02-21">2025.02.21</time></div><h3 class="card-t">タコ足配線はゲーミングPCに悪い？電源タップの容量と安全な電源環境</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/14/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:7.6;--fl:9.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.14</span><span class="cov-t" lang="ja">NVIDIAコントロールパネルのFPS向け設定</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルのFPS向け設定｜消えた後のNVIDIA Appでの場所</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/28/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:9;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.28</span><span class="cov-t" lang="ja">NVIDIA Profile Inspector</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Profile Inspectorの使い方｜入手先・設定の優先順位とバックアップ</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/41/"><div class="thumb cov cv0 cp0" data-sec="pc" style="--fs:9;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.41</span><span class="cov-t" lang="ja">ISLCのおすすめ設定と効果</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-05">2023.04.05</time></div><h3 class="card-t">ISLCのおすすめ設定と効果｜16GB・32GBの目安とタイマー解像度の注意点</h3></div></a></article></div></section>
 </main>
 <footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">

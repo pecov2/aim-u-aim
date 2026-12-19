@@ -46,7 +46,11 @@
   }
   var LEVELS = [[20, 'かなり高感度(小さな動きで大きく回る)'], [35, '高め'], [55, '標準的'], [80, 'やや低め'], [Infinity, '低感度(腕全体で振り向くタイプ)']];
   function levelText(cm) {
-    for (var i = 0; i < LEVELS.length; i++) if (cm < LEVELS[i][0]) return '目安: ' + LEVELS[i][1];
+    for (var i = 0; i < LEVELS.length; i++) if (cm < LEVELS[i][0]) {
+      var lo = i ? LEVELS[i - 1][0] : 0, hi = LEVELS[i][0];
+      var range = !lo ? hi + 'cm未満' : (hi === Infinity ? lo + 'cm以上' : lo + '〜' + hi + 'cm');
+      return '目安: ' + LEVELS[i][1] + '(このページの区切りで ' + range + ')';
+    }
     return '';
   }
   function showMsg(t) { var m = $('msg'); m.textContent = t; m.hidden = !t; }
@@ -116,12 +120,8 @@
     /* 入力の桁が粗くてずれるときは、ズレが小さくなるDPIを探して提案する */
     var fix = $('tFix'); fix.hidden = true;
     if (Math.abs(tr.diffPct) >= 1.5) {
-      var best = null;
-      for (var d = 400; d <= 3200; d += 50) {
-        var c = C.convert(tg, cm, d), score = Math.abs(c.diffPct) + Math.abs(d - toDpi) / 4000;
-        if (!best || score < best.score) best = { d: d, c: c, score: score };
-      }
-      if (best && Math.abs(best.c.diffPct) < Math.abs(tr.diffPct) / 2 && best.d !== toDpi) {
+      var best = bestDpi(tg, cm, toDpi, tr);
+      if (best) {
         fix.hidden = false;
         fix.innerHTML = '変換先のDPIを <b>' + best.d + '</b> にすると、感度 ' + sensStr(best.c) + ' でズレ ' + diffStr(best.c) + ' まで合わせられます(マウスのソフトでDPIを50刻みで変えられる場合)。 <button type="button" class="tn-link" data-d="' + best.d + '">このDPIにする</button>';
       }
@@ -131,12 +131,17 @@
     /* 全ゲーム表 */
     $('tblNote').textContent = toDpi !== dpi ? '変換先のDPI ' + nf(toDpi, 0) + ' で計算しています。' : '';
     var rows = C.convertAll(cm, toDpi);
+    function rowFix(r) {
+      if (Math.abs(r.diffPct) < 1.5) return '';
+      var b = bestDpi(r.game, cm, toDpi, r);
+      return b ? '<span class="tn-rowfix">' + b.d + ' DPIなら ' + sensStr(b.c) + '(' + diffStr(b.c) + ')</span>' : '';
+    }
     $('tbl').querySelector('tbody').innerHTML = rows.map(function (r) {
       var big = Math.abs(r.diffPct) >= 1.5;
       var cls = (r.game.id === srcId && toDpi === dpi ? 'src' : '') + (r.game.id === tg.id ? ' tgt' : '');
       return '<tr class="' + cls + '"><td><button type="button" class="tn-pick" data-g="' + r.game.id + '">' + r.game.name + '</button></td>' +
         '<td class="num">' + nf(r.sens, r.game.dec) + '</td>' +
-        '<td class="diff' + (big ? ' warn' : '') + '">' + nf(r.realCm, 1) + ' <span class="pct">(' + diffStr(r) + ')</span></td>' +
+        '<td class="diff' + (big ? ' warn' : '') + '">' + nf(r.realCm, 1) + ' <span class="pct">(' + diffStr(r) + ')</span>' + rowFix(r) + '</td>' +
         '<td><button type="button" class="copy" data-v="' + sensStr(r) + '">コピー</button></td></tr>';
     }).join('');
 
@@ -154,6 +159,16 @@
 
     last = { cm: cm, dpi: dpi, src: src, sens: num('sens'), tg: tg, tr: tr, toDpi: toDpi };
     syncUrl();
+  }
+
+  /* 入力の桁が粗いゲームで、ズレが半分以下になる近いDPIを探す(400〜3200を50刻み) */
+  function bestDpi(g, cm, curDpi, cur) {
+    var best = null;
+    for (var d = 400; d <= 3200; d += 50) {
+      var c = C.convert(g, cm, d), score = Math.abs(c.diffPct) + Math.abs(d - curDpi) / 4000;
+      if (!best || score < best.score) best = { d: d, c: c, score: score };
+    }
+    return best && Math.abs(best.c.diffPct) < Math.abs(cur.diffPct) / 2 && best.d !== curDpi ? best : null;
   }
 
   function invalid(msg) {
@@ -238,6 +253,13 @@
     if (b) { copyText(b.dataset.v, function () { okBtn(b); }); return; }
     var p = e.target.closest('.tn-pick');
     if (p) { selTarget.value = p.dataset.g; update(); $('conv').scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+  });
+  var quick = $('quickTbl');
+  if (quick) quick.addEventListener('click', function (e) {
+    var b = e.target.closest('.tn-try'); if (!b) return;
+    selGame.value = b.dataset.f; selTarget.value = b.dataset.t; $('sens').value = b.dataset.s; $('toDpi').value = '';
+    setMode('sens');
+    $('conv').scrollIntoView({ behavior: 'smooth', block: 'center' });
   });
   $('tFix').addEventListener('click', function (e) { var b = e.target.closest('.tn-link'); if (b) { $('toDpi').value = b.dataset.d; update(); } });
   $('tCopy').onclick = function () { var b = this; if (b.dataset.v) copyText(b.dataset.v, function () { okBtn(b); }); };

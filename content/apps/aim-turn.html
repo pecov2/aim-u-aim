@@ -127,22 +127,22 @@
     <div class="tablewrap"><table id="yawTbl"><thead><tr><th>タイトル</th><th>yaw</th><th>入力の刻み</th></tr></thead><tbody></tbody></table></div>
     <p class="small">yawは、エンジンの初期値(Source系の m_yaw 0.022 など)か、複数の感度換算サイトで同じ値になっているものだけを載せています(2026年12月に確認)。PUBG・Battlefield・Rust・Halo Infinite のように、視野角(FOV)で変わる・感度が直線でない・資料によって値が違うゲームは、まだ載せていません。</p>
     <h2>よく使う換算の早見表</h2>
-    <p>DPIを変えない場合、感度は次の倍率でそのまま換算できます(上の yaw 値の比です)。</p>
-    <div class="tablewrap"><table>
+    <p>DPIを変えない場合、感度は次の倍率でそのまま換算できます(上の yaw 値の比です)。「例」を押すと、その組み合わせが上の計算機に入ります。</p>
+    <div class="tablewrap"><table id="quickTbl">
       <thead><tr><th>変換</th><th>計算</th><th>例</th></tr></thead>
       <tbody>
-        <tr><td>VALORANT → CS2・Apex</td><td class="num">× 約3.18</td><td>0.4 → 1.273</td></tr>
-        <tr><td>CS2・Apex → VALORANT</td><td class="num">÷ 約3.18</td><td>1.5 → 0.471</td></tr>
-        <tr><td>CS2 ⇔ Apex Legends</td><td class="num">× 1(同じ数字)</td><td>1.5 → 1.5</td></tr>
-        <tr><td>VALORANT → Marvel Rivals</td><td class="num">× 4</td><td>0.4 → 1.60</td></tr>
-        <tr><td>Overwatch 2 → Marvel Rivals</td><td class="num">× 約0.377</td><td>5 → 1.89</td></tr>
-        <tr><td>CS2・Apex → Marvel Rivals</td><td class="num">× 約1.257</td><td>1.5 → 1.89</td></tr>
-        <tr><td>VALORANT → Overwatch 2</td><td class="num">× 約10.61</td><td>0.4 → 4.24</td></tr>
-        <tr><td>CS2・Apex → Overwatch 2</td><td class="num">× 約3.33</td><td>1.5 → 5.00</td></tr>
-        <tr><td>Overwatch 2 ⇔ CoD</td><td class="num">× 1(同じ数字)</td><td>5.00 → 5.00</td></tr>
-        <tr><td>CS2 → Deadlock</td><td class="num">÷ 2</td><td>1.5 → 0.75</td></tr>
-        <tr><td>VALORANT → Fortnite(%)</td><td class="num">× 約12.6</td><td>0.4 → 5.0</td></tr>
-        <tr><td>VALORANT → THE FINALS</td><td class="num">× 70</td><td>0.4 → 28.0</td></tr>
+        <tr><td>VALORANT → CS2・Apex</td><td class="num">× 約3.18</td><td><button type="button" class="tn-try" data-f="valorant" data-t="cs2" data-s="0.4" title="VALORANT → CS2・Apexを計算機で開く">0.4 → 1.273</button></td></tr>
+        <tr><td>CS2・Apex → VALORANT</td><td class="num">÷ 約3.18</td><td><button type="button" class="tn-try" data-f="cs2" data-t="valorant" data-s="1.5" title="CS2・Apex → VALORANTを計算機で開く">1.5 → 0.471</button></td></tr>
+        <tr><td>CS2 ⇔ Apex Legends</td><td class="num">× 1(同じ数字)</td><td><button type="button" class="tn-try" data-f="cs2" data-t="apex" data-s="1.5" title="CS2 ⇔ Apex Legendsを計算機で開く">1.5 → 1.5</button></td></tr>
+        <tr><td>VALORANT → Marvel Rivals</td><td class="num">× 4</td><td><button type="button" class="tn-try" data-f="valorant" data-t="marvel" data-s="0.4" title="VALORANT → Marvel Rivalsを計算機で開く">0.4 → 1.60</button></td></tr>
+        <tr><td>Overwatch 2 → Marvel Rivals</td><td class="num">× 約0.377</td><td><button type="button" class="tn-try" data-f="ow2" data-t="marvel" data-s="5" title="Overwatch 2 → Marvel Rivalsを計算機で開く">5 → 1.89</button></td></tr>
+        <tr><td>CS2・Apex → Marvel Rivals</td><td class="num">× 約1.257</td><td><button type="button" class="tn-try" data-f="cs2" data-t="marvel" data-s="1.5" title="CS2・Apex → Marvel Rivalsを計算機で開く">1.5 → 1.89</button></td></tr>
+        <tr><td>VALORANT → Overwatch 2</td><td class="num">× 約10.61</td><td><button type="button" class="tn-try" data-f="valorant" data-t="ow2" data-s="0.4" title="VALORANT → Overwatch 2を計算機で開く">0.4 → 4.24</button></td></tr>
+        <tr><td>CS2・Apex → Overwatch 2</td><td class="num">× 約3.33</td><td><button type="button" class="tn-try" data-f="cs2" data-t="ow2" data-s="1.5" title="CS2・Apex → Overwatch 2を計算機で開く">1.5 → 5.00</button></td></tr>
+        <tr><td>Overwatch 2 ⇔ CoD</td><td class="num">× 1(同じ数字)</td><td><button type="button" class="tn-try" data-f="ow2" data-t="cod" data-s="5" title="Overwatch 2 ⇔ CoDを計算機で開く">5.00 → 5.00</button></td></tr>
+        <tr><td>CS2 → Deadlock</td><td class="num">÷ 2</td><td><button type="button" class="tn-try" data-f="cs2" data-t="deadlock" data-s="1.5" title="CS2 → Deadlockを計算機で開く">1.5 → 0.75</button></td></tr>
+        <tr><td>VALORANT → Fortnite(%)</td><td class="num">× 約12.6</td><td><button type="button" class="tn-try" data-f="valorant" data-t="fortnite" data-s="0.4" title="VALORANT → Fortnite(%)を計算機で開く">0.4 → 5.0</button></td></tr>
+        <tr><td>VALORANT → THE FINALS</td><td class="num">× 70</td><td><button type="button" class="tn-try" data-f="valorant" data-t="finals" data-s="0.4" title="VALORANT → THE FINALSを計算機で開く">0.4 → 28.0</button></td></tr>
       </tbody>
     </table></div>
     <h2>よくある質問</h2>
@@ -172,4 +172,4 @@
   </section>
 
 <script src="js/calc.js?v=20261219b"></script>
-<script src="js/app.js?v=20261219b"></script>
+<script src="js/app.js?v=20261219c"></script>

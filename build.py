@@ -314,7 +314,7 @@ def grid(posts, cls="grid"):
 
 def link_card(q, label=""):
     lab = f'<span class="lc-label">{esc(label)}</span>' if label else ""
-    return (f'<a class="lc" href="{q["path"]}">{lab}{thumb(q, "lc-thumb", 300)}<span class="lc-b">'
+    return (f'<a class="lc" href="{q["path"]}">{thumb(q, "lc-thumb", 300)}<span class="lc-b">{lab}'
             f'<span class="lc-t">{esc(q["title"])}</span><span class="lc-d">{esc(q["description"][:70])}…</span>'
             f'<span class="lc-more">READ MORE →</span></span></a>')
 

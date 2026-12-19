@@ -264,6 +264,9 @@ article.card{min-width:0}
   .tn-ruler{--tn-v:70px}
   .app #tbl th,.app #tbl td{padding:9px 8px}
   .app #tbl td:first-child{white-space:normal;min-width:6.5em}
+  .app #tbl table,.app table#tbl{table-layout:fixed}
+  .app #tbl th:nth-child(1){width:32%}.app #tbl th:nth-child(2){width:16%}.app #tbl th:nth-child(3){width:32%}.app #tbl th:nth-child(4){width:20%}
+  .app #tbl td{white-space:normal}.app #tbl td:first-child{min-width:0}.app #tbl td:last-child{padding-left:4px}.app #tbl .copy{white-space:nowrap}
 }
 @media (prefers-reduced-motion:reduce){.tn-scale b,.tn-bar-t i{transition:none}}
 

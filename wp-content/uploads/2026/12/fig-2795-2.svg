@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="680" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — 起動オプションに上限を書くまでの流れ</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">開く場所は違っても、書く内容は同じ</text>
+<text x="250" y="152" font-size="28" font-weight="700" fill="#17181C" text-anchor="middle">EA app</text>
+<rect x="48" y="175" width="404" height="72" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="72" y="221" font-size="24" font-weight="900" fill="#6F717A">1</text>
+<text x="108" y="221" font-size="23" font-weight="700" fill="#17181C">ライブラリを開く</text>
+<path d="M250 251 L250 277" stroke="#17181C" stroke-width="3"/><path d="M241 267 L250 279 L259 267" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<rect x="48" y="285" width="404" height="72" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="72" y="331" font-size="24" font-weight="900" fill="#6F717A">2</text>
+<text x="108" y="331" font-size="23" font-weight="700" fill="#17181C">「…」→ プロパティを表示</text>
+<path d="M250 361 L250 387" stroke="#17181C" stroke-width="3"/><path d="M241 377 L250 389 L259 377" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<rect x="48" y="395" width="404" height="72" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="72" y="441" font-size="24" font-weight="900" fill="#6F717A">3</text>
+<text x="108" y="441" font-size="23" font-weight="700" fill="#17181C">詳細な起動オプション</text>
+<path d="M250 469 L250 522" stroke="#17181C" stroke-width="3"/><path d="M241 512 L250 524 L259 512" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+
+<text x="710" y="152" font-size="28" font-weight="700" fill="#17181C" text-anchor="middle">Steam</text>
+<rect x="508" y="175" width="404" height="72" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="532" y="221" font-size="24" font-weight="900" fill="#6F717A">1</text>
+<text x="568" y="221" font-size="23" font-weight="700" fill="#17181C">ライブラリを開く</text>
+<path d="M710 251 L710 277" stroke="#17181C" stroke-width="3"/><path d="M701 267 L710 279 L719 267" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<rect x="508" y="285" width="404" height="72" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="532" y="331" font-size="24" font-weight="900" fill="#6F717A">2</text>
+<text x="568" y="331" font-size="23" font-weight="700" fill="#17181C">右クリック → プロパティ</text>
+<path d="M710 361 L710 387" stroke="#17181C" stroke-width="3"/><path d="M701 377 L710 389 L719 377" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<rect x="508" y="395" width="404" height="72" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="532" y="441" font-size="24" font-weight="900" fill="#6F717A">3</text>
+<text x="568" y="441" font-size="23" font-weight="700" fill="#17181C">一般 → 起動オプション</text>
+<path d="M710 469 L710 522" stroke="#17181C" stroke-width="3"/><path d="M701 512 L710 524 L719 512" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+
+<rect x="48" y="530" width="864" height="84" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="4" stroke-linejoin="round"/>
+<text x="480" y="584" font-size="34" font-weight="900" fill="#FF5A1F" text-anchor="middle" font-family="monospace">+fps_max 160</text>
+<text x="48" y="656" font-size="20" fill="#6F717A">160 は例。入力したら、ゲームを終了して起動し直す</text>
+</svg>

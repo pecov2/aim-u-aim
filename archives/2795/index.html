@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apex Legendsのfps上限の決め方｜+fps_maxの入れ方と表示・カクつきの確かめ方｜AIM UNIVERSITY</title>
+<meta name="description" content="Apex Legends の fps が上下してカクつくときは、起動オプション +fps_max で上限をかけるのが手堅い方法です。fps の表示方法、上限の値の決め方、EA app と Steam での入れ方、元に戻す方法をまとめます。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2795/">
+<meta property="og:title" content="Apex Legendsのfps上限の決め方｜+fps_maxの入れ方と表示・カクつきの確かめ方｜AIM UNIVERSITY">
+<meta property="og:description" content="Apex Legends の fps が上下してカクつくときは、起動オプション +fps_max で上限をかけるのが手堅い方法です。fps の表示方法、上限の値の決め方、EA app と Steam での入れ方、元に戻す方法をまとめます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2795/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=838b165f">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Apex Legendsのfps上限の決め方｜+fps_maxの入れ方と表示・カクつきの確かめ方", "description": "Apex Legends の fps が上下してカクつくときは、起動オプション +fps_max で上限をかけるのが手堅い方法です。fps の表示方法、上限の値の決め方、EA app と Steam での入れ方、元に戻す方法をまとめます。", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2795/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "FPS", "item": "https://aim.u-aim.com/fps/"}, {"@type": "ListItem", "position": 3, "name": "Apex Legendsのfps上限の決め方｜+fps_maxの入れ方と表示・カクつきの確かめ方", "item": "https://aim.u-aim.com/archives/2795/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  <nav id="gnav" aria-label="メイン"><a href="/pc/">PC設定</a><a href="/fps/" aria-current="page">FPS</a><a href="/network/">回線</a><a href="/device/">デバイス</a><a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/games/" class="nav-games">ゲーム図鑑</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<script>(function(){var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}b.addEventListener("click",function(){t(!h.classList.contains("open"))});h.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){t(false)})});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){t(false);b.focus()}});matchMedia("(min-width:981px)").addEventListener("change",function(m){if(m.matches)t(false)});var a=document.querySelector(".prose");if(a){var f=0,u=function(){f=0;var r=a.getBoundingClientRect(),v=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/Math.max(1,r.height-innerHeight*.5)));h.style.setProperty("--p",v.toFixed(4))};addEventListener("scroll",function(){if(!f){f=1;requestAnimationFrame(u)}},{passive:true});u()}})();</script>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/fps/">FPS</a></nav>
+  <h1><span class="tseg">Apex Legendsのfps上限の決め方｜</span><span class="tseg">+fps_maxの入れ方と表示・カクつきの確かめ方</span></h1>
+  <div class="p-meta"><a class="lbl-a" href="/fps/"><span class="lbl" data-sec="fps">FPS</span></a><span>公開 <time datetime="2026-12-20">2026.12.20</time></span><span class="rt">約8分で読めます</span></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<figure class="p-eye cov cv2 cp0" data-sec="fps" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="20"/><circle cx="53" cy="48" r="2.6" class=f/><circle cx="42" cy="55" r="2.6"/><circle cx="61" cy="59" r="2.6"/><circle cx="46" cy="37" r="2.6"/><circle cx="66" cy="44" r="2.6"/><circle cx="35" cy="46" r="2.6"/><circle cx="56" cy="68" r="2.6"/><circle cx="38" cy="65" r="2.6"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2795</span><span class="cov-t" lang="ja">Apexのfps上限</span></span></figure>
+<div class="prose">
+<p>結論から言うと、Apex Legends で fps が上下して撃ち合いの感触が安定しないなら、起動オプションの <code>+fps_max</code> で「重い場面でも出せる値」に上限をかけるのが手堅い方法です。これは EA のヘルプでも案内されている公式のやり方で、EA app でも Steam でも同じ書き方で使えます。</p>
+<p>上限をかけても、出せる fps そのものが増えるわけではありません。良くなるのは、fps の上がり下がりが小さくなり、照準の動きと画面の動きがそろうことです。この記事では、fps の表示のしかた、上限の値の決め方、入れる手順、効果の確かめ方と元に戻す方法を順に説明します。</p>
+<details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-577a80">なぜ上限をかけると安定するのか</a></li><li class="toc-2"><a href="#h-0a6995">まず今の fps を表示して見る</a></li><li class="toc-3"><a href="#h-c0ff94">ゲーム内の表示(パフォーマンス表示)</a></li><li class="toc-3"><a href="#h-2769b1">Steam の表示</a></li><li class="toc-3"><a href="#h-8f1083">見るのは「いちばん低いとき」</a></li><li class="toc-2"><a href="#h-a27576">上限の値の決め方</a></li><li class="toc-2"><a href="#h-8ebe03">+fps_max の入れ方(EA app・Steam)</a></li><li class="toc-3"><a href="#h-81c377">EA app の場合</a></li><li class="toc-3"><a href="#h-50c2ae">Steam の場合</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-f32b6e">うまくいかないとき / 元に戻す方法</a></li><li class="toc-3"><a href="#h-117db7">上限が効いていないように見える</a></li><li class="toc-3"><a href="#h-da812c">上限をかけても、ときどきガクッと落ちる</a></li><li class="toc-3"><a href="#h-f72c31">元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-577a80">なぜ上限をかけると安定するのか</h2>
+<p>fps が高いときと低いときの差が大きいと、同じ量だけマウスを動かしても、画面の動きのなめらかさが場面ごとに変わります。たとえば、静かな場面では 240fps 出ていても、リングの終盤や撃ち合いで 160fps まで落ちると、その落ちた瞬間に「重くなった」と感じます。</p>
+<p>上限を 160fps にしておけば、静かな場面でも 160fps で止まるので、重い場面との差がほとんどなくなります。最高値は下がりますが、感触がいつも同じになるのが利点です。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2795-1.svg"><svg role="img" aria-label="上限なしでは fps が 240 と 160 のあいだで大きく上下し、上限を 160 にかけると線がほぼ平らになる、という比べの図。数値は例" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — 上限なしと上限ありの fps の動き(例)</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">上限をかけると、上下の幅が小さくなる</text>
+<line x1="120" y1="470.0" x2="900" y2="470.0" stroke="#CFCBC2" stroke-width="1.5"/>
+<text x="108" y="478.0" font-size="22" fill="#6F717A" text-anchor="end">120</text>
+<line x1="120" y1="375.7" x2="900" y2="375.7" stroke="#CFCBC2" stroke-width="1.5"/>
+<text x="108" y="383.7" font-size="22" fill="#6F717A" text-anchor="end">160</text>
+<line x1="120" y1="281.4" x2="900" y2="281.4" stroke="#CFCBC2" stroke-width="1.5"/>
+<text x="108" y="289.4" font-size="22" fill="#6F717A" text-anchor="end">200</text>
+<line x1="120" y1="187.1" x2="900" y2="187.1" stroke="#CFCBC2" stroke-width="1.5"/>
+<text x="108" y="195.1" font-size="22" fill="#6F717A" text-anchor="end">240</text>
+<text x="40" y="128" font-size="20" fill="#6F717A">fps</text>
+<line x1="120" y1="140" x2="120" y2="470" stroke="#17181C" stroke-width="2"/>
+<line x1="120" y1="470" x2="900" y2="470" stroke="#17181C" stroke-width="2"/>
+<text x="900" y="502" font-size="20" fill="#6F717A" text-anchor="end">時間(試合の流れ)→</text>
+<polyline points="120.0,198.9 168.8,187.1 217.5,210.7 266.2,191.9 315.0,281.4 363.8,340.4 412.5,375.7 461.2,363.9 510.0,281.4 558.8,206.0 607.5,187.1 656.2,222.5 705.0,328.6 753.8,371.0 802.5,352.1 851.2,246.1 900.0,191.9" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<line x1="120" y1="375.7" x2="900" y2="375.7" stroke="#FF5A1F" stroke-width="5" stroke-linecap="round"/>
+<g font-size="22" font-weight="700">
+<line x1="140" y1="540" x2="190" y2="540" stroke="#17181C" stroke-width="3" stroke-dasharray="10 7"/>
+<text x="202" y="548" fill="#17181C">上限なし:160〜240 で上下</text>
+<line x1="540" y1="540" x2="590" y2="540" stroke="#FF5A1F" stroke-width="5"/>
+<text x="602" y="548" fill="#FF5A1F">上限 160:ほぼ一定</text>
+</g>
+<text x="48" y="584" font-size="20" fill="#6F717A">数値は例。重い場面(撃ち合い・最終リング)で下がる幅は PC によって違う</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">上限をかけると、重い場面との差が小さくなる(数値は例)</p>
+
+<p>もう1つの理由は、入力遅延です。NVIDIA の遅延のガイドでは、GPU が使い切られている状態(GPU バウンド)では、描く順番を待つフレームがたまり、操作が画面に出るまでの時間が延びると説明されています。上限をかけて GPU に少し余裕を残すと、この待ちが生まれにくくなります。</p>
+<p>Apex は NVIDIA Reflex にも対応しています。NVIDIA の発表では、Reflex は GPU バウンドの場面で遅延を減らす機能です。GeForce を使っているなら、ビデオ設定の NVIDIA Reflex を有効にしたうえで、上限も合わせて使うのが基本です。上限と Reflex の関係や、GPU と CPU のどちらが限界かの見分け方は、<a href="/archives/1940/">fpsが安定しない原因と直し方</a>で詳しく説明しています。</p>
+<h2 id="h-0a6995">まず今の fps を表示して見る</h2>
+<p>上限の値は、自分の PC が重い場面でどこまで落ちるかを見てから決めます。EA のヘルプでは、fps の表示方法が2つ紹介されています。</p>
+<h3 id="h-c0ff94">ゲーム内の表示(パフォーマンス表示)</h3>
+<ol>
+<li>Apex Legends を起動し、「設定」を開きます。</li>
+<li>「ゲームプレイ」タブを開きます。</li>
+<li>「パフォーマンス表示」をオンにします。</li>
+</ol>
+<p>画面の右上に、fps と Ping が出るようになります。</p>
+<h3 id="h-2769b1">Steam の表示</h3>
+<ol>
+<li>Steam の左上の「Steam」から「設定」を開きます。</li>
+<li>「ゲーム中」を開きます。</li>
+<li>「ゲーム中のフレームレート表示」をオフからオンにして、表示する場所を選びます。</li>
+</ol>
+<p>見えにくいときは「高コントラストカラー」にチェックを入れると読みやすくなります。</p>
+<h3 id="h-8f1083">見るのは「いちばん低いとき」</h3>
+<p>表示をオンにしたら、射撃訓練場ではなく、実際の試合で数戦見るのがおすすめです。降下直後、物資の多い街、最終リングの撃ち合いなど、重くなりやすい場面で「どこまで落ちるか」を覚えておきます。アビリティの演出が重なる場面ほど下がりやすいので、何戦か見て、だいたいの下限をつかみます。</p>
+<h2 id="h-a27576">上限の値の決め方</h2>
+<p>値は、次の順で決めると迷いにくくなります。</p>
+<ol>
+<li><strong>重い場面での fps を見る</strong>: 前の手順で見た「いちばん低いときの fps」が目安です。</li>
+<li><strong>それより少し下の値にする</strong>: 重い場面でも上限に張り付くように、少し余裕を持たせます。</li>
+<li><strong>モニターのリフレッシュレートとも比べる</strong>: G-SYNC や FreeSync(VRR)を使っているなら、上限はリフレッシュレートより少し下にするのが一般的です。VRR を使っていないなら、リフレッシュレートより上の値でもかまいません。</li>
+</ol>
+<div class="sc sc-box">
+<p class="sc-title">決め方の例</p>
+<ul>
+<li>165Hz モニター、重い場面で 180fps くらいまで落ちる → 上限 160 前後(VRR を使う場合)</li>
+<li>240Hz モニター、重い場面で 150fps くらいまで落ちる → 上限 144 前後</li>
+<li>144Hz モニター、重い場面でも 200fps 以上出る → 上限 141 前後(VRR を使う場合)</li>
+</ul>
+</div>
+<p>数値はあくまで例です。上限を低くするほど安定しますが、低くしすぎると、高いリフレッシュレートのモニターの良さを活かせません。まず目安の値で数戦遊び、安定していればそのまま、余裕がありそうなら少しずつ上げていきます。</p>
+<h2 id="h-8ebe03">+fps_max の入れ方(EA app・Steam)</h2>
+<p>上限は、ゲームを起動するときの「起動オプション」に <code>+fps_max 数値</code> と書いて設定します。EA のヘルプには、200fps に制限したいなら <code>+fps_max 200</code> と入れる例が載っています。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2795-2.svg"><svg role="img" aria-label="EA app と Steam で起動オプションを開くまでの流れを並べ、どちらも最後に「+fps_max 160」と書く、という手順の全体像の図。160 は例" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="680" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — 起動オプションに上限を書くまでの流れ</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">開く場所は違っても、書く内容は同じ</text>
+<text x="250" y="152" font-size="28" font-weight="700" fill="#17181C" text-anchor="middle">EA app</text>
+<rect x="48" y="175" width="404" height="72" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="72" y="221" font-size="24" font-weight="900" fill="#6F717A">1</text>
+<text x="108" y="221" font-size="23" font-weight="700" fill="#17181C">ライブラリを開く</text>
+<path d="M250 251 L250 277" stroke="#17181C" stroke-width="3"/><path d="M241 267 L250 279 L259 267" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<rect x="48" y="285" width="404" height="72" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="72" y="331" font-size="24" font-weight="900" fill="#6F717A">2</text>
+<text x="108" y="331" font-size="23" font-weight="700" fill="#17181C">「…」→ プロパティを表示</text>
+<path d="M250 361 L250 387" stroke="#17181C" stroke-width="3"/><path d="M241 377 L250 389 L259 377" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<rect x="48" y="395" width="404" height="72" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="72" y="441" font-size="24" font-weight="900" fill="#6F717A">3</text>
+<text x="108" y="441" font-size="23" font-weight="700" fill="#17181C">詳細な起動オプション</text>
+<path d="M250 469 L250 522" stroke="#17181C" stroke-width="3"/><path d="M241 512 L250 524 L259 512" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+
+<text x="710" y="152" font-size="28" font-weight="700" fill="#17181C" text-anchor="middle">Steam</text>
+<rect x="508" y="175" width="404" height="72" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="532" y="221" font-size="24" font-weight="900" fill="#6F717A">1</text>
+<text x="568" y="221" font-size="23" font-weight="700" fill="#17181C">ライブラリを開く</text>
+<path d="M710 251 L710 277" stroke="#17181C" stroke-width="3"/><path d="M701 267 L710 279 L719 267" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<rect x="508" y="285" width="404" height="72" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="532" y="331" font-size="24" font-weight="900" fill="#6F717A">2</text>
+<text x="568" y="331" font-size="23" font-weight="700" fill="#17181C">右クリック → プロパティ</text>
+<path d="M710 361 L710 387" stroke="#17181C" stroke-width="3"/><path d="M701 377 L710 389 L719 377" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<rect x="508" y="395" width="404" height="72" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="532" y="441" font-size="24" font-weight="900" fill="#6F717A">3</text>
+<text x="568" y="441" font-size="23" font-weight="700" fill="#17181C">一般 → 起動オプション</text>
+<path d="M710 469 L710 522" stroke="#17181C" stroke-width="3"/><path d="M701 512 L710 524 L719 512" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+
+<rect x="48" y="530" width="864" height="84" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="4" stroke-linejoin="round"/>
+<text x="480" y="584" font-size="34" font-weight="900" fill="#FF5A1F" text-anchor="middle" font-family="monospace">+fps_max 160</text>
+<text x="48" y="656" font-size="20" fill="#6F717A">160 は例。入力したら、ゲームを終了して起動し直す</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">入れる場所は違っても、書く内容は同じ(160 は例)</p>
+
+<h3 id="h-81c377">EA app の場合</h3>
+<ol>
+<li>EA app を開き、「ライブラリ」を開きます。</li>
+<li>「エーペックスレジェンズ」のタイルの右上にある「…」(3つの点)を押します。</li>
+<li>「プロパティを表示する」を選びます。</li>
+<li>「詳細な起動オプション」の欄に <code>+fps_max 160</code> のように入力します(160 は例)。</li>
+<li>保存して、ゲームを起動し直します。</li>
+</ol>
+<h3 id="h-50c2ae">Steam の場合</h3>
+<ol>
+<li>Steam の「ライブラリ」を開きます。</li>
+<li>「エーペックスレジェンズ」を右クリックし、「プロパティ」を選びます。</li>
+<li>「一般」タブの「起動オプション」の欄に <code>+fps_max 160</code> のように入力します(160 は例)。</li>
+<li>欄を閉じて、ゲームを起動し直します。</li>
+</ol>
+<p>ほかの起動オプションをすでに入れている場合は、半角スペースで区切って後ろに足します。<code>+fps_max</code> の前後に全角スペースが入っていると読み込まれないことがあるので、半角で入力します。</p>
+<div class="sc sc-memo">
+<p class="sc-title">メモ</p>
+<p>EA のヘルプでは、上限を変えると PC によっては性能の問題が出ることがあるので、先に PC のスペックを確かめるよう注意書きがあります。高すぎる値を入れても、出せない fps が出るようになるわけではありません。</p>
+</div>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<p>上限を入れたら、もう一度パフォーマンス表示をオンにして試合をします。確かめるのは次の3点です。</p>
+<ul>
+<li><strong>ほとんどの場面で上限の値に張り付いているか</strong>: 重い場面でも上限の値のまま動かなければ成功です。</li>
+<li><strong>重い場面で上限を下回っていないか</strong>: 撃ち合いのたびに上限より下がるなら、値がまだ高すぎます。10〜20 ほど下げて試します。</li>
+<li><strong>感触が変わったか</strong>: 撃ち合いで「急に重くなる」感じが減ったかを見ます。射撃訓練場で同じ動きを繰り返して比べると、違いが分かりやすくなります。</li>
+</ul>
+<p>数値で比べたいときは、上限を入れる前と後で、同じ場面(たとえば射撃訓練場の同じ位置)の fps の最低値を見比べます。平均の値よりも、いちばん低いときの値と上がり下がりの幅のほうが、感触の差に結びつきます。</p>
+<h2 id="h-f32b6e">うまくいかないとき / 元に戻す方法</h2>
+<h3 id="h-117db7">上限が効いていないように見える</h3>
+<ul>
+<li>起動オプションを入れたあと、ゲームを一度完全に終了してから起動し直したかを確かめます。</li>
+<li>EA app と Steam の両方に Apex が入っている場合は、実際に起動しているほうのランチャーに入れたかを確かめます。</li>
+<li>入力に全角の文字やスペースが混ざっていないかを見直します。</li>
+</ul>
+<h3 id="h-da812c">上限をかけても、ときどきガクッと落ちる</h3>
+<p>上限を下回る落ち込みは、上限では防げません。その場合は、ビデオ設定を軽くする、ほかのアプリを閉じる、温度やドライバーを見直す、といった別の対策が必要です。</p>
+<p>なお、2026年5月のシーズン29「オーバークロック」のパッチノートでは、Ryzen X3D のようにシングルスレッド性能の高い CPU で目立っていた物理演算のカクつきの改善と、240fps 以上のとても高い fps で動かしているときにときどき fps が落ちる問題の修正が案内されています。以前に高 fps でカクついて上限を下げていた人は、今の版で上限を少し上げて試す価値があります。</p>
+<h3 id="h-f72c31">元に戻す方法</h3>
+<p>上限をやめたいときは、EA app の「詳細な起動オプション」、または Steam の「起動オプション」から、<code>+fps_max 数値</code> の部分を消して、ゲームを起動し直します。ほかの起動オプションを入れている場合は、そちらを消さないように気をつけます。</p>
+<p>ラグの原因が fps ではなく回線のほうにありそうなときは、データセンターの選び方や Ping の見分け方も確かめてみてください。</p>
+<a class="lc" href="/archives/2777/"><div class="lc-thumb cov cv2 cp0" data-sec="network" style="--fs:9;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M2 60h14l6-30 8 52 8-40 6 18h12l5-26 7 44 6-18h24"/><circle class="f" cx="64" cy="34" r="4"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2777</span><span class="cov-t" lang="ja">Apex LegendsのラグとPing</span></span></div><span class="lc-b"><span class="lc-label">こちらもCHECK</span><span class="lc-t">Apex LegendsのラグとPingを下げる方法｜データセンター選びと原因の見分け方</span><span class="lc-d">Apex Legends のラグや高い Ping を、原因の見分け方から順に直す方法を解説。パフォーマンス表示での確認、データセンターの選び…</span><span class="lc-more">READ MORE →</span></span></a>
+<aside class="partners-box"><p class="partners-h">ラグ・Ping が気になるなら、経路を変えるツールを試す</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside><div class="tool-inline"><a class="tool" href="/app/hz/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · REFRESH RATE</span><span class="tool-t">Hz 比較(リフレッシュレート)</span><span class="tool-d">60Hz・144Hz・240Hz・360Hz の動きの違いを並べて見比べ。お使いのモニターの Hz を自動で測り、1コマの時間や2つの Hz の差も計算します。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>Apex Legends の fps の上下は、起動オプション <code>+fps_max 数値</code> で上限をかけると小さくできる。EA app でも Steam でも書き方は同じ。</li>
+<li>値は「重い場面で出せる fps より少し下」が目安。VRR を使うならリフレッシュレートより少し下にする。</li>
+<li>パフォーマンス表示で上限に張り付いているかを確かめ、下回るなら値を下げる。戻すときは起動オプションの記述を消すだけ。</li>
+</ul>
+</div>
+
+
+<aside class="tuner-box"><div class="tuner-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></div><div class="tuner-txt"><p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p><p class="tuner-h">PC の設定、まとめて確かめませんか</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p><div class="tuner-btns"><a class="btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する<span>→</span></a><a class="tuner-more" href="/archives/2776/">AIM TUNER の詳しい説明</a></div></div></aside>
+
+<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/monitor/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>モニター診断</b><span>Hz・フレーム落ち・残像をチェック</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/pc/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-42 -72v-14M-42 72v14M-72 -42h-14M72 -42h14"/><path d="M-21 -72v-14M-21 72v14M-72 -21h-14M72 -21h14"/><path d="M0 -72v-14M0 72v14M-72 0h-14M72 0h14"/><path d="M21 -72v-14M21 72v14M-72 21h-14M72 21h14"/><path d="M42 -72v-14M42 72v14M-72 42h-14M72 42h14"/><rect x="-72" y="-72" width="144" height="144" rx="6" fill="#FFFFFF"/><rect x="-36" y="-36" width="72" height="72" rx="2" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>CPU・GPU 性能表と相性チェック</b><span>CPU と GPU の相性・ボトルネックを確認</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/keyboard/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-110" y="-44" width="220" height="90" rx="6" fill="#FFFFFF"/><rect x="-94" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-70" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-46" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-22" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="2" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="26" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="50" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="74" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-94" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-70" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-46" y="-4" width="16" height="13" rx="2" fill="#FF5A1F"/><rect x="-22" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="2" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="26" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="50" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="74" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-94" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-70" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="50" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="74" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-46" y="18" width="88" height="13" rx="2" fill="#FFFFFF"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>キーボード診断</b><span>同時押し・チャタリング・入力をテスト</span></span><span class="tt-go">OPEN</span></a></div></aside>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://help.ea.com/ja/articles/apex-legends/change-and-cap-fps/" rel="noopener" target="_blank">「エーペックスレジェンズ™」におけるFPSの表示、変更、上限設定(EA ヘルプ)</a></li><li><a href="https://www.ea.com/games/apex-legends/news/overclocked-patch-notes" rel="noopener" target="_blank">Apex Legends Overclocked Patch Notes(EA)</a></li><li><a href="https://www.nvidia.com/en-us/geforce/news/nvidia-reflex-apex-legends-out-now/" rel="noopener" target="_blank">Apex Legends Adds NVIDIA Reflex(NVIDIA)</a></li><li><a href="https://www.nvidia.com/en-us/geforce/guides/system-latency-optimization-guide" rel="noopener" target="_blank">How To Reduce Lag - A Guide To Better System Latency(NVIDIA)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/category/fps/">FPS</a><a href="/archives/tag/apex-legends/">#Apex Legends</a><a href="/archives/tag/グラフィック/">#グラフィック</a><a href="/archives/tag/nvidia-reflex/">#NVIDIA Reflex</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-577a80">なぜ上限をかけると安定するのか</a></li><li class="toc-2"><a href="#h-0a6995">まず今の fps を表示して見る</a></li><li class="toc-3"><a href="#h-c0ff94">ゲーム内の表示(パフォーマンス表示)</a></li><li class="toc-3"><a href="#h-2769b1">Steam の表示</a></li><li class="toc-3"><a href="#h-8f1083">見るのは「いちばん低いとき」</a></li><li class="toc-2"><a href="#h-a27576">上限の値の決め方</a></li><li class="toc-2"><a href="#h-8ebe03">+fps_max の入れ方(EA app・Steam)</a></li><li class="toc-3"><a href="#h-81c377">EA app の場合</a></li><li class="toc-3"><a href="#h-50c2ae">Steam の場合</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-f32b6e">うまくいかないとき / 元に戻す方法</a></li><li class="toc-3"><a href="#h-117db7">上限が効いていないように見える</a></li><li class="toc-3"><a href="#h-da812c">上限をかけても、ときどきガクッと落ちる</a></li><li class="toc-3"><a href="#h-f72c31">元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+<section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい</span></span></h2></div></div><div class="grid grid-3"><article class="card" data-sec="fps"><a class="card-a" href="/archives/1842/"><div class="thumb cov cv2 cp0" data-sec="fps" style="--fs:7.6;--fl:7.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.1842</span><span class="cov-t" lang="ja">フォートナイトが重い・カクつく</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-01">2024.04.01</time></div><h3 class="card-t">フォートナイトが重い・カクつくときの直し方｜PC版のパフォーマンスモードと設定</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/1065/"><div class="thumb cov cv0 cp0" data-sec="fps" style="--fs:7.6;--fl:11.2" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="20"/><circle cx="53" cy="48" r="2.6" class=f/><circle cx="42" cy="55" r="2.6"/><circle cx="61" cy="59" r="2.6"/><circle cx="46" cy="37" r="2.6"/><circle cx="66" cy="44" r="2.6"/><circle cx="35" cy="46" r="2.6"/><circle cx="56" cy="68" r="2.6"/><circle cx="38" cy="65" r="2.6"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.1065</span><span class="cov-t" lang="ja">VALORANTの<span class="nw">GameUserSettings.ini</span>編集</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2023-08-14">2023.08.14</time></div><h3 class="card-t">VALORANTのGameUserSettings.ini編集でfpsを上げる手順と注意点</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/2792/"><div class="thumb cov cv0 cp1" data-sec="fps" style="--fs:11;--fl:8.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="20"/><circle cx="53" cy="48" r="2.6" class=f/><circle cx="42" cy="55" r="2.6"/><circle cx="61" cy="59" r="2.6"/><circle cx="46" cy="37" r="2.6"/><circle cx="66" cy="44" r="2.6"/><circle cx="35" cy="46" r="2.6"/><circle cx="56" cy="68" r="2.6"/><circle cx="38" cy="65" r="2.6"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2792</span><span class="cov-t" lang="ja">テクニカルテスト</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2026-12-18">2026.12.18</time></div><h3 class="card-t">オーバーウォッチのテクニカルテストとは?DX11の改善を試す手順とfpsの比べ方</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/2790/"><div class="thumb cov cv2 cp0" data-sec="fps" style="--fs:13.5;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2790</span><span class="cov-t" lang="ja">シェーダー</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2026-12-16">2026.12.16</time></div><h3 class="card-t">フォートナイトの更新後だけカクつく原因は?シェーダーの仕組みと直し方</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/2072/"><div class="thumb cov cv1 cp0" data-sec="fps" style="--fs:7.6;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="20"/><circle cx="53" cy="48" r="2.6" class=f/><circle cx="42" cy="55" r="2.6"/><circle cx="61" cy="59" r="2.6"/><circle cx="46" cy="37" r="2.6"/><circle cx="66" cy="44" r="2.6"/><circle cx="35" cy="46" r="2.6"/><circle cx="56" cy="68" r="2.6"/><circle cx="38" cy="65" r="2.6"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2072</span><span class="cov-t" lang="ja">FPSが苦手な理由と向いていない人の特徴</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-14">2024.04.14</time></div><h3 class="card-t">FPSが苦手な理由と向いていない人の特徴｜設定と練習で変えられること</h3></div></a></article><article class="card" data-sec="fps"><a class="card-a" href="/archives/2034/"><div class="thumb cov cv2 cp0" data-sec="fps" style="--fs:11;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">FPS</span><span class="cov-no">No.2034</span><span class="cov-t" lang="ja">PCでFPSを始めるには</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">FPS</span><time datetime="2024-04-14">2024.04.14</time></div><h3 class="card-t">PCでFPSを始めるには?必要なPC・デバイスと最初にやる設定</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>TOOLS</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/hz/">Hz 比較(リフレッシュレート)</a></li><li><a href="/app/pc/">CPU・GPU 性能表と相性チェック</a></li><li><a href="/app/mouse-compare/">マウス比較(形・スペック・似たマウス)</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/pad/">マウスパッド比較・診断</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2026 AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>
+<script>
+/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
+  document.body.appendChild(c);
+  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
+  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
+  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
+  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
+    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
+    var t=e.target.closest?e.target:null;
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
+    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
+  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
+  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
+})();
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+})();
+</script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
+</body>
+</html>

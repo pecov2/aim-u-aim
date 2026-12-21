@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="720" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.03 — 切り分けの流れ</text>
+<text x="48" y="92" font-size="36" font-weight="900" fill="#17181C" text-anchor="start">速度が低いときの切り分け</text>
+<rect x="180" y="130" width="600" height="90" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="480.0" y="166.0" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">HWiNFO などで、ゲーム中の</text>
+<text x="480.0" y="202.0" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">コア クロックを見る</text>
+<path d="M480 220V262M250 320V262H710V320M240 307L250 320L260 307M700 307L710 320L720 307" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<rect x="60" y="322" width="380" height="100" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="250.0" y="363.0" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">基本速度より</text>
+<text x="250.0" y="399.0" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">上がっている</text>
+<rect x="520" y="322" width="380" height="100" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="710.0" y="363.0" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">基本速度の近くか</text>
+<text x="710.0" y="399.0" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">それより低いまま</text>
+<path d="M250 422V474M240 461L250 474L260 461" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<path d="M710 422V474M700 461L710 474L720 461" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<rect x="60" y="476" width="380" height="170" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="2.5"/>
+<text x="250.0" y="534.0" font-size="26" font-weight="700" fill="#FF5A1F" text-anchor="middle">表示だけの不具合</text>
+<text x="250.0" y="570.0" font-size="26" font-weight="700" fill="#FF5A1F" text-anchor="middle">設定は変えない</text>
+<text x="250.0" y="606.0" font-size="26" font-weight="700" fill="#FF5A1F" text-anchor="middle">修正の更新を待つ</text>
+<rect x="520" y="476" width="380" height="170" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="710.0" y="534.0" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">本当に低い可能性</text>
+<text x="710.0" y="570.0" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">電源モード → 温度</text>
+<text x="710.0" y="606.0" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">→ BIOS の順に見る</text>
+<text x="48" y="694" font-size="22" font-weight="400" fill="#6F717A" text-anchor="start">fps が前と変わらないなら、まず表示の不具合を疑う</text>
+</svg>

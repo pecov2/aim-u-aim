@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — 実効クロックの考え方</text>
+<text x="48" y="92" font-size="36" font-weight="900" fill="#17181C" text-anchor="start">実効クロックは「寝ている時間」も平均する</text>
+<rect x="70" y="190" width="110" height="200" rx="6" fill="#17181C"/>
+<text x="125" y="176" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">800</text>
+<text x="125" y="300" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">動作</text>
+<rect x="200" y="190" width="110" height="200" rx="6" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="255" y="176" font-size="26" font-weight="700" fill="#6F717A" text-anchor="middle">0</text>
+<text x="255" y="300" font-size="24" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<rect x="330" y="190" width="110" height="200" rx="6" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="385" y="176" font-size="26" font-weight="700" fill="#6F717A" text-anchor="middle">0</text>
+<text x="385" y="300" font-size="24" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<rect x="460" y="190" width="110" height="200" rx="6" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="515" y="176" font-size="26" font-weight="700" fill="#6F717A" text-anchor="middle">0</text>
+<text x="515" y="300" font-size="24" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<line x1="60" y1="392" x2="580" y2="392" stroke="#17181C" stroke-width="2.5"/>
+<text x="320" y="430" font-size="22" font-weight="400" fill="#6F717A" text-anchor="middle">1つのコアを4回見たとき(MHz)</text>
+<path d="M604 290H650M636 276L650 290L636 304" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<text x="680" y="200" font-size="24" font-weight="700" fill="#17181C" text-anchor="start">コア クロック</text>
+<text x="680" y="248" font-size="38" font-weight="900" fill="#17181C" text-anchor="start">800 MHz</text>
+<text x="680" y="330" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="start">実効クロック</text>
+<text x="680" y="378" font-size="38" font-weight="900" fill="#FF5A1F" text-anchor="start">200 MHz</text>
+<text x="48" y="500" font-size="22" font-weight="400" fill="#6F717A" text-anchor="start">(800+0+0+0)÷4=200。低く見えても、遅くなったわけではない</text>
+</svg>

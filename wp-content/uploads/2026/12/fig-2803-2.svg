@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 670" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="670" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" font-weight="400" fill="#6F717A" text-anchor="start">FIG.02 — 測定例:PRO X SUPERLIGHT 2(無線)のクリック遅延</text>
+<text x="48" y="90" font-size="34" font-weight="900" fill="#17181C" text-anchor="start">4000 Hz から先は、ほぼ横ばい</text>
+<path d="M200.0 140 V470" stroke="#CFCBC2" stroke-width="2"/>
+<text x="200.0" y="504" font-size="22" font-weight="400" fill="#6F717A" text-anchor="middle">0</text>
+<path d="M412.5 140 V470" stroke="#CFCBC2" stroke-width="2"/>
+<text x="412.5" y="504" font-size="22" font-weight="400" fill="#6F717A" text-anchor="middle">0.5</text>
+<path d="M625.0 140 V470" stroke="#CFCBC2" stroke-width="2"/>
+<text x="625.0" y="504" font-size="22" font-weight="400" fill="#6F717A" text-anchor="middle">1</text>
+<path d="M837.5 140 V470" stroke="#CFCBC2" stroke-width="2"/>
+<text x="837.5" y="504" font-size="22" font-weight="400" fill="#6F717A" text-anchor="middle">1.5</text>
+<text x="880" y="540" font-size="22" font-weight="400" fill="#6F717A" text-anchor="end">クリック遅延(ms、短いほど速い)</text>
+<text x="180" y="196" font-size="26" font-weight="700" fill="#17181C" text-anchor="end">1000 Hz</text>
+<rect x="200" y="160" width="595.0" height="50" rx="6" fill="#17181C"/>
+<text x="809.0" y="195" font-size="24" font-weight="700" fill="#17181C" text-anchor="start">1.4 ms</text>
+<text x="180" y="274" font-size="26" font-weight="700" fill="#17181C" text-anchor="end">2000 Hz</text>
+<rect x="200" y="238" width="425.0" height="50" rx="6" fill="#17181C"/>
+<text x="639.0" y="273" font-size="24" font-weight="700" fill="#17181C" text-anchor="start">1.0 ms</text>
+<text x="180" y="352" font-size="26" font-weight="700" fill="#17181C" text-anchor="end">4000 Hz</text>
+<rect x="200" y="316" width="382.5" height="50" rx="6" fill="#17181C"/>
+<text x="596.5" y="351" font-size="24" font-weight="700" fill="#17181C" text-anchor="start">0.9 ms</text>
+<text x="180" y="430" font-size="26" font-weight="700" fill="#17181C" text-anchor="end">8000 Hz</text>
+<rect x="200" y="394" width="382.5" height="50" rx="6" fill="#FF5A1F"/>
+<text x="596.5" y="429" font-size="24" font-weight="700" fill="#17181C" text-anchor="start">0.9 ms</text>
+<path d="M200 140 V470" stroke="#17181C" stroke-width="3"/>
+<text x="48" y="600" font-size="22" font-weight="400" fill="#6F717A" text-anchor="start">出典:TechPowerUp のレビューの測定値(LDAT、2.4GHz 無線)</text>
+<text x="48" y="634" font-size="22" font-weight="400" fill="#6F717A" text-anchor="start">クリック遅延の測定で、ゲーム全体の遅延ではない</text>
+</svg>

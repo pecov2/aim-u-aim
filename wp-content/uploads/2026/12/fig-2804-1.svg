@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — 負けた撃ち合いを見直す流れ</text>
+<text x="48" y="90" font-size="36" font-weight="900" fill="#17181C">印を付けておけば、探さずに見直せる</text>
+
+<rect x="48" y="130" width="380" height="180" rx="14" fill="#F4F2EE" stroke="#FF5A1F" stroke-width="4" stroke-linejoin="round"/>
+<text x="76" y="182" font-size="28" font-weight="900" fill="#FF5A1F">1  試合中</text>
+<text x="76" y="232" font-size="26" font-weight="700" fill="#17181C">負けた直後に</text>
+<text x="76" y="270" font-size="26" font-weight="700" fill="#17181C">ブックマークのキー</text>
+
+<path d="M440 220 L508 220" stroke="#17181C" stroke-width="3"/><path d="M496 210 L510 220 L496 230" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+
+<rect x="532" y="130" width="380" height="180" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="560" y="182" font-size="28" font-weight="900" fill="#6F717A">2  試合後</text>
+<text x="560" y="232" font-size="26" font-weight="700" fill="#17181C">ダウンロード</text>
+<text x="560" y="270" font-size="26" font-weight="700" fill="#17181C">→ 再生</text>
+
+<path d="M722 318 L722 350 L238 350 L238 382" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/><path d="M228 370 L238 384 L248 370" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+
+<rect x="48" y="392" width="380" height="180" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="76" y="444" font-size="28" font-weight="900" fill="#6F717A">3  タイムライン</text>
+<text x="76" y="494" font-size="26" font-weight="700" fill="#17181C">印へ跳び、</text>
+<text x="76" y="532" font-size="26" font-weight="700" fill="#17181C">← で5秒戻る</text>
+
+<path d="M440 482 L508 482" stroke="#17181C" stroke-width="3"/><path d="M496 472 L510 482 L496 492" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+
+<rect x="532" y="392" width="380" height="180" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="560" y="444" font-size="28" font-weight="900" fill="#6F717A">4  見比べる</text>
+<text x="560" y="494" font-size="26" font-weight="700" fill="#17181C">0.25倍で自分の視点</text>
+<text x="560" y="532" font-size="26" font-weight="700" fill="#17181C">→ 相手の視点</text>
+</svg>

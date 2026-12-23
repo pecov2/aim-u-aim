@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — リプレイが見られる期間(日数は例)</text>
+<text x="48" y="90" font-size="36" font-weight="900" fill="#17181C">次のパッチか21日の、早いほうで終わり</text>
+
+<!-- axis -->
+<path d="M80 300 L900 300" stroke="#CFCBC2" stroke-width="3"/>
+<!-- day ticks: 0 at x=100, 21 at x=880 ; per day 37.14 -->
+<path d="M100 286 L100 314" stroke="#17181C" stroke-width="3"/>
+<text x="100" y="346" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">試合の日</text>
+<path d="M880 286 L880 314" stroke="#17181C" stroke-width="3"/>
+<text x="880" y="346" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">21日後</text>
+
+<!-- patch at day 10 example x=471 -->
+<rect x="100" y="230" width="371" height="44" rx="8" fill="#FF5A1F"/>
+<text x="286" y="261" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">見られる</text>
+<rect x="471" y="230" width="409" height="44" rx="8" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<text x="676" y="261" font-size="24" font-weight="700" fill="#6F717A" text-anchor="middle">互換性がなく見られない</text>
+<path d="M471 170 L471 314" stroke="#17181C" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="471" y="150" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">次のパッチ(例: 10日後)</text>
+
+<rect x="48" y="390" width="864" height="110" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="76" y="436" font-size="24" font-weight="700" fill="#17181C">パッチが来なくても、21日たつと削除される</text>
+<text x="76" y="476" font-size="22" fill="#6F717A">見直したい試合は、次のパッチの前に見る</text>
+</svg>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>有機ELモニターの焼き付き対策｜ピクセルクリーニングの仕組みとFPS向けの設定｜AIM UNIVERSITY</title>
+<meta name="description" content="有機EL(OLED)ゲーミングモニターの焼き付きは、HUDなど動かない表示の場所だけ劣化が進んで起こります。ピクセルクリーニングが動く条件、電源の切り方、モニターとWindowsの設定、残像が消えないときの対処を図で解説します。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2805/">
+<meta property="og:title" content="有機ELモニターの焼き付き対策｜ピクセルクリーニングの仕組みとFPS向けの設定｜AIM UNIVERSITY">
+<meta property="og:description" content="有機EL(OLED)ゲーミングモニターの焼き付きは、HUDなど動かない表示の場所だけ劣化が進んで起こります。ピクセルクリーニングが動く条件、電源の切り方、モニターとWindowsの設定、残像が消えないときの対処を図で解説します。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2805/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=838b165f">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "有機ELモニターの焼き付き対策｜ピクセルクリーニングの仕組みとFPS向けの設定", "description": "有機EL(OLED)ゲーミングモニターの焼き付きは、HUDなど動かない表示の場所だけ劣化が進んで起こります。ピクセルクリーニングが動く条件、電源の切り方、モニターとWindowsの設定、残像が消えないときの対処を図で解説します。", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2805/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "デバイス", "item": "https://aim.u-aim.com/device/"}, {"@type": "ListItem", "position": 3, "name": "有機ELモニターの焼き付き対策｜ピクセルクリーニングの仕組みとFPS向けの設定", "item": "https://aim.u-aim.com/archives/2805/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  <nav id="gnav" aria-label="メイン"><a href="/pc/">PC設定</a><a href="/fps/">FPS</a><a href="/network/">回線</a><a href="/device/" aria-current="page">デバイス</a><a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/games/" class="nav-games">ゲーム図鑑</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<script>(function(){var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}b.addEventListener("click",function(){t(!h.classList.contains("open"))});h.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){t(false)})});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){t(false);b.focus()}});matchMedia("(min-width:981px)").addEventListener("change",function(m){if(m.matches)t(false)});var a=document.querySelector(".prose");if(a){var f=0,u=function(){f=0;var r=a.getBoundingClientRect(),v=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/Math.max(1,r.height-innerHeight*.5)));h.style.setProperty("--p",v.toFixed(4))};addEventListener("scroll",function(){if(!f){f=1;requestAnimationFrame(u)}},{passive:true});u()}})();</script>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/device/">デバイス</a></nav>
+  <h1><span class="tseg">有機ELモニターの焼き付き対策｜</span><span class="tseg">ピクセルクリーニングの仕組みとFPS向けの設定</span></h1>
+  <div class="p-meta"><a class="lbl-a" href="/device/"><span class="lbl" data-sec="device">デバイス</span></a><span>公開 <time datetime="2026-12-24">2026.12.24</time></span><span class="rt">約8分で読めます</span></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<figure class="p-eye cov cv2 cp0" data-sec="device" style="--fs:11;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="28" y="6" width="44" height="88" rx="22"/><path d="M50 6v34M28 40h44"/><rect class="f" x="46" y="16" width="8" height="14" rx="4"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2805</span><span class="cov-t" lang="ja">OLEDの焼き付き</span></span></figure><p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p>
+<div class="prose">
+<p>結論から言うと、有機EL(OLED)モニターの焼き付き対策でいちばん大事なのは、<strong>モニターに入っている手入れの機能(ピクセルクリーニングやピクセルリフレッシュ)を、ちゃんと動かせる状態で使うこと</strong>です。多くのモニターは、電源ボタンで画面を消したあとに自動で手入れをします。コンセントや電源タップのスイッチで電源ごと切ってしまうと、この手入れが動きません。</p>
+<p>そのうえで、ミニマップや残弾表示、タスクバーのように「いつも同じ場所に出る表示」を減らすと、劣化の偏りをさらに抑えられます。この記事では、焼き付きが起こる理由、メーカーの手入れ機能が動く条件、モニターと Windows の設定、残像が消えないときの対処を順に説明します。</p>
+<p>2026年12月22日には、ASUS が CES 2027 に向けて、最大 750Hz の有機EL ゲーミングモニターを発表しました。発表では、離席を感知して画面を黒くする「Neo Proximity Sensor」など、焼き付きを抑える仕組み(OLED Care Pro)も紹介されています。高リフレッシュレートの有機EL を選ぶ人が増えるいまこそ、使い方の基本を押さえておく価値があります。</p>
+<details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-a40d37">焼き付きとは、動かない表示の場所だけ劣化が進むこと</a></li><li class="toc-2"><a href="#h-8e1dab">モニターが自動でやっている手入れと、動く条件</a></li><li class="toc-2"><a href="#h-bc4cbb">焼き付きを抑える設定の手順</a></li><li class="toc-3"><a href="#h-808a18">1. モニター側の保護機能をオンにする</a></li><li class="toc-3"><a href="#h-40eee6">2. 遊び終わったら、モニターの電源ボタンで消す</a></li><li class="toc-3"><a href="#h-b0b9ac">3. Windows 側で、動かない表示を減らす</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-b25a0e">残像が消えないときと、保証の確かめ方</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-a40d37">焼き付きとは、動かない表示の場所だけ劣化が進むこと</h2>
+<p>有機EL は、画素(ピクセル)の一つひとつが自分で光ります。液晶のように後ろのバックライトで照らす方式ではないので、黒がしっかり沈み、応答も速いのが長所です。その代わり、光らせた時間と明るさに応じて、画素が少しずつ劣化します。</p>
+<p>画面全体がまんべんなく動いていれば、劣化もまんべんなく進むので目立ちません。問題になるのは、FPS の HUD のように、何時間も同じ場所に同じ形の表示が出続けるときです。その場所の画素だけ劣化が進み、灰色一色などの画面を出したときに、HUD の形がうっすら浮かんで見えるようになります。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2805-1.svg"><svg role="img" aria-label="FPS の画面のうち、ミニマップ・体力・残弾・タスクバーの場所だけ画素の劣化が進み、灰色一色の画面を出すとその形がうっすら残って見える、という仕組みを示した図。劣化の濃さはイメージ" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A">FIG.01 — 焼き付きが起こるしくみ</text>
+<text x="48" y="90" font-size="34" font-weight="900" fill="#17181C">同じ場所に出る表示だけ、劣化が進む</text>
+
+<text x="48" y="150" font-size="26" font-weight="700" fill="#17181C">ゲーム中の画面</text>
+<rect x="48" y="170" width="400" height="260" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="3"/>
+<rect x="66" y="186" width="90" height="90" rx="6" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="111" y="239" font-size="20" font-weight="700" fill="#17181C" text-anchor="middle">マップ</text>
+<rect x="66" y="362" width="150" height="28" rx="4" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="141" y="384" font-size="20" font-weight="700" fill="#17181C" text-anchor="middle">体力</text>
+<rect x="330" y="350" width="100" height="40" rx="4" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="380" y="378" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">30/90</text>
+<path d="M248 290 h24 M260 278 v24" stroke="#17181C" stroke-width="3"/>
+<rect x="51" y="400" width="394" height="28" fill="#17181C"/>
+<text x="248" y="421" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">タスクバー</text>
+<text x="248" y="470" font-size="22" fill="#6F717A" text-anchor="middle">枠の場所は、何時間も同じ形のまま</text>
+
+<path d="M470 300 H520" stroke="#17181C" stroke-width="3"/>
+<path d="M508 288 L522 300 L508 312" fill="none" stroke="#17181C" stroke-width="3"/>
+
+<text x="542" y="150" font-size="26" font-weight="700" fill="#17181C">灰色一色を出すと</text>
+<rect x="542" y="170" width="370" height="260" rx="10" fill="#B9B6B0" stroke="#17181C" stroke-width="3"/>
+<rect x="558" y="186" width="84" height="84" rx="6" fill="#A9A6A0"/>
+<rect x="558" y="362" width="140" height="28" rx="4" fill="#A9A6A0"/>
+<rect x="804" y="350" width="92" height="40" rx="4" fill="#A9A6A0"/>
+<rect x="545" y="400" width="364" height="28" fill="#A9A6A0"/>
+<text x="727" y="470" font-size="22" fill="#6F717A" text-anchor="middle">HUD の形がうっすら残る(イメージ)</text>
+
+<rect x="48" y="510" width="864" height="64" rx="10" fill="#F4F2EE"/>
+<text x="480" y="551" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">画面全体が動いていれば、劣化も均一で目立たない</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">いつも同じ場所に出る表示ほど、その場所の画素だけ劣化が進む(濃さはイメージ)</p>
+
+<p>似た言葉に「残像(イメージリテンション)」があります。Dell は、静止した画面を長く出し続けると残像が起こることがあり、スクリーンセーバーの画面や、モニターの電源を切ったあとでも起こりうると説明しています。残像は一時的なもので、手入れの機能や時間の経過で薄くなることが多い一方、劣化の差が大きくなって消えなくなったものが焼き付きです。</p>
+<h2 id="h-8e1dab">モニターが自動でやっている手入れと、動く条件</h2>
+<p>有機EL ゲーミングモニターには、劣化の偏りをならす手入れの機能が入っています。名前はメーカーで違いますが、考え方は同じです。ここでは公式の説明が確かめられた ASUS(ROG)と Dell(Alienware)を例にします。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>メーカー</th>
+<th>機能の名前</th>
+<th>時間の目安</th>
+<th>動く条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ASUS</td>
+<td>Pixel Cleaning(ピクセルクリーニング)</td>
+<td>約6分</td>
+<td>手動で実行するか、モニターの電源を切ったとき・スタンバイで5分たったときに自動</td>
+</tr>
+<tr>
+<td>Dell</td>
+<td>Pixel Refresh</td>
+<td>約6〜8分</td>
+<td>手動で実行するか、合計4時間以上使ったあとに自動</td>
+</tr>
+<tr>
+<td>Dell</td>
+<td>Panel Refresh</td>
+<td>約1時間</td>
+<td>手動で実行するか、使った時間の合計が工場出荷時の設定の1,500時間を超えたときに自動</td>
+</tr>
+</tbody>
+</table></div>
+<p>ASUS は、ふだんの使い方ならピクセルクリーニングを4時間ごとに行うことを勧めています。また、ピクセルクリーニング中は電源コードを抜かないこと、途中でモニターの電源を入れると止まることも書いています。</p>
+<p>ここが大事なところです。手入れは「画面は消えているけれど、モニターに電気は来ている」状態で動きます。遊び終わってすぐに電源タップのスイッチを切ると、手入れの時間がありません。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2805-2.svg"><svg role="img" aria-label="遊び終わったあとの電源の切り方で、手入れが動くかどうかが変わることを比べた図。モニターの電源ボタンで消すと、電気は来たままなので約6分の手入れが動く。電源タップのスイッチで電気ごと切ると、手入れは動かない" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="560" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A">FIG.02 — 電源の切り方と手入れ</text>
+<text x="48" y="90" font-size="34" font-weight="900" fill="#17181C">電気が来ていないと、手入れは動かない</text>
+
+<rect x="48" y="130" width="864" height="170" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="76" y="176" font-size="26" font-weight="700" fill="#17181C">モニターの電源ボタンで消す</text>
+<rect x="76" y="200" width="220" height="72" rx="8" fill="#F4F2EE"/>
+<text x="186" y="245" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">画面が消える</text>
+<path d="M306 236 H350" stroke="#17181C" stroke-width="3"/>
+<path d="M338 224 L352 236 L338 248" fill="none" stroke="#17181C" stroke-width="3"/>
+<rect x="362" y="200" width="300" height="72" rx="8" fill="#FF5A1F"/>
+<text x="512" y="245" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">手入れが動く(約6分)</text>
+<path d="M672 236 H716" stroke="#17181C" stroke-width="3"/>
+<path d="M704 224 L718 236 L704 248" fill="none" stroke="#17181C" stroke-width="3"/>
+<rect x="728" y="200" width="160" height="72" rx="8" fill="#F4F2EE"/>
+<text x="808" y="245" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">完了</text>
+
+<rect x="48" y="330" width="864" height="170" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="76" y="376" font-size="26" font-weight="700" fill="#17181C">電源タップのスイッチで切る</text>
+<rect x="76" y="400" width="220" height="72" rx="8" fill="#F4F2EE"/>
+<text x="186" y="445" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">電気ごと切れる</text>
+<path d="M306 436 H350" stroke="#17181C" stroke-width="3"/>
+<path d="M338 424 L352 436 L338 448" fill="none" stroke="#17181C" stroke-width="3"/>
+<rect x="362" y="400" width="300" height="72" rx="8" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="512" y="445" font-size="24" font-weight="700" fill="#6F717A" text-anchor="middle">手入れは動かない</text>
+<text x="48" y="536" font-size="20" fill="#6F717A">約6分は ASUS のピクセルクリーニングの目安。Dell の Pixel Refresh は約6〜8分</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">時間は ASUS のピクセルクリーニングの目安(約6分)。機種によって違うので取扱説明書も確認</p>
+
+<a class="lc" href="/archives/2787/"><div class="lc-thumb cov cv0 cp1" data-sec="device" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="10" cy="10" r="2.5"/><circle cx="26" cy="10" r="5"/><circle cx="42" cy="10" r="5"/><circle cx="58" cy="10" r="2.5"/><circle cx="74" cy="10" r="5"/><circle cx="90" cy="10" r="5"/><circle cx="10" cy="26" r="5"/><circle cx="26" cy="26" r="5"/><circle cx="42" cy="26" r="2.5"/><circle cx="58" cy="26" r="5"/><circle cx="74" cy="26" r="5"/><circle cx="90" cy="26" r="2.5"/><circle cx="10" cy="42" r="5"/><circle cx="26" cy="42" r="2.5"/><circle cx="42" cy="42" r="5"/><circle cx="58" cy="42" r="5" class=f/><circle cx="74" cy="42" r="2.5"/><circle cx="90" cy="42" r="5"/><circle cx="10" cy="58" r="2.5"/><circle cx="26" cy="58" r="5"/><circle cx="42" cy="58" r="5"/><circle cx="58" cy="58" r="2.5"/><circle cx="74" cy="58" r="5"/><circle cx="90" cy="58" r="5"/><circle cx="10" cy="74" r="5"/><circle cx="26" cy="74" r="5"/><circle cx="42" cy="74" r="2.5"/><circle cx="58" cy="74" r="5"/><circle cx="74" cy="74" r="5"/><circle cx="90" cy="74" r="2.5"/><circle cx="10" cy="90" r="5"/><circle cx="26" cy="90" r="2.5"/><circle cx="42" cy="90" r="5"/><circle cx="58" cy="90" r="5"/><circle cx="74" cy="90" r="2.5"/><circle cx="90" cy="90" r="5"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2787</span><span class="cov-t" lang="ja">点滅でくっきり</span></span></div><span class="lc-b"><span class="lc-label">こちらもCHECK</span><span class="lc-t">モニターの残像低減とは?ULMB 2・Pulsar・DyAc 2の違いと選び方</span><span class="lc-d">バックライトを点滅させて動く物をくっきり見せる「残像低減」。ULMB 2・G-SYNC Pulsar・DyAc 2 の仕組みの違い、VRR …</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-bc4cbb">焼き付きを抑える設定の手順</h2>
+<h3 id="h-808a18">1. モニター側の保護機能をオンにする</h3>
+<p>ASUS の ROG Swift OLED(PG シリーズ)では、OSD メニューの「System Setup → Screen Protection」に次の項目があります。</p>
+<ol>
+<li><strong>Screen Saver</strong>: 画面の内容が変わらないとき、自動で明るさを下げる</li>
+<li><strong>Screen Move</strong>: 表示の位置を少しずつずらして、同じ画素に同じ表示が当たり続けるのを防ぐ(動かす量を選べる)</li>
+<li><strong>Adjust Logo Brightness</strong>: ロゴのような動かない表示の明るさを自動で調整する</li>
+</ol>
+<p>画素を少しずらす「Pixel Shift」は、最初からオンになっています。ASUS は、使い方や見え方には影響しないと説明しています。手動でピクセルクリーニングをするときは「System Setup → Pixel Cleaning → Pixel Cleaning → ON」です。画面が真っ黒になり、終わると画面が戻ります。</p>
+<p>Dell の Alienware では、OSD の「Others → OLED Panel Maintenance」に手入れの項目があります。AW3423DW と AW3423DWF では、4時間ごとに Pixel Refresh を勧めるメッセージが出ます。「Auto Warning Message」でこの表示を消すこともできますが、消すと手入れのタイミングを自分で覚えておく必要があります。迷うなら、表示は出したままにしておくのがおすすめです。</p>
+<h3 id="h-40eee6">2. 遊び終わったら、モニターの電源ボタンで消す</h3>
+<ol>
+<li>ゲームを終えたら、モニター本体の電源ボタンで画面を消す</li>
+<li>電源タップのスイッチやコンセントは、そのままにしておく</li>
+<li>電源ごと切りたいときは、手入れの時間(ASUS なら約6分)が過ぎてからにする</li>
+</ol>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>ピクセルクリーニングや Panel Refresh の途中で、電源コードを抜いたり電源タップを切ったりしないでください。ASUS は手入れ中に電源コードを抜かないよう注意しています。途中で止めてしまった場合は、次に画面を消したときや手動での実行で、もう一度最後まで動かします。</p>
+</div>
+<h3 id="h-b0b9ac">3. Windows 側で、動かない表示を減らす</h3>
+<p>ゲームの外でも、タスクバーやデスクトップのアイコンは同じ場所に出続けます。Windows 11 では次の設定が役に立ちます。</p>
+<ol>
+<li><strong>画面を早めに消す</strong>: 「設定 → システム → 電源 &amp; バッテリー → 画面、スリープ、&amp; 休止状態のタイムアウト」で、「次の後で画面をオフにする」を短めにします。離席したまま明るい画面が出続けるのを防げます</li>
+<li><strong>タスクバーを隠す</strong>: 「設定 → 個人用設定 → タスクバー → タスクバーの動作」で「タスクバーを自動的に隠す」をオンにします</li>
+<li><strong>ダークモードにする</strong>: 「設定 → 個人用設定 → 色 → モードを選択する」で「ダーク」を選ぶと、白い窓の枠などが明るく光り続けるのを減らせます</li>
+</ol>
+<p>ゲームの中では、HUD を大きくしすぎない、明るさを必要以上に上げない、といった使い方も劣化の偏りを小さくする方向に働きます。ASUS がロゴの明るさを自動で下げる機能を入れているのも、動かない表示ほど明るさの影響が出やすいからです。ただし、見やすさを落としてまで HUD を消す必要はありません。まずは手入れの機能を確実に動かすことが先です。</p>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<p>焼き付きは少しずつ進むので、ときどき同じ方法で確かめるのが確実です。</p>
+<ol>
+<li>灰色一色や、うすい色一色の画像を全画面で表示する</li>
+<li>部屋を少し暗くして、ミニマップや残弾表示があった場所に、形が浮いていないかを見る</li>
+<li>気になる形があれば、ピクセルクリーニング(Pixel Refresh)を実行してから、もう一度見る</li>
+</ol>
+<p>Alienware の対応機種では、OSD で「Panel Health」の色を見られます。緑なら何もしなくてよく、黄色なら Pixel Refresh、赤なら Panel Refresh をするように Dell は案内しています。対応するのは AW3423DWF、AW2725DF、AW3225QF などで、手順は各機種のユーザーズガイドの「OLED Panel Maintenance」の章にあります。</p>
+<h2 id="h-b25a0e">残像が消えないときと、保証の確かめ方</h2>
+<p>一度ピクセルクリーニングをしても形が残るときは、すぐに焼き付きと決めつけないでください。ASUS は、残像が残るときの対処として、画面を少なくとも1時間(できれば1日)消しておくか、ピクセルクリーニングを3回行う方法を案内しています。</p>
+<p>それでも消えない場合は、メーカーのサポートに相談します。ASUS は、解決しないときはカスタマーサービスから保証サービスを申し込めると書いています。焼き付きが保証の対象になるか、何年までかは、メーカー・機種・国で違います。ROG は新製品の発表で、OLED を守る取り組みの一つとして3年保証を挙げていますが、国内での条件は製品ページや保証規定で確かめてください。</p>
+<div class="sc sc-memo">
+<p class="sc-title">メモ</p>
+<p>OSD の項目名や手入れの時間は、機種やファームウェアの版で変わることがあります。この記事の数値は、ASUS と Dell の公式サポートに書かれている目安です。自分の機種の取扱説明書もあわせて確認してください。</p>
+</div>
+<div class="prod"><span class="prod-pr">PR</span><div class="prod-img prod-noimg"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="5"/><path d="M12 2.5v6M7 9h10"/></svg></div><div class="prod-body"><p class="prod-name">有機ELゲーミングモニター</p><p class="prod-note">買う前に、ピクセルクリーニングなどの保護機能と、国内の保証で焼き付きが対象になるかを製品ページで確かめておくと安心です。</p><div class="prod-btns"><a class="pb pb-amazon" href="https://www.amazon.co.jp/s?k=%E6%9C%89%E6%A9%9FEL%20%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2027%E3%82%A4%E3%83%B3%E3%83%81&amp;tag=aim01-22" rel="sponsored nofollow noopener" target="_blank">Amazon</a><a class="pb pb-rakuten" href="https://hb.afl.rakuten.co.jp/hgc/1d37b754.97b26f56.1d37b755.887edd0a/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259C%2589%25E6%25A9%259FEL%2520%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%259F%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%252027%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2581%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259C%2589%25E6%25A9%259FEL%2520%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%259F%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%252027%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2581%2F" rel="sponsored nofollow noopener" target="_blank">楽天市場</a><a class="pb pb-yahoo" href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3574134&amp;pid=887147799&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E6%259C%2589%25E6%25A9%259FEL%2520%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%259F%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%252027%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2581" rel="sponsored nofollow noopener" target="_blank">Yahoo!ショッピング</a></div></div></div><div class="tool-inline"><a class="tool" href="/app/monitor/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · MONITOR CHECK</span><span class="tool-t">モニター診断</span><span class="tool-d">モニターのリフレッシュレートとフレーム落ちをブラウザで計測。残像・オーバードライブ・フレームスキップ・ドット抜けも確かめられる無料のモニター診断です。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>焼き付きは、HUD やタスクバーなど動かない表示の場所だけ画素の劣化が進んで起こる</li>
+<li>遊び終わったらモニターの電源ボタンで消し、ピクセルクリーニングなどの手入れが終わるまで電源タップは切らない</li>
+<li>モニターの Screen Move などの保護機能と、Windows のタスクバー自動非表示・画面オフの時間で、動かない表示を減らす</li>
+</ul>
+</div>
+
+
+<aside class="tuner-box"><div class="tuner-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></div><div class="tuner-txt"><p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p><p class="tuner-h">PC の設定、まとめて確かめませんか</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p><div class="tuner-btns"><a class="btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する<span>→</span></a><a class="tuner-more" href="/archives/2776/">AIM TUNER の詳しい説明</a></div></div></aside>
+<aside class="partners-box"><p class="partners-h">ラグ対策のおすすめツール</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside>
+<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/pc/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-42 -72v-14M-42 72v14M-72 -42h-14M72 -42h14"/><path d="M-21 -72v-14M-21 72v14M-72 -21h-14M72 -21h14"/><path d="M0 -72v-14M0 72v14M-72 0h-14M72 0h14"/><path d="M21 -72v-14M21 72v14M-72 21h-14M72 21h14"/><path d="M42 -72v-14M42 72v14M-72 42h-14M72 42h14"/><rect x="-72" y="-72" width="144" height="144" rx="6" fill="#FFFFFF"/><rect x="-36" y="-36" width="72" height="72" rx="2" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>CPU・GPU 性能表と相性チェック</b><span>CPU と GPU の相性・ボトルネックを確認</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/hz/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>Hz 比較(リフレッシュレート)</b><span>60Hz と 240Hz の違いを目で見る</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/mouse-compare/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>マウス比較(形・スペック・似たマウス)</b><span>形・サイズ・スペックを重ねて比べる</span></span><span class="tt-go">OPEN</span></a></div></aside>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://rog.asus.com/support/faq/1048131/" rel="noopener" target="_blank">[LCD Monitor] ASUS OLED Monitor Protection Mechanism &amp; Warranty Service(ASUS 公式サポート)</a></li><li><a href="https://www.asus.com/support/faq/1053180/" rel="noopener" target="_blank">[LCD Monitor] ROG OLED Gaming Monitor Pixel cleaning process.(ASUS 公式サポート)</a></li><li><a href="https://dell.com/support/kbdoc/en-ni/000208280/image-retention-or-burn-in-on-the-alienware-aw3423dw-or-aw3423dwf-oled-gaming-monitors" rel="noopener" target="_blank">Image Retention or Burn-In on the Alienware AW3423DW or AW3423DWF OLED Gaming Monitors(Dell 公式サポート)</a></li><li><a href="https://www.dell.com/support/kbdoc/en-au/000222060/how-to-read-the-color-status-for-panel-health-on-the-alienware-oled-gaming-monitors?lang=en" rel="noopener" target="_blank">How to Read the Color Status for Panel Health on the Alienware OLED Gaming Monitors(Dell 公式サポート)</a></li><li><a href="https://press.asus.com/news/press-releases/rog-announces-next-oled-gaming-monitors-for-ces-2027" rel="noopener" target="_blank">ROG Announces Next-Gen OLED Gaming Monitors for CES 2027(ASUS 公式・2026年12月22日)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/category/モニター/">モニター</a><a href="/archives/tag/デバイス/">#デバイス</a><a href="/archives/tag/eスポーツモニター/">#eスポーツモニター</a><a href="/archives/tag/高リフレッシュレート/">#高リフレッシュレート</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-a40d37">焼き付きとは、動かない表示の場所だけ劣化が進むこと</a></li><li class="toc-2"><a href="#h-8e1dab">モニターが自動でやっている手入れと、動く条件</a></li><li class="toc-2"><a href="#h-bc4cbb">焼き付きを抑える設定の手順</a></li><li class="toc-3"><a href="#h-808a18">1. モニター側の保護機能をオンにする</a></li><li class="toc-3"><a href="#h-40eee6">2. 遊び終わったら、モニターの電源ボタンで消す</a></li><li class="toc-3"><a href="#h-b0b9ac">3. Windows 側で、動かない表示を減らす</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-b25a0e">残像が消えないときと、保証の確かめ方</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+<section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい</span></span></h2></div></div><div class="grid grid-3"><article class="card" data-sec="device"><a class="card-a" href="/archives/2774/"><div class="thumb cov cv0 cp0" data-sec="device" style="--fs:9;--fl:4.5" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2774</span><span class="cov-t" lang="ja">PG248QPとXL2586X+の比較</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2025-09-07">2025.09.07</time></div><h3 class="card-t">PG248QPとXL2586X+の比較：24インチ競技用モニターの選び方</h3></div></a></article><article class="card" data-sec="device"><a class="card-a" href="/archives/2787/"><div class="thumb cov cv0 cp1" data-sec="device" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="10" cy="10" r="2.5"/><circle cx="26" cy="10" r="5"/><circle cx="42" cy="10" r="5"/><circle cx="58" cy="10" r="2.5"/><circle cx="74" cy="10" r="5"/><circle cx="90" cy="10" r="5"/><circle cx="10" cy="26" r="5"/><circle cx="26" cy="26" r="5"/><circle cx="42" cy="26" r="2.5"/><circle cx="58" cy="26" r="5"/><circle cx="74" cy="26" r="5"/><circle cx="90" cy="26" r="2.5"/><circle cx="10" cy="42" r="5"/><circle cx="26" cy="42" r="2.5"/><circle cx="42" cy="42" r="5"/><circle cx="58" cy="42" r="5" class=f/><circle cx="74" cy="42" r="2.5"/><circle cx="90" cy="42" r="5"/><circle cx="10" cy="58" r="2.5"/><circle cx="26" cy="58" r="5"/><circle cx="42" cy="58" r="5"/><circle cx="58" cy="58" r="2.5"/><circle cx="74" cy="58" r="5"/><circle cx="90" cy="58" r="5"/><circle cx="10" cy="74" r="5"/><circle cx="26" cy="74" r="5"/><circle cx="42" cy="74" r="2.5"/><circle cx="58" cy="74" r="5"/><circle cx="74" cy="74" r="5"/><circle cx="90" cy="74" r="2.5"/><circle cx="10" cy="90" r="5"/><circle cx="26" cy="90" r="2.5"/><circle cx="42" cy="90" r="5"/><circle cx="58" cy="90" r="5"/><circle cx="74" cy="90" r="2.5"/><circle cx="90" cy="90" r="5"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2787</span><span class="cov-t" lang="ja">点滅でくっきり</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2026-12-14">2026.12.14</time></div><h3 class="card-t">モニターの残像低減とは?ULMB 2・Pulsar・DyAc 2の違いと選び方</h3></div></a></article><article class="card" data-sec="device"><a class="card-a" href="/archives/81/"><div class="thumb cov cv2 cp0" data-sec="device" style="--fs:7.6;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.81</span><span class="cov-t" lang="ja">Raw Accelの使い方とおすすめ設定</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2023-04-16">2023.04.16</time></div><h3 class="card-t">Raw Accelの使い方とおすすめ設定｜入れ方・加速カーブの決め方・戻し方</h3></div></a></article><article class="card" data-sec="device"><a class="card-a" href="/archives/93/"><div class="thumb cov cv2 cp0" data-sec="device" style="--fs:7.6;--fl:5.6" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.93</span><span class="cov-t" lang="ja">Intercept Mouse Accel(InterAccel)</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2023-04-24">2023.04.24</time></div><h3 class="card-t">Intercept Mouse Accel(InterAccel)の使い方と注意点</h3></div></a></article><article class="card" data-sec="device"><a class="card-a" href="/archives/483/"><div class="thumb cov cv2 cp1" data-sec="device" style="--fs:13.5;--fl:6.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.483</span><span class="cov-t" lang="ja">マウスソール</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2023-05-02">2023.05.02</time></div><h3 class="card-t">マウスソールの選び方:PTFE・ガラスの違いと交換手順、おすすめ5選</h3></div></a></article><article class="card" data-sec="device"><a class="card-a" href="/archives/651/"><div class="thumb cov cv0 cp0" data-sec="device" style="--fs:9;--fl:4.5" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.651</span><span class="cov-t" lang="ja">Ninjutso Soraレビュー</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2023-06-02">2023.06.02</time></div><h3 class="card-t">Ninjutso Soraレビュー｜45gの軽量ワイヤレスマウスの特徴と後継モデル</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>TOOLS</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/hz/">Hz 比較(リフレッシュレート)</a></li><li><a href="/app/pc/">CPU・GPU 性能表と相性チェック</a></li><li><a href="/app/mouse-compare/">マウス比較(形・スペック・似たマウス)</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/pad/">マウスパッド比較・診断</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2026 AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>
+<script>
+/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
+  document.body.appendChild(c);
+  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
+  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
+  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
+  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
+    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
+    var t=e.target.closest?e.target:null;
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
+    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
+  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
+  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
+})();
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+})();
+</script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
+</body>
+</html>

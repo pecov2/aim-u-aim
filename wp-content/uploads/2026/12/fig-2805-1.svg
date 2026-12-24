@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A">FIG.01 — 焼き付きが起こるしくみ</text>
+<text x="48" y="90" font-size="34" font-weight="900" fill="#17181C">同じ場所に出る表示だけ、劣化が進む</text>
+<!-- left: game screen -->
+<text x="48" y="150" font-size="26" font-weight="700" fill="#17181C">ゲーム中の画面</text>
+<rect x="48" y="170" width="400" height="260" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="3"/>
+<rect x="66" y="186" width="90" height="90" rx="6" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="111" y="239" font-size="20" font-weight="700" fill="#17181C" text-anchor="middle">マップ</text>
+<rect x="66" y="362" width="150" height="28" rx="4" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="141" y="384" font-size="20" font-weight="700" fill="#17181C" text-anchor="middle">体力</text>
+<rect x="330" y="350" width="100" height="40" rx="4" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="380" y="378" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">30/90</text>
+<path d="M248 290 h24 M260 278 v24" stroke="#17181C" stroke-width="3"/>
+<rect x="51" y="400" width="394" height="28" fill="#17181C"/>
+<text x="248" y="421" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">タスクバー</text>
+<text x="248" y="470" font-size="22" fill="#6F717A" text-anchor="middle">枠の場所は、何時間も同じ形のまま</text>
+<!-- arrow -->
+<path d="M470 300 H520" stroke="#17181C" stroke-width="3"/>
+<path d="M508 288 L522 300 L508 312" fill="none" stroke="#17181C" stroke-width="3"/>
+<!-- right: gray test -->
+<text x="542" y="150" font-size="26" font-weight="700" fill="#17181C">灰色一色を出すと</text>
+<rect x="542" y="170" width="370" height="260" rx="10" fill="#B9B6B0" stroke="#17181C" stroke-width="3"/>
+<rect x="558" y="186" width="84" height="84" rx="6" fill="#A9A6A0"/>
+<rect x="558" y="362" width="140" height="28" rx="4" fill="#A9A6A0"/>
+<rect x="804" y="350" width="92" height="40" rx="4" fill="#A9A6A0"/>
+<rect x="545" y="400" width="364" height="28" fill="#A9A6A0"/>
+<text x="727" y="470" font-size="22" fill="#6F717A" text-anchor="middle">HUD の形がうっすら残る(イメージ)</text>
+<!-- bottom note -->
+<rect x="48" y="510" width="864" height="64" rx="10" fill="#F4F2EE"/>
+<text x="480" y="551" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">画面全体が動いていれば、劣化も均一で目立たない</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A">FIG.02 — 回復の画面にある2つの機能</text>
+<text x="48" y="90" font-size="34" font-weight="900" fill="#17181C">今回使うのは左。右は選ばない</text>
+<!-- left card -->
+<rect x="48" y="124" width="420" height="440" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="258" y="172" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">Windows Update で</text>
+<text x="258" y="206" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">問題を修正する</text>
+<text x="258" y="240" font-size="20" fill="#6F717A" text-anchor="middle">同じバージョンを入れ直す</text>
+<line x1="80" y1="262" x2="436" y2="262" stroke="#CFCBC2" stroke-width="2"/>
+<g font-size="24" font-weight="700" fill="#17181C">
+<text x="96" y="312">アプリ・ゲーム</text><text x="420" y="312" text-anchor="end" fill="#FF5A1F">残る</text>
+<text x="96" y="368">個人のファイル</text><text x="420" y="368" text-anchor="end" fill="#FF5A1F">残る</text>
+<text x="96" y="424">設定</text><text x="420" y="424" text-anchor="end" fill="#FF5A1F">残る</text>
+</g>
+<rect x="80" y="460" width="356" height="72" rx="10" fill="#F4F2EE"/>
+<text x="258" y="504" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">システムのファイルを修復</text>
+<!-- right card -->
+<rect x="492" y="124" width="420" height="440" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="3"/>
+<text x="702" y="172" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">この PC を</text>
+<text x="702" y="206" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">リセットする</text>
+<text x="702" y="240" font-size="20" fill="#6F717A" text-anchor="middle">初期状態に戻す</text>
+<line x1="524" y1="262" x2="880" y2="262" stroke="#CFCBC2" stroke-width="2"/>
+<g font-size="24" font-weight="700" fill="#17181C">
+<text x="540" y="312">アプリ・ゲーム</text><text x="864" y="312" text-anchor="end">消える</text>
+<text x="540" y="368">個人のファイル</text><text x="864" y="368" text-anchor="end">選べる</text>
+<text x="540" y="424">設定</text><text x="864" y="424" text-anchor="end">初期化</text>
+</g>
+<rect x="524" y="460" width="356" height="72" rx="10" fill="#FFFFFF"/>
+<text x="702" y="504" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">ランチャーから入れ直し</text>
+</svg>

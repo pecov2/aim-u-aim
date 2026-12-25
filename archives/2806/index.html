@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows 11の12月更新が99%で失敗する0x800f081fの直し方｜アプリを残す修復｜AIM UNIVERSITY</title>
+<meta name="description" content="Windows 11の12月のセキュリティ更新KB5135566が0x800f081fで失敗し続ける不具合を解説。自動修復の待ち方と、ゲームやデータを残したままWindowsを入れ直す回復オプションの手順、リセットとの違いをまとめます。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2806/">
+<meta property="og:title" content="Windows 11の12月更新が99%で失敗する0x800f081fの直し方｜アプリを残す修復｜AIM UNIVERSITY">
+<meta property="og:description" content="Windows 11の12月のセキュリティ更新KB5135566が0x800f081fで失敗し続ける不具合を解説。自動修復の待ち方と、ゲームやデータを残したままWindowsを入れ直す回復オプションの手順、リセットとの違いをまとめます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2806/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=838b165f">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Windows 11の12月更新が99%で失敗する0x800f081fの直し方｜アプリを残す修復", "description": "Windows 11の12月のセキュリティ更新KB5135566が0x800f081fで失敗し続ける不具合を解説。自動修復の待ち方と、ゲームやデータを残したままWindowsを入れ直す回復オプションの手順、リセットとの違いをまとめます。", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2806/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "PC設定", "item": "https://aim.u-aim.com/pc/"}, {"@type": "ListItem", "position": 3, "name": "Windows 11の12月更新が99%で失敗する0x800f081fの直し方｜アプリを残す修復", "item": "https://aim.u-aim.com/archives/2806/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  <nav id="gnav" aria-label="メイン"><a href="/pc/" aria-current="page">PC設定</a><a href="/fps/">FPS</a><a href="/network/">回線</a><a href="/device/">デバイス</a><a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/games/" class="nav-games">ゲーム図鑑</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<script>(function(){var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}b.addEventListener("click",function(){t(!h.classList.contains("open"))});h.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){t(false)})});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){t(false);b.focus()}});matchMedia("(min-width:981px)").addEventListener("change",function(m){if(m.matches)t(false)});var a=document.querySelector(".prose");if(a){var f=0,u=function(){f=0;var r=a.getBoundingClientRect(),v=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/Math.max(1,r.height-innerHeight*.5)));h.style.setProperty("--p",v.toFixed(4))};addEventListener("scroll",function(){if(!f){f=1;requestAnimationFrame(u)}},{passive:true});u()}})();</script>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/pc/">PC設定</a></nav>
+  <h1><span class="tseg">Windows 11の12月更新が99%で失敗する0x800f081fの直し方｜</span><span class="tseg">アプリを残す修復</span></h1>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC設定</span></a><span>公開 <time datetime="2026-12-25">2026.12.25</time></span><span class="rt">約8分で読めます</span></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<figure class="p-eye cov cv2 cp0" data-sec="pc" style="--fs:11;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2806</span><span class="cov-t" lang="ja">更新の失敗を直す</span></span></figure>
+<div class="prose">
+<p>結論から言うと、12月のセキュリティ更新(KB5135566)が「0x800f081f」で何度も失敗するなら、<strong>まず Windows Update の自動修復を待ち、直らなければ「設定」→「システム」→「回復」から Windows を入れ直す修復</strong>を使います。Microsoft が案内している方法で、アプリ・個人のファイル・設定は残ります。</p>
+<p>やってはいけないのは、同じ「回復」の画面にある「この PC をリセットする」を選ぶことです。こちらはゲームやランチャーまで消える、別の機能です。この記事では、不具合の中身、当てはまるかの確かめ方、修復の手順と、ゲーム用 PC で気をつけたい点を説明します。</p>
+<details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-df38ee">何が起きているのか</a></li><li class="toc-3"><a href="#h-e26731">ゲーム用 PC でも放っておかないほうがよい理由</a></li><li class="toc-2"><a href="#h-9f5d86">自分の PC が当てはまるか確かめる</a></li><li class="toc-2"><a href="#h-cbe41d">直し方1:Windows Update の自動修復を待つ</a></li><li class="toc-2"><a href="#h-738e1a">直し方2:回復の画面から Windows を入れ直す</a></li><li class="toc-3"><a href="#h-06cde6">始める前にやること</a></li><li class="toc-3"><a href="#h-de06f3">手順</a></li><li class="toc-3"><a href="#h-c81a0e">「この PC をリセットする」と間違えない</a></li><li class="toc-2"><a href="#h-974c94">修復のあとに確かめること</a></li><li class="toc-2"><a href="#h-91db46">うまくいかないとき</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-df38ee">何が起きているのか</h2>
+<p>Microsoft の Windows release health によると、2026年10月のプレビュー更新(KB5127936)を入れた一部の PC で、12月8日のセキュリティ更新 KB5135566 と、それ以降の更新が入らなくなっています。ダウンロードは終わるのに、インストールの途中、ときには 99% まで進んでから失敗し、エラー 0x800f081f が出ます。</p>
+<p>おもな点を整理すると、次のとおりです(2026年12月25日に確認した内容)。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>対象</td>
+<td>Windows 11 の 24H2・25H2・26H2(Windows Server は対象外)</td>
+</tr>
+<tr>
+<td>失敗する更新</td>
+<td>KB5135566(2026年12月8日)と、それ以降の更新</td>
+</tr>
+<tr>
+<td>きっかけ</td>
+<td>10月のプレビュー更新 KB5127936 を入れていたこと</td>
+</tr>
+<tr>
+<td>状態</td>
+<td>回避策あり(Mitigated)。原因そのものは今後の更新で直す予定</td>
+</tr>
+</tbody>
+</table></div>
+<p>KB5127936 は、ふだん自分で選んで入れる「プレビュー」の更新です。早く新しい修正を試したくて入れた人ほど、12月の更新でつまずいている形です。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2806-1.svg"><svg role="img" aria-label="不具合と修復の流れを示した図。10月のプレビュー更新を入れたPCで12月の更新が99%で失敗し、まずWindows Updateの自動修復を待ち、直らなければ回復の画面からWindowsを入れ直す" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A">FIG.01 — 不具合と直す順番</text>
+<text x="48" y="90" font-size="34" font-weight="900" fill="#17181C">まず自動修復、だめなら入れ直す</text>
+
+<rect x="48" y="130" width="260" height="130" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="3"/>
+<text x="178" y="172" font-size="22" fill="#6F717A" text-anchor="middle">2026年10月</text>
+<text x="178" y="208" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">プレビュー更新</text>
+<text x="178" y="242" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">KB5127936</text>
+<path d="M318 195 H362" stroke="#17181C" stroke-width="3"/>
+<path d="M350 183 L364 195 L350 207" fill="none" stroke="#17181C" stroke-width="3"/>
+<rect x="372" y="130" width="260" height="130" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="3"/>
+<text x="502" y="172" font-size="22" fill="#6F717A" text-anchor="middle">2026年12月8日</text>
+<text x="502" y="208" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">セキュリティ更新</text>
+<text x="502" y="242" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">KB5135566</text>
+<path d="M642 195 H686" stroke="#17181C" stroke-width="3"/>
+<path d="M674 183 L688 195 L674 207" fill="none" stroke="#17181C" stroke-width="3"/>
+<rect x="696" y="130" width="216" height="130" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="804" y="180" font-size="26" font-weight="700" fill="#FF5A1F" text-anchor="middle">99%で失敗</text>
+<text x="804" y="222" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">0x800f081f</text>
+
+<path d="M804 270 V318" stroke="#17181C" stroke-width="3"/>
+<path d="M792 306 L804 320 L816 306" fill="none" stroke="#17181C" stroke-width="3"/>
+
+<rect x="496" y="330" width="416" height="134" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="704" y="368" font-size="22" fill="#6F717A" text-anchor="middle">直し方1</text>
+<text x="704" y="406" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">Windows Update の自動修復</text>
+<text x="704" y="444" font-size="20" fill="#6F717A" text-anchor="middle">つないだまま更新をチェック</text>
+<path d="M486 397 H418" stroke="#17181C" stroke-width="3"/>
+<path d="M430 385 L416 397 L430 409" fill="none" stroke="#17181C" stroke-width="3"/>
+<text x="452" y="438" font-size="20" fill="#6F717A" text-anchor="middle">直らない</text>
+<rect x="48" y="330" width="360" height="134" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="228" y="368" font-size="22" fill="#6F717A" text-anchor="middle">直し方2</text>
+<text x="228" y="406" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">回復から Windows を</text>
+<text x="228" y="442" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">入れ直す</text>
+
+<rect x="48" y="490" width="864" height="76" rx="10" fill="#F4F2EE"/>
+<text x="480" y="537" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">どちらもアプリ・ファイル・設定は残る</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">まず自動修復、だめなら入れ直す。この2段階で考えます</p>
+
+<h3 id="h-e26731">ゲーム用 PC でも放っておかないほうがよい理由</h3>
+<p>更新が入らないと、毎月のセキュリティの修正が止まったままになります。また、この不具合では同じ更新のインストールが何度も失敗します。そのたびに更新の作業や再起動の案内が出るので、試合の前に毎回これが起きるのは避けたいところです。</p>
+<p>更新を止め続けて済ませる方法はおすすめしません。更新の一時停止は、試合中の再起動を避けるための短い間だけにしてください。考え方は <a href="/archives/1233/">Windows Updateとゲームの関係</a> にまとめています。</p>
+<h2 id="h-9f5d86">自分の PC が当てはまるか確かめる</h2>
+<ol>
+<li>「設定」→「Windows Update」を開き、更新の一覧に KB5135566 が「失敗」や「再試行」で残っていないかを見ます。</li>
+<li>同じ画面の「更新の履歴」を開き、エラー 0x800f081f が出ていないかを見ます。</li>
+<li>10月のプレビュー更新 KB5127936 が「品質更新プログラム」の履歴にあるかも確かめます。</li>
+<li>Windows キー + R を押して <code>winver</code> と入力し、OS のビルド番号を見ます。</li>
+</ol>
+<p>12月の更新が入っていれば、ビルドは 24H2 なら 26100.10248、25H2 なら 26200.10248、26H2 なら 26300.10248 か、それより新しい番号になります。これより古い番号のまま失敗が続くなら、この不具合の疑いがあります。</p>
+<p>エラーの番号が違うときは、別の原因です。空き容量が足りない、セキュリティソフトが止めている、などもよくあるので、この記事の手順をそのまま当てはめないでください。</p>
+<h2 id="h-cbe41d">直し方1:Windows Update の自動修復を待つ</h2>
+<p>Microsoft は、この不具合が出た PC では Windows Update が自動で修復を始め、更新が入るようになると説明しています。最初にやることは、次の3つだけです。</p>
+<ol>
+<li>PC を電源とインターネットにつないだままにします。</li>
+<li>「設定」→「Windows Update」で「更新プログラムのチェック」を押します。</li>
+<li>再起動を求められたら、時間のあるときに再起動します。</li>
+</ol>
+<p>数日たっても KB5135566 の失敗が続くなら、次の手動の修復に進みます。</p>
+<h2 id="h-738e1a">直し方2:回復の画面から Windows を入れ直す</h2>
+<p>自動で直らない場合、Microsoft は「設定」の回復オプションで、いまのバージョンの Windows を入れ直すよう案内しています。Windows Update から、最後に正しく入った更新の修復用の Windows をダウンロードし、システムのファイルと部品を直す仕組みです。</p>
+<h3 id="h-06cde6">始める前にやること</h3>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>アプリやファイルは残る機能ですが、Windows の大事な部分を入れ直す作業です。念のため、次の準備をしてから始めてください。
+- 大事なファイル(スクリーンショット、録画、設定ファイルなど)を外付けドライブやクラウドにバックアップする
+- BitLocker(デバイスの暗号化)を使っている PC は、Microsoft アカウントで回復キーを確認できる状態にしておく
+- ノート PC は電源につなぐ。作業中は電源とインターネットを切らない
+- 試合や配信の直前には始めない</p>
+</div>
+<p>元に戻す、という操作はありません。その代わり、この修復は「いまと同じバージョンを入れ直す」だけなので、Windows のバージョンが上がったり下がったりはしません。</p>
+<h3 id="h-de06f3">手順</h3>
+<ol>
+<li>「スタート」→「設定」→「システム」→「回復」を開きます。</li>
+<li>「Windows Update で問題を修正する」(英語表示では Fix problems using Windows Update)の項目にある、再インストールのボタン(英語表示では Reinstall now)を押します。日本語の表示は、版によって言い回しが少し違うことがあります。</li>
+<li>終わったあと、15分後に自動で再起動するかどうかを選び、「OK」を押します。</li>
+<li>自動の再起動を選ばなかった場合は、入れ直しが終わったら手で再起動します。</li>
+<li>再起動のあと、「設定」→「Windows Update」で更新をチェックし、KB5135566 が入るかを確かめます。</li>
+</ol>
+<p>この項目が見当たらない PC もあります。会社や学校が管理している PC や、更新の管理を組織が設定している PC では使えません。また、Windows 11 の 22621 より前のバージョンや、2024年2月のオプション更新より前の状態でも出てきません。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2806-2.svg"><svg role="img" aria-label="回復の画面にある2つの機能を比べた図。Windowsを入れ直す修復はアプリ・ファイル・設定が残り、この PC をリセットするはアプリと設定が消える" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A">FIG.02 — 回復の画面にある2つの機能</text>
+<text x="48" y="90" font-size="34" font-weight="900" fill="#17181C">今回使うのは左。右は選ばない</text>
+
+<rect x="48" y="124" width="420" height="440" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="258" y="172" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">Windows Update で</text>
+<text x="258" y="206" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">問題を修正する</text>
+<text x="258" y="240" font-size="20" fill="#6F717A" text-anchor="middle">同じバージョンを入れ直す</text>
+<line x1="80" y1="262" x2="436" y2="262" stroke="#CFCBC2" stroke-width="2"/>
+<g font-size="24" font-weight="700" fill="#17181C">
+<text x="96" y="312">アプリ・ゲーム</text><text x="420" y="312" text-anchor="end" fill="#FF5A1F">残る</text>
+<text x="96" y="368">個人のファイル</text><text x="420" y="368" text-anchor="end" fill="#FF5A1F">残る</text>
+<text x="96" y="424">設定</text><text x="420" y="424" text-anchor="end" fill="#FF5A1F">残る</text>
+</g>
+<rect x="80" y="460" width="356" height="72" rx="10" fill="#F4F2EE"/>
+<text x="258" y="504" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">システムのファイルを修復</text>
+
+<rect x="492" y="124" width="420" height="440" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="3"/>
+<text x="702" y="172" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">この PC を</text>
+<text x="702" y="206" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">リセットする</text>
+<text x="702" y="240" font-size="20" fill="#6F717A" text-anchor="middle">初期状態に戻す</text>
+<line x1="524" y1="262" x2="880" y2="262" stroke="#CFCBC2" stroke-width="2"/>
+<g font-size="24" font-weight="700" fill="#17181C">
+<text x="540" y="312">アプリ・ゲーム</text><text x="864" y="312" text-anchor="end">消える</text>
+<text x="540" y="368">個人のファイル</text><text x="864" y="368" text-anchor="end">選べる</text>
+<text x="540" y="424">設定</text><text x="864" y="424" text-anchor="end">初期化</text>
+</g>
+<rect x="524" y="460" width="356" height="72" rx="10" fill="#FFFFFF"/>
+<text x="702" y="504" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">ランチャーから入れ直し</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p class="cap">同じ「回復」の画面にありますが、残るものがまったく違います</p>
+
+<h3 id="h-c81a0e">「この PC をリセットする」と間違えない</h3>
+<p>「回復」の画面には、「この PC をリセットする」も並んでいます。こちらは Windows を初期状態に戻す機能で、個人のファイルを残す選び方をしても、あとから入れたアプリは消えます。Steam や Riot Client などのランチャー、ゲーム本体、ドライバーの入れ直しが必要になるので、今回の不具合のためには選ばないでください。</p>
+<h2 id="h-974c94">修復のあとに確かめること</h2>
+<ol>
+<li><code>winver</code> で、ビルドが 26100.10248・26200.10248・26300.10248 か、それより新しくなっているかを見ます。</li>
+<li>「更新の履歴」で、KB5135566 が「正常にインストールされました」になっているかを見ます。</li>
+<li>よく遊ぶゲームを一度起動し、アンチチートやランチャーが普段どおり動くかを確かめます。</li>
+<li>グラフィックのドライバーのバージョンと、NVIDIA App や AMD Software の設定が前と同じかを念のため見ます。</li>
+</ol>
+<p>アプリと設定は残る仕組みですが、ゲームの前に一度確かめておくと、試合中に気づくよりずっと楽です。ドライバーの調子がおかしくなったときの戻し方は、次の記事にまとめています。</p>
+<a class="lc" href="/archives/2793/"><div class="lc-thumb cov cv1 cp0" data-sec="pc" style="--fs:11;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2793</span><span class="cov-t" lang="ja">ドライバーを戻す</span></span></div><span class="lc-b"><span class="lc-t">NVIDIAドライバーを前のバージョンに戻す方法｜更新後の不具合とDDUの使いどころ</span><span class="lc-d">NVIDIA ドライバーの更新後にクラッシュやカクつきが出たときの戻し方を、NVIDIA App・デバイスマネージャー・DDU の3段階で解…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-91db46">うまくいかないとき</h2>
+<ul>
+<li><strong>入れ直しても KB5135566 が失敗する</strong>:Microsoft は原因を今後の Windows の更新で直す予定としています。release health の状態が「Resolved」に変わるまで、セキュリティ以外の設定はいじらずに待つのが安全です。</li>
+<li><strong>回復の画面に項目がない</strong>:上に書いたとおり、管理された PC や古いバージョンでは出ません。管理された PC なら、管理者に相談してください。</li>
+<li><strong>ゲーム中に止まる・落ちる症状も同時にある</strong>:更新の失敗とは別の原因かもしれません。<a href="/archives/1638/">ゲーム中にPCがフリーズする原因と直し方</a> の順番で切り分けてください。</li>
+</ul>
+<p>レジストリの書き換えや、更新のフォルダーを手で消す方法がネットで紹介されていることがありますが、今回の不具合では Microsoft はそうした手順を案内していません。まずは公式の2つの方法を試してください。</p>
+<div class="tool-inline"><a class="tool" href="/app/keyboard/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-110" y="-44" width="220" height="90" rx="6" fill="#FFFFFF"/><rect x="-94" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-70" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-46" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-22" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="2" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="26" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="50" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="74" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-94" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-70" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-46" y="-4" width="16" height="13" rx="2" fill="#FF5A1F"/><rect x="-22" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="2" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="26" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="50" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="74" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-94" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-70" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="50" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="74" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-46" y="18" width="88" height="13" rx="2" fill="#FFFFFF"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · KEYBOARD CHECK</span><span class="tool-t">キーボード診断</span><span class="tool-d">キーボードの入力テスト。全キーの反応、同時押しの最大数(Nキーロールオーバー)、チャタリング、押していた時間、連打の速さをブラウザで確かめられます。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>12月の更新 KB5135566 が 0x800f081f で失敗するのは、10月のプレビュー更新 KB5127936 を入れた PC で起きる既知の不具合です。</li>
+<li>まず Windows Update の自動修復を待ち、直らなければ「設定」→「システム」→「回復」から、いまの Windows を入れ直します。アプリ・ファイル・設定は残ります。</li>
+<li>「この PC をリセットする」は別の機能で、ゲームやアプリが消えます。修復の前にはバックアップと BitLocker の回復キーの確認をしておきます。</li>
+</ul>
+</div>
+
+
+<aside class="tuner-box"><div class="tuner-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></div><div class="tuner-txt"><p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p><p class="tuner-h">PC の設定、まとめて確かめませんか</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p><div class="tuner-btns"><a class="btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する<span>→</span></a><a class="tuner-more" href="/archives/2776/">AIM TUNER の詳しい説明</a></div></div></aside>
+<aside class="partners-box"><p class="partners-h">ラグ対策のおすすめツール</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside>
+<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/pc/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-42 -72v-14M-42 72v14M-72 -42h-14M72 -42h14"/><path d="M-21 -72v-14M-21 72v14M-72 -21h-14M72 -21h14"/><path d="M0 -72v-14M0 72v14M-72 0h-14M72 0h14"/><path d="M21 -72v-14M21 72v14M-72 21h-14M72 21h14"/><path d="M42 -72v-14M42 72v14M-72 42h-14M72 42h14"/><rect x="-72" y="-72" width="144" height="144" rx="6" fill="#FFFFFF"/><rect x="-36" y="-36" width="72" height="72" rx="2" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>CPU・GPU 性能表と相性チェック</b><span>CPU と GPU の相性・ボトルネックを確認</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/pad/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-104" y="-70" width="208" height="140" rx="12" fill="#FFFFFF"/><path d="M-104 44H104" stroke-dasharray="4 6"/><g transform="translate(30 -12) scale(.42)"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/></g><path d="M-74 -20h40M-74 0h28" stroke="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>マウスパッド比較・診断</b><span>自分に合う滑りと止めのパッドを診断</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/mouse-compare/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>マウス比較(形・スペック・似たマウス)</b><span>形・サイズ・スペックを重ねて比べる</span></span><span class="tt-go">OPEN</span></a></div></aside>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2" rel="noopener" target="_blank">Windows 11, version 26H2 known issues and notifications(Microsoft Learn)</a></li><li><a href="https://support.microsoft.com/kb/5135566" rel="noopener" target="_blank">December 8, 2026 — KB5135566(Microsoft サポート)</a></li><li><a href="https://support.microsoft.com/en-us/topic/497ac6da-7cac-4641-82a5-f50398d879a0" rel="noopener" target="_blank">Fix issues by reinstalling the current version of Windows(Microsoft サポート)</a></li><li><a href="https://support.microsoft.com/ja-jp/help/17101" rel="noopener" target="_blank">Windows の回復オプション(Microsoft サポート)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/os/">#OS</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-df38ee">何が起きているのか</a></li><li class="toc-3"><a href="#h-e26731">ゲーム用 PC でも放っておかないほうがよい理由</a></li><li class="toc-2"><a href="#h-9f5d86">自分の PC が当てはまるか確かめる</a></li><li class="toc-2"><a href="#h-cbe41d">直し方1:Windows Update の自動修復を待つ</a></li><li class="toc-2"><a href="#h-738e1a">直し方2:回復の画面から Windows を入れ直す</a></li><li class="toc-3"><a href="#h-06cde6">始める前にやること</a></li><li class="toc-3"><a href="#h-de06f3">手順</a></li><li class="toc-3"><a href="#h-c81a0e">「この PC をリセットする」と間違えない</a></li><li class="toc-2"><a href="#h-974c94">修復のあとに確かめること</a></li><li class="toc-2"><a href="#h-91db46">うまくいかないとき</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+<section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい</span></span></h2></div></div><div class="grid grid-3"><article class="card" data-sec="pc"><a class="card-a" href="/archives/41/"><div class="thumb cov cv0 cp0" data-sec="pc" style="--fs:9;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.41</span><span class="cov-t" lang="ja">ISLCのおすすめ設定と効果</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-05">2023.04.05</time></div><h3 class="card-t">ISLCのおすすめ設定と効果｜16GB・32GBの目安とタイマー解像度の注意点</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/50/"><div class="thumb cov cv0 cp0" data-sec="pc" style="--fs:9;--fl:4.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.50</span><span class="cov-t" lang="ja">CMDコマンドで遅延は減る</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-06">2023.04.06</time></div><h3 class="card-t">CMDコマンドで遅延は減る？bcdedit・netsh・powercfgの効果と戻し方</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/59/"><div class="thumb cov cv1 cp1" data-sec="pc" style="--fs:13.5;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.59</span><span class="cov-t" lang="ja">パーキング</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-07">2023.04.07</time></div><h3 class="card-t">ParkControlの使い方｜CPUコアパーキングの設定・効果と元に戻す方法</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/119/"><div class="thumb cov cv1 cp0" data-sec="pc" style="--fs:13.5;--fl:5.6" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.119</span><span class="cov-t" lang="ja">LatencyMon</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-25">2023.04.25</time></div><h3 class="card-t">LatencyMonの使い方:DPC・ISR遅延の原因ドライバーを見つける手順</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/151/"><div class="thumb cov cv1 cp0" data-sec="pc" style="--fs:9;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.151</span><span class="cov-t" lang="ja">レジストリでPC軽量化は効く</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-27">2023.04.27</time></div><h3 class="card-t">レジストリでPC軽量化は効く？ゲーム向け定番設定を公式情報で検証</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/153/"><div class="thumb cov cv0 cp0" data-sec="pc" style="--fs:7.6;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.153</span><span class="cov-t" lang="ja">Windows 11をゲーム向けに整える設定</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-06-02">2023.06.02</time></div><h3 class="card-t">Windows 11をゲーム向けに整える設定｜リフレッシュレート・ゲームモード・電源</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>TOOLS</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/hz/">Hz 比較(リフレッシュレート)</a></li><li><a href="/app/pc/">CPU・GPU 性能表と相性チェック</a></li><li><a href="/app/mouse-compare/">マウス比較(形・スペック・似たマウス)</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/pad/">マウスパッド比較・診断</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2026 AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>
+<script>
+/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
+  document.body.appendChild(c);
+  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
+  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
+  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
+  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
+    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
+    var t=e.target.closest?e.target:null;
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
+    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
+  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
+  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
+})();
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+})();
+</script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
+</body>
+</html>

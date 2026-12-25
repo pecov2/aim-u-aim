@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A">FIG.01 — 不具合と直す順番</text>
+<text x="48" y="90" font-size="34" font-weight="900" fill="#17181C">まず自動修復、だめなら入れ直す</text>
+<!-- step boxes row 1 -->
+<rect x="48" y="130" width="260" height="130" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="3"/>
+<text x="178" y="172" font-size="22" fill="#6F717A" text-anchor="middle">2026年10月</text>
+<text x="178" y="208" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">プレビュー更新</text>
+<text x="178" y="242" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">KB5127936</text>
+<path d="M318 195 H362" stroke="#17181C" stroke-width="3"/>
+<path d="M350 183 L364 195 L350 207" fill="none" stroke="#17181C" stroke-width="3"/>
+<rect x="372" y="130" width="260" height="130" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="3"/>
+<text x="502" y="172" font-size="22" fill="#6F717A" text-anchor="middle">2026年12月8日</text>
+<text x="502" y="208" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">セキュリティ更新</text>
+<text x="502" y="242" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">KB5135566</text>
+<path d="M642 195 H686" stroke="#17181C" stroke-width="3"/>
+<path d="M674 183 L688 195 L674 207" fill="none" stroke="#17181C" stroke-width="3"/>
+<rect x="696" y="130" width="216" height="130" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="804" y="180" font-size="26" font-weight="700" fill="#FF5A1F" text-anchor="middle">99%で失敗</text>
+<text x="804" y="222" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">0x800f081f</text>
+<!-- down arrow -->
+<path d="M804 270 V318" stroke="#17181C" stroke-width="3"/>
+<path d="M792 306 L804 320 L816 306" fill="none" stroke="#17181C" stroke-width="3"/>
+<!-- row 2 -->
+<rect x="496" y="330" width="416" height="134" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="704" y="368" font-size="22" fill="#6F717A" text-anchor="middle">直し方1</text>
+<text x="704" y="406" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">Windows Update の自動修復</text>
+<text x="704" y="444" font-size="20" fill="#6F717A" text-anchor="middle">つないだまま更新をチェック</text>
+<path d="M486 397 H418" stroke="#17181C" stroke-width="3"/>
+<path d="M430 385 L416 397 L430 409" fill="none" stroke="#17181C" stroke-width="3"/>
+<text x="452" y="438" font-size="20" fill="#6F717A" text-anchor="middle">直らない</text>
+<rect x="48" y="330" width="360" height="134" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="228" y="368" font-size="22" fill="#6F717A" text-anchor="middle">直し方2</text>
+<text x="228" y="406" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">回復から Windows を</text>
+<text x="228" y="442" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">入れ直す</text>
+<!-- bottom note -->
+<rect x="48" y="490" width="864" height="76" rx="10" fill="#F4F2EE"/>
+<text x="480" y="537" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">どちらもアプリ・ファイル・設定は残る</text>
+</svg>

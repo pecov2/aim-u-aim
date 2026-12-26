@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="620" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A">FIG.02 — どこで立体音響を使うか</text>
+<text x="48" y="90" font-size="34" font-weight="900" fill="#17181C">ゲーム側にあれば、ゲーム側を使う</text>
+<!-- question -->
+<rect x="230" y="122" width="500" height="96" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="3"/>
+<text x="480" y="162" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">ゲームのオーディオ設定に</text>
+<text x="480" y="198" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">HRTF・3D の項目がある?</text>
+<!-- branches -->
+<path d="M360 218 V250 H250 V282" fill="none" stroke="#17181C" stroke-width="3"/>
+<path d="M238 270 L250 284 L262 270" fill="none" stroke="#17181C" stroke-width="3"/>
+<text x="300" y="242" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">ある</text>
+<path d="M600 218 V250 H710 V282" fill="none" stroke="#17181C" stroke-width="3"/>
+<path d="M698 270 L710 284 L722 270" fill="none" stroke="#17181C" stroke-width="3"/>
+<text x="660" y="242" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">ない</text>
+<!-- left result -->
+<rect x="48" y="294" width="404" height="210" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="250" y="340" font-size="26" font-weight="700" fill="#FF5A1F" text-anchor="middle">ゲーム内をオン</text>
+<text x="76" y="388" font-size="22" fill="#17181C">・Windows の空間サウンド:オフ</text>
+<text x="76" y="428" font-size="22" fill="#17181C">・ヘッドセットのサラウンド:オフ</text>
+<text x="76" y="476" font-size="20" fill="#6F717A">例: VALORANT、フォートナイト</text>
+<!-- right result -->
+<rect x="508" y="294" width="404" height="210" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="710" y="340" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">まずステレオで遊ぶ</text>
+<text x="536" y="388" font-size="22" fill="#17181C">・試すなら Windows か</text>
+<text x="560" y="424" font-size="22" fill="#17181C">ヘッドセットの1つだけ</text>
+<text x="536" y="476" font-size="20" fill="#6F717A">ゲームがステレオだと効果は小さい</text>
+<!-- bottom -->
+<rect x="48" y="528" width="864" height="70" rx="10" fill="#F4F2EE"/>
+<text x="480" y="572" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">どちらも、同じ場所で聞き比べて決める</text>
+</svg>

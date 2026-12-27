@@ -10,7 +10,7 @@
   var KIND = { mixamp: 'ミックスアンプ', inline: '通話ミキサー', stream: '配信ミキサー', dac: 'ゲーム用DAC' };
   var PL = ['ps5', 'ps4', 'xbox', 'switch', 'switch2', 'pc'];
   function nf(x) { return x == null ? '—' : Number(x).toLocaleString('ja-JP'); }
-  function full(m) { return m.brand + ' ' + m.name; }
+  function full(m) { return m.name.indexOf(m.brand + ' ') === 0 ? m.name : m.brand + ' ' + m.name; }
   function buy(m) { return m.status !== 'ended' && (m.jp === 'official' || m.jp === 'retail'); }
   function launch(m) { return /^(発売時|発表時|円は発売時)/.test((m.price || {}).src || ''); }
   function yen(m) { return m.price && m.price.yen || null; }

@@ -151,7 +151,7 @@
     });
     return s;
   }
-  function pill(x, y, i, t) { var w = 26; for (var k = 0; k < t.length; k++) w += t.charCodeAt(k) > 255 ? 12.5 : 7.4; return '<g class="pl" transform="translate(' + (x - w / 2).toFixed(1) + ' ' + (y - 11) + ')"><rect width="' + w.toFixed(1) + '" height="22" rx="11"/><circle cx="11" cy="11" r="8.5"/><text x="11" y="15" text-anchor="middle" class="n">' + i + '</text><text x="23" y="15.5" class="p">' + esc(t) + '</text></g>'; }
+  function pill(x, y, i, t) { var w = 31; for (var k = 0; k < t.length; k++) w += t.charCodeAt(k) > 255 ? 12.8 : 8; return '<g class="pl" transform="translate(' + (x - w / 2).toFixed(1) + ' ' + (y - 11) + ')"><rect width="' + w.toFixed(1) + '" height="22" rx="11"/><circle cx="11" cy="11" r="8.5"/><text x="11" y="15" text-anchor="middle" class="n">' + i + '</text><text x="23" y="15.5" class="p">' + esc(t) + '</text></g>'; }
   function draw(r, c) {
     var cs = cables(r, c), H = 500, W = 460, A = { x: 60, y: 286, w: 340, h: 92 }, s = '', p = '', name = clip(short(r.m), 27);
     var hasTv = cs.some(function (x) { return x.a === 'tv' || x.b === 'tv'; }), hasCall = !!r.call, tops = [];

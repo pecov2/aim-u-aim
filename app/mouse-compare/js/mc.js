@@ -135,7 +135,7 @@
   }
   function vari(m) { // 同じ寸法の別の版(安い版・軽い版)
     var l = same(m).filter(function (x) { return x.status !== 'ended' && (S.jp !== '1' || buy(x)); }).slice(0, 4); if (!l.length) return '';
-    return '<p class="mx-vari"><span>同じ寸法の別の版</span>' + l.map(function (x) { return '<button type="button" class="mx-l" data-open="' + x.id + '">' + esc(x.name) + '</button><small>' + [x.weight != null ? nf(x.weight) + 'g' : '', nowPrice(x) ? nf(nowPrice(x), 0) + '円' : ''].filter(Boolean).join('・') + '</small>'; }).join(' ') + '</p>';
+    return '<p class="mx-vari"><span>同じ寸法の別の版</span>' + l.map(function (x) { return '<em><button type="button" class="mx-l" data-open="' + x.id + '">' + esc(x.name) + '</button><small>' + [x.weight != null ? nf(x.weight) + 'g' : '', nowPrice(x) ? nf(nowPrice(x), 0) + '円' : ''].filter(Boolean).join('・') + '</small></em>'; }).join(' ') + '</p>';
   }
   function rank(r, k) {
     var m = r.m;

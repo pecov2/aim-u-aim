@@ -67,7 +67,7 @@
 .app .mx-why{list-style:none;margin:0;padding:0;font-size:.84rem;line-height:1.65;display:grid;gap:4px}.mx-why li{position:relative;padding-left:20px}
 .mx-why li::before{content:"";position:absolute;left:3px;top:.42em;width:9px;height:5px;border-left:2px solid var(--ac);border-bottom:2px solid var(--ac);transform:rotate(-45deg)}
 .mx-why .ng{color:var(--mute)}.mx-why .ng::before{border:0;height:2px;width:9px;top:.75em;background:#A9A79F;transform:none}
-.app .mx-vari{margin:0;padding:9px 12px;border-radius:8px;background:var(--paper);font-size:.8rem;line-height:1.75}.mx-vari span{display:block;font-size:.72rem;font-weight:700;color:var(--mute)}.mx-vari small{margin:0 10px 0 5px;color:var(--mute)}
+.app .mx-vari{margin:0;padding:9px 12px;border-radius:8px;background:var(--paper);font-size:.8rem;line-height:1.75}.mx-vari span{display:block;font-size:.72rem;font-weight:700;color:var(--mute)}.mx-vari em{font-style:normal;display:inline-block;white-space:nowrap;max-width:100%}.mx-vari small{margin:0 10px 0 5px;color:var(--mute)}
 .mx-r-f{margin-top:auto;padding-top:4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.mx-r-f .mx-p,.mx-r-f .shops{flex-basis:100%}
 .app #picks h3{margin:26px 0 10px;font-size:1.02rem;font-weight:900;color:var(--ink)}
 .app .mx-alt{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
@@ -141,6 +141,7 @@
 
 @media (max-width:1000px){.mx-two{grid-template-columns:minmax(0,1fr);gap:24px}.mx-res{position:static}.app .mx-rank{grid-template-columns:minmax(0,1fr)}.mx-f1{grid-template-columns:1fr 1fr}.mx-f1 input,.mx-f1 select:last-child{grid-column:1/-1}.mx-ovw{grid-template-columns:minmax(0,1fr)}.mx-stage{border-right:0;border-bottom:1px solid var(--line)}
   .mx-r .mx-c-top .mx-th{max-width:420px;margin:0 auto}.mx-siml li:not(.mx-none){grid-template-columns:96px minmax(0,1fr) auto;gap:6px 12px}.mx-siml .mx-df{grid-column:2/4;grid-row:2}.mx-siml .mx-sp{grid-column:1;grid-row:2;text-align:center}}
+@media (min-width:1001px) and (max-width:1180px){.mx-morec>div{gap:20px 18px}.app .mx-seg span{padding:9px 6px;font-size:.82rem}}
 @media (max-width:640px){
   .mx-jump{flex-wrap:nowrap;overflow-x:auto;margin:-8px -20px 18px;padding:0 20px 4px;scrollbar-width:none}.mx-jump a{white-space:nowrap}
   .mx-form{grid-template-columns:minmax(0,1fr);gap:20px}.mx-form legend small{display:block;margin:0}.mx-rng{gap:8px 12px;grid-template-columns:auto 1fr 98px}.app .mx-seg.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.app .mx-seg.three label{min-width:0}.app .mx-seg.three span{padding:9px 4px;font-size:.84rem}.app .mx-seg.three span small{font-size:.68rem}

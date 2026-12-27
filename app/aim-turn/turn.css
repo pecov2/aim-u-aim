@@ -1,0 +1,47 @@
+/* 振り向き計算(/app/aim-turn/)の追加分。共通の .tn- の残りは assets/style.css */
+.tn-hist{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:-8px 0 14px;font-size:.82rem}
+.tn-hist[hidden]{display:none}
+.tn-hist-k{font-weight:800;color:var(--mute);margin-right:4px}
+#histList{display:contents}
+#histList button{font:inherit;font-size:.8rem;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer;white-space:nowrap}
+#histList button b{font-weight:800}
+#histList button small{color:var(--mute);margin-left:1px}
+#histList button:hover,#histList button.on{border-color:var(--ac);background:var(--ac-soft)}
+.tn-hist-x{font:inherit;font-size:.74rem;color:var(--mute);background:none;border:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:4px}
+
+.tn-dialsec{display:grid;grid-template-columns:200px minmax(0,1fr);gap:26px;align-items:center;margin:14px 0 6px;padding:20px 24px;border:1px solid var(--line);border-radius:4px;background:var(--paper)}
+.tn-dialwrap svg{display:block;width:100%;height:auto}
+.tn-d-ring{fill:#fff;stroke:var(--ink);stroke-width:1.5}
+.tn-d-tick{stroke:#B9BAC0;stroke-width:1}
+.tn-d-tick.big{stroke:var(--ink);stroke-width:1.6}
+.tn-d-full{fill:rgba(255,90,31,.16)}
+.tn-d-arc{fill:rgba(255,90,31,.34);stroke:var(--ac);stroke-width:1.4}
+.tn-d-start{stroke:var(--ink);stroke-width:1;stroke-dasharray:3 3}
+.tn-d-view{fill:rgba(14,15,18,.1)}
+.tn-d-aim{stroke:var(--ac);stroke-width:3;stroke-linecap:round}
+.tn-d-dot{fill:var(--ac)}
+.tn-d-me{fill:var(--ink)}
+.tn-d-lbl{fill:#fff;font:800 8px var(--en);text-anchor:middle;letter-spacing:.06em}
+.tn-d-n{fill:var(--mute);font:600 9px var(--mono)}
+.tn-dial-k{margin:0;font-weight:800;font-size:.9rem;color:var(--ink)}
+.tn-dial-v{margin:4px 0 10px;font-size:1rem;color:var(--ink)}
+.tn-dial-v b{font-family:var(--en);font-weight:900;font-size:1.9rem;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.tn-dialin input[type=range]{width:100%;accent-color:var(--ac);padding:0;border:0;background:none}
+.tn-dialchips{margin:10px 0 6px!important}
+.tn-dialchips button.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.tn-dialin .small{margin:4px 0 0}
+
+.tn-steps{margin:0 0 14px;padding-left:1.4em;font-size:.92rem;line-height:1.8}
+.tn-meas-in{display:grid;grid-template-columns:auto minmax(0,220px);gap:12px;align-items:center}
+.tn-meas-in label{font-weight:800;font-size:.88rem;color:var(--ink)}
+.tn-meas .tn-unit{grid-template-columns:1fr auto;align-items:center}
+.tn-unitlbl{font-weight:800;color:var(--mute)}
+.tn-meas-out{margin:12px 0 0;padding:12px 14px;background:var(--ac-soft);border-left:3px solid var(--ac);font-size:.9rem;line-height:1.8}
+.tn-meas-out[hidden]{display:none}
+.tn-meas-out .tn-link{margin-left:2px}
+@media (max-width:760px){
+  .tn-dialsec{grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px}
+  .tn-dial-v b{font-size:1.5rem}
+  .tn-meas-in{grid-template-columns:1fr}
+}
+@media (max-width:420px){.tn-dialsec{grid-template-columns:1fr}.tn-dialwrap{max-width:170px;margin:0 auto}}

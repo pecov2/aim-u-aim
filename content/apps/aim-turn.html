@@ -1,3 +1,6 @@
+<link rel="stylesheet" href="turn.css?v=20261227">
+<div class="tn-tool google-anno-skip">
+  <div class="tn-hist" id="hist" hidden><span class="tn-hist-k">最近の設定</span><span id="histList"></span><button type="button" class="tn-hist-x" id="histClear" title="最近の設定を消す">消す</button></div>
   <div class="tabs" role="tablist" aria-label="入力方法">
     <button role="tab" id="tabSens" aria-selected="true" aria-controls="panelSens">感度から計算</button>
     <button role="tab" id="tabCm" aria-selected="false" aria-controls="panelCm">振り向きから逆算</button>
@@ -79,6 +82,17 @@
     </div>
   </section>
 
+  <section class="tn-dialsec" id="dialSec" aria-label="マウスを動かす距離と回る角度">
+    <div class="tn-dialwrap"><svg id="dial" viewBox="-120 -120 240 240" role="img" aria-label="視点が回る角度"></svg></div>
+    <div class="tn-dialin">
+      <p class="tn-dial-k">マウスを動かすと、何度回る?</p>
+      <p class="tn-dial-v"><b id="moveCm">-</b> cm 動かすと <b id="moveDeg">-</b></p>
+      <input type="range" id="moveR" min="0" max="50" step="0.1" value="20" aria-label="マウスを動かす距離(cm)">
+      <div class="chips tn-dialchips" id="moveChips"><button type="button" data-a="45">45°</button><button type="button" data-a="90">90°</button><button type="button" data-a="180">180°</button><button type="button" data-a="360">360°</button></div>
+      <p class="small" id="moveNote"></p>
+    </div>
+  </section>
+
   <section class="app-sec">
     <h2>同じ振り向きになる各ゲームの感度</h2>
     <p class="small tn-dpinote" id="tblNote"></p>
@@ -102,21 +116,37 @@
     <p class="small">DPIを2倍にしたら感度は半分、が基本です。DPIを上げても腕の動かし方は変わりませんが、マウスの細かい動きを拾いやすくなります。</p>
   </section>
 
+  <section class="app-sec tn-meas" id="meas">
+    <h2>ゲームの中で測って確かめる</h2>
+    <ol class="tn-steps">
+      <li>練習場など、目印になる線や角がある場所で、照準を目印にぴったり合わせます。</li>
+      <li>マウスパッドの横に定規を置き、マウスの左端の位置を覚えます。</li>
+      <li>マウスを水平にゆっくり動かし、照準がちょうど1周して同じ目印に戻ったところで止めます。動いた距離を下に入れてください。</li>
+    </ol>
+    <div class="tn-meas-in">
+      <label for="measCm">測った1周の距離</label>
+      <div class="tn-unit"><input id="measCm" type="number" inputmode="decimal" step="any" min="0" placeholder="例: 41.5"><span class="tn-unitlbl">cm</span></div>
+    </div>
+    <p class="tn-meas-out" id="measOut" hidden></p>
+  </section>
+
   <div class="share">
     <button type="button" id="btnShare">この設定のURLをコピー</button>
     <button type="button" id="btnText" class="tn-sub">結果を文字でコピー</button>
+    <button type="button" id="btnNative" class="tn-sub" hidden>共有する</button>
     <span id="shareMsg" class="small" aria-live="polite"></span>
   </div>
-  <p class="small tn-save">入れた値はこのブラウザに保存され、次に開いたときもそのまま出ます(どこにも送信されません)。</p>
+  <p class="small tn-save">入れた値はこのブラウザに保存され、次に開いたときもそのまま出ます。最近の設定も6つまで残ります(どこにも送信されません)。</p>
+</div>
 
   <section class="about prose">
     <h2>使い方(3ステップ)</h2>
     <ol>
       <li>いま遊んでいるゲームを選び、ゲーム内の感度と、マウスのソフトで設定しているDPIを入れます。</li>
-      <li>「RESULT」に振り向き(cm/360)、180°・90°に必要な距離、eDPIが出ます。マウスパッドの横幅を入れると、360°にパッド何枚分が必要かもわかります。</li>
+      <li>「RESULT」に振り向き(cm/360)、180°・90°に必要な距離、eDPIが出ます。マウスパッドの横幅を入れると、360°にパッド何枚分が必要かもわかります。その下の円の図では、好きな距離を動かしたときに何度回るかを確かめられます。</li>
       <li>「変換先のゲーム」を選ぶと、同じ振り向きになる感度が大きく出ます。全部のゲームの一覧は、その下の表にあります。目標の振り向きが決まっているときは「振り向きから逆算」に切り替えます。</li>
     </ol>
-    <p>入れた値は「この設定のURLをコピー」でURLにして、友だちやチームに送ったり、ブックマークしたりできます。</p>
+    <p>入れた値は「この設定のURLをコピー」でURLにして、友だちやチームに送ったり、ブックマークしたりできます。計算どおりか気になるときは「ゲームの中で測って確かめる」で、マウスの実際のDPIも出せます。</p>
     <h2>振り向き(cm/360)とは</h2>
     <p>マウスを水平に何cm動かすと、ゲーム内で視点がちょうど1周(360°)回るか、という距離です。ゲームごとに「感度の数字」の意味が違うため、数字をそのまま移しても同じ振り向きにはなりません。cm/360を揃えると、ゲームを変えても腕の動かし方(筋肉の記憶)を保てます。</p>
     <h2>計算式</h2>
@@ -125,7 +155,7 @@
     <p>yawは、マウス1カウント・感度1あたりに視点が回る角度です。eDPIは「DPI × 感度」で、同じゲームの中で設定を比べるときの目安になります。ゲームが違うとeDPIは比べられないので、ゲーム間ではcm/360で比べます。</p>
     <h2>ゲームごとのyaw値</h2>
     <div class="tablewrap"><table id="yawTbl"><thead><tr><th>タイトル</th><th>yaw</th><th>入力の刻み</th></tr></thead><tbody></tbody></table></div>
-    <p class="small">yawは、エンジンの初期値(Source系の m_yaw 0.022 など)か、複数の感度換算サイトで同じ値になっているものだけを載せています(2026年12月に確認)。PUBG・Battlefield・Rust・Halo Infinite のように、視野角(FOV)で変わる・感度が直線でない・資料によって値が違うゲームは、まだ載せていません。</p>
+    <p class="small">yawは、エンジンの初期値(Source系の m_yaw 0.022 など)か、複数の感度換算サイトで同じ値になっているものだけを載せています(2026年12月に確認)。PUBG・Battlefield・Rust・Halo Infinite・Delta Force のように、視野角(FOV)で変わる・感度が直線でない・資料によって値が違う・確かめられる資料が1つしかないゲームは、まだ載せていません。エイム練習ソフトは感度スケールを選べるので、ソフト自身のスケールの値を載せています。</p>
     <h2>よく使う換算の早見表</h2>
     <p>DPIを変えない場合、感度は次の倍率でそのまま換算できます(上の yaw 値の比です)。「例」を押すと、その組み合わせが上の計算機に入ります。</p>
     <div class="tablewrap"><table id="quickTbl">
@@ -143,6 +173,8 @@
         <tr><td>CS2 → Deadlock</td><td class="num">÷ 2</td><td><button type="button" class="tn-try" data-f="cs2" data-t="deadlock" data-s="1.5" title="CS2 → Deadlockを計算機で開く">1.5 → 0.75</button></td></tr>
         <tr><td>VALORANT → Fortnite(%)</td><td class="num">× 約12.6</td><td><button type="button" class="tn-try" data-f="valorant" data-t="fortnite" data-s="0.4" title="VALORANT → Fortnite(%)を計算機で開く">0.4 → 5.0</button></td></tr>
         <tr><td>VALORANT → THE FINALS</td><td class="num">× 70</td><td><button type="button" class="tn-try" data-f="valorant" data-t="finals" data-s="0.4" title="VALORANT → THE FINALSを計算機で開く">0.4 → 28.0</button></td></tr>
+        <tr><td>VALORANT → Aimlabs(Aimlabsスケール)</td><td class="num">× 1.4</td><td><button type="button" class="tn-try" data-f="valorant" data-t="aimlabs" data-s="0.4" title="VALORANT → Aimlabsを計算機で開く">0.4 → 0.560</button></td></tr>
+        <tr><td>CS2・Apex → Aimlabs(Aimlabsスケール)</td><td class="num">× 0.44</td><td><button type="button" class="tn-try" data-f="cs2" data-t="aimlabs" data-s="1.5" title="CS2・Apex → Aimlabsを計算機で開く">1.5 → 0.660</button></td></tr>
       </tbody>
     </table></div>
     <h2>よくある質問</h2>
@@ -152,6 +184,10 @@
     <div class="faq-a"><p>同じではありません。Marvel Rivalsの yaw は約0.0175で、DPIが同じならVALORANTの感度を4倍、CS2・Apexの感度を約1.257倍、Overwatch 2の感度を約0.377倍にすると同じ振り向きになります(例: VALORANT 0.4 → 1.60)。このページも以前はCS2と同じ数字で計算していたため、2026年12月に直しました。</p></div>
     <h3 class="faq-q">DeadlockはCS2と同じ感度で大丈夫ですか?</h3>
     <div class="faq-a"><p>Deadlockは同じ感度の数字で、CS2の2倍回ります。CS2と同じ振り向きにするには、CS2の感度を半分にします(例: 1.5 → 0.75)。</p></div>
+    <h3 class="faq-q">AimlabsやKovaaK'sで、ゲームと同じ感度にするには?</h3>
+    <div class="faq-a"><p>いちばん簡単なのは、練習ソフトの設定で「感度スケール」を遊んでいるゲームに合わせる方法です。そうすればゲームと同じ数字をそのまま入れられます。Aimlabsを「Aimlabs」スケールのまま使うときは、VALORANTの感度を1.4倍、CS2・Apexの感度を0.44倍にします(DPIが同じとき)。KovaaK'sは「CS:GO」スケールならCS2・Apexと同じ数字です。</p></div>
+    <h3 class="faq-q">eDPIが同じなら、ゲームが違っても同じ感度ですか?</h3>
+    <div class="faq-a"><p>同じではありません。eDPI(DPI × 感度)は同じゲームの中で比べるための数字です。ゲームが違うと感度1あたりに回る角度(yaw)が違うので、ゲームをまたいで比べるときは振り向き(cm/360)を使います。例えばVALORANTのeDPI 320とCS2のeDPI 320では、CS2のほうが約3.2倍長い距離を動かさないと1周しません。</p></div>
     <h3 class="faq-q">振り向きは何cmにすればいいですか?</h3>
     <div class="faq-a"><p>全員に合う正解はありません。手首中心で細かく狙うなら短め、腕全体で振るなら長めが扱いやすく、マウスパッドの横幅に180°が収まるかも目安になります。今の振り向きを測ってから、少しずつ変えて慣らすのがおすすめです。</p></div>
     <h3 class="faq-q">DPIを変えても振り向きは同じにできますか?</h3>
@@ -168,8 +204,8 @@
       <li>ゲームのアップデートで係数が変わることがあります。気になるときは、ゲーム内でマウスを実際に動かして距離を測ってみてください。</li>
       <li>DPIは、マウスのソフトウェアで設定した値です。Windowsのマウス設定(ポインターの速度、精度向上)は、ゲームがrawinputを使う場合は影響しません。実際のDPIは<a href="/app/mouse/">マウス診断</a>の「DPI実測」で測れます。</li>
     </ul>
-    <p class="small">更新: 2026年12月19日 Marvel Rivals の係数を修正し、Deadlock・THE FINALS・ARC Raiders・Destiny 2・Escape from Tarkov・Team Fortress 2・Quake Champions を追加しました。</p>
+    <p class="small">更新: 2026年12月27日 Aimlabs・KovaaK's を追加し、回る角度の図、測った距離から実際のDPIを出す機能、最近の設定を加えました。2026年12月19日 Marvel Rivals の係数を修正し、Deadlock・THE FINALS・ARC Raiders・Destiny 2・Escape from Tarkov・Team Fortress 2・Quake Champions を追加しました。</p>
   </section>
 
-<script src="js/calc.js?v=20261219b"></script>
-<script src="js/app.js?v=20261219c"></script>
+<script src="js/calc.js?v=20261227"></script>
+<script src="js/app.js?v=20261227"></script>

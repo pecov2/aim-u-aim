@@ -6,6 +6,7 @@
  * yaw は、エンジンの初期値(Source の m_yaw など)か、複数の換算サイトで値が一致したものだけを入れる(2026-12 確認)。
  * 値が割れている・FOV で変わる・直線でないゲーム(PUBG、Battlefield、Rust、Halo Infinite など)は入れない。
  * 2026-12-19: Marvel Rivals を 0.022 → 0.0175 に修正(VALORANT の 4 倍の数字になる)。
+ * 2026-12-27: Aimlabs(0.05)と KovaaK's(CS:GO スケール 0.022)を追加。
  */
 (function (root) {
   'use strict';
@@ -26,7 +27,10 @@
     { id: 'destiny2', name: 'Destiny 2',             short: 'Destiny 2', yaw: 0.0066,        dec: 0, grp: 'more', hint: '整数' },
     { id: 'tarkov',   name: 'Escape from Tarkov',    short: 'Tarkov',    yaw: 0.125,         dec: 2, grp: 'more' },
     { id: 'tf2',      name: 'Team Fortress 2',       short: 'TF2',       yaw: 0.022,         dec: 3, grp: 'more' },
-    { id: 'quake',    name: 'Quake Champions',       short: 'Quake',     yaw: 0.022,         dec: 3, grp: 'more' }
+    { id: 'quake',    name: 'Quake Champions',       short: 'Quake',     yaw: 0.022,         dec: 3, grp: 'more' },
+    /* エイム練習ソフトは感度スケールを選べる。ここに入れたのはその練習ソフト自身のスケール */
+    { id: 'aimlabs',  name: 'Aimlabs (Aimlabsスケール)', short: 'Aimlabs', yaw: 0.05,          dec: 3, grp: 'trainer', hint: '感度スケールが「Aimlabs」のとき' },
+    { id: 'kovaaks',  name: "KovaaK's (CS:GOスケール)", short: "KovaaK's", yaw: 0.022,       dec: 3, grp: 'trainer', hint: '感度スケールが「CS:GO」のとき' }
   ];
 
   function byId(id) {

@@ -4,13 +4,13 @@
   var $ = function (id) { return document.getElementById(id); };
   var DPIS = [400, 800, 1600, 3200];
   var DPI_ROWS = [400, 800, 1000, 1200, 1600, 3200];
-  var KEY = 'uaim.turn.v1';
+  var KEY = 'uaim.turn.v1', HKEY = 'uaim.turn.hist.v1';
   var mode = 'sens';
   var last = null; /* 直近の計算結果(コピー・入れかえ用) */
 
   /* ---------- 初期UI ---------- */
   function fillGames(sel) {
-    var groups = { main: 'よく使うゲーム', more: 'そのほかのゲーム' };
+    var groups = { main: 'よく使うゲーム', more: 'そのほかのゲーム', trainer: 'エイム練習ソフト' };
     Object.keys(groups).forEach(function (k) {
       var og = document.createElement('optgroup'); og.label = groups[k];
       C.GAMES.forEach(function (g) {
@@ -157,8 +157,11 @@
         '<td class="num">' + nf(a.sens, g1.dec) + '</td>' + (b ? '<td class="num">' + nf(b.sens, g2.dec) + '</td>' : '') + '</tr>';
     }).join('');
 
+    drawDial(cm, pad > 0 ? pad : 0);
+    measure(cm, dpi);
     last = { cm: cm, dpi: dpi, src: src, sens: num('sens'), tg: tg, tr: tr, toDpi: toDpi };
     syncUrl();
+    if (mode === 'sens') { clearTimeout(update.h); update.h = setTimeout(remember, 2000); }
   }
 
   /* 入力の桁が粗いゲームで、ズレが半分以下になる近いDPIを探す(400〜3200を50刻み) */
@@ -171,6 +174,69 @@
     return best && Math.abs(best.c.diffPct) < Math.abs(cur.diffPct) / 2 && best.d !== curDpi ? best : null;
   }
 
+  /* ---------- 動かした距離と回る角度(上から見た図) ---------- */
+  var dial = { cm: 0, dist: null, auto: true };
+  function arcPath(r, deg) {
+    var a = Math.min(deg, 359.99) * Math.PI / 180, x = r * Math.sin(a), y = -r * Math.cos(a);
+    return 'M0 0 L0 ' + (-r) + ' A' + r + ' ' + r + ' 0 ' + (deg > 180 ? 1 : 0) + ' 1 ' + x.toFixed(2) + ' ' + y.toFixed(2) + ' Z';
+  }
+  function drawDial(cm, pad) {
+    var r = $('moveR'), max = Math.ceil(Math.max(cm * 1.25, pad || 0, 10));
+    r.max = max;
+    if (dial.auto || dial.dist === null) dial.dist = Math.round(cm / 2 * 10) / 10;
+    if (dial.dist > max) dial.dist = max;
+    dial.cm = cm; r.value = dial.dist; renderDial();
+  }
+  function renderDial() {
+    var cm = dial.cm, d = dial.dist, deg = cm > 0 ? d / cm * 360 : 0, turns = Math.floor(deg / 360), rest = deg - turns * 360;
+    var h = '<circle r="104" class="tn-d-ring"/>';
+    for (var i = 0; i < 36; i++) { var a = i * 10 * Math.PI / 180, l = i % 9 === 0 ? 92 : 98; h += '<line class="tn-d-tick' + (i % 9 === 0 ? ' big' : '') + '" x1="' + (l * Math.sin(a)).toFixed(1) + '" y1="' + (-l * Math.cos(a)).toFixed(1) + '" x2="' + (104 * Math.sin(a)).toFixed(1) + '" y2="' + (-104 * Math.cos(a)).toFixed(1) + '"/>'; }
+    if (turns > 0) h += '<circle r="78" class="tn-d-full"/>';
+    if (rest > 0.05) h += '<path class="tn-d-arc" d="' + arcPath(78, rest) + '"/>';
+    var a2 = deg * Math.PI / 180;
+    h += '<line class="tn-d-start" x1="0" y1="0" x2="0" y2="-104"/>';
+    h += '<g transform="rotate(' + (deg % 360).toFixed(2) + ')"><path class="tn-d-view" d="M0 0 L-20 -60 A64 64 0 0 1 20 -60 Z"/><line class="tn-d-aim" x1="0" y1="0" x2="0" y2="-112"/><circle cx="0" cy="-112" r="5" class="tn-d-dot"/></g>';
+    h += '<circle r="13" class="tn-d-me"/><text class="tn-d-lbl" y="5">YOU</text>';
+    h += '<text class="tn-d-n" x="0" y="-116" text-anchor="middle">0°</text>';
+    $('dial').innerHTML = h;
+    $('moveCm').textContent = nf(d, 1);
+    $('moveDeg').textContent = nf(deg, 0) + '°' + (turns > 0 ? '(' + turns + '周と' + nf(rest, 0) + '°)' : '');
+    var near = [[45, '斜めの敵'], [90, '真横'], [180, '真後ろ'], [360, '1周']].filter(function (x) { return Math.abs(deg - x[0]) < 3; })[0];
+    var pad = num('pad');
+    $('moveNote').textContent = (near ? near[1] + 'に向くのに ' + nf(cm * near[0] / 360, 1) + ' cm。' : '') + (pad > 0 ? (d > pad ? 'この距離はパッドの横幅 ' + nf(pad, 0) + ' cm を超えます。' : 'パッドの横幅 ' + nf(pad, 0) + ' cm の中に収まります。') : 'マウスパッドの横幅を入れると、収まるかもわかります。');
+    document.querySelectorAll('#moveChips button').forEach(function (b) { b.className = Math.abs(deg - +b.dataset.a) < 0.6 ? 'on' : ''; });
+  }
+
+  /* ---------- 実測して確かめる: 測った1周の距離から、マウスの実際のDPIを出す ---------- */
+  function measure(cm, dpi) {
+    var m = num('measCm'), o = $('measOut');
+    if (!(m > 0)) { o.hidden = true; return; }
+    o.hidden = false;
+    var eff = dpi * cm / m, pct = (m - cm) / cm * 100;
+    if (Math.abs(pct) < 2) { o.innerHTML = '計算(' + nf(cm, 1) + ' cm)との差は <b>' + (pct >= 0 ? '+' : '') + nf(pct, 1) + '%</b> で、測り方の誤差の範囲です。DPIも係数も合っています。'; return; }
+    if (Math.abs(pct) > 40) { o.innerHTML = '計算(' + nf(cm, 1) + ' cm)と ' + nf(Math.abs(pct), 0) + '% も違います。ゲームや感度、DPIの入れ間違いか、マウスの加速(ポインターの精度を高めるなど)が効いているかもしれません。'; return; }
+    o.innerHTML = '計算(' + nf(cm, 1) + ' cm)より <b>' + (pct >= 0 ? '+' : '') + nf(pct, 1) + '%</b> ' + (pct > 0 ? '長い' : '短い') + 'ので、マウスの実際のDPIは約 <b>' + nf(eff, 0) + '</b> です(表示は ' + nf(dpi, 0) + ')。' +
+      'ゲームどうしの換算は、同じマウスならこのズレに関係なく合います。cmで目標を決めるときや、マウスを買い替えるときは実際のDPIで計算してください。 <button type="button" class="tn-link" id="measUse" data-d="' + Math.round(eff) + '">DPIを ' + nf(eff, 0) + ' にして計算する</button>';
+  }
+
+  /* ---------- 最近の設定(このブラウザだけ) ---------- */
+  function hist() { try { var a = JSON.parse(localStorage.getItem(HKEY) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
+  function remember() {
+    if (mode !== 'sens' || !last || !last.src) return;
+    var it = { g: last.src.id, s: $('sens').value, dpi: $('dpi').value }, a = hist().filter(function (x) { return !(x.g === it.g && x.s === it.s && x.dpi === it.dpi); });
+    a.unshift(it); a = a.slice(0, 6);
+    try { localStorage.setItem(HKEY, JSON.stringify(a)); } catch (e) { /* 保存できない */ }
+    drawHist();
+  }
+  function drawHist() {
+    var a = hist().filter(function (x) { return C.byId(x.g) && +x.s > 0 && +x.dpi > 0; });
+    $('hist').hidden = a.length < 2;
+    $('histList').innerHTML = a.map(function (x, i) {
+      var g = C.byId(x.g), cur = mode === 'sens' && selGame.value === x.g && $('sens').value === x.s && $('dpi').value === x.dpi;
+      return '<button type="button" data-i="' + i + '"' + (cur ? ' class="on" aria-current="true"' : '') + '><b>' + g.short + '</b> ' + x.s + '<small>/' + x.dpi + '</small></button>';
+    }).join('');
+  }
+
   function invalid(msg) {
     showMsg(msg || 'DPIと感度(または振り向き)に、0より大きい数値を入れてください。');
     ['rCm', 'r180', 'r90', 'rIn', 'rEdpi', 'tSens'].forEach(function (id) { $(id).textContent = '-'; });
@@ -178,6 +244,7 @@
     $('ruler').innerHTML = ''; $('tReal').textContent = ''; $('tFix').hidden = true; $('tCopy').dataset.v = '';
     $('tbl').querySelector('tbody').innerHTML = '';
     $('dpiTbl').querySelector('tbody').innerHTML = '';
+    $('dial').innerHTML = ''; $('moveCm').textContent = '-'; $('moveDeg').textContent = '-'; $('moveNote').textContent = ''; $('measOut').hidden = true;
     last = null;
   }
 
@@ -237,7 +304,17 @@
   }
 
   /* ---------- イベント ---------- */
-  ['game', 'sens', 'dpi', 'cm', 'cmUnit', 'pad', 'target', 'toDpi'].forEach(function (id) { $(id).addEventListener('input', update); });
+  ['game', 'sens', 'dpi', 'cm', 'cmUnit', 'pad', 'target', 'toDpi', 'measCm'].forEach(function (id) { $(id).addEventListener('input', update); });
+  $('moveR').addEventListener('input', function () { dial.auto = false; dial.dist = +this.value; renderDial(); });
+  $('moveChips').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b || !dial.cm) return; dial.auto = +b.dataset.a === 180; dial.dist = Math.round(dial.cm * b.dataset.a / 360 * 10) / 10; if (dial.dist > +$('moveR').max) $('moveR').max = Math.ceil(dial.dist); $('moveR').value = dial.dist; renderDial(); });
+  $('meas').addEventListener('click', function (e) { var b = e.target.closest('#measUse'); if (b) { $('dpi').value = b.dataset.d; $('measCm').value = ''; update(); $('result').scrollIntoView({ behavior: 'smooth', block: 'start' }); } });
+  $('histList').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return; var x = hist()[+b.dataset.i]; if (!x || !C.byId(x.g)) return;
+    selGame.value = x.g; $('sens').value = x.s; $('dpi').value = x.dpi; if (selTarget.value === x.g) selTarget.value = x.g === 'valorant' ? 'cs2' : 'valorant';
+    setMode('sens'); drawHist();
+  });
+  $('histClear').onclick = function () { try { localStorage.removeItem(HKEY); } catch (e) { /* なし */ } drawHist(); };
+  if (navigator.share) { $('btnNative').hidden = false; $('btnNative').onclick = function () { var t = summary(); if (t) navigator.share({ title: document.title, text: t.split('\n').slice(0, 2).join('\n'), url: location.href }).catch(function () { /* 閉じた */ }); }; }
   $('cmUnit').addEventListener('change', update);
   $('dpiChips').addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (b) { $('dpi').value = b.dataset.dpi; update(); }
@@ -279,4 +356,5 @@
   $('btnText').onclick = function () { var t = summary(); if (t) copyText(t, function () { flash('結果をコピーしました'); }); };
 
   setMode(readUrl());
+  drawHist();
 })();

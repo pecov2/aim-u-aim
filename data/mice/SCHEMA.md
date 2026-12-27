@@ -1,37 +1,26 @@
 # マウスの仕様データの決まり(data/mice/*.json)
 
-各ファイルは JSON の配列。1機種 = 1オブジェクト。**メーカー公式の製品ページ・仕様表で確かめた値だけ**を入れる。確かめられない項目は null(推測で埋めない)。
+各ファイルは JSON の配列(メーカーごと)。1機種 = 1オブジェクト。`build.py` の build_mice() が `app/mouse-compare/js/mice.js` にまとめる。長さ・幅・高さがそろわない機種は画面に出ない。
+**id は共有リンク(?m=id)に使うので変えない・消さない。**販売が終わったものは消さずに status を変え、successor に後継の id を入れる。
+数値は**メーカー公式**(製品ページ・公式ストア・仕様書・公式サポート・国内代理店)。読めないときだけ、販売店や発表記事に載った公式値(basis に書く)。**他サイトの実測値は使わない。**確かめられない項目は null。
 
-```json
-{
-  "id": "logitech-g-pro-x-superlight-2",      // 英小文字とハイフン
-  "name": "G PRO X SUPERLIGHT 2",
-  "brand": "Logitech G",
-  "length": 125.0,          // mm(全長)
-  "width": 63.5,            // mm(最大幅)
-  "height": 40.0,           // mm(最大高)
-  "weight": 60,             // g(ケーブルなし・公式値。複数あるなら標準色)
-  "shape": "sym",           // "sym" = 左右対称 / "ergo" = 右手用エルゴノミクス。公式の記載か、公式写真で明らかな場合のみ
-  "hand": "right",          // "both"(左右対称で両側にサイドボタン等) / "right"
-  "buttons": 5,
-  "sensor": "HERO 2",       // 公式表記
-  "dpi_max": 44000,
-  "ips_max": 888,
-  "accel_g": null,
-  "polling_max": 8000,      // Hz。標準付属品で出せる最大値
-  "polling_note": "8000Hz はワイヤレス時",  // 別売りドングルが必要などの注記(日本語)。なければ null
-  "switch": "LIGHTFORCE ハイブリッド(光学+メカ)",  // 公式表記。型番が公表されていれば型番も
-  "switch_type": "hybrid",  // "optical" / "mechanical" / "hybrid" / null
-  "encoder": null,          // ホイールのエンコーダーの型番が公式に出ていれば
-  "connection": ["wireless-2.4", "wired"],   // "wireless-2.4" / "bluetooth" / "wired"
-  "battery_h": 95,          // 公式の最大駆動時間(時間)。有線のみなら null
-  "release": 2023,          // 発売年(わかれば)
-  "url": "https://...",     // 公式製品ページ
-  "sources": ["https://..."],  // 確かめたページ(公式を優先)
-  "note": null              // 気をつけること(日本語、1文)
-}
-```
+| キー | 説明 |
+|---|---|
+| id / family | 英小文字とハイフン。family はサイズ違いで共通 |
+| name / brand / q | name にブランド名は入れない / / Amazon・楽天で探す言葉 |
+| length / width / height | mm。長さ・いちばん広い幅・いちばん高い所 |
+| grip_w / dims_ja | グリップ幅(公式が出しているときだけ)/ 寸法の注意 |
+| weight | g。ケーブル・ドングル抜き。色で違えば黒 |
+| shape / hand | "sym" 左右対称・"ergo" 右手用 / "right"・"both"(両側にボタン) |
+| hump / hump_ja / hump_src | こぶの位置 "front" "center" "rear" "flat" / 根拠の短い言葉 / "official"・"review" |
+| waist | くびれ "strong" "mild" "straight" |
+| grip / grip_src / hand_ja | すすめる持ち方 "palm" "claw" "tip" の配列 / 出どころ / 公式の手の大きさの案内(「手の長さ 18〜20cm」の形なら診断に使われる) |
+| polling_max / polling_note | 箱に入っているもので出せる最大 Hz / 注意(「別売」を含むと候補の注意に出る) |
+| connection / battery_h / battery_note / charge_ja | "wireless-2.4" "bluetooth" "wired" / 1000Hz での時間 / 条件 / 充電の特徴 |
+| buttons / sensor / dpi_max / ips_max / accel_g / switch / switch_type / encoder | 公式表記 |
+| release / status / status_ja / successor | 発売年 / "current" "ended" "unknown" / 確かめた場所 / 後継の id |
+| jp / price | "official" "retail" "import" / `{"yen","src"}`。src に「発売時」を含む価格は、いまの価格として使わない |
+| note_ja / basis / url / sources | 画面に出る注意 / 数値の出どころ "official" "dealer" "news" / 公式ページ / 読んだ URL |
 
-- 数値は単位なしの数字。範囲の表記(「約」「~」)は代表値にし、note に書く。
-- サイズ違い(例: Medium / Small)が別製品として売られている場合は、別のオブジェクトにする。
-- 他のマウス比較サイトの実測値やデータは使わない(公式の仕様表だけ)。
+- 画面・計算は `app/mouse-compare/js/mc.js`、形と手の図は `js/shape.js`(寸法と言葉からの簡易モデル。製品の輪郭はなぞらない)、見た目は `mc.css`、文章は `content/apps/mouse-compare.html`。
+- プロの使用人数は build.py の MICE_PRO(ProSettings の全タイトル集計)。

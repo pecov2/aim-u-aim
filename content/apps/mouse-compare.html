@@ -1,49 +1,182 @@
-  <section id="compareTop">
-    <p class="small">収録 <b id="count">-</b> 機種。最大3つまで重ねて比べられます。</p>
-    <div class="mc-pick">
-      <label><span class="dot" style="background:#17181C"></span><select id="m0" aria-label="マウス1"></select></label>
-      <label><span class="dot" style="background:#FF5A1F"></span><select id="m1" aria-label="マウス2"></select></label>
-      <label><span class="dot" style="background:#1F6FEB"></span><select id="m2" aria-label="マウス3"></select></label>
+<link rel="stylesheet" href="mc.css?v=@V@">
+<nav class="mx-jump" aria-label="このページの中"><a href="#diag">手に合うマウスを探す</a><a href="#compareTop">重ねて比べる</a><a href="#simSec">似たマウス</a><a href="#realSec">画面に実寸で出す</a><a href="#mapSec">大きさと重さの地図</a><a href="#listSec">一覧</a></nav>
+
+<section class="app-sec" id="diag">
+  <h2>手に合うマウスを探す</h2>
+  <div class="mx-two">
+    <form class="mx-form" id="mxForm" onsubmit="return false">
+      <fieldset class="wide"><legend>いま使っているマウス<small>選ぶと、手の大きさのかわりに、それを基準に探します</small></legend>
+        <select id="fCur" aria-label="いま使っているマウス"></select>
+        <div class="mx-seg" id="wantBox" hidden>
+          <label><input type="checkbox" name="want" value="light"><span>もっと軽く</span></label>
+          <label><input type="checkbox" name="want" value="small"><span>もう少し小さく</span></label>
+          <label><input type="checkbox" name="want" value="big"><span>もう少し大きく</span></label>
+          <label><input type="checkbox" name="want" value="low"><span>もう少し低く</span></label>
+          <label><input type="checkbox" name="want" value="high"><span>もう少し高く</span></label>
+        </div>
+        <p class="mx-note" id="hintG" hidden>何も選ばなければ、同じ大きさと形で探します。下の手の大きさと持ち方は、手の図だけに使います。</p>
+      </fieldset>
+      <fieldset class="wide"><legend>手の大きさ<small id="lenN"></small></legend>
+        <div class="mx-rng"><label for="len">長さ</label><input type="range" id="lenR" min="140" max="230" step="1" aria-label="手の長さ(つまみ)"><span class="mx-num"><input type="number" id="len" min="14" max="23" step="0.1" inputmode="decimal"><em>cm</em></span>
+        <label for="wid">幅</label><input type="range" id="widR" min="60" max="115" step="1" aria-label="手の幅(つまみ)"><span class="mx-num"><input type="number" id="wid" min="6" max="11.5" step="0.1" inputmode="decimal"><em>cm</em></span></div>
+        <p class="mx-note">長さは、手首のいちばん手前のしわから中指の先まで。幅は、親指をのぞいた4本の指のつけ根の幅です。</p>
+      </fieldset>
+      <fieldset class="wide"><legend>持ち方<small><a href="/archives/671/">見分け方</a></small></legend>
+        <div class="mx-seg three">
+          <label><input type="radio" name="grip" value="palm"><span>かぶせ持ち<small>手のひら全体が乗る</small></span></label>
+          <label><input type="radio" name="grip" value="claw"><span>つかみ持ち<small>指を立て、つけ根が当たる</small></span></label>
+          <label><input type="radio" name="grip" value="tip"><span>つまみ持ち<small>指先だけで持つ</small></span></label>
+        </div>
+      </fieldset>
+      <details class="wide mx-morec" id="moreC" open><summary>形・接続・重さ・価格でしぼる<small id="moreN"></small></summary><div>
+      <fieldset><legend>形</legend>
+        <div class="mx-seg"><label><input type="radio" name="shape" value="any"><span>どちらでも</span></label><label><input type="radio" name="shape" value="sym"><span>左右対称</span></label><label><input type="radio" name="shape" value="ergo"><span>右手用</span></label></div>
+      </fieldset>
+      <fieldset><legend>接続</legend>
+        <div class="mx-seg"><label><input type="radio" name="conn" value="any"><span>どれでも</span></label><label><input type="radio" name="conn" value="wl"><span>無線</span></label><label><input type="radio" name="conn" value="wired"><span>有線</span></label></div>
+      </fieldset>
+      <fieldset class="wide mx-sels"><legend>重さ・価格・ポーリングレート</legend>
+        <label>重さ<select id="f_max"><option value="any">気にしない</option><option value="60">60g 以下</option><option value="50">50g 以下</option><option value="40">40g 以下</option></select></label>
+        <label>価格<select id="f_yen"><option value="any">気にしない</option><option value="10000">1万円以下</option><option value="15000">1万5千円以下</option><option value="20000">2万円以下</option><option value="30000">3万円以下</option></select></label>
+        <label>ポーリング<select id="f_hz"><option value="any">気にしない</option><option value="4000">4000Hz 以上</option><option value="8000">8000Hz</option></select></label>
+        <label class="mx-chk"><input type="checkbox" id="fJp"><span>日本の公式ストア・代理店・量販店で扱いのあるものだけ</span></label>
+      </fieldset>
+      </div></details>
+    </form>
+    <div class="mx-res" aria-live="polite">
+      <p class="mx-res-t" id="mxTgt"></p>
+      <div class="mx-fig" id="mxFig"></div>
+      <p class="mx-fig-t" id="mxFigT"></p>
+      <div class="mx-q" id="mxQ"></div>
+      <a class="mx-res-a" href="#picks">理由とお店を見る ↓</a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="app-sec">
-    <h2>形をくらべる</h2>
-    <div class="tabs three" id="viewTabs" role="tablist" aria-label="見る向き">
-      <button role="tab" data-v="top" aria-selected="true">上から</button>
-      <button role="tab" data-v="side" aria-selected="false">横から</button>
-      <button role="tab" data-v="3d" aria-selected="false">3D</button>
+<section class="app-sec" id="picks">
+  <div class="mx-hd"><h2>あなたの候補 <small id="mxN"></small></h2><button type="button" class="mx-b" id="shareD">この条件のリンクをコピー</button></div>
+  <ol class="mx-rank" id="mxMain"></ol>
+  <div id="mxAltW"><h3>ここを変えるなら</h3><ul class="mx-alt" id="mxAlt"></ul></div>
+  <details class="mx-how"><summary>候補の選び方(計算のしかた)</summary>
+    <p>手の長さからマウスの長さの目安を出しています。もとにしたのは、WLmouse と Pulsar が公表している「手の長さの目安」です(116mm の機種が16〜17cm、122mm が16.5〜18.5cm、126mm が18〜20cm)。これをなめらかにつなぎ、かぶせ持ちは +3mm、つまみ持ちは −6mm しています。幅と高さの目安、持ち方の足し引きは、このサイトが決めたものです。</p>
+    <p>目安との差が小さい順に並べ、メーカーやレビューがすすめる持ち方、こぶの位置、重さ、メーカーの手の大きさの案内、プロの使用人数、日本での買いやすさで少し動かします。いまのマウスを選んだときは、その寸法・形・こぶの位置からの差で並べます。同じ寸法の機種は1つにまとめ、メーカーが重ならないように3台を選びます。広告かどうかは順番に使っていません。</p>
+  </details>
+</section>
+
+<section class="app-sec" id="compareTop">
+  <div class="mx-hd"><h2>形を重ねて比べる</h2><button type="button" class="mx-b" id="shareC">この比較のリンクをコピー</button></div>
+  <div class="mx-pick">
+    <label><i style="background:#17181C"></i><select id="m0" aria-label="マウス1"></select></label>
+    <label><i style="background:#FF5A1F"></i><select id="m1" aria-label="マウス2"></select></label>
+    <label><i style="background:#1F6FEB"></i><select id="m2" aria-label="マウス3"></select></label>
+  </div>
+  <div class="mx-ovw">
+    <div class="mx-stage">
+      <div class="mx-bar">
+        <div class="mx-tabs" id="viewTabs" role="tablist" aria-label="見る向き"><button type="button" role="tab" data-v="top" aria-selected="true">上</button><button type="button" role="tab" data-v="side" aria-selected="false">横</button><button type="button" role="tab" data-v="rear" aria-selected="false">後ろ</button><button type="button" role="tab" data-v="3d" aria-selected="false">3D</button></div>
+        <div class="mx-tabs s" id="mxAl" aria-label="そろえる位置"><button type="button" data-a="front" aria-pressed="true">前でそろえる</button><button type="button" data-a="back" aria-pressed="false">後ろで</button><button type="button" data-a="mid" aria-pressed="false">中央で</button></div>
+        <label class="mx-chk" id="mxHandW"><input type="checkbox" id="mxHand"><span>手を重ねる</span></label>
+      </div>
+      <div class="mx-view" id="mxView"></div>
+      <canvas id="mc3d" class="mx-3d" hidden tabindex="0" role="img" aria-label="選んだマウスを並べた3Dの図。矢印キーでも回せます"></canvas>
+      <p class="mx-cap" id="mxCap"></p>
     </div>
-    <div class="mc-legend" id="legend"></div>
-    <div class="mc-view" id="viewTop"></div>
-    <div class="mc-view" id="viewSide" hidden></div>
-    <div class="mc-view" id="view3d" hidden><canvas id="mc3d" class="mc-3d"></canvas></div>
-    <p class="small">形は、メーカーが公表している長さ・幅・高さと、形のタイプ(左右対称 / 右手用エルゴ)から作った<b>簡易モデル</b>です。大きさの違いはそのまま比べられますが、くびれ・こぶの位置・側面の角度など、実物の細かな形は再現していません。</p>
-  </section>
+    <ul class="mx-lg" id="mxLg" aria-live="polite"></ul>
+  </div>
+  <p class="small">形は、公表されている長さ・幅・高さ・グリップ幅と、こぶの位置・くびれの言葉から描いた<b>簡易モデル</b>です。大きさの違いはそのまま比べられます。側面の角度やボタンの反りなど、実物の細かい曲線は再現していません。</p>
 
-  <section class="app-sec">
-    <h2>スペックをくらべる</h2>
-    <div class="tablewrap mc-specs" id="specs"></div>
-    <p class="small">「価格を見る」は広告(アフィリエイトリンク)です。オレンジの値は、選んだ中でいちばん軽い・大きい数値です。仕様はメーカー公式の公表値で、ポーリングレートは付属品で出せる最大値です(別売りのレシーバーが必要なものは注記しています)。</p>
-  </section>
+  <div class="mx-hd mx-sp1"><h3>仕様を並べる</h3><label class="mx-chk"><input type="checkbox" id="mxOnly"><span>数字が同じ行をかくす</span></label></div>
+  <div class="mx-cmpw" id="mxTable"></div>
+  <p class="small">「幅」はいちばん広い所、「グリップ幅」は指でつまむ所の幅です。オレンジの丸は違いのある行、オレンジの文字はいちばん軽い・大きい値です。ポーリングレートは、箱に入っているもので出せる最大値です。「—」は公式に確認できなかった項目です。お店へのリンクは広告(アフィリエイト)です。</p>
+</section>
 
-  <section class="app-sec">
-    <h2>似た形のマウスを探す</h2>
-    <div class="card"><div class="row"><label for="simBase">いま使っているマウス</label><select id="simBase"></select></div></div>
-    <ol class="sim-list" id="simList"></ol>
-    <p class="small">長さ・幅・高さの近さと、形のタイプ(左右対称 / エルゴ)が同じかどうかで計算した「似ている度」です。持ったときの感覚は、こぶの位置や側面の形でも変わります。</p>
-  </section>
+<section class="app-sec" id="simSec">
+  <h2>似た形のマウスを探す</h2>
+  <div class="mx-simh"><select id="simBase" aria-label="もとにするマウス"></select><div class="mx-tabs s" id="simF"><button type="button" data-v="buy" aria-pressed="true">日本で買える</button><button type="button" data-v="light" aria-pressed="false">5g 以上軽い</button><button type="button" data-v="cheap" aria-pressed="false">もっと安い</button><button type="button" data-v="all" aria-pressed="false">終了も含めて全部</button></div></div>
+  <ol class="mx-siml" id="simList"></ol>
+  <p class="small">長さ・幅・高さの差と、形のタイプ、分かっていればこぶの位置・くびれ・グリップ幅の近さで並べています。「ほぼ同じ」でも、表面の手触りや側面の角度は違うことがあります。</p>
+</section>
 
-  <section class="about prose">
-    <h2>マウスの大きさの選び方</h2>
-    <p>マウスの大きさは、手の大きさと持ち方で合う・合わないが決まります。今のマウスに不満がないなら、「似た形のマウスを探す」で寸法の近いものから選ぶのが失敗しにくい方法です。持ち方の違いは<a href="/archives/671/">マウスの持ち方3種類</a>で、センサーや DPI の見方は<a href="/archives/2701/">ゲーミングマウスのセンサーの見方</a>で詳しく説明しています。</p>
-    <h2>データについて</h2>
-    <ul>
-      <li>仕様は各メーカーの公式製品ページ・仕様表で確かめた値です。公式に記載がない項目は「—」にしています。</li>
-      <li>同じ機種でも、色や販売地域で重さなどが少し違うことがあります。購入前に公式ページで確かめてください。</li>
-      <li>収録する機種は順に増やしていきます。</li>
-    </ul>
-  </section>
+<section class="app-sec" id="realSec">
+  <h2>画面に実寸で出す</h2>
+  <p class="mx-lead">気になるマウスを、本当の大きさで画面に出します。手元のマウスや自分の手を画面に重ねて、買う前に大きさを確かめられます。</p>
+  <div class="mx-real">
+    <div class="mx-real-c">
+      <div class="mx-rpick"><select id="realM" aria-label="実寸で出すマウス"></select><div class="mx-tabs s" id="realV"><button type="button" data-v="top" aria-pressed="true">上から</button><button type="button" data-v="side" aria-pressed="false">横から</button></div></div>
+      <ol class="mx-steps"><li>交通系ICカードやキャッシュカードなど、ふつうの大きさのカードを、下の枠に縦向きで当てます。</li><li>枠の横幅がカードの短い辺とぴったり合うまで、つまみを動かします。</li><li>図が実寸になります。一度合わせれば、この端末では覚えています。</li></ol>
+      <div class="mx-calw"><div class="mx-cal" id="calC"><span>カードの短い辺<br>54mm</span></div></div>
+      <input type="range" id="calR" min="250" max="1100" step="1" aria-label="カードの枠の大きさ">
+      <p class="mx-note">ブラウザの拡大・縮小を変えたら、合わせ直してください。</p>
+    </div>
+    <div class="mx-real-v"><p id="realT" aria-live="polite"></p><div id="realS"></div></div>
+  </div>
+</section>
 
-<script src="js/mice.js"></script>
-<script src="js/mc.js"></script>
+<section class="app-sec" id="mapSec">
+  <h2>大きさと重さの地図</h2>
+  <p class="mx-lead">1つの点が1機種です。オレンジの帯があなたの目安、番号つきが候補です。点を押すと仕様が開きます。</p>
+  <div class="mx-mapb"><div class="mx-tabs s" id="mapA"><button type="button" data-v="lw" aria-pressed="true">長さ × 重さ</button><button type="button" data-v="wh" aria-pressed="false">幅 × 高さ</button></div><ul class="mx-key"><li><i class="sym"></i>左右対称</li><li><i class="ergo"></i>右手用</li></ul><label class="mx-chk"><input type="checkbox" id="mapEnd"><span>終了した機種も出す</span></label></div>
+  <div class="mx-mapv" id="mapV"></div>
+  <ul class="mx-mapg" id="mapG"></ul>
+  <p class="small" id="mapO"></p>
+</section>
+
+<section class="app-sec" id="listSec">
+  <h2>一覧から探す</h2>
+  <div class="mx-filters">
+    <div class="mx-f1"><input type="search" id="lQ" placeholder="名前で探す(例: スーパーライト、Viper、3950)" aria-label="名前で探す"><select id="lBrand" aria-label="メーカー"></select><select id="lShape" aria-label="形"><option value="">形すべて</option><option value="sym">左右対称</option><option value="ergo">右手用</option></select><select id="lBuy" aria-label="販売"><option value="1">日本で扱いがある</option><option value="2">海外通販も含める</option><option value="">終了した機種も含める</option></select></div>
+    <div class="chips" id="lSet"><button type="button" data-v="" aria-pressed="true">すべて</button><button type="button" data-v="pro" aria-pressed="false">プロの使用が多い</button><button type="button" data-v="light" aria-pressed="false">45g 未満</button><button type="button" data-v="small" aria-pressed="false">小さめ(119mm 未満)</button><button type="button" data-v="large" aria-pressed="false">大きめ(126mm 以上)</button><button type="button" data-v="hz" aria-pressed="false">8000Hz</button><button type="button" data-v="cheap" aria-pressed="false">1万2千円以下</button><button type="button" data-v="wired" aria-pressed="false">有線</button><button type="button" data-v="both" aria-pressed="false">左手でも使える</button><button type="button" data-v="neo" aria-pressed="false">2026年の新作</button></div>
+    <div class="mx-cnt"><p id="mxCount" aria-live="polite"></p><label>並び順<select id="lSort"><option value="pop">プロの使用が多い順・新しい順</option><option value="light">軽い順</option><option value="short">短い順</option><option value="long">長い順</option><option value="price">安い順</option><option value="neo">新しい順</option></select></label></div>
+  </div>
+  <div class="mx-cards" id="mxCards"></div>
+  <button type="button" class="mx-more" id="mxMore" hidden></button>
+</section>
+
+<section class="about prose">
+  <h2>マウスの大きさは、手の長さのどれくらいが目安?</h2>
+  <p>ひとつの正解はありませんが、メーカーの案内を並べると、<b>マウスの長さが手の長さの6割台半ばから7割</b>に収まるものが多くなります。たとえば WLmouse は、長さ126mmの Beast X Max を手の長さ18〜20cm向け(63〜70%)、116mmの Beast X Mini Pro を16〜17cm向け(68〜73%)と案内しています。</p>
+  <p>産業技術総合研究所が530人を測ったデータでは、手首のしわから中指の先までの長さは、男性の平均が18.3cm、女性の平均が16.9cmです。18.3cmなら、つかみ持ちの目安は123mm前後になります。</p>
+  <ul>
+    <li><b>かぶせ持ち:</b> 長め・高め。手のひらが乗るので、高さ42mm以上の右手用の形が合いやすくなります。</li>
+    <li><b>つかみ持ち:</b> こぶが後ろ寄りだと、手のつけ根が当たって安定しやすくなります。</li>
+    <li><b>つまみ持ち:</b> 短め・低め・軽め。手のひらが当たらないので、背の高さは邪魔になりがちです。</li>
+  </ul>
+  <p>寸法より確かなのは、いまのマウスとの差です。不満がないなら同じ大きさで軽いもの、小さいと感じるなら長さを4〜6mmだけ変えると、慣れ直しが少なくて済みます。</p>
+
+  <h2>数字のどこを見ればいいか</h2>
+  <ul>
+    <li><b>幅は2つある。</b>カタログの「幅」は、いちばん広い所の値が多く、指でつまむ所(グリップ幅)はそれより3〜9mm細いのがふつうです。グリップ幅が載っている機種は、比較表と仕様に入れています。</li>
+    <li><b>こぶの位置で、同じ寸法でも別物になる。</b>高さが同じ40mmでも、いちばん高い所が中央なら指の下に、後ろ寄りなら手のひらに当たります。</li>
+    <li><b>重さは「電池込みか」を見る。</b>G304 や Viper V3 HyperSpeed のような乾電池式は、電池を入れると20g前後重くなります。</li>
+    <li><b>8000Hz は「箱の中身だけで出るか」を見る。</b>別売りのレシーバーが必要な機種が多くあります。上げると電池の持ちは短くなり、PCの負荷も増えます。いま何Hz出ているかは<a href="/app/mouse/">マウス診断</a>で測れます。</li>
+    <li><b>最大DPIとIPSは、差がほとんど出ない。</b>どれも人が使う範囲を大きく超えています。詳しくは<a href="/archives/2701/">センサーの見方</a>へ。</li>
+  </ul>
+
+  <h2>よくある質問</h2>
+  <h3 class="faq-q">手が小さい人に合うゲーミングマウスの大きさは?</h3>
+  <div class="faq-a"><p>手の長さが17cm前後なら、長さ115〜119mm・幅61〜63mmあたりから試すのが目安です。Pulsar X2 CrazyLight の Mini(115.6mm)、PRO X SUPERLIGHT 2c(118.4mm)などがこの大きさです。短いだけでなく、高さが37〜39mmに収まるものを選ぶと、指が届きやすくなります。</p></div>
+  <h3 class="faq-q">G PRO X SUPERLIGHT 2 と形が同じマウスはありますか?</h3>
+  <div class="faq-a"><p>ロジクールの中では、公表寸法が同じ機種が多くあります。PRO X SUPERLIGHT 2 SE、G PRO X2 SUPERSTRIKE、G PRO X3 SUPERSTRIKE、初代 SUPERLIGHT、PRO 2 LIGHTSPEED は、どれも125×63.5×40mmです。違うのは重さ、クリックのしくみ、付属のレシーバーです。ほかのメーカーの近い機種は「似た形のマウスを探す」で出せます。</p></div>
+  <h3 class="faq-q">軽いマウスほどエイムは良くなりますか?</h3>
+  <div class="faq-a"><p>軽いと動かし始めと止めるときの力は減りますが、軽いほど当たるとは言えません。プロ2,450人の集計(2026年12月)で上位の機種は、49〜63gに集まっています。いまより10〜15gほど軽いものから試すと、差が分かりやすく、慣れ直しも少なめです。</p></div>
+  <h3 class="faq-q">左右対称と右手用(エルゴ)、どちらがいいですか?</h3>
+  <div class="faq-a"><p>かぶせ持ちで手のひらを預けたい人は右手用、つかみ・つまみ持ちで指の位置を変えたい人は左右対称が合いやすい傾向です。どちらが当たりやすいという差はなく、VALORANT では左右対称、CS2 では右手用の DeathAdder V4 Pro も上位に入っています。</p></div>
+  <h3 class="faq-q">いま、プロに多いマウスは何ですか?</h3>
+  <div class="faq-a"><p>ProSettings の2026年12月の集計では、全タイトルのプロ2,450人のうち、G PRO X SUPERLIGHT 2 が292人、Razer Viper V4 Pro が253人、Viper V3 Pro が246人です。VALORANT だけなら Viper V4 Pro(708人中132人)、CS2 だけなら G PRO X SUPERLIGHT 2(956人中171人)がいちばん多くなっています。</p></div>
+  <h3 class="faq-q">持っているマウスが一覧にないときは?</h3>
+  <div class="faq-a"><p>大きさの近い機種を選べば、近い候補は出せます。長さ・幅・高さがメーカーから公表されていない機種(VAXEE の多く、Finalmouse の一部など)は、比べられないので入れていません。</p></div>
+
+  <h2>データについて</h2>
+  <ul>
+    <li>2026年12月27日に@N@機種を確かめました。寸法・重さ・センサーなどは、メーカーの公式ページ・公式ストア・仕様書からです。公式で読めないものは、販売店の仕様欄か発表記事の値を使い、詳細に書いています。ほかのサイトが測った値は使っていません。</li>
+    <li>こぶの位置・くびれ・すすめる持ち方は、メーカーの説明を優先し、なければレビューの言葉から拾いました。どちらなのかは詳細に出ます。見つからない機種は空けています。</li>
+    <li>このサイトで実物を測ったものではありません。手の図は、入れた長さと幅から描いた目安です。</li>
+    <li>価格は、確かめた時期と出どころを付けています。いまの価格はお店で確かめてください。</li>
+    <li>手の長さの平均は<a href="https://www.airc.aist.go.jp/dhrt/hand/data/list.html" rel="noopener" target="_blank">産総研「日本人の手の寸法データ」</a>、プロの使用人数は<a href="https://prosettings.net/gear/stats/" rel="noopener" target="_blank">ProSettings の集計</a>(2026年12月)です。</li>
+  </ul>
+  <p>マウスが決まったら、<a href="/app/aim-turn/">振り向き計算</a>で感度をそろえ、<a href="/app/pad/">マウスパッド比較</a>で机に置ける大きさを、<a href="/app/aim-test/">エイムテスト</a>で前のマウスとの差を確かめられます。軽いマウスの考え方は<a href="/archives/1501/">軽量マウスの選び方</a>もどうぞ。</p>
+</section>
+
+<script src="js/mice.js?v=@V@"></script>
+<script src="js/shape.js?v=@V@"></script>
+<script src="js/mc.js?v=@V@"></script>

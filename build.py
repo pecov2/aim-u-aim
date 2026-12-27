@@ -494,10 +494,10 @@ TOOLS = [
          lead="CPU とグラボを選ぶと、どちらが先に上限になるか(ボトルネック)、推定 fps、競技 FPS で狙える Hz、必要な電源の目安がわかります。GPU 48 種・CPU 30 種の性能表つき。",
          desc="CPU とグラボの組み合わせから、ボトルネック・推定 fps・競技 FPS で狙える Hz・電源容量の目安を表示。乗り換え候補と GPU・CPU の性能表も。",
          words=["CPU", "GPU", "グラボ", "グラフィックボード", "ボトルネック", "電源", "RTX", "Ryzen", "Core"]),
-    dict(key="mc", name="マウス比較(形・スペック・似たマウス)", en="MOUSE COMPARE", url="/app/mouse-compare/", page="mouse-compare", obj="mouse", color="",
-         title="マウス比較(形・サイズ・スペック・似たマウス探し)",
-         lead="ゲーミングマウスの大きさと形を重ねて比べ、重さ・センサー・ポーリングレート・スイッチなどのスペックを並べて確認できます。今のマウスに似た形の製品も探せます。",
-         desc="ゲーミングマウスの形を上から・横から・3Dで重ねて比較。重さ・センサー・DPI・ポーリングレート・スイッチを並べ、今のマウスに似た形の製品も探せます。",
+    dict(key="mc", name="マウス比較(手の大きさ・形・似たマウス)", en="MOUSE COMPARE", url="/app/mouse-compare/", page="mouse-compare", obj="mouse", color="",
+         title="ゲーミングマウス比較｜手の大きさから探す・形を重ねる・似たマウス探し",
+         lead="手の長さと持ち方から、合う大きさのマウスを約220機種の中から探せます。形を重ねて差をmmとgで読み、画面に実寸で出して、買う前に大きさを確かめられます。",
+         desc="ゲーミングマウス約220機種の大きさ・形・重さを比較。手の長さと持ち方から合う候補を出し、上・横・後ろ・3Dで重ねて差をmmで表示。似た形で軽い・安いマウス探しと、画面への実寸表示もできる無料の診断です。",
          words=["マウス", "形", "サイズ", "大きさ", "かぶせ", "つかみ", "つまみ", "軽量", "持ち方"]),
     dict(key="at", name="エイムテスト", en="AIM TEST", url="/app/aim-test/", page="aim-test", obj="crosshair", color="",
          title="エイムテスト｜ゲームと同じ感度で測れる6種目(反応速度・フリック・トラッキング)",
@@ -608,7 +608,7 @@ def tool_card(t, big=False):
 
 
 TOOL_ONE = {"turn": "ゲームが変わっても同じ振り向きにする", "mouse": "二重クリック・ホイール・Hz・DPI の故障を診断",
-            "hz": "60Hz と 240Hz の違いを目で見る", "pc": "CPU と GPU の相性・ボトルネックを確認", "mc": "形・サイズ・スペックを重ねて比べる",
+            "hz": "60Hz と 240Hz の違いを目で見る", "pc": "CPU と GPU の相性・ボトルネックを確認", "mc": "手の大きさに合うマウスを約220機種から探す",
             "at": "ゲームと同じ感度で、エイムを6種目測定", "mon": "Hz・フレーム落ち・残像をチェック", "kb": "同時押し・チャタリング・入力をテスト",
             "pad": "自分に合う滑りと止めのパッドを診断"}
 TOOL_FEATURED = ["mouse", "at"]
@@ -1116,24 +1116,30 @@ def list_page(title, kicker, lead, posts, path, desc="", sec=None):
         write(pth, page(title if i == 0 else f"{title}({i + 1}ページ目)", body, desc or lead, pth, sec=sec))
 
 
+MICE_N = {}
+# ProSettings の全タイトル集計(2026年12月、2,450人)。更新するときは mc.js の PROS と mouse-compare.html の人数・年月も直す
+MICE_PRO = {"logitech-g-pro-x-superlight-2": [1, 292], "razer-viper-v4-pro": [2, 253], "razer-viper-v3-pro": [3, 246], "logitech-g-pro-x-superlight": [4, 204],
+            "logitech-g-pro-x2-superstrike": [5, 180], "razer-deathadder-v4-pro": [6, 159], "razer-deathadder-v3-pro": [7, 68], "logitech-g-pro-x3-superstrike": [8, 56],
+            "lamzu-maya-x": [9, 39], "logitech-g-pro-wireless": [10, 37], "razer-viper-v2-pro": [11, 34], "zowie-ec2-cw": [12, 33], "zowie-ec2-dw": [13, 33], "logitech-g-pro-x-superlight-2-dex": [14, 27]}
+
+
 def build_mice():
     if not os.path.exists(os.path.join(ROOT, "data", "mice", "READY")):
         return 0
-    """data/mice/*.json(公式仕様)をまとめて、マウス比較ツールが読む JS にする。"""
-    mice = []
+    """data/mice/*.json(公式仕様)をまとめて、マウス比較ツールが読む JS にする。長さ・幅・高さがそろわない機種は出さない。"""
+    out, seen = [], set()
     for f in sorted(glob.glob(os.path.join(ROOT, "data", "mice", "*.json"))):
         for m in json.load(open(f, encoding="utf-8")):
-            if all(m.get(k) for k in ("id", "name", "brand", "length", "width", "height")):
-                mice.append(m)
-    seen, out = set(), []
-    for m in mice:
-        if m["name"].lower().startswith(m["brand"].lower() + " "):
-            m["name"] = m["name"][len(m["brand"]) + 1:]
-        if m["id"] not in seen:
-            seen.add(m["id"]); out.append(m)
-    keep = ["id", "name", "brand", "length", "width", "height", "weight", "shape", "hand", "buttons", "sensor", "dpi_max", "ips_max",
-            "polling_max", "polling_note", "switch", "switch_type", "encoder", "connection", "battery_h", "release", "url"]
-    js = "window.MiceData=" + json.dumps([{k: m.get(k) for k in keep} for m in out], ensure_ascii=False, separators=(",", ":")) + ";\n"
+            if all(m.get(k) for k in ("id", "name", "brand", "length", "width", "height")) and m["id"] not in seen:
+                if m["name"].lower().startswith(m["brand"].lower() + " "):
+                    m["name"] = m["name"][len(m["brand"]) + 1:]
+                m["pro"] = MICE_PRO.get(m["id"])
+                seen.add(m["id"]); out.append(m)
+    keep = ["id", "name", "brand", "q", "length", "width", "height", "grip_w", "dims_ja", "weight", "shape", "hand", "hump", "hump_ja", "hump_src", "waist", "grip", "grip_src", "hand_ja",
+            "buttons", "sensor", "dpi_max", "ips_max", "accel_g", "polling_max", "polling_note", "switch", "encoder", "connection", "battery_h", "battery_note", "charge_ja",
+            "release", "status", "status_ja", "successor", "jp", "price", "note_ja", "basis", "pro", "url"]
+    js = "window.MiceData=" + json.dumps([{k: m[k] for k in keep if m.get(k) is not None} for m in out], ensure_ascii=False, separators=(",", ":")) + ";\n"
+    MICE_N["n"] = len(out)
     os.makedirs(os.path.join(ROOT, "app", "mouse-compare", "js"), exist_ok=True)
     open(os.path.join(ROOT, "app", "mouse-compare", "js", "mice.js"), "w", encoding="utf-8").write(js)
     return len(out)
@@ -1174,6 +1180,10 @@ def app_page(t, posts):
     if t["key"] == "mouse":
         base = os.path.join(ROOT, "app", "mouse")
         inner = inner.replace("@V@", hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("mouse.css", "js/core.js", "js/page.js"))).hexdigest()[:8])
+    if t["key"] == "mc":
+        base = os.path.join(ROOT, "app", "mouse-compare")
+        ver = hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("mc.css", "js/mice.js", "js/shape.js", "js/mc.js"))).hexdigest()[:8]
+        inner = inner.replace("@V@", ver).replace("@N@", str(MICE_N["n"]))
     rel = sorted(posts, key=lambda p: -tool_scores(p["_md"])[t["key"]])[:4]
     other = [o for o in TOOLS if o is not t]
     body = f"""<section class="app-head"><div class="in app-head-in">

@@ -1,0 +1,199 @@
+<link rel="stylesheet" href="kc.css?v=@V@">
+<nav class="kx-jump google-anno-skip" aria-label="このページの中"><a href="#diag">合うものを探す</a><a href="#press">深さを試す</a><a href="#compareTop">3台を比べる</a><a href="#laySec">大きさと配列</a><a href="#mapSec">横幅と価格の地図</a><a href="#listSec">一覧</a></nav>
+
+<section class="app-sec google-anno-skip" id="diag">
+  <h2>合うキーボードを探す</h2>
+  <div class="kx-two">
+    <form class="kx-form" id="kxForm" onsubmit="return false">
+      <fieldset class="wide"><legend>おもに遊ぶもの</legend>
+        <div class="kx-seg three">
+          <label><input type="radio" name="game" value="stop"><span>止まって撃つ FPS<small>VALORANT・CS2 など</small></span></label>
+          <label><input type="radio" name="game" value="move"><span>動きながら撃つ FPS<small>Apex・OW2・フォートナイトなど</small></span></label>
+          <label><input type="radio" name="game" value="other"><span>そのほか<small>RPG・MMO・ふだん使い</small></span></label>
+        </div>
+      </fieldset>
+      <fieldset class="wide"><legend>単独で押したいキー<small>選んだキーがある大きさだけを出します</small></legend>
+        <div class="kx-seg three keys">
+          <label><input type="checkbox" name="need" value="a"><span><i>←↑↓→</i>矢印</span></label>
+          <label><input type="checkbox" name="need" value="f"><span><i>F1–12</i>ファンクション</span></label>
+          <label><input type="checkbox" name="need" value="n"><span><i>7 8 9</i>テンキー</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="wide"><legend>机とマウスの振り幅<small id="turnN"></small></legend>
+        <div class="kx-rng"><label for="desk">机の使える幅</label><input type="range" id="deskR" min="50" max="180" step="1" aria-label="机の使える幅(つまみ)"><span class="kx-num"><input type="number" id="desk" min="50" max="180" step="1" inputmode="decimal"><em>cm</em></span>
+        <label for="turn">振り向き<small>cm/360°</small></label><input type="range" id="turnR" min="10" max="120" step="0.5" aria-label="振り向き(つまみ)"><span class="kx-num"><input type="number" id="turn" min="10" max="120" step="0.1" inputmode="decimal"><em>cm</em></span></div>
+      </fieldset>
+      <fieldset><legend>配列</legend>
+        <div class="kx-seg"><label><input type="radio" name="lay" value="any"><span>どちらでも</span></label><label><input type="radio" name="lay" value="jis"><span>日本語</span></label><label><input type="radio" name="lay" value="ansi"><span>英語</span></label></div>
+      </fieldset>
+      <fieldset><legend>ラピッドトリガー<small><a href="#press">どう違う?</a></small></legend>
+        <div class="kx-seg"><label><input type="radio" name="rt" value="must"><span>必要</span></label><label><input type="radio" name="rt" value="like"><span>あれば</span></label><label><input type="radio" name="rt" value="no"><span>いらない</span></label></div>
+      </fieldset>
+      <details class="wide kx-morec" id="moreC" open><summary>接続・薄さ・価格・いまのキーボード</summary><div>
+        <fieldset><legend>接続</legend>
+          <div class="kx-seg"><label><input type="radio" name="conn" value="any"><span>どれでも</span></label><label><input type="radio" name="conn" value="wl"><span>無線</span></label><label><input type="radio" name="conn" value="wired"><span>有線だけ</span></label></div>
+        </fieldset>
+        <fieldset><legend>価格</legend><select id="fYen" aria-label="価格"><option value="any">気にしない</option><option value="10000">1万円以下</option><option value="15000">1万5千円以下</option><option value="20000">2万円以下</option><option value="30000">3万円以下</option></select></fieldset>
+        <fieldset class="wide"><legend>いま使っているキーボード<small>選ぶと、机の図に点線で重ねます</small></legend><select id="fCur" aria-label="いま使っているキーボード"></select></fieldset>
+        <div class="wide kx-chks"><label class="kx-chk"><input type="checkbox" id="fSlim"><span>高さ30mm以下の薄いものだけ</span></label><label class="kx-chk"><input type="checkbox" id="fJp"><span>日本の公式ストア・代理店・量販店で扱いのあるものだけ</span></label></div>
+      </div></details>
+    </form>
+    <div class="kx-res" aria-live="polite">
+      <p class="kx-res-t" id="kxTgt"></p>
+      <div class="kx-fig" id="kxFig"></div>
+      <p class="kx-fig-t" id="kxFigT"></p>
+      <div class="kx-q" id="kxQ"></div>
+      <a class="kx-res-a" href="#picks">理由とお店を見る ↓</a>
+    </div>
+  </div>
+</section>
+
+<section class="app-sec google-anno-skip" id="picks">
+  <div class="kx-hd"><h2>あなたの候補 <small id="kxN"></small></h2><button type="button" class="kx-b" id="shareD">この条件のリンクをコピー</button></div>
+  <ol class="kx-rank" id="kxMain"></ol>
+  <p class="small">図の点線は、一般的なテンキーつきの大きさ(幅 約44cm)です。オレンジは移動キーの WASD、下の帯はキーの深さ(0〜4.2mm)のうち作動点を置ける範囲です。</p>
+  <div id="kxAltW"><h3>ここを変えるなら</h3><ul class="kx-alt" id="kxAlt"></ul></div>
+  <details class="kx-how"><summary>候補の選び方(計算のしかた)</summary>
+    <p>まず、条件に合わない機種を外します。残ったものに、マウスを動かせる幅、ラピッドトリガーの有無、プロの使用人数、8000Hz への対応、価格、日本での買いやすさで点をつけ、点のよい順に、メーカーが重ならないように3台を選びます。どれをどれだけ重く見るかは、このサイトが決めたものです。「止まって撃つ FPS」を選ぶと、ラピッドトリガーをいちばん重く見ます。</p>
+    <p>マウスを動かせる幅は、机の幅から、キーボードの横幅と、すきま 20mm、マウス自体の幅 65mm を引いた値です。キーボードを机の左端に、まっすぐ置いた場合で計算しています。</p>
+    <p>広告かどうかは順番に使っていません。打ち心地と音は、メーカーの公表値では比べられないので、点に入れていません。</p>
+  </details>
+</section>
+
+<section class="app-sec kx-lab google-anno-skip" id="press">
+  <p class="kx-kick">KEY TRAVEL LAB</p>
+  <h2>同じ指の動きで、入力はこんなに変わる</h2>
+  <p class="kx-lead">キーの深さは約4mm。そのどこでオンになり、どこでオフになるかが方式で違います。場面を選ぶか、左のキーを下に引いて自分で押してみてください。</p>
+  <div class="kx-labb">
+    <div class="kx-seg dk" id="kxSc" role="group" aria-label="場面"><button type="button" data-v="stop" aria-pressed="true">押して、離す<small>ストッピング</small></button><button type="button" data-v="tap" aria-pressed="false">細かく連打する<small>上げきらない</small></button><button type="button" data-v="rest" aria-pressed="false">指を置いておく<small>誤入力</small></button></div>
+    <div class="kx-seg dk s" id="kxSp" role="group" aria-label="指の速さ"><button type="button" data-v="slow" aria-pressed="false">ゆっくり</button><button type="button" data-v="mid" aria-pressed="true">ふつうの速さ</button><button type="button" data-v="fast" aria-pressed="false">速い</button></div>
+    <button type="button" class="kx-play" id="kxPlay">ゆっくり再生</button>
+  </div>
+  <div class="kx-labg">
+    <div class="kx-keyw"><div class="kx-key" id="kxKey" role="img" aria-label="キーの断面図。下に引くと自分で押せます"></div><p>キーを下に引くと、自分で押せます。オレンジが磁石、点線がいまの作動点です</p></div>
+    <div class="kx-chart" id="kxChart"></div>
+    <ul class="kx-lanes" id="kxLanes"></ul>
+  </div>
+  <p class="kx-say" id="kxSay" aria-live="polite"></p>
+  <div class="kx-ctl">
+    <label>機種の範囲で試す<select id="lM" aria-label="機種の範囲で試す"></select></label>
+    <label>作動点 <b><span id="lActT"></span>mm</b><small>押したときに入る深さ(B と C)</small><input type="range" id="lAct" min="0.1" max="3.8" step="0.05"></label>
+    <label>ラピッドトリガーの感度 <b><span id="lRtT"></span>mm</b><small>これだけ戻すと切れる(C)</small><input type="range" id="lRt" min="0.01" max="2" step="0.01"></label>
+  </div>
+  <div class="kx-effw"><h3>では、どの数字がどれだけ効くのか<small>深さ 4mm のキーで、1つだけ変えたとき</small></h3><ul class="kx-eff" id="kxEff"></ul>
+  <p>大きいのは、ラピッドトリガーがあるかどうかです。「0.01mm 対応」や「8000Hz」は、あってもよい上乗せで、それだけを理由に高いほうを選ぶほどの差にはなりません。</p></div>
+  <p class="kx-fine">指の速さは仮の値で(ふつう=4mm を上げるのに 70ms)、メカニカルは作動点 2.0mm、戻りの点はその 0.2mm 上としています。A はいつも深さ 4mm のキーです。機種を選んだとき、深さの記載がないものは仮の深さで計算します。実際の製品を測ったものではありません。</p>
+</section>
+
+<section class="app-sec google-anno-skip" id="compareTop">
+  <div class="kx-hd"><h2>3台を同じ縮尺で比べる</h2><button type="button" class="kx-b" id="shareC">この比較のリンクをコピー</button></div>
+  <div class="kx-pick">
+    <label><i style="background:#17181C"></i><select id="k0" aria-label="キーボード1"></select></label>
+    <label><i style="background:#FF5A1F"></i><select id="k1" aria-label="キーボード2"></select></label>
+    <label><i style="background:#1F6FEB"></i><select id="k2" aria-label="キーボード3"></select></label>
+  </div>
+  <div class="kx-ovw">
+    <div class="kx-stage">
+      <div class="kx-bar">
+        <div class="kx-tabs" id="viewTabs" role="group" aria-label="見かた"><button type="button" data-v="stack" aria-pressed="true">並べる</button><button type="button" data-v="over" aria-pressed="false">重ねる</button><button type="button" data-v="depth" aria-pressed="false">キーの深さ</button></div>
+        <div class="kx-tabs s" id="kxAl" role="group" aria-label="そろえる位置" hidden><button type="button" data-a="left" aria-pressed="true">左手前でそろえる</button><button type="button" data-a="wasd" aria-pressed="false">W キーでそろえる</button></div>
+      </div>
+      <div class="kx-view" id="kxView"></div>
+      <p class="kx-cap" id="kxCap"></p>
+    </div>
+    <ul class="kx-lg" id="kxLg" aria-live="polite"></ul>
+  </div>
+  <p class="small">公表されている横幅と奥行きの中に、その大きさの一般的なキーの並びを置いた<b>簡単な図</b>です。外形の大きさの違いはそのまま比べられますが、キーの細かい並びは実物と違うことがあります。</p>
+  <div class="kx-hd kx-sp1"><h3>仕様を並べる</h3><label class="kx-chk"><input type="checkbox" id="kxOnly"><span>同じ値の行をかくす</span></label></div>
+  <div class="kx-cmpw" id="kxTable"></div>
+  <p class="small">オレンジの丸は違いのある行です。「—」は公式に確認できなかった項目です。お店へのリンクは広告(アフィリエイト)です。</p>
+</section>
+
+<section class="app-sec google-anno-skip" id="laySec">
+  <h2>大きさと配列で、何のキーがなくなるか</h2>
+  <div class="kx-laybar">
+    <div class="kx-tabs" id="laySize" role="group" aria-label="大きさ"><button type="button" data-v="60" aria-pressed="false">60%</button><button type="button" data-v="65" aria-pressed="false">65%</button><button type="button" data-v="75" aria-pressed="true">75%</button><button type="button" data-v="tkl" aria-pressed="false">テンキーレス</button><button type="button" data-v="full" aria-pressed="false">テンキーつき</button></div>
+    <div class="kx-tabs" id="layKind" role="group" aria-label="配列"><button type="button" data-v="jis" aria-pressed="true">日本語配列</button><button type="button" data-v="ansi" aria-pressed="false">英語配列</button></div>
+  </div>
+  <div class="kx-lay" id="kxLay"></div>
+  <ul class="kx-key2"><li><i class="w"></i>移動キー</li><li id="kxJpK"><i class="jp"></i>日本語配列だけのキー</li><li><i class="arw"></i>矢印・移動用のキー</li></ul>
+  <dl class="kx-layt" id="kxLayT"></dl>
+</section>
+
+<section class="app-sec google-anno-skip" id="mapSec">
+  <h2>横幅と価格の地図</h2>
+  <p class="kx-lead">1つの点が1機種です。左へ行くほどマウスの場所が広く、下へ行くほど安くなります。番号つきが、いまの条件の候補です。</p>
+  <ul class="kx-key"><li><i class="rt"></i>ラピッドトリガーあり</li><li><i class="no"></i>なし・未確認</li><li><i class="old"></i>発売時などの価格</li></ul>
+  <div class="kx-mapv" id="mapV"></div>
+  <p class="small" id="mapO"></p>
+</section>
+
+<section class="app-sec google-anno-skip" id="listSec">
+  <h2>一覧から探す</h2>
+  <div class="kx-filters">
+    <div class="kx-f1"><input type="search" id="lQ" placeholder="名前で探す(例: ハンツマン、Wooting、INZONE)" aria-label="名前で探す"><select id="lBrand" aria-label="メーカー"></select><select id="lSize" aria-label="大きさ"><option value="">大きさすべて</option><option value="60">60%</option><option value="65">65%</option><option value="75">75%</option><option value="tkl">テンキーレス</option><option value="full">テンキーつき</option><option value="pad">左手用パッド</option></select><select id="lLay" aria-label="配列"><option value="">配列すべて</option><option value="jis">日本語配列がある</option><option value="ansi">英語配列がある</option></select><select id="lSw" aria-label="スイッチ"><option value="">スイッチすべて</option><option value="analog">深さが分かる方式(磁気など)</option><option value="mechanical">メカニカル</option><option value="optical">光学(オンとオフだけ)</option><option value="capacitive">静電容量</option><option value="membrane">メンブレン</option></select><select id="lBuy" aria-label="販売"><option value="1">日本で扱いがある</option><option value="2">海外通販も含める</option><option value="">終了した機種も含める</option></select></div>
+    <div class="chips" id="lSet"><button type="button" data-v="" aria-pressed="true">すべて</button><button type="button" data-v="rt" aria-pressed="false">ラピッドトリガー</button><button type="button" data-v="pro" aria-pressed="false">プロの使用が多い</button><button type="button" data-v="cheap" aria-pressed="false">1万円以下</button><button type="button" data-v="wl" aria-pressed="false">無線</button><button type="button" data-v="slim" aria-pressed="false">薄い(30mm以下)</button><button type="button" data-v="hz" aria-pressed="false">8000Hz 以上</button><button type="button" data-v="hot" aria-pressed="false">スイッチ交換できる</button><button type="button" data-v="neo" aria-pressed="false">2026年の新作</button></div>
+    <div class="kx-cnt"><p id="kxCount" aria-live="polite"></p><label>並び順<select id="lSort"><option value="pop">プロの使用が多い順・新しい順</option><option value="price">安い順</option><option value="narrow">横幅が短い順</option><option value="low">背が低い順</option><option value="light">軽い順</option><option value="neo">新しい順</option></select></label></div>
+  </div>
+  <div class="kx-cards" id="kxCards"></div>
+  <button type="button" class="kx-more" id="kxMore" hidden></button>
+</section>
+
+<section class="about prose">
+  <h2>FPS のキーボードは、この順に決めると迷わない</h2>
+  <ol>
+    <li><b>大きさ。</b>テンキーつきからテンキーレスにすると横幅は約8cm、60% にすると約14cm 短くなり、そのぶんマウスを広く振れます。振り向きが 40cm なら、180° は 20cm です。机の幅が足りない人ほど、スイッチより先に大きさが効きます。</li>
+    <li><b>ラピッドトリガーがあるか。</b>止まって撃つゲームなら、ここがいちばん差の出る機能です。キーを少し戻しただけで入力が切れるので、早く止まれます。</li>
+    <li><b>配列。</b>磁気スイッチの機種は、英語配列だけのものが多くあります。文章も打つなら、日本語配列があるかを先に見ておくと、あとで困りません。</li>
+    <li><b>価格と買いやすさ。</b>ラピッドトリガーつきは、7千円前後から6万円台まであります。値段の差は、ケースの素材、打ち心地、無線、ソフトの使いやすさに出ることが多く、機能の有無とは一致しません。</li>
+  </ol>
+
+  <h2>カタログの数字の読みかた</h2>
+  <ul>
+    <li><b>「0.001mm」は、ほとんどが設定の刻みか分解能。</b>指やキーの軸のぶれのほうがずっと大きいので、0.1mm まで下げられれば、実用では困りません。小さくしすぎると、押しっぱなしのつもりでも途切れることがあります。</li>
+    <li><b>「8000Hz」で縮むのは、平均で約0.4ms。</b>1000Hz なら最大 1ms だった待ち時間が、最大 0.125ms になります。悪いことではありませんが、PC の負荷は少し増えます。</li>
+    <li><b>「遅延 0.125ms」は、ポーリングの間隔だけを指すことがある。</b>キーを押してから届くまで全部の時間とは限りません。メーカーごとに測り方が違うので、数字どうしは比べられません。</li>
+    <li><b>作動点を浅くするだけでは、止まるのは早くならない。</b>浅い所でオンになるぶん、離すときも浅い所まで戻さないと切れません。上の実験台で B を見ると分かります。</li>
+    <li><b>SOCD(Snap Tap など)は、ゲームのルールを先に見る。</b>CS2 の公式サーバーでは、使うとキックの対象です。<a href="/archives/2791/">ゲーム別のルールと切り方</a>にまとめています。</li>
+  </ul>
+
+  <h2>日本語配列と英語配列、ゲームで違いはある?</h2>
+  <p>WASD やその周りの並びは同じなので、移動や武器の切り替えに差はありません。違うのは次の4つです。</p>
+  <ul>
+    <li><b>スペースバーの長さ。</b>日本語配列は左右に「無変換」「変換」が入るぶん短くなります。親指がどこに来るかで、押しやすさが変わります。</li>
+    <li><b>「半角/全角」キー。</b>日本語配列では 1 の左にあり、ゲーム中に当たると日本語入力に切り替わることがあります。使わない機能なら、キーボードのソフトで無効にできます。</li>
+    <li><b>記号の場所と Enter の形。</b>英語配列にすると、@ や括弧の位置が変わります。</li>
+    <li><b>選べる数。</b>この一覧では、日本で買えるラピッドトリガー対応機のうち、日本語配列を確かめられたのは @JIS@ 機種、英語配列は @ANSI@ 機種でした。</li>
+  </ul>
+  <p>英語配列を日本語の Windows につなぐと、刻印と違う記号が出ることがあります。「設定」→「時刻と言語」→「言語と地域」の日本語のオプションから、キーボードレイアウトを「英語キーボード(101/102 キー)」に変えて、再起動すると直ります。</p>
+
+  <h2>よくある質問</h2>
+  <h3 class="faq-q">ラピッドトリガーは、本当に必要ですか?</h3>
+  <div class="faq-a"><p>VALORANT や CS2 のように、止まってから撃つゲームでは効きやすい機能です。このページの計算では、ふつうの速さで指を上げたとき、2.0mm 固定のメカニカルより約30ms早く入力が切れます。動きながら撃つゲームやふだん使いが中心なら、大きさや打ち心地を優先しても困りません。</p></div>
+  <h3 class="faq-q">プロに多いキーボードは何ですか?</h3>
+  <div class="faq-a"><p>ProSettings の集計(2026年12月、全タイトル)では、Wooting 80HE+ が414人でいちばん多く、Razer Huntsman V3 Pro TKL が337人、Wooting 60HE+ が221人、60HE v2 が187人と続きます。80HE+ は2026年9月に予約が始まったばかりなので、この人数には初代 80HE の使用者も含まれているとみられます。上位はどれも、ラピッドトリガーのある機種です。</p></div>
+  <h3 class="faq-q">日本語配列でラピッドトリガーのあるキーボードはありますか?</h3>
+  <div class="faq-a"><p>あります。Razer Huntsman V3 Pro、ロジクール PRO X TKL RAPID、SteelSeries Apex Pro、REALFORCE GX1、ソニー INZONE KBD-H75、ZENAIM、Pulsar PCMK 3 HE などです。1万円以下では、RACEN MagSwift や MonsGeek FUN60 Pro SP の日本語配列版があります。上の一覧で「日本語配列がある」と「ラピッドトリガー」を選ぶと全部出ます。</p></div>
+  <h3 class="faq-q">60% と 65%、FPS にはどちらがいいですか?</h3>
+  <div class="faq-a"><p>横幅の差は1〜2cmほどで、マウスの場所はほとんど変わりません。ふだんも使うなら、矢印キーのある 65% のほうが困りにくくなります。F1〜F12 をゲームで使うなら、75% かテンキーレスを選んでください。</p></div>
+  <h3 class="faq-q">無線のキーボードは遅れますか?</h3>
+  <div class="faq-a"><p>2.4GHz のドングルでつなぐ方式なら、ゲーム用に設計された機種で大きな差は出にくくなっています。Bluetooth はポーリングが 125Hz に下がる機種があり、FPS には向きません。無線で 8000Hz が出る機種と、有線のときだけの機種があるので、仕様表の「ポーリング」の注意を見てください。</p></div>
+  <h3 class="faq-q">ラピッドトリガーの設定は、何mmから始めればいいですか?</h3>
+  <div class="faq-a"><p>移動キー(WASD)は、作動点 0.5〜1.0mm、感度 0.1〜0.3mm から始めるのが目安です。指を置いているだけで動くなら作動点を深く、押しっぱなしで途切れるなら感度の数字を大きくします。この値はこのサイトの目安で、キーボードと指の置きかたで変わります。</p></div>
+
+  <h2>データについて</h2>
+  <ul>
+    <li>2026年12月27日に@N@機種の仕様を集めました。大きさ・重さ・作動点などは、メーカーの公式ページ・公式ストア・公式サポート・国内代理店からです。公式で読めないもの(Razer の多く、ロジクールと SteelSeries の一部など)は、販売店の仕様欄か発表記事の値を使い、詳細に書いています。ほかのサイトが測った値は使っていません。</li>
+    <li>確かめられなかった項目は「—」か「公式に確認できず」にしています。とくに、ラピッドトリガーの最小の感度とキーの深さは、書いていないメーカーが多くあります。</li>
+    <li>このサイトで実物を測ったり、打ち比べたりしたものではありません。打ち心地と音は、店頭で確かめるのがいちばん確実です。</li>
+    <li>価格は、確かめた時期と出どころを付けています。発売時の価格しか読めなかった機種もあるので、いまの価格はお店で確かめてください。</li>
+    <li>プロの使用人数は <a href="https://prosettings.net/gear/stats/" rel="noopener" target="_blank">ProSettings の集計</a>(2026年12月)です。</li>
+  </ul>
+  <p>手元のキーボードの同時押しやチャタリングは<a href="/app/keyboard/">キーボード診断</a>で、マウスは<a href="/app/mouse-compare/">マウス比較</a>、机に置くパッドは<a href="/app/pad/">マウスパッド比較</a>で選べます。@SIB@小さいキーボードの選び方は<a href="/archives/1687/">60%・65% の記事</a>もどうぞ。</p>
+</section>
+
+<script src="/app/aim-turn/js/calc.js?v=20261227c"></script>
+<script src="js/data.js?v=@V@"></script>
+<script src="js/board.js?v=@V@"></script>
+<script src="js/travel.js?v=@V@"></script>
+<script src="js/kc.js?v=@V@"></script>

@@ -529,6 +529,11 @@ TOOLS = [
          lead="使う機械を選ぶと、つながるヘッドセットだけが棚に残ります。重さ、電池、スマホの通話を一緒に聞けるかでしぼり、3台まで並べて比べられます。ゲーム用イヤホンも入れて@N@機種。",
          desc="ゲーミングヘッドセット・ゲーム用イヤホン@N@機種を比較。PC・PS5・Xbox・Switch・スマホのどれに、2.4GHz・Bluetooth・USB・3.5mmのどれでつながるかを公式情報で確かめ、重さ・電池・マイク・価格でしぼれる無料の比較表です。",
          words=["ヘッドセット", "ヘッドホン", "イヤホン", "サウンド", "マイク", "足音", "ボイスチャット", "密閉型", "開放型", "Bluetooth", "サラウンド"]),
+    dict(key="kc", name="キーボード比較(ラピトリ・大きさ・配列)", h1='キーボード比較<small class="kx-h1">ラピッドトリガー・大きさ・日本語配列</small>', en="KEYBOARD COMPARE", url="/app/keyboard-compare/", page="keyboard-compare", obj="keyboard", color="",
+         title="ゲーミングキーボード比較｜ラピッドトリガー・大きさ・日本語配列で選ぶ@N@機種",
+         lead="ほしいキーと机の幅から、合うキーボードを@N@機種の中から探せます。マウスが何cm広く振れるか、作動点とラピッドトリガーで入力が何ms変わるかを、図で確かめて選べます。",
+         desc="ゲーミングキーボード@N@機種を、横幅・ラピッドトリガー・作動点・日本語配列と英語配列・価格で比較。机でマウスを振れる幅を計算し、3台を同じ縮尺で並べ、キーの深さと入力の速さの違いを試せる無料の診断です。",
+         words=["キーボード", "ラピッドトリガー", "磁気スイッチ", "アクチュエーション", "テンキーレス", "60%", "日本語配列", "英語配列", "SOCD"]),
     dict(key="mix", name="ミックスアンプ比較(配線図・対応機種)", h1='ミックスアンプ比較<small class="ma-h1">配線図つき・PS5 / Switch / Xbox / PC 対応表</small>', en="MIXAMP", url="/app/mixamp-compare/", page="mixamp-compare", obj="mixamp", color="",
          title="ミックスアンプ比較｜PS5・PS4・Switch・Xbox・PCのつなぎ方を配線図で(要らない場合も)",
          lead="遊ぶ機種とヘッドセット、話す相手を選ぶと、そもそも要るか、どれを、どのケーブルでつなぐかを配線図で出します。ミックスアンプとゲーム用DAC、ミキサー@N@機種の対応表つき。",
@@ -606,7 +611,7 @@ def partners_box(title="ラグ・Ping が気になるなら、経路を変える
 
 
 # データを確かめ終える(data/<dir>/READY ができる)まで、そのツールは出さない
-_GATED = {"hs": "headsets", "mc": "mice", "mix": "mixamp", "pad": "pads", "mcmp": "monitors"}
+_GATED = {"hs": "headsets", "mc": "mice", "kc": "keyboards", "mix": "mixamp", "pad": "pads", "mcmp": "monitors"}
 TOOLS = [t for t in TOOLS if t["key"] not in _GATED or os.environ.get("PREVIEW_TOOLS")
          or os.path.exists(os.path.join(ROOT, "data", _GATED[t["key"]], "READY"))]
 
@@ -622,7 +627,7 @@ def tool_card(t, big=False):
             f'<span class="tool-d">{esc(t["desc"])}</span><span class="tool-go">無料で使う →</span></span></a>')
 
 
-TOOL_ONE = {"hs": "使う機械につながるヘッドセットだけを残す", "mix": "つなぎ方を配線図で。要らない場合も分かる", "turn": "ゲームが変わっても同じ振り向きにする", "mouse": "二重クリック・ホイール・Hz・DPI の故障を診断",
+TOOL_ONE = {"kc": "ラピトリ・横幅・配列で、合う1台を探す", "hs": "使う機械につながるヘッドセットだけを残す", "mix": "つなぎ方を配線図で。要らない場合も分かる", "turn": "ゲームが変わっても同じ振り向きにする", "mouse": "二重クリック・ホイール・Hz・DPI の故障を診断",
             "hz": "60Hz と 240Hz の違いを目で見る", "pc": "CPU と GPU の相性・ボトルネックを確認", "mc": "手の大きさに合うマウスを約220機種から探す",
             "at": "ゲームと同じ感度で、エイムを6種目測定", "mon": "Hz・フレーム落ち・残像をチェック", "mcmp": "敵の見え方と Hz で、約300機種から選ぶ", "kb": "同時押し・チャタリング・入力をテスト",
             "pad": "自分に合う滑りと止めのパッドを診断"}
@@ -1262,6 +1267,34 @@ def build_monitors():
     return len(out)
 
 
+KB_N = {}
+# ProSettings の全タイトル集計(2026年12月、2,450人)。更新するときは kc.js の PROS と keyboard-compare.html の人数・年月も直す
+KB_PRO = {"wooting-80he-plus": [1, 414, "集計の表記は 80HE+。初代 80HE も含むとみられる"], "wooting-80he": [1, 414, "集計の表記は 80HE+。初代 80HE も含むとみられる"], "razer-huntsman-v3-pro-tenkeyless": [2, 337], "wooting-60he-plus": [3, 221],
+          "wooting-60he-v2": [4, 187], "razer-huntsman-v3-pro-mini": [5, 81], "logicool-pro-x-tkl-rapid": [7, 63], "asus-rog-falchion-ace-75-he": [9, 51], "logicool-pro-x-tkl-lightspeed": [10, 49],
+          "razer-huntsman-v3-pro": [11, 38], "steelseries-apex-pro-tkl-gen-3": [13, 32], "logicool-pro-x2-rapid": [14, 30], "logicool-pro-keyboard": [15, 27]}
+
+
+def build_keyboards():
+    """data/keyboards/*.json(公式仕様)をまとめて、キーボード比較が読む JS にする。決まりは data/keyboards/SCHEMA.md。"""
+    base = os.path.join(ROOT, "data", "keyboards")
+    if not os.path.exists(os.path.join(base, "READY")):
+        return 0
+    out = [m for f in sorted(glob.glob(os.path.join(base, "*.json"))) for m in json.load(open(f, encoding="utf-8")) if m.get("width")]
+    if len({m["id"] for m in out}) != len(out):
+        raise SystemExit("data/keyboards: id が重なっています")
+    for m in out:
+        m["pro"] = KB_PRO.get(m["id"])
+    js = "window.KbData=" + json.dumps([{k: v for k, v in m.items() if v not in (None, "", [], {}) and k not in ("sources",)} for m in out], ensure_ascii=False, separators=(",", ":")) + ";\n"
+    rt = [m for m in out if m.get("rt") and not m.get("rt_part") and m["status"] != "ended" and m.get("jp") in ("official", "retail") and m["size"] != "pad"]
+    KB_N.update(n=len(out), jis=sum("jis" in m["layouts"] for m in rt), ansi=sum("ansi" in m["layouts"] for m in rt))
+    for t in TOOLS:
+        if t["key"] == "kc":
+            for k in ("title", "lead", "desc"):
+                t[k] = t[k].replace("@N@", str(len(out)))
+    open(os.path.join(ROOT, "app", "keyboard-compare", "js", "data.js"), "w", encoding="utf-8").write(js)
+    return len(out)
+
+
 def app_page(t, posts):
     """ツールのページ(/app/<name>/)。中身は content/apps/<name>.html、動きは app/<name>/js/ の JavaScript。"""
     inner = open(os.path.join(ROOT, "content", "apps", t["page"] + ".html"), encoding="utf-8").read()
@@ -1280,6 +1313,12 @@ def app_page(t, posts):
         base = os.path.join(ROOT, "app", "headset-compare")
         ver = hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("hs.css", "js/data.js", "js/draw.js", "js/hs.js"))).hexdigest()[:8]
         inner = inner.replace("@V@", ver).replace("@N@", str(HS_N["n"]))
+    if t["key"] == "kc":
+        base = os.path.join(ROOT, "app", "keyboard-compare")
+        ver = hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("kc.css", "js/data.js", "js/board.js", "js/travel.js", "js/kc.js"))).hexdigest()[:8]
+        sib = [o for o in TOOLS if o["page"] in ("monitor-compare", "headset-compare", "mixamp-compare")]  # 公開済みの仲間のページだけにリンクする
+        inner = inner.replace("@V@", ver).replace("@N@", str(KB_N["n"])).replace("@JIS@", str(KB_N["jis"])).replace("@ANSI@", str(KB_N["ansi"]))
+        inner = inner.replace("@SIB@", "ほかに、" + "、".join(f'<a href="{o["url"]}">{esc(o["name"].split("(")[0])}</a>' for o in sib) + "もあります。" if sib else "")
     if t["key"] == "mix":
         base = os.path.join(ROOT, "app", "mixamp-compare")
         ver = hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("ma.css", "js/data.js", "js/wire.js", "js/ma.js", "js/knob.js"))).hexdigest()[:8]
@@ -1508,6 +1547,7 @@ def build():
     posts = load_posts()
     build_headsets()
     build_monitors()   # 同じく、機種数をツールの紹介文に入れる
+    build_keyboards()
     build_mixamp()   # 台数をツールの紹介文に入れるので、最初に呼ぶ
     by_id = {p["id"]: p for p in posts}
     ACTIVE.clear()

@@ -225,6 +225,7 @@
   }
 
   /* ---------- メーカー別の並び ---------- */
+  var mapAll = false;
   function mapView() {
     var br = {}, order = [];
     FAMS.forEach(function (f) {
@@ -247,9 +248,10 @@
       });
       return h;
     };
-    var row = function (name, bs) { var h = '<tr><th scope="row">' + esc(name) + '</th>'; for (var s = 1; s <= 5; s++) h += '<td data-s="' + STEP[s] + '">' + cell(bs, s) + '</td>'; return h + '</tr>'; };
+    var row = function (name, bs, more) { var h = '<tr' + (more ? ' class="more"' : '') + '><th scope="row">' + esc(name) + '</th>'; for (var s = 1; s <= 5; s++) h += '<td data-s="' + STEP[s] + '">' + cell(bs, s) + '</td>'; return h + '</tr>'; };
     var hd = '<tr><th></th>'; for (var s = 1; s <= 5; s++) hd += '<th scope="col"><span>' + s + '</span>' + STEP[s] + '</th>';
-    $('mapView').innerHTML = '<table class="pm-map"><thead>' + hd + '</tr></thead><tbody>' + most.map(function (b) { return row(b, [b]); }).join('') + (few.length ? row('そのほか', few) : '') + '</tbody></table>';
+    $('mapView').innerHTML = '<table class="pm-map"><thead>' + hd + '</tr></thead><tbody>' + most.map(function (b, i) { return row(b, [b], !mapAll && i > 4); }).join('') + (few.length ? row('そのほか', few, !mapAll) : '') + '</tbody></table>';
+    $('mapMore').hidden = mapAll; $('mapMore').textContent = 'ほかの ' + (order.length - 5) + ' メーカーも表示';
     paintMap();
   }
 
@@ -348,9 +350,9 @@
     var mw = 50, md = 45; sel.forEach(function (s) { mw = Math.max(mw, s.z.w / 10); md = Math.max(md, s.z.d / 10); }); mw = Math.ceil(mw / 10) * 10; md = Math.ceil(md / 10) * 10;
     var k = 900 / mw, g = '', H = md * k; for (var x = 0; x <= mw; x += 10) g += '<path d="M' + x * k + ' 0V' + H + '"/>'; for (var y = 0; y <= md; y += 10) g += '<path d="M0 ' + y * k + 'H900"/>';
     var ln = S.cm / 2 * k;
-    $('padSize').innerHTML = '<svg viewBox="-4 -4 908 ' + (H + 60) + '" class="pm-ov' + (mw > 70 ? ' wide' : '') + '"><g class="g">' + g + '</g>' + sel.map(function (s) {
+    $('padSize').innerHTML = '<svg viewBox="-4 -4 908 ' + (H + 78) + '" class="pm-ov' + (mw > 70 ? ' wide' : '') + '"><g class="g">' + g + '</g>' + sel.map(function (s) {
       return '<rect x="0" y="0" width="' + s.z.w / 10 * k + '" height="' + s.z.d / 10 * k + '" rx="8" fill="' + COL[s.i] + '" fill-opacity=".06" stroke="' + COL[s.i] + '" stroke-width="4"' + (s.i ? ' stroke-dasharray="' + (s.i === 1 ? '18 8' : '6 7') + '"' : '') + '/>';
-    }).join('') + (ln <= 900 ? '<path d="M0 ' + (H + 18) + 'H' + ln + 'M0 ' + (H + 8) + 'v20M' + ln + ' ' + (H + 8) + 'v20" class="tn"/><text x="4" y="' + (H + 48) + '" class="tt">180°振り向く長さ ' + nf(S.cm / 2) + 'cm</text>' : '') + '</svg>' +
+    }).join('') + (ln <= 900 ? '<path d="M0 ' + (H + 18) + 'H' + ln + 'M0 ' + (H + 8) + 'v20M' + ln + ' ' + (H + 8) + 'v20" class="tn"/><text x="4" y="' + (H + 62) + '" class="tt">180°振り向く長さ ' + nf(S.cm / 2) + 'cm</text>' : '') + '</svg>' +
       '<ul class="pm-lg">' + sel.map(function (s) { return '<li><i style="background:' + COL[s.i] + '"></i><b>' + esc(s.p.nick) + '</b>' + s.z.w / 10 + '×' + s.z.d / 10 + 'cm<small>面積 ' + nf(s.z.w * s.z.d / 100, 0) + 'cm²</small></li>'; }).join('') + '</ul>';
     var rows = [
       ['滑りの位置', function (s) { return meter(s.p) + (s.p.basis_ja ? '<small>' + esc(s.p.basis_ja) + '</small>' : ''); }, function (s) { return s.p.step; }],
@@ -423,7 +425,7 @@
     });
     $('padForm').addEventListener('input', function (e) { var k = e.target.id.replace(/R$/, ''); if (RANGE[k] && +e.target.value >= RANGE[k][0]) { put(k, e.target.value); nums(e.target); run(); } });
     $('dkPad').addEventListener('change', function () { if (!BY[this.value]) return; D = { id: this.value, z: Math.max(0, BY[this.value].sizes.indexOf((bestSize(BY[this.value]) || {}).z)), auto: false }; desk(); });
-    $('mapEnd').addEventListener('change', mapView);
+    $('mapEnd').addEventListener('change', mapView); $('mapMore').addEventListener('click', function () { mapAll = true; mapView(); });
     document.querySelectorAll('#padFilters .chips').forEach(function (c) {
       c.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; c.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); }); F[c.dataset.k] = b.dataset.v; SHOW = 12; cards(); });
     });

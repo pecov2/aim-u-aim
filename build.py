@@ -479,8 +479,10 @@ TOOLS = [
     dict(key="turn", name="振り向き計算・感度変換", en="SENSITIVITY", url="/app/aim-turn/", page="aim-turn", title="振り向き計算・感度変換ツール｜VALORANT・CS2・Apex・Marvel Rivalsの感度をcm/360で換算", lead="マウスを何cm動かすと1周回るか(cm/360)を計算し、ゲームやDPIが変わっても同じ振り向きになる感度に変換します。15のゲームとエイム練習ソフト2つに対応、入れた値はこのブラウザに保存されます。", obj="crosshair", color="#FF9BC2",
          desc="DPI とゲーム内感度から振り向き(cm/360)と eDPI を計算。VALORANT・CS2・Apex・OW2・Marvel Rivals・フォートナイト・R6S・Deadlock・Aimlabs など17タイトルの間で、同じ振り向きになる感度に変換。DPI を変えるときの感度や、測った距離から実際の DPI もわかります。",
          words=["感度", "振り向き", "cm/360", "eDPI", "DPI", "センシ", "ローセンシ", "ハイセンシ", "加速"]),
-    dict(key="mouse", name="マウス診断", en="MOUSE CHECK", url="/app/mouse/", page="mouse", title="マウス診断(ポーリングレート・チャタリング・DPI実測)", lead="ブラウザの中でマウスの状態を調べます。ポーリングレート、クリックのチャタリング、CPS、実際のDPIを測れます。データはどこにも送信されません。", obj="mouse", color="#8CCBFF",
-         desc="ブラウザだけで、ポーリングレート(Hz)・チャタリング(クリックの二重入力)・クリック速度・実際の DPI を測れます。",
+    dict(key="mouse", name="マウス診断", en="MOUSE CHECK", url="/app/mouse/", page="mouse",
+         title="マウス診断｜チャタリング・ドラッグ切れ・ホイール・ポーリングレート・DPI実測をブラウザで",
+         lead="そのマウス、故障か、設定か。二重クリック、ドラッグ切れ、ホイールの逆回転、ポーリングレート、カーソルの飛び、実際の DPI を約3分で調べ、結果を1枚の診断書にまとめます。", obj="mouse", color="#8CCBFF",
+         desc="マウスの故障をブラウザだけで無料診断。チャタリング(二重クリック)、ドラッグ切れ、ホイールの逆回転、ポーリングレート(8000Hz対応)、カーソルの飛び、DPIの実測と、症状ごとの直しかた・メーカー保証の期間まで。",
          words=["マウス", "ポーリングレート", "チャタリング", "クリック", "ソール", "センサー", "ワイヤレス", "持ち方"]),
     dict(key="hz", name="Hz 比較(リフレッシュレート)", en="REFRESH RATE", url="/app/hz/", page="hz", obj="monitor", color="",
          title="リフレッシュレート比較(60Hz・144Hz・240Hz・360Hzの違い)",
@@ -605,7 +607,7 @@ def tool_card(t, big=False):
             f'<span class="tool-d">{esc(t["desc"])}</span><span class="tool-go">無料で使う →</span></span></a>')
 
 
-TOOL_ONE = {"turn": "ゲームが変わっても同じ振り向きにする", "mouse": "ポーリングレート・チャタリング・DPI を実測",
+TOOL_ONE = {"turn": "ゲームが変わっても同じ振り向きにする", "mouse": "二重クリック・ホイール・Hz・DPI の故障を診断",
             "hz": "60Hz と 240Hz の違いを目で見る", "pc": "CPU と GPU の相性・ボトルネックを確認", "mc": "形・サイズ・スペックを重ねて比べる",
             "at": "ゲームと同じ感度で、エイムを6種目測定", "mon": "Hz・フレーム落ち・残像をチェック", "kb": "同時押し・チャタリング・入力をテスト",
             "pad": "自分に合う滑りと止めのパッドを診断"}
@@ -1169,6 +1171,9 @@ def app_page(t, posts):
         base = os.path.join(ROOT, "app", "pad")
         ver = hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("pad.css", "js/pads.js", "js/pad.js"))).hexdigest()[:8]
         inner = inner.replace("@V@", ver).replace("@N@", str(PAD_N["n"])).replace("@FAM@", str(PAD_N["fam"]))
+    if t["key"] == "mouse":
+        base = os.path.join(ROOT, "app", "mouse")
+        inner = inner.replace("@V@", hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("mouse.css", "js/core.js", "js/page.js"))).hexdigest()[:8])
     rel = sorted(posts, key=lambda p: -tool_scores(p["_md"])[t["key"]])[:4]
     other = [o for o in TOOLS if o is not t]
     body = f"""<section class="app-head"><div class="in app-head-in">

@@ -1,105 +1,225 @@
-  <div class="tabs three" role="tablist" aria-label="診断の種類">
-    <button role="tab" id="tabPoll" aria-selected="true">ポーリングレート</button>
-    <button role="tab" id="tabClick" aria-selected="false">クリック診断</button>
-    <button role="tab" id="tabDpi" aria-selected="false">DPI実測</button>
-  </div>
-
-  <!-- ポーリングレート -->
-  <section id="panelPoll">
-    <div class="pad" id="pollPad" tabindex="0" aria-label="ポーリングレート測定エリア">
-      <div class="pad-text" id="pollHint">この枠の中でマウスを<br>円を描くように動かし続けてください</div>
+<link rel="stylesheet" href="/app/mouse/mouse.css?v=@V@">
+  <section class="mm-bench google-anno-skip" id="bench" aria-label="マウス診断">
+    <div class="mm-touch" id="mmTouch" hidden>
+      <p><b>検査には、マウスをつないだパソコンが必要です。</b>このページを PC で開いてください。Android や iPad にマウスをつないでいる場合は、そのまま使えます。症状ごとの直しかたと保証の一覧は、下で読めます。</p>
+      <div><button type="button" id="mmSend">このページのリンクを PC に送る</button><button type="button" class="ln" id="mmOpen">マウスをつないであるので、検査を開く</button></div>
     </div>
-    <div class="result">
-      <p class="result-k">POLLING RATE</p>
-      <div class="big"><span id="pHz">-</span><span class="u">Hz</span></div>
-      <div class="verdict" id="pVerdict">測定待ち</div>
-      <div class="grid4">
-        <div><div class="k">平均</div><div class="v" id="pMean">-</div></div>
-        <div><div class="k">ピーク</div><div class="v" id="pPeak">-</div></div>
-        <div><div class="k">安定度</div><div class="v" id="pJit">-</div></div>
-        <div><div class="k">サンプル</div><div class="v" id="pN">-</div></div>
+    <div class="mm-sym">
+      <p id="mmSymL">症状から選ぶ</p>
+      <div role="group" aria-labelledby="mmSymL">
+        <button type="button" data-go="btn">クリックが 2 回になる</button>
+        <button type="button" data-go="hold">ドラッグが切れる</button>
+        <button type="button" data-go="wheel">ホイールが逆に動く</button>
+        <button type="button" data-go="sens">カーソルが飛ぶ・勝手に動く</button>
+        <button type="button" data-go="poll">設定した Hz が出ない</button>
+        <button type="button" data-go="dpi">感度が前と違う</button>
       </div>
     </div>
-    <div class="share"><button id="pReset">測定をやり直す</button></div>
-    <ul class="small-list">
-      <li>Chrome・Edge系ブラウザが最も正確です。FirefoxやSafariでは低めに出ることがあります。</li>
-      <li>2000Hz以上は、ブラウザやOSの処理が追いつかず、実際より低く出ることがあります。</li>
-      <li>数値が大きくぶれるときは、他のアプリを閉じて、タブをこの1枚にしてから試してください。</li>
+
+    <div class="mm-grid">
+      <div class="mm-side">
+        <div class="mm-tabs" role="tablist" aria-label="検査の種類" aria-orientation="vertical">
+          <button type="button" role="tab" id="t-btn" aria-controls="p-btn" data-k="btn"><i>1</i><span>二重クリック</span><em></em></button>
+          <button type="button" role="tab" id="t-hold" aria-controls="p-hold" data-k="hold"><i>2</i><span>長押し(ドラッグ切れ)</span><em></em></button>
+          <button type="button" role="tab" id="t-wheel" aria-controls="p-wheel" data-k="wheel"><i>3</i><span>ホイール</span><em></em></button>
+          <button type="button" role="tab" id="t-poll" aria-controls="p-poll" data-k="poll"><i>4</i><span>ポーリングレート</span><em></em></button>
+          <button type="button" role="tab" id="t-sens" aria-controls="p-sens" data-k="sens"><i>5</i><span>カーソルの飛び</span><em></em></button>
+          <button type="button" role="tab" id="t-dpi" aria-controls="p-dpi" data-k="dpi"><i>6</i><span>DPI実測</span><em></em></button>
+          <button type="button" role="tab" id="t-cps" aria-controls="p-cps" data-k="cps" class="x"><i>+</i><span>連打(CPS)</span><em></em></button>
+        </div>
+        <a class="mm-tocard" href="#card"><b id="mmDone">0</b> / 6 項目<span>診断書を見る ↓</span></a>
+      </div>
+
+      <div class="mm-stage">
+        <!-- 1〜3 と連打: マウスの絵の上で操作する -->
+        <div class="mm-hand" id="mmHand">
+          <div class="mm-zone" id="mmZone" tabindex="0" role="application" aria-label="ここでボタンを押す・ホイールを回す">
+            <svg viewBox="-62 0 384 428" id="mmSvg" aria-hidden="true">
+              <path class="cable" d="M130 62V-4"/><path class="cable p" id="mmCable" d="M130 62V-4"/>
+              <rect class="b" id="mB4" x="41" y="170" width="16" height="42" rx="6" transform="rotate(-1 49 190)"/><rect class="b" id="mB3" x="41" y="219" width="16" height="42" rx="6" transform="rotate(2 49 240)"/>
+              <defs><linearGradient id="mmG1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A2D38"/><stop offset=".55" stop-color="#1B1D25"/><stop offset="1" stop-color="#15161C"/></linearGradient></defs><path class="body" d="M130 62C168 62 196 70 204 104C212 140 206 180 208 226C212 304 206 406 130 410C54 406 48 304 52 226C54 180 48 140 56 104C64 70 92 62 130 62Z"/>
+              <path class="b" id="mB0" d="M125 64C91 65 67 73 59 106C52 140 58 178 55.500 219C78 208 102 205 125 205Z"/><path class="b" id="mB2" d="M135 64C169 65 193 73 201 106C208 140 202 178 204.500 219C182 208 158 205 135 205Z"/>
+              <path class="grip" d="M61 276l9 5M62 292l9 5M63 308l9 5M66 324l9 5M70 340l8 5M199 276l-9 5M198 292l-9 5M197 308l-9 5M194 324l-9 5M190 340l-8 5"/><path class="shine" d="M88 396C110 404 150 404 172 396"/><path class="shine" d="M76 116C70 140 71 164 71 184"/><rect class="slot" x="115" y="98" width="30" height="70" rx="15"/><rect class="b" id="mB1" x="119.500" y="103" width="21" height="60" rx="10.500"/>
+              <g id="mmGr" class="gr"></g>
+              <text id="mN0" x="87" y="176" class="n"></text><text id="mN2" x="173" y="176" class="n"></text>
+              <text x="87" y="196" class="l">左</text><text x="173" y="196" class="l">右</text>
+              <path class="ld" d="M39 190H18M39 240H18M130 98"/><text x="12" y="188" class="l e">進む</text><text id="mN4" x="12" y="203" class="s e"></text><text x="12" y="238" class="l e">戻る</text><text id="mN3" x="12" y="253" class="s e"></text>
+              <path class="ld" d="M141 116L222 46H232"/><text x="238" y="44" class="l st">中</text><text id="mN1" x="238" y="60" class="s st"></text>
+              <path class="logo" d="M130 306v20M130 338v20M104 332h20M136 332h20"/><circle class="logo" cx="130" cy="332" r="17"/>
+              <g id="mmArr" class="arr"></g>
+            </svg>
+            <p class="mm-flash" id="mmFlash" aria-hidden="true"></p>
+          </div>
+          <div class="mm-say">
+            <section id="p-btn" role="tabpanel" aria-labelledby="t-btn" hidden>
+              <h2>ボタンと二重クリック</h2>
+              <p class="how">マウスの絵の上で、<b>1 つずつ、ゆっくり</b>押してください。左と右は 20 回ずつ。中・戻る・進むは、使う人だけ押せば反応を確かめられます。</p>
+              <p class="vd" id="bV" aria-live="polite">最初のクリックを待っています</p>
+              <ul class="mm-bars" id="bB"></ul>
+              <p class="nt" id="bN"></p>
+            </section>
+            <section id="p-hold" role="tabpanel" aria-labelledby="t-hold" hidden>
+              <h2>長押し(ドラッグ切れ)</h2>
+              <p class="how">絵の上で<b>ボタンを押したまま、マウスを左右に動かし続けて</b>ください。10 秒間、一度も離れなければ良好です。指の力を少し抜いて、軽く押さえると症状が出やすくなります。</p>
+              <div class="mm-seg" id="hB" role="group" aria-label="調べるボタン"><button type="button" data-v="0">左ボタン</button><button type="button" data-v="2">右ボタン</button></div>
+              <p class="bigv"><b id="hS">0.0</b><span>/ 10 秒</span></p>
+              <div class="mm-pg"><i id="hP"></i></div>
+              <p class="vd" id="hV" aria-live="polite">押したまま動かすと、測りはじめます</p>
+              <p class="nt" id="hN"></p>
+            </section>
+            <section id="p-wheel" role="tabpanel" aria-labelledby="t-wheel" hidden>
+              <h2>ホイール</h2>
+              <p class="how">絵の上で、<b>ふだんの速さで、まず手前へ 20 目盛り、次に奥へ 20 目盛り</b>回してください。途中で反対向きの信号が混ざらないかを見ます。</p>
+              <ul class="mm-two" id="wB"><li><span>手前へ</span><b id="wA">0</b><small>/ 20</small><div class="mm-pg"><i id="wPA"></i></div></li><li><span>奥へ</span><b id="wC">0</b><small>/ 20</small><div class="mm-pg"><i id="wPC"></i></div></li></ul>
+              <p class="vd" id="wV" aria-live="polite">手前へ回してください</p>
+              <p class="nt" id="wN"></p>
+            </section>
+            <section id="p-cps" role="tabpanel" aria-labelledby="t-cps" hidden>
+              <h2>連打(CPS)</h2>
+              <p class="how">絵の上で左ボタンを連打します。最初の 1 回で時計が動きます。</p>
+              <div class="mm-seg" id="sB" role="group" aria-label="測る長さ"><button type="button" data-v="1">1 秒</button><button type="button" data-v="5">5 秒</button><button type="button" data-v="10">10 秒</button></div>
+              <p class="bigv"><b id="sV">0.0</b><span>回 / 秒</span></p>
+              <div class="mm-pg"><i id="sP"></i></div>
+              <p class="vd" id="sT" aria-live="polite">最初のクリックで始まります</p>
+              <p class="nt" id="sN"></p>
+            </section>
+            <div class="mm-act"><button type="button" class="sub" id="mmRe">やり直す</button><button type="button" class="go" id="mmNx" hidden></button></div>
+          </div>
+          <div class="mm-scope"><canvas id="mmScope" role="img" aria-label="ボタンとホイールの信号を時間の順に並べた図"></canvas></div>
+        </div>
+
+        <!-- 4〜6: マウスを動かして測る -->
+        <div class="mm-move" id="mmMove" hidden>
+          <section id="p-poll" role="tabpanel" aria-labelledby="t-poll" hidden>
+            <h2>ポーリングレート</h2>
+            <p class="how">「測る」を押すとカーソルが消えます。<b>大きな円を、速めに描き続けて</b>ください。約 5 秒で終わり、カーソルが戻ります(途中でやめるときは Esc)。</p>
+            <div class="mm-in"><label>マウスの設定<select id="pSet"><option value="0">わからない</option><option value="125">125 Hz</option><option value="250">250 Hz</option><option value="500">500 Hz</option><option value="1000">1000 Hz</option><option value="2000">2000 Hz</option><option value="4000">4000 Hz</option><option value="8000">8000 Hz</option></select></label><label>いまの DPI<input type="text" inputmode="numeric" class="dpiIn" autocomplete="off" placeholder="800"></label><p id="pNeed"></p></div>
+          </section>
+          <section id="p-sens" role="tabpanel" aria-labelledby="t-sens" hidden>
+            <h2>カーソルのふらつき・飛び</h2>
+            <p class="how">「測る」を押したら、<b>まずマウスから手を離して 10 秒</b>。触っていないのに動かないかを見ます。続けて、画面の合図で<b>大きな円を描く</b>と、飛びと途切れを探します。</p>
+          </section>
+          <section id="p-dpi" role="tabpanel" aria-labelledby="t-dpi" hidden>
+            <h2>DPI実測</h2>
+            <p class="how">机に置いた<b>長さの分かる物に沿って、マウスを端から端までまっすぐ</b>動かします。「測る」を押して動かし、着いたらスペースキー(またはクリック)で止めます。3 回測ると結果が出ます。</p>
+            <div class="mm-in d"><div><span class="lb" id="dCmL">動かす長さ</span><div class="mm-seg" id="dC" role="group" aria-labelledby="dCmL"><button type="button" data-v="21">A4 の短い辺<small>21 cm</small></button><button type="button" data-v="16">1 万円札<small>16 cm</small></button><button type="button" data-v="10">定規<small>10 cm</small></button><label>ほか<input type="text" id="dCm" inputmode="decimal" autocomplete="off" aria-label="動かす長さ(cm)">cm</label></div></div><label>マウスの設定(DPI)<input type="text" inputmode="numeric" class="dpiIn" autocomplete="off" placeholder="空でも可"></label></div>
+          </section>
+          <div class="mm-lock" id="mmLock" tabindex="-1">
+            <canvas id="mmCv" aria-hidden="true"></canvas>
+            <div class="mm-ov" id="mmOv"><p class="k" id="ovK"></p><p class="v" id="ovV"></p><p class="h" id="ovH" aria-live="polite"></p><button type="button" class="go" id="ovGo">測る</button></div>
+          </div>
+          <div class="mm-out" id="mmOut" hidden aria-live="polite"></div>
+          <div class="mm-act" id="mmAct2" hidden><button type="button" class="sub" id="mmRe2">もう一度測る</button><button type="button" class="go" id="mmNx2"></button></div>
+        </div>
+      </div>
+    </div>
+    <p class="mm-env" id="mmEnv"></p>
+  </section>
+
+  <section class="app-sec mm-sec google-anno-skip" id="card">
+    <div class="mm-ch"><h2>マウス診断書</h2><div class="mm-who"><label for="cName">マウスの名前</label><input id="cName" type="text" maxlength="40" placeholder="例: G304 X / 有線で接続" autocomplete="off"><button type="button" id="cNew">別のマウスを調べる</button></div></div>
+    <div class="mm-paper" id="cPaper"></div>
+    <div class="mm-cb"><button type="button" id="cCopy">文字でコピー</button><button type="button" id="cImg">画像で保存</button><button type="button" id="cDel">この診断書を消す</button><p id="cMsg" aria-live="polite">結果はこのブラウザの中にだけ残ります。サーバーには送りません。修理や保証の問い合わせには「文字でコピー」が使えます。</p></div>
+    <div id="cCmp" hidden><h3>くらべる</h3><p class="mm-sub">名前を付けて調べたマウスを並べます。「有線」「ワイヤレス」のように、同じマウスのつなぎ方で分けても比べられます。</p><div class="mm-tw"><table id="cTb"></table></div></div>
+  </section>
+
+  <section class="about prose mm-read" id="fix">
+    <h2>症状ごとの直しかた</h2>
+    <p>先に試す順に並べています。どの症状でも、最初にすることは<b>マウスの故障か、それ以外かを分けること</b>です。別の USB ポート(ハブを通さず PC に直接)、できれば別の PC でも同じ検査をして、同じ結果ならマウス側、変わるなら PC やつなぎ方の側に原因があります。</p>
+    <div class="mm-fix">
+      <details id="fix-click" open><summary>1 回のクリックが 2 回になる・ドラッグが切れる</summary><ol>
+        <li><b>左右を入れ替えて確かめる。</b>Windows の「設定 → Bluetooth とデバイス → マウス」で主に使うボタンを右にします。症状が反対のボタンへ移れば設定やソフト、<b>同じボタンに残ればマウス本体の故障</b>と、ロジクールは案内しています。</li>
+        <li><b>デバウンスタイムを長くする。</b>クリックのあと、信号を無視する時間です。専用ソフトで変えられるマウスなら、4〜10 ms に上げると収まることがあります。Pulsar は「9 ms より長くしても二重クリックになるなら、スイッチの不良」と決めています。</li>
+        <li><b>すき間にエアーを吹く。</b>ボタンの下のほこりが原因のこともあります。</li>
+        <li><b>保証を使う。</b>スイッチの接点は、使ううちに弱ります。ソフトで隠しても進むので、期間内なら<a href="#warranty">メーカーか店に連絡</a>するのが確実です。診断書の文字を添えると話が早くなります。</li></ol>
+        <p>Windows の「ダブルクリックの速度」は、2 回のクリックを 1 組とみなす時間(初期値 500 ms)の設定です。変えても二重の信号そのものは消えません。</p></details>
+      <details id="fix-wheel"><summary>ホイールが逆に動く・飛ぶ</summary><ol>
+        <li><b>ホイールのまわりのほこりを飛ばす。</b>回しながら、すき間にエアーを吹きます。ZOWIE やロジクールも、最初の手入れとして案内しています。</li>
+        <li><b>専用ソフトのスクロール設定を初期に戻す。</b>加速や「なめらかスクロール」が入っていないかも見ます。</li>
+        <li><b>それでも逆向きが混ざるなら、回転を読む部品(エンコーダー)の傷み</b>が考えられます。分解しての掃除や交換は保証が切れるので、期間内なら先に連絡してください。</li></ol></details>
+      <details id="fix-cursor"><summary>カーソルが飛ぶ・途切れる・勝手に動く</summary><ol>
+        <li><b>裏のセンサーの穴を見る。</b>毛やほこりが 1 本入るだけで、触っていなくても動きます。エアーで飛ばします。</li>
+        <li><b>敷いている物を変えてみる。</b>ガラス、鏡のように光る面、細かい柄は苦手なセンサーがあります。無地の布パッドの上で測り直すと分かります。</li>
+        <li><b>ワイヤレスなら、充電して、受信機をマウスのすぐ近くへ。</b>延長ケーブルで机の上に出し、USB 3.0 の機器や Wi-Fi ルーターから離します。</li>
+        <li><b>有線でつないで測り直す。</b>有線で途切れが消えるなら、無線の環境が原因です。</li></ol></details>
+      <details id="fix-hz"><summary>設定した Hz が出ない</summary><ol>
+        <li><b>測るときの動きを速くする。</b>ゆっくり動かすと、伝えることがないので報告の回数が減ります。故障ではありません。</li>
+        <li><b>専用ソフトの設定と、つなぎ方を見る。</b>Bluetooth では 125 Hz 前後になることが多いです。2000 Hz 以上は、対応する受信機が別に必要な製品もあります。</li>
+        <li><b>PC に直接、USB ハブを通さずにつなぐ。</b><a href="/archives/1392/">マウスを挿す USB ポートの選び方</a></li>
+        <li><b>8000 Hz でカクつくなら、下げる。</b><a href="/archives/2803/">8000 Hz は必要か、カクつく時の下げ方</a></li></ol></details>
+      <details id="fix-dpi"><summary>感度が前と違う・DPI が合わない</summary><ol>
+        <li><b>DPI の段階が切り替わっていないか。</b>裏やホイール下のボタンに触れて、知らないうちに変わることがあります。</li>
+        <li><b>マウス加速が入っていないか。</b>「ポインターの精度を高める」と、<a href="/archives/81/">Raw Accel</a> などのソフトを切って測り直します。</li>
+        <li><b>新しいマウスで感度を合わせるなら、表示の DPI でなく実測の値を使う。</b>同じ「800」でも、製品によって数 % ちがいます。<a href="/app/aim-turn/">振り向き計算</a>に実測の値を入れると、前のマウスと同じ振り向きになります。</li></ol></details>
+    </div>
+
+    <h2 id="warranty">日本で買ったときの保証期間</h2>
+    <p>故障の疑いが出たら、直す前に期間を確かめてください。「二重クリックがこうなら不良」という線まで書いているのは、確認した中では Pulsar だけでした。ほかは、材料や製造の不良にあたるかを問い合わせて判断してもらう形です。2026 年 12 月に各社のページで確認しました。</p>
+    <div class="mm-tw"><table class="mm-war">
+      <thead><tr><th>メーカー</th><th>期間</th><th>必要なもの・注意</th></tr></thead>
+      <tbody>
+        <tr><th>ロジクール G</th><td>2 年 または 1 年</td><td>型番で変わります。例: G304X-SL-BK は 2 年、末尾に d が付く G304X-SL-BKd は 1 年。日付のある購入の証明 <a href="https://gaming.logicool.co.jp/ja-jp/shop/p/g304-x-superlight" target="_blank" rel="noopener">製品ページ</a></td></tr>
+        <tr><th>Razer</th><td>2 年</td><td>正規の販売店の領収書(日付入り)か、Razer.com の注文番号。オークションの領収書は不可 <a href="https://razer.com/jp-jp/warranty" target="_blank" rel="noopener">保証</a></td></tr>
+        <tr><th>Pulsar</th><td>2 年</td><td>購入の証明がないと、製造日から数えます。二重クリックの動画を求められることがあります <a href="https://jp.pulsar.gg/pages/warranty-information" target="_blank" rel="noopener">日本</a>・<a href="https://www.pulsar.gg/warranty" target="_blank" rel="noopener">本国</a></td></tr>
+        <tr><th>HyperX</th><td>2 年</td><td>日付のある購入の証明 <a href="https://hyperx.com/pages/limited-warranty-statement" target="_blank" rel="noopener">保証</a></td></tr>
+        <tr><th>エレコム(V custom)</th><td>2 年</td><td>ゲーミングの VM610・VM500 の場合。ほかの製品は 1 年など <a href="https://www.elecom.co.jp/products/M-VM610BK.html" target="_blank" rel="noopener">VM610</a></td></tr>
+        <tr><th>Endgame Gear</th><td>1 年</td><td>店名・日付・製品名・金額が分かる領収書。並行輸入品は対象外(OP1 8K v2 の場合) <a href="https://archisite.co.jp/products/endgame-gear/op1-8k-v2/" target="_blank" rel="noopener">代理店</a></td></tr>
+      </tbody>
+    </table></div>
+    <p class="mm-sub">ZOWIE は、製品に付いている保証書で確かめるよう案内しています。ASUS・VAXEE・LAMZU は、日本で買った場合の期間を公式のページで確かめられなかったため、載せていません。買った店の初期不良の期間(7〜30 日ほど)なら、メーカーより先に店へ連絡するほうが早く済みます。</p>
+
+    <h2>判定のしかた</h2>
+    <ul class="mm-sig">
+      <li><b>ふつうのクリック</b><p>押して、離す。次に押すまで、ゆっくりなら 0.2 秒以上あきます。</p><svg viewBox="0 0 330 74" role="img" aria-label="押している帯が2つ、間が300ミリ秒ある図"><path class="z" d="M0 32.500H330"/><rect class="o" x="24" y="20" width="62" height="25" rx="3"/><rect class="o" x="226" y="20" width="62" height="25" rx="3"/><text x="55" y="66" text-anchor="middle">100 ms</text><text x="156" y="66" text-anchor="middle">300 ms あき</text></svg></li>
+      <li><b>二重クリック(チャタリング)</b><p>離す瞬間に接点が跳ね、自分では押していない 2 回目が入ります。</p><svg viewBox="0 0 330 74" role="img" aria-label="押している帯のあと、6ミリ秒だけあいて短い帯が続く図"><path class="z" d="M0 32.500H330"/><rect class="o" x="24" y="20" width="62" height="25" rx="3"/><rect class="x" x="86" y="16" width="7" height="33"/><rect class="o" x="93" y="20" width="13" height="25" rx="2"/><text class="xt" x="114" y="37">離して 6 ms でまた押された</text><text x="55" y="66" text-anchor="middle">100 ms</text></svg></li>
+      <li><b>ドラッグ切れ</b><p>押し続けているのに、一瞬だけ離れた信号が入ります。これも、接点の傷みで起きやすい症状です。</p><svg viewBox="0 0 330 74" role="img" aria-label="長い帯の途中が、18ミリ秒だけ切れている図"><path class="z" d="M0 32.500H330"/><rect class="o" x="24" y="20" width="150" height="25" rx="3"/><rect class="x" x="174" y="16" width="10" height="33"/><rect class="o" x="184" y="20" width="118" height="25" rx="3"/><text class="xt" x="179" y="66" text-anchor="middle">18 ms だけ離れた</text></svg></li>
+    </ul>
+    <div class="mm-tw"><table class="mm-war">
+      <thead><tr><th>検査</th><th>異常の疑い</th><th>その線にした理由</th></tr></thead>
+      <tbody>
+        <tr><th>二重クリック</th><td>離してから 30 ms 未満で、また押された(60 ms 未満は「要確認」)</td><td>人が速く連打しても、1 秒に 5〜7 回、1 回の押しは約 100 ms という研究があります。ゆっくり押して 30 ms 未満は、指では起きません。60 ms は、二重クリックを防ぐソフト Mouse-Debouncer の初期値です</td></tr>
+        <tr><th>長押し</th><td>押し続けている間に離れ、0.5 秒以内にまた押された</td><td>自分で離したときは、すぐには押し直さないため</td></tr>
+        <tr><th>ホイール</th><td>回した向きと逆の信号が 2 回以上(1 回は「要確認」)</td><td>このサイトの判断。指が戻って 1 目盛り動くことはあるため</td></tr>
+        <tr><th>ポーリングレート</th><td>設定の 70% 未満(1000 Hz 以下の設定のとき。90% 未満は「要確認」)</td><td>このサイトの判断。2000 Hz 以上は PC やブラウザ側の限界でも下がるので、「異常」とは出しません</td></tr>
+        <tr><th>ふらつき・飛び</th><td>触れていない 10 秒で 20 カウントを超える動き、または飛びが 2 回以上</td><td>このサイトの判断。4 カウントまでは机の振動でも起きるため、良好に含めます</td></tr>
+        <tr><th>DPI</th><td>「異常」は出さず、設定と 5% を超える差、または測るたびに ±3% を超える差を「要確認」に</td><td>人気のマウスでも、ゆっくり動かすと 2〜5% 低くなるものがあると報じられています。手で測る誤差もあります</td></tr>
+      </tbody>
+    </table></div>
+    <p>「良好」は、<b>この回数では起きなかった</b>という意味です。50 回に 1 回だけ起きる二重クリックを、20 回押して見つけられる見込みは 33% ほど、100 回なら 87% です。たまにしか起きない症状なら、続けて 100 回ほど押してみてください。</p>
+
+    <h2>ブラウザで測れること、測れないこと</h2>
+    <ul>
+      <li><b>ポーリングレートは、カーソルを消して測ると正確です。</b>ふつうの測りかたでは、Windows が続けて届いた動きを 1 つにまとめることがあります。Chrome・Edge・Firefox(152 以降)では、カーソルを消している間、マウスの報告を 1 件ずつ、加速をかけずに受け取れます。</li>
+      <li><b>間隔ではなく、件数で数えます。</b>Chrome の時計は 0.1 ms きざみです。8000 Hz は 0.125 ms おきなので、1 件ずつの間隔では正しく出ません。このページは 0.1 秒ごとの件数から計算します。</li>
+      <li><b>8000 Hz を出し切るには、速さが要ります。</b>1 回の報告ごとに、少なくとも 1 カウント動く必要があります。800 DPI なら秒速 25 cm、1600 DPI なら 13 cm 以上です。</li>
+      <li><b>測れないもの:</b> クリックの遅れ(ms)、6 個目以降のボタンや DPI ボタン、電池の残り、リフトオフディスタンスの正確な高さ。専用の機器かメーカーのソフトが必要です。</li>
+      <li><b>専用ソフトの割り当ては外して。</b>ボタンに別の機能を割り当てていると、ブラウザには届きません。「反応しない」ときは、まず初期の割り当てに戻してください。</li>
+    </ul>
+
+    <h2>よくある質問</h2>
+    <h3 class="faq-q">マウスのチャタリングは、どうやって確認できますか?</h3>
+    <div class="faq-a"><p>検査 1 で、左ボタンを 1 回ずつゆっくり 20 回押してください。離してから 30 ms 未満でもう一度押された信号が 1 回でもあれば、チャタリング(二重クリック)の疑いです。たまにしか起きないときは、100 回ほど続けると見つけやすくなります。</p></div>
+    <h3 class="faq-q">ポーリングレートが設定より低く出ます。故障ですか?</h3>
+    <div class="faq-a"><p>まず、円を速く描いて測り直してください。動きが遅いと、報告の回数そのものが減ります。それでも 1000 Hz の設定で 700 Hz を下回るなら、つなぎ方(Bluetooth、USB ハブ)や専用ソフトの設定を見直します。2000 Hz 以上は、PC やブラウザが受け取りきれずに低く出ることがあります。</p></div>
+    <h3 class="faq-q">DPI の実測が、設定と 3% ずれました。異常ですか?</h3>
+    <div class="faq-a"><p>異常ではありません。製品ごとの個体差と、手で動かす距離の誤差で、数 % はずれます。前のマウスと同じ感度にしたいときは、設定の数字ではなく実測の値で振り向きを計算し直すと合います。</p></div>
+    <h3 class="faq-q">二重クリックは、自分で直せますか?</h3>
+    <div class="faq-a"><p>デバウンスタイムを長くすると収まることはありますが、接点の傷みが戻るわけではありません。保証の期間内なら交換が確実です。切れているなら、スイッチの交換(はんだ付け)か買い替えになります。光学式スイッチは接点がないため、二重クリックが起きにくいとメーカーは説明しています。</p></div>
+    <h3 class="faq-q">ノート PC のタッチパッドやスマホでも使えますか?</h3>
+    <div class="faq-a"><p>検査はマウス用です。タッチパッドはホイールや DPI の結果が意味を持ちません。スマホでは、直しかたと保証の一覧だけ読めます。</p></div>
+
+    <p class="mm-next">次のマウスを探すなら<a href="/app/mouse-compare/">マウス比較</a>で今の形に似た製品を、滑りが重いだけなら<a href="/archives/483/">マウスソールの交換</a>を。腕前のほうは<a href="/app/aim-test/">エイムテスト</a>で測れます。</p>
+
+    <h2>参考にした資料</h2>
+    <ul class="mm-src">
+      <li><a href="https://support.logi.com/hc/articles/360023371053" target="_blank" rel="noopener">Logitech「マウスのボタンの不具合」</a>・<a href="https://support.logi.com/hc/articles/360023371213-Erratic-cursor-movement" target="_blank" rel="noopener">「カーソルの動きがおかしい」</a>(左右の入れ替え、受信機の位置)</li>
+      <li><a href="https://zowie.benq.com/ja-jp/support/products/mouse/ec2/faq.html" target="_blank" rel="noopener">ZOWIE EC2 のよくある質問</a>(二重クリック、カーソルの飛び、ホイールの掃除)・<a href="https://www.buffalo.jp/support/faq/detail/124162777.html" target="_blank" rel="noopener">バッファロー</a>(USB 3.0 と Wi-Fi の影響)</li>
+      <li><a href="https://www.pulsar.gg/warranty" target="_blank" rel="noopener">Pulsar の保証</a>(9 ms の線)・<a href="https://lamzu.com/blogs/faq/what-should-i-do-if-the-mouse-double-clicks" target="_blank" rel="noopener">LAMZU</a>・<a href="https://www.gloriousgaming.com/en-es/pages/guide-pro-mice" target="_blank" rel="noopener">Glorious</a>(デバウンスタイムの範囲)</li>
+      <li><a href="https://userinterfaces.aalto.fi/impact_activation/resources/impact-activation_CameraReady.pdf" target="_blank" rel="noopener">アールト大学ほか「Impact Activation」</a>(指の連打の速さと、押している長さ)・<a href="https://github.com/marvinlehmann/Mouse-Debouncer" target="_blank" rel="noopener">Mouse-Debouncer</a></li>
+      <li><a href="https://github.com/chromium/chromium/blob/main/ui/views/win/hwnd_message_handler.cc" target="_blank" rel="noopener">Chromium のソースコード</a>(カーソルを消したときの入力の受け取りかた)・<a href="https://developer.chrome.com/blog/cross-origin-isolated-hr-timers" target="_blank" rel="noopener">Chrome の時計の細かさ</a>・<a href="https://developer.mozilla.org/docs/Web/API/Element/requestPointerLock" target="_blank" rel="noopener">MDN</a>(対応するブラウザ)</li>
+      <li><a href="https://techpowerup.com/review/darmoshark-m5/6.html" target="_blank" rel="noopener">TechPowerUp</a>(8000 Hz に必要な動き)・<a href="https://www.pcgamer.com/hardware/gaming-mice/apparently-some-of-the-best-gaming-mice-arent-staying-at-the-right-dpi-when-moved-slowly/" target="_blank" rel="noopener">PC Gamer</a>(ゆっくり動かしたときの DPI)・<a href="https://learn.microsoft.com/windows/win32/api/winuser/nf-winuser-setdoubleclicktime" target="_blank" rel="noopener">Microsoft</a>(ダブルクリックの時間)</li>
     </ul>
   </section>
 
-  <!-- クリック診断 -->
-  <section id="panelClick" hidden>
-    <div class="pad" id="clickPad" tabindex="0" aria-label="クリック診断エリア">
-      <div class="pad-text">この枠の中で、調べたいボタンを<br>1回ずつ、ゆっくり押してください</div>
-    </div>
-    <div class="btnrow" id="btnRow">
-      <div data-b="0">左</div><div data-b="2">右</div><div data-b="1">中</div><div data-b="3">戻る</div><div data-b="4">進む</div>
-    </div>
-    <div class="result">
-      <p class="result-k">CLICK CHECK</p>
-      <div class="verdict" id="cVerdict">クリック待ち</div>
-      <div class="grid4">
-        <div><div class="k">左</div><div class="v" id="c0">0</div></div>
-        <div><div class="k">右</div><div class="v" id="c2">0</div></div>
-        <div><div class="k">中</div><div class="v" id="c1">0</div></div>
-        <div><div class="k">戻る/進む</div><div class="v" id="c34">0</div></div>
-      </div>
-      <div class="note" id="cNote" hidden></div>
-    </div>
-    <div class="share"><button id="cReset">記録を消す</button></div>
-
-    <h2 class="app-h2">CPSテスト</h2>
-    <div class="row inline">
-      <label for="cpsSec">時間</label>
-      <select id="cpsSec"><option value="5">5秒</option><option value="10">10秒</option><option value="1">1秒</option></select>
-    </div>
-    <div class="pad small" id="cpsPad" tabindex="0" aria-label="CPSテストエリア">
-      <div class="pad-text" id="cpsText">最初のクリックで開始</div>
-    </div>
-    <div class="result"><p class="result-k">CPS</p><div class="big"><span id="cpsVal">-</span><span class="u">CPS</span></div><div class="verdict" id="cpsSub"></div></div>
-    <ul class="small-list">
-      <li>チャタリングは、1回押しただけなのに2回クリックされる故障のような症状です。30ms未満の連続クリックは、人間の操作ではまず起きません。</li>
-      <li>意図的にダブルクリックした場合も検出されます。1回ずつ、間をあけて押して確認してください。</li>
-    </ul>
-  </section>
-
-  <!-- DPI実測 -->
-  <section id="panelDpi" hidden>
-    <div class="card">
-      <div class="row">
-        <label for="dpiCm">マウスを動かす距離 (cm)</label>
-        <input id="dpiCm" type="number" inputmode="decimal" step="any" min="1" value="10">
-      </div>
-      <p class="small">定規を机に置き、カーソルを0cmの位置に合わせます。下の枠をクリックして計測を始め、まっすぐ横に動かしてください。もう一度クリックすると終了します(Escでも終了)。</p>
-    </div>
-    <div class="pad" id="dpiPad" tabindex="0" aria-label="DPI計測エリア">
-      <div class="pad-text" id="dpiText">クリックして計測開始</div>
-    </div>
-    <div class="result">
-      <p class="result-k">MEASURED DPI</p>
-      <div class="big"><span id="dpiVal">-</span><span class="u">DPI</span></div>
-      <div class="verdict" id="dpiSub">測定待ち</div>
-      <div class="grid4">
-        <div><div class="k">移動カウント</div><div class="v" id="dCounts">-</div></div>
-        <div><div class="k">近い設定値</div><div class="v" id="dNear">-</div></div>
-        <div><div class="k">計測モード</div><div class="v" id="dMode">-</div></div>
-        <div></div>
-      </div>
-      <div class="share" style="margin-bottom:0"><a class="linkbtn" id="toCalc" href="../aim-turn/" hidden>この DPI で振り向きを計算 →</a></div>
-    </div>
-    <ul class="small-list">
-      <li>実測値は、マウスの表示DPI(ソフト設定)と数%ずれることがあります。実際の動きに対する値なので、振り向き計算にはこちらを使うと正確です。</li>
-      <li>OSのポインター加速が働くと値がずれます。ブラウザが「加速なし」の計測に対応していればそれを使います(計測モードに表示)。</li>
-      <li>1回の測定はぶれやすいので、数回測って平均を見てください。</li>
-    </ul>
-  </section>
-
-  <section class="about prose">
-    <h2>マウス診断について</h2>
-    <p><b>ポーリングレート</b>は、マウスがPCに1秒間に何回位置を報告するかです。125Hz・500Hz・1000Hzなど、数字が大きいほど細かく滑らかに追従します。<b>チャタリング</b>は、スイッチの劣化で1回の押下が複数回の入力になる症状です。<b>DPI</b>は、マウスを1インチ動かしたときのカウント数で、振り向き(cm/360)の計算に必要です。</p>
-    <p>測定はすべてブラウザ上で行います。データはどこにも送信されません。ブラウザの仕様上、ゲーム内の入力そのものとは違う経路で測るため、結果は目安として使ってください。</p>
-  </section>
-
-<script src="js/analyze.js"></script>
-<script src="js/app.js"></script>
+<script src="js/core.js?v=@V@"></script>
+<script src="js/page.js?v=@V@"></script>

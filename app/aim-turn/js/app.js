@@ -26,7 +26,7 @@
   $('dpiChips').innerHTML = DPIS.map(function (d) { return '<button type="button" data-dpi="' + d + '">' + d + '</button>'; }).join('');
   $('yawTbl').querySelector('tbody').innerHTML = C.GAMES.map(function (g) {
     var step = g.dec === 0 ? '整数' : (1 / Math.pow(10, g.dec)).toFixed(g.dec);
-    return '<tr><td>' + g.name + '</td><td class="num">' + g.yaw + '</td><td class="num">' + step + '</td><td class="tn-src">' + (g.src || '') + '</td></tr>';
+    return '<tr><td>' + g.name + '<small class="tn-src-m">' + (g.src || '') + '</small></td><td class="num">' + g.yaw + '</td><td class="num">' + step + '</td><td class="tn-src">' + (g.src || '') + '</td></tr>';
   }).join('');
 
   /* ---------- 表示ヘルパ ---------- */

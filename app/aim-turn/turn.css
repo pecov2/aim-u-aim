@@ -21,8 +21,8 @@
 .tn-d-aim{stroke:var(--ac);stroke-width:3;stroke-linecap:round}
 .tn-d-dot{fill:var(--ac)}
 .tn-d-me{fill:var(--ink)}
-.tn-d-lbl{fill:#fff;font:800 8px var(--en);text-anchor:middle;letter-spacing:.06em}
-.tn-d-n{fill:var(--mute);font:600 9px var(--mono)}
+.tn-d-lbl{fill:#fff;font:800 9px var(--en);text-anchor:middle;letter-spacing:.06em}
+.tn-d-n{fill:var(--mute);font:700 13px var(--ja)}
 .tn-dial-k{margin:0;font-weight:800;font-size:.9rem;color:var(--ink)}
 .tn-dial-v{margin:4px 0 10px;font-size:1rem;color:var(--ink)}
 .tn-dial-v b{font-family:var(--en);font-weight:900;font-size:1.9rem;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
@@ -40,9 +40,16 @@
 .tn-meas-out[hidden]{display:none}
 .tn-meas-out .tn-link{margin-left:2px}
 @media (max-width:760px){
-  .tn-dialsec{grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px}
+  .tn-dialsec{grid-template-columns:140px minmax(0,1fr);gap:16px;padding:16px}
   .tn-dial-v b{font-size:1.5rem}
   .tn-meas-in{grid-template-columns:1fr}
 }
 @media (max-width:420px){.tn-dialsec{grid-template-columns:1fr}.tn-dialwrap{max-width:170px;margin:0 auto}}
 .app td.tn-src{white-space:normal;font-size:.8rem;color:var(--mute);min-width:11em}
+.tn-src-m{display:none}
+.tn-meas-in .tn-unit{max-width:260px}
+@media (max-width:760px){
+  .app #yawTbl .tn-src,.app #yawTbl th:nth-child(4){display:none}
+  .tn-src-m{display:block;margin-top:2px;font-size:.72rem;line-height:1.45;color:var(--mute);font-weight:400;white-space:normal}
+  .app #yawTbl td:first-child{white-space:normal;min-width:9em}
+}

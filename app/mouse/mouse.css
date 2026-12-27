@@ -161,7 +161,7 @@
   .mm-paper{padding:24px 18px 18px;margin:0 -8px}.mm-stamp{width:80px;height:80px;font-size:.84rem}.mm-pt{gap:12px}
   .mm-rows>li{grid-template-columns:1.6em minmax(0,1fr) auto;gap:2px 8px}.mm-rows .r,.mm-rows .nx{grid-column:2/-1}.mm-rows .s{grid-row:1;grid-column:3}
   .mm-who{width:100%}.app .mm-who input{flex:1 1 100%;width:auto}.mm-cb p{margin-left:0}
-  .app .mm-war,.mm-war tbody,.mm-war tr{display:block}.mm-war thead{display:none}.app .mm-war tr{padding:14px 0;border-bottom:1px solid var(--line)}.app .mm-war tbody th,.app .mm-war td{display:block;padding:0;border:0;white-space:normal}.app .mm-war tbody th{font-size:1.02rem}.app .mm-war td:nth-child(3){margin-top:3px;font-size:.86rem;color:var(--mute)}
+  .app .mm-war,.mm-war tbody,.mm-war tr{display:block}.mm-war thead{display:none}.app .mm-war tr{padding:14px 0;border-bottom:1px solid var(--line)}.app .mm-war tbody th,.app .mm-war td{display:block;padding:0;border:0;white-space:normal}.app .mm-tw .mm-war tbody tr:last-child>*{border-bottom:0}.app .mm-war tbody th{font-size:1.02rem}.app .mm-war td:nth-child(3){margin-top:3px;font-size:.86rem;color:var(--mute)}
   .mm-runs li{grid-template-columns:3.6em 4.4em minmax(0,1fr) auto;gap:8px}
 }
 @media (prefers-reduced-motion:reduce){.mm-zone .cable.p.go{animation:none}.mm-stamp{transform:none}}

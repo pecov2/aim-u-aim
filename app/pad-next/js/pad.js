@@ -44,7 +44,7 @@
     if (p.status === 'ended') return '';
     var q = encodeURIComponent(p.q || (p.brand + ' ' + p.name)), rs = 'https://search.rakuten.co.jp/search/mall/' + q + '/', ys = 'https://shopping.yahoo.co.jp/search?p=' + q;
     var rel = ' rel="sponsored nofollow noopener" target="_blank"';
-    return '<span class="shops"><a class="s-am" href="https://www.amazon.co.jp/s?k=' + q + '&tag=' + AFF.amazon + '"' + rel + '>Amazon</a>' +
+    return '<span class="shops"><span class="pm-pr">PR</span><a class="s-am" href="https://www.amazon.co.jp/s?k=' + q + '&tag=' + AFF.amazon + '"' + rel + '>Amazon</a>' +
       '<a class="s-rk" href="https://hb.afl.rakuten.co.jp/hgc/' + AFF.rakuten + '/?pc=' + encodeURIComponent(rs) + '&m=' + encodeURIComponent(rs) + '"' + rel + '>楽天</a>' +
       '<a class="s-yh" href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=' + AFF.vcSid + '&pid=' + AFF.vcPid + '&vc_url=' + encodeURIComponent(ys) + '"' + rel + '>Yahoo!</a></span>';
   }
@@ -132,6 +132,7 @@
     var z = bestSize(p); if (!z) return null;
     var c = Math.abs(p.step - t) * 30, ok = [], ng = [], hd = p.surface === 'glass' || p.surface === 'plastic';
     ok.push(p.basis_ja ? '公式の説明: ' + p.basis_ja : STEP[p.step]);
+    if (p.surface_ja) ok.push('表面: ' + p.surface_ja);
     if (S.hum === '1') {
       if (hd) { c -= 6; ok.push('布ではないので汗を吸わない'); }
       else if (p.humidity_ja && !/記載なし|記述なし|記載はなし|記述はなし/.test(p.humidity_ja)) { c -= 6; ok.push('汗・湿気の公式説明: ' + p.humidity_ja); }
@@ -177,7 +178,9 @@
     for (var i = 1; i <= 5; i++) h += '<li' + (i === base ? ' class="on"' : '') + '><i></i>' + STEP[i] + '</li>';
     $('pmRes').innerHTML = '<p class="pm-res-k">合いそうな滑り</p><p class="pm-res-v">' + STEP[base] + '</p><ol class="pm-scale">' + h + '</ol>' +
       '<p class="pm-res-w">' + T.why.map(esc).join('。') + (T.why.length ? '。' : '条件の偏りがないので、中間から選んでいます。') + '</p>' +
-      '<dl class="pm-res-s"><div><dt>180°振り向く長さ</dt><dd>' + nf(S.cm / 2) + '<small>cm</small></dd></div><div><dt>ほしいパッドの幅</dt><dd>' + Math.ceil(need) + '<small>cm 以上</small></dd></div></dl>';
+      '<dl class="pm-res-s"><div><dt>180°振り向く長さ</dt><dd>' + nf(S.cm / 2) + '<small>cm</small></dd></div><div><dt>ほしいパッドの幅</dt><dd>' + Math.ceil(need) + '<small>cm 以上</small></dd></div></dl>' +
+      (P.main.length ? '<div class="pm-res-q"><p>候補</p>' + P.main.map(function (r, i) { return '<button type="button" data-open="' + r.p.id + '"><span>' + (i + 1) + '</span><b>' + esc(r.p.nick) + '</b><small>' + esc(r.p.brand) + '・' + esc(lab(r.z.z)) + '</small></button>'; }).join('') + '<a href="#picks">理由とお店を見る ↓</a></div>' : '');
+    paintMap();
     $('pmMain').innerHTML = P.main.length ? P.main.map(function (r, i) { return rankHtml(r, '候補 ' + (i + 1)); }).join('') : '<li class="pm-none">この条件で置けるパッドがありません。机の大きさか「日本で買えるもの」の条件をゆるめてください。</li>';
     var a = (P.stop ? rankHtml(P.stop, 'もっと止めたくなったら') : '') + (P.glide ? rankHtml(P.glide, 'もっと滑らせたくなったら') : '');
     $('pmAlt').innerHTML = a; $('pmAltW').hidden = !a;
@@ -247,6 +250,15 @@
     var row = function (name, bs) { var h = '<tr><th scope="row">' + esc(name) + '</th>'; for (var s = 1; s <= 5; s++) h += '<td data-s="' + STEP[s] + '">' + cell(bs, s) + '</td>'; return h + '</tr>'; };
     var hd = '<tr><th></th>'; for (var s = 1; s <= 5; s++) hd += '<th scope="col"><span>' + s + '</span>' + STEP[s] + '</th>';
     $('mapView').innerHTML = '<table class="pm-map"><thead>' + hd + '</tr></thead><tbody>' + most.map(function (b) { return row(b, [b]); }).join('') + (few.length ? row('そのほか', few) : '') + '</tbody></table>';
+    paintMap();
+  }
+
+  /* 診断の段と候補を、並びの表にも出す */
+  function paintMap() {
+    var t = document.querySelector('.pm-map'); if (!t || !P) return;
+    var b = Math.round(P.T.t), ids = P.main.map(function (r) { return r.p.family; });
+    t.querySelectorAll('tr').forEach(function (tr) { [].forEach.call(tr.children, function (c, i) { c.classList.toggle('hit', i === b); }); });
+    t.querySelectorAll('.pm-pill').forEach(function (x) { var p = BY[x.dataset.open], on = ids.indexOf(p.family) >= 0 && P.main.some(function (r) { return r.p.family === p.family && r.p.step === p.step; }); x.classList.toggle('pick', on); });
   }
 
   /* ---------- 一覧 ---------- */

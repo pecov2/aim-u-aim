@@ -32,7 +32,7 @@
 .tn-dialin .small{margin:4px 0 0}
 
 .tn-steps{margin:0 0 14px;padding-left:1.4em;font-size:.92rem;line-height:1.8}
-.tn-meas-in{display:grid;grid-template-columns:auto minmax(0,220px);gap:12px;align-items:center}
+.tn-meas-in{display:grid;grid-template-columns:auto minmax(0,200px);justify-content:start;gap:14px;align-items:center}
 .tn-meas-in label{font-weight:800;font-size:.88rem;color:var(--ink)}
 .tn-meas .tn-unit{grid-template-columns:1fr auto;align-items:center}
 .tn-unitlbl{font-weight:800;color:var(--mute)}
@@ -45,3 +45,4 @@
   .tn-meas-in{grid-template-columns:1fr}
 }
 @media (max-width:420px){.tn-dialsec{grid-template-columns:1fr}.tn-dialwrap{max-width:170px;margin:0 auto}}
+.app td.tn-src{white-space:normal;font-size:.8rem;color:var(--mute);min-width:11em}

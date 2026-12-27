@@ -13,24 +13,24 @@
 
   /* dec = ゲームで入力できる小数の桁数。grp = 'main'(よく使う)/'more' */
   var GAMES = [
-    { id: 'valorant', name: 'VALORANT',              short: 'VALORANT',  yaw: 0.07,          dec: 3, grp: 'main' },
-    { id: 'cs2',      name: 'CS2 / CS:GO',           short: 'CS2',       yaw: 0.022,         dec: 3, grp: 'main' },
-    { id: 'apex',     name: 'Apex Legends',          short: 'Apex',      yaw: 0.022,         dec: 3, grp: 'main' },
-    { id: 'ow2',      name: 'Overwatch 2',           short: 'OW2',       yaw: 0.0066,        dec: 2, grp: 'main' },
-    { id: 'marvel',   name: 'Marvel Rivals',         short: 'Marvel Rivals', yaw: 0.0175,    dec: 2, grp: 'main' },
-    { id: 'fortnite', name: 'Fortnite (%の数値)',    short: 'Fortnite',  yaw: 0.005555,      dec: 1, grp: 'main', hint: '%の数値。例: 6.5' },
-    { id: 'cod',      name: 'Call of Duty (BO6・BO7・MW3・WZ)', short: 'CoD', yaw: 0.0066,    dec: 2, grp: 'main' },
-    { id: 'r6',       name: 'Rainbow Six Siege',     short: 'R6S',       yaw: 0.00572957795, dec: 0, grp: 'main', hint: '整数' },
-    { id: 'deadlock', name: 'Deadlock',              short: 'Deadlock',  yaw: 0.044,         dec: 2, grp: 'more' },
-    { id: 'finals',   name: 'THE FINALS',            short: 'THE FINALS', yaw: 0.001,        dec: 1, grp: 'more' },
-    { id: 'arc',      name: 'ARC Raiders',           short: 'ARC Raiders', yaw: 0.001361,    dec: 2, grp: 'more' },
-    { id: 'destiny2', name: 'Destiny 2',             short: 'Destiny 2', yaw: 0.0066,        dec: 0, grp: 'more', hint: '整数' },
-    { id: 'tarkov',   name: 'Escape from Tarkov',    short: 'Tarkov',    yaw: 0.125,         dec: 2, grp: 'more' },
-    { id: 'tf2',      name: 'Team Fortress 2',       short: 'TF2',       yaw: 0.022,         dec: 3, grp: 'more' },
-    { id: 'quake',    name: 'Quake Champions',       short: 'Quake',     yaw: 0.022,         dec: 3, grp: 'more' },
+    { id: 'valorant', name: 'VALORANT',              short: 'VALORANT',  yaw: 0.07,          dec: 3, grp: 'main', src: '換算サイト3つ以上で一致' },
+    { id: 'cs2',      name: 'CS2 / CS:GO',           short: 'CS2',       yaw: 0.022,         dec: 3, grp: 'main', src: 'Source の初期値 m_yaw 0.022' },
+    { id: 'apex',     name: 'Apex Legends',          short: 'Apex',      yaw: 0.022,         dec: 3, grp: 'main', src: 'Source 系の初期値 0.022' },
+    { id: 'ow2',      name: 'Overwatch 2',           short: 'OW2',       yaw: 0.0066,        dec: 2, grp: 'main', src: '換算サイト3つ以上で一致' },
+    { id: 'marvel',   name: 'Marvel Rivals',         short: 'Marvel Rivals', yaw: 0.0175,    dec: 2, grp: 'main', src: '換算サイト4つで一致(1つは 0.022)' },
+    { id: 'fortnite', name: 'Fortnite (%の数値)',    short: 'Fortnite',  yaw: 0.005555,      dec: 1, grp: 'main', src: '換算サイト3つ以上で一致', hint: '%の数値。例: 6.5' },
+    { id: 'cod',      name: 'Call of Duty (BO6・BO7・MW3・WZ)', short: 'CoD', yaw: 0.0066,    dec: 2, grp: 'main', src: '換算サイト3つ以上で一致' },
+    { id: 'r6',       name: 'Rainbow Six Siege',     short: 'R6S',       yaw: 0.00572957795, dec: 0, grp: 'main', src: '換算サイト3つ以上で一致(倍率 0.02)', hint: '整数' },
+    { id: 'deadlock', name: 'Deadlock',              short: 'Deadlock',  yaw: 0.044,         dec: 2, grp: 'more', src: '換算サイト3つで一致(2つは 0.022)' },
+    { id: 'finals',   name: 'THE FINALS',            short: 'THE FINALS', yaw: 0.001,        dec: 1, grp: 'more', src: '換算サイト3つで一致(古い記事1つは別の値)' },
+    { id: 'arc',      name: 'ARC Raiders',           short: 'ARC Raiders', yaw: 0.001361,    dec: 2, grp: 'more', src: '換算サイト2つで一致' },
+    { id: 'destiny2', name: 'Destiny 2',             short: 'Destiny 2', yaw: 0.0066,        dec: 0, grp: 'more', src: '換算サイト4つで一致', hint: '整数' },
+    { id: 'tarkov',   name: 'Escape from Tarkov',    short: 'Tarkov',    yaw: 0.125,         dec: 2, grp: 'more', src: '換算サイト3つで一致' },
+    { id: 'tf2',      name: 'Team Fortress 2',       short: 'TF2',       yaw: 0.022,         dec: 3, grp: 'more', src: 'Source の初期値 m_yaw 0.022' },
+    { id: 'quake',    name: 'Quake Champions',       short: 'Quake',     yaw: 0.022,         dec: 3, grp: 'more', src: 'Quake 系の初期値 m_yaw 0.022' },
     /* エイム練習ソフトは感度スケールを選べる。ここに入れたのはその練習ソフト自身のスケール */
-    { id: 'aimlabs',  name: 'Aimlabs (Aimlabsスケール)', short: 'Aimlabs', yaw: 0.05,          dec: 3, grp: 'trainer', hint: '感度スケールが「Aimlabs」のとき' },
-    { id: 'kovaaks',  name: "KovaaK's (CS:GOスケール)", short: "KovaaK's", yaw: 0.022,       dec: 3, grp: 'trainer', hint: '感度スケールが「CS:GO」のとき' }
+    { id: 'aimlabs',  name: 'Aimlabs (Aimlabsスケール)', short: 'Aimlabs', yaw: 0.05,          dec: 3, grp: 'trainer', src: '換算サイト2つで一致', hint: '感度スケールが「Aimlabs」のとき' },
+    { id: 'kovaaks',  name: "KovaaK's (CS:GOスケール)", short: "KovaaK's", yaw: 0.022,       dec: 3, grp: 'trainer', src: '換算サイト2つで一致', hint: '感度スケールが「CS:GO」のとき' }
   ];
 
   function byId(id) {

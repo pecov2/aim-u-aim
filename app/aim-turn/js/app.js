@@ -26,7 +26,7 @@
   $('dpiChips').innerHTML = DPIS.map(function (d) { return '<button type="button" data-dpi="' + d + '">' + d + '</button>'; }).join('');
   $('yawTbl').querySelector('tbody').innerHTML = C.GAMES.map(function (g) {
     var step = g.dec === 0 ? '整数' : (1 / Math.pow(10, g.dec)).toFixed(g.dec);
-    return '<tr><td>' + g.name + '</td><td class="num">' + g.yaw + '</td><td class="num">' + step + '</td></tr>';
+    return '<tr><td>' + g.name + '</td><td class="num">' + g.yaw + '</td><td class="num">' + step + '</td><td class="tn-src">' + (g.src || '') + '</td></tr>';
   }).join('');
 
   /* ---------- 表示ヘルパ ---------- */
@@ -105,7 +105,7 @@
       note.hidden = false;
       if (cm <= pad) note.textContent = 'パッドの横幅 ' + nf(pad, 0) + ' cm の中で、360°をマウスを持ち上げずに回れます。';
       else note.textContent = '360°回るにはパッドの横幅 ' + nf(pad, 0) + ' cm を約 ' + Math.ceil(cm / pad) + ' 回分動かします(持ち上げて戻す動作が入ります)。' +
-        (cm / 2 > pad ? ' 180°でもパッドの横幅を超えています。' : ' 180°はパッドの中に収まります。');
+        (cm / 2 > pad ? ' 180°でもパッドの横幅を超えています。' + padTip(pad, dpi, src) : ' 180°はパッドの中に収まります。');
     } else note.hidden = true;
     drawRuler(cm, pad > 0 ? pad : 0);
 
@@ -174,6 +174,13 @@
     return best && Math.abs(best.c.diffPct) < Math.abs(cur.diffPct) / 2 && best.d !== curDpi ? best : null;
   }
 
+  /* 180°をパッドに収めるのに必要な感度(振り向き = パッド幅の2倍まで) */
+  function padTip(pad, dpi, g) {
+    if (!g) return ' 180°を収めるには、振り向きを ' + nf(pad * 2, 0) + ' cm 以下にします。';
+    var s = C.sensForCm(g, dpi, pad * 2), step = Math.pow(10, -g.dec), up = Math.ceil(s / step - 1e-9) * step;
+    return ' 180°を収めるには振り向き ' + nf(pad * 2, 0) + ' cm 以下、' + g.short + ' なら感度 ' + up.toFixed(g.dec) + ' 以上です。';
+  }
+
   /* ---------- 動かした距離と回る角度(上から見た図) ---------- */
   var dial = { cm: 0, dist: null, auto: true };
   function arcPath(r, deg) {
@@ -197,7 +204,7 @@
     h += '<line class="tn-d-start" x1="0" y1="0" x2="0" y2="-104"/>';
     h += '<g transform="rotate(' + (deg % 360).toFixed(2) + ')"><path class="tn-d-view" d="M0 0 L-20 -60 A64 64 0 0 1 20 -60 Z"/><line class="tn-d-aim" x1="0" y1="0" x2="0" y2="-112"/><circle cx="0" cy="-112" r="5" class="tn-d-dot"/></g>';
     h += '<circle r="13" class="tn-d-me"/><text class="tn-d-lbl" y="5">YOU</text>';
-    h += '<text class="tn-d-n" x="0" y="-116" text-anchor="middle">0°</text>';
+    h += '<text class="tn-d-n" x="0" y="-121" text-anchor="middle">正面</text>';
     $('dial').innerHTML = h;
     $('moveCm').textContent = nf(d, 1);
     $('moveDeg').textContent = nf(deg, 0) + '°' + (turns > 0 ? '(' + turns + '周と' + nf(rest, 0) + '°)' : '');

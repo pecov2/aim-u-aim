@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="turn.css?v=20261227">
+<link rel="stylesheet" href="turn.css?v=20261227b">
 <div class="tn-tool google-anno-skip">
   <div class="tn-hist" id="hist" hidden><span class="tn-hist-k">最近の設定</span><span id="histList"></span><button type="button" class="tn-hist-x" id="histClear" title="最近の設定を消す">消す</button></div>
   <div class="tabs" role="tablist" aria-label="入力方法">
@@ -83,7 +83,7 @@
   </section>
 
   <section class="tn-dialsec" id="dialSec" aria-label="マウスを動かす距離と回る角度">
-    <div class="tn-dialwrap"><svg id="dial" viewBox="-120 -120 240 240" role="img" aria-label="視点が回る角度"></svg></div>
+    <div class="tn-dialwrap"><svg id="dial" viewBox="-124 -134 248 258" role="img" aria-label="視点が回る角度"></svg></div>
     <div class="tn-dialin">
       <p class="tn-dial-k">マウスを動かすと、何度回る?</p>
       <p class="tn-dial-v"><b id="moveCm">-</b> cm 動かすと <b id="moveDeg">-</b></p>
@@ -121,7 +121,7 @@
     <ol class="tn-steps">
       <li>練習場など、目印になる線や角がある場所で、照準を目印にぴったり合わせます。</li>
       <li>マウスパッドの横に定規を置き、マウスの左端の位置を覚えます。</li>
-      <li>マウスを水平にゆっくり動かし、照準がちょうど1周して同じ目印に戻ったところで止めます。動いた距離を下に入れてください。</li>
+      <li>マウスを水平にゆっくり動かし、照準がちょうど1周して同じ目印に戻ったところで止めます。動いた距離を下に入れてください。1周が長くて測りにくいときは、180°(真後ろ)で測って2倍にします。</li>
     </ol>
     <div class="tn-meas-in">
       <label for="measCm">測った1周の距離</label>
@@ -154,7 +154,7 @@
        <code>換算後の感度 = 360 × 2.54 ÷ (DPI × cm/360 × yaw)</code></p>
     <p>yawは、マウス1カウント・感度1あたりに視点が回る角度です。eDPIは「DPI × 感度」で、同じゲームの中で設定を比べるときの目安になります。ゲームが違うとeDPIは比べられないので、ゲーム間ではcm/360で比べます。</p>
     <h2>ゲームごとのyaw値</h2>
-    <div class="tablewrap"><table id="yawTbl"><thead><tr><th>タイトル</th><th>yaw</th><th>入力の刻み</th></tr></thead><tbody></tbody></table></div>
+    <div class="tablewrap"><table id="yawTbl"><thead><tr><th>タイトル</th><th>yaw</th><th>入力の刻み</th><th>値の確かめ方</th></tr></thead><tbody></tbody></table></div>
     <p class="small">yawは、エンジンの初期値(Source系の m_yaw 0.022 など)か、複数の感度換算サイトで同じ値になっているものだけを載せています(2026年12月に確認)。PUBG・Battlefield・Rust・Halo Infinite・Delta Force のように、視野角(FOV)で変わる・感度が直線でない・資料によって値が違う・確かめられる資料が1つしかないゲームは、まだ載せていません。エイム練習ソフトは感度スケールを選べるので、ソフト自身のスケールの値を載せています。</p>
     <h2>よく使う換算の早見表</h2>
     <p>DPIを変えない場合、感度は次の倍率でそのまま換算できます(上の yaw 値の比です)。「例」を押すと、その組み合わせが上の計算機に入ります。</p>
@@ -207,5 +207,5 @@
     <p class="small">更新: 2026年12月27日 Aimlabs・KovaaK's を追加し、回る角度の図、測った距離から実際のDPIを出す機能、最近の設定を加えました。2026年12月19日 Marvel Rivals の係数を修正し、Deadlock・THE FINALS・ARC Raiders・Destiny 2・Escape from Tarkov・Team Fortress 2・Quake Champions を追加しました。</p>
   </section>
 
-<script src="js/calc.js?v=20261227"></script>
-<script src="js/app.js?v=20261227"></script>
+<script src="js/calc.js?v=20261227b"></script>
+<script src="js/app.js?v=20261227b"></script>

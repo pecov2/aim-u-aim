@@ -102,7 +102,15 @@ def pad(a=True):
             f'<path d="M-74 -20h40M-74 0h28" stroke="{AC if a else INK}"/>')
 
 
-OBJ = {"phone": phone, "pad": pad, "monitor": monitor, "mouse": mouse, "keyboard": keyboard, "headset": headset, "router": router,
+def mixamp(a=True):
+    ticks = "".join(f'<path d="M0 -50v-9" transform="translate(-26 0) rotate({d})"/>' for d in (-120, -60, 0, 60, 120))
+    return (f'<rect x="-100" y="-66" width="200" height="132" rx="18" fill="{W}"/>{ticks}'
+            f'<circle cx="-26" cy="0" r="38" fill="{W}"/><path d="M-26 -14V-32" stroke="{AC if a else INK}" stroke-width="9"/>'
+            f'<circle cx="62" cy="-30" r="11"/><circle cx="62" cy="-30" r="3" fill="{INK}" stroke="none"/><circle cx="62" cy="6" r="7" fill="{AC if a else W}"/><path d="M52 36h20"/>'
+            f'<path d="M-60 66v22M0 66v22M62 66v22"/>')
+
+
+OBJ = {"mixamp": mixamp, "phone": phone, "pad": pad, "monitor": monitor, "mouse": mouse, "keyboard": keyboard, "headset": headset, "router": router,
        "chip": chip, "crosshair": crosshair, "notebook": notebook}
 SEC_OBJ = {"pc": ["chip", "monitor"], "fps": ["crosshair", "monitor"], "network": ["router"],
            "device": ["mouse", "headset", "keyboard"], "journal": ["notebook"]}

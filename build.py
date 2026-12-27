@@ -519,6 +519,11 @@ TOOLS = [
          lead="いま使っているパッドや振り向き、机の大きさから、合う滑りとサイズの候補を出します。約120種類を公式の説明で並べ、3枚まで重ねて比べられます。",
          desc="約120種類のマウスパッドを、滑り・硬さ・素材・大きさで比較。いまのパッドより「もう少し滑る・止まる」1枚や、机に置いたときの大きさと180°振り向きの余裕もわかる無料の診断です。",
          words=["マウスパッド", "パッド", "滑り", "止め", "布", "ガラス", "Artisan", "コントロール", "スピード"]),
+    dict(key="mix", name="ミックスアンプ比較(配線図・対応機種)", h1='ミックスアンプ比較<small class="ma-h1">配線図つき・PS5 / Switch / Xbox / PC 対応表</small>', en="MIXAMP", url="/app/mixamp-compare/", page="mixamp-compare", obj="mixamp", color="",
+         title="ミックスアンプ比較｜PS5・PS4・Switch・Xbox・PCのつなぎ方を配線図で(要らない場合も)",
+         lead="遊ぶ機種とヘッドセット、話す相手を選ぶと、そもそも要るか、どれを、どのケーブルでつなぐかを配線図で出します。ミックスアンプとゲーム用DAC、ミキサー@N@機種の対応表つき。",
+         desc="ミックスアンプ・ゲーム用DAC・ミキサー@N@機種を比較。PS5・PS4・Switch・Switch 2・Xbox・PCごとに、つなぎ方の配線図、要る変換器、使えなくなる機能、本体だけで済む方法を公式情報から無料で確かめられます。",
+         words=["ミックスアンプ", "MixAmp", "DAC", "ボイスチャット", "ヘッドセット", "サウンド", "Discord", "マイク", "イコライザー", "足音"]),
 ]
 
 # サイトとして推すラグ対策ツール(アフィリエイト)。記事・トップ・/lag/ に表示する
@@ -591,7 +596,7 @@ def partners_box(title="ラグ・Ping が気になるなら、経路を変える
 
 
 # データを確かめ終える(data/<dir>/READY ができる)まで、そのツールは出さない
-_GATED = {"mc": "mice", "pad": "pads"}
+_GATED = {"mc": "mice", "mix": "mixamp", "pad": "pads"}
 TOOLS = [t for t in TOOLS if t["key"] not in _GATED or os.environ.get("PREVIEW_TOOLS")
          or os.path.exists(os.path.join(ROOT, "data", _GATED[t["key"]], "READY"))]
 
@@ -607,7 +612,7 @@ def tool_card(t, big=False):
             f'<span class="tool-d">{esc(t["desc"])}</span><span class="tool-go">無料で使う →</span></span></a>')
 
 
-TOOL_ONE = {"turn": "ゲームが変わっても同じ振り向きにする", "mouse": "二重クリック・ホイール・Hz・DPI の故障を診断",
+TOOL_ONE = {"mix": "つなぎ方を配線図で。要らない場合も分かる", "turn": "ゲームが変わっても同じ振り向きにする", "mouse": "二重クリック・ホイール・Hz・DPI の故障を診断",
             "hz": "60Hz と 240Hz の違いを目で見る", "pc": "CPU と GPU の相性・ボトルネックを確認", "mc": "手の大きさに合うマウスを約220機種から探す",
             "at": "ゲームと同じ感度で、エイムを6種目測定", "mon": "Hz・フレーム落ち・残像をチェック", "kb": "同時押し・チャタリング・入力をテスト",
             "pad": "自分に合う滑りと止めのパッドを診断"}
@@ -1170,6 +1175,28 @@ def build_pads():
     return len(out)
 
 
+MIX_N = {}
+
+
+def build_mixamp():
+    """data/mixamp/*.json(公式仕様)をまとめて、ミックスアンプ比較が読む JS にする。決まりは data/mixamp/SCHEMA.md。"""
+    base = os.path.join(ROOT, "data", "mixamp")
+    if not os.path.exists(os.path.join(base, "READY")):
+        return 0
+    out = [m for f in sorted(glob.glob(os.path.join(base, "*.json"))) for m in json.load(open(f, encoding="utf-8"))]
+    if len({m["id"] for m in out}) != len(out):
+        raise SystemExit("data/mixamp: id が重なっています")
+    js = "window.MixData=" + json.dumps([{k: v for k, v in m.items() if v not in (None, "", [], {})} for m in out], ensure_ascii=False, separators=(",", ":")) + ";\n"
+    MIX_N["n"] = len(out)
+    for t in TOOLS:
+        if t["key"] == "mix":
+            for k in ("lead", "desc"):
+                t[k] = t[k].replace("@N@", str(len(out)))
+    os.makedirs(os.path.join(ROOT, "app", "mixamp-compare", "js"), exist_ok=True)
+    open(os.path.join(ROOT, "app", "mixamp-compare", "js", "data.js"), "w", encoding="utf-8").write(js)
+    return len(out)
+
+
 def app_page(t, posts):
     """ツールのページ(/app/<name>/)。中身は content/apps/<name>.html、動きは app/<name>/js/ の JavaScript。"""
     inner = open(os.path.join(ROOT, "content", "apps", t["page"] + ".html"), encoding="utf-8").read()
@@ -1184,6 +1211,10 @@ def app_page(t, posts):
         base = os.path.join(ROOT, "app", "mouse-compare")
         ver = hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("mc.css", "js/mice.js", "js/shape.js", "js/mc.js"))).hexdigest()[:8]
         inner = inner.replace("@V@", ver).replace("@N@", str(MICE_N["n"]))
+    if t["key"] == "mix":
+        base = os.path.join(ROOT, "app", "mixamp-compare")
+        ver = hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("ma.css", "js/data.js", "js/wire.js", "js/ma.js", "js/knob.js"))).hexdigest()[:8]
+        inner = inner.replace("@V@", ver).replace("@N@", str(MIX_N["n"]))
     rel = sorted(posts, key=lambda p: -tool_scores(p["_md"])[t["key"]])[:4]
     other = [o for o in TOOLS if o is not t]
     body = f"""<section class="app-head"><div class="in app-head-in">
@@ -1402,6 +1433,7 @@ GENERATED = ["index.html", "archives", "pc", "fps", "network", "device", "journa
 
 def build():
     posts = load_posts()
+    build_mixamp()   # 台数をツールの紹介文に入れるので、最初に呼ぶ
     by_id = {p["id"]: p for p in posts}
     ACTIVE.clear()
     ACTIVE.update(p["section"] for p in posts)

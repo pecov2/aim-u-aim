@@ -1,0 +1,4399 @@
+[
+{
+ "id": "epos-gsx-1000-2nd",
+ "brand": "EPOS",
+ "name": "GSX 1000 2nd Edition",
+ "q": "EPOS GSX 1000 2nd Edition",
+ "kind": "mixamp",
+ "release": 2022,
+ "status": "ended",
+ "status_ja": "EPOSはゲーミング製品を段階的に終了すると発表(2023年8月)。親会社は2024年中に完了する見込みと説明。サポートと保証は続けると案内",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 26800,
+  "usd": null,
+  "src": "発売時の直販価格(PHILE WEB 2022-12)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": true,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "再生先が2つ出る。「main」を既定の再生、「communication(chat)」を既定の通信に分けると、チャット音量リングが効く。ゲーム内だけの音量は変えられず、効くのはDiscordなどの通話アプリ",
+   "src": "https://www.eposaudio.com/globalassets/__pim/products/gsx-1000/6a4f675e-3bfb-42ab-8642-2d82fd0f673b_11711_gaming-qa-gsx1000_fr_original.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Mac対応と記載。サラウンドやチャット音量がMacでどう働くかの説明は見つからない",
+   "src": "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-1000-2nd-edition/cbd845aa-1a25-4e32-a085-5e7911ba9f29_37912_fact-sheet-gsx-1000-2nd-edition_jp_v3_original.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はWindowsとMacだけ。ゲーム機は書かれていない",
+   "src": "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-1000-2nd-edition/cbd845aa-1a25-4e32-a085-5e7911ba9f29_37912_fact-sheet-gsx-1000-2nd-edition_jp_v3_original.pdf",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はWindowsとMacだけ。ゲーム機は書かれていない",
+   "src": "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-1000-2nd-edition/cbd845aa-1a25-4e32-a085-5e7911ba9f29_37912_fact-sheet-gsx-1000-2nd-edition_jp_v3_original.pdf",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はWindowsとMacだけ。ゲーム機は書かれていない",
+   "src": "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-1000-2nd-edition/cbd845aa-1a25-4e32-a085-5e7911ba9f29_37912_fact-sheet-gsx-1000-2nd-edition_jp_v3_original.pdf",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はWindowsとMacだけ。ゲーム機は書かれていない",
+   "src": "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-1000-2nd-edition/cbd845aa-1a25-4e32-a085-5e7911ba9f29_37912_fact-sheet-gsx-1000-2nd-edition_jp_v3_original.pdf",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はWindowsとMacだけ。ゲーム機は書かれていない",
+   "src": "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-1000-2nd-edition/cbd845aa-1a25-4e32-a085-5e7911ba9f29_37912_fact-sheet-gsx-1000-2nd-edition_jp_v3_original.pdf",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はWindowsとMacだけ。ゲーム機は書かれていない",
+   "src": "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-1000-2nd-edition/cbd845aa-1a25-4e32-a085-5e7911ba9f29_37912_fact-sheet-gsx-1000-2nd-edition_jp_v3_original.pdf",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体のリングで、全体の音量とは別にチャット音量を調整",
+ "eq_ja": "本体のタッチパネルで切り替え。設定はプリセットに保存できる",
+ "eq_onboard": true,
+ "sur_ja": "7.1ch バーチャルサラウンド(2.0chと切り替え)",
+ "sur_onboard": true,
+ "app": null,
+ "hp_out": [
+  "3.5mm"
+ ],
+ "hp_ohm": "16–50Ω",
+ "hp_power": "最大 800mV RMS @32Ω(電圧表記。mWの公表なし)",
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "7.1ch・チャット・マイクとも 48kHz/16bit",
+ "mic_in": [
+  "3.5mm"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PC / Mac"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "マイク"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "スピーカー"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": [
+  100,
+  100,
+  25
+ ],
+ "weight_g": 220,
+ "limits_ja": [
+  "EPOSはゲーミング事業を終了中。サポートと保証は続けると案内しているが、期限は書かれていない"
+ ],
+ "good_ja": "PCだけで使い、手元のリングで通話の音量を変えたい人向け",
+ "unsure_ja": [
+  "端子がどの面にあるか(文章で確認できず。sideは仮の値)",
+  "ゲーム機で使えるかどうか(記載なし)",
+  "本体の寸法と重さはニュース記事の値",
+  "ヘッドホン推奨インピーダンスは公式16–50Ω、販売店表記は0–50Ω"
+ ],
+ "basis": "official",
+ "url": "https://www.eposaudio.com/ja/jp/gaming/support/knowledge-base/sound-card-and-amplifiers/gsx-1000-2nd-edition",
+ "sources": [
+  "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-1000-2nd-edition/cbd845aa-1a25-4e32-a085-5e7911ba9f29_37912_fact-sheet-gsx-1000-2nd-edition_jp_v3_original.pdf",
+  "https://www.eposaudio.com/ja/jp/gaming/support/knowledge-base/sound-card-and-amplifiers/gsx-1000-2nd-edition",
+  "https://www.eposaudio.com/globalassets/__pim/products/gsx-1000/6a4f675e-3bfb-42ab-8642-2d82fd0f673b_11711_gaming-qa-gsx1000_fr_original.pdf",
+  "https://www.eposaudio.com/gaming",
+  "https://via.ritzau.dk/announcement/7151?lang=en",
+  "https://www.phileweb.com/sp/news/d-av/202212/06/57045.html",
+  "https://www.e-earphone.jp/collections/20/products/302284"
+ ],
+ "call": {}
+},
+{
+ "id": "sennheiser-gsx-1000",
+ "brand": "Sennheiser / EPOS",
+ "name": "GSX 1000(初代)",
+ "q": "GSX 1000 ゼンハイザー ゲーミングアンプ",
+ "kind": "mixamp",
+ "release": 2017,
+ "status": "ended",
+ "status_ja": "2nd Editionに置き換わり、その後EPOSがゲーミング製品自体を終了",
+ "successor": "epos-gsx-1000-2nd",
+ "jp": "retail",
+ "price": {
+  "yen": 27000,
+  "usd": null,
+  "src": "発売時(週刊アスキー 2016-11)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": true,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "再生先が2つ出る。「main」を既定の再生、「communication(chat)」を既定の通信に分けると、チャット音量リングが効く。ゲーム内だけの音量は変えられず、効くのはDiscordなどの通話アプリ",
+   "src": "https://www.eposaudio.com/globalassets/__pim/products/gsx-1000/6a4f675e-3bfb-42ab-8642-2d82fd0f673b_11711_gaming-qa-gsx1000_fr_original.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Mac対応と記載。サラウンドやチャット音量がMacでどう働くかの説明は見つからない",
+   "src": "https://www.easylounge.com/pdf/Produits/3ca43736-1295-4567-890f-1545a24579b0/SENNGSX1000-Fiche%20Technique.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はPCとMacだけ。ゲーム機は書かれていない",
+   "src": "https://www.easylounge.com/pdf/Produits/3ca43736-1295-4567-890f-1545a24579b0/SENNGSX1000-Fiche%20Technique.pdf",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はPCとMacだけ。ゲーム機は書かれていない",
+   "src": "https://www.easylounge.com/pdf/Produits/3ca43736-1295-4567-890f-1545a24579b0/SENNGSX1000-Fiche%20Technique.pdf",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はPCとMacだけ。ゲーム機は書かれていない",
+   "src": "https://www.easylounge.com/pdf/Produits/3ca43736-1295-4567-890f-1545a24579b0/SENNGSX1000-Fiche%20Technique.pdf",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はPCとMacだけ。ゲーム機は書かれていない",
+   "src": "https://www.easylounge.com/pdf/Produits/3ca43736-1295-4567-890f-1545a24579b0/SENNGSX1000-Fiche%20Technique.pdf",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はPCとMacだけ。ゲーム機は書かれていない",
+   "src": "https://www.easylounge.com/pdf/Produits/3ca43736-1295-4567-890f-1545a24579b0/SENNGSX1000-Fiche%20Technique.pdf",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はPCとMacだけ。ゲーム機は書かれていない",
+   "src": "https://www.easylounge.com/pdf/Produits/3ca43736-1295-4567-890f-1545a24579b0/SENNGSX1000-Fiche%20Technique.pdf",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体のチャット用リングで、相手の声の音量を調整",
+ "eq_ja": "Music / Story / Esports / オフ を本体で切り替え",
+ "eq_onboard": true,
+ "sur_ja": "7.1ch バーチャルサラウンド(2.0chと切り替え)",
+ "sur_onboard": true,
+ "app": null,
+ "hp_out": [
+  "3.5mm"
+ ],
+ "hp_ohm": "16–150Ω",
+ "hp_power": "最大 1V RMS @32Ω(電圧表記。mWの公表なし)",
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "2chは最大 96kHz/24bit、7.1chは 48kHz/16bit、チャットは 16kHz/16bit",
+ "mic_in": [
+  "3.5mm"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "USB",
+   "conn": "usb-micro",
+   "dir": "both",
+   "ja": "PC / Mac"
+  },
+  {
+   "label": "Line Out",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "スピーカー"
+  },
+  {
+   "label": "Headphone",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  },
+  {
+   "label": "Microphone",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "マイク"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": null,
+ "weight_g": null,
+ "limits_ja": [
+  "EPOSはゲーミング事業を終了中。サポートと保証は続けると案内しているが、期限は書かれていない",
+  "7.1chのときは24bitにできない。24bit/96kHzはステレオのときだけ(EPOSのQ&A)",
+  "「この形式は対応していません」と出たら、main audioを16bit/44100Hzにする(EPOSのQ&A)"
+ ],
+ "good_ja": "中古で探す人向け。PC専用と考えるのが安全",
+ "unsure_ja": [
+  "USB端子は資料で食い違う(仕様書はMini-USB、説明書はMicro USB)",
+  "端子の面は文章で確認できず仮の値",
+  "発売は「2017年初頭予定」という記事による",
+  "本体の寸法と重さは公表資料になし"
+ ],
+ "basis": "official",
+ "url": "https://www.eposaudio.com/en/ae/gaming/support/knowledge-base/sound-card-and-amplifiers/gsx-1000--gsx-1200-pro",
+ "sources": [
+  "https://www.easylounge.com/pdf/Produits/3ca43736-1295-4567-890f-1545a24579b0/SENNGSX1000-Fiche%20Technique.pdf",
+  "https://www.easylounge.com/pdf/Produits/44c47c1c-b33a-47e1-83cb-fd949ad683d7/SENNGSX1000-Manuel.pdf",
+  "https://www.eposaudio.com/globalassets/__pim/products/gsx-1000/6a4f675e-3bfb-42ab-8642-2d82fd0f673b_11711_gaming-qa-gsx1000_fr_original.pdf",
+  "https://www.eposaudio.com/en/ae/gaming/support/knowledge-base/sound-card-and-amplifiers/gsx-1000--gsx-1200-pro",
+  "https://www.eposaudio.com/gaming",
+  "https://weekly.ascii.jp/elem/000/001/274/1274562/"
+ ],
+ "call": {}
+},
+{
+ "id": "sennheiser-gsx-1200-pro",
+ "brand": "Sennheiser / EPOS",
+ "name": "GSX 1200 PRO",
+ "q": "GSX 1200 PRO ゼンハイザー ゲーミングアンプ",
+ "kind": "mixamp",
+ "release": 2017,
+ "status": "ended",
+ "status_ja": "EPOSはゲーミング製品を段階的に終了すると発表(2023年8月)。親会社は2024年中に完了する見込みと説明。サポートと保証は続けると案内",
+ "successor": null,
+ "jp": "retail",
+ "price": {
+  "yen": 30240,
+  "usd": null,
+  "src": "発売時(週刊アスキー 2016-11)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": true,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "再生先が2つ出る。「main」を既定の再生、「communication(chat)」を既定の通信に分けると、チャット音量リングが効く。ゲーム内だけの音量は変えられず、効くのはDiscordなどの通話アプリ",
+   "src": "https://www.eposaudio.com/globalassets/__pim/products/gsx-1000/6a4f675e-3bfb-42ab-8642-2d82fd0f673b_11711_gaming-qa-gsx1000_fr_original.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Mac対応と記載。サラウンドやチャット音量がMacでどう働くかの説明は見つからない",
+   "src": "https://www.easylounge.com/pdf/Produits/8e743c3a-6943-4d30-abce-74dbc41a408c/SENNGSX1200PRO-Fiche%20Technique.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はPCとMacだけ。ゲーム機は書かれていない",
+   "src": "https://www.easylounge.com/pdf/Produits/8e743c3a-6943-4d30-abce-74dbc41a408c/SENNGSX1200PRO-Fiche%20Technique.pdf",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はPCとMacだけ。ゲーム機は書かれていない",
+   "src": "https://www.easylounge.com/pdf/Produits/8e743c3a-6943-4d30-abce-74dbc41a408c/SENNGSX1200PRO-Fiche%20Technique.pdf",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はPCとMacだけ。ゲーム機は書かれていない",
+   "src": "https://www.easylounge.com/pdf/Produits/8e743c3a-6943-4d30-abce-74dbc41a408c/SENNGSX1200PRO-Fiche%20Technique.pdf",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はPCとMacだけ。ゲーム機は書かれていない",
+   "src": "https://www.easylounge.com/pdf/Produits/8e743c3a-6943-4d30-abce-74dbc41a408c/SENNGSX1200PRO-Fiche%20Technique.pdf",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はPCとMacだけ。ゲーム機は書かれていない",
+   "src": "https://www.easylounge.com/pdf/Produits/8e743c3a-6943-4d30-abce-74dbc41a408c/SENNGSX1200PRO-Fiche%20Technique.pdf",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表はPCとMacだけ。ゲーム機は書かれていない",
+   "src": "https://www.easylounge.com/pdf/Produits/8e743c3a-6943-4d30-abce-74dbc41a408c/SENNGSX1200PRO-Fiche%20Technique.pdf",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体のチャット用リングで、相手の声の音量を調整",
+ "eq_ja": "Music / Story / Esports / オフ を本体で切り替え",
+ "eq_onboard": true,
+ "sur_ja": "7.1ch バーチャルサラウンド(2.0chと切り替え)",
+ "sur_onboard": true,
+ "app": null,
+ "hp_out": [
+  "3.5mm"
+ ],
+ "hp_ohm": "16–150Ω",
+ "hp_power": "最大 1V RMS @32Ω(電圧表記。mWの公表なし)",
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "2chは最大 96kHz/24bit、7.1chは 48kHz/16bit、チャットは 16kHz/16bit",
+ "mic_in": [
+  "3.5mm"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "USB",
+   "conn": "usb-micro",
+   "dir": "both",
+   "ja": "PC / Mac"
+  },
+  {
+   "label": "Line Out",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "スピーカー"
+  },
+  {
+   "label": "Headphone",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  },
+  {
+   "label": "Microphone",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "マイク"
+  },
+  {
+   "label": "A / B",
+   "conn": "2.5",
+   "dir": "both",
+   "ja": "GSX 1200 PRO どうしをつなぐ(Chat Link)"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": null,
+ "weight_g": null,
+ "limits_ja": [
+  "EPOSはゲーミング事業を終了中。サポートと保証は続けると案内しているが、期限は書かれていない",
+  "Chat Linkで最大8台を有線でつなぎ、近くの味方と直接話せる。つなげるのはGSX 1200 PROどうしだけ",
+  "7.1chのときは24bitにできない(EPOSのQ&A)"
+ ],
+ "good_ja": "同じ部屋のチームで、有線のボイスチャットを組みたい人向けの製品だった",
+ "unsure_ja": [
+  "USB端子は仕様書でMini-USB表記(同型のGSX 1000の説明書はMicro USB)",
+  "端子の面は仮の値",
+  "発売は「2017年初頭予定」という記事による",
+  "EQとリングの操作はGSX 1000の説明書から。1200 PROの説明書は未確認",
+  "端子の A / B は2.5mm(connに2.5を入れた)"
+ ],
+ "basis": "official",
+ "url": "https://www.eposaudio.com/en/ae/gaming/support/knowledge-base/sound-card-and-amplifiers/gsx-1000--gsx-1200-pro",
+ "sources": [
+  "https://www.easylounge.com/pdf/Produits/8e743c3a-6943-4d30-abce-74dbc41a408c/SENNGSX1200PRO-Fiche%20Technique.pdf",
+  "https://www.eposaudio.com/globalassets/__pim/products/gsx-1000/6a4f675e-3bfb-42ab-8642-2d82fd0f673b_11711_gaming-qa-gsx1000_fr_original.pdf",
+  "https://www.eposaudio.com/en/ae/gaming/support/knowledge-base/sound-card-and-amplifiers/gsx-1000--gsx-1200-pro",
+  "https://www.eposaudio.com/gaming",
+  "https://weekly.ascii.jp/elem/000/001/274/1274562/"
+ ],
+ "call": {}
+},
+{
+ "id": "epos-gsx-300",
+ "brand": "EPOS",
+ "name": "GSX 300",
+ "q": "EPOS GSX 300 USBサウンドカード",
+ "kind": "dac",
+ "release": 2020,
+ "status": "ended",
+ "status_ja": "EPOSはゲーミング製品を段階的に終了すると発表(2023年8月)。親会社は2024年中に完了する見込みと説明。サポートと保証は続けると案内",
+ "successor": null,
+ "jp": "retail",
+ "price": {
+  "yen": 10980,
+  "usd": null,
+  "src": "発売時・e☆イヤホン定価"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": true,
+   "eq": true,
+   "need_ja": "サラウンドとEQはWindows 10のEPOS Gaming Suiteが要る",
+   "note_ja": "ゲームと通話の音量を分けるつまみはない",
+   "src": "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-300/bb6001f9-7ce6-4a73-954e-2448600653c5_35692_fact-sheet_gsx-300_en_original.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応は「PC」とだけ。販売店はWindows PC用と案内",
+   "src": "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-300/bb6001f9-7ce6-4a73-954e-2448600653c5_35692_fact-sheet_gsx-300_en_original.pdf",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応は「PC」とだけ。販売店はWindows PC用と案内",
+   "src": "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-300/bb6001f9-7ce6-4a73-954e-2448600653c5_35692_fact-sheet_gsx-300_en_original.pdf",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応は「PC」とだけ。販売店はWindows PC用と案内",
+   "src": "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-300/bb6001f9-7ce6-4a73-954e-2448600653c5_35692_fact-sheet_gsx-300_en_original.pdf",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応は「PC」とだけ。販売店はWindows PC用と案内",
+   "src": "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-300/bb6001f9-7ce6-4a73-954e-2448600653c5_35692_fact-sheet_gsx-300_en_original.pdf",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応は「PC」とだけ。販売店はWindows PC用と案内",
+   "src": "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-300/bb6001f9-7ce6-4a73-954e-2448600653c5_35692_fact-sheet_gsx-300_en_original.pdf",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応は「PC」とだけ。販売店はWindows PC用と案内",
+   "src": "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-300/bb6001f9-7ce6-4a73-954e-2448600653c5_35692_fact-sheet_gsx-300_en_original.pdf",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応は「PC」とだけ。販売店はWindows PC用と案内",
+   "src": "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-300/bb6001f9-7ce6-4a73-954e-2448600653c5_35692_fact-sheet_gsx-300_en_original.pdf",
+   "ways": []
+  }
+ },
+ "balance_ja": null,
+ "eq_ja": "EPOS Gaming Suite(Windows)で設定。本体のボタンでモードを切り替え",
+ "eq_onboard": null,
+ "sur_ja": "7.1ch(EPOS Gaming Suiteが必要)",
+ "sur_onboard": false,
+ "app": {
+  "name": "EPOS Gaming Suite",
+  "os": [
+   "win"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": "25–75Ω",
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "最大 24bit(48kHzまたは96kHz、資料で食い違い)、7.1chは 48kHz/16bit",
+ "mic_in": [
+  "3.5mm"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": "ノイズ除去、ノイズゲート(PC側のソフトで処理)",
+ "ports": [
+  {
+   "label": "",
+   "conn": "usb-micro",
+   "dir": "both",
+   "ja": "PC"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "マイク"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": null,
+ "weight_g": null,
+ "limits_ja": [
+  "EPOSはゲーミング事業を終了中。サポートと保証は続けると案内しているが、期限は書かれていない",
+  "ノイズ除去とノイズゲートはPC側で処理され、本体には保存されない"
+ ],
+ "good_ja": "Windows PCで、ソフトから音を作り込みたい人向け",
+ "unsure_ja": [
+  "対応周波数は公式の資料で48kHz、記事と販売店で96kHz",
+  "Mac、ゲーム機での動作",
+  "本体の寸法と重さ"
+ ],
+ "basis": "official",
+ "url": "https://www.eposaudio.com/ja/jp/gaming/support/knowledge-base/sound-card-and-amplifiers",
+ "sources": [
+  "https://epi.eposaudio.com/globalassets/__pim/products/gsx-series/gsx-300/bb6001f9-7ce6-4a73-954e-2448600653c5_35692_fact-sheet_gsx-300_en_original.pdf",
+  "https://www.eposaudio.com/en-us/support/knowledge-base-gaming/gaming/gaming/gaming-suite---device-feature-matrix/",
+  "https://www.phileweb.com/news/d-av/202007/17/50756.html",
+  "https://www.e-earphone.jp/products/107087",
+  "https://www.eposaudio.com/gaming"
+ ],
+ "call": {}
+},
+{
+ "id": "turtlebeach-elite-pro-tac",
+ "brand": "Turtle Beach",
+ "name": "Elite Pro Tactical Audio Controller (T.A.C.)",
+ "q": "Turtle Beach Elite Pro Tactical Audio Controller",
+ "kind": "mixamp",
+ "release": 2016,
+ "status": "unknown",
+ "status_ja": "メーカーの現行ページを確認できない(英国公式の商品ページは開けなかった)。2016年の製品",
+ "successor": null,
+ "jp": "import",
+ "price": {
+  "yen": null,
+  "usd": null,
+  "src": "ヘッドセットとのセットが発売時$199.95。単体価格は未確認"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": true,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "切替スイッチをPC/Macに。「ELITE GAME」を既定の再生(7.1ch)、「ELITE CHAT」を既定の通信と録音にする",
+   "src": "https://www.laptopsdirect.co.uk/PDFs/TBS-0111-01_2_Original.pdf?v=3",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "スイッチに「PC/Mac」の表記はあるが、設定手順はWindowsの分しか読めなかった",
+   "src": "https://www.laptopsdirect.co.uk/PDFs/TBS-0111-01_2_Original.pdf?v=3",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書はPS4までで、PS5の記載がない。ゲーム音を光端子で受ける作りなので、光端子のない本体では同じつなぎ方ができない",
+   "src": "https://www.laptopsdirect.co.uk/PDFs/TBS-0111-01_2_Original.pdf?v=3",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": true,
+   "eq": true,
+   "need_ja": "光端子のあるPS4が前提。光端子がないPS4は、テレビの光出力を使う手順が別にある",
+   "note_ja": "ゲーム音は光、チャットはUSB。スイッチはPS。PS4側は光出力をDolby Digital 5.1chだけにして形式をBitstream (Dolby)、入出力を「ELITE CHAT」、ヘッドホンへの出力を「チャット音声」にする",
+   "src": "https://www.laptopsdirect.co.uk/PDFs/TBS-0111-01_2_Original.pdf?v=3",
+   "ways": [
+    {
+     "k": "UO"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": true,
+   "eq": true,
+   "need_ja": "3.5mm端子のないコントローラーは、別売のTactical Audio Adapterなどが要る",
+   "note_ja": "説明書はXbox One。ゲーム音は光、チャットはコントローラーから。本体の光出力をBitstream (Dolby Digital)、コントローラー側のチャットミキサーを「チャットのみ」にする。Series X|Sの記載はない",
+   "src": "https://manualmachine.com/turtlebeach/elitepro/20068238-user-manual",
+   "ways": [
+    {
+     "k": "OC",
+     "sub": "one"
+    }
+   ]
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書に記載なし",
+   "src": "https://www.laptopsdirect.co.uk/PDFs/TBS-0111-01_2_Original.pdf?v=3",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書に記載なし",
+   "src": "https://www.laptopsdirect.co.uk/PDFs/TBS-0111-01_2_Original.pdf?v=3",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "part",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Aux Inに音楽や通話を混ぜられる。音量はスマホ側で変える",
+   "src": "https://www.laptopsdirect.co.uk/PDFs/TBS-0111-01_2_Original.pdf?v=3",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体のGame/Chatフェーダー(一番上でゲームだけ、一番下でチャットだけ)",
+ "eq_ja": "プリセットを本体で切り替え",
+ "eq_onboard": true,
+ "sur_ja": "DTS Headphone:X 7.1(ゲーム/映画/音楽/オフ)",
+ "sur_onboard": true,
+ "app": {
+  "name": "Ear Force Audio Hub",
+  "os": []
+ },
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": "背景ノイズリミッター、マイクブースト",
+ "ports": [
+  {
+   "label": "Main",
+   "conn": "usb-mini",
+   "dir": "both",
+   "ja": "ゲーム機 / PC(給電と音声)"
+  },
+  {
+   "label": "Digital Optical In",
+   "conn": "optical",
+   "dir": "in",
+   "ja": "ゲーム機の光出力"
+  },
+  {
+   "label": "Digital Optical Out",
+   "conn": "optical",
+   "dir": "out",
+   "ja": "AVアンプなどへそのまま出力"
+  },
+  {
+   "label": "Aux In",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "スマホ・タブレット"
+  },
+  {
+   "label": "Stream Out",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "録画・配信用PCのライン入力"
+  },
+  {
+   "label": "Program Only",
+   "conn": "usb-micro",
+   "dir": "both",
+   "ja": "更新用。普段はふたをしておく"
+  }
+ ],
+ "stream_out_ja": "Stream Outから、ゲーム・チャット・マイク・Auxを混ぜて出力(ゲーム機で使うとき用)",
+ "power_ja": "USB給電",
+ "size_mm": null,
+ "weight_g": null,
+ "limits_ja": [
+  "本体のスイッチが機種と合っていないと、音のトラブルの主な原因になる(説明書)",
+  "Local Chat In/Out(LANケーブル)で本体どうしをつなぎ、近くの味方と話せる"
+ ],
+ "good_ja": "PS4やXbox Oneの光出力でつないでいた人が、設定を調べるための情報",
+ "unsure_ja": [
+  "PS5、Xbox Series X|S、Switchで使えるか",
+  "端子の面(文章で確認できず、backは仮の値)",
+  "ヘッドセット端子の規格",
+  "単体の価格、寸法、重さ",
+  "サポートサイトの記事は表示されず読めなかった"
+ ],
+ "basis": "dealer",
+ "url": "https://support.turtlebeach.com/s/article/229615387-Tactical-Audio-Controller-PC-Setup",
+ "sources": [
+  "https://www.laptopsdirect.co.uk/PDFs/TBS-0111-01_2_Original.pdf?v=3",
+  "https://manualmachine.com/turtlebeach/elitepro/20068238-user-manual",
+  "https://argos-support.co.uk/storage/uploads/6268224_R_D001.pdf?direct",
+  "https://www.highdefdigest.com/news/show/turtle-beach-announces-the-elite-pro-headset-tactical-audio-controller-along-with-a-partnership-with-optic-gaming/31833"
+ ],
+ "call": {
+  "ph": {
+   "ps4": [
+    "aux",
+    "src"
+   ],
+   "xbox": [
+    "aux",
+    "src"
+   ]
+  }
+ },
+ "short": "Elite Pro T.A.C."
+},
+{
+ "id": "turtlebeach-elite-pro-taa",
+ "brand": "Turtle Beach",
+ "name": "Elite Pro Tactical Audio Adapter",
+ "q": "Turtle Beach Tactical Audio Adapter Xbox One",
+ "kind": "inline",
+ "release": 2016,
+ "status": "unknown",
+ "status_ja": "現行の公式ページを確認できない。2016年の製品",
+ "successor": null,
+ "jp": "import",
+ "price": {
+  "yen": null,
+  "usd": 59.95,
+  "src": "発表時の米国価格"
+ },
+ "plat": {
+  "pc": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書はXbox One用としか書いていない",
+   "src": "https://argos-support.co.uk/storage/uploads/6268224_R_D001.pdf?direct",
+   "ways": []
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書はXbox One用としか書いていない",
+   "src": "https://argos-support.co.uk/storage/uploads/6268224_R_D001.pdf?direct",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書はXbox One用としか書いていない",
+   "src": "https://argos-support.co.uk/storage/uploads/6268224_R_D001.pdf?direct",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書はXbox One用としか書いていない",
+   "src": "https://argos-support.co.uk/storage/uploads/6268224_R_D001.pdf?direct",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "Xbox One用。コントローラーの下の端子に差す。純正コントローラーを推奨。背面にパドルが複数ある他社製コントローラーは付かないことがある",
+   "src": "https://argos-support.co.uk/storage/uploads/6268224_R_D001.pdf?direct",
+   "ways": [
+    {
+     "k": "X"
+    }
+   ]
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書はXbox One用としか書いていない",
+   "src": "https://argos-support.co.uk/storage/uploads/6268224_R_D001.pdf?direct",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書はXbox One用としか書いていない",
+   "src": "https://argos-support.co.uk/storage/uploads/6268224_R_D001.pdf?direct",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書はXbox One用としか書いていない",
+   "src": "https://argos-support.co.uk/storage/uploads/6268224_R_D001.pdf?direct",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲームとチャットの音量を別々のボタンで調整",
+ "eq_ja": "Natural / Bass Boost / Bass and Treble Boost / Voice Enhancer を本体で切り替え",
+ "eq_onboard": true,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "コントローラーから給電",
+ "size_mm": null,
+ "weight_g": null,
+ "limits_ja": [],
+ "good_ja": "Xbox Oneのコントローラーで、手元の音量バランスを変えたい人向けだった",
+ "unsure_ja": [
+  "Xbox Series X|Sのコントローラーで使えるか",
+  "viaに合う種類がないため空欄(コントローラー下部の拡張端子)",
+  "給電方法の明記はない"
+ ],
+ "basis": "dealer",
+ "url": "https://www.highdefdigest.com/news/show/turtle-beach-announces-the-elite-pro-headset-tactical-audio-controller-along-with-a-partnership-with-optic-gaming/31833",
+ "sources": [
+  "https://argos-support.co.uk/storage/uploads/6268224_R_D001.pdf?direct",
+  "https://www.highdefdigest.com/news/show/turtle-beach-announces-the-elite-pro-headset-tactical-audio-controller-along-with-a-partnership-with-optic-gaming/31833"
+ ],
+ "call": {},
+ "short": "Elite Pro T.A.A."
+},
+{
+ "id": "turtlebeach-headset-audio-controller-plus",
+ "brand": "Turtle Beach",
+ "name": "Headset Audio Controller Plus",
+ "q": "Turtle Beach Headset Audio Controller Plus Xbox",
+ "kind": "inline",
+ "release": 2015,
+ "status": "unknown",
+ "status_ja": "米Best Buyは新品の取り扱い終了。メーカーの終了告知は未確認",
+ "successor": null,
+ "jp": "import",
+ "price": {
+  "yen": null,
+  "usd": 39.95,
+  "src": "発表時の米国価格(メーカー発表)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Xboxのコントローラー専用。ほかの機種の記載はない",
+   "src": "https://s205.q4cdn.com/173492113/files/doc_news/Turtle-Beach-Introduces-New-Xbox-One-Headset-Audio-Controllers-12-15-2014-2014.pdf",
+   "ways": []
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Xboxのコントローラー専用。ほかの機種の記載はない",
+   "src": "https://s205.q4cdn.com/173492113/files/doc_news/Turtle-Beach-Introduces-New-Xbox-One-Headset-Audio-Controllers-12-15-2014-2014.pdf",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Xboxのコントローラー専用。ほかの機種の記載はない",
+   "src": "https://s205.q4cdn.com/173492113/files/doc_news/Turtle-Beach-Introduces-New-Xbox-One-Headset-Audio-Controllers-12-15-2014-2014.pdf",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Xboxのコントローラー専用。ほかの機種の記載はない",
+   "src": "https://s205.q4cdn.com/173492113/files/doc_news/Turtle-Beach-Introduces-New-Xbox-One-Headset-Audio-Controllers-12-15-2014-2014.pdf",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "Xboxのコントローラーに直接差す。メーカーの発表はXbox One用。販売店の商品名ではXbox Series X|Sも対象",
+   "src": "https://www.bestbuy.com/product/turtle-beach-headset-audio-controller-plus-for-xbox-one-xbox-series-xs-black/JXK5HFZXR8",
+   "ways": [
+    {
+     "k": "X"
+    }
+   ]
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Xboxのコントローラー専用。ほかの機種の記載はない",
+   "src": "https://s205.q4cdn.com/173492113/files/doc_news/Turtle-Beach-Introduces-New-Xbox-One-Headset-Audio-Controllers-12-15-2014-2014.pdf",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Xboxのコントローラー専用。ほかの機種の記載はない",
+   "src": "https://s205.q4cdn.com/173492113/files/doc_news/Turtle-Beach-Introduces-New-Xbox-One-Headset-Audio-Controllers-12-15-2014-2014.pdf",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Xboxのコントローラー専用。ほかの機種の記載はない",
+   "src": "https://s205.q4cdn.com/173492113/files/doc_news/Turtle-Beach-Introduces-New-Xbox-One-Headset-Audio-Controllers-12-15-2014-2014.pdf",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体のボタンでゲームとチャットの割合を調整",
+ "eq_ja": "Natural Sound / Bass Boost / Bass and Treble Boost / Voice Enhancer、Superhuman Hearing",
+ "eq_onboard": true,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": "部屋の静かさに合わせたマイク設定3種",
+ "ports": [
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": null,
+ "size_mm": null,
+ "weight_g": null,
+ "limits_ja": [],
+ "good_ja": "Xboxのコントローラーだけで、ゲームとチャットの割合を変えたい人向け",
+ "unsure_ja": [
+  "発売年(2014年12月に予約開始の発表)",
+  "ヘッドセット端子が4極かどうか",
+  "他社ヘッドセットの対応表(サポート記事が表示されず)",
+  "viaに合う種類がないため空欄(コントローラー下部の端子)"
+ ],
+ "basis": "official",
+ "url": "https://s205.q4cdn.com/173492113/files/doc_news/Turtle-Beach-Introduces-New-Xbox-One-Headset-Audio-Controllers-12-15-2014-2014.pdf",
+ "sources": [
+  "https://s205.q4cdn.com/173492113/files/doc_news/Turtle-Beach-Introduces-New-Xbox-One-Headset-Audio-Controllers-12-15-2014-2014.pdf",
+  "https://www.bestbuy.com/product/turtle-beach-headset-audio-controller-plus-for-xbox-one-xbox-series-xs-black/JXK5HFZXR8"
+ ],
+ "call": {},
+ "short": "Audio Controller Plus"
+},
+{
+ "id": "plantronics-rig-mixer",
+ "brand": "Plantronics",
+ "name": "RIG(ヘッドセット+ミキサーのセット)",
+ "q": "Plantronics RIG ミキサー ヘッドセット",
+ "kind": "mixamp",
+ "release": null,
+ "status": "unknown",
+ "status_ja": "読めた説明書の手順はPS3 / Xbox 360 / PC。メーカーの現行ページは見つからない",
+ "successor": null,
+ "jp": "import",
+ "price": {
+  "yen": null,
+  "usd": null,
+  "src": null
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "ゲーム音は3.5mm、チャットはUSBと分けてつなぐと割合を調整できる。ゲーム内チャットは分けられないことがある",
+   "src": "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=9",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "読めたページに記載なし(手順があったのはPC、PS3、Xbox 360)",
+   "src": "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=15",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "読めたページに記載なし(手順があったのはPC、PS3、Xbox 360)",
+   "src": "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=15",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "読めたページに記載なし(手順があったのはPC、PS3、Xbox 360)",
+   "src": "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=15",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Xbox Oneという見出しのページは読めたが、つなぎ方の手順は確認できなかった。手順を読めたのはXbox 360",
+   "src": "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=16",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "読めたページに記載なし(手順があったのはPC、PS3、Xbox 360)",
+   "src": "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=15",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "読めたページに記載なし(手順があったのはPC、PS3、Xbox 360)",
+   "src": "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=15",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "part",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "スマホの通話をゲーム音に混ぜられる。マイクの行き先は本体のスイッチでゲーム(橙)かスマホ(青)を選ぶ",
+   "src": "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=16",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体右側のGAME/CHATつまみ(3時の位置で同じ音量)",
+ "eq_ja": "Pure / Seismic / Intensify を本体のボタンで切り替え",
+ "eq_onboard": true,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "付属ヘッドセット"
+  },
+  {
+   "label": "",
+   "conn": "2.5",
+   "dir": "both",
+   "ja": "Xbox 360のチャット(コントローラー)"
+  },
+  {
+   "label": "",
+   "conn": "optical",
+   "dir": "in",
+   "ja": "ゲーム機の光出力(ケーブル別売)"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電(つなぐゲーム機やPC本体のUSBから。別の電源は不可)",
+ "size_mm": null,
+ "weight_g": null,
+ "limits_ja": [
+  "USBは、使うゲーム機やPC本体に直接つなぐ。外部のUSB電源では正しく動かない(説明書)"
+ ],
+ "good_ja": "昔のRIGを持っていて、つなぎ方を調べたい人向け",
+ "unsure_ja": [
+  "PS4、PS5、Xbox One以降のつなぎ方",
+  "単体で売られたか(説明書はヘッドセット付き)",
+  "発売年、価格、寸法",
+  "メーカーのサイトではなく、説明書の掲載サイトで読んだ",
+  "Nacon製のRIGミキサーは見つからなかった"
+ ],
+ "basis": "dealer",
+ "url": "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=9",
+ "sources": [
+  "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=9",
+  "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=10",
+  "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=11",
+  "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=13",
+  "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=14",
+  "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=15",
+  "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=16",
+  "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=17",
+  "https://www.manualowl.com/m/Plantronics/RIG/Manual/375698?page=19"
+ ],
+ "call": {},
+ "short": "RIG ミキサー"
+},
+{
+ "id": "elecom-hsad-gm30mbk",
+ "brand": "エレコム",
+ "name": "ARMA デジタルミキサー HSAD-GM30MBK",
+ "q": "エレコム HSAD-GM30MBK",
+ "kind": "inline",
+ "release": 2019,
+ "status": "ended",
+ "status_ja": "公式ページに「販売終了」",
+ "successor": null,
+ "jp": "retail",
+ "price": {
+  "yen": 2178,
+  "usd": null,
+  "src": "発売時の想定価格(エレコム)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "part",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "通話する側の機器として、4極のヘッドセット端子があるWindows PCに対応。PCのゲーム音を混ぜる使い方の記載はない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GM30MBK.html",
+   "ways": []
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GM30MBK.html",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GM30MBK.html",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "USBでつなぐ。割合を変えるつまみはない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GM30MBK.html",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GM30MBK.html",
+   "ways": []
+  },
+  "switch": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "USBでつなぐ。割合を変えるつまみはない。Switch Liteも対応",
+   "src": "https://www.elecom.co.jp/products/HSAD-GM30MBK.html",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GM30MBK.html",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": "イヤホン端子のないスマホは、別売の3.5mm変換ケーブルが要る",
+   "note_ja": "通話する側の機器としてつなぐ(4極3.5mm)",
+   "src": "https://www.elecom.co.jp/products/HSAD-GM30MBK.html",
+   "ways": []
+  }
+ },
+ "balance_ja": null,
+ "eq_ja": "なし(記載なし)",
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "",
+   "conn": "usb-a",
+   "dir": "both",
+   "ja": "ゲーム機(USB-A / USB-Cケーブル付属)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "スマホ・PC(通話側)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電(ゲーム機から)",
+ "size_mm": [
+  31,
+  19,
+  59.4
+ ],
+ "weight_g": 17,
+ "limits_ja": [
+  "直接つなぐより音が小さくなる(エレコムの注意書き)",
+  "EarPodsなど一部のマイク付きイヤホンは、相手に声が届かないことがある(エレコムの注意書き)"
+ ],
+ "good_ja": "PS4やSwitchをUSBでつなぎ、スマホの通話を混ぜたい人向け",
+ "unsure_ja": [
+  "PS5は対応表にない(後継の2023年モデルには載っている)",
+  "マイクの声がゲーム機のボイスチャットにも届くか",
+  "端子の面は仮の値(ケーブル一体の小型機)"
+ ],
+ "basis": "official",
+ "url": "https://www.elecom.co.jp/products/HSAD-GM30MBK.html",
+ "sources": [
+  "https://www.elecom.co.jp/products/HSAD-GM30MBK.html",
+  "https://www.elecom.co.jp/news/new/20191217-01/"
+ ],
+ "call": {
+  "ph": {
+   "ps4": [
+    "aux",
+    "src"
+   ],
+   "switch": [
+    "aux",
+    "src"
+   ]
+  },
+  "pc": {
+   "ps4": [
+    "aux",
+    "src"
+   ],
+   "switch": [
+    "aux",
+    "src"
+   ]
+  }
+ },
+ "short": "HSAD-GM30MBK"
+},
+{
+ "id": "elecom-hsad-gmma10bk",
+ "brand": "エレコム",
+ "name": "アナログミキサー HSAD-GMMA10BK",
+ "q": "エレコム HSAD-GMMA10BK",
+ "kind": "inline",
+ "release": 2022,
+ "status": "current",
+ "status_ja": "公式ページに「在庫限定」の表示(2026年12月)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 4356,
+  "usd": null,
+  "src": "エレコム公式ページ 2026-12"
+ },
+ "plat": {
+  "pc": {
+   "ok": "part",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "通話する側の機器として、4極のヘッドセット端子があるWindows PCに対応。PCのゲーム音を混ぜる使い方の記載はない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA10BK.html",
+   "ways": []
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA10BK.html",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "3.5mmでつなぐ。PS4 / PS5の3.5mm端子はコントローラー側にある。ゲーム音と通話の割合を変えるつまみはない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA10BK.html",
+   "ways": [
+    {
+     "k": "C"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "3.5mmでつなぐ。PS4 / PS5の3.5mm端子はコントローラー側にある。ゲーム音と通話の割合を変えるつまみはない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA10BK.html",
+   "ways": [
+    {
+     "k": "C"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA10BK.html",
+   "ways": []
+  },
+  "switch": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "本体のヘッドホン端子につなぐ。USBを使わないので充電しながら遊べる。割合を変えるつまみはない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA10BK.html",
+   "ways": [
+    {
+     "k": "D"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA10BK.html",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": "イヤホン端子のないスマホは、別売の3.5mm変換ケーブルが要る",
+   "note_ja": "通話する側の機器としてつなぐ(4極3.5mm)",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA10BK.html",
+   "ways": []
+  }
+ },
+ "balance_ja": null,
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ゲーム機(1.5mケーブル付属)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "スマホ・PC(1.5mケーブル付属)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "電源の記載なし(USBは使わない)",
+ "size_mm": [
+  31,
+  19,
+  59.4
+ ],
+ "weight_g": 17,
+ "limits_ja": [
+  "直接つなぐより音が小さくなる(エレコムの注意書き)",
+  "EarPodsなど一部のマイク付きイヤホンは、相手に声が届かないことがある(エレコムの注意書き)"
+ ],
+ "good_ja": "スマホの通話とゲーム音を、電源なしの小さな機械で混ぜたい人向け。音量つまみとマイクミュートつき",
+ "unsure_ja": [
+  "Switch 2は対応表にない",
+  "マイクの声がゲーム機のボイスチャットにも届くか",
+  "コントローラーにつなぐという説明は、公式の文ではなくPS4 / PS5の端子の位置から",
+  "端子の面は仮の値"
+ ],
+ "basis": "official",
+ "url": "https://www.elecom.co.jp/products/HSAD-GMMA10BK.html",
+ "sources": [
+  "https://www.elecom.co.jp/products/HSAD-GMMA10BK.html",
+  "https://www.elecom.co.jp/news/new/20220419-05/",
+  "https://www.elecom.co.jp/category/cat_game_switch-oel/"
+ ],
+ "call": {
+  "ph": {
+   "ps5": [
+    "aux",
+    "src"
+   ],
+   "ps4": [
+    "aux",
+    "src"
+   ],
+   "switch": [
+    "aux",
+    "src"
+   ]
+  },
+  "pc": {
+   "ps5": [
+    "aux",
+    "src"
+   ],
+   "ps4": [
+    "aux",
+    "src"
+   ],
+   "switch": [
+    "aux",
+    "src"
+   ]
+  }
+ },
+ "short": "HSAD-GMMA10BK"
+},
+{
+ "id": "elecom-hsad-gmma20bk",
+ "brand": "エレコム",
+ "name": "ゲーミングミキサー アナログ HSAD-GMMA20BK",
+ "q": "エレコム HSAD-GMMA20BK",
+ "kind": "inline",
+ "release": 2023,
+ "status": "ended",
+ "status_ja": "公式ページに「販売終了」",
+ "successor": null,
+ "jp": "retail",
+ "price": {
+  "yen": 3696,
+  "usd": null,
+  "src": "エレコム公式ページの表示(販売終了)。発売時の店頭予想は約1,880円"
+ },
+ "plat": {
+  "pc": {
+   "ok": "part",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "通話する側の機器として、4極のヘッドセット端子があるWindows PCに対応。PCのゲーム音を混ぜる使い方の記載はない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA20BK.html",
+   "ways": []
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA20BK.html",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "3.5mmでつなぐ。PS4 / PS5の3.5mm端子はコントローラー側にある。ゲーム音と通話の割合を変えるつまみはない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA20BK.html",
+   "ways": [
+    {
+     "k": "C"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "3.5mmでつなぐ。PS4 / PS5の3.5mm端子はコントローラー側にある。ゲーム音と通話の割合を変えるつまみはない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA20BK.html",
+   "ways": [
+    {
+     "k": "C"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA20BK.html",
+   "ways": []
+  },
+  "switch": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "本体のヘッドホン端子につなぐ。USBを使わないので充電しながら遊べる。割合を変えるつまみはない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA20BK.html",
+   "ways": [
+    {
+     "k": "D"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA20BK.html",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": "イヤホン端子のないスマホは、別売の3.5mm変換ケーブルが要る",
+   "note_ja": "通話する側の機器としてつなぐ(4極3.5mm)",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMA20BK.html",
+   "ways": []
+  }
+ },
+ "balance_ja": null,
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ゲーム機(約0.3m、1.5m延長つき)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "スマホ・PC(約0.1m)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "電源の記載なし(USBは使わない)",
+ "size_mm": [
+  16,
+  11,
+  40
+ ],
+ "weight_g": 19.7,
+ "limits_ja": [
+  "直接つなぐより音が小さくなる(エレコムの注意書き)",
+  "EarPodsなど一部のマイク付きイヤホンは、相手に声が届かないことがある(エレコムの注意書き)",
+  "音量調整もマイクミュートもない"
+ ],
+ "good_ja": "つまみのいらない、つなぐだけの最小構成がいい人向け",
+ "unsure_ja": [
+  "Switch 2は対応表にない",
+  "マイクの声がゲーム機のボイスチャットにも届くか",
+  "高さは公式40mm、販売店表記45.3mm",
+  "端子の面は仮の値"
+ ],
+ "basis": "official",
+ "url": "https://www.elecom.co.jp/products/HSAD-GMMA20BK.html",
+ "sources": [
+  "https://www.elecom.co.jp/products/HSAD-GMMA20BK.html",
+  "https://av.watch.impress.co.jp/docs/news/1493074.html",
+  "https://www.sofmap.com/product_detail.aspx?sku=24538698"
+ ],
+ "call": {
+  "ph": {
+   "ps5": [
+    "aux",
+    "src"
+   ],
+   "ps4": [
+    "aux",
+    "src"
+   ],
+   "switch": [
+    "aux",
+    "src"
+   ]
+  },
+  "pc": {
+   "ps5": [
+    "aux",
+    "src"
+   ],
+   "ps4": [
+    "aux",
+    "src"
+   ],
+   "switch": [
+    "aux",
+    "src"
+   ]
+  }
+ },
+ "short": "HSAD-GMMA20BK"
+},
+{
+ "id": "elecom-hsad-gmmd20",
+ "brand": "エレコム",
+ "name": "ゲーミングミキサー デジタル HSAD-GMMD20BK / WF",
+ "q": "エレコム HSAD-GMMD20BK",
+ "kind": "inline",
+ "release": 2023,
+ "status": "ended",
+ "status_ja": "公式ページに「販売終了」(白い顔の柄のWFも同じ)",
+ "successor": null,
+ "jp": "retail",
+ "price": {
+  "yen": 4598,
+  "usd": null,
+  "src": "エレコム公式ページの表示(販売終了)。発売時の店頭予想は約2,280円"
+ },
+ "plat": {
+  "pc": {
+   "ok": "part",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "通話する側の機器として、4極のヘッドセット端子があるWindows PCに対応。PCのゲーム音を混ぜる使い方の記載はない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMD20BK.html",
+   "ways": []
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMD20BK.html",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "USBでつなぐ。割合を変えるつまみはない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMD20BK.html",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "USBでつなぐ。割合を変えるつまみはない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMD20BK.html",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMD20BK.html",
+   "ways": []
+  },
+  "switch": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "USBでつなぐ。割合を変えるつまみはない。Switch Lite、有機ELも対応",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMD20BK.html",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMD20BK.html",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": "イヤホン端子のないスマホは、別売の3.5mm変換ケーブルが要る",
+   "note_ja": "通話する側の機器としてつなぐ(4極3.5mm)",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMD20BK.html",
+   "ways": []
+  }
+ },
+ "balance_ja": null,
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "",
+   "conn": "usb-micro",
+   "dir": "both",
+   "ja": "ゲーム機(USB-A / USB-Cケーブル付属)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "スマホ・PC(約0.1m)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電(ゲーム機から)",
+ "size_mm": [
+  24,
+  12,
+  55
+ ],
+ "weight_g": 18,
+ "limits_ja": [
+  "直接つなぐより音が小さくなる(エレコムの注意書き)",
+  "EarPodsなど一部のマイク付きイヤホンは、相手に声が届かないことがある(エレコムの注意書き)",
+  "音量調整もマイクミュートもない"
+ ],
+ "good_ja": "PS5やSwitchをUSBでつなぎ、スマホの通話を混ぜたい人向け",
+ "unsure_ja": [
+  "Switch 2は対応表にない",
+  "本体側の端子の形(延長ケーブルがMicro-Bのため仮の値)",
+  "マイクの声がゲーム機のボイスチャットにも届くか"
+ ],
+ "basis": "official",
+ "url": "https://www.elecom.co.jp/products/HSAD-GMMD20BK.html",
+ "sources": [
+  "https://www.elecom.co.jp/products/HSAD-GMMD20BK.html",
+  "https://av.watch.impress.co.jp/docs/news/1493074.html"
+ ],
+ "call": {
+  "ph": {
+   "ps5": [
+    "aux",
+    "src"
+   ],
+   "ps4": [
+    "aux",
+    "src"
+   ],
+   "switch": [
+    "aux",
+    "src"
+   ]
+  },
+  "pc": {
+   "ps5": [
+    "aux",
+    "src"
+   ],
+   "ps4": [
+    "aux",
+    "src"
+   ],
+   "switch": [
+    "aux",
+    "src"
+   ]
+  }
+ },
+ "short": "HSAD-GMMD20"
+},
+{
+ "id": "elecom-hsad-gmmw50bk",
+ "brand": "エレコム",
+ "name": "2.4GHz ワイヤレスゲーミングミキサー HSAD-GMMW50BK",
+ "q": "エレコム HSAD-GMMW50BK",
+ "kind": "inline",
+ "release": 2023,
+ "status": "ended",
+ "status_ja": "公式ページに「販売終了」",
+ "successor": null,
+ "jp": "retail",
+ "price": {
+  "yen": 7062,
+  "usd": null,
+  "src": "エレコム公式ページの表示(販売終了)。発売時は5,490円"
+ },
+ "plat": {
+  "pc": {
+   "ok": "part",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "通話する側の機器として、4極のヘッドセット端子があるWindows PCに対応。PCのゲーム音を混ぜる使い方の記載はない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMW50BK.html",
+   "ways": []
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMW50BK.html",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": true,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "USBアダプターを本体に差し、手元の受信機にヘッドセットをつなぐ(2.4GHz)。割合を変えるつまみの記載はない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMW50BK.html",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": true,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "USBアダプターを本体に差し、手元の受信機にヘッドセットをつなぐ(2.4GHz)。割合を変えるつまみの記載はない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMW50BK.html",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMW50BK.html",
+   "ways": []
+  },
+  "switch": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": true,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "USBアダプターを本体に差し、手元の受信機にヘッドセットをつなぐ(2.4GHz)。割合を変えるつまみの記載はない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMW50BK.html",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "エレコムの対応表に載っていない",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMW50BK.html",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "イヤホン端子のないスマホは、別売の3.5mm変換ケーブルが要る",
+   "note_ja": "USBアダプター側に、付属の1.5mケーブルでつなぐ",
+   "src": "https://www.elecom.co.jp/products/HSAD-GMMW50BK.html",
+   "ways": []
+  }
+ },
+ "balance_ja": null,
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": "3Dサラウンド(ボタンで切り替え)",
+ "sur_onboard": true,
+ "app": null,
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "",
+   "conn": "usb-a",
+   "dir": "both",
+   "ja": "ゲーム機(USBアダプター側)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "スマホ・PC(USBアダプター側)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット(受信機側)"
+  },
+  {
+   "label": "",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "充電(受信機側)"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "受信機は充電式(約8時間、充電約3時間)",
+ "size_mm": [
+  45,
+  20,
+  45
+ ],
+ "weight_g": 26,
+ "limits_ja": [
+  "EarPodsなど一部のマイク付きイヤホンは、相手に声が届かないことがある(エレコムの注意書き)",
+  "マイクミュートはない。ヘッドセット側で切る",
+  "ミキサーモードとゲームモードを切り替えて使う",
+  "通信距離は約10m(障害物なし)"
+ ],
+ "good_ja": "有線ヘッドセットのまま、ゲーム機から離れてスマホ通話も混ぜたい人向け",
+ "unsure_ja": [
+  "Switch 2は対応表にない",
+  "寸法と重さは受信機の値(USBアダプターは54×14×36mm、19g)",
+  "マイクの声がゲーム機のボイスチャットにも届くか",
+  "端子の面は仮の値"
+ ],
+ "basis": "official",
+ "url": "https://www.elecom.co.jp/products/HSAD-GMMW50BK.html",
+ "sources": [
+  "https://www.elecom.co.jp/products/HSAD-GMMW50BK.html",
+  "https://www.elecom.co.jp/news/new/20231031-03/",
+  "https://av.watch.impress.co.jp/docs/news/1543433.html"
+ ],
+ "call": {
+  "ph": {
+   "ps5": [
+    "aux",
+    "src"
+   ],
+   "ps4": [
+    "aux",
+    "src"
+   ],
+   "switch": [
+    "aux",
+    "src"
+   ]
+  },
+  "pc": {
+   "ps5": [
+    "aux",
+    "src"
+   ],
+   "ps4": [
+    "aux",
+    "src"
+   ],
+   "switch": [
+    "aux",
+    "src"
+   ]
+  }
+ },
+ "short": "HSAD-GMMW50BK"
+},
+{
+ "id": "cyber-cy-nssam-bk",
+ "brand": "サイバーガジェット",
+ "name": "CYBER・スマホオーディオミキサー CY-NSSAM-BK",
+ "q": "CYBER スマホオーディオミキサー SWITCH用",
+ "kind": "inline",
+ "release": 2020,
+ "status": "unknown",
+ "status_ja": "公式の商品ページはあるが、販売中か終了かの表示がない",
+ "successor": null,
+ "jp": "retail",
+ "price": {
+  "yen": 1628,
+  "usd": null,
+  "src": "発売時の参考価格"
+ },
+ "plat": {
+  "pc": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はSwitchとSwitch 2だけ",
+   "src": "https://www.cybergadget.co.jp/products/4544859031007.html",
+   "ways": []
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はSwitchとSwitch 2だけ",
+   "src": "https://www.cybergadget.co.jp/products/4544859031007.html",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はSwitchとSwitch 2だけ",
+   "src": "https://www.cybergadget.co.jp/products/4544859031007.html",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はSwitchとSwitch 2だけ",
+   "src": "https://www.cybergadget.co.jp/products/4544859031007.html",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はSwitchとSwitch 2だけ",
+   "src": "https://www.cybergadget.co.jp/products/4544859031007.html",
+   "ways": []
+  },
+  "switch": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "Switch本体のヘッドホン端子につなぐ。マイクの行き先はスイッチでSwitchかスマホのどちらかを選ぶ。Lite、有機ELも対応",
+   "src": "https://www.cybergadget.co.jp/products/4544859031007.html",
+   "ways": [
+    {
+     "k": "D"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "メーカーの対応表で、Switch 2本体 21.0.0(2025年11月時点)に○",
+   "src": "https://www.cybergadget.co.jp/assets/files/TaiouGuide/Switch2_21_0_0.pdf",
+   "ways": [
+    {
+     "k": "D"
+    }
+   ]
+  },
+  "mobile": {
+   "ok": "full",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": "4極3.5mm端子のないスマホは、別売の変換が要る",
+   "note_ja": "通話する側の機器としてつなぐ",
+   "src": "https://www.cybergadget.co.jp/products/4544859031007.html",
+   "ways": []
+  }
+ },
+ "balance_ja": null,
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "Switch(約2mか約50cmのケーブル)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "スマホ"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": null,
+ "size_mm": [
+  63,
+  49,
+  20
+ ],
+ "weight_g": null,
+ "limits_ja": [
+  "任天堂のライセンス品ではない(メーカーの表記)"
+ ],
+ "good_ja": "Switch 2の対応をメーカーが確認済みの、スマホ通話ミキサーがほしい人向け",
+ "unsure_ja": [
+  "音量調整が全体の音量か、片方だけか",
+  "今も販売しているか",
+  "PS4 / PS5での動作",
+  "重さ",
+  "端子の面は仮の値"
+ ],
+ "basis": "official",
+ "url": "https://www.cybergadget.co.jp/products/4544859031007.html",
+ "sources": [
+  "https://www.cybergadget.co.jp/products/4544859031007.html",
+  "https://www.cybergadget.co.jp/assets/files/TaiouGuide/Switch2_21_0_0.pdf",
+  "https://dengekionline.com/articles/61145/",
+  "https://game.watch.impress.co.jp/docs/news/1296735.html",
+  "https://www.gamer.ne.jp/news/202008250008/"
+ ],
+ "call": {
+  "ph": {
+   "switch": [
+    "aux",
+    "src"
+   ],
+   "switch2": [
+    "aux",
+    "src"
+   ]
+  }
+ },
+ "short": "CY-NSSAM-BK"
+},
+{
+ "id": "iodata-ad-btmix-hn",
+ "brand": "アイ・オー・データ",
+ "name": "Bluetoothゲーミングミキサー AD-BTMIX/HN",
+ "q": "アイオーデータ AD-BTMIX/HN",
+ "kind": "inline",
+ "release": 2022,
+ "status": "unknown",
+ "status_ja": "公式の商品ページはあるが、販売中か終了かの表示がない",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 5478,
+  "usd": null,
+  "src": "発売時(AV Watch)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "通話する側の機器として、Bluetoothでつなぐ(Windows)。USBオーディオとしては使えない",
+   "src": "https://www.iodata.jp/product/av/capture/ad-btmixhn/spec.htm",
+   "ways": []
+  },
+  "mac": {
+   "ok": "full",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "通話する側の機器として、Bluetoothでつなぐ",
+   "src": "https://www.iodata.jp/product/av/capture/ad-btmixhn/spec.htm",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": "電源用のUSB-Aアダプター(500mA以上)が別に要る",
+   "note_ja": "3.5mmでつなぐ(PS5の3.5mm端子はコントローラー側)。マイクはAボタンでゲーム機側を入切",
+   "src": "https://www.iodata.jp/product/av/capture/ad-btmixhn/spec.htm",
+   "ways": [
+    {
+     "k": "C"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": "電源用のUSB-Aアダプター(500mA以上)が別に要る",
+   "note_ja": "3.5mmでつなぐ(PS4の3.5mm端子はコントローラー側)。マイクはAボタンでゲーム機側を入切",
+   "src": "https://www.iodata.jp/product/av/capture/ad-btmixhn/spec.htm",
+   "ways": [
+    {
+     "k": "C"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応表に載っていない",
+   "src": "https://www.iodata.jp/product/av/capture/ad-btmixhn/spec.htm",
+   "ways": []
+  },
+  "switch": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": "電源用のUSB-Aアダプター(500mA以上)が別に要る",
+   "note_ja": "本体のイヤホン端子につなぐ。マイクはAボタンでゲーム機側、Bボタンでスマホ側を入切。おすすめはゲーム機側オフ",
+   "src": "https://www.iodata.jp/product/av/capture/ad-btmixhn/spec.htm",
+   "ways": [
+    {
+     "k": "D"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応表に載っていない",
+   "src": "https://www.iodata.jp/product/av/capture/ad-btmixhn/spec.htm",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "Bluetooth接続なので、イヤホン端子のないスマホでも使える。アプリの音声の出力先にAD-BTMIX/HNを選ぶ",
+   "src": "https://www.iodata.jp/product/av/capture/ad-btmixhn/spec.htm",
+   "ways": []
+  }
+ },
+ "balance_ja": "割合のつまみはない。A/Bボタンの長押しで全体の音量を4段階。個別の音量はゲーム機とスマホの側で変える",
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "DC IN",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "電源だけ(PCやゲーム機の音は通らない)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ゲーム機(1.5mケーブル付属)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB-C給電(5V・最大120mA、アダプター別売)",
+ "size_mm": [
+  75,
+  81,
+  22
+ ],
+ "weight_g": 61,
+ "limits_ja": [
+  "電源をゲーム機のUSBから取ると「ジー」という雑音が出ることがある。コンセントから給電する(公式FAQ)",
+  "電源を入れたときの「サー」という音は仕様で、防げない(公式FAQ)",
+  "ケーブルを抜き差しすると大きな音が出るので、ヘッドセットを外してから行う(公式FAQ)",
+  "確認済みアプリはLINE、Discord、Skype、Nintendo Switch Online"
+ ],
+ "good_ja": "イヤホン端子のないスマホと、充電しながら通話を混ぜたい人向け",
+ "unsure_ja": [
+  "Switch 2とXboxは対応表にない",
+  "今も販売しているか",
+  "端子の面は仮の値"
+ ],
+ "basis": "official",
+ "url": "https://www.iodata.jp/product/av/capture/ad-btmixhn/",
+ "sources": [
+  "https://www.iodata.jp/product/av/capture/ad-btmixhn/",
+  "https://www.iodata.jp/product/av/capture/ad-btmixhn/spec.htm",
+  "https://www.iodata.jp/lib/manual/pdf2/ad-btmix_hn_manu.pdf",
+  "https://www.iodata.jp/support/qanda/answer/s31729.htm",
+  "https://www.iodata.jp/news/2022/information/ad-btmixhn.htm",
+  "https://av.watch.impress.co.jp/docs/news/1433497.html",
+  "https://www.4gamer.net/games/999/G999902/20220816004/",
+  "https://www.gdm.or.jp/pressrelease/2022/0824/452928"
+ ],
+ "call": {
+  "ph": {
+   "ps5": [
+    "bt",
+    "src"
+   ],
+   "ps4": [
+    "bt",
+    "src"
+   ],
+   "switch": [
+    "bt",
+    "src"
+   ]
+  },
+  "pc": {
+   "ps5": [
+    "bt",
+    "src"
+   ],
+   "ps4": [
+    "bt",
+    "src"
+   ],
+   "switch": [
+    "bt",
+    "src"
+   ]
+  }
+ },
+ "short": "AD-BTMIX/HN"
+},
+{
+ "id": "allone-alg-gomixi",
+ "brand": "アローン",
+ "name": "ゲーム用オーディオミキサー インクVer ALG-GOMIXI",
+ "q": "アローン ゲーム用オーディオミキサー ALG-GOMIXI",
+ "kind": "inline",
+ "release": 2022,
+ "status": "unknown",
+ "status_ja": "公式の商品ページに終了の表示はない。在庫の表示もない",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 2420,
+  "usd": null,
+  "src": "発売時"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "通話する側の機器として対応",
+   "src": "https://140-041.co.jp/product/alg-gomixi",
+   "ways": []
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PS5、Switch 2、Xboxの名前は商品ページにない(「など」「幅広いゲーム機」とだけ)",
+   "src": "https://140-041.co.jp/product/alg-gomixi",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PS5、Switch 2、Xboxの名前は商品ページにない(「など」「幅広いゲーム機」とだけ)",
+   "src": "https://140-041.co.jp/product/alg-gomixi",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "ゲームと通話のつまみが別々",
+   "src": "https://140-041.co.jp/product/alg-gomixi",
+   "ways": [
+    {
+     "k": "C"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PS5、Switch 2、Xboxの名前は商品ページにない(「など」「幅広いゲーム機」とだけ)",
+   "src": "https://140-041.co.jp/product/alg-gomixi",
+   "ways": []
+  },
+  "switch": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "Switch Liteも対応。ゲームと通話のつまみが別々",
+   "src": "https://140-041.co.jp/product/alg-gomixi",
+   "ways": [
+    {
+     "k": "D"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PS5、Switch 2、Xboxの名前は商品ページにない(「など」「幅広いゲーム機」とだけ)",
+   "src": "https://140-041.co.jp/product/alg-gomixi",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "通話する側の機器としてつなぐ",
+   "src": "https://140-041.co.jp/product/alg-gomixi",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とチャット音の音量つまみが別々にある",
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ゲーム機"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "スマホ・PC"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": null,
+ "size_mm": [
+  162,
+  100,
+  32
+ ],
+ "weight_g": 80,
+ "limits_ja": [
+  "マイクはスライド式のスイッチでミュート"
+ ],
+ "good_ja": "安い価格で、ゲーム音と通話の音量を別々のつまみで変えたい人向け",
+ "unsure_ja": [
+  "端子の種類(3.5mmと推定。商品ページに書かれていない)",
+  "電源が要るか",
+  "寸法はパッケージの可能性がある",
+  "PS5、Switch 2での動作",
+  "端子の面は仮の値"
+ ],
+ "basis": "official",
+ "url": "https://140-041.co.jp/product/alg-gomixi",
+ "sources": [
+  "https://140-041.co.jp/product/alg-gomixi",
+  "https://game.watch.impress.co.jp/docs/news/1457105.html",
+  "https://www.atpress.ne.jp/news/4386472",
+  "https://www.gamer.ne.jp/press/1000002048/",
+  "https://140-041.co.jp/compatibility"
+ ],
+ "call": {
+  "ph": {
+   "ps4": [
+    "aux",
+    "hw"
+   ],
+   "switch": [
+    "aux",
+    "hw"
+   ]
+  },
+  "pc": {
+   "ps4": [
+    "aux",
+    "hw"
+   ],
+   "switch": [
+    "aux",
+    "hw"
+   ]
+  }
+ },
+ "short": "ALG-GOMIXI"
+},
+{
+ "id": "allone-alg-gomix",
+ "brand": "アローン",
+ "name": "ゲーム用オーディオミキサー ALG-GOMIX(黒・銀・青・赤)",
+ "q": "アローン ALG-GOMIXK ゲーム用オーディオミキサー",
+ "kind": "inline",
+ "release": null,
+ "status": "unknown",
+ "status_ja": "公式の商品ページに終了の表示はない。e☆イヤホンでは黒が販売中の表示(2026年10月)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 2068,
+  "usd": null,
+  "src": "e☆イヤホン定価 2026-10"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "通話する側の機器として対応",
+   "src": "https://140-041.co.jp/product/alg-gomixk",
+   "ways": []
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PS5、Switch 2、Xboxの名前は商品ページにない(「など」「幅広いゲーム機」とだけ)",
+   "src": "https://140-041.co.jp/product/alg-gomixk",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PS5、Switch 2、Xboxの名前は商品ページにない(「など」「幅広いゲーム機」とだけ)",
+   "src": "https://140-041.co.jp/product/alg-gomixk",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": null,
+   "src": "https://140-041.co.jp/product/alg-gomixk",
+   "ways": [
+    {
+     "k": "C"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PS5、Switch 2、Xboxの名前は商品ページにない(「など」「幅広いゲーム機」とだけ)",
+   "src": "https://140-041.co.jp/product/alg-gomixk",
+   "ways": []
+  },
+  "switch": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "Switch Liteも対応",
+   "src": "https://140-041.co.jp/product/alg-gomixk",
+   "ways": [
+    {
+     "k": "D"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PS5、Switch 2、Xboxの名前は商品ページにない(「など」「幅広いゲーム機」とだけ)",
+   "src": "https://140-041.co.jp/product/alg-gomixk",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": false,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "通話する側の機器としてつなぐ",
+   "src": "https://140-041.co.jp/product/alg-gomixk",
+   "ways": []
+  }
+ },
+ "balance_ja": null,
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ゲーム機"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "スマホ・PC"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": null,
+ "size_mm": null,
+ "weight_g": null,
+ "limits_ja": [
+  "アンプ機能はない(メーカーの表記)",
+  "すべての機器での動作は保証しない(メーカーの表記)",
+  "マイクミュートのスイッチあり"
+ ],
+ "good_ja": "約2,000円で、スマホの通話とゲーム音を混ぜたい人向け",
+ "unsure_ja": [
+  "つまみの有無と、割合を変えられるか",
+  "端子の種類(付属が1.5mの延長AUXケーブルのため3.5mmと推定)",
+  "発売年、寸法、重さ、電源",
+  "PS5、Switch 2での動作",
+  "端子の面は仮の値"
+ ],
+ "basis": "official",
+ "url": "https://140-041.co.jp/product/alg-gomixk",
+ "sources": [
+  "https://140-041.co.jp/product/alg-gomixk",
+  "https://www.e-earphone.jp/products/173299",
+  "https://140-041.co.jp/compatibility"
+ ],
+ "call": {
+  "ph": {
+   "ps4": [
+    "aux",
+    "src"
+   ],
+   "switch": [
+    "aux",
+    "src"
+   ]
+  },
+  "pc": {
+   "ps4": [
+    "aux",
+    "src"
+   ],
+   "switch": [
+    "aux",
+    "src"
+   ]
+  }
+ },
+ "short": "ALG-GOMIX"
+},
+{
+ "id": "hyperx-amp",
+ "brand": "HyperX",
+ "name": "HyperX Amp USB サウンドカード",
+ "q": "HyperX Amp USB HX-USCCAMSS-BK",
+ "kind": "dac",
+ "release": 2018,
+ "status": "unknown",
+ "status_ja": "HyperXの海外向け公式サイトに商品ページあり。日本ではソフマップが販売終了",
+ "successor": null,
+ "jp": "retail",
+ "price": {
+  "yen": 4800,
+  "usd": 29.99,
+  "src": "ソフマップの表示(販売終了)/発売時の米国価格"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": true,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "差すだけで使える。ゲームと通話の割合調整はない",
+   "src": "https://www.vortez.net/news_story/hyperx_presents_hyperx_amp_usb_sound_card.html",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はPCとPS4。ほかは記載なし",
+   "src": "https://www.vortez.net/news_story/hyperx_presents_hyperx_amp_usb_sound_card.html",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はPCとPS4。ほかは記載なし",
+   "src": "https://www.vortez.net/news_story/hyperx_presents_hyperx_amp_usb_sound_card.html",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "PS4 / PS4 Pro。差すだけで使える。ゲームと通話の割合調整はない",
+   "src": "https://www.sofmap.com/product_detail.aspx?sku=19173470",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はPCとPS4。ほかは記載なし",
+   "src": "https://www.vortez.net/news_story/hyperx_presents_hyperx_amp_usb_sound_card.html",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はPCとPS4。ほかは記載なし",
+   "src": "https://www.vortez.net/news_story/hyperx_presents_hyperx_amp_usb_sound_card.html",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はPCとPS4。ほかは記載なし",
+   "src": "https://www.vortez.net/news_story/hyperx_presents_hyperx_amp_usb_sound_card.html",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はPCとPS4。ほかは記載なし",
+   "src": "https://www.vortez.net/news_story/hyperx_presents_hyperx_amp_usb_sound_card.html",
+   "ways": []
+  }
+ },
+ "balance_ja": null,
+ "eq_ja": "なし",
+ "eq_onboard": null,
+ "sur_ja": "バーチャル7.1ch",
+ "sur_onboard": true,
+ "app": null,
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": "マイクのノイズ除去(DSP)",
+ "ports": [
+  {
+   "label": "",
+   "conn": "usb-a",
+   "dir": "both",
+   "ja": "PC / PS4(2mケーブル直付け)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": null,
+ "weight_g": null,
+ "limits_ja": [
+  "本体でできるのは音量、マイク音量、マイクミュート"
+ ],
+ "good_ja": "3.5mmヘッドセットを、PCやPS4にUSBでつなぎたい人向け",
+ "unsure_ja": [
+  "PS5、Switch、Macでの動作",
+  "寸法と重さ",
+  "PS4でサラウンドが働くか",
+  "日本での発売は2019年3月"
+ ],
+ "basis": "official",
+ "url": "https://row.hyperx.com/products/hyperx-amp-sound-card",
+ "sources": [
+  "https://row.hyperx.com/products/hyperx-amp-sound-card",
+  "https://www.vortez.net/news_story/hyperx_presents_hyperx_amp_usb_sound_card.html",
+  "https://www.sofmap.com/product_detail.aspx?sku=19173470"
+ ],
+ "call": {},
+ "short": "HyperX Amp"
+},
+{
+ "id": "hyperx-71-surround-sound-card",
+ "brand": "HyperX",
+ "name": "HyperX 7.1 Surround Sound Card(Cloud II用と同じもの)",
+ "q": "HyperX 7.1 サラウンド サウンドカード",
+ "kind": "dac",
+ "release": null,
+ "status": "unknown",
+ "status_ja": "HyperXの海外向け公式サイトに価格つきで掲載。在庫の表示はない",
+ "successor": null,
+ "jp": "import",
+ "price": {
+  "yen": null,
+  "usd": 41.65,
+  "src": "HyperX海外公式 2026-12"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": true,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "差すだけで使える。割合調整はない",
+   "src": "https://row.hyperx.com/products/hyperx-surround-sound-card",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はPC、PS4、PS4 Pro。ほかは記載なし",
+   "src": "https://row.hyperx.com/products/hyperx-surround-sound-card",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はPC、PS4、PS4 Pro。ほかは記載なし",
+   "src": "https://row.hyperx.com/products/hyperx-surround-sound-card",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "PS4 / PS4 Pro。差すだけで使える。割合調整はない",
+   "src": "https://row.hyperx.com/products/hyperx-surround-sound-card",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はPC、PS4、PS4 Pro。ほかは記載なし",
+   "src": "https://row.hyperx.com/products/hyperx-surround-sound-card",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はPC、PS4、PS4 Pro。ほかは記載なし",
+   "src": "https://row.hyperx.com/products/hyperx-surround-sound-card",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はPC、PS4、PS4 Pro。ほかは記載なし",
+   "src": "https://row.hyperx.com/products/hyperx-surround-sound-card",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式の対応はPC、PS4、PS4 Pro。ほかは記載なし",
+   "src": "https://row.hyperx.com/products/hyperx-surround-sound-card",
+   "ways": []
+  }
+ },
+ "balance_ja": null,
+ "eq_ja": "なし",
+ "eq_onboard": null,
+ "sur_ja": "バーチャル7.1ch(本体のボタンで入切)",
+ "sur_onboard": true,
+ "app": null,
+ "hp_out": [
+  "3.5mm"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": "マイクのノイズ除去(DSP)",
+ "ports": [
+  {
+   "label": "",
+   "conn": "usb-a",
+   "dir": "both",
+   "ja": "PC / PS4"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": null,
+ "weight_g": null,
+ "limits_ja": [],
+ "good_ja": "HyperX Cloud IIのUSB部分だけをなくした・壊した人向け",
+ "unsure_ja": [
+  "PS5、Switch、Macでの動作",
+  "日本での単体販売",
+  "ヘッドセット端子が4極かどうか",
+  "寸法と重さ",
+  "PS4でサラウンドが働くか"
+ ],
+ "basis": "official",
+ "url": "https://row.hyperx.com/products/hyperx-surround-sound-card",
+ "sources": [
+  "https://row.hyperx.com/products/hyperx-surround-sound-card"
+ ],
+ "call": {},
+ "short": "7.1 Sound Card"
+},
+{
+ "id": "grapht-mini-dac",
+ "brand": "GRAPHT",
+ "name": "MINI DAC for GAMING GRT055-MDG-ONE",
+ "q": "GRAPHT MINI DAC for GAMING",
+ "kind": "dac",
+ "release": 2025,
+ "status": "current",
+ "status_ja": "国内の販売店が取り扱い中(2026年12月)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 5500,
+  "usd": null,
+  "src": "e☆イヤホン 2026-12"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": false,
+   "eq": true,
+   "need_ja": "USB-Aの口には付属アダプターを使う",
+   "note_ja": "Windows 11。割合を変えるつまみはない",
+   "src": "https://www.soundhouse.co.jp/products/detail/item/388080/",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": false,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "macOS 11.6.4以降",
+   "src": "https://www.soundhouse.co.jp/products/detail/item/388080/",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "「USB Audio Class 2.0対応のゲーム機」とだけ書かれ、機種の名前がない",
+   "src": "https://www.soundhouse.co.jp/products/detail/item/388080/",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "「USB Audio Class 2.0対応のゲーム機」とだけ書かれ、機種の名前がない",
+   "src": "https://www.soundhouse.co.jp/products/detail/item/388080/",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "「USB Audio Class 2.0対応のゲーム機」とだけ書かれ、機種の名前がない",
+   "src": "https://www.soundhouse.co.jp/products/detail/item/388080/",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "「USB Audio Class 2.0対応のゲーム機」とだけ書かれ、機種の名前がない",
+   "src": "https://www.soundhouse.co.jp/products/detail/item/388080/",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "「USB Audio Class 2.0対応のゲーム機」とだけ書かれ、機種の名前がない",
+   "src": "https://www.soundhouse.co.jp/products/detail/item/388080/",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": false,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "USB-CのあるiOS / Android。Lightning端子は対象外",
+   "src": "https://www.soundhouse.co.jp/products/detail/item/388080/",
+   "ways": []
+  }
+ },
+ "balance_ja": null,
+ "eq_ja": "NORMAL / FPS LIGHT(イヤホン向け)/ FPS HEAVY(ヘッドセット向け)/ RHYTHM",
+ "eq_onboard": true,
+ "sur_ja": "なし",
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": "60mW @32Ω",
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": 114,
+ "rate_ja": "最大 384kHz/32bit、DSD128",
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PC / スマホ(USB-A変換と約2m延長つき)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": [
+  13,
+  10.8,
+  27
+ ],
+ "weight_g": 2.5,
+ "limits_ja": [
+  "割合を変える機能やアプリはない。EQは本体を押して切り替え"
+ ],
+ "good_ja": "机に物を増やさず、スマホやPCで足音向けのEQを使いたい人向け",
+ "unsure_ja": [
+  "PS5、Switch、Switch 2、Xboxで使えるか",
+  "メーカー自身のページは読んでいない(販売店の仕様表による)",
+  "寸法は27mm(記事)と17mm(販売店)で違う。コネクター込みかどうかの差とみられる"
+ ],
+ "basis": "dealer",
+ "url": "https://www.e-earphone.jp/products/556254",
+ "sources": [
+  "https://www.e-earphone.jp/products/556254",
+  "https://www.soundhouse.co.jp/products/detail/item/388080/",
+  "https://shop.tsukumo.co.jp/goods/4571585658383/",
+  "https://game.watch.impress.co.jp/docs/news/1664301.html",
+  "https://www.gizmodo.jp/2025/03/grapht-mini-dac-for-gaming.html"
+ ],
+ "call": {},
+ "short": "MINI DAC for GAMING"
+},
+{
+ "id": "grapht-mini-dac-2026",
+ "brand": "GRAPHT",
+ "name": "Mini DAC(THE STANDARD / THE SHOOTER / THE SPECIAL)",
+ "q": "GRAPHT THE SHOOTER Mini DAC",
+ "kind": "dac",
+ "release": 2026,
+ "status": "current",
+ "status_ja": "2026年9月30日発売",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 5500,
+  "usd": null,
+  "src": "発売時・各モデル(AV Watch 2026-09)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": false,
+   "eq": true,
+   "need_ja": "USB-Aの口には付属アダプターを使う",
+   "note_ja": "Windows 11。割合を変えるつまみはない",
+   "src": "https://av.watch.impress.co.jp/docs/news/2139490.html",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": false,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "macOS 11.6.4以降",
+   "src": "https://av.watch.impress.co.jp/docs/news/2139490.html",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "「USB Audio Class 2.0対応のゲーム機」とだけ書かれ、機種の名前がない",
+   "src": "https://av.watch.impress.co.jp/docs/news/2139490.html",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "「USB Audio Class 2.0対応のゲーム機」とだけ書かれ、機種の名前がない",
+   "src": "https://av.watch.impress.co.jp/docs/news/2139490.html",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "「USB Audio Class 2.0対応のゲーム機」とだけ書かれ、機種の名前がない",
+   "src": "https://av.watch.impress.co.jp/docs/news/2139490.html",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "「USB Audio Class 2.0対応のゲーム機」とだけ書かれ、機種の名前がない",
+   "src": "https://av.watch.impress.co.jp/docs/news/2139490.html",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "「USB Audio Class 2.0対応のゲーム機」とだけ書かれ、機種の名前がない",
+   "src": "https://av.watch.impress.co.jp/docs/news/2139490.html",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": false,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "USB-CのあるiOS / Android。Lightning端子は対象外",
+   "src": "https://av.watch.impress.co.jp/docs/news/2139490.html",
+   "ways": []
+  }
+ },
+ "balance_ja": null,
+ "eq_ja": "NORMAL+3種。THE SHOOTERは VC & PLAY / FOOTSTEPS / FOOTSTEPS+BASS",
+ "eq_onboard": true,
+ "sur_ja": "なし",
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": "60mW @32Ω",
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": 114,
+ "rate_ja": "最大 384kHz/32bit、DSD128",
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PC / スマホ(USB-A変換と約2m延長つき)"
+  },
+  {
+   "label": "",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": [
+  13.3,
+  10.7,
+  19.8
+ ],
+ "weight_g": 2.5,
+ "limits_ja": [
+  "割合を変える機能やアプリはない。EQは本体を押して切り替え"
+ ],
+ "good_ja": "足音向けのEQを、ソフトなしで切り替えたい人向け(THE SHOOTER)",
+ "unsure_ja": [
+  "PS5、Switch、Switch 2、Xboxで使えるか",
+  "メーカー自身のページは読んでいない(ニュース記事による)",
+  "寸法の並びは記事の高さ×幅×奥行から並べ替え。コネクター込みの長さは26.6mm"
+ ],
+ "basis": "news",
+ "url": "https://av.watch.impress.co.jp/docs/news/2139490.html",
+ "sources": [
+  "https://av.watch.impress.co.jp/docs/news/2139490.html",
+  "https://www.gdm.or.jp/pressrelease/2026/0909/651479"
+ ],
+ "call": {},
+ "short": "Mini DAC 2026"
+}
+]

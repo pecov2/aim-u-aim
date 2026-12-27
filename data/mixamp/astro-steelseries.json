@@ -1,0 +1,1962 @@
+[
+ {
+  "id": "astro-mixamp-pro-tr-ps",
+  "brand": "ASTRO",
+  "name": "MixAmp Pro TR 第4世代(PlayStation / PC 版)",
+  "q": "ASTRO MixAmp Pro TR MAPTR-002",
+  "kind": "mixamp",
+  "release": 2019,
+  "status": "last",
+  "status_ja": "ロジクールG日本の公式ストアでは製品ページが開けず、オーディオの一覧(19製品)にも出ていない。量販店にはまだ在庫があり、価格.comでは5店が掲載(コジマ、ソフマップ、ビックカメラなど)。ビックカメラは「在庫限り」と書いている(2026-12-27に確認)。終売の告知は見つからない",
+  "successor": null,
+  "jp": "retail",
+  "price": {
+   "yen": 16137,
+   "usd": 129.99,
+   "src": "価格.comの最安(2026-12-27)。米国公式は129.99ドルで在庫なし"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "PCモードに切り替える。USB 1本で使え、既定の再生を「MixAmp Pro Game」、既定の通信デバイスを「MixAmp Pro Voice」にする。光でつなぐ場合はPC側の光出力をDolby Digital Live・48kHzにする。",
+    "src": "https://cdn.shopify.com/s/files/1/0571/8946/6289/files/astro-webqsg-mixamp-pro-tr-gen4-ps4-amr-rev004.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "PCモードで使い、サウンド設定の出力をDigital Outにする。バランス調整とマイクの動きはMac向けの説明が見つからなかった。",
+    "src": "https://cdn.shopify.com/s/files/1/0571/8946/6289/files/astro-webqsg-mixamp-pro-tr-gen4-ps4-amr-rev004.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "part",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": true,
+    "need_ja": "別売のASTRO HDMIアダプター(HDMI→光デジタル)が要る。無いとゲーム/ボイスの音量バランスが使えない",
+    "note_ja": "PS5は光端子が無い。USBだけでもつながるが、ゲーム音とボイスの音量バランス調整には別売HDMIアダプターが必要(メーカー発表)。アダプターはドルビーの信号も通す。映像もこのアダプターを通る。HDMI 2.0bなので、4K/120HzやVRRを使っている人は注意(対応の記載は無い)。",
+    "src": "https://www.logitechg.com/en-us/products/accessories/hdmi-adapter-for-playstation-5.html",
+    "ways": [
+     {
+      "k": "U",
+      "bal": false
+     },
+     {
+      "k": "UO",
+      "ad": true
+     }
+    ]
+   },
+   "ps4": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": true,
+    "need_ja": "PS4 Slimは光端子が無いので、別売のHDMI音声分離器か光出力のあるテレビが要る",
+    "note_ja": "PS4側で「ヘッドホンへの出力」をチャット音声、主に使用する出力端子を光デジタル、音声フォーマットをBitstream(Dolby)にする。",
+    "src": "https://cdn.shopify.com/s/files/1/0571/8946/6289/files/astro-webqsg-mixamp-pro-tr-gen4-ps4-amr-rev004.pdf",
+    "ways": [
+     {
+      "k": "UO"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "Xbox用は別の型。公式の対応一覧でPlayStation版に載るのはPS4・PS5(要アダプター)・PC/Macだけ。",
+    "src": "https://www.logitechg.com/en-gb/products/gaming-audio/mixamp-tr-gen-4.html",
+    "ways": []
+   },
+   "switch": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": false,
+    "eq": null,
+    "need_ja": "3.5mm 4極のAUXケーブル",
+    "note_ja": "ASTRO公式ブログの手順(2017年・第3世代): 4極の3.5mmケーブルでSwitchのイヤホン端子とMixAmpのAUXをつなぐ。USBは給電だけ。音はステレオで、ドルビーのサラウンドは使えない。当時のSwitchはボイスチャット非対応と書かれている。日本の発売記事ではこの型(MAPTR-002)もSwitch対応とされている。",
+    "src": "https://blog.astrogaming.com/2017/04/nintendo-switch-x-astro-a40-tr/",
+    "ways": [
+     {
+      "k": "D"
+     }
+    ]
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の記載が見つからない。",
+    "src": null,
+    "ways": []
+   },
+   "mobile": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の対応一覧に無い。",
+    "src": null,
+    "ways": []
+   }
+  },
+  "balance_ja": "本体のダイヤルでゲーム音とボイスのバランスを調整",
+  "eq_ja": "本体ボタンで4プリセット(ASTRO / Balanced / Flat / Tournament)。自作のEQはPC/MacのASTRO Command Centerで作る",
+  "eq_onboard": true,
+  "sur_ja": "ドルビーオーディオ(本体ボタンでオン/素通しを切替)",
+  "sur_onboard": true,
+  "app": {
+   "name": "ASTRO Command Center",
+   "os": [
+    "win",
+    "mac"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": null,
+  "hp_power": null,
+  "gain_ja": null,
+  "dac_ja": null,
+  "snr_db": 70,
+  "rate_ja": "ゲーム音 48kHz/16bit、チャット 16kHz/16bit",
+  "mic_in": [
+   "3.5mm 4極"
+  ],
+  "sidetone": null,
+  "mic_fx_ja": "ノイズゲートあり。初期設定の「ホーム」はやや強めで、変更にはPCが要る(国内販売店の説明)",
+  "ports": [
+   {
+    "label": "ヘッドセットの絵",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット"
+   },
+   {
+    "label": "AUX In / Mic Out",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "スマホやSwitchなどのアナログ音声"
+   },
+   {
+    "label": "Daisy Chain ×2",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "別のMixAmpとつなぐ(付属0.5mケーブル)"
+   },
+   {
+    "label": "Optical In",
+    "conn": "optical",
+    "dir": "in",
+    "ja": "ゲーム機・PCの光デジタル出力"
+   },
+   {
+    "label": "Micro USB",
+    "conn": "usb-micro",
+    "dir": "both",
+    "ja": "ゲーム機・PC(給電とボイスチャット、PCではゲーム音も)"
+   },
+   {
+    "label": "Stream",
+    "conn": "3.5",
+    "dir": "out",
+    "ja": "配信用PCやキャプチャー機器"
+   }
+  ],
+  "stream_out_ja": "Stream端子(3.5mm)から、ゲーム音・チャットなどの割合を決めて配信側へ出せる",
+  "power_ja": "USB給電",
+  "size_mm": [
+   137,
+   80,
+   38
+  ],
+  "weight_g": 296,
+  "limits_ja": [
+   "PS5で音量バランスを使うには別売のASTRO HDMIアダプター(AHS-HDMIADP)が要る。発売時4,950円(税込・2020-11-12)、ツクモは6,490円(税込)だが在庫なし",
+   "ASTRO HDMIアダプターはHDMI 2.0b(メーカーの製品シート)で「4K Ready」。4K/120Hz・VRR・HDRに対応するとは書かれていない",
+   "ASTRO HDMIアダプターは手に入りにくい。米国公式ページには39.99ドルで載るが在庫は不明で、Best Buy・Newegg・Adorama・Walmartは在庫切れか販売終了",
+   "SwitchではUSBは給電だけで、ドルビーのサラウンドは使えない(ASTRO公式ブログ)"
+  ],
+  "good_ja": "PS4/PS5とPCで、手元のダイヤルでゲーム音とボイスのバランスを変えたい人向け。PS5はアダプターの追加が前提。",
+  "unsure_ja": [
+   "ヘッドホン出力の大きさ(mW)と対応インピーダンスは公式に見つからない(公式は「100dB SPL」とだけ記載)",
+   "ヘッドセット端子が4極かどうかは明記が無い(3.5mmヘッドセット端子で、2本プラグ用の変換ケーブルが付属)",
+   "Switch 2についての公式の記載は見つからなかった",
+   "大きさと重さは公式ページと国内販売店で一致(137×80×38mm・296g)。2019年の発売記事だけ132.5×81×47mm・228g",
+   "SN比は公式に「70dB超」とだけ書かれている",
+   "PCでUSBだけのときにドルビーのサラウンドが効くかは確認できていない",
+   "日本の公式ストアの在庫表示は保存版ページの内容で、今日の在庫とは限らない",
+   "サイドトーンの有無は確認できていない",
+   "HDMIアダプターの4K/120Hz・VRR・HDRは公式の記載が見つからない(Best Buyの購入者の回答では4Kは60Hzまで、120Hzは1440p以下)",
+   "PS5でアダプターを使うときの本体側の詳しい設定手順(HDCPなど)は公式ページを読めていない",
+   "PS5でUSBだけのときにサラウンドが使えるかは明記が無い"
+  ],
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/mixamp-tr-gen-4",
+  "sources": [
+   "https://www.logitechg.com/en-gb/products/gaming-audio/mixamp-tr-gen-4.html",
+   "https://cdn.shopify.com/s/files/1/0571/8946/6289/files/astro-webqsg-mixamp-pro-tr-gen4-ps4-amr-rev004.pdf",
+   "https://secure.logitech.com/en-us/shop/p/mixamp-tr-gen-4.939-001666",
+   "https://gaming.logicool.co.jp/en-us/shop/p/mixamp-tr-gen-4",
+   "https://logitech.com/en-ca/shop/p/mixamp-tr-gen-4",
+   "https://support.logi.com/hc/en-sg/articles/16187472263063-A40-TR-MixAmp-TR-setup-on-PC",
+   "https://support.logi.com/hc/en-sg/articles/16187378029335-How-to-update-firmware-on-MixAmp-TR",
+   "https://support.logi.com/hc/en-us/articles/16411213694487-Astro-Command-Center-for-Windows-10",
+   "https://support.logi.com/hc/en-us/articles/16411213642263-Astro-Command-Center-for-Mac",
+   "https://www.thesixthaxis.com/2020/09/02/astro-ps5-xbox-series-x-upgrade-a40-a20-mixamp-firmware-update/",
+   "https://www.logitechg.com/en-us/products/accessories/hdmi-adapter-for-playstation-5.html",
+   "https://www.gdm.or.jp/pressrelease/2020/1029/368334",
+   "https://www.adorama.com/ast943449.html",
+   "https://bestbuy.com/site/6439439.p",
+   "https://game.watch.impress.co.jp/docs/news/1189723.html",
+   "https://shop.tsukumo.co.jp/goods/4943765049616/",
+   "https://blog.astrogaming.com/2017/04/nintendo-switch-x-astro-a40-tr/",
+   "https://gaming.logicool.co.jp/ja-jp/shop/p/mixamp-tr-gen-4",
+   "https://shop.tsukumo.co.jp/goods/0405899128017/",
+   "https://content.etilize.com/Manufacturer-Brochure/1065242488.pdf",
+   "https://www.newegg.com/p/N82E16879778020",
+   "https://wowma.jp/item/674253972",
+   "https://kakaku.com/item/K0001165354/"
+  ],
+  "call": {},
+  "short": "MixAmp Pro TR"
+ },
+ {
+  "id": "astro-mixamp-pro-tr-xb",
+  "brand": "ASTRO",
+  "name": "MixAmp Pro TR 第4世代(Xbox / PC 版)",
+  "q": "ASTRO MixAmp Pro TR Xbox",
+  "kind": "mixamp",
+  "release": 2019,
+  "status": "unknown",
+  "status_ja": "公式の製品ページに型番(939-001730)は残るが、価格と在庫は確認できない。",
+  "successor": null,
+  "jp": "import",
+  "price": {
+   "yen": null,
+   "usd": null,
+   "src": "単品の現在価格は確認できず"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "PCモードに切り替える。USB 1本で使え、既定の再生を「MixAmp Pro Game」、既定の通信デバイスを「MixAmp Pro Voice」にする。光でつなぐ場合はPC側の光出力をDolby Digital Live・48kHzにする。",
+    "src": "https://cdn.shopify.com/s/files/1/0571/8946/6289/files/astro-webqsg-mixamp-pro-tr-gen4-ps4-amr-rev004.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "PCモードで使い、サウンド設定の出力をDigital Outにする。バランス調整とマイクの動きはMac向けの説明が見つからなかった。",
+    "src": "https://cdn.shopify.com/s/files/1/0571/8946/6289/files/astro-webqsg-mixamp-pro-tr-gen4-ps4-amr-rev004.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の対応一覧はXboxとPC/Macだけ。PlayStation用は別の型。",
+    "src": "https://www.logitechg.com/en-gb/products/gaming-audio/mixamp-tr-gen-4.html",
+    "ways": []
+   },
+   "ps4": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の対応一覧はXboxとPC/Macだけ。",
+    "src": "https://www.logitechg.com/en-gb/products/gaming-audio/mixamp-tr-gen-4.html",
+    "ways": []
+   },
+   "xbox": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": null,
+    "sur": null,
+    "eq": true,
+    "need_ja": "Series X|Sで使うにはMixAmpのファームウェア更新(PCのASTRO Command Center)が要る",
+    "note_ja": "Series X|Sは光端子が無いのでUSBだけでつなぐ。更新するとUSBで音とボイスチャットが使える(メーカー発表)。Xbox Oneは前面USBと背面の光端子につなぎ、HDMIオーディオをオフ、光オーディオをBitstream→Dolby Digitalにする。",
+    "src": "https://support.logi.com/hc/en-in/articles/16187415428503-A10-MixAmp-TR-setup-on-Xbox-One",
+    "ways": [
+     {
+      "k": "U",
+      "sub": "series"
+     },
+     {
+      "k": "UO",
+      "sub": "one"
+     }
+    ]
+   },
+   "switch": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "この型についての公式の記載が見つからない。",
+    "src": null,
+    "ways": []
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の記載が見つからない。",
+    "src": null,
+    "ways": []
+   },
+   "mobile": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の対応一覧に無い。",
+    "src": null,
+    "ways": []
+   }
+  },
+  "balance_ja": "本体のダイヤルでゲーム音とボイスのバランスを調整",
+  "eq_ja": "本体ボタンで4プリセット(ASTRO / Balanced / Flat / Tournament)。自作のEQはPC/MacのASTRO Command Centerで作る",
+  "eq_onboard": true,
+  "sur_ja": "ドルビーオーディオ(本体ボタンでオン/素通しを切替)",
+  "sur_onboard": true,
+  "app": {
+   "name": "ASTRO Command Center",
+   "os": [
+    "win",
+    "mac"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": null,
+  "hp_power": null,
+  "gain_ja": null,
+  "dac_ja": null,
+  "snr_db": 70,
+  "rate_ja": "ゲーム音 48kHz/16bit、チャット 16kHz/16bit",
+  "mic_in": [
+   "3.5mm 4極"
+  ],
+  "sidetone": null,
+  "mic_fx_ja": null,
+  "ports": [
+   {
+    "label": "ヘッドセットの絵",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット"
+   },
+   {
+    "label": "AUX In / Mic Out",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "スマホやSwitchなどのアナログ音声"
+   },
+   {
+    "label": "Daisy Chain ×2",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "別のMixAmpとつなぐ(付属0.5mケーブル)"
+   },
+   {
+    "label": "Optical In",
+    "conn": "optical",
+    "dir": "in",
+    "ja": "ゲーム機・PCの光デジタル出力"
+   },
+   {
+    "label": "Micro USB",
+    "conn": "usb-micro",
+    "dir": "both",
+    "ja": "ゲーム機・PC(給電とボイスチャット、PCではゲーム音も)"
+   },
+   {
+    "label": "Stream",
+    "conn": "3.5",
+    "dir": "out",
+    "ja": "配信用PCやキャプチャー機器"
+   }
+  ],
+  "stream_out_ja": "Stream端子(3.5mm)から、ゲーム音・チャットなどの割合を決めて配信側へ出せる",
+  "power_ja": "USB給電",
+  "size_mm": [
+   137,
+   80,
+   38
+  ],
+  "weight_g": 296,
+  "limits_ja": [
+   "Xbox Series X|SでUSBの音とボイスチャットを使うにはファームウェア更新が要る",
+   "Xbox版はDolby AtmosとWindows Sonic for Headphonesに対応(公式ページ)"
+  ],
+  "good_ja": "Xbox Series X|S / OneとPCで、手元のダイヤルで音量バランスを変えたい人向け。Series X|SはUSB 1本でつなぐ。",
+  "unsure_ja": [
+   "ヘッドホン出力の大きさ(mW)と対応インピーダンスは公式に見つからない(公式は「100dB SPL」とだけ記載)",
+   "ヘッドセット端子が4極かどうかは明記が無い(3.5mmヘッドセット端子で、2本プラグ用の変換ケーブルが付属)",
+   "サイドトーンやノイズゲートの有無は、読めた公式ページでは確認できなかった",
+   "Series X|SのUSB接続でバランス調整とドルビーがどこまで効くかは、接続方法を説明する公式ページで確認できていない(製品ページは機能としてバランス調整を挙げている)",
+   "日本での正規販売は確認できていない",
+   "大きさ・重さ・SN比はPlayStation版と共通の公式ページの値"
+  ],
+  "basis": "official",
+  "url": "https://www.logitechg.com/en-gb/products/gaming-audio/mixamp-tr-gen-4.html",
+  "sources": [
+   "https://www.logitechg.com/en-gb/products/gaming-audio/mixamp-tr-gen-4.html",
+   "https://support.logi.com/hc/zh-hk/articles/15852927530263-Specification-Mixamp-PRO-TR-Gen-4-XBOX",
+   "https://support.logi.com/hc/en-in/articles/16187415428503-A10-MixAmp-TR-setup-on-Xbox-One",
+   "https://cdn.shopify.com/s/files/1/0571/8946/6289/files/astro-webqsg-mixamp-pro-tr-gen4-ps4-amr-rev004.pdf",
+   "https://support.logi.com/hc/en-sg/articles/16187378029335-How-to-update-firmware-on-MixAmp-TR",
+   "https://support.logi.com/hc/en-us/articles/16411213694487-Astro-Command-Center-for-Windows-10",
+   "https://support.logi.com/hc/en-us/articles/16411213642263-Astro-Command-Center-for-Mac",
+   "https://www.thesixthaxis.com/2020/09/02/astro-ps5-xbox-series-x-upgrade-a40-a20-mixamp-firmware-update/",
+   "https://www.windowscentral.com/how-update-astro-a40-and-astro-a50-xbox-series-x-series-s",
+   "https://support.logi.com/hc/en-sg/articles/16187472263063-A40-TR-MixAmp-TR-setup-on-PC"
+  ],
+  "call": {},
+  "short": "MixAmp Pro TR(Xbox版)"
+ },
+ {
+  "id": "astro-mixamp-pro-tr-gen3-ps",
+  "brand": "ASTRO",
+  "name": "MixAmp Pro TR 第3世代(PlayStation / PC 版)",
+  "q": "ASTRO MixAmp Pro TR 2015",
+  "kind": "mixamp",
+  "release": 2015,
+  "status": "ended",
+  "status_ja": "2019年に第4世代へ切り替わった旧型。公式はサポートページだけが残る。",
+  "successor": "astro-mixamp-pro-tr-ps",
+  "jp": "retail",
+  "price": {
+   "yen": 18750,
+   "usd": null,
+   "src": "発売時(2018年に日本で扱い開始・税別の市場想定価格)"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "PCモードに切り替える。USB 1本で使え、既定の再生を「MixAmp Pro Game」、既定の通信デバイスを「MixAmp Pro Voice」にする。光でつなぐ場合はPC側の光出力をDolby Digital Live・48kHzにする。",
+    "src": "https://support.logi.com/hc/en-sg/articles/16187472263063-A40-TR-MixAmp-TR-setup-on-PC",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "公式の対応一覧にMacがある。細かい設定は未確認。",
+    "src": "https://support.logi.com/hc/en-us/articles/15852973158807-Specification-Mixamp-PRO-TR-Gen-3-PS-Black",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "part",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": true,
+    "need_ja": "別売のASTRO HDMIアダプター(HDMI→光デジタル)が要る。無いとゲーム/ボイスの音量バランスが使えない",
+    "note_ja": "PS5は光端子が無い。USBだけでもつながるが、ゲーム音とボイスの音量バランス調整には別売HDMIアダプターが必要(メーカー発表)。アダプターはドルビーの信号も通す。映像もこのアダプターを通る。HDMI 2.0bなので、4K/120HzやVRRを使っている人は注意(対応の記載は無い)。",
+    "src": "https://www.logitechg.com/en-us/products/accessories/hdmi-adapter-for-playstation-5.html",
+    "ways": [
+     {
+      "k": "U",
+      "bal": false
+     },
+     {
+      "k": "UO",
+      "ad": true
+     }
+    ]
+   },
+   "ps4": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": true,
+    "need_ja": "PS4 Slimは光端子が無いので、別売のHDMI音声分離器か光出力のあるテレビが要る",
+    "note_ja": "PS4側で「ヘッドホンへの出力」をチャット音声、主に使用する出力端子を光デジタル、音声フォーマットをBitstream(Dolby)にする。",
+    "src": "https://cdn.shopify.com/s/files/1/0571/8946/6289/files/astro-webqsg-mixamp-pro-tr-gen4-ps4-amr-rev004.pdf",
+    "ways": [
+     {
+      "k": "UO"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の対応一覧はPC・Mac・PS4だけ。Xbox用は別の型。",
+    "src": "https://support.logi.com/hc/en-us/articles/15852973158807-Specification-Mixamp-PRO-TR-Gen-3-PS-Black",
+    "ways": []
+   },
+   "switch": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": false,
+    "eq": null,
+    "need_ja": "3.5mm 4極のAUXケーブル",
+    "note_ja": "ASTRO公式ブログの手順(2017年・第3世代): 4極の3.5mmケーブルでSwitchのイヤホン端子とMixAmpのAUXをつなぐ。USBは給電だけ。音はステレオで、ドルビーのサラウンドは使えない。当時のSwitchはボイスチャット非対応と書かれている。",
+    "src": "https://blog.astrogaming.com/2017/04/nintendo-switch-x-astro-a40-tr/",
+    "ways": [
+     {
+      "k": "D"
+     }
+    ]
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の記載が見つからない。",
+    "src": null,
+    "ways": []
+   },
+   "mobile": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の対応一覧に無い。",
+    "src": null,
+    "ways": []
+   }
+  },
+  "balance_ja": "本体のダイヤルでゲーム音とボイスのバランスを調整",
+  "eq_ja": "ASTRO Command CenterでEQを作れる(本体プリセットの名前は第3世代の資料では未確認)",
+  "eq_onboard": true,
+  "sur_ja": "ドルビー(光デジタル入力)",
+  "sur_onboard": null,
+  "app": {
+   "name": "ASTRO Command Center",
+   "os": [
+    "win",
+    "mac"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": null,
+  "hp_power": null,
+  "gain_ja": null,
+  "dac_ja": null,
+  "snr_db": null,
+  "rate_ja": null,
+  "mic_in": [
+   "3.5mm 4極"
+  ],
+  "sidetone": null,
+  "mic_fx_ja": null,
+  "ports": [
+   {
+    "label": "ヘッドセットの絵",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット"
+   },
+   {
+    "label": "AUX In / Mic Out",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "スマホやSwitchなどのアナログ音声"
+   },
+   {
+    "label": "Daisy Chain ×2",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "別のMixAmpとつなぐ(付属0.5mケーブル)"
+   },
+   {
+    "label": "Optical In",
+    "conn": "optical",
+    "dir": "in",
+    "ja": "ゲーム機・PCの光デジタル出力"
+   },
+   {
+    "label": "Micro USB",
+    "conn": "usb-micro",
+    "dir": "both",
+    "ja": "ゲーム機・PC(給電とボイスチャット、PCではゲーム音も)"
+   },
+   {
+    "label": "Stream",
+    "conn": "3.5",
+    "dir": "out",
+    "ja": "配信用PCやキャプチャー機器"
+   }
+  ],
+  "stream_out_ja": "Stream端子(3.5mm)から、ゲーム音・チャットなどの割合を決めて配信側へ出せる",
+  "power_ja": "USB給電",
+  "size_mm": null,
+  "weight_g": null,
+  "limits_ja": [
+   "PS5で音量バランスを使うには別売のASTRO HDMIアダプター(AHS-HDMIADP)が要る。発売時4,950円(税込・2020-11-12)、ツクモは6,490円(税込)だが在庫なし",
+   "ASTRO HDMIアダプターはHDMI 2.0b(メーカーの製品シート)で「4K Ready」。4K/120Hz・VRR・HDRに対応するとは書かれていない",
+   "ASTRO HDMIアダプターは手に入りにくい。米国公式ページには39.99ドルで載るが在庫は不明で、Best Buy・Newegg・Adorama・Walmartは在庫切れか販売終了",
+   "第3世代も現行のASTRO Command Center(Windows 10/11、Mac)が対応している"
+  ],
+  "good_ja": "中古で見かける旧型。つなぎ方は第4世代と同じで、PS5はHDMIアダプターが前提。",
+  "unsure_ja": [
+   "ヘッドホン出力の大きさ(mW)と対応インピーダンスは公式に見つからない(公式は「100dB SPL」とだけ記載)",
+   "ヘッドセット端子が4極かどうかは明記が無い(3.5mmヘッドセット端子で、2本プラグ用の変換ケーブルが付属)",
+   "サイドトーンやノイズゲートの有無は、読めた公式ページでは確認できなかった",
+   "大きさ・重さは未確認",
+   "PS4/Xbox/PCの細かい設定は第4世代または世代を書いていない公式ページによる",
+   "HDMIアダプターの4K/120Hz・VRR・HDRは公式の記載が見つからない(Best Buyの購入者の回答では4Kは60Hzまで、120Hzは1440p以下)",
+   "PS5でアダプターを使うときの本体側の詳しい設定手順(HDCPなど)は公式ページを読めていない",
+   "PS5でUSBだけのときにサラウンドが使えるかは明記が無い"
+  ],
+  "basis": "official",
+  "url": "https://support.logi.com/hc/en-us/articles/15852973158807-Specification-Mixamp-PRO-TR-Gen-3-PS-Black",
+  "sources": [
+   "https://support.logi.com/hc/en-us/articles/15852973158807-Specification-Mixamp-PRO-TR-Gen-3-PS-Black",
+   "https://support.logi.com/hc/en-sg/articles/16187472263063-A40-TR-MixAmp-TR-setup-on-PC",
+   "https://support.logi.com/hc/en-sg/articles/16187378029335-How-to-update-firmware-on-MixAmp-TR",
+   "https://support.logi.com/hc/en-us/articles/16411213694487-Astro-Command-Center-for-Windows-10",
+   "https://support.logi.com/hc/en-us/articles/16411213642263-Astro-Command-Center-for-Mac",
+   "https://www.thesixthaxis.com/2020/09/02/astro-ps5-xbox-series-x-upgrade-a40-a20-mixamp-firmware-update/",
+   "https://blog.astrogaming.com/2017/04/nintendo-switch-x-astro-a40-tr/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=77471/",
+   "https://www.logitechg.com/en-us/products/accessories/hdmi-adapter-for-playstation-5.html",
+   "https://www.gdm.or.jp/pressrelease/2020/1029/368334",
+   "https://www.adorama.com/ast943449.html",
+   "https://bestbuy.com/site/6439439.p",
+   "https://cdn.shopify.com/s/files/1/0571/8946/6289/files/astro-webqsg-mixamp-pro-tr-gen4-ps4-amr-rev004.pdf",
+   "https://shop.tsukumo.co.jp/goods/0405899128017/",
+   "https://content.etilize.com/Manufacturer-Brochure/1065242488.pdf",
+   "https://www.newegg.com/p/N82E16879778020"
+  ],
+  "call": {},
+  "short": "MixAmp 第3世代"
+ },
+ {
+  "id": "astro-mixamp-pro-tr-gen3-xb",
+  "brand": "ASTRO",
+  "name": "MixAmp Pro TR 第3世代(Xbox / PC 版)",
+  "q": "ASTRO MixAmp Pro TR 2015 Xbox",
+  "kind": "mixamp",
+  "release": 2015,
+  "status": "ended",
+  "status_ja": "2019年に第4世代へ切り替わった旧型。公式はサポートページだけが残る。",
+  "successor": "astro-mixamp-pro-tr-xb",
+  "jp": "import",
+  "price": {
+   "yen": null,
+   "usd": null,
+   "src": "確認できず"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "PCモードに切り替える。USB 1本で使え、既定の再生を「MixAmp Pro Game」、既定の通信デバイスを「MixAmp Pro Voice」にする。光でつなぐ場合はPC側の光出力をDolby Digital Live・48kHzにする。",
+    "src": "https://support.logi.com/hc/en-sg/articles/16187472263063-A40-TR-MixAmp-TR-setup-on-PC",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "公式の対応一覧にMacがある。細かい設定は未確認。",
+    "src": "https://support.logi.com/hc/en-us/articles/15852948861079-Specification-Mixamp-PRO-TR-Gen-3-XBOX-White",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の対応一覧はPC・Mac・Xbox Oneだけ。",
+    "src": "https://support.logi.com/hc/en-us/articles/15852948861079-Specification-Mixamp-PRO-TR-Gen-3-XBOX-White",
+    "ways": []
+   },
+   "ps4": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の対応一覧はPC・Mac・Xbox Oneだけ。",
+    "src": "https://support.logi.com/hc/en-us/articles/15852948861079-Specification-Mixamp-PRO-TR-Gen-3-XBOX-White",
+    "ways": []
+   },
+   "xbox": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": null,
+    "sur": null,
+    "eq": true,
+    "need_ja": "Series X|Sで使うにはMixAmpのファームウェア更新(PCのASTRO Command Center)が要る",
+    "note_ja": "Series X|Sは光端子が無いのでUSBだけでつなぐ。更新するとUSBで音とボイスチャットが使える(メーカー発表)。Xbox Oneは前面USBと背面の光端子につなぎ、HDMIオーディオをオフ、光オーディオをBitstream→Dolby Digitalにする。",
+    "src": "https://support.logi.com/hc/en-in/articles/16187415428503-A10-MixAmp-TR-setup-on-Xbox-One",
+    "ways": [
+     {
+      "k": "U",
+      "sub": "series"
+     },
+     {
+      "k": "UO",
+      "sub": "one"
+     }
+    ]
+   },
+   "switch": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": false,
+    "eq": null,
+    "need_ja": "3.5mm 4極のAUXケーブル",
+    "note_ja": "ASTRO公式ブログの手順(2017年・第3世代): 4極の3.5mmケーブルでSwitchのイヤホン端子とMixAmpのAUXをつなぐ。USBは給電だけ。音はステレオで、ドルビーのサラウンドは使えない。当時のSwitchはボイスチャット非対応と書かれている。",
+    "src": "https://blog.astrogaming.com/2017/04/nintendo-switch-x-astro-a40-tr/",
+    "ways": [
+     {
+      "k": "D"
+     }
+    ]
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の記載が見つからない。",
+    "src": null,
+    "ways": []
+   },
+   "mobile": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の対応一覧に無い。",
+    "src": null,
+    "ways": []
+   }
+  },
+  "balance_ja": "本体のダイヤルでゲーム音とボイスのバランスを調整",
+  "eq_ja": "ASTRO Command CenterでEQを作れる(本体プリセットの名前は第3世代の資料では未確認)",
+  "eq_onboard": true,
+  "sur_ja": "ドルビー(光デジタル入力)",
+  "sur_onboard": null,
+  "app": {
+   "name": "ASTRO Command Center",
+   "os": [
+    "win",
+    "mac"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": null,
+  "hp_power": null,
+  "gain_ja": null,
+  "dac_ja": null,
+  "snr_db": null,
+  "rate_ja": null,
+  "mic_in": [
+   "3.5mm 4極"
+  ],
+  "sidetone": null,
+  "mic_fx_ja": null,
+  "ports": [
+   {
+    "label": "ヘッドセットの絵",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット"
+   },
+   {
+    "label": "AUX In / Mic Out",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "スマホやSwitchなどのアナログ音声"
+   },
+   {
+    "label": "Daisy Chain ×2",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "別のMixAmpとつなぐ(付属0.5mケーブル)"
+   },
+   {
+    "label": "Optical In",
+    "conn": "optical",
+    "dir": "in",
+    "ja": "ゲーム機・PCの光デジタル出力"
+   },
+   {
+    "label": "Micro USB",
+    "conn": "usb-micro",
+    "dir": "both",
+    "ja": "ゲーム機・PC(給電とボイスチャット、PCではゲーム音も)"
+   },
+   {
+    "label": "Stream",
+    "conn": "3.5",
+    "dir": "out",
+    "ja": "配信用PCやキャプチャー機器"
+   }
+  ],
+  "stream_out_ja": "Stream端子(3.5mm)から、ゲーム音・チャットなどの割合を決めて配信側へ出せる",
+  "power_ja": "USB給電",
+  "size_mm": null,
+  "weight_g": null,
+  "limits_ja": [
+   "Xbox Series X|SでUSBの音とボイスチャットを使うにはファームウェア更新が要る",
+   "第3世代も現行のASTRO Command Center(Windows 10/11、Mac)が対応している"
+  ],
+  "good_ja": "中古で見かける旧型。つなぎ方は第4世代と同じで、Series X|Sは更新が前提。",
+  "unsure_ja": [
+   "ヘッドホン出力の大きさ(mW)と対応インピーダンスは公式に見つからない(公式は「100dB SPL」とだけ記載)",
+   "ヘッドセット端子が4極かどうかは明記が無い(3.5mmヘッドセット端子で、2本プラグ用の変換ケーブルが付属)",
+   "サイドトーンやノイズゲートの有無は、読めた公式ページでは確認できなかった",
+   "大きさ・重さは未確認",
+   "PS4/Xbox/PCの細かい設定は第4世代または世代を書いていない公式ページによる"
+  ],
+  "basis": "official",
+  "url": "https://support.logi.com/hc/en-us/articles/15852948861079-Specification-Mixamp-PRO-TR-Gen-3-XBOX-White",
+  "sources": [
+   "https://support.logi.com/hc/en-us/articles/15852948861079-Specification-Mixamp-PRO-TR-Gen-3-XBOX-White",
+   "https://support.logi.com/hc/en-sg/articles/16187472263063-A40-TR-MixAmp-TR-setup-on-PC",
+   "https://support.logi.com/hc/en-sg/articles/16187378029335-How-to-update-firmware-on-MixAmp-TR",
+   "https://support.logi.com/hc/en-us/articles/16411213694487-Astro-Command-Center-for-Windows-10",
+   "https://support.logi.com/hc/en-us/articles/16411213642263-Astro-Command-Center-for-Mac",
+   "https://www.thesixthaxis.com/2020/09/02/astro-ps5-xbox-series-x-upgrade-a40-a20-mixamp-firmware-update/",
+   "https://blog.astrogaming.com/2017/04/nintendo-switch-x-astro-a40-tr/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=77471/",
+   "https://support.logi.com/hc/en-in/articles/16187415428503-A10-MixAmp-TR-setup-on-Xbox-One"
+  ],
+  "call": {},
+  "short": "MixAmp 第3世代(Xbox)"
+ },
+ {
+  "id": "astro-mixamp-m80",
+  "brand": "ASTRO",
+  "name": "MixAmp M80(Xbox One コントローラー用)",
+  "q": "ASTRO MixAmp M80",
+  "kind": "inline",
+  "release": 2015,
+  "status": "unknown",
+  "status_ja": "公式ストアにページは残るが価格も在庫も出ていない。現行の一覧(logitechg.com)には載っていない。",
+  "successor": null,
+  "jp": "import",
+  "price": {
+   "yen": null,
+   "usd": null,
+   "src": "確認できず"
+  },
+  "plat": {
+   "pc": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の対応はXbox Oneだけ。",
+    "src": "https://support.logi.com/hc/en-my/articles/15853075333143-Specification-MixAmp-M80-XB1",
+    "ways": []
+   },
+   "mac": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の対応はXbox Oneだけ。",
+    "src": "https://support.logi.com/hc/en-my/articles/15853075333143-Specification-MixAmp-M80-XB1",
+    "ways": []
+   },
+   "ps5": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "Xbox Oneコントローラー専用。",
+    "src": "https://logitech.com/assets/66276/48/astro-images.pdf",
+    "ways": []
+   },
+   "ps4": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "Xbox Oneコントローラー専用。",
+    "src": "https://logitech.com/assets/66276/48/astro-images.pdf",
+    "ways": []
+   },
+   "xbox": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": null,
+    "eq": true,
+    "need_ja": "Xbox One本体とコントローラーを最新の更新にする",
+    "note_ja": "コントローラーに直接取り付け、ヘッドセットをつなぐだけ。Series Xでもコントローラー経由でゲーム音とボイスチャットが使える(メーカー発表)。",
+    "src": "https://logitech.com/assets/66276/48/astro-images.pdf",
+    "ways": [
+     {
+      "k": "X"
+     }
+    ]
+   },
+   "switch": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "Xbox Oneコントローラー専用。",
+    "src": "https://logitech.com/assets/66276/48/astro-images.pdf",
+    "ways": []
+   },
+   "switch2": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "Xbox Oneコントローラー専用。",
+    "src": "https://logitech.com/assets/66276/48/astro-images.pdf",
+    "ways": []
+   },
+   "mobile": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "Xbox Oneコントローラー専用。",
+    "src": "https://logitech.com/assets/66276/48/astro-images.pdf",
+    "ways": []
+   }
+  },
+  "balance_ja": "本体のGame / Voiceボタン",
+  "eq_ja": "3種類(Pro / Core / Media)をボタンで切替",
+  "eq_onboard": true,
+  "sur_ja": null,
+  "sur_onboard": null,
+  "app": null,
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": null,
+  "hp_power": "0.973Vrms @1kHz(負荷の記載なし)",
+  "gain_ja": null,
+  "dac_ja": null,
+  "snr_db": null,
+  "rate_ja": "48kHz/16bit ステレオ、マイク 24kHz/16bit",
+  "mic_in": [
+   "3.5mm 4極"
+  ],
+  "sidetone": null,
+  "mic_fx_ja": null,
+  "ports": [
+   {
+    "label": "ヘッドセットケーブル(1.0m直付け)",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ASTRO A40などのヘッドセット"
+   }
+  ],
+  "stream_out_ja": null,
+  "power_ja": "コントローラーから給電(専用の電源の記載なし)",
+  "size_mm": [
+   93.4,
+   50.3,
+   38
+  ],
+  "weight_g": 40.2,
+  "limits_ja": [
+   "対応はXbox Oneコントローラーだけ(MADE FOR XBOX ONE)"
+  ],
+  "good_ja": "Xboxのコントローラーに付けて、手元のボタンで音量バランスを変えたい人向け。",
+  "unsure_ja": [
+   "Series X|S付属の新しいコントローラーにそのまま付くかは明記が無い",
+   "電源の取り方は説明書に明記が無く、コントローラーに取り付ける以外の配線が無いことからの推定",
+   "大きさの並び(幅・奥行・高さ)は未確認",
+   "発売年はニュース記事の日付(2015年2月発表)による",
+   "サラウンドとサイドトーンは記載が見つからない"
+  ],
+  "basis": "official",
+  "url": "https://secure.logitech.com/en-eu/shop/p/mixamp-m80-gen-2",
+  "sources": [
+   "https://support.logi.com/hc/en-my/articles/15853075333143-Specification-MixAmp-M80-XB1",
+   "https://logitech.com/assets/66276/48/astro-images.pdf",
+   "https://secure.logitech.com/en-eu/shop/p/mixamp-m80-gen-2",
+   "https://www.thesixthaxis.com/2020/09/02/astro-ps5-xbox-series-x-upgrade-a40-a20-mixamp-firmware-update/"
+  ],
+  "call": {}
+ },
+ {
+  "id": "steelseries-gamedac-gen2",
+  "brand": "SteelSeries",
+  "name": "GameDAC Gen 2(PC / PlayStation 版)",
+  "q": "SteelSeries GameDAC Gen 2 60262J",
+  "kind": "dac",
+  "release": 2023,
+  "status": "current",
+  "status_ja": "SteelSeries公式(日本語ページあり)に掲載中。e☆イヤホンで販売中(2026-12)。",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 25530,
+   "usd": null,
+   "src": "e☆イヤホン 税込(2026-12。2027-01-07まで21,960円のセール表示)"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": true,
+    "need_ja": "ChatMixとサラウンドにはSteelSeries GG(Sonar)を入れる",
+    "note_ja": "USB-1端子につなぐ。SonarでGameとChatの両方の再生先をこの機器にし、チャットアプリの出力をSonar Chatにする。",
+    "src": "https://downloads.steelseriescdn.com/guides/HS_arctis_nova_pro_gamedac_pig_web.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "接続図にMacがある。ChatMixとサラウンドは「PCのみ・要ソフト」とあり、Macで動くかは確認できない。",
+    "src": "https://downloads.steelseriescdn.com/guides/HS_arctis_nova_pro_gamedac_pig_web.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "part",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": false,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "本体のChatMixは使えない(PCにソフトを入れたときだけ)。PS5のコントロールセンター→サウンドの「ボイスチャットの音量バランス」で調整する(パーティーなどに入っているときだけ動く)。本体のサラウンドもPC専用だが、PS5のTempest 3Dオーディオは使える。",
+    "src": "https://support.steelseries.com/hc/en-us/articles/4716541481101-How-can-I-adjust-ChatMix-for-my-Arctis-on-PS5",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps4": {
+    "ok": "part",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": false,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "USBでつなぐ。本体のChatMixとサラウンドはPC専用なので使えない。",
+    "src": "https://downloads.steelseriescdn.com/guides/HS_arctis_nova_pro_gamedac_pig_web.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "Xboxで使えるのは専用端子を持つ別の型(GameDAC Gen 2 for Xbox / Nova Pro X)だけ。",
+    "src": "https://support.steelseries.com/hc/en-us/articles/6611223038605-Arctis-Nova-Pro-Multi-system-Connect-Guide",
+    "ways": []
+   },
+   "switch": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": false,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "TVモード(ドック)でUSB接続。ChatMixとサラウンドはPC専用。ボイスチャットとマイクの対応は公式に記載が見つからない。",
+    "src": "https://downloads.steelseriescdn.com/guides/HS_arctis_nova_pro_gamedac_pig_web.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の案内(Switch 2のつなぎ方)は無線モデルの説明で、GameDACには触れていない。",
+    "src": null,
+    "ways": []
+   },
+   "mobile": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": "3.5mmケーブル",
+    "note_ja": "Line-In端子にスマホの音を入れて、ゲーム音に重ねて聞ける。日本語の説明書の対応一覧には「携帯電話」があるが、英語版には無い。",
+    "src": "https://support.steelseries.com/hc/en-us/articles/38950770386829-Understanding-Line-In-Line-Out-on-the-Arctis-Nova-Pro-Series",
+    "ways": []
+   }
+  },
+  "balance_ja": "ChatMix: PCにソフトを入れたときだけ、本体ホイールで調整。ゲーム機では使えない",
+  "eq_ja": "本体の画面で10バンドEQとプリセット。PCではSonarのパラメトリックEQも使える",
+  "eq_onboard": true,
+  "sur_ja": "360°空間オーディオ(PCのSonarのみ)",
+  "sur_onboard": false,
+  "app": {
+   "name": "SteelSeries GG(Sonar)",
+   "os": [
+    "win",
+    "mac"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": null,
+  "hp_power": null,
+  "gain_ja": "本体メニューのGainで最大出力を切替",
+  "dac_ja": "ESS Sabre 9218PQ40(販売店の仕様表)",
+  "snr_db": 111,
+  "rate_ja": "最大 96kHz/24bit",
+  "mic_in": [
+   "3.5mm 4極"
+  ],
+  "sidetone": true,
+  "mic_fx_ja": "AIノイズキャンセルはPCのSonarのみ(Windows 10/11)",
+  "ports": [
+   {
+    "label": "USB-1",
+    "conn": "usb-c",
+    "dir": "both",
+    "ja": "1台目のPC・ゲーム機"
+   },
+   {
+    "label": "USB-2",
+    "conn": "usb-c",
+    "dir": "both",
+    "ja": "2台目のPC・PlayStation・Switch・Mac"
+   },
+   {
+    "label": "Line Out",
+    "conn": "3.5",
+    "dir": "out",
+    "ja": "外部スピーカー、または配信用PC(設定で切替)"
+   },
+   {
+    "label": "Line-In",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "スマホなどの外部音声"
+   },
+   {
+    "label": "Headset(左側面)",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット"
+   }
+  ],
+  "stream_out_ja": "Line OutをStreamに設定すると、ゲーム音・AUX・マイクを混ぜて配信用PCへ送れる",
+  "power_ja": "USB給電",
+  "size_mm": null,
+  "weight_g": null,
+  "limits_ja": [
+   "ChatMixと本体サラウンドはPC+ソフトのときだけ(説明書)",
+   "光デジタル端子は無い(説明書の端子一覧)",
+   "この型はXboxに対応しない"
+  ],
+  "good_ja": "PCとPS5などを2台つないで切り替えたい人、ゲーム機でも本体EQを使いたい人向け。ゲーム機での音量バランス調整が目的なら合わない。",
+  "unsure_ja": [
+   "対応インピーダンスと出力(mW)、大きさ・重さは公式に見つからない",
+   "端子が本体のどの面にあるかは、ヘッドセット端子(左側面)以外は説明書に書かれていない",
+   "ヘッドセット端子が4極かどうかの明記は無い",
+   "Switch / Switch 2でマイクとボイスチャットが使えるかは確認できない",
+   "電源はUSB以外の電源端子が説明書に無いことによる",
+   "SteelSeries GG/SonarのMac版でどこまで使えるかは確認できていない",
+   "公式ページの価格は読めなかったので販売店の価格",
+   "SN比111dBは販売店の仕様表の値。公式の比較説明では105dBという数字もある",
+   "e☆イヤホンの付属品(光ケーブル・変換アダプター)は公式説明書の同梱品(本体・USBケーブル・説明書)と合わない"
+  ],
+  "basis": "official",
+  "url": "https://steelseries.com/gaming-accessories/gamedac-gen-2",
+  "sources": [
+   "https://steelseries.com/gaming-accessories/gamedac-gen-2",
+   "https://downloads.steelseriescdn.com/guides/HS_arctis_nova_pro_gamedac_pig_web.pdf",
+   "https://support.steelseries.com/hc/en-us/article_attachments/6446564141965",
+   "https://support.steelseries.com/hc/en-us/articles/6611223038605-Arctis-Nova-Pro-Multi-system-Connect-Guide",
+   "https://support.steelseries.com/hc/en-us/articles/6441398803213-How-does-Multi-System-Connect-work-Nova-Pro",
+   "https://support.steelseries.com/hc/en-us/articles/16956381998989-What-Is-ChatMix-and-How-Do-I-Set-It-Up",
+   "https://support.steelseries.com/hc/en-us/articles/4716541481101-How-can-I-adjust-ChatMix-for-my-Arctis-on-PS5",
+   "https://support.steelseries.com/hc/en-us/articles/38950770386829-Understanding-Line-In-Line-Out-on-the-Arctis-Nova-Pro-Series",
+   "https://support.steelseries.com/hc/en-us/articles/6611439380365-Arctis-Nova-Pro-GameDac-OLED-Overview",
+   "https://steelseries.com/gaming-headsets/arctis-nova-pro?color=black&connectivityType=wired&primaryPlatform=pc",
+   "https://steelseries.com/ja-jp/gaming-accessories/gamedac-gen-2",
+   "https://www.e-earphone.jp/products/360066",
+   "https://shop.tsukumo.co.jp/goods/9760112803166/",
+   "https://game.watch.impress.co.jp/docs/news/1489510.html",
+   "https://www.x-kom.pl/p/1190466-wzmacniacz-sluchawkowy-steelseries-gamedac-gen-2.html",
+   "https://www.mightyape.co.nz/product/steelseries-gamedac-gen-2-switch-pc-ps5-ps4/38654536"
+  ],
+  "call": {
+   "ph": {
+    "ps5": [
+     "line",
+     "src"
+    ],
+    "ps4": [
+     "line",
+     "src"
+    ],
+    "switch": [
+     "line",
+     "src"
+    ]
+   }
+  }
+ },
+ {
+  "id": "steelseries-gamedac-gen2-xbox",
+  "brand": "SteelSeries",
+  "name": "GameDAC Gen 2 for Xbox",
+  "q": "SteelSeries GameDAC Gen 2 Xbox",
+  "kind": "dac",
+  "release": null,
+  "status": "current",
+  "status_ja": "SteelSeries公式に製品ページがある。日本での販売は確認できない。",
+  "successor": null,
+  "jp": "import",
+  "price": {
+   "yen": null,
+   "usd": null,
+   "src": "公式価格は読めず。参考: 仏LDLCで149.95ユーロ(2026-12)"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": true,
+    "need_ja": "ChatMixとサラウンドにはSteelSeries GG(Sonar)を入れる",
+    "note_ja": "USB端子(Xbox端子ではない方)につなぐ。SonarでGameとChatの両方の再生先をこの機器にし、チャットアプリの出力をSonar Chatにする。",
+    "src": "https://downloads.steelseriescdn.com/guides/HS_arctis_nova_pro_gamedac_pig_web.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "接続図にMacがある。ChatMixとサラウンドは「PCのみ・要ソフト」とあり、Macで動くかは確認できない。",
+    "src": "https://downloads.steelseriescdn.com/guides/HS_arctis_nova_pro_x_gamedac_pig_web.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "part",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": false,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "本体のChatMixは使えない(PCにソフトを入れたときだけ)。PS5のコントロールセンター→サウンドの「ボイスチャットの音量バランス」で調整する(パーティーなどに入っているときだけ動く)。本体のサラウンドもPC専用だが、PS5のTempest 3Dオーディオは使える。",
+    "src": "https://support.steelseries.com/hc/en-us/articles/4716541481101-How-can-I-adjust-ChatMix-for-my-Arctis-on-PS5",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps4": {
+    "ok": "part",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": false,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "USBでつなぐ。本体のChatMixとサラウンドはPC専用なので使えない。",
+    "src": "https://downloads.steelseriescdn.com/guides/HS_arctis_nova_pro_x_gamedac_pig_web.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "part",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": false,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "付属ケーブルを専用の「Xbox端子」につなぐ(もう一方のUSB端子ではない)。Series X|SとOneに対応。説明書ではChatMixとサラウンドはPC専用。XboxのMicrosoft立体音響は使える(販売店の説明)。",
+    "src": "https://downloads.steelseriescdn.com/guides/HS_arctis_nova_pro_x_gamedac_pig_web.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "switch": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": false,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "TVモード(ドック)でUSB接続。ChatMixとサラウンドはPC専用。ボイスチャットとマイクの対応は公式に記載が見つからない。",
+    "src": "https://downloads.steelseriescdn.com/guides/HS_arctis_nova_pro_x_gamedac_pig_web.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の案内(Switch 2のつなぎ方)は無線モデルの説明で、GameDACには触れていない。",
+    "src": null,
+    "ways": []
+   },
+   "mobile": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": "3.5mmケーブル",
+    "note_ja": "Line-In端子にスマホの音を入れて、ゲーム音に重ねて聞ける。説明書の対応一覧にモバイルがある。",
+    "src": "https://support.steelseries.com/hc/en-us/articles/38950770386829-Understanding-Line-In-Line-Out-on-the-Arctis-Nova-Pro-Series",
+    "ways": []
+   }
+  },
+  "balance_ja": "ChatMix: PCにソフトを入れたときだけ、本体ホイールで調整。ゲーム機では使えない",
+  "eq_ja": "本体の画面で10バンドEQとプリセット。PCではSonarのパラメトリックEQも使える",
+  "eq_onboard": true,
+  "sur_ja": "360°空間オーディオ(PCのSonarのみ)",
+  "sur_onboard": false,
+  "app": {
+   "name": "SteelSeries GG(Sonar)",
+   "os": [
+    "win",
+    "mac"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": null,
+  "hp_power": null,
+  "gain_ja": "本体メニューのGainで最大出力を切替",
+  "dac_ja": "ESS Sabre Quad-DAC",
+  "snr_db": null,
+  "rate_ja": "最大 96kHz/24bit",
+  "mic_in": [
+   "3.5mm 4極"
+  ],
+  "sidetone": true,
+  "mic_fx_ja": "AIノイズキャンセルはPCのSonarのみ(Windows 10/11)",
+  "ports": [
+   {
+    "label": "Xbox",
+    "conn": "usb-c",
+    "dir": "both",
+    "ja": "Xbox"
+   },
+   {
+    "label": "USB",
+    "conn": "usb-c",
+    "dir": "both",
+    "ja": "2台目のPC・PlayStation・Switch・Mac"
+   },
+   {
+    "label": "Line Out",
+    "conn": "3.5",
+    "dir": "out",
+    "ja": "外部スピーカー、または配信用PC(設定で切替)"
+   },
+   {
+    "label": "Line-In",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "スマホなどの外部音声"
+   },
+   {
+    "label": "Headset(左側面)",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット"
+   }
+  ],
+  "stream_out_ja": "Line OutをStreamに設定すると、ゲーム音・AUX・マイクを混ぜて配信用PCへ送れる",
+  "power_ja": "USB給電",
+  "size_mm": null,
+  "weight_g": null,
+  "limits_ja": [
+   "ChatMixと本体サラウンドはPC+ソフトのときだけ(説明書)",
+   "光デジタル端子は無い(説明書の端子一覧)",
+   "Xboxは専用のXbox端子だけ。もう一方のUSB端子はPC・PlayStation・Switch・Mac用"
+  ],
+  "good_ja": "Xbox Series X|S / OneとPC(またはPS5など)を2台つないで切り替えたい人向け。",
+  "unsure_ja": [
+   "対応インピーダンスと出力(mW)、大きさ・重さは公式に見つからない",
+   "端子が本体のどの面にあるかは、ヘッドセット端子(左側面)以外は説明書に書かれていない",
+   "ヘッドセット端子が4極かどうかの明記は無い",
+   "Switch / Switch 2でマイクとボイスチャットが使えるかは確認できない",
+   "電源はUSB以外の電源端子が説明書に無いことによる",
+   "SteelSeries GG/SonarのMac版でどこまで使えるかは確認できていない",
+   "SN比はこの型の数字が見つからない",
+   "発売年は確認できていない"
+  ],
+  "basis": "official",
+  "url": "https://steelseries.com/gaming-accessories/gamedac-gen-2-for-xbox",
+  "sources": [
+   "https://steelseries.com/gaming-accessories/gamedac-gen-2-for-xbox",
+   "https://downloads.steelseriescdn.com/guides/HS_arctis_nova_pro_x_gamedac_pig_web.pdf",
+   "https://support.steelseries.com/hc/en-us/articles/6611223038605-Arctis-Nova-Pro-Multi-system-Connect-Guide",
+   "https://support.steelseries.com/hc/en-us/articles/6441398803213-How-does-Multi-System-Connect-work-Nova-Pro",
+   "https://support.steelseries.com/hc/en-us/articles/16956381998989-What-Is-ChatMix-and-How-Do-I-Set-It-Up",
+   "https://support.steelseries.com/hc/en-us/articles/4716541481101-How-can-I-adjust-ChatMix-for-my-Arctis-on-PS5",
+   "https://support.steelseries.com/hc/en-us/articles/38950770386829-Understanding-Line-In-Line-Out-on-the-Arctis-Nova-Pro-Series",
+   "https://steelseries.com/en-nz/gaming-accessories/gamedac?model=gamedac-gen-2-xbox",
+   "https://ldlc.com/en/product/PB00570509.html",
+   "https://www.digitec.ch/en/s1/product/steelseries-gamedac-gen-2-xbox-display-microphones-headphone-amplifiers-32962645"
+  ],
+  "call": {
+   "ph": {
+    "ps5": [
+     "line",
+     "src"
+    ],
+    "ps4": [
+     "line",
+     "src"
+    ],
+    "switch": [
+     "line",
+     "src"
+    ],
+    "xbox": [
+     "line",
+     "src"
+    ]
+   }
+  },
+  "short": "GameDAC Gen 2 Xbox"
+ },
+ {
+  "id": "steelseries-gamedac-2018",
+  "brand": "SteelSeries",
+  "name": "GameDAC(初代・2018年)",
+  "q": "SteelSeries GameDAC 61370",
+  "kind": "mixamp",
+  "release": 2018,
+  "status": "ended",
+  "status_ja": "公式のGameDACページは後継のGen 2に置き換わっている(2026-10〜12確認)。",
+  "successor": "steelseries-gamedac-gen2",
+  "jp": "retail",
+  "price": {
+   "yen": 19980,
+   "usd": 129.99,
+   "src": "発売時(日本 2018-11-09、税込19,980円=税別18,500円。米国129.99ドル)"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "入力を「PC」にし、既定の再生をGame Audio、既定の通信デバイスをChat Audioにする。「Hi-Res」(96kHz/24bit)にするとサラウンドとChatMixは使えない。サラウンドはWindowsのみ・要ソフト。",
+    "src": "https://downloads.steelseriescdn.com/guides/GameDAC_PIG_Fed9-2018.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": false,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "対応OSにMac OS X 10.8以降がある。サラウンドはWindowsのみ。",
+    "src": "https://downloads.steelseriescdn.com/guides/GameDAC_PIG_Fed9-2018.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "part",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": null,
+    "eq": true,
+    "need_ja": "ChatMixを使うなら、テレビの光出力か市販のHDMI音声分離器が要る",
+    "note_ja": "USB 1本で音が出る。ただしUSBだけでは本体のChatMixは使えず、PS5の「ボイスチャットの音量バランス」で調整する。光デジタルをテレビなどから取ればChatMixを使える(公式ブログ)。サラウンドの代わりにPS5の3Dオーディオを使える。入力は「PS4」のままでよく、「PS5」モードは任意の更新で追加。",
+    "src": "https://steelseries.com/blog/playstation-5-ps5-compatible-headsets-382",
+    "ways": [
+     {
+      "k": "U",
+      "bal": false
+     },
+     {
+      "k": "UO",
+      "ad": true
+     }
+    ]
+   },
+   "ps4": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": true,
+    "need_ja": "PS4 Slimは光端子が無いので、テレビの光出力かHDMIアダプターが要る",
+    "note_ja": "USBと光の両方をつなぐ。光が無いとサラウンドとChatMixは使えない。PS4は出力端子を光デジタル、フォーマットをBitstream(Dolby)、ヘッドホンへの出力をチャット音声にする。",
+    "src": "https://downloads.steelseriescdn.com/guides/GameDAC_PIG_Fed9-2018.pdf",
+    "ways": [
+     {
+      "k": "UO"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "part",
+    "game": true,
+    "vc": false,
+    "mic": false,
+    "bal": false,
+    "sur": null,
+    "eq": null,
+    "need_ja": "光ケーブル、USBの電源",
+    "note_ja": "Xbox Oneだけ。光デジタルでゲーム音を聞き、話すのはスマホ(Mobile端子)かPC(USB)。XboxのUSBでは音が出ない。Series X|Sは光端子がない",
+    "src": "https://support.steelseries.com/hc/en-us/articles/360002046772-Setup-Xbox-Arctis-Pro-GameDAC",
+    "ways": [
+     {
+      "k": "O",
+      "sub": "one"
+     }
+    ]
+   },
+   "switch": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の記載が見つからない。",
+    "src": null,
+    "ways": []
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の記載が見つからない。",
+    "src": null,
+    "ways": []
+   },
+   "mobile": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": "3.5mmケーブル",
+    "note_ja": "Mobile端子がある。使い方の説明は説明書に無い。",
+    "src": "https://downloads.steelseriescdn.com/guides/GameDAC_PIG_Fed9-2018.pdf",
+    "ways": []
+   }
+  },
+  "balance_ja": "ChatMix: 本体ホイールを押して切り替え、回して調整(PS4の光接続、またはPCモード)",
+  "eq_ja": "プリセットと10バンド。本体の画面で設定",
+  "eq_onboard": true,
+  "sur_ja": "DTS Headphone:X 2.0",
+  "sur_onboard": true,
+  "app": {
+   "name": "SteelSeries Engine",
+   "os": [
+    "win",
+    "mac"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": "16–80Ω",
+  "hp_power": "49mW @32Ω",
+  "gain_ja": null,
+  "dac_ja": "ESS Sabre(販売店表記は9018)",
+  "snr_db": 109,
+  "rate_ja": "最大 96kHz/24bit",
+  "mic_in": [
+   "3.5mm 4極"
+  ],
+  "sidetone": true,
+  "mic_fx_ja": null,
+  "ports": [
+   {
+    "label": "Optical",
+    "conn": "optical",
+    "dir": "in",
+    "ja": "PS4・テレビの光出力"
+   },
+   {
+    "label": "USB",
+    "conn": "usb-micro",
+    "dir": "both",
+    "ja": "PC・PS4・PS5"
+   },
+   {
+    "label": "Line Out",
+    "conn": "3.5",
+    "dir": "out",
+    "ja": "アンプ内蔵スピーカー"
+   },
+   {
+    "label": "Mobile",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "スマホなど"
+   },
+   {
+    "label": "Headset(専用端子・左側面)",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "付属の変換アダプターで3.5mmヘッドセット"
+   }
+  ],
+  "stream_out_ja": null,
+  "power_ja": "USB給電",
+  "size_mm": null,
+  "weight_g": null,
+  "limits_ja": [
+   "Hi-ResモードではサラウンドとChatMixが使えない",
+   "光デジタルをつながないとPS4でサラウンドとChatMixが使えない",
+   "ヘッドセット端子は専用形状で、付属の3.5mm変換アダプターを使う"
+  ],
+  "good_ja": "中古向け。PS4かPCなら本体だけで音量バランスを変えられる。PS5では光デジタルを別に用意しないとその機能が使えない。",
+  "unsure_ja": [
+   "PS5でサラウンドが使えるかは公式に明記が無い(PS4では光接続が条件)",
+   "大きさ・重さは未確認",
+   "生産終了の公式発表は見つからない",
+   "SN比・出力・推奨インピーダンスは国内発売時のニュース記事の仕様表の値",
+   "Mobile端子の向き(入力)と電源は説明書に明記が無い",
+   "PS5で光デジタルをつないだときの細かい設定は公式に手順が見つからない"
+  ],
+  "basis": "official",
+  "url": "https://steelseries.com/gaming-accessories/gamedac",
+  "sources": [
+   "https://downloads.steelseriescdn.com/guides/GameDAC_PIG_Fed9-2018.pdf",
+   "https://steelseries.com/press/49-steelseries-announces-availability-standalone-gamedac-and-upgrades-award",
+   "https://steelseries.com/blog/benefits-gamedac-gaming-headset-583",
+   "https://support.steelseries.com/hc/en-us/articles/4716655124621-How-do-I-connect-my-Arctis-Pro-Wireless-or-GameDAC-to-PS5",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S",
+   "https://support.steelseries.com/hc/en-us/articles/4716541481101-How-can-I-adjust-ChatMix-for-my-Arctis-on-PS5",
+   "https://www.gdm.or.jp/pressrelease/2018/1025/281369",
+   "https://www.4gamer.net/games/037/G003732/20181025013/",
+   "https://steelseries.com/gaming-accessories/gamedac",
+   "https://steelseries.com/blog/playstation-5-ps5-compatible-headsets-382",
+   "https://www.digitec.ch/en/s1/product/steelseries-gamedac-usb-20-sound-card-12802001"
+  ],
+  "call": {
+   "ph": {
+    "xbox": [
+     "aux",
+     "src"
+    ]
+   },
+   "pc": {
+    "xbox": [
+     "usb",
+     "hw"
+    ]
+   }
+  },
+  "short": "初代 GameDAC"
+ }
+]

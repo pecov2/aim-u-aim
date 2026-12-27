@@ -1,0 +1,3110 @@
+[
+ {
+  "id": "creative-sound-blaster-g8",
+  "brand": "Creative",
+  "name": "Sound Blaster G8",
+  "q": "Creative Sound Blaster G8",
+  "kind": "mixamp",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "販売中。公式直販(SB-G-8)のほか、店頭向けの型番 SB-G-8A をヨドバシなど5店が掲載(価格.com、2026-12-27)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 19800,
+   "usd": 159.99,
+   "src": "価格.comの最安(SB-G-8A、2026-12-27)。公式直販のSB-G-8は22,800円"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "ゲーム音をUSB-1、通話音をUSB-2に分けてツマミで調整する(取説)。2台のPCでも可",
+    "src": "https://files.creative.com/manualdn/Manuals/TSD/14650/rlhU5p49Ip/QSG-SBG8-03SB190000000B.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "macOS 10.15以降。Mac版アプリは発売後(2025年1〜3月予定)の提供と書かれていた",
+    "src": "https://tw.creative.com/p/sound-blaster/sound-blaster-g8",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": null,
+    "need_ja": "音のバランス調整には、USB-2に加えてテレビのHDMI ARC、または市販のHDMI→光デジタル変換器(PS5は光出力がない)",
+    "note_ja": "通話はUSB-2、ゲーム音はHDMI ARCか光デジタルで入れる(取説)。商品ページの仕様表は、バランス調整に別売のHDMI→光変換器が要ると書いている。HDMIは映像を通す端子ではなく、テレビのARC端子につなぐ",
+    "src": "https://files.creative.com/manualdn/Manuals/TSD/14650/rlhU5p49Ip/QSG-SBG8-03SB190000000B.pdf",
+    "ways": [
+     {
+      "k": "U",
+      "bal": false
+     },
+     {
+      "k": "UO",
+      "ad": true
+     }
+    ]
+   },
+   "ps4": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": null,
+    "need_ja": "USB-A端子につなぐケーブル(付属はC-C 2本)",
+    "note_ja": "バランス調整はPS4対応と明記。システム5.0以降",
+    "src": "https://asia.creative.com/p/sound-blaster/sound-blaster-g8",
+    "ways": [
+     {
+      "k": "UO"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": true,
+    "eq": null,
+    "need_ja": "USB電源アダプター(5V/1A)。USB-1につなぐ",
+    "note_ja": "Series X|S。USB接続は対応欄になく、テレビのHDMI ARC経由でゲーム音を聞く形。取説の例では通話はスマホ(USB-2)で行い、ゲーム音とツマミで調整する。本機のマイクでXboxのチャットができるとは書かれていない",
+    "src": "https://files.creative.com/manualdn/Manuals/TSD/14650/rlhU5p49Ip/QSG-SBG8-03SB190000000B.pdf",
+    "ways": [
+     {
+      "k": "A"
+     }
+    ]
+   },
+   "switch": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "Switch 5.0以降、USB-C。取説の例は、USB-1にSwitch(ゲーム音)、USB-2かライン入力にスマホ(通話)をつないで調整する形",
+    "src": "https://files.creative.com/manualdn/Manuals/TSD/14650/rlhU5p49Ip/QSG-SBG8-03SB190000000B.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の対応一覧(アジア・台湾の商品ページ)にSwitch 2の名前がない。Creativeの公式な可否は見つからず",
+    "src": "https://asia.creative.com/p/sound-blaster/sound-blaster-g8",
+    "ways": []
+   },
+   "mobile": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "USB-2につなぐ。Android 13以降 / iOS 15以降で、USB-Cから音を出せる機種だけ",
+    "src": "https://asia.creative.com/p/sound-blaster/sound-blaster-g8",
+    "ways": []
+   }
+  },
+  "balance_ja": "専用の「GameVoice Mix」ツマミ(天面)",
+  "eq_ja": "10バンド。Creativeアプリで設定し、サウンドモードは本体に保存できる",
+  "eq_onboard": true,
+  "sur_ja": "Dolby Digitalデコーダー内蔵。ヘッドホンでバーチャル5.1(Dolby対応のゲーム機)",
+  "sur_onboard": true,
+  "app": {
+   "name": "Creative app",
+   "os": [
+    "win",
+    "mac"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": "8–600Ω",
+  "hp_power": null,
+  "gain_ja": "Low / High 切替",
+  "dac_ja": "Cirrus Logic CS43198(DNR 130dB)",
+  "snr_db": null,
+  "rate_ja": "最大 384kHz/32bit(PC接続、ステレオ)。5.1/7.1は96kHzまで",
+  "mic_in": [
+   "3.5mm 4極",
+   "3.5mm 3極"
+  ],
+  "sidetone": null,
+  "mic_fx_ja": "CrystalVoice(アプリ)",
+  "ports": [
+   {
+    "label": "ヘッドセット",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット(4極)"
+   },
+   {
+    "label": "マイク入力",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "別体マイク"
+   },
+   {
+    "label": "USB-1 / DC",
+    "conn": "usb-c",
+    "dir": "both",
+    "ja": "PC・Mac・ゲーム機、またはUSB電源"
+   },
+   {
+    "label": "USB-2",
+    "conn": "usb-c",
+    "dir": "both",
+    "ja": "ゲーム機・スマホ"
+   },
+   {
+    "label": "HDMI (ARC)",
+    "conn": "hdmi",
+    "dir": "in",
+    "ja": "テレビのARC端子"
+   },
+   {
+    "label": "OPTICAL IN",
+    "conn": "optical",
+    "dir": "in",
+    "ja": "PS4や変換器の光デジタル"
+   },
+   {
+    "label": "OPTICAL OUT",
+    "conn": "optical",
+    "dir": "out",
+    "ja": "光入力のあるアンプなど"
+   },
+   {
+    "label": "LINE IN",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "スマホなど(4極)"
+   },
+   {
+    "label": "LINE OUT",
+    "conn": "3.5",
+    "dir": "out",
+    "ja": "スピーカー"
+   }
+  ],
+  "stream_out_ja": null,
+  "power_ja": "USB給電、またはUSB電源アダプター(5V/1A)",
+  "size_mm": [
+   125.7,
+   90.7,
+   52.4
+  ],
+  "weight_g": 265,
+  "limits_ja": [
+   "HDMI ARCと光デジタル入力は本体スイッチで切替。同時には使えない",
+   "別体マイクとヘッドセットのマイクを両方つなぐと、別体マイクが優先",
+   "USB-1を電源アダプターにつないだ時は、音のやりとりはUSB-2を使う(取説)"
+  ],
+  "good_ja": "PC+もう1台(ゲーム機やスマホ)の音を1つのヘッドホンにまとめ、ツマミで調整したい人",
+  "unsure_ja": [
+   "Creativeサポートの設定記事(PS5、Xbox+スマホなど)は開けず、取説の接続図は文字だけで確認",
+   "商品ページは「PS5のバランス調整には変換器が要る」、取説は「HDMIまたは光」と書いており食い違う。HDMI ARCだけで足りるかは要確認",
+   "Switchの本体チャットとマイク、サイドトーン、低/高ゲインのΩの境目",
+   "Mac版アプリの現在の対応",
+   "PS4用のUSB-Aケーブルが付属するか(箱の中身はC-C 2本と記載)",
+   "USB-1、USB-2、HDMIの位置(背面かどうか)。光とラインが背面、マイクとヘッドセットが前面なのはB&Hの説明による"
+  ],
+  "basis": "official",
+  "url": "https://jp.creative.com/p/sound-blaster/sound-blaster-g8",
+  "sources": [
+   "https://jp.creative.com/corporate/pressroom?id=13830",
+   "https://asia.creative.com/p/sound-blaster/sound-blaster-g8",
+   "https://tw.creative.com/p/sound-blaster/sound-blaster-g8",
+   "https://files.creative.com/manualdn/Manuals/TSD/14650/rlhU5p49Ip/QSG-SBG8-03SB190000000B.pdf",
+   "https://sg.creative.com/corporate/pressroom?id=13829",
+   "https://jp.creative.com/corporate/pressroom?id=13837",
+   "https://shop.tsukumo.co.jp/goods/4580181854679/",
+   "https://www.phileweb.com/sp/news/d-av/202410/23/61370.html",
+   "https://www.bhphotovideo.com/c/product/1874637-REG/creative_labs_70sb190000000_sound_blaster_g8_gaming.html/overview",
+   "https://jp.creative.com/p/sound-blaster",
+   "https://kakaku.com/item/K0001673737/",
+   "https://kakaku.com/item/K0001660405/"
+  ],
+  "call": {
+   "ph": {
+    "switch": [
+     "usb",
+     "hw"
+    ],
+    "xbox": [
+     "usb",
+     "hw"
+    ]
+   },
+   "pc": {
+    "ps5": [
+     "usb",
+     "hw"
+    ],
+    "ps4": [
+     "usb",
+     "hw"
+    ],
+    "switch": [
+     "usb",
+     "hw"
+    ]
+   }
+  }
+ },
+ {
+  "id": "creative-sound-blasterx-g6-usbc",
+  "brand": "Creative",
+  "name": "Sound BlasterX G6 (USB-C)",
+  "q": "Creative Sound BlasterX G6 USB-C",
+  "kind": "mixamp",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年2月発売。日本の公式一覧に掲載(2026-11時点の保存版)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 24800,
+   "usd": null,
+   "src": "公式直販(税込)。2026-11時点の保存ページ"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": true,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "バランス調整(GameVoice Mix)はPCでは使えない",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blasterx-g6-usb-c",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": true,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "専用アプリなし。OS標準ドライバーで動き、一部機能は使えない",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blasterx-g6-usb-c",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": null,
+    "need_ja": "市販のHDMI→光デジタル変換器(PS5は光出力がない)。バランス調整とDolbyを使う時だけ",
+    "note_ja": "システム25.06以降。USBだけでも音とマイクは使える。バランス調整とDolby Digitalには、USBに加えて光デジタルが要る。PS5側:入力/出力機器=USBヘッドセット、ヘッドホンへの出力=チャット音声、HDMI機器の種類=AVアンプ(5.1ch)。音声フォーマットはリニアPCM推奨(Creativeの説明)",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blasterx-g6-usb-c",
+    "ways": [
+     {
+      "k": "U",
+      "bal": false
+     },
+     {
+      "k": "UO",
+      "ad": true
+     }
+    ]
+   },
+   "ps4": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": null,
+    "need_ja": "PS4 Slimは光出力がないので市販のHDMI→光デジタル変換器(バランス調整用)",
+    "note_ja": "システム5.0以降。初期型/ProはUSB+光の両方をつなぐ。PS4側:主出力=光デジタル、フォーマット=ビットストリーム(Dolby)、ヘッドホン=チャット音声",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blasterx-g6-usb-c",
+    "ways": [
+     {
+      "k": "UO"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": false,
+    "bal": false,
+    "sur": true,
+    "eq": null,
+    "need_ja": "市販のUSB電源アダプター",
+    "note_ja": "光デジタルだけでつなぐ。本機のマイクは使えず、サイドトーンも不可",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blasterx-g6-usb-c",
+    "ways": [
+     {
+      "k": "O"
+     }
+    ]
+   },
+   "switch": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": false,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "TVモードでドックのUSBに接続。5.0以降。バーチャル7.1、Dolby、バランス調整、サイドトーンは不可。SBXとScout Modeは使える",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blasterx-g6-usb-c",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "switch2": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": false,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "Switch 2対応を公式に明記。TVモードでドックのUSBに接続、本体21.1.0以降。バーチャル7.1、Dolby、バランス調整、サイドトーンは不可。SBXとScout Modeは使える",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blasterx-g6-usb-c",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mobile": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "スマホのUSB接続は記載なし",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blasterx-g6-usb-c",
+    "ways": []
+   }
+  },
+  "balance_ja": "音量ツマミを約2秒押して切替(LEDがピンク)、回して調整。PS5/PS4だけ",
+  "eq_ja": "Windows用アプリで作った音の設定を本体に保存できる。EQのバンド数は記載なし",
+  "eq_onboard": null,
+  "sur_ja": "バーチャル7.1、Dolby Digitalデコード(光入力)",
+  "sur_onboard": true,
+  "app": {
+   "name": "Sound Blaster Command",
+   "os": [
+    "win"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": "16–600Ω",
+  "hp_power": null,
+  "gain_ja": "L: 16–149Ω / H: 150–600Ω",
+  "dac_ja": "DNR 130dB(チップ名は未確認)",
+  "snr_db": null,
+  "rate_ja": "最大 384kHz/32bit(Windows+Creativeドライバー、ダイレクトモード)。DSD128(DoP)",
+  "mic_in": [
+   "3.5mm 4極",
+   "3.5mm 3極"
+  ],
+  "sidetone": true,
+  "mic_fx_ja": null,
+  "ports": [
+   {
+    "label": "ヘッドセット",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット(4極)"
+   },
+   {
+    "label": "マイク入力",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "別体マイク"
+   },
+   {
+    "label": "USB",
+    "conn": "usb-c",
+    "dir": "both",
+    "ja": "PC・ゲーム機"
+   },
+   {
+    "label": "LINE / OPTICAL IN",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "丸型の光デジタル または 3.5mmライン(兼用)"
+   },
+   {
+    "label": "LINE / OPTICAL OUT",
+    "conn": "3.5",
+    "dir": "out",
+    "ja": "丸型の光デジタル または スピーカー(兼用)"
+   }
+  ],
+  "stream_out_ja": null,
+  "power_ja": "USB給電(5V)",
+  "size_mm": [
+   111,
+   70,
+   24
+  ],
+  "weight_g": 144,
+  "limits_ja": [
+   "光だけ・アナログだけでつなぐ時は別にUSB給電が要り、マイクは使えない",
+   "光とアナログは同じ端子なので同時に使えない",
+   "別体マイクとヘッドセットのマイクは同時に使えない",
+   "バランス調整には対応ファームウェアへの更新が要る",
+   "ダイレクトモード中はSBXとScout Modeが使えない",
+   "Creativeは全バージョン・全機能での動作は保証していない"
+  ],
+  "good_ja": "Switch 2対応が公式に書かれ、PS5では光デジタルを足せばゲーム音と通話のバランスも変えられる機種がほしい人",
+  "unsure_ja": [
+   "Creativeサポートの設定記事は本文を読めなかった",
+   "EQが本体だけで効くか(商品ページに明記なし)",
+   "Xbox Series X|Sで光デジタルをどう取り出すかは説明がない",
+   "Switch / Switch 2でのマイクとボイスチャット",
+   "ライン/光端子の位置はニュース記事の説明による"
+  ],
+  "basis": "official",
+  "url": "https://jp.creative.com/p/sound-blaster/sound-blasterx-g6-usb-c",
+  "sources": [
+   "https://jp.creative.com/p/sound-blaster/sound-blasterx-g6-usb-c",
+   "https://jp.creative.com/corporate/pressroom?id=13858",
+   "https://www.phileweb.com/news/d-av/202602/19/64603.html",
+   "https://av.watch.impress.co.jp/docs/news/2087523.html",
+   "https://pc.watch.impress.co.jp/docs/news/2088063.html",
+   "https://us.creative.com/technology/gamevoicemix",
+   "https://jp.creative.com/corporate/pressroom?id=13670",
+   "https://files.creative.com/manualdn/Manuals/TSD/14120/zdajnLNEVd/Sound%20BlasterX%20G6%20QSG%20Rev%20C.pdf",
+   "https://jp.creative.com/p/sound-blaster"
+  ],
+  "call": {}
+ },
+ {
+  "id": "creative-sound-blasterx-g6",
+  "brand": "Creative",
+  "name": "Sound BlasterX G6(旧型 Micro USB)",
+  "q": "Creative Sound BlasterX G6 SBX-G6",
+  "kind": "mixamp",
+  "release": 2018,
+  "status": "last",
+  "status_ja": "メーカーは生産終了・在庫限りと発表(2026-02)。価格.comでは2店が掲載(2026-12-27)。いまはUSB-Cの新しいG6に切り替わっている",
+  "successor": "creative-sound-blasterx-g6-usbc",
+  "jp": "retail",
+  "price": {
+   "yen": 15800,
+   "usd": null,
+   "src": "価格.comの最安(2026-12-27)"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": null,
+    "sur": true,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "USB-C版の対応表ではPCのバランス調整は×。旧型ページには表がない",
+    "src": "https://jp.creative.com/p/amplifiers/sound-blasterx-g6",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "専用アプリなし。OS標準ドライバーで動き、一部機能は使えない",
+    "src": "https://jp.creative.com/p/amplifiers/sound-blasterx-g6",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": null,
+    "need_ja": "市販のHDMI→光デジタル変換器(PS5は光出力がない)。バランス調整とDolbyを使う時だけ",
+    "note_ja": "システム20以降。USBだけでも音とマイクは使える。バランス調整とDolby Digitalには、USBに加えて光デジタルが要る。PS5側:入力/出力機器=USBヘッドセット、ヘッドホンへの出力=チャット音声、HDMI機器の種類=AVアンプ(5.1ch)。音声フォーマットはリニアPCM推奨(Creativeの説明)",
+    "src": "https://jp.creative.com/p/amplifiers/sound-blasterx-g6",
+    "ways": [
+     {
+      "k": "U",
+      "bal": false
+     },
+     {
+      "k": "UO",
+      "ad": true
+     }
+    ]
+   },
+   "ps4": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": null,
+    "need_ja": "PS4 Slimは光出力がないので市販のHDMI→光デジタル変換器(バランス調整用)",
+    "note_ja": "システム5.0以降。初期型/ProはUSB+光の両方をつなぐ。PS4側:主出力=光デジタル、フォーマット=ビットストリーム(Dolby)、ヘッドホン=チャット音声",
+    "src": "https://jp.creative.com/p/amplifiers/sound-blasterx-g6",
+    "ways": [
+     {
+      "k": "UO"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": false,
+    "bal": false,
+    "sur": null,
+    "eq": null,
+    "need_ja": "市販のUSB電源アダプター",
+    "note_ja": "光デジタルだけでつなぐ。本機のマイクは使えず、サイドトーンも不可",
+    "src": "https://jp.creative.com/p/amplifiers/sound-blasterx-g6",
+    "ways": [
+     {
+      "k": "O"
+     }
+    ]
+   },
+   "switch": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "TVモードでドックのUSBに接続。5.0以降。機能ごとの可否は旧型ページに表がない",
+    "src": "https://jp.creative.com/p/amplifiers/sound-blasterx-g6",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "旧型(Micro USB)のページにはSwitch 2の記載がない。対応を明記しているのはUSB-C版だけ",
+    "src": "https://jp.creative.com/p/amplifiers/sound-blasterx-g6",
+    "ways": []
+   },
+   "mobile": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "スマホのUSB接続は記載なし",
+    "src": "https://jp.creative.com/p/amplifiers/sound-blasterx-g6",
+    "ways": []
+   }
+  },
+  "balance_ja": "音量ツマミを約2秒押して切替(LEDがピンク)、回して調整。PS5/PS4だけ",
+  "eq_ja": "Windows用アプリで作った音の設定を本体に保存できる。EQのバンド数は記載なし",
+  "eq_onboard": null,
+  "sur_ja": "バーチャル7.1、Dolby Digitalデコード(光入力)",
+  "sur_onboard": true,
+  "app": {
+   "name": "Sound Blaster Command",
+   "os": [
+    "win"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": "16–600Ω",
+  "hp_power": null,
+  "gain_ja": "L: 16–149Ω / H: 150–600Ω",
+  "dac_ja": "DNR 130dB(チップ名は未確認)",
+  "snr_db": null,
+  "rate_ja": "最大 384kHz/32bit(Windows+Creativeドライバー、ダイレクトモード)。DSD128(DoP)",
+  "mic_in": [
+   "3.5mm 4極",
+   "3.5mm 3極"
+  ],
+  "sidetone": true,
+  "mic_fx_ja": null,
+  "ports": [
+   {
+    "label": "ヘッドセット",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット(4極)"
+   },
+   {
+    "label": "マイク入力",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "別体マイク"
+   },
+   {
+    "label": "USB",
+    "conn": "usb-micro",
+    "dir": "both",
+    "ja": "PC・ゲーム機"
+   },
+   {
+    "label": "LINE / OPTICAL IN",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "丸型の光デジタル または 3.5mmライン(兼用)"
+   },
+   {
+    "label": "LINE / OPTICAL OUT",
+    "conn": "3.5",
+    "dir": "out",
+    "ja": "丸型の光デジタル または スピーカー(兼用)"
+   }
+  ],
+  "stream_out_ja": null,
+  "power_ja": "USB給電(5V)",
+  "size_mm": [
+   111,
+   70,
+   24
+  ],
+  "weight_g": 144,
+  "limits_ja": [
+   "光だけ・アナログだけでつなぐ時は別にUSB給電が要り、マイクは使えない",
+   "光とアナログは同じ端子なので同時に使えない",
+   "別体マイクとヘッドセットのマイクは同時に使えない",
+   "バランス調整には対応ファームウェアへの更新が要る",
+   "ダイレクトモード中はSBXとScout Modeが使えない",
+   "Creativeは全バージョン・全機能での動作は保証していない"
+  ],
+  "good_ja": "在庫や中古で買う人。中身の設計はUSB-C版と同じとメーカーが説明",
+  "unsure_ja": [
+   "Creativeサポートの設定記事は本文を読めなかった",
+   "EQが本体だけで効くか(商品ページに明記なし)",
+   "Xbox Series X|Sで光デジタルをどう取り出すかは説明がない",
+   "Switch / Switch 2でのマイクとボイスチャット",
+   "ライン/光端子の位置はニュース記事の説明による",
+   "Switch 2で動くかどうか"
+  ],
+  "basis": "official",
+  "url": "https://jp.creative.com/p/amplifiers/sound-blasterx-g6",
+  "sources": [
+   "https://jp.creative.com/p/amplifiers/sound-blasterx-g6",
+   "https://jp.creative.com/p/sound-blaster/sound-blasterx-g6-usb-c",
+   "https://jp.creative.com/corporate/pressroom?id=13858",
+   "https://us.creative.com/technology/gamevoicemix",
+   "https://jp.creative.com/corporate/pressroom?id=13670",
+   "https://files.creative.com/manualdn/Manuals/TSD/14120/zdajnLNEVd/Sound%20BlasterX%20G6%20QSG%20Rev%20C.pdf",
+   "https://jp.creative.com/p/sound-blaster",
+   "https://kakaku.com/item/K0001098685/"
+  ],
+  "call": {},
+  "short": "BlasterX G6(旧)"
+ },
+ {
+  "id": "creative-sound-blaster-gc7",
+  "brand": "Creative",
+  "name": "Sound Blaster GC7",
+  "q": "Creative Sound Blaster GC7",
+  "kind": "mixamp",
+  "release": 2021,
+  "status": "current",
+  "status_ja": "日本の公式一覧に掲載(2026-11時点の保存版)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 18800,
+   "usd": null,
+   "src": "公式直販。価格.comでも同額(2026-12-27)。発売時17,380円"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "スイッチを「PCモード」に。ゲーム音=スピーカー、通話=ヘッドセットに分けて設定する",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-gc7",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": null,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "macOS 10.15以降。GameVoice MixのMac設定は商品ページに記載なし(技術紹介ページはMac対応と書く)",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-gc7",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": null,
+    "need_ja": "市販のHDMI→光デジタル変換器(PS5は光出力がない)。バランス調整とサラウンドを使う時",
+    "note_ja": "スイッチを「コンソールモード」に。USBだけでも使えるが、バランス調整はUSB+光の両方が必要。PS5側:出力機器=USBヘッドセット、ヘッドホン=チャット音声、音声フォーマット=ビットストリーム(Dolby)",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-gc7",
+    "ways": [
+     {
+      "k": "U",
+      "bal": false
+     },
+     {
+      "k": "UO",
+      "ad": true
+     }
+    ]
+   },
+   "ps4": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": null,
+    "need_ja": "PS4 SlimはHDMI→光デジタル変換器",
+    "note_ja": "コンソールモード。初期型/Proは主出力を光デジタルにする。5.0以降",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-gc7",
+    "ways": [
+     {
+      "k": "UO"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにXboxの記載がない",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-gc7",
+    "ways": []
+   },
+   "switch": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "付属ケーブルでドックのUSBに接続。5.0以降。マイクでのチャットはゲームしだい。米国ページは、3.5mm接続とスマホのSwitch Onlineアプリでの通話も案内",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-gc7",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにSwitch 2の記載がない",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-gc7",
+    "ways": []
+   },
+   "mobile": {
+    "ok": "part",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": "4極の3.5mmケーブル(付属)",
+    "note_ja": "Bluetoothはアプリ操作用で、音は流せない。「ライン入力/モバイル端子」はあるが使い方の説明は見つからず。FAQはAndroidでも使えると書く",
+    "src": "https://us.creative.com/sxfisupport/sound-blaster-gc7/faqs/",
+    "ways": []
+   }
+  },
+  "balance_ja": "専用の「GameVoice Mix」ツマミ",
+  "eq_ja": "Creativeアプリで設定。本体にもBASSとTREBLEのツマミ",
+  "eq_onboard": null,
+  "sur_ja": "Super X-Fi、バーチャル7.1(PCのみ)、光入力でDolby Digital 5.1",
+  "sur_onboard": true,
+  "app": {
+   "name": "Creative app / SXFI App",
+   "os": [
+    "win",
+    "mac",
+    "ios",
+    "android"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": "32–300Ω",
+  "hp_power": null,
+  "gain_ja": "Low: 32–150Ω / High: 150–300Ω",
+  "dac_ja": "AKM AK4377",
+  "snr_db": 125,
+  "rate_ja": "最大 192kHz/24bit(PC、ステレオ)",
+  "mic_in": [
+   "3.5mm 4極",
+   "3.5mm 3極"
+  ],
+  "sidetone": true,
+  "mic_fx_ja": null,
+  "ports": [
+   {
+    "label": "USB",
+    "conn": "usb-c",
+    "dir": "both",
+    "ja": "PC・ゲーム機"
+   },
+   {
+    "label": "ヘッドセット",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット(4極)"
+   },
+   {
+    "label": "マイク入力",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "別体マイク"
+   },
+   {
+    "label": "ライン入力 / モバイル",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "スマホなど(4極)"
+   },
+   {
+    "label": "光デジタル入力",
+    "conn": "optical",
+    "dir": "in",
+    "ja": "PS4や変換器"
+   },
+   {
+    "label": "光デジタル出力",
+    "conn": "optical",
+    "dir": "out",
+    "ja": "光入力のある機器"
+   },
+   {
+    "label": "ライン出力",
+    "conn": "3.5",
+    "dir": "out",
+    "ja": "スピーカー"
+   }
+  ],
+  "stream_out_ja": null,
+  "power_ja": "USB給電(5V/500mA)",
+  "size_mm": [
+   174,
+   116.3,
+   44.5
+  ],
+  "weight_g": 280,
+  "limits_ja": [
+   "Super X-Fi、Scout Mode、一部のAcoustic Engineは同時に使えない",
+   "Super X-Fiはヘッドホン出力だけに効く",
+   "ヘッドセットのマイクと別体マイクは同時に使えない",
+   "光デジタル出力の音量は変えられず、消音もできない",
+   "192kHzでは2chのみ"
+  ],
+  "good_ja": "PCとPS5/PS4で、ゲーム音と通話のバランスを専用ツマミで変えたい人。4つのボタンに機能を割り当てられる",
+  "unsure_ja": [
+   "端子の位置(ニュース記事の写真説明では背面。ヘッドセット、マイク、ライン入力の位置は不明)",
+   "Switch 2とXboxで使えるか",
+   "ゲーム機でEQやScout Modeがどこまで効くか",
+   "SNR 125dBはノイズゲートを入れた時の値(公式の米国ページ)"
+  ],
+  "basis": "official",
+  "url": "https://jp.creative.com/p/sound-blaster/sound-blaster-gc7",
+  "sources": [
+   "https://jp.creative.com/p/sound-blaster/sound-blaster-gc7",
+   "https://jp.creative.com/corporate/pressroom?id=13697",
+   "https://us.creative.com/p/refurbished/sound-blaster-gc7-b-stock",
+   "https://us.creative.com/sxfisupport/sound-blaster-gc7/faqs/",
+   "https://us.creative.com/sxfisupport/sound-blaster-gc7/nintendo-switch/",
+   "https://us.creative.com/sxfisupport/sound-blaster-gc7/ps4/",
+   "https://us.creative.com/technology/gamevoicemix",
+   "https://jp.creative.com/p/sound-blaster",
+   "https://www.phileweb.com/sp/news/d-av/202104/15/52502.html",
+   "https://pc.watch.impress.co.jp/docs/news/1318867.html",
+   "https://kakaku.com/item/K0001353156/"
+  ],
+  "call": {}
+ },
+ {
+  "id": "creative-sound-blaster-x4",
+  "brand": "Creative",
+  "name": "Sound Blaster X4",
+  "q": "Creative Sound Blaster X4",
+  "kind": "mixamp",
+  "release": 2021,
+  "status": "current",
+  "status_ja": "日本の公式一覧に掲載(2026-11時点の保存版)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 19800,
+   "usd": null,
+   "src": "公式直販のPromo価格(2026-10時点の保存ページ)。発売時17,800円"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "Windows 10 1703以降",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x4",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "macOS 10.15以降。Dolby Digital Liveは不可",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x4",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": true,
+    "need_ja": "市販のHDMI→光デジタル変換器(PS5は光出力がない)。バランス調整を使う時だけ",
+    "note_ja": "USBだけでも使える。バランス調整はUSB+光の両方が必要。PS5側:出力機器=USBヘッドセット(Sound Blaster X4)、ヘッドホン=チャット音声、音声フォーマット=リニアPCM。Acoustic Engine、Scout Mode、CrystalVoiceは不可",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x4",
+    "ways": [
+     {
+      "k": "U",
+      "bal": false
+     },
+     {
+      "k": "UO",
+      "ad": true
+     }
+    ]
+   },
+   "ps4": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": true,
+    "need_ja": "PS4 SlimはHDMI→光デジタル変換器(バランス調整用)",
+    "note_ja": "5.0以降。使えない機能はPS5と同じ",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x4",
+    "ways": [
+     {
+      "k": "UO"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにXboxの記載がない",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x4",
+    "ways": []
+   },
+   "switch": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "ドックのUSBに接続。5.0以降。マイクでのチャットはゲームしだい。Acoustic Engine、Scout Mode、CrystalVoiceは不可",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x4",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにSwitch 2の記載がない",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x4",
+    "ways": []
+   },
+   "mobile": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "Bluetoothはアプリでの操作用。スマホの音をつなぐ説明はない",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x4",
+    "ways": []
+   }
+  },
+  "balance_ja": "「オーディオ バランス」。マイクコントロールボタンでオンにして、音量ツマミで調整",
+  "eq_ja": "EQモード3つ(ボタン切替)。アプリで変更できる",
+  "eq_onboard": true,
+  "sur_ja": "Super X-Fi(ヘッドホン)、7.1ライン出力。バーチャル7.1はPC/Mac",
+  "sur_onboard": true,
+  "app": {
+   "name": "Creative app / SXFI App",
+   "os": [
+    "win",
+    "mac",
+    "ios",
+    "android"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": "32–600Ω",
+  "hp_power": null,
+  "gain_ja": "32–150Ω / 150–600Ω",
+  "dac_ja": "114dB DAC(チップ名は未確認)",
+  "snr_db": null,
+  "rate_ja": "最大 192kHz/24bit",
+  "mic_in": [
+   "3.5mm 4極",
+   "3.5mm 3極"
+  ],
+  "sidetone": null,
+  "mic_fx_ja": "VoiceDetect、NoiseClean(SmartComms Kit、Windowsのみ)",
+  "ports": [
+   {
+    "label": "ヘッドセット",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット(4極、CTIA)"
+   },
+   {
+    "label": "マイク入力",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "別体マイク"
+   },
+   {
+    "label": "USB",
+    "conn": "usb-c",
+    "dir": "both",
+    "ja": "PC・ゲーム機"
+   },
+   {
+    "label": "ライン / 光デジタル入力",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "丸型の光デジタル または 3.5mmライン(兼用)"
+   },
+   {
+    "label": "光デジタル出力",
+    "conn": "optical",
+    "dir": "out",
+    "ja": "AVアンプなど"
+   },
+   {
+    "label": "ライン出力 ×4",
+    "conn": "3.5",
+    "dir": "out",
+    "ja": "7.1chスピーカー"
+   }
+  ],
+  "stream_out_ja": null,
+  "power_ja": "USB給電(5V)",
+  "size_mm": [
+   130.5,
+   130.5,
+   40.6
+  ],
+  "weight_g": 384,
+  "limits_ja": [
+   "Super X-Fi、Acoustic Engine、EQモード、Scout Modeは同時に使えない",
+   "ヘッドセットのマイクと別体マイクは同時に使えない",
+   "ダイレクトモードではエフェクトが切れ、ステレオのみ"
+  ],
+  "good_ja": "7.1chスピーカーもつなぎたいPCユーザーで、PS5/PS4でも通話のバランスを変えたい人",
+  "unsure_ja": [
+   "前面以外の端子の位置(背面か側面か)",
+   "Switchで EQモードとSuper X-Fiが効くか(ページの読み取りが割れた)",
+   "光入力がDolby Digitalに対応するか(記載なし。設定例はリニアPCM)",
+   "サイドトーン",
+   "Switchでの音のバランス調整(ニュース記事は使えると書くが、公式はPC/MacとPS5/PS4だけ)"
+  ],
+  "basis": "official",
+  "url": "https://jp.creative.com/p/sound-blaster/sound-blaster-x4",
+  "sources": [
+   "https://jp.creative.com/p/sound-blaster/sound-blaster-x4",
+   "https://jp.creative.com/corporate/pressroom?id=13707",
+   "https://jp.creative.com/p/sound-blaster",
+   "https://www.4gamer.net/games/004/G000421/20210623016/"
+  ],
+  "call": {}
+ },
+ {
+  "id": "creative-sound-blaster-x5",
+  "brand": "Creative",
+  "name": "Sound Blaster X5",
+  "q": "Creative Sound Blaster X5",
+  "kind": "dac",
+  "release": 2022,
+  "status": "current",
+  "status_ja": "日本の公式一覧に掲載(2026-11時点の保存版)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 39800,
+   "usd": null,
+   "src": "公式直販。価格.comでも同額(2026-12-27)"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": true,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "Windows 10 1703以降",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x5",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": true,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "macOS 10.15以降",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x5",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "前面のPC/コンソール切替を「コンソール」にする。一部機能は使えない場合がある(どれかは書かれていない)",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x5",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps4": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "切替を「コンソール」に。5.0以降。一部機能は使えない場合がある",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x5",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにXboxの記載がない",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x5",
+    "ways": []
+   },
+   "switch": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにSwitchの記載がない",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x5",
+    "ways": []
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにSwitch 2の記載がない",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x5",
+    "ways": []
+   },
+   "mobile": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "Bluetooth 5.0(SBCのみ)。iOS 13以降 / Android 10以降",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x5",
+    "ways": []
+   }
+  },
+  "balance_ja": null,
+  "eq_ja": "本体のEQボタンで内蔵プリセットを切替。アプリで自作して保存",
+  "eq_onboard": true,
+  "sur_ja": "バーチャルサラウンドはPC/Macのみ",
+  "sur_onboard": false,
+  "app": {
+   "name": "Creative app",
+   "os": [
+    "win",
+    "mac",
+    "ios",
+    "android"
+   ]
+  },
+  "hp_out": [
+   "4.4mm",
+   "3.5mm 4極"
+  ],
+  "hp_ohm": "16–600Ω",
+  "hp_power": null,
+  "gain_ja": "16–150Ω / 150–600Ω",
+  "dac_ja": "Cirrus Logic CS43198 ×2(DNR 130dB)",
+  "snr_db": null,
+  "rate_ja": "最大 384kHz/32bit、DSD256",
+  "mic_in": [
+   "3.5mm 4極",
+   "3.5mm 3極"
+  ],
+  "sidetone": null,
+  "mic_fx_ja": "CrystalVoice(エコー除去など、アプリ)",
+  "ports": [
+   {
+    "label": "バランス出力",
+    "conn": "4.4",
+    "dir": "out",
+    "ja": "4.4mmヘッドホン"
+   },
+   {
+    "label": "ヘッドセット",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット(4極)"
+   },
+   {
+    "label": "マイク入力",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "別体マイク"
+   },
+   {
+    "label": "USB",
+    "conn": "usb-c",
+    "dir": "both",
+    "ja": "PC・PS5・PS4"
+   },
+   {
+    "label": "USBホスト",
+    "conn": "usb-a",
+    "dir": "out",
+    "ja": "CreativeのBluetoothトランスミッター"
+   },
+   {
+    "label": "光デジタル入力",
+    "conn": "optical",
+    "dir": "in",
+    "ja": "光出力のある機器(24bit/96kHzまで)"
+   },
+   {
+    "label": "光デジタル出力",
+    "conn": "optical",
+    "dir": "out",
+    "ja": "光入力のある機器"
+   },
+   {
+    "label": "LINE IN",
+    "conn": "rca",
+    "dir": "in",
+    "ja": "音楽プレーヤーなど"
+   },
+   {
+    "label": "LINE OUT",
+    "conn": "rca",
+    "dir": "out",
+    "ja": "スピーカー"
+   }
+  ],
+  "stream_out_ja": null,
+  "power_ja": "USB給電、またはUSBアダプター(5V/1A)",
+  "size_mm": [
+   216,
+   170,
+   72
+  ],
+  "weight_g": 879,
+  "limits_ja": [
+   "USBハブは使えない",
+   "ダイレクトモードとDSD再生中はEQなどの効果とUSBホスト端子が使えない",
+   "マルチチャンネル再生は不可",
+   "4.4mmと3.5mmは同時に使えない(4.4mm優先)"
+  ],
+  "good_ja": "4.4mmバランスのヘッドホンをPCとPS5で使いたい人。ゲーム音と通話の調整ツマミはない",
+  "unsure_ja": [
+   "PS5/PS4でマイクとボイスチャットが使えるか(公式ページに明記なし)",
+   "USBホスト以外の端子の前面・背面",
+   "サイドトーン",
+   "ゲーム音と通話の調整機能がないことは「記載なし」からの判断"
+  ],
+  "basis": "official",
+  "url": "https://jp.creative.com/p/sound-blaster/sound-blaster-x5",
+  "sources": [
+   "https://jp.creative.com/p/sound-blaster/sound-blaster-x5",
+   "https://jp.creative.com/p/sound-blaster",
+   "https://creative.com/SBX5",
+   "https://www.phileweb.com/sp/news/d-av/202212/15/57115.html",
+   "https://kakaku.com/item/K0001503331/"
+  ],
+  "call": {}
+ },
+ {
+  "id": "creative-sound-blaster-x3",
+  "brand": "Creative",
+  "name": "Sound Blaster X3",
+  "q": "Creative Sound Blaster X3",
+  "kind": "dac",
+  "release": 2019,
+  "status": "unknown",
+  "status_ja": "新品を売っている店が見つからない(価格.comのCreative製品一覧に出てこない、2026-12-27)。日本の公式一覧にも見当たらない",
+  "successor": "creative-sound-blaster-x4",
+  "jp": "none",
+  "price": {
+   "yen": 11637,
+   "usd": null,
+   "src": "発売時のクリエイティブストア価格(税抜、2019-10)"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": true,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": null,
+    "src": "https://jp.creative.com/corporate/pressroom?id=13650",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": null,
+    "src": "https://jp.creative.com/corporate/pressroom?id=13650",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにPS5の記載がない",
+    "src": "https://sg.creative.com/p/sound-blaster/sound-blaster-x3",
+    "ways": []
+   },
+   "ps4": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": true,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "USBでつなぐ。Super X-FiとEQが使え、スマホアプリ(Bluetooth)で設定を変えられる",
+    "src": "https://jp.creative.com/corporate/pressroom?id=13650",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにXboxの記載がない",
+    "src": "https://sg.creative.com/p/sound-blaster/sound-blaster-x3",
+    "ways": []
+   },
+   "switch": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": true,
+    "eq": true,
+    "need_ja": "別のUSB給電(付属なし、シンガポールの公式ページ)",
+    "note_ja": "ドックのUSBに接続。5.0以降。チャットはゲームしだい。Super X-FiとEQが使える",
+    "src": "https://sg.creative.com/p/sound-blaster/sound-blaster-x3",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにSwitch 2の記載がない",
+    "src": "https://sg.creative.com/p/sound-blaster/sound-blaster-x3",
+    "ways": []
+   },
+   "mobile": {
+    "ok": "no",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "Bluetoothはアプリでの操作だけ。音は流せない",
+    "src": "https://jp.creative.com/corporate/pressroom?id=13650",
+    "ways": []
+   }
+  },
+  "balance_ja": "ゲーム音と通話の調整ではない。「Audio Balance」はスピーカー出力と光デジタル出力の音量差を変える機能",
+  "eq_ja": "EQプリセット3つ。PC/Macのアプリで変更",
+  "eq_onboard": true,
+  "sur_ja": "Super X-Fi(ヘッドホン)、7.1ライン出力",
+  "sur_onboard": true,
+  "app": {
+   "name": "Sound Blaster Command",
+   "os": [
+    "win",
+    "mac",
+    "ios",
+    "android"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 3極"
+  ],
+  "hp_ohm": "32–600Ω",
+  "hp_power": null,
+  "gain_ja": "Low: 32–149Ω / High: 150–600Ω",
+  "dac_ja": "旭化成エレクトロニクス製(DNR 115dB)",
+  "snr_db": 115,
+  "rate_ja": "最大 192kHz/32bit",
+  "mic_in": [
+   "3.5mm 3極"
+  ],
+  "sidetone": null,
+  "mic_fx_ja": null,
+  "ports": [
+   {
+    "label": "USB",
+    "conn": "usb-c",
+    "dir": "both",
+    "ja": "PC・PS4・Switch"
+   },
+   {
+    "label": "ヘッドホン出力",
+    "conn": "3.5",
+    "dir": "out",
+    "ja": "ヘッドホン"
+   },
+   {
+    "label": "マイク入力",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "マイク"
+   },
+   {
+    "label": "ライン入力",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "外部の音"
+   },
+   {
+    "label": "光デジタル出力",
+    "conn": "optical",
+    "dir": "out",
+    "ja": "AVアンプなど"
+   },
+   {
+    "label": "フロント / サイド / リア / センター・サブ",
+    "conn": "3.5",
+    "dir": "out",
+    "ja": "7.1chスピーカー"
+   }
+  ],
+  "stream_out_ja": null,
+  "power_ja": "USB給電(5V)",
+  "size_mm": [
+   129,
+   129,
+   42
+  ],
+  "weight_g": 334,
+  "limits_ja": [
+   "4極ヘッドセットのマイクを使うには別売の分岐ケーブルが要る",
+   "光デジタルの入力はない",
+   "ソフトの効果をオンにするとSuper X-Fiは切れる"
+  ],
+  "good_ja": "PC中心で7.1chスピーカーとヘッドホンを使い分けたい人。PS4とSwitchにもUSBでつながる",
+  "unsure_ja": [
+   "PS5で使えるか",
+   "PS4/Switchでマイクが使えるか",
+   "端子の前面・背面",
+   "サイドトーン"
+  ],
+  "basis": "official",
+  "url": "https://jp.creative.com/p/sound-cards/sound-blaster-x3",
+  "sources": [
+   "https://jp.creative.com/corporate/pressroom?id=13650",
+   "https://sg.creative.com/p/sound-blaster/sound-blaster-x3",
+   "https://jp.creative.com/p/sound-blaster",
+   "https://kakaku.com/pc/sound-card/itemlist.aspx?pdf_ma=19"
+  ],
+  "call": {}
+ },
+ {
+  "id": "creative-sound-blaster-x1",
+  "brand": "Creative",
+  "name": "Sound Blaster X1",
+  "q": "Creative Sound Blaster X1",
+  "kind": "dac",
+  "release": 2022,
+  "status": "current",
+  "status_ja": "日本の公式一覧に掲載(2026-11時点の保存版)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 8900,
+   "usd": null,
+   "src": "発売時の公式標準価格(税込、2022-08)"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": true,
+    "eq": true,
+    "need_ja": "USB-Aの端子なら変換アダプター",
+    "note_ja": "Windows 10 1703以降",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x1",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": null,
+    "eq": null,
+    "need_ja": "USB-Aの端子なら変換アダプター",
+    "note_ja": "macOS 10.15以降",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x1",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "USB-Cに接続。通話の可否は明記なし",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x1",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps4": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": null,
+    "eq": null,
+    "need_ja": "USB-A変換アダプター(別売)",
+    "note_ja": "システム5.0以降",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x1",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにXboxの記載がない",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x1",
+    "ways": []
+   },
+   "switch": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": null,
+    "eq": null,
+    "need_ja": "ドックのUSB-Aにつなぐ時は変換アダプター(別売)",
+    "note_ja": "5.0以降。マイクでのチャットはゲームしだい",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x1",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにSwitch 2の記載がない",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x1",
+    "ways": []
+   },
+   "mobile": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "スマホの音をUSBで出せるかは明記なし。スマホは個人プロファイルを作る時に使う",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-x1",
+    "ways": []
+   }
+  },
+  "balance_ja": null,
+  "eq_ja": "PC用アプリで設定",
+  "eq_onboard": null,
+  "sur_ja": "Super X-Fi(本体ボタンでオン/オフ)。バーチャル7.1はPCアプリ",
+  "sur_onboard": true,
+  "app": {
+   "name": "Creative app / SXFI App",
+   "os": [
+    "win",
+    "mac",
+    "ios",
+    "android"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": "600Ωまで",
+  "hp_power": null,
+  "gain_ja": null,
+  "dac_ja": "AKM AK4377(DNR 115dB)",
+  "snr_db": null,
+  "rate_ja": "最大 96kHz/24bit",
+  "mic_in": [
+   "3.5mm 4極"
+  ],
+  "sidetone": null,
+  "mic_fx_ja": null,
+  "ports": [
+   {
+    "label": "USB",
+    "conn": "usb-c",
+    "dir": "both",
+    "ja": "PC・ゲーム機(約8cmのC-Cケーブルつき)"
+   },
+   {
+    "label": "ヘッドセット",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット(4極、CTIA)"
+   }
+  ],
+  "stream_out_ja": null,
+  "power_ja": "USB給電(5V)",
+  "size_mm": [
+   67,
+   17.5,
+   9.7
+  ],
+  "weight_g": 15,
+  "limits_ja": [
+   "USB-Aへの変換は付属しない",
+   "全バージョン・全機能での動作は保証されない"
+  ],
+  "good_ja": "PCやPS5に小さなUSBアダプターでヘッドセットをつなぎ、Super X-Fiを使いたい人。通話の調整はできない",
+  "unsure_ja": [
+   "今の公式価格",
+   "PS5/PS4でマイクが使えるか、ゲーム機でSuper X-Fiが効くか(明記なし)",
+   "Switch 2とXbox、スマホで使えるか"
+  ],
+  "basis": "official",
+  "url": "https://jp.creative.com/p/sound-blaster/sound-blaster-x1",
+  "sources": [
+   "https://jp.creative.com/p/sound-blaster/sound-blaster-x1",
+   "https://jp.creative.com/corporate/pressroom?id=13759",
+   "https://jp.creative.com/p/sound-blaster"
+  ],
+  "call": {}
+ },
+ {
+  "id": "creative-sound-blaster-g3",
+  "brand": "Creative",
+  "name": "Sound Blaster G3",
+  "q": "Creative Sound Blaster G3",
+  "kind": "mixamp",
+  "release": 2019,
+  "status": "unknown",
+  "status_ja": "新品を売っている店が見つからない(価格.comに販売店なし、2026-12-27)。日本の公式一覧にも見当たらない。海外の公式ページは残っている",
+  "successor": null,
+  "jp": "none",
+  "price": {
+   "yen": 5980,
+   "usd": null,
+   "src": "公式商品ページのPromo価格(時期不明の保存ページ)。発売時6,980円(税込)"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "ゲーム音=スピーカー、通話=ヘッドセットに分けて設定する",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-g3",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": true,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "macOS 10.9以降",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-g3",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": false,
+    "eq": true,
+    "need_ja": "市販のHDMI→光デジタル変換器(PS5は光出力がない)。バランス調整を使う時だけ",
+    "note_ja": "USBだけでも使える。バランス調整は、USB+光の両方をつなぎ「ヘッドホンへの出力」をチャット音声にする",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-g3",
+    "ways": [
+     {
+      "k": "U",
+      "bal": false
+     },
+     {
+      "k": "UO",
+      "ad": true
+     }
+    ]
+   },
+   "ps4": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": true,
+    "sur": false,
+    "eq": true,
+    "need_ja": "PS4 Slimは市販のHDMI→光デジタル変換器(バランス調整用)",
+    "note_ja": "初期型/Pro:主出力=光デジタル、フォーマット=リニアPCM、ヘッドホン=チャット音声。5.0以降",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-g3",
+    "ways": [
+     {
+      "k": "UO"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにXboxの記載がない",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-g3",
+    "ways": []
+   },
+   "switch": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": false,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "本体かドックのUSBに接続。5.0以降。バランス調整は不可。発売時のニュースは「Switchは音の出力のみ」、公式は「マイクでのチャットはゲームしだい」と書く",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-g3",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにSwitch 2の記載がない",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-g3",
+    "ways": []
+   },
+   "mobile": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "Bluetoothはアプリでの操作だけで、音は流せない。USBでスマホの音が出るかは記載なし",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-g3",
+    "ways": []
+   }
+  },
+  "balance_ja": "右側面のスイッチを「MIXING」にして、音量と共用のダイヤルを回す(LED:緑=中央、橙=ゲーム大、青=通話大)",
+  "eq_ja": "足音を強める「Footstep Enhancer」をボタンで切替。アプリ(PC/スマホ)で自作",
+  "eq_onboard": true,
+  "sur_ja": "バーチャル7.1(Windows/Macのアプリのみ)",
+  "sur_onboard": false,
+  "app": {
+   "name": "Sound Blaster Command",
+   "os": [
+    "win",
+    "mac",
+    "ios",
+    "android"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": "300Ωまで",
+  "hp_power": null,
+  "gain_ja": null,
+  "dac_ja": "DNR 100dB(チップ名は未確認)",
+  "snr_db": null,
+  "rate_ja": "最大 96kHz/24bit",
+  "mic_in": [
+   "3.5mm 4極",
+   "3.5mm 3極"
+  ],
+  "sidetone": null,
+  "mic_fx_ja": "ノイズ低減、エコー除去、ボイスチェンジ(PC/Macアプリ)",
+  "ports": [
+   {
+    "label": "USB",
+    "conn": "usb-c",
+    "dir": "both",
+    "ja": "PC・ゲーム機(USB-A変換つき)"
+   },
+   {
+    "label": "ヘッドセット",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット(4極)"
+   },
+   {
+    "label": "マイク入力",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "別体マイク"
+   },
+   {
+    "label": "光デジタル / ライン入力",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "丸型の光デジタル または 3.5mmライン(兼用)"
+   }
+  ],
+  "stream_out_ja": null,
+  "power_ja": "USB給電(5V)",
+  "size_mm": [
+   39,
+   210,
+   15
+  ],
+  "weight_g": 36,
+  "limits_ja": [
+   "光とラインは同時に使えない",
+   "ヘッドセットのマイクと別体マイクは同時に使えない",
+   "付属のUSB変換はデータ用で、充電はできない"
+  ],
+  "good_ja": "PS4や変換器つきのPS5で、ゲーム音と通話のバランスを小型機で変えたい人",
+  "unsure_ja": [
+   "今も新品で売られているか",
+   "Switch 2、Xbox、スマホのUSBで使えるか",
+   "サイドトーン(アジアのページはアプリに自分の声を聞く機能があると書く)",
+   "アジアの商品ページは「バランス調整は光接続のみ」、日本は「USB+光」と書く。両方つなぐのが前提と読んだ",
+   "寸法の210mmはケーブル込みと思われる"
+  ],
+  "basis": "official",
+  "url": "https://jp.creative.com/p/sound-blaster/sound-blaster-g3",
+  "sources": [
+   "https://jp.creative.com/p/sound-blaster/sound-blaster-g3",
+   "https://asia.creative.com/p/audio-enthusiasts/sound-blaster-g3",
+   "https://files.creative.com/manualdn/Manuals/TSD/14213/OATkMKCxRL/Sound%20Blaster%20G3%20-%20Quick%20Start%20Guide.pdf",
+   "https://us.creative.com/technology/gamevoicemix",
+   "https://jp.creative.com/p/sound-blaster",
+   "https://www.4gamer.net/games/004/G000421/20191204115/",
+   "https://kakaku.com/item/K0001228526/"
+  ],
+  "call": {}
+ },
+ {
+  "id": "creative-sound-blasterx-g5",
+  "brand": "Creative",
+  "name": "Sound BlasterX G5",
+  "q": "Creative Sound BlasterX G5",
+  "kind": "dac",
+  "release": 2015,
+  "status": "ended",
+  "status_ja": "米国公式では旧製品(archived-products)の場所に整備済み品だけ残る。日本の公式一覧にもない",
+  "successor": "creative-sound-blasterx-g6",
+  "jp": "none",
+  "price": {
+   "yen": 17800,
+   "usd": null,
+   "src": "発売時のクリエイティブストア価格(税抜、2015-12、ニュース記事)"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": true,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "バーチャル7.1とEQはWindowsの専用ソフト",
+    "src": "https://us.creative.com/p/archived-products/sound-blasterx-g5-b-stock",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": false,
+    "eq": false,
+    "need_ja": null,
+    "note_ja": "専用ソフトはWindowsのみ",
+    "src": "https://us.creative.com/p/archived-products/sound-blasterx-g5-b-stock",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにPS5の記載がない",
+    "src": "https://us.creative.com/p/archived-products/sound-blasterx-g5-b-stock",
+    "ways": []
+   },
+   "ps4": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "USB-PC端子とPS4をMicro USBケーブルでつなぐ",
+    "src": "https://files.creative.com/manualdn/Manuals/TSD/13585/wf26fXjVW9/Sound%20BlasterX%20G5_UG_EN_220223.pdf",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "part",
+    "game": true,
+    "vc": false,
+    "mic": false,
+    "bal": false,
+    "sur": null,
+    "eq": null,
+    "need_ja": "USB給電(5V/1Aアダプターなど)",
+    "note_ja": "Xbox One。光デジタルでゲーム音だけ。「ボイスチャットは非対応」と明記",
+    "src": "https://us.creative.com/p/archived-products/sound-blasterx-g5-b-stock",
+    "ways": [
+     {
+      "k": "O",
+      "sub": "one"
+     }
+    ]
+   },
+   "switch": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにSwitchの記載がない",
+    "src": "https://us.creative.com/p/archived-products/sound-blasterx-g5-b-stock",
+    "ways": []
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにSwitch 2の記載がない",
+    "src": "https://us.creative.com/p/archived-products/sound-blasterx-g5-b-stock",
+    "ways": []
+   },
+   "mobile": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": "3.5mmステレオケーブル(別売)",
+    "note_ja": "ライン入力につないで音を聞くだけ",
+    "src": "https://files.creative.com/manualdn/Manuals/TSD/13585/wf26fXjVW9/Sound%20BlasterX%20G5_UG_EN_220223.pdf",
+    "ways": []
+   }
+  },
+  "balance_ja": null,
+  "eq_ja": "Windowsソフトで設定し、本体にプロファイルを3つ保存。ボタンで切替",
+  "eq_onboard": true,
+  "sur_ja": "バーチャル7.1(Windowsソフト)。Dolby Digitalデコードなし",
+  "sur_onboard": false,
+  "app": {
+   "name": "BlasterX Acoustic Engine Pro",
+   "os": [
+    "win"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": "32–600Ω",
+  "hp_power": null,
+  "gain_ja": "Low: 32–150Ω / High: 150–600Ω",
+  "dac_ja": "Cirrus Logic CS4398、アンプはTI TPA6120A2",
+  "snr_db": 120,
+  "rate_ja": "最大 192kHz/24bit",
+  "mic_in": [
+   "3.5mm 4極",
+   "3.5mm 3極"
+  ],
+  "sidetone": null,
+  "mic_fx_ja": null,
+  "ports": [
+   {
+    "label": "ヘッドセット",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット(4極)"
+   },
+   {
+    "label": "マイク入力",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "別体マイク"
+   },
+   {
+    "label": "ライン / 光デジタル入力",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "丸型の光デジタル または スマホ"
+   },
+   {
+    "label": "ライン / 光デジタル出力",
+    "conn": "3.5",
+    "dir": "out",
+    "ja": "スピーカーなど"
+   },
+   {
+    "label": "USB-デバイス",
+    "conn": "usb-a",
+    "dir": "in",
+    "ja": "マウスやキーボード(100mAまで)"
+   },
+   {
+    "label": "USB-PC",
+    "conn": "usb-micro",
+    "dir": "both",
+    "ja": "PC・PS4・USB電源"
+   }
+  ],
+  "stream_out_ja": null,
+  "power_ja": "USB給電(5V)",
+  "size_mm": [
+   111,
+   70,
+   24
+  ],
+  "weight_g": 145,
+  "limits_ja": [
+   "Dolby Digitalを解読できないので、光で入れる音は2ch PCM(公式の比較表でDolby Digitalデコードは非対応)",
+   "USBハブでの使用は非推奨",
+   "別体マイクをつなぐとヘッドセットのマイクは切れる"
+  ],
+  "good_ja": "中古で見かけた時の確認用。ゲーム音と通話の調整機能はなく、今から買うならG6 USB-C版が後継",
+  "unsure_ja": [
+   "PS4でのマイクとチャット(取説は接続だけ)",
+   "PS5とSwitchで動くか",
+   "日本での終売時期",
+   "サイドトーン(取説に記載なし)",
+   "「光は2ch PCM」は比較表からの判断",
+   "本体に保存した設定がPS4でどこまで効くか"
+  ],
+  "basis": "official",
+  "url": "https://us.creative.com/p/archived-products/sound-blasterx-g5-b-stock",
+  "sources": [
+   "https://us.creative.com/p/archived-products/sound-blasterx-g5-b-stock",
+   "https://files.creative.com/manualdn/Manuals/TSD/13585/wf26fXjVW9/Sound%20BlasterX%20G5_UG_EN_220223.pdf",
+   "http://files.creative.com/manualdn/Manuals/TSD/13588/0x0DB134F0/Sound%20BlasterX%20G5_UG_JP.pdf",
+   "https://www.phileweb.com/sp/news/audio/201512/09/16712.html",
+   "https://game.watch.impress.co.jp/docs/news/747420.html"
+  ],
+  "call": {}
+ },
+ {
+  "id": "creative-sound-blasterx-g1",
+  "brand": "Creative",
+  "name": "Sound BlasterX G1",
+  "q": "Creative Sound BlasterX G1",
+  "kind": "dac",
+  "release": 2016,
+  "status": "unknown",
+  "status_ja": "新品を売っている店が見つからない(価格.comのCreative製品一覧に出てこない、2026-12-27)。米国公式は入荷通知の受付のみ",
+  "successor": null,
+  "jp": "none",
+  "price": {
+   "yen": 5980,
+   "usd": null,
+   "src": "発売時のクリエイティブストア価格(税抜)(2016-04)"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": true,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "バーチャル7.1はCreativeのドライバーとソフトを入れた時だけ",
+    "src": "https://jp.creative.com/corporate/pressroom?id=13501",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": false,
+    "eq": false,
+    "need_ja": null,
+    "note_ja": "OS標準ドライバーで動く。専用ソフトなし",
+    "src": "https://jp.creative.com/corporate/pressroom?id=13501",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "part",
+    "game": true,
+    "vc": false,
+    "mic": false,
+    "bal": false,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "米国公式はPS5対応としつつ「PS5ではボイスチャット非対応」と書く",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blasterx-g1",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps4": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": null,
+    "eq": null,
+    "need_ja": "設定にPC(X-Plusコンフィグレーター)が要る",
+    "note_ja": "PCのソフトで先に「PS4モード」に切り替えておく",
+    "src": "https://jp.creative.com/corporate/pressroom?id=13501",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにXboxの記載がない",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blasterx-g1",
+    "ways": []
+   },
+   "switch": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにSwitchの記載がない",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blasterx-g1",
+    "ways": []
+   },
+   "switch2": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにSwitch 2の記載がない",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blasterx-g1",
+    "ways": []
+   },
+   "mobile": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "スマホの記載がない",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blasterx-g1",
+    "ways": []
+   }
+  },
+  "balance_ja": null,
+  "eq_ja": "Windowsソフトで設定。X-Plusコンフィグレーターで本体に音の設定を書き込める",
+  "eq_onboard": null,
+  "sur_ja": "バーチャル7.1(Windowsソフト)",
+  "sur_onboard": false,
+  "app": {
+   "name": "BlasterX Acoustic Engine Pro / X-Plus Configurator",
+   "os": [
+    "win"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": "16–300Ω",
+  "hp_power": null,
+  "gain_ja": null,
+  "dac_ja": null,
+  "snr_db": 93,
+  "rate_ja": "最大 96kHz/24bit(PCモード)",
+  "mic_in": [
+   "3.5mm 4極"
+  ],
+  "sidetone": null,
+  "mic_fx_ja": null,
+  "ports": [
+   {
+    "label": "USB",
+    "conn": "usb-a",
+    "dir": "both",
+    "ja": "PC・PS4・PS5(本体直結)"
+   },
+   {
+    "label": "ヘッドセット",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット(4極、CTIA)"
+   }
+  ],
+  "stream_out_ja": null,
+  "power_ja": "USB給電(5V)",
+  "size_mm": [
+   137.6,
+   23,
+   10.4
+  ],
+  "weight_g": 16,
+  "limits_ja": [
+   "PS5ではボイスチャットが使えない(米国公式)",
+   "CTIA以外の4極プラグはつながない"
+  ],
+  "good_ja": "PCでヘッドセットを手軽にUSB化したい人。音量ツマミや通話の調整はない",
+  "unsure_ja": [
+   "今も新品で売られているか",
+   "PS4でのチャット",
+   "EQの有無(ページに明記なし)"
+  ],
+  "basis": "official",
+  "url": "https://us.creative.com/p/sound-blaster/sound-blasterx-g1",
+  "sources": [
+   "https://jp.creative.com/corporate/pressroom?id=13501",
+   "https://us.creative.com/p/sound-blaster/sound-blasterx-g1",
+   "https://jp.creative.com/p/sound-blaster",
+   "https://www.gdm.or.jp/pressrelease/2016/0413/158604",
+   "https://kakaku.com/pc/sound-card/itemlist.aspx?pdf_ma=19"
+  ],
+  "call": {}
+ },
+ {
+  "id": "creative-sound-blaster-play-4",
+  "brand": "Creative",
+  "name": "Sound Blaster PLAY! 4",
+  "q": "Creative Sound Blaster PLAY! 4",
+  "kind": "dac",
+  "release": 2021,
+  "status": "unknown",
+  "status_ja": "新品を売っている店が見つからない(価格.comのCreative製品一覧に出てこない、2026-12-27)。商品ページは入荷通知の受付のみ",
+  "successor": null,
+  "jp": "none",
+  "price": {
+   "yen": 3380,
+   "usd": null,
+   "src": "発売時の公式価格(税込、2021-02)"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "192kHzはモード2。通話のノイズ除去はWindowsのみ",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-play-4",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": false,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "専用アプリは非対応",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-play-4",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "モード1にする(本体ボタンで切替)。通話の可否は明記なし",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blaster-play-4",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps4": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "モード1。システム6.0以降",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blaster-play-4",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "xbox": {
+    "ok": "no",
+    "game": false,
+    "vc": false,
+    "mic": false,
+    "bal": false,
+    "sur": false,
+    "eq": false,
+    "need_ja": null,
+    "note_ja": "「Xboxには対応しない」と明記",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blaster-play-4",
+    "ways": []
+   },
+   "switch": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "本体のUSB-Cかドック。5.0以降。チャットはゲームしだい",
+    "src": "https://jp.creative.com/p/sound-blaster/sound-blaster-play-4",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "switch2": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "Switch 2対応を米国公式が明記。携帯モードのUSB-Cに接続、本体20.2.0以降。チャットはゲームしだい",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blaster-play-4",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mobile": {
+    "ok": "part",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": null,
+    "eq": true,
+    "need_ja": null,
+    "note_ja": "Android 8.0以降、iPad Pro(2018以降)。機種によって音が出ない・マイクが使えないことがある。iPhoneは記載なし",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blaster-play-4",
+    "ways": []
+   }
+  },
+  "balance_ja": null,
+  "eq_ja": "本体ボタンで2種(バスブースト / ダイナミック)",
+  "eq_onboard": true,
+  "sur_ja": null,
+  "sur_onboard": null,
+  "app": {
+   "name": "Creative app",
+   "os": [
+    "win"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": "16–150Ω",
+  "hp_power": null,
+  "gain_ja": null,
+  "dac_ja": null,
+  "snr_db": 110,
+  "rate_ja": "最大 192kHz/24bit(PC/Mac)。ゲーム機は96kHz",
+  "mic_in": [
+   "3.5mm 4極"
+  ],
+  "sidetone": null,
+  "mic_fx_ja": "自動ミュート、双方向ノイズ除去(Windowsのみ)",
+  "ports": [
+   {
+    "label": "USB",
+    "conn": "usb-c",
+    "dir": "both",
+    "ja": "PC・ゲーム機・スマホ(USB-A変換つき)"
+   },
+   {
+    "label": "ヘッドセット",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット(4極、CTIA)"
+   }
+  ],
+  "stream_out_ja": null,
+  "power_ja": "USB給電(5V)",
+  "size_mm": [
+   138,
+   16,
+   8.2
+  ],
+  "weight_g": 8.3,
+  "limits_ja": [
+   "付属のUSB変換はデータ用で、充電はできない",
+   "CTIA以外の4極プラグはつながない",
+   "全バージョン・全機能での動作は保証されない"
+  ],
+  "good_ja": "Switch 2やPS5に、手持ちの3.5mmヘッドセットをUSBでつなぎたい人。通話の調整はできない",
+  "unsure_ja": [
+   "今も新品で売られているか",
+   "PS5/PS4でマイクが使えるか(ページに明記なし)",
+   "サラウンドとサイドトーン(記載なし)",
+   "日本ページにはSwitch 2の記載を確認できなかった"
+  ],
+  "basis": "official",
+  "url": "https://jp.creative.com/p/sound-blaster/sound-blaster-play-4",
+  "sources": [
+   "https://jp.creative.com/p/sound-blaster/sound-blaster-play-4",
+   "https://jp.creative.com/corporate/pressroom?id=13692",
+   "https://us.creative.com/p/sound-blaster/sound-blaster-play-4",
+   "https://jp.creative.com/p/sound-blaster",
+   "https://kakaku.com/pc/sound-card/itemlist.aspx?pdf_ma=19"
+  ],
+  "call": {}
+ },
+ {
+  "id": "creative-sound-blaster-play-3",
+  "brand": "Creative",
+  "name": "Sound Blaster PLAY! 3",
+  "q": "Creative Sound Blaster PLAY! 3",
+  "kind": "dac",
+  "release": 2017,
+  "status": "current",
+  "status_ja": "販売中。価格.comでは12店が掲載(2026-12-27)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 1774,
+   "usd": 21.99,
+   "src": "価格.comの最安(2026-12-27)"
+  },
+  "plat": {
+   "pc": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": true,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "SBX Pro Studioはソフトを入れた時",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blaster-play-3",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mac": {
+    "ok": "full",
+    "game": true,
+    "vc": true,
+    "mic": true,
+    "bal": false,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式の動作条件はIntel Macのみ",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blaster-play-3",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "ps5": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにPS5の記載がない",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blaster-play-3",
+    "ways": []
+   },
+   "ps4": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにPS4の記載がない",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blaster-play-3",
+    "ways": []
+   },
+   "xbox": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページにXboxの記載がない",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blaster-play-3",
+    "ways": []
+   },
+   "switch": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "公式ページに書かれているのはSwitch 2だけ",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blaster-play-3",
+    "ways": []
+   },
+   "switch2": {
+    "ok": "full",
+    "game": true,
+    "vc": null,
+    "mic": null,
+    "bal": false,
+    "sur": null,
+    "eq": null,
+    "need_ja": "USB-A→C変換アダプター(付属なし)",
+    "note_ja": "Switch 2対応を米国公式が明記。携帯モードのUSB-Cに接続。チャットはゲームしだい",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blaster-play-3",
+    "ways": [
+     {
+      "k": "U"
+     }
+    ]
+   },
+   "mobile": {
+    "ok": "unknown",
+    "game": null,
+    "vc": null,
+    "mic": null,
+    "bal": null,
+    "sur": null,
+    "eq": null,
+    "need_ja": null,
+    "note_ja": "スマホの記載がない",
+    "src": "https://us.creative.com/p/sound-blaster/sound-blaster-play-3",
+    "ways": []
+   }
+  },
+  "balance_ja": null,
+  "eq_ja": "本体のEQボタンはなし。PC/Macのソフトにイヤホン別の設定",
+  "eq_onboard": false,
+  "sur_ja": "SBX Pro Studio(ソフト)",
+  "sur_onboard": false,
+  "app": {
+   "name": "Sound Blaster Control Panel",
+   "os": [
+    "win",
+    "mac"
+   ]
+  },
+  "hp_out": [
+   "3.5mm 4極"
+  ],
+  "hp_ohm": "300Ωまで",
+  "hp_power": null,
+  "gain_ja": null,
+  "dac_ja": null,
+  "snr_db": 93,
+  "rate_ja": "最大 96kHz/24bit(マイクは48kHz/24bit)",
+  "mic_in": [
+   "3.5mm 4極",
+   "3.5mm 3極"
+  ],
+  "sidetone": null,
+  "mic_fx_ja": null,
+  "ports": [
+   {
+    "label": "USB",
+    "conn": "usb-a",
+    "dir": "both",
+    "ja": "PC・Mac(Switch 2は変換が必要)"
+   },
+   {
+    "label": "ヘッドセット",
+    "conn": "3.5",
+    "dir": "both",
+    "ja": "ヘッドセット(4極)"
+   },
+   {
+    "label": "マイク入力",
+    "conn": "3.5",
+    "dir": "in",
+    "ja": "別体マイク"
+   }
+  ],
+  "stream_out_ja": null,
+  "power_ja": "USB給電",
+  "size_mm": [
+   138,
+   22,
+   9.4
+  ],
+  "weight_g": 13,
+  "limits_ja": [
+   "本体にマイクのミュートボタンはない"
+  ],
+  "good_ja": "PCやSwitch 2に、手持ちの3.5mmヘッドセットを安くつなぎたい人。通話の調整はできない",
+  "unsure_ja": [
+   "今の日本の公式価格と商品ページ(開けなかった)",
+   "PS5/PS4で動くか",
+   "サイドトーン"
+  ],
+  "basis": "official",
+  "url": "https://jp.creative.com/p/sound-blaster/sound-blaster-play-3",
+  "sources": [
+   "https://us.creative.com/p/sound-blaster/sound-blaster-play-3",
+   "https://nordic.creative.com/p/sound-cards/sound-blaster-play-3",
+   "https://jp.creative.com/p/sound-blaster",
+   "https://www.4gamer.net/games/004/G000421/20170328115/",
+   "https://kakaku.com/item/K0000954805/"
+  ],
+  "call": {}
+ }
+]

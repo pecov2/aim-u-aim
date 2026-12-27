@@ -1,0 +1,4371 @@
+[
+{
+ "id": "yamaha-zg01",
+ "brand": "Yamaha",
+ "name": "ZG01",
+ "q": "ヤマハ ZG01 ゲーム配信 オーディオミキサー",
+ "kind": "stream",
+ "release": 2022,
+ "status": "current",
+ "status_ja": "ヤマハ日本の製品ページに生産完了の表示なし(2026-12に確認)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 31900,
+  "usd": null,
+  "src": "発売時の価格(税込)。GAME Watch 2022年の記事。今はオープンプライス"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": true,
+   "eq": true,
+   "need_ja": "専用ドライバー(TOOLS for ZG)",
+   "note_ja": "PCからは「ゲーム」と「Voice」の2台のデバイスに見える。DiscordなどはVoice側を選ぶ。7.1chはWindowsのサウンド設定で「7.1サラウンド」に変える。",
+   "src": "https://data.yamaha.com/files/download/other_assets/2/1549772/zg01_ja_ug_b0.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": true,
+   "eq": true,
+   "need_ja": "専用ドライバー(TOOLS for ZG)",
+   "note_ja": null,
+   "src": "https://data.yamaha.com/files/download/other_assets/2/1549772/zg01_ja_ug_b0.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": true,
+   "eq": true,
+   "need_ja": "HDMIケーブル2本(ゲーム機→ZG01、ZG01→モニター)。PCなしで使うときは5V/1.5A以上のUSB電源",
+   "note_ja": "AV Watchの記事でPS5をHDMIでつなぐ例を確認。映像は4K60まで(120Hzの記載なし)。ゲーム音とバランスを取れるのは、PC(USB)やスマホ(AUX)で話すボイスチャット。取扱説明書にあるボイスチャットの手順もこの2つだけで、ゲーム機本体のボイスチャットへ自分のマイクを送る手順は見つからない。",
+   "src": "https://av.watch.impress.co.jp/docs/review/review/1438568.html",
+   "ways": [
+    {
+     "k": "H"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": true,
+   "eq": true,
+   "need_ja": "HDMIケーブル2本(ゲーム機→ZG01、ZG01→モニター)。PCなしで使うときは5V/1.5A以上のUSB電源",
+   "note_ja": "ヤマハの説明書は「HDMI出力に対応した家庭用ゲーム機」とだけ書き、機種名は挙げていない。ゲーム音とバランスを取れるのは、PC(USB)やスマホ(AUX)で話すボイスチャット。取扱説明書にあるボイスチャットの手順もこの2つだけで、ゲーム機本体のボイスチャットへ自分のマイクを送る手順は見つからない。",
+   "src": "https://data.yamaha.com/files/download/other_assets/2/1549772/zg01_ja_ug_b0.pdf",
+   "ways": [
+    {
+     "k": "H"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": true,
+   "eq": true,
+   "need_ja": "HDMIケーブル2本(ゲーム機→ZG01、ZG01→モニター)。PCなしで使うときは5V/1.5A以上のUSB電源",
+   "note_ja": "ヤマハの説明書は「HDMI出力に対応した家庭用ゲーム機」とだけ書き、機種名は挙げていない。映像は4K60まで(120Hzの記載なし)。ゲーム音とバランスを取れるのは、PC(USB)やスマホ(AUX)で話すボイスチャット。取扱説明書にあるボイスチャットの手順もこの2つだけで、ゲーム機本体のボイスチャットへ自分のマイクを送る手順は見つからない。",
+   "src": "https://data.yamaha.com/files/download/other_assets/2/1549772/zg01_ja_ug_b0.pdf",
+   "ways": [
+    {
+     "k": "H"
+    }
+   ]
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": true,
+   "eq": true,
+   "need_ja": "HDMIケーブル2本(ゲーム機→ZG01、ZG01→モニター)。PCなしで使うときは5V/1.5A以上のUSB電源",
+   "note_ja": "AV Watchの記事では、PS5と同じつなぎ方と説明。ドックのHDMI出力を使う。ゲーム音とバランスを取れるのは、PC(USB)やスマホ(AUX)で話すボイスチャット。取扱説明書にあるボイスチャットの手順もこの2つだけで、ゲーム機本体のボイスチャットへ自分のマイクを送る手順は見つからない。",
+   "src": "https://av.watch.impress.co.jp/docs/review/review/1438568.html",
+   "ways": [
+    {
+     "k": "H"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": true,
+   "eq": true,
+   "need_ja": "HDMIケーブル2本(ゲーム機→ZG01、ZG01→モニター)。PCなしで使うときは5V/1.5A以上のUSB電源",
+   "note_ja": "ヤマハの説明書は「HDMI出力に対応した家庭用ゲーム機」とだけ書き、機種名は挙げていない。映像は4K60まで(120Hzの記載なし)。ゲーム音とバランスを取れるのは、PC(USB)やスマホ(AUX)で話すボイスチャット。取扱説明書にあるボイスチャットの手順もこの2つだけで、ゲーム機本体のボイスチャットへ自分のマイクを送る手順は見つからない。",
+   "src": "https://data.yamaha.com/files/download/other_assets/2/1549772/zg01_ja_ug_b0.pdf",
+   "ways": [
+    {
+     "k": "H"
+    }
+   ]
+  },
+  "mobile": {
+   "ok": "part",
+   "game": null,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": null,
+   "need_ja": "3.5mm 4極(CTIA)のケーブル",
+   "note_ja": "前面のAUXにつなぎ、スマホのボイスチャットに使う。",
+   "src": "https://data.yamaha.com/files/download/other_assets/2/1549772/zg01_ja_ug_b0.pdf",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体の「ゲーム」「ボイスチャット」の2つのノブで別々に音量を決める(1つのダイヤルで比率を変える方式ではない)",
+ "eq_ja": "FOCUS MODE/EQ(足音などの環境音を強める、自分のキャラの音を抑える)。細かい設定はアプリ ZG Controller",
+ "eq_onboard": null,
+ "sur_ja": "ZG SURROUND(ヤマハ ViReal)。HDMIの多チャンネル音声とWindowsの7.1chを、ふつうのステレオヘッドホン用に変換",
+ "sur_onboard": null,
+ "app": {
+  "name": "ZG Controller",
+  "os": [
+   "win",
+   "mac"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 3極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "USB 48kHz/24bit(HDMI入力は最大192kHz/24bit)",
+ "mic_in": [
+  "3.5mm 3極",
+  "XLR"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": "ボイスチェンジャー、無線風の音、ピー音、エコーのボタン",
+ "ports": [
+  {
+   "label": "MIC IN",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "ヘッドセットのマイク(背面のMIC INより優先)"
+  },
+  {
+   "label": "HEADPHONE",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン・ヘッドセット"
+  },
+  {
+   "label": "AUX",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "スマホ(4極 CTIA)"
+  },
+  {
+   "label": "5V DC",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "USB電源(5V/1.5A以上)"
+  },
+  {
+   "label": "USB",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PC"
+  },
+  {
+   "label": "HDMI OUT",
+   "conn": "hdmi",
+   "dir": "out",
+   "ja": "モニター・テレビ・キャプチャーボード"
+  },
+  {
+   "label": "HDMI 1",
+   "conn": "hdmi",
+   "dir": "in",
+   "ja": "ゲーム機やPC"
+  },
+  {
+   "label": "HDMI 2",
+   "conn": "hdmi",
+   "dir": "in",
+   "ja": "ゲーム機やPC(切り替え)"
+  },
+  {
+   "label": "SPEAKER OUT",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "アンプ内蔵スピーカー"
+  },
+  {
+   "label": "MIC IN",
+   "conn": "combo",
+   "dir": "in",
+   "ja": "XLR/TRSのマイク(+48V対応)"
+  }
+ ],
+ "stream_out_ja": "USBの「Streaming」に配信用の音を出す。映像キャプチャー機能はない",
+ "power_ja": "PCからUSB給電、または5V/1.5AのUSB電源",
+ "size_mm": [
+  195,
+  110,
+  47.5
+ ],
+ "weight_g": 800,
+ "limits_ja": [
+  "HDMIの映像は4K/60Hzまで(仕様表はVGA〜4K 60/50/30/25/24Hz)。120Hz・VRR・HDRの記載なし",
+  "HDMI OUTの音声は2ch 48kHz固定。ARC/eARCは非対応",
+  "HDCPが有効な入力では、配信用(Streaming)の音がUSBに出ない。ゲーム機側でHDCPを切る",
+  "スタンバイ中はHDMIの映像も通らない(電源を入れておく)",
+  "4極プラグのヘッドセットは、マイクとヘッドホンに分ける分岐ケーブルが要る",
+  "映像が出ないときはアプリでHDCP Versionを1.4、または4K MODEをMODE 2にする(ヤマハの案内)"
+ ],
+ "good_ja": "ゲーム機2台をHDMIで切り替えながら、PCやスマホのボイスチャットとゲーム音を1つのヘッドセットで聞きたい人",
+ "unsure_ja": [
+  "PS5・Xboxなど機種ごとのヤマハの対応表は見つからなかった",
+  "VRR・HDR・120Hzを通せるか(仕様に記載なし)",
+  "ゲーム機本体のパーティーチャットにマイクを送れるか",
+  "ヘッドホン出力のmWと推奨インピーダンス",
+  "アプリで決めた設定がPCなしでも残るか"
+ ],
+ "basis": "official",
+ "url": "https://jp.yamaha.com/products/proaudio/live_streaming_gaming/zg/zg01/index.html",
+ "sources": [
+  "https://jp.yamaha.com/products/proaudio/live_streaming_gaming/zg/zg01/index.html",
+  "https://jp.yamaha.com/products/proaudio/live_streaming_gaming/zg/zg01/specs.html",
+  "https://data.yamaha.com/files/download/other_assets/2/1549772/zg01_ja_ug_b0.pdf",
+  "https://manual.yamaha.com/pa/interfaces/zg01/en-US/8440695051.html",
+  "https://manual.yamaha.com/pa/interfaces/zg01/en-US/8440939403.html",
+  "https://europe.yamaha.com/en/products/proaudio/live_streaming_gaming/zg/zg01/faq.html",
+  "https://av.watch.impress.co.jp/docs/review/review/1438568.html",
+  "https://manual.yamaha.com/pa/interfaces/zg01/en-US/7885017995.html",
+  "https://game.watch.impress.co.jp/docs/news/1404357.html"
+ ],
+ "call": {
+  "ph": {
+   "ps5": [
+    "aux",
+    "hw"
+   ],
+   "ps4": [
+    "aux",
+    "hw"
+   ],
+   "xbox": [
+    "aux",
+    "hw"
+   ],
+   "switch": [
+    "aux",
+    "hw"
+   ],
+   "switch2": [
+    "aux",
+    "hw"
+   ]
+  },
+  "pc": {
+   "ps5": [
+    "usb",
+    "hw"
+   ],
+   "ps4": [
+    "usb",
+    "hw"
+   ],
+   "xbox": [
+    "usb",
+    "hw"
+   ],
+   "switch": [
+    "usb",
+    "hw"
+   ],
+   "switch2": [
+    "usb",
+    "hw"
+   ]
+  }
+ }
+},
+{
+ "id": "yamaha-zg02",
+ "brand": "Yamaha",
+ "name": "ZG02",
+ "q": "ヤマハ ZG02 ゲーム配信 オーディオミキサー",
+ "kind": "stream",
+ "release": 2024,
+ "status": "current",
+ "status_ja": "ヤマハUSAが製品ページに掲載、国内販売店も販売中(2026-12に確認)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 26400,
+  "usd": null,
+  "src": "e☆イヤホン 税込 2026-12(発売時の希望小売価格は23,100円)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": true,
+   "eq": true,
+   "need_ja": "専用ドライバー",
+   "note_ja": "DiscordなどはVoice (Yamaha ZG02)を選ぶ。7.1chはWindowsのサウンド設定で変える。5V/900mAを出せるUSB端子につなぐ。",
+   "src": "https://de.yamaha.com/files/download/other_assets/9/2157439/zg02_ja_ug_a0.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": true,
+   "eq": true,
+   "need_ja": "専用ドライバー",
+   "note_ja": null,
+   "src": "https://de.yamaha.com/files/download/other_assets/9/2157439/zg02_ja_ug_a0.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "市販のUSB 2.0ケーブル(3m未満)。電力が足りないときはUSB (PC)端子にも電源をつなぐ",
+   "note_ja": "背面のUSB (CONSOLE)につなぎ、ゲーム機の音声出力をUSBにする。ゲーム機とは16bit/48kHzの2ch。説明書のボイスチャット手順はPCのアプリを使う形だけで、ゲーム機本体のチャットの扱いは書かれていない。",
+   "src": "https://usa.yamaha.com/products/audio_visual/gaming/zg02",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "市販のUSB 2.0ケーブル(3m未満)。電力が足りないときはUSB (PC)端子にも電源をつなぐ",
+   "note_ja": "背面のUSB (CONSOLE)につなぎ、ゲーム機の音声出力をUSBにする。ゲーム機とは16bit/48kHzの2ch。説明書のボイスチャット手順はPCのアプリを使う形だけで、ゲーム機本体のチャットの扱いは書かれていない。",
+   "src": "https://usa.yamaha.com/products/audio_visual/gaming/zg02",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "ヤマハのページはPS4/PS5とSwitchだけを挙げ、Xboxの記載がない。HDMI・光・AUX入力もない。",
+   "src": "https://usa.yamaha.com/products/audio_visual/gaming/zg02",
+   "ways": []
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "市販のUSB 2.0ケーブル(3m未満)。電力が足りないときはUSB (PC)端子にも電源をつなぐ",
+   "note_ja": "背面のUSB (CONSOLE)につなぎ、ゲーム機の音声出力をUSBにする。ゲーム機とは16bit/48kHzの2ch。説明書のボイスチャット手順はPCのアプリを使う形だけで、ゲーム機本体のチャットの扱いは書かれていない。",
+   "src": "https://usa.yamaha.com/products/audio_visual/gaming/zg02",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Switchの記載はあるが、Switch 2の記載は見つからない。",
+   "src": "https://usa.yamaha.com/products/audio_visual/gaming/zg02",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "no",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "スマホ用のAUX入力がない(ヤマハUSAの比較表)。",
+   "src": "https://usa.yamaha.com/products/audio_visual/gaming/zg02",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体の「ゲーム」「ボイスチャット」「マイクモニター」の3つのノブで別々に音量を決める",
+ "eq_ja": "FOCUS MODE/EQ。設定はアプリ ZG Controller",
+ "eq_onboard": null,
+ "sur_ja": "ZG SURROUND(ViReal)。ほかに3D CHAT SPACE",
+ "sur_onboard": null,
+ "app": {
+  "name": "ZG Controller",
+  "os": [
+   "win",
+   "mac"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 3極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "PC 48kHz/24bit、ゲーム機 48kHz/16bit",
+ "mic_in": [
+  "3.5mm 3極",
+  "XLR"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": "ボイスチェンジ、ピー音、エコー",
+ "ports": [
+  {
+   "label": "MIC IN",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "ヘッドセットのマイク(背面より優先)"
+  },
+  {
+   "label": "PHONES",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン"
+  },
+  {
+   "label": "USB (PC)",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PC・電源"
+  },
+  {
+   "label": "USB (CONSOLE)",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "ゲーム機専用(PS5/PS4/Switch)"
+  },
+  {
+   "label": "SPEAKER OUT",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "アンプ内蔵スピーカー"
+  },
+  {
+   "label": "MIC IN",
+   "conn": "combo",
+   "dir": "in",
+   "ja": "XLR/TRSのマイク(+48V対応)"
+  }
+ ],
+ "stream_out_ja": "USB (PC)の「Streaming」に配信用の音を出す。HDMIも映像キャプチャーもない",
+ "power_ja": "USB給電(5V/900mA)",
+ "size_mm": [
+  162,
+  113,
+  61
+ ],
+ "weight_g": 600,
+ "limits_ja": [
+  "HDMI端子とスマホ用AUX端子はない(ZG01との違い)",
+  "4極プラグのヘッドセットは、マイクとヘッドホンに分ける分岐ケーブルが要る",
+  "コンボ端子のマイクとヘッドセットのマイクは同時に使えない",
+  "USB (CONSOLE)にはゲーム機、USB (PC)にはPC以外をつながない"
+ ],
+ "good_ja": "PS5・PS4・SwitchをUSBでつなぎ、ゲーム音とPCのDiscordを1つのヘッドセットで聞きたい人",
+ "unsure_ja": [
+  "Switch 2とXboxで使えるか",
+  "PS5本体のボイスチャットとゲーム音を分けて調整できるか",
+  "ゲーム機の音にもZG SURROUNDやFOCUS MODEが効くか",
+  "ヘッドホン出力のmW"
+ ],
+ "basis": "official",
+ "url": "https://usa.yamaha.com/products/audio_visual/gaming/zg02",
+ "sources": [
+  "https://usa.yamaha.com/products/audio_visual/gaming/zg02",
+  "https://de.yamaha.com/files/download/other_assets/9/2157439/zg02_ja_ug_a0.pdf",
+  "https://data.yamaha.com/files/download/other_assets/3/2157373/zg02_en_ug_a0.pdf",
+  "https://www.yamaha.com/ja/news_release/2024/24013102/",
+  "https://pc.watch.impress.co.jp/docs/news/1565211.html",
+  "https://weekly.ascii.jp/elem/000/004/182/4182786/",
+  "https://www.e-earphone.jp/products/427555",
+  "https://shop.tsukumo.co.jp/goods/4957812694711/"
+ ],
+ "call": {
+  "pc": {
+   "ps5": [
+    "usb",
+    "hw"
+   ],
+   "ps4": [
+    "usb",
+    "hw"
+   ],
+   "switch": [
+    "usb",
+    "hw"
+   ]
+  }
+ }
+},
+{
+ "id": "roland-bridge-cast",
+ "brand": "Roland",
+ "name": "BRIDGE CAST",
+ "q": "Roland BRIDGE CAST ゲーミング オーディオミキサー",
+ "kind": "stream",
+ "release": 2023,
+ "status": "current",
+ "status_ja": "ローランド日本の製品ページに掲載、国内販売店に在庫あり(2026-12に確認)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 33622,
+  "usd": null,
+  "src": "サウンドハウス 税込 2026-12"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": true,
+   "eq": true,
+   "need_ja": "専用ドライバー(つなぐ前に入れる)",
+   "note_ja": "USB切替スイッチは「PC」。ゲーム、チャット、音楽、システムが別々のデバイスになる。",
+   "src": "https://www.roland.com/jp/products/bridge_cast/",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": true,
+   "need_ja": "専用ドライバー",
+   "note_ja": null,
+   "src": "https://www.roland.com/jp/products/bridge_cast/",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "USB切替スイッチを「CONSOLE/MOBILE」にし、PS5の起動後につなぐ。PS5の入力・出力機器を「USBヘッドセット(BRIDGE CAST)」にする。PS5のボイスチャットとゲーム音は本体で分けられない(ローランドの説明)。分けたいときは、PCのDiscordかAUXにつないだスマホで話す。",
+   "src": "https://support.roland.com/hc/en-us/articles/16109820664731-BRIDGE-CAST-How-to-stream-by-connecting-BRIDGE-CAST-to-your-PlayStation-5-without-using-a-computer",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "ローランドの対応表(PS5・Switch・Switch 2・Xbox)にPS4は載っていない。",
+   "src": "https://support.roland.com/hc/en-us/articles/40142827440283-BRIDGE-CAST-Which-game-consoles-support-USB-audio-input-output-with-this-unit",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "3.5mmケーブル",
+   "note_ja": "USBオーディオは非対応。コントローラーのヘッドホン端子とAUXを3.5mmケーブルでつなぐ。ローランドの手順ではボイスチャットはPCのDiscordを使い、その声とゲーム音のバランスが取れる。",
+   "src": "https://support.roland.com/hc/en-us/articles/16114030540699-BRIDGE-CAST-How-do-I-use-BRIDGE-CAST-with-my-Xbox",
+   "ways": [
+    {
+     "k": "C"
+    }
+   ]
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "システムプログラム Ver.2.00以降(USB接続の場合)",
+   "note_ja": "ローランドの手順では、ボイスチャットはスマホ(またはPC)で行う。スマホをつなぐ間は、Switchのイヤホン端子とAUXを3.5mmケーブルでつなぐ方法も案内。",
+   "src": "https://support.roland.com/hc/en-us/articles/16113768989979-BRIDGE-CAST-How-do-I-listen-to-the-game-sounds-and-voice-chat-of-Nintendo-Switch-from-the-BRIDGE-CAST-without-a-computer",
+   "ways": [
+    {
+     "k": "U"
+    },
+    {
+     "k": "D"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "USBオーディオ対応と明記(2025年10月時点)。ゲームチャットのマイクやバランスの説明は見つからない。",
+   "src": "https://support.roland.com/hc/en-us/articles/40142827440283-BRIDGE-CAST-Which-game-consoles-support-USB-audio-input-output-with-this-unit",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mobile": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "古いLightningのiPhoneは「Lightning - USB 3カメラアダプタ」",
+   "note_ja": "iOS 15以降はUSB、そのほかはAUX(4極ケーブル)。",
+   "src": "https://support.roland.com/hc/en-us/articles/16109820664731-BRIDGE-CAST-How-to-stream-by-connecting-BRIDGE-CAST-to-your-PlayStation-5-without-using-a-computer",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体の4つのノブ(マイク、AUX、チャット、ゲーム)で別々に音量を決める。聞く音と配信の音も別に作れる",
+ "eq_ja": "GAME EQを5つまで保存し、本体のボタンで切り替え。編集はアプリ",
+ "eq_onboard": true,
+ "sur_ja": "5.1/7.1chのバーチャルサラウンド(PCのUSB音声を変換。Ver.2.00以降)",
+ "sur_onboard": null,
+ "app": {
+  "name": "BRIDGE CASTアプリ",
+  "os": [
+   "win",
+   "mac"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": "78mW+78mW @32Ω / 35mW+35mW @250Ω",
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "Windowsは最大96kHz、Macなどは48kHz(24bit)",
+ "mic_in": [
+  "3.5mm 4極",
+  "XLR"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": "ボイスチェンジャー、ノイズ抑制、コンプレッサー、EQ、ディエッサー、リバーブ、ローカット(本体のDSPで処理)",
+ "ports": [
+  {
+   "label": "MIC",
+   "conn": "xlr",
+   "dir": "in",
+   "ja": "XLRマイク(+48V対応)"
+  },
+  {
+   "label": "PHONES/HEADSET",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット(4極 CTIA)"
+  },
+  {
+   "label": "AUX",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "スマホやコントローラー(4極)"
+  },
+  {
+   "label": "LINE OUT",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "スピーカー"
+  },
+  {
+   "label": "USB",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PCまたはゲーム機(1台)"
+  },
+  {
+   "label": "USB DC 5V",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "USB電源(5V/1A以上)"
+  }
+ ],
+ "stream_out_ja": "配信用の音(STREAM MIX)をUSBでPCへ。PS5のブロードキャストに乗るのはマイクとゲーム音だけ",
+ "power_ja": "USB給電、または5V/1A以上のUSB電源",
+ "size_mm": [
+  222,
+  110,
+  70
+ ],
+ "weight_g": 450,
+ "limits_ja": [
+  "ゲーム機につないでいる間はアプリを使えない。設定は先にPCで済ませる",
+  "ゲーム内ボイスチャットでは、先にアプリでUSB OUT MODEを「MIC」にする",
+  "Type-C→Aケーブルでつなぐと表示の明るさに制限。直すには5V/1A以上のUSB電源を足す",
+  "XboxはUSBオーディオ非対応",
+  "SwitchのUSB接続とバーチャルサラウンドはシステムプログラム Ver.2.00以降が必要"
+ ],
+ "good_ja": "PS5・Switch・Switch 2にUSB 1本でつなぎ、PCやスマホのDiscordとゲーム音を混ぜたい人",
+ "unsure_ja": [
+  "PS4で使えるか",
+  "ゲーム機のUSB接続でバーチャルサラウンドが効くか(BRIDGE CAST ONEは非対応と明記)",
+  "Switch 2のゲームチャットにマイクが入るか",
+  "端子の前面・背面の位置"
+ ],
+ "basis": "official",
+ "url": "https://www.roland.com/jp/products/bridge_cast/",
+ "sources": [
+  "https://www.roland.com/jp/products/bridge_cast/",
+  "https://www.roland.com/jp/products/bridge_cast/specifications/",
+  "https://support.roland.com/hc/en-us/articles/40142827440283-BRIDGE-CAST-Which-game-consoles-support-USB-audio-input-output-with-this-unit",
+  "https://support.roland.com/hc/en-us/articles/11503857304475-BRIDGE-CAST-ONE-Which-game-consoles-support-USB-audio-input-output-with-this-unit",
+  "https://support.roland.com/hc/en-us/articles/16109820664731-BRIDGE-CAST-How-to-stream-by-connecting-BRIDGE-CAST-to-your-PlayStation-5-without-using-a-computer",
+  "https://support.roland.com/hc/en-us/articles/16113647307547-BRIDGE-CAST-How-do-I-mix-the-game-sound-of-PlayStation-5-and-voice-chat-with-the-BRIDGE-CAST-and-then-stream-everything-without-a-computer",
+  "https://support.roland.com/hc/en-us/articles/16113771129755-BRIDGE-CAST-How-do-I-mix-the-game-sound-of-PlayStation-5-and-voice-chat-with-the-BRIDGE-CAST-and-then-stream-everything-using-a-computer",
+  "https://support.roland.com/hc/en-us/articles/16114030540699-BRIDGE-CAST-How-do-I-use-BRIDGE-CAST-with-my-Xbox",
+  "https://support.roland.com/hc/en-us/articles/16113768989979-BRIDGE-CAST-How-do-I-listen-to-the-game-sounds-and-voice-chat-of-Nintendo-Switch-from-the-BRIDGE-CAST-without-a-computer",
+  "https://static.roland.com/manuals/bridge_cast_v300/eng/150282593.html",
+  "https://www.soundhouse.co.jp/products/detail/item/322823/",
+  "https://www.roland.com/jp/news/1009/",
+  "https://www.roland.com/au/support/by_product/bridge_cast/updates_drivers/0b7a9809-c066-49ad-9d21-c812be0a6ca8"
+ ],
+ "call": {
+  "ph": {
+   "ps5": [
+    "aux",
+    "hw"
+   ],
+   "switch": [
+    "aux",
+    "hw"
+   ],
+   "switch2": [
+    "aux",
+    "hw"
+   ]
+  },
+  "pc": {
+   "ps5": [
+    "usb",
+    "hw"
+   ],
+   "xbox": [
+    "usb",
+    "hw"
+   ],
+   "switch": [
+    "usb",
+    "hw"
+   ],
+   "switch2": [
+    "usb",
+    "hw"
+   ]
+  }
+ }
+},
+{
+ "id": "roland-bridge-cast-x",
+ "brand": "Roland",
+ "name": "BRIDGE CAST X",
+ "q": "Roland BRIDGE CAST X ビデオキャプチャー ゲーミングミキサー",
+ "kind": "stream",
+ "release": 2024,
+ "status": "current",
+ "status_ja": "ローランド日本の製品ページに掲載、国内販売店も販売中(2026-12に確認)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 68200,
+  "usd": null,
+  "src": "e☆イヤホン 税込 2026-12"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": true,
+   "eq": true,
+   "need_ja": "専用ドライバー、USB PD対応の電源(PCが5V/3Aを出せないとき)",
+   "note_ja": "5.1/7.1chのサラウンドはHDMIでも、USB(システムプログラム Ver.2.00以降)でも使える。",
+   "src": "https://www.roland.com/jp/products/bridge_cast_x/",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": true,
+   "need_ja": "専用ドライバー",
+   "note_ja": null,
+   "src": "https://www.roland.com/jp/products/bridge_cast_x/specifications/",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": true,
+   "eq": true,
+   "need_ja": "USB PD対応の電源(5V/3A)とHDMIケーブル2本、USBケーブル",
+   "note_ja": "PS5のチャットも分けて調整できる。HDMIでゲーム音、USB I(スイッチはCONSOLE/MOBILE)でチャットを受け、PS5の入力・出力機器を「USBヘッドセット(BRIDGE CAST X-I)」、「ヘッドホンへの出力」を「ボイスチャットの音声」にする。サラウンドはPS5側をAVアンプ・リニアPCMにする。最初の設定にPCのアプリが要る。",
+   "src": "https://support.roland.com/hc/en-us/articles/21985871766171-BRIDGE-CAST-X-Can-I-individually-mix-the-sounds-of-the-voice-chat-and-the-game-on-the-PlayStation-5",
+   "ways": [
+    {
+     "k": "HU"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "ローランドの対応表(PS5・Switch・Switch 2・Xbox)にPS4は載っていない。",
+   "src": "https://support.roland.com/hc/en-us/articles/40142827440283-BRIDGE-CAST-Which-game-consoles-support-USB-audio-input-output-with-this-unit",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": true,
+   "eq": true,
+   "need_ja": "USB PD対応の電源(5V/3A)とHDMIケーブル2本",
+   "note_ja": "USBオーディオは非対応。HDMI(またはAUX)でつなぐ。ローランドの手順ではボイスチャットはPCのDiscordを使う。",
+   "src": "https://support.roland.com/hc/en-us/articles/21956910503195-BRIDGE-CAST-X-Streaming-games-PS5-Switch-Xbox-on-your-computer",
+   "ways": [
+    {
+     "k": "H"
+    }
+   ]
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": true,
+   "eq": true,
+   "need_ja": "USB PD対応の電源(5V/3A)とHDMIケーブル2本",
+   "note_ja": "USBオーディオは非対応(BRIDGE CAST / ONEと逆)。HDMIでつなぐ。サラウンドは5.1chまで。ボイスチャットはPCのDiscordを使う手順。",
+   "src": "https://support.roland.com/hc/en-us/articles/22050408355995-BRIDGE-CAST-X-How-to-listen-to-the-audio-from-your-Windows-computer-or-game-console-on-the-BRIDGE-CAST-X-in-virtual-surround-sound",
+   "ways": [
+    {
+     "k": "H"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "USB PD対応の電源(5V/3A)とHDMIケーブル2本",
+   "note_ja": "USBオーディオは非対応と明記。HDMIかAUXでつなぐ。",
+   "src": "https://support.roland.com/hc/en-us/articles/40142827440283-BRIDGE-CAST-Which-game-consoles-support-USB-audio-input-output-with-this-unit",
+   "ways": [
+    {
+     "k": "H"
+    }
+   ]
+  },
+  "mobile": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "iOS 16以降はUSB、そのほかはAUX(4極ケーブル)。",
+   "src": "https://www.roland.com/jp/products/bridge_cast_x/specifications/",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体のノブで音源ごとに音量を決める。PS5はHDMI(ゲーム)とUSB(チャット)に分けて調整できる",
+ "eq_ja": "GAME EQを5つまで保存。編集はアプリ",
+ "eq_onboard": null,
+ "sur_ja": "5.1/7.1ch(HDMIのリニアPCM、USBはVer.2.00以降)をヘッドホン用に変換",
+ "sur_onboard": null,
+ "app": {
+  "name": "BRIDGE CASTアプリ",
+  "os": [
+   "win",
+   "mac"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "Windowsは最大96kHz、Macなどは48kHz(24bit)",
+ "mic_in": [
+  "3.5mm 4極",
+  "XLR"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": "ボイスチェンジャー、ノイズ抑制、コンプレッサー、EQ、ディエッサー、リバーブ、ローカット",
+ "ports": [
+  {
+   "label": "HDMI IN 1",
+   "conn": "hdmi",
+   "dir": "in",
+   "ja": "ゲーム機やPC"
+  },
+  {
+   "label": "HDMI IN 2",
+   "conn": "hdmi",
+   "dir": "in",
+   "ja": "ゲーム機やPC(切り替え)"
+  },
+  {
+   "label": "HDMI THRU",
+   "conn": "hdmi",
+   "dir": "out",
+   "ja": "モニター・テレビ"
+  },
+  {
+   "label": "USB I",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PS5や2台目のPC(音声だけ)"
+  },
+  {
+   "label": "USB II",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "配信PC(映像と音声)"
+  },
+  {
+   "label": "USB POWER IN",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "USB PD対応の電源"
+  },
+  {
+   "label": "MIC",
+   "conn": "xlr",
+   "dir": "in",
+   "ja": "XLRマイク(+48V対応)"
+  },
+  {
+   "label": "PHONES/HEADSET",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット(4極 CTIA)"
+  },
+  {
+   "label": "AUX",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "スマホやコントローラー(4極)"
+  },
+  {
+   "label": "LINE OUT",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "スピーカー"
+  }
+ ],
+ "stream_out_ja": "USB IIで映像(最大1080p60)と音声をPCへ。USBが2つあり、ゲームPCと配信PCの2台で使える",
+ "power_ja": "USB PD対応の電源(5V/3A)。PCのUSBが5V/3Aを出せればバスパワーも可",
+ "size_mm": [
+  269,
+  130,
+  70
+ ],
+ "weight_g": 1350,
+ "limits_ja": [
+  "HDMIは4K60まで。1080pは120p(PCは240Hz)、1440pは144Hzまで。HDR対応、VRRの記載なし",
+  "PCへの映像出力は、HDMI入力が4K60か1080p60のとき(ローランドの案内)。ほかの解像度では出ないことがある",
+  "HDMI入力は同時に1系統だけ。切り替えで映像が途切れる",
+  "SwitchとSwitch 2のUSBオーディオは非対応"
+ ],
+ "good_ja": "PS5のチャットとゲーム音を分けて調整し、映像の取り込みも1台で済ませたい人",
+ "unsure_ja": [
+  "VRRを通せるか(仕様に記載なし)",
+  "PS4で使えるか",
+  "端子の前面・背面の位置"
+ ],
+ "basis": "official",
+ "url": "https://www.roland.com/jp/products/bridge_cast_x/",
+ "sources": [
+  "https://www.roland.com/jp/products/bridge_cast_x/",
+  "https://www.roland.com/jp/products/bridge_cast_x/specifications/",
+  "https://support.roland.com/hc/en-us/articles/21956910503195-BRIDGE-CAST-X-Streaming-games-PS5-Switch-Xbox-on-your-computer",
+  "https://support.roland.com/hc/en-us/articles/21985871766171-BRIDGE-CAST-X-Can-I-individually-mix-the-sounds-of-the-voice-chat-and-the-game-on-the-PlayStation-5",
+  "https://support.roland.com/hc/en-us/articles/22050408355995-BRIDGE-CAST-X-How-to-listen-to-the-audio-from-your-Windows-computer-or-game-console-on-the-BRIDGE-CAST-X-in-virtual-surround-sound",
+  "https://support.roland.com/hc/en-us/articles/40142827440283-BRIDGE-CAST-Which-game-consoles-support-USB-audio-input-output-with-this-unit",
+  "https://www.roland.com/jp/support/by_product/bridge_cast_x/updates_drivers/ee518cda-d94c-447b-b2ff-bfb6c6192d93/",
+  "https://www.e-earphone.jp/products/424935",
+  "https://www.shimamura.co.jp/update/dtm-recording/2024/01/dl-154047/"
+ ],
+ "call": {
+  "ph": {
+   "ps5": [
+    "usb",
+    "hw"
+   ],
+   "xbox": [
+    "usb",
+    "hw"
+   ],
+   "switch": [
+    "usb",
+    "hw"
+   ],
+   "switch2": [
+    "usb",
+    "hw"
+   ]
+  },
+  "pc": {
+   "ps5": [
+    "usb",
+    "hw"
+   ],
+   "xbox": [
+    "usb",
+    "hw"
+   ],
+   "switch": [
+    "usb",
+    "hw"
+   ],
+   "switch2": [
+    "usb",
+    "hw"
+   ]
+  }
+ }
+},
+{
+ "id": "roland-bridge-cast-one",
+ "brand": "Roland",
+ "name": "BRIDGE CAST ONE",
+ "q": "Roland BRIDGE CAST ONE BRC-ONE",
+ "kind": "stream",
+ "release": 2024,
+ "status": "current",
+ "status_ja": "ローランド日本の製品ページに掲載、国内販売店も販売中(2026-12に確認)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 29700,
+  "usd": null,
+  "src": "e☆イヤホン 税込 2026-12"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": true,
+   "eq": true,
+   "need_ja": "専用ドライバー",
+   "note_ja": "USB切替スイッチは「PC」。",
+   "src": "https://www.roland.com/jp/products/bridge_cast_one/",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": true,
+   "need_ja": "専用ドライバー",
+   "note_ja": null,
+   "src": "https://www.roland.com/jp/products/bridge_cast_one/",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": false,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "USB切替スイッチを「CONSOLE」にする。PS5は使える音声の形式に制限があるとローランドが注記。ゲーム機の音は「CONSOLE」という1つの入力に入る。バーチャルサラウンドはゲーム機のUSBでは使えない。",
+   "src": "https://support.roland.com/hc/en-us/articles/11503857304475-BRIDGE-CAST-ONE-Which-game-consoles-support-USB-audio-input-output-with-this-unit",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "ローランドの対応表(PS5・Switch・Switch 2・Xbox)にPS4は載っていない。",
+   "src": "https://support.roland.com/hc/en-us/articles/40142827440283-BRIDGE-CAST-Which-game-consoles-support-USB-audio-input-output-with-this-unit",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "3.5mmケーブル",
+   "note_ja": "USBオーディオは非対応。AUX(4極)につなぐとローランドが案内。",
+   "src": "https://support.roland.com/hc/en-us/articles/11503857304475-BRIDGE-CAST-ONE-Which-game-consoles-support-USB-audio-input-output-with-this-unit",
+   "ways": [
+    {
+     "k": "C"
+    }
+   ]
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": false,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "USB切替スイッチを「CONSOLE」にする。ゲーム機の音は「CONSOLE」という1つの入力に入る。バーチャルサラウンドはゲーム機のUSBでは使えない。",
+   "src": "https://support.roland.com/hc/en-us/articles/11503857304475-BRIDGE-CAST-ONE-Which-game-consoles-support-USB-audio-input-output-with-this-unit",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": false,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "USB切替スイッチを「CONSOLE」にする。対応は2025年10月時点の表で確認。ゲーム機の音は「CONSOLE」という1つの入力に入る。バーチャルサラウンドはゲーム機のUSBでは使えない。",
+   "src": "https://support.roland.com/hc/en-us/articles/11503857304475-BRIDGE-CAST-ONE-Which-game-consoles-support-USB-audio-input-output-with-this-unit",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mobile": {
+   "ok": "part",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "3.5mm 4極のケーブル",
+   "note_ja": "AUXにつなぐ。3極のケーブルだと声を送れない。",
+   "src": "https://static.roland.com/manuals/bridge_cast_one_v200/en-US/105345675139158539.html",
+   "ways": []
+  }
+ },
+ "balance_ja": "大きなノブ1つで、割り当てた音(チャット、ゲームなど)の音量を変える。音源ごとの設定はアプリ",
+ "eq_ja": "GAME EQ(10バンド)を5つまで保存し、ボタンに割り当て可。編集はアプリ",
+ "eq_onboard": true,
+ "sur_ja": "5.1/7.1chのバーチャルサラウンド(PC接続のときだけ)",
+ "sur_onboard": null,
+ "app": {
+  "name": "BRIDGE CASTアプリ",
+  "os": [
+   "win",
+   "mac"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "Windowsは最大96kHz、Macなどは48kHz(24bit)",
+ "mic_in": [
+  "3.5mm 4極",
+  "XLR"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": "ボイストランスフォーマー、ノイズ抑制、コンプレッサー、EQ、ディエッサー、リバーブ、ローカット",
+ "ports": [
+  {
+   "label": "MIC",
+   "conn": "xlr",
+   "dir": "in",
+   "ja": "XLRマイク(+48V対応)"
+  },
+  {
+   "label": "HEADSET",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット(4極 CTIA)"
+  },
+  {
+   "label": "AUX",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "スマホやコントローラー(4極)"
+  },
+  {
+   "label": "LINE OUT",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "スピーカー"
+  },
+  {
+   "label": "USB",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PCまたはゲーム機(1台)"
+  }
+ ],
+ "stream_out_ja": "配信用の音(STREAM MIX)をUSBでPCへ",
+ "power_ja": "USB給電(5V/900mA)",
+ "size_mm": [
+  111,
+  109,
+  56
+ ],
+ "weight_g": 275,
+ "limits_ja": [
+  "7.1chバーチャルサラウンドはPS5とSwitchでは使えない",
+  "USB切替スイッチは起動時に読まれる。動作中に変えない",
+  "XboxはUSBオーディオ非対応"
+ ],
+ "good_ja": "PC中心で、ときどきPS5やSwitch・Switch 2にもUSBでつなぎたい、小さい機種がほしい人",
+ "unsure_ja": [
+  "PS4で使えるか",
+  "PS5本体のチャットとゲーム音を分けられるか(入力は「CONSOLE」1つ)",
+  "ゲーム機でGAME EQが効くか",
+  "ヘッドホン出力のmW"
+ ],
+ "basis": "official",
+ "url": "https://www.roland.com/jp/products/bridge_cast_one/",
+ "sources": [
+  "https://www.roland.com/jp/products/bridge_cast_one/",
+  "https://www.roland.com/jp/products/bridge_cast_one/specifications/",
+  "https://www.roland.com/jp/news/1107/",
+  "https://support.roland.com/hc/en-us/articles/40142827440283-BRIDGE-CAST-Which-game-consoles-support-USB-audio-input-output-with-this-unit",
+  "https://support.roland.com/hc/en-us/articles/11503857304475-BRIDGE-CAST-ONE-Which-game-consoles-support-USB-audio-input-output-with-this-unit",
+  "https://static.roland.com/manuals/bridge_cast_one_v200/en-US/105345675139158539.html",
+  "https://static.roland.com/manuals/bridge_cast_one/en-US/105377291139163147.html",
+  "https://av.watch.impress.co.jp/docs/news/1624457.html",
+  "https://www.e-earphone.jp/products/496851"
+ ],
+ "call": {
+  "ph": {
+   "ps5": [
+    "aux",
+    "app"
+   ],
+   "switch": [
+    "aux",
+    "app"
+   ],
+   "switch2": [
+    "aux",
+    "app"
+   ]
+  },
+  "pc": {
+   "ps5": [
+    "usb",
+    "app"
+   ],
+   "xbox": [
+    "usb",
+    "app"
+   ],
+   "switch": [
+    "usb",
+    "app"
+   ],
+   "switch2": [
+    "usb",
+    "app"
+   ]
+  }
+ }
+},
+{
+ "id": "elgato-wave-xlr-pro",
+ "brand": "Elgato",
+ "name": "Wave XLR Pro",
+ "q": "Elgato Wave XLR Pro オーディオミキサー",
+ "kind": "stream",
+ "release": 2026,
+ "status": "current",
+ "status_ja": "Elgato日本のストアで「在庫あり」(2026-12に確認)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 59980,
+  "usd": 349.99,
+  "src": "Elgato日本ストア 2026-12(税込の表記は確認できず)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": true,
+   "need_ja": "Windows 11以降、Wave Link 3.0以降",
+   "note_ja": null,
+   "src": "https://help.elgato.com/hc/en-us/articles/47845996538769-Elgato-Wave-XLR-Pro-Technical-Specifications",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": true,
+   "need_ja": "macOS 14.2以降、Wave Link 3.0以降",
+   "note_ja": null,
+   "src": "https://help.elgato.com/hc/en-us/articles/47845996538769-Elgato-Wave-XLR-Pro-Technical-Specifications",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": "USB-C(またはC-A)ケーブル。最初の設定にPCかMac",
+   "note_ja": "背面のUSB AuxとPS5をつなぎ、PS5の音声出力とマイクをWave XLR Proにする。ケーブル1本でゲーム音とチャットが来て、マイクも返せる。ただし両方が同じ「USB Aux」に入るので、PS5のチャットとゲーム音は本体側で分けられない。",
+   "src": "https://www.elgato.com/us/en/explorer/products/wave/how-to-connect-your-console-to-wave-xlr-pro/",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Elgatoの案内にPS4は載っていない。",
+   "src": "https://www.elgato.com/us/en/explorer/products/wave/how-to-connect-your-console-to-wave-xlr-pro/",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "part",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": "4極→3極2本(ヘッドホンとマイク)の変換アダプター(別売)、3.5mmケーブル",
+   "note_ja": "Series X|S。USBは使えない。コントローラーの3.5mm端子から変換アダプターでLine InとLine Outにつなぐ。",
+   "src": "https://www.elgato.com/us/en/explorer/products/wave/how-to-connect-your-console-to-wave-xlr-pro/",
+   "ways": [
+    {
+     "k": "C"
+    }
+   ]
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": "4極→3極2本(ヘッドホンとマイク)の変換アダプター(別売)、3.5mmケーブル",
+   "note_ja": "本体の3.5mm端子から変換アダプターでつなぐ。フォートナイトなど3.5mm端子のボイスチャットに対応したゲームだけ声が届く。スマホアプリを使うゲーム(スプラトゥーン3など)では、この配線で声は送れない。",
+   "src": "https://www.elgato.com/us/en/explorer/products/wave/how-to-connect-your-console-to-wave-xlr-pro/",
+   "ways": [
+    {
+     "k": "D"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": "4極→3極2本(ヘッドホンとマイク)の変換アダプター(別売)、3.5mmケーブル",
+   "note_ja": "3.5mm端子にヘッドセットをつなぐ形で、ゲームチャットのマイクとして使える。",
+   "src": "https://www.elgato.com/us/en/explorer/products/wave/how-to-connect-your-console-to-wave-xlr-pro/",
+   "ways": [
+    {
+     "k": "D"
+    }
+   ]
+  },
+  "mobile": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "USB Auxにつなぐ(ドライバー不要とElgatoが説明)。",
+   "src": "https://www.elgato.com/us/en/explorer/products/wave/wave-xlr-pro-give-your-setup-superpowers/",
+   "ways": []
+  }
+ },
+ "balance_ja": "アプリ Wave Linkのミックスごとに音量を決める。本体のつまみの説明は見つからない(Stream Deckで操作可)",
+ "eq_ja": "イコライザーなど8種のエフェクトを本体で処理。設定はアプリ",
+ "eq_onboard": true,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": "Wave Link",
+  "os": [
+   "win",
+   "mac"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 3極",
+  "6.3mm"
+ ],
+ "hp_ohm": "16–600Ω",
+ "hp_power": "最大50mW @16Ω / 最大18mW @600Ω",
+ "gain_ja": "マイク 80dB(デジタル)",
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "48kHz(入力24bit、ヘッドホン32bit)",
+ "mic_in": [
+  "XLR"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": "ローカット、エキスパンダー、Voice Tune、コンプレッサー、EQ、VST",
+ "ports": [
+  {
+   "label": "USB HOST",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PC・Mac"
+  },
+  {
+   "label": "USB AUX",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PS5、2台目のPC、スマホ"
+  },
+  {
+   "label": "XLR 1 / 2",
+   "conn": "xlr",
+   "dir": "in",
+   "ja": "XLRマイク2本(+48V対応)"
+  },
+  {
+   "label": "HEADPHONES 1",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン(6.3mmも)"
+  },
+  {
+   "label": "HEADPHONES 2",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン(6.3mmも)"
+  },
+  {
+   "label": "LINE IN",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "Xbox・Switchの音"
+  },
+  {
+   "label": "LINE OUT",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "Xbox・Switchへ返すマイク"
+  }
+ ],
+ "stream_out_ja": "独立したミックスを5つまで。USB端子が2つあり、2台のPCで同時に使える",
+ "power_ja": "USB給電(5V/900mA)。USB Aux側から給電すればPCを切っても使える",
+ "size_mm": [
+  185,
+  97,
+  37
+ ],
+ "weight_g": 385,
+ "limits_ja": [
+  "マイクはXLRだけ。ヘッドセットのマイクを直接つなぐ端子は仕様表にない",
+  "最初の設定にWindows 11かmacOS 14.2以降のPCが要る",
+  "XboxはUSB接続できない"
+ ],
+ "good_ja": "PS5・Xbox・Switch 2のそれぞれの配線をメーカーの手順どおりに組みたい、XLRマイクを使う人",
+ "unsure_ja": [
+  "PS4で使えるか",
+  "コンソールのゲーム音にかけられるエフェクトの範囲",
+  "LINE端子の位置"
+ ],
+ "basis": "official",
+ "url": "https://www.elgato.com/jp/ja/p/wave-xlr-pro",
+ "sources": [
+  "https://www.elgato.com/us/en/explorer/products/wave/how-to-connect-your-console-to-wave-xlr-pro/",
+  "https://help.elgato.com/hc/en-us/articles/47845996538769-Elgato-Wave-XLR-Pro-Technical-Specifications",
+  "https://www.elgato.com/us/en/explorer/products/wave/wave-xlr-pro-give-your-setup-superpowers/",
+  "https://www.elgato.com/jp/ja/p/wave-xlr-pro",
+  "https://www.elgato.com/us/en/p/wave-xlr-pro",
+  "https://www.elgato.com/us/en/explorer/products/wave/goxlr-vs-wave-xlr-pro-what-you-need-to-know/",
+  "https://pc.watch.impress.co.jp/docs/news/2090455.html"
+ ],
+ "call": {
+  "pc": {
+   "ps5": [
+    "usb",
+    "app"
+   ],
+   "xbox": [
+    "usb",
+    "app"
+   ],
+   "switch": [
+    "usb",
+    "app"
+   ],
+   "switch2": [
+    "usb",
+    "app"
+   ]
+  }
+ }
+},
+{
+ "id": "elgato-wave-xlr-mk2",
+ "brand": "Elgato",
+ "name": "Wave XLR MK.2",
+ "q": "Elgato Wave XLR MK.2",
+ "kind": "stream",
+ "release": 2026,
+ "status": "current",
+ "status_ja": "Elgato日本のストアに価格つきで掲載(2026-12に確認)。旧Wave XLRの後継",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 28980,
+  "usd": null,
+  "src": "Elgato日本ストア 2026-12(税込の表記は確認できず)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": true,
+   "need_ja": "Windows 11以降",
+   "note_ja": null,
+   "src": "https://www.elgato.com/jp/ja/p/wave-xlr",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": true,
+   "need_ja": "macOS 14以降",
+   "note_ja": "Elgatoの日本ページはmacOS 14.2以降、サポートページは「Sonoma 15.0以降」と書いていて食い違う。",
+   "src": "https://www.elgato.com/jp/ja/p/wave-xlr",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "ElgatoのページはWindowsとmacOSだけを挙げ、ゲーム機の記載がない。USBは1つで、ライン入力も光入力もない。",
+   "src": "https://www.elgato.com/jp/ja/p/wave-xlr",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "ElgatoのページはWindowsとmacOSだけを挙げ、ゲーム機の記載がない。USBは1つで、ライン入力も光入力もない。",
+   "src": "https://www.elgato.com/jp/ja/p/wave-xlr",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "ElgatoのページはWindowsとmacOSだけを挙げ、ゲーム機の記載がない。USBは1つで、ライン入力も光入力もない。",
+   "src": "https://www.elgato.com/jp/ja/p/wave-xlr",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "ElgatoのページはWindowsとmacOSだけを挙げ、ゲーム機の記載がない。USBは1つで、ライン入力も光入力もない。",
+   "src": "https://www.elgato.com/jp/ja/p/wave-xlr",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "ElgatoのページはWindowsとmacOSだけを挙げ、ゲーム機の記載がない。USBは1つで、ライン入力も光入力もない。",
+   "src": "https://www.elgato.com/jp/ja/p/wave-xlr",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載なし。",
+   "src": "https://www.elgato.com/jp/ja/p/wave-xlr",
+   "ways": []
+  }
+ },
+ "balance_ja": "アプリ Wave Linkで音源ごとに調整",
+ "eq_ja": "Wave Link",
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": "Wave Link",
+  "os": [
+   "win",
+   "mac"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 3極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": "マイク 80dB",
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "48kHz/24bit",
+ "mic_in": [
+  "XLR"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": "Wave FX(本体で処理)",
+ "ports": [
+  {
+   "label": "USB-C",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PC・Mac"
+  },
+  {
+   "label": "MIC",
+   "conn": "xlr",
+   "dir": "in",
+   "ja": "XLRマイク"
+  },
+  {
+   "label": "HEADPHONES",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電(最大900mA)",
+ "size_mm": [
+  93,
+  118,
+  73
+ ],
+ "weight_g": 320,
+ "limits_ja": [
+  "ゲーム機での使用はメーカーの記載がない。ゲーム機も使うなら、同じElgatoのWave XLR Proに接続手順がある"
+ ],
+ "good_ja": "PCだけで使い、XLRマイクとアプリのミキサーがほしい人",
+ "unsure_ja": [
+  "ゲーム機で使えるか",
+  "ヘッドホン出力のmW",
+  "端子の位置と、寸法の幅・奥行きの順"
+ ],
+ "basis": "official",
+ "url": "https://www.elgato.com/jp/ja/p/wave-xlr",
+ "sources": [
+  "https://www.elgato.com/jp/ja/p/wave-xlr",
+  "https://help.elgato.com/hc/en-us/articles/47845299883281-Elgato-Wave-XLR-MK-2-Technical-Specifications",
+  "https://pc.watch.impress.co.jp/docs/news/2090455.html"
+ ],
+ "call": {}
+},
+{
+ "id": "rode-streamer-x",
+ "brand": "RØDE",
+ "name": "Streamer X",
+ "q": "RODE Streamer X キャプチャー オーディオインターフェース",
+ "kind": "stream",
+ "release": 2023,
+ "status": "current",
+ "status_ja": "RØDEの製品ページに価格つきで掲載(2026-12に確認)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 57200,
+  "usd": 249,
+  "src": "発売時の国内価格(税込)。デジカメ Watch 2023年。USDはRØDE公式 2026-12"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": null,
+   "need_ja": "付属のSuperSpeed USB-CケーブルでUSB1につなぐ",
+   "note_ja": "付属以外のケーブルだと映像が来ないことがある。",
+   "src": "https://help.rode.com/hc/en-us/articles/7095459744143-How-to-Use-the-Streamer-X-with-PlayStation-and-Xbox-Consoles",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": null,
+   "need_ja": "付属のSuperSpeed USB-Cケーブル",
+   "note_ja": null,
+   "src": "https://edge.rode.com//pdf/products/980/Streamer X_Datasheet_V5.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "付属の電源とUSB-Cケーブル。映像を取り込むならHDMIケーブル2本",
+   "note_ja": "PS5前面のUSB-CとStreamer XのUSB2をつなぎ、PS5のマイク入力と音声出力を「Streamer X Secondary」にする。HDMIも同時につなぐとゲーム音が配信に二重で入るため、アプリでUSB2の配信側を下げる。",
+   "src": "https://help.rode.com/hc/en-us/articles/7724606969103-How-to-Connect-the-Streamer-X-to-a-PS5-for-Audio",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "part",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "HDMIケーブル2本",
+   "note_ja": "映像の取り込みは「PlayStation」と案内。PS4のUSBオーディオの説明はない。",
+   "src": "https://help.rode.com/hc/en-us/articles/7095459744143-How-to-Use-the-Streamer-X-with-PlayStation-and-Xbox-Consoles",
+   "ways": [
+    {
+     "k": "H"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "part",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "HDMIケーブル2本",
+   "note_ja": "HDMIで取り込む。パーティーチャットは、PCのXbox Game Barで参加してUSBで流す手順をRØDEが案内(マイクもPC側)。",
+   "src": "https://help.rode.com/hc/en-us/articles/9648723635599-How-to-Connect-Xbox-Party-Chat-to-R%C3%98DECaster-Series-or-Streamer-X-using-Windows",
+   "ways": [
+    {
+     "k": "H"
+    }
+   ]
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "RØDEの案内はPlayStationとXboxだけ。",
+   "src": "https://help.rode.com/hc/en-us/articles/7095459744143-How-to-Use-the-Streamer-X-with-PlayStation-and-Xbox-Consoles",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "RØDEの案内はPlayStationとXboxだけ。",
+   "src": "https://help.rode.com/hc/en-us/articles/7095459744143-How-to-Use-the-Streamer-X-with-PlayStation-and-Xbox-Consoles",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "製品ページではUSB-C 2つを「2台のPCやゲーム機」用と説明。スマホは確認できず。",
+   "src": "https://rode.com/en-us/products/streamer-x",
+   "ways": []
+  }
+ },
+ "balance_ja": "アプリ(RØDECaster App)で入力ごとに調整",
+ "eq_ja": "マイク用のAPHEX / Voice FX",
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": "RØDECaster App / UNIFY",
+  "os": [
+   "win",
+   "mac"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 4極",
+  "6.3mm"
+ ],
+ "hp_ohm": null,
+ "hp_power": "125mW(片ch、負荷の記載なし)",
+ "gain_ja": "マイク 76dB",
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "48kHz/24bit",
+ "mic_in": [
+  "3.5mm 4極",
+  "XLR"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": "APHEX、Voice FX、SMARTパッド",
+ "ports": [
+  {
+   "label": "USB 1",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PC(映像と音声)"
+  },
+  {
+   "label": "USB 2",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PS5、2台目のPC"
+  },
+  {
+   "label": "USB-C(電源)",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "付属の電源"
+  },
+  {
+   "label": "HDMI IN",
+   "conn": "hdmi",
+   "dir": "in",
+   "ja": "ゲーム機"
+  },
+  {
+   "label": "HDMI THRU",
+   "conn": "hdmi",
+   "dir": "out",
+   "ja": "モニター・テレビ"
+  },
+  {
+   "label": "コンボ端子",
+   "conn": "combo",
+   "dir": "in",
+   "ja": "XLRマイク・楽器"
+  },
+  {
+   "label": "ヘッドセット",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット(4極)"
+  },
+  {
+   "label": "ヘッドホン",
+   "conn": "6.3",
+   "dir": "out",
+   "ja": "ヘッドホン"
+  }
+ ],
+ "stream_out_ja": "USB1でPCへ映像(最大4K30、1440p60、1080p120)と音声。USBが2つあり2台で使える",
+ "power_ja": "付属の電源(5V/3A)",
+ "size_mm": [
+  122,
+  144,
+  51
+ ],
+ "weight_g": 380,
+ "limits_ja": [
+  "HDMIのパススルーは4K60 HDR、1440p144 HDR、1080p240 HDRまで。VRR対応と明記",
+  "取り込みは最大4K30",
+  "HDCPが有効だと取り込めない(「HDCP Capture Not Supported」)"
+ ],
+ "good_ja": "PS5の映像取り込みとUSB音声、2台のPCを1台でまとめたい人",
+ "unsure_ja": [
+  "PS5のチャットとゲーム音を分けられるか",
+  "PS4・Switch・Switch 2で音声が使えるか",
+  "端子の前面・背面の位置",
+  "2026年の国内価格"
+ ],
+ "basis": "official",
+ "url": "https://rode.com/en-us/products/streamer-x",
+ "sources": [
+  "https://help.rode.com/hc/en-us/articles/7724606969103-How-to-Connect-the-Streamer-X-to-a-PS5-for-Audio",
+  "https://help.rode.com/hc/en-us/articles/7095459744143-How-to-Use-the-Streamer-X-with-PlayStation-and-Xbox-Consoles",
+  "https://edge.rode.com//pdf/products/980/Streamer X_Datasheet_V5.pdf",
+  "https://rode.com/en-us/products/streamer-x",
+  "https://help.rode.com/hc/en-us/articles/9648723635599-How-to-Connect-Xbox-Party-Chat-to-R%C3%98DECaster-Series-or-Streamer-X-using-Windows",
+  "https://help.rode.com/hc/en-us/articles/8737882946575-What-Video-Resolutions-are-compatible-with-the-Streamer-X",
+  "https://dc.watch.impress.co.jp/docs/news/1525789.html"
+ ],
+ "call": {
+  "pc": {
+   "ps5": [
+    "usb",
+    "app"
+   ]
+  }
+ }
+},
+{
+ "id": "rode-rodecaster-duo",
+ "brand": "RØDE",
+ "name": "RØDECaster Duo",
+ "q": "RODE RODECaster Duo",
+ "kind": "stream",
+ "release": 2023,
+ "status": "current",
+ "status_ja": "RØDE米国ストアで販売中(2026-12に確認)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 99000,
+  "usd": 499,
+  "src": "発売時の国内価格(税込)。島村楽器 2023年。USDはRØDE公式 2026-12"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "USB-Cが2つあり、2台のPCやスマホを同時につなげる。",
+   "src": "https://rode.com/en-us/products/rodecaster-duo",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": null,
+   "src": "https://rode.com/en-us/products/rodecaster-duo",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "コントローラーの3.5mm端子とアナログ入力をつなぐケーブル",
+   "note_ja": "USBオーディオとしては使えないとRØDEが明記。コントローラーのヘッドセット端子からアナログ入力へ入れる。",
+   "src": "https://help.rode.com/hc/en-us/articles/10002076322575-Is-the-R%C3%98DECaster-Pro-II-Duo-Compatible-with-Gaming-Consoles",
+   "ways": [
+    {
+     "k": "C"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "コントローラーの3.5mm端子とアナログ入力をつなぐケーブル",
+   "note_ja": "USBオーディオとしては使えないとRØDEが明記。コントローラーのヘッドセット端子からアナログ入力へ入れる。",
+   "src": "https://help.rode.com/hc/en-us/articles/10002076322575-Is-the-R%C3%98DECaster-Pro-II-Duo-Compatible-with-Gaming-Consoles",
+   "ways": [
+    {
+     "k": "C"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "コントローラーの3.5mm端子とアナログ入力をつなぐケーブル",
+   "note_ja": "USBオーディオとしては使えないとRØDEが明記。コントローラーのヘッドセット端子からアナログ入力へ入れる。",
+   "src": "https://help.rode.com/hc/en-us/articles/10002076322575-Is-the-R%C3%98DECaster-Pro-II-Duo-Compatible-with-Gaming-Consoles",
+   "ways": [
+    {
+     "k": "C"
+    }
+   ]
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "RØDEのゲーム機FAQにSwitchは載っていない。",
+   "src": "https://help.rode.com/hc/en-us/articles/10002076322575-Is-the-R%C3%98DECaster-Pro-II-Duo-Compatible-with-Gaming-Consoles",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "RØDEのゲーム機FAQにSwitch 2は載っていない。",
+   "src": "https://help.rode.com/hc/en-us/articles/10002076322575-Is-the-R%C3%98DECaster-Pro-II-Duo-Compatible-with-Gaming-Consoles",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "USBかBluetooth。iPhoneはMFi認証ポート。",
+   "src": "https://rode.com/en-us/products/rodecaster-duo",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体のフェーダー4本と画面上の3本に音源を割り当てて調整",
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": "RØDECaster App",
+  "os": [
+   "win",
+   "mac"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 4極",
+  "6.3mm"
+ ],
+ "hp_ohm": null,
+ "hp_power": "250mW(負荷の記載なし)",
+ "gain_ja": "マイク 0–76dB",
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "48kHz/24bit",
+ "mic_in": [
+  "3.5mm 4極",
+  "XLR"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": "SMARTパッド(効果音など)",
+ "ports": [
+  {
+   "label": "コンボ端子 ×2",
+   "conn": "combo",
+   "dir": "in",
+   "ja": "XLRマイク・楽器・ライン(ゲーム機のコントローラーの音もここ)"
+  },
+  {
+   "label": "USB-C 1",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PC"
+  },
+  {
+   "label": "USB-C 2",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "2台目のPC・スマホ"
+  },
+  {
+   "label": "ヘッドセット",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "ヘッドセット(4極)"
+  },
+  {
+   "label": "ヘッドホン ×2",
+   "conn": "6.3",
+   "dir": "out",
+   "ja": "ヘッドホン"
+  },
+  {
+   "label": "ライン出力 ×2",
+   "conn": "6.3",
+   "dir": "out",
+   "ja": "スピーカー"
+  }
+ ],
+ "stream_out_ja": "USB-C 2系統で別々の音を出せる(mix-minus対応)。本体でmicroSD録音",
+ "power_ja": "USB PD(9V/3A)",
+ "size_mm": [
+  225,
+  235,
+  76
+ ],
+ "weight_g": 1131,
+ "limits_ja": [
+  "PS5・PS4・Xbox Series X|S・Xbox OneでUSBオーディオとして認識されない(ゲーム機側の制限とRØDEが説明)"
+ ],
+ "good_ja": "PC2台やスマホの音をまとめる配信・収録が中心で、ゲーム機はおまけの人",
+ "unsure_ja": [
+  "ゲーム機のチャットへマイクを返せるか",
+  "ヘッドホン出力の負荷(Ω)",
+  "端子の前面・背面の位置",
+  "マイクエフェクトの詳細"
+ ],
+ "basis": "official",
+ "url": "https://rode.com/en-us/products/rodecaster-duo",
+ "sources": [
+  "https://help.rode.com/hc/en-us/articles/10002076322575-Is-the-R%C3%98DECaster-Pro-II-Duo-Compatible-with-Gaming-Consoles",
+  "https://rode.com/en-us/products/rodecaster-duo",
+  "https://edge.rode.com/pdf/products/1187/RODECaster_Duo_ds_V03.pdf",
+  "https://help.rode.com/hc/en-us/articles/9648723635599-How-to-Connect-Xbox-Party-Chat-to-R%C3%98DECaster-Series-or-Streamer-X-using-Windows",
+  "https://www.shimamura.co.jp/update/dtm-recording/2023/10/dl-152025/"
+ ],
+ "call": {
+  "ph": {
+   "ps5": [
+    "bt",
+    "hw"
+   ],
+   "ps4": [
+    "bt",
+    "hw"
+   ],
+   "xbox": [
+    "bt",
+    "hw"
+   ]
+  },
+  "pc": {
+   "ps5": [
+    "usb",
+    "hw"
+   ],
+   "ps4": [
+    "usb",
+    "hw"
+   ],
+   "xbox": [
+    "usb",
+    "hw"
+   ]
+  }
+ }
+},
+{
+ "id": "avermedia-ax310",
+ "brand": "AVerMedia",
+ "name": "Live Streamer AX310(NEXUS)",
+ "q": "AVerMedia Live Streamer AX310",
+ "kind": "stream",
+ "release": 2021,
+ "status": "current",
+ "status_ja": "AVerMediaの製品ページに掲載、設定ソフトも更新中(2026-12に確認)。国内在庫は未確認",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 39600,
+  "usd": null,
+  "src": "発売時の店頭予想価格(前後)。AV Watch 2021年"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": true,
+   "need_ja": "専用ドライバー、付属の12V電源",
+   "note_ja": "PCの音はSYSTEM・GAME・CHATの3チャンネルに分かれる。",
+   "src": "https://storage.avermedia.com/web_release_www/AX310/AX310_QG.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": true,
+   "need_ja": "専用ドライバー、付属の12V電源",
+   "note_ja": "macOS 27まで。macOS 28以降はソフトのサポート終了とメーカーが告知。",
+   "src": "https://www.avermedia.com/product-detail/AX310",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": false,
+   "eq": null,
+   "need_ja": "HDMI→光デジタルの変換器(別売)、光ケーブル(別売)",
+   "note_ja": "PS5には光端子がないため変換器が要る。ゲーム機の光デジタル出力はステレオ(リニアPCM)にする。5.1/7.1chや圧縮音声は音がおかしくなる。",
+   "src": "https://storage.avermedia.com/web_release_www/AX310/NEXUS_User_Manual_210518.pdf",
+   "ways": [
+    {
+     "k": "O",
+     "ad": true
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": false,
+   "eq": null,
+   "need_ja": "光ケーブル(別売)",
+   "note_ja": "PS4の名指しはない。光デジタル出力のあるゲーム機はCONSOLE端子につなぐ、という説明。ゲーム機の光デジタル出力はステレオ(リニアPCM)にする。5.1/7.1chや圧縮音声は音がおかしくなる。",
+   "src": "https://storage.avermedia.com/web_release_www/AX310/AX310_QG.pdf",
+   "ways": [
+    {
+     "k": "O"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": false,
+   "eq": null,
+   "need_ja": "Series X|SはHDMI→光デジタルの変換器(別売)、光ケーブル(別売)",
+   "note_ja": "ゲーム機の光デジタル出力はステレオ(リニアPCM)にする。5.1/7.1chや圧縮音声は音がおかしくなる。",
+   "src": "https://storage.avermedia.com/web_release_www/AX310/NEXUS_User_Manual_210518.pdf",
+   "ways": [
+    {
+     "k": "O"
+    }
+   ]
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": false,
+   "eq": null,
+   "need_ja": "光ケーブル(別売)。光を取り出す方法は要確認",
+   "note_ja": "メーカーがSwitchの接続を案内。ゲーム機の光デジタル出力はステレオ(リニアPCM)にする。5.1/7.1chや圧縮音声は音がおかしくなる。",
+   "src": "https://storage.avermedia.com/web_release_www/AX310/NEXUS_User_Manual_210518.pdf",
+   "ways": [
+    {
+     "k": "O",
+     "ad": true
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Switch 2の説明は見つからない。",
+   "src": "https://www.avermedia.com/product-detail/AX310",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "3.5mmケーブル",
+   "note_ja": "LINE INは音の入力だけ。",
+   "src": "https://storage.avermedia.com/web_release_www/AX310/AX310_QG.pdf",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体の6つのつまみ(MIC、LINE IN、CONSOLE、SYSTEM、GAME、CHAT)で別々に調整。押すとミュート",
+ "eq_ja": "マイク用のイコライザー",
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": "Creator Central",
+  "os": [
+   "win",
+   "mac"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 3極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "最大96kHz/24bit",
+ "mic_in": [
+  "XLR"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": "ノイズゲート、リバーブ、コンプレッサー、EQ",
+ "ports": [
+  {
+   "label": "PHONES",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン"
+  },
+  {
+   "label": "LINE OUT",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "スピーカー・2台目のPC"
+  },
+  {
+   "label": "MIC",
+   "conn": "combo",
+   "dir": "in",
+   "ja": "XLR / 6.3mmのマイク"
+  },
+  {
+   "label": "LINE IN",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "音楽プレーヤーなど"
+  },
+  {
+   "label": "CONSOLE",
+   "conn": "optical",
+   "dir": "in",
+   "ja": "ゲーム機(光デジタル)"
+  },
+  {
+   "label": "USB",
+   "conn": "usb-b",
+   "dir": "both",
+   "ja": "PC"
+  },
+  {
+   "label": "DC IN",
+   "conn": "dc",
+   "dir": "in",
+   "ja": "付属の12V電源"
+  }
+ ],
+ "stream_out_ja": "自分用と配信用の2つのミックス。LINE OUTで2台目のPCへ",
+ "power_ja": "付属の電源(12V/1.5A)",
+ "size_mm": [
+  217,
+  145,
+  61
+ ],
+ "weight_g": 702,
+ "limits_ja": [
+  "光入力はステレオだけ(5.1ch・7.1ch・圧縮音声は不可)",
+  "PS5・Xbox Series X|SはHDMI→光の変換器が要る",
+  "ゲーム機へ声を返す専用端子はない(光は入力だけ)"
+ ],
+ "good_ja": "PCで配信しながら、ゲーム機の音を光でつないで専用のつまみで調整したい人",
+ "unsure_ja": [
+  "ゲーム機本体のボイスチャットに参加する方法",
+  "PCなしで使えるか",
+  "Switchからの光デジタルの取り出し方",
+  "2026年の国内価格",
+  "ヘッドホン出力のmW"
+ ],
+ "basis": "official",
+ "url": "https://www.avermedia.com/product-detail/AX310",
+ "sources": [
+  "https://www.avermedia.com/product-detail/AX310",
+  "https://storage.avermedia.com/web_release_www/AX310/NEXUS_User_Manual_210518.pdf",
+  "https://www.avermedia.com/support/faq/enGRjGNo",
+  "https://storage.avermedia.com/web_release_www/AX310/AX310_QG.pdf",
+  "https://www.avermedia.com/support/faqs?model_number=AX310",
+  "https://av.watch.impress.co.jp/docs/news/1325381.html"
+ ],
+ "call": {
+  "pc": {
+   "ps5": [
+    "usb",
+    "hw"
+   ],
+   "ps4": [
+    "usb",
+    "hw"
+   ],
+   "xbox": [
+    "usb",
+    "hw"
+   ],
+   "switch": [
+    "usb",
+    "hw"
+   ]
+  }
+ },
+ "short": "AX310"
+},
+{
+ "id": "razer-audio-mixer",
+ "brand": "Razer",
+ "name": "Audio Mixer",
+ "q": "Razer Audio Mixer",
+ "kind": "stream",
+ "release": 2022,
+ "status": "unknown",
+ "status_ja": "Razer日本ストアに掲載はあるが在庫切れ(2026-12に確認)。終了の告知は見つからない",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 32480,
+  "usd": 249.99,
+  "src": "Razer日本ストア 2026-12(在庫切れ)。USDは発売時"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": null,
+   "need_ja": "Windows 10以降、Razer Synapse",
+   "note_ja": "USBハブを使わずPCに直接つなぐ。",
+   "src": "https://razer.com/jp-jp/streaming-accessories/razer-audio-mixer",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "no",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "macOS非対応と明記。",
+   "src": "https://razer.com/jp-jp/streaming-accessories/razer-audio-mixer",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "3.5mmケーブル",
+   "note_ja": "PS5に光端子がないため、ライン入力につなぐとRazerが案内。ゲーム機のボイスチャットへマイクを送る手順は見つからない。",
+   "src": "https://razer.com/jp-jp/streaming-accessories/razer-audio-mixer",
+   "ways": [
+    {
+     "k": "L"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "光ケーブル",
+   "note_ja": "PS4の名指しはない。光デジタル出力のあるゲーム機は光入力へ、という説明。ゲーム機のボイスチャットへマイクを送る手順は見つからない。",
+   "src": "https://www.razer.com/streaming-accessories/razer-audio-mixer",
+   "ways": [
+    {
+     "k": "O"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "3.5mmケーブル",
+   "note_ja": "Series X|Sは光端子がないため、ライン入力につなぐとRazerが案内。ゲーム機のボイスチャットへマイクを送る手順は見つからない。",
+   "src": "https://razer.com/jp-jp/streaming-accessories/razer-audio-mixer",
+   "ways": [
+    {
+     "k": "L"
+    }
+   ]
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Razerのページに記載がない。",
+   "src": "https://razer.com/jp-jp/streaming-accessories/razer-audio-mixer",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Razerのページに記載がない。",
+   "src": "https://razer.com/jp-jp/streaming-accessories/razer-audio-mixer",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載なし。",
+   "src": "https://razer.com/jp-jp/streaming-accessories/razer-audio-mixer",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体のフェーダー4本に音(マイク、ゲーム、チャットなど)を割り当てて調整",
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": "Razer Synapse",
+  "os": [
+   "win"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 3極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": "マイク -12〜39.7dB",
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm 3極",
+  "XLR"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": "ボイスチェンジャー、リバーブ、ピー音(ソフトで処理)",
+ "ports": [
+  {
+   "label": "XLR / 6.35mm",
+   "conn": "combo",
+   "dir": "in",
+   "ja": "XLRマイク(+48V対応)"
+  },
+  {
+   "label": "LINE IN",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "PS5・Xbox Series X|Sの音、2台目のPC"
+  },
+  {
+   "label": "MIC",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "ヘッドセットのマイク"
+  },
+  {
+   "label": "HEADPHONE",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン"
+  },
+  {
+   "label": "LINE OUT",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "2台目のPC"
+  },
+  {
+   "label": "OPTICAL IN",
+   "conn": "optical",
+   "dir": "in",
+   "ja": "光端子のあるゲーム機"
+  },
+  {
+   "label": "USB-C",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PC"
+  }
+ ],
+ "stream_out_ja": "LINE OUTで2台目のPCへ",
+ "power_ja": "USB(PC)",
+ "size_mm": [
+  115,
+  155,
+  55.3
+ ],
+ "weight_g": 468,
+ "limits_ja": [
+  "Windows専用",
+  "4極のヘッドセットは、マイクとヘッドホンに分ける分岐ケーブルが要る",
+  "3.5mm入力のマイクではノイズゲートが使えない"
+ ],
+ "good_ja": "Windowsの配信PCに、ゲーム機の音も足したい人(声はPCのDiscordで話す前提)",
+ "unsure_ja": [
+  "PCなしで使えるか",
+  "ゲーム機の音を割り当てるフェーダー",
+  "端子の前面・背面の位置",
+  "サンプリング周波数",
+  "SwitchとSwitch 2の対応"
+ ],
+ "basis": "official",
+ "url": "https://razer.com/jp-jp/streaming-accessories/razer-audio-mixer",
+ "sources": [
+  "https://www.razer.com/streaming-accessories/razer-audio-mixer",
+  "https://razer.com/jp-jp/streaming-accessories/razer-audio-mixer",
+  "https://mysupport.razer.com/app/answers/detail/a_id/5929/kw/mic",
+  "https://www.razer.com/jp-jp/streaming-accessories/razer-audio-mixer/RZ19-03860100-R3M1",
+  "https://pc.watch.impress.co.jp/docs/news/1394580.html"
+ ],
+ "call": {
+  "pc": {
+   "ps5": [
+    "usb",
+    null
+   ],
+   "ps4": [
+    "usb",
+    null
+   ],
+   "xbox": [
+    "usb",
+    null
+   ]
+  }
+ },
+ "short": "Razer Audio Mixer"
+},
+{
+ "id": "tchelicon-goxlr",
+ "brand": "TC-Helicon",
+ "name": "GoXLR",
+ "q": "TC-Helicon GoXLR",
+ "kind": "stream",
+ "release": null,
+ "status": "ended",
+ "status_ja": "生産・サポート終了とElgatoのページが説明(他社の情報。TC-Heliconの告知は読めなかった)",
+ "successor": null,
+ "jp": "import",
+ "price": {
+  "yen": null,
+  "usd": null,
+  "src": null
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": true,
+   "need_ja": "Windows、GoXLRアプリ",
+   "note_ja": "説明書の対応OSはWindows 7/8/10。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR_QuickStartupGuide.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "no",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書の対応OSはWindowsだけ。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR_QuickStartupGuide.pdf",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書の光入力は「PlayStation用」とあるが、光端子のないPS5のつなぎ方は書かれていない。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR_QuickStartupGuide.pdf",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "光ケーブル",
+   "note_ja": "光入力は「PlayStationとXbox用」と説明書にある。光デジタル出力のある機種だけで、PS5とXbox Series X|Sのつなぎ方は書かれていない。声をゲーム機へ返す端子の説明もない。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR_QuickStartupGuide.pdf",
+   "ways": [
+    {
+     "k": "O"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "光ケーブル",
+   "note_ja": "光入力は「PlayStationとXbox用」と説明書にある。光デジタル出力のある機種だけで、PS5とXbox Series X|Sのつなぎ方は書かれていない。声をゲーム機へ返す端子の説明もない。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR_QuickStartupGuide.pdf",
+   "ways": [
+    {
+     "k": "O",
+     "sub": "one"
+    }
+   ]
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載なし。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR_QuickStartupGuide.pdf",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載なし。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR_QuickStartupGuide.pdf",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "3.5mmケーブル",
+   "note_ja": "LINE INは音の入力だけ。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR_QuickStartupGuide.pdf",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体のフェーダー4本に音(マイク、チャット、ゲームなど)を割り当てて調整",
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": "GoXLR App",
+  "os": [
+   "win"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 3極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "48kHz/24bit",
+ "mic_in": [
+  "3.5mm 3極",
+  "XLR"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "XLR MIC INPUT",
+   "conn": "xlr",
+   "dir": "in",
+   "ja": "XLRマイク"
+  },
+  {
+   "label": "LINE IN",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "スマホ・タブレット・PCの音"
+  },
+  {
+   "label": "LINE OUT",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "配信PC・スピーカー"
+  },
+  {
+   "label": "USB",
+   "conn": "usb-b",
+   "dir": "both",
+   "ja": "PC"
+  },
+  {
+   "label": "OPTICAL",
+   "conn": "optical",
+   "dir": "in",
+   "ja": "ゲーム機(光デジタル)"
+  },
+  {
+   "label": "MIC",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "ヘッドセットのマイク(ピンク)"
+  },
+  {
+   "label": "PHONES",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン(緑)"
+  },
+  {
+   "label": "DC IN",
+   "conn": "dc",
+   "dir": "in",
+   "ja": "付属の12V電源"
+  }
+ ],
+ "stream_out_ja": "LINE OUTで配信用PCへ",
+ "power_ja": "付属の12V電源",
+ "size_mm": [
+  285,
+  174,
+  82
+ ],
+ "weight_g": 1550,
+ "limits_ja": [
+  "操作にWindowsのアプリが必須",
+  "ソフトの更新やサポートは期待できない",
+  "USB 3.x端子だと音が途切れることがある(説明書はUSB 2.0を推奨)"
+ ],
+ "good_ja": "Windowsで配信していて、中古や在庫品と承知で買う人",
+ "unsure_ja": [
+  "TC-Helicon公式の終了告知と発売年(公式サイトを読めなかった)",
+  "PS5・Xbox Series X|Sの公式なつなぎ方",
+  "PCなしでゲーム機だけで使えるか",
+  "端子の前面・背面の位置とUSBの形",
+  "国内の価格"
+ ],
+ "basis": "official",
+ "url": null,
+ "sources": [
+  "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR_QuickStartupGuide.pdf",
+  "https://www.elgato.com/us/en/explorer/products/wave/goxlr-vs-wave-xlr-pro-what-you-need-to-know/"
+ ],
+ "call": {
+  "pc": {
+   "ps4": [
+    "usb",
+    null
+   ],
+   "xbox": [
+    "usb",
+    null
+   ]
+  }
+ }
+},
+{
+ "id": "tchelicon-goxlr-mini",
+ "brand": "TC-Helicon",
+ "name": "GoXLR Mini",
+ "q": "TC-Helicon GoXLR Mini",
+ "kind": "stream",
+ "release": null,
+ "status": "ended",
+ "status_ja": "生産・サポート終了とElgatoのページが説明(他社の情報。TC-Heliconの告知は読めなかった)",
+ "successor": null,
+ "jp": "import",
+ "price": {
+  "yen": null,
+  "usd": null,
+  "src": null
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": null,
+   "eq": true,
+   "need_ja": "Windows、GoXLRアプリ",
+   "note_ja": "説明書の対応OSはWindows 7/8/10。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR-MINI_quickStartGuide.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "no",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書の対応OSはWindowsだけ。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR-MINI_quickStartGuide.pdf",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書の光入力は「PlayStation用」とあるが、光端子のないPS5のつなぎ方は書かれていない。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR-MINI_quickStartGuide.pdf",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "光ケーブル",
+   "note_ja": "光入力は「PlayStationとXbox用」と説明書にある。光デジタル出力のある機種だけで、PS5とXbox Series X|Sのつなぎ方は書かれていない。声をゲーム機へ返す端子の説明もない。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR-MINI_quickStartGuide.pdf",
+   "ways": [
+    {
+     "k": "O"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "光ケーブル",
+   "note_ja": "光入力は「PlayStationとXbox用」と説明書にある。光デジタル出力のある機種だけで、PS5とXbox Series X|Sのつなぎ方は書かれていない。声をゲーム機へ返す端子の説明もない。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR-MINI_quickStartGuide.pdf",
+   "ways": [
+    {
+     "k": "O",
+     "sub": "one"
+    }
+   ]
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載なし。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR-MINI_quickStartGuide.pdf",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載なし。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR-MINI_quickStartGuide.pdf",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "3.5mmケーブル",
+   "note_ja": "LINE INは音の入力だけ。",
+   "src": "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR-MINI_quickStartGuide.pdf",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体のフェーダー4本に音(マイク、チャット、ゲームなど)を割り当てて調整",
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": "GoXLR App",
+  "os": [
+   "win"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 3極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "48kHz/24bit",
+ "mic_in": [
+  "3.5mm 3極",
+  "XLR"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "XLR MIC INPUT",
+   "conn": "xlr",
+   "dir": "in",
+   "ja": "XLRマイク"
+  },
+  {
+   "label": "LINE IN",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "スマホ・タブレット・PCの音"
+  },
+  {
+   "label": "LINE OUT",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "配信PC・スピーカー"
+  },
+  {
+   "label": "USB",
+   "conn": "usb-b",
+   "dir": "both",
+   "ja": "PC"
+  },
+  {
+   "label": "OPTICAL",
+   "conn": "optical",
+   "dir": "in",
+   "ja": "ゲーム機(光デジタル)"
+  },
+  {
+   "label": "MIC",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "ヘッドセットのマイク(ピンク)"
+  },
+  {
+   "label": "PHONES",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン(緑)"
+  }
+ ],
+ "stream_out_ja": "LINE OUTで配信用PCへ",
+ "power_ja": "USB給電(5V/0.5A)",
+ "size_mm": [
+  132,
+  168,
+  70
+ ],
+ "weight_g": 680,
+ "limits_ja": [
+  "操作にWindowsのアプリが必須",
+  "ソフトの更新やサポートは期待できない",
+  "USB 3.x端子だと音が途切れることがある(説明書はUSB 2.0を推奨)"
+ ],
+ "good_ja": "Windowsで配信していて、中古や在庫品と承知で買う人",
+ "unsure_ja": [
+  "TC-Helicon公式の終了告知と発売年(公式サイトを読めなかった)",
+  "PS5・Xbox Series X|Sの公式なつなぎ方",
+  "PCなしでゲーム機だけで使えるか",
+  "端子の前面・背面の位置とUSBの形",
+  "国内の価格"
+ ],
+ "basis": "official",
+ "url": null,
+ "sources": [
+  "https://cdn.shopify.com/s/files/1/0559/4195/5744/files/TC-Helicon-GoXLR-MINI_quickStartGuide.pdf",
+  "https://www.elgato.com/us/en/explorer/products/wave/goxlr-vs-wave-xlr-pro-what-you-need-to-know/"
+ ],
+ "call": {
+  "pc": {
+   "ps4": [
+    "usb",
+    null
+   ],
+   "xbox": [
+    "usb",
+    null
+   ]
+  }
+ }
+},
+{
+ "id": "hyperx-audio-mixer",
+ "brand": "HyperX",
+ "name": "Audio Mixer",
+ "q": "HyperX Audio Mixer 73C12AA",
+ "kind": "stream",
+ "release": 2024,
+ "status": "current",
+ "status_ja": "HP米国ストアと国内販売店で販売中(2026-12に確認)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 20700,
+  "usd": 199.99,
+  "src": "e☆イヤホン 税込 2026-12(発売時の希望小売価格は28,000円)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": "ドライバー不要(ASIOは別途)。本体のフェーダーはマイクとライン入力の3本で、PC内のゲーム音とDiscordを分ける機能の記載はない。",
+   "src": "https://row.hyperx.com/products/hyperx-audio-mixer",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": false,
+   "need_ja": null,
+   "note_ja": null,
+   "src": "https://row.hyperx.com/products/hyperx-audio-mixer",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "HyperXのページはPCとMacだけを挙げ、ゲーム機の記載がない。光入力・HDMIもない。",
+   "src": "https://row.hyperx.com/products/hyperx-audio-mixer",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "HyperXのページはPCとMacだけを挙げ、ゲーム機の記載がない。光入力・HDMIもない。",
+   "src": "https://row.hyperx.com/products/hyperx-audio-mixer",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "HyperXのページはPCとMacだけを挙げ、ゲーム機の記載がない。光入力・HDMIもない。",
+   "src": "https://row.hyperx.com/products/hyperx-audio-mixer",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "HyperXのページはPCとMacだけを挙げ、ゲーム機の記載がない。光入力・HDMIもない。",
+   "src": "https://row.hyperx.com/products/hyperx-audio-mixer",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "HyperXのページはPCとMacだけを挙げ、ゲーム機の記載がない。光入力・HDMIもない。",
+   "src": "https://row.hyperx.com/products/hyperx-audio-mixer",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載なし。",
+   "src": "https://row.hyperx.com/products/hyperx-audio-mixer",
+   "ways": []
+  }
+ },
+ "balance_ja": "入力3つ(XLR、3.5mmマイク、ライン)のフェーダーだけ。ゲームとチャットのバランス機能の記載はない",
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": null,
+  "os": []
+ },
+ "hp_out": [
+  "3.5mm 3極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "最大96kHz/24bit",
+ "mic_in": [
+  "3.5mm 3極",
+  "XLR"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "XLR / 6.35mm",
+   "conn": "combo",
+   "dir": "in",
+   "ja": "XLRマイク(+48V対応)"
+  },
+  {
+   "label": "MIC",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "3.5mmマイク"
+  },
+  {
+   "label": "LINE IN",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "外部の音"
+  },
+  {
+   "label": "ヘッドホン",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン"
+  },
+  {
+   "label": "LINE OUT",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "スピーカー"
+  },
+  {
+   "label": "USB-C",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PC・Mac"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": [
+  145,
+  140,
+  59
+ ],
+ "weight_g": 459,
+ "limits_ja": [
+  "ゲーム機対応の記載がメーカーのページにない"
+ ],
+ "good_ja": "PCでマイク2本とライン入力の音量をフェーダーで変えたい人",
+ "unsure_ja": [
+  "ゲーム機で使えるか",
+  "ヘッドホン出力のmWと推奨インピーダンス",
+  "端子の前面・背面の位置",
+  "「HyperX Caster」はマイクアームの名前で、ミキサーの製品名は「HyperX Audio Mixer」"
+ ],
+ "basis": "official",
+ "url": "https://row.hyperx.com/products/hyperx-audio-mixer",
+ "sources": [
+  "https://row.hyperx.com/products/hyperx-audio-mixer",
+  "https://hp.com/us-en/shop/pdp/hyperx-audio-mixer",
+  "https://jp.ext.hp.com/info/newsroom/2024/20240712/",
+  "https://www.e-earphone.jp/products/739607",
+  "https://hyperx.com/blogs/press/hyperx-unveils-first-hyperx-webcam-and-audio-mixer-plus-industry-s-first-toolless-spring-loaded-microphone-and-camera-arm-as-part-of-growing-solutions-lineup-for-gaming-creators-during-hp-imagine-2024",
+  "https://pc.watch.impress.co.jp/docs/news/1608059.html"
+ ],
+ "call": {},
+ "short": "HyperX Audio Mixer"
+},
+{
+ "id": "audiotechnica-at-umx3",
+ "brand": "Audio-Technica",
+ "name": "AT-UMX3",
+ "q": "オーディオテクニカ AT-UMX3",
+ "kind": "stream",
+ "release": 2024,
+ "status": "current",
+ "status_ja": "オーディオテクニカ米国の製品ページに価格つきで掲載(入荷待ちの表示あり、2026-12に確認)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 19800,
+  "usd": 109,
+  "src": "発売時の国内価格(税込)。島村楽器 2024年。USDは米国公式 2026-12"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "ゲーム音とチャットを分けて調整する機能の記載はない。",
+   "src": "https://www.audio-technica.co.jp/document/AT-UMX3/pdf/UM/AT-UMX3-UM-JA.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": null,
+   "src": "https://www.audio-technica.co.jp/document/AT-UMX3/pdf/UM/AT-UMX3-UM-JA.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書の対応機器はPC・スマホ・タブレットだけで、ゲーム機の記載がない。",
+   "src": "https://www.audio-technica.co.jp/document/AT-UMX3/pdf/UM/AT-UMX3-UM-JA.pdf",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書の対応機器はPC・スマホ・タブレットだけで、ゲーム機の記載がない。",
+   "src": "https://www.audio-technica.co.jp/document/AT-UMX3/pdf/UM/AT-UMX3-UM-JA.pdf",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書の対応機器はPC・スマホ・タブレットだけで、ゲーム機の記載がない。",
+   "src": "https://www.audio-technica.co.jp/document/AT-UMX3/pdf/UM/AT-UMX3-UM-JA.pdf",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書の対応機器はPC・スマホ・タブレットだけで、ゲーム機の記載がない。",
+   "src": "https://www.audio-technica.co.jp/document/AT-UMX3/pdf/UM/AT-UMX3-UM-JA.pdf",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "説明書の対応機器はPC・スマホ・タブレットだけで、ゲーム機の記載がない。",
+   "src": "https://www.audio-technica.co.jp/document/AT-UMX3/pdf/UM/AT-UMX3-UM-JA.pdf",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "USB電源(市販)。iPhoneはApple製のLightning - USBカメラアダプタ",
+   "note_ja": "先にスマホをつなぎ、そのあと電源をつなぐ。",
+   "src": "https://www.audio-technica.co.jp/document/AT-UMX3/pdf/UM/AT-UMX3-UM-JA.pdf",
+   "ways": []
+  }
+ },
+ "balance_ja": "マイク、ギター、キーボードの入力ごとのつまみだけ。ゲームとチャットのバランス機能の記載はない",
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": null,
+  "os": []
+ },
+ "hp_out": [
+  "3.5mm 3極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "最大192kHz/24bit",
+ "mic_in": [
+  "XLR"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "ヘッドホン",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン"
+  },
+  {
+   "label": "USB",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PC・スマホ"
+  },
+  {
+   "label": "USB電源",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "市販のUSB電源"
+  },
+  {
+   "label": "GUITAR",
+   "conn": "6.3",
+   "dir": "in",
+   "ja": "ギター"
+  },
+  {
+   "label": "KEYBOARD (L/MONO・R)",
+   "conn": "6.3",
+   "dir": "in",
+   "ja": "キーボードなど"
+  },
+  {
+   "label": "MIC",
+   "conn": "combo",
+   "dir": "in",
+   "ja": "XLRマイク(+48V対応)"
+  }
+ ],
+ "stream_out_ja": "ループバックで、PCの音とマイクを混ぜて配信できる",
+ "power_ja": "USB給電(5V/500mA)",
+ "size_mm": [
+  127,
+  131,
+  44
+ ],
+ "weight_g": 334,
+ "limits_ja": [
+  "ヘッドセットのマイクをつなぐ端子がない",
+  "ゲーム機対応の記載がない"
+ ],
+ "good_ja": "PCやスマホで、マイクと楽器の音を配信に乗せたい人(ミックスアンプの代わりには向かない)",
+ "unsure_ja": [
+  "ゲーム機で使えるか",
+  "ヘッドホン出力のmW",
+  "2026年の国内価格"
+ ],
+ "basis": "official",
+ "url": "https://www.audio-technica.com/en-us/at-umx3",
+ "sources": [
+  "https://www.audio-technica.co.jp/document/AT-UMX3/pdf/UM/AT-UMX3-UM-JA.pdf",
+  "https://www.audio-technica.com/en-us/at-umx3",
+  "https://www.shimamura.co.jp/update/dtm-recording/2024/02/dl-154439/"
+ ],
+ "call": {}
+},
+{
+ "id": "fifine-ampligame-sc3",
+ "brand": "FIFINE",
+ "name": "AmpliGame SC3",
+ "q": "FIFINE AmpliGame SC3 オーディオミキサー",
+ "kind": "stream",
+ "release": null,
+ "status": "current",
+ "status_ja": "FIFINE公式ストアで販売中(2026-12に確認)",
+ "successor": null,
+ "jp": "import",
+ "price": {
+  "yen": null,
+  "usd": 45.04,
+  "src": "FIFINE公式ストア 2026-12(セール。通常52.99ドル)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "ゲーム音とボイスチャットは分けて調整できないとFIFINEが説明。",
+   "src": "https://fifinemicrophone.com/products/fifine-ampligame-sc3-audio-mixer",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "対応の記載がない。",
+   "src": "https://fifinemicrophone.com/products/fifine-ampligame-sc3-audio-mixer",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PS5は「使える」とFIFINEが明記。ゲーム音とボイスチャットは分けて調整できない。",
+   "src": "https://fifinemicrophone.com/products/fifine-ampligame-sc3-audio-mixer",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "製品ページに記載がない。",
+   "src": "https://fifinemicrophone.com/products/fifine-ampligame-sc3-audio-mixer",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "no",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "USB機器を認めないXbox側の制限で使えないとFIFINEが明記。",
+   "src": "https://fifinemicrophone.com/products/fifine-ampligame-sc3-audio-mixer",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "製品ページに記載がない。",
+   "src": "https://fifinemicrophone.com/products/fifine-ampligame-sc3-audio-mixer",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "製品ページに記載がない。",
+   "src": "https://fifinemicrophone.com/products/fifine-ampligame-sc3-audio-mixer",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "3.5mmケーブル",
+   "note_ja": "LINE INにつなぐ(音の入力だけ)。",
+   "src": "https://fifinemicrophone.com/products/fifine-ampligame-sc3-audio-mixer",
+   "ways": []
+  }
+ },
+ "balance_ja": "なし。フェーダーは入力と出力の音量で、ゲームとチャットは分けられない",
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": null,
+  "os": []
+ },
+ "hp_out": [
+  "3.5mm 3極"
+ ],
+ "hp_ohm": "16–64Ω",
+ "hp_power": "15mW @32Ω",
+ "gain_ja": "マイク 50dB",
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "最大48kHz",
+ "mic_in": [
+  "3.5mm 4極",
+  "XLR"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": "ボイスチェンジ6種、オートチューン12種、パッド4つ",
+ "ports": [
+  {
+   "label": "USB-C",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PC・PS5"
+  },
+  {
+   "label": "MIC",
+   "conn": "combo",
+   "dir": "in",
+   "ja": "XLR / TRSのマイク(+48V対応)"
+  },
+  {
+   "label": "ヘッドセット",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "3.5mmヘッドセット"
+  },
+  {
+   "label": "LINE IN",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "スマホ・2台目のPC"
+  },
+  {
+   "label": "LINE OUT",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "録音機器・アンプ"
+  },
+  {
+   "label": "ヘッドホン",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電(5V/500mA)",
+ "size_mm": null,
+ "weight_g": null,
+ "limits_ja": [
+  "ゲーム音とボイスチャットのバランスは取れない",
+  "Xbox非対応",
+  "2台のPCでの配信はすすめないとFIFINEが説明",
+  "FIFINE Genie(設定ソフト)に非対応",
+  "16Ω未満の高感度イヤホンはノイズが聞こえることがある"
+ ],
+ "good_ja": "PCかPS5で、マイクのボイスチェンジやパッドを安く試したい人(音のバランス調整が目的なら不向き)",
+ "unsure_ja": [
+  "PS5の設定手順の詳細",
+  "SwitchとPS4の対応",
+  "寸法・重さ",
+  "ヘッドセット端子の極数",
+  "発売年",
+  "国内の公式価格"
+ ],
+ "basis": "official",
+ "url": "https://fifinemicrophone.com/products/fifine-ampligame-sc3-audio-mixer",
+ "sources": [
+  "https://fifinemicrophone.com/products/fifine-ampligame-sc3-audio-mixer",
+  "https://fifinemicrophone.com/blogs/news/which-audio-mixer-should-you-get-fifine-sc8-vs-sc3"
+ ],
+ "call": {}
+},
+{
+ "id": "fifine-ampligame-sc8",
+ "brand": "FIFINE",
+ "name": "AmpliGame SC8",
+ "q": "FIFINE AmpliGame SC8 ゲーミングミキサー",
+ "kind": "mixamp",
+ "release": null,
+ "status": "current",
+ "status_ja": "FIFINEの日本向けストアで販売中(2026-12に確認)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 12799,
+  "usd": 59.49,
+  "src": "FIFINE公式の日本向けストア 2026-12(通常価格。セール時は11,900円から)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": true,
+   "mic": true,
+   "bal": true,
+   "sur": true,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "背面のスイッチを「PC」にし、メインの出力とチャットアプリの出力を別のデバイスに分ける。",
+   "src": "https://fifinemicrophone.com/en-jp/products/fifine-ampligame-sc8-audio-mixer",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "対応の記載が見つからない。",
+   "src": "https://fifinemicrophone.com/en-jp/products/fifine-ampligame-sc8-audio-mixer",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "FIFINEはPS5対応と明記。ただし背面スイッチの説明が食い違う。製品ページは「PS4側」、サポート記事は「PC側(PS4側はPS4専用)」。",
+   "src": "https://intercom.help/fifine/en/articles/13238131-device-compatibility-of-fifine-sc8",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": true,
+   "sur": null,
+   "eq": null,
+   "need_ja": "光ケーブルが要るかは要確認",
+   "note_ja": "背面のスイッチを「PS4」にする。ゲームとチャットのバランス設定の動画を案内。",
+   "src": "https://fifinemicrophone.com/products/fifine-ampligame-sc8-audio-mixer",
+   "ways": [
+    {
+     "k": "UO"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "part",
+   "game": true,
+   "vc": false,
+   "mic": false,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": "光ケーブル。光端子のないSeries X|Sは変換器が要る可能性",
+   "note_ja": "USBでは使えない。光入力から音を聞くだけならできるとFIFINEが説明。",
+   "src": "https://intercom.help/fifine/en/articles/13238131-device-compatibility-of-fifine-sc8",
+   "ways": [
+    {
+     "k": "O"
+    }
+   ]
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載なし。",
+   "src": "https://fifinemicrophone.com/products/fifine-ampligame-sc8-audio-mixer",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載なし。",
+   "src": "https://fifinemicrophone.com/products/fifine-ampligame-sc8-audio-mixer",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": "USB-C OTG",
+   "note_ja": null,
+   "src": "https://fifinemicrophone.com/en-jp/products/fifine-ampligame-sc8-audio-mixer",
+   "ways": []
+  }
+ },
+ "balance_ja": "本体の「Game/Chat Balance」ダイヤルで比率を変える",
+ "eq_ja": "Surround / Music / Gameの3モード。細かいEQはアプリ",
+ "eq_onboard": true,
+ "sur_ja": "バーチャル7.1ch(本体のボタン)",
+ "sur_onboard": true,
+ "app": {
+  "name": "fifine Genie",
+  "os": [
+   "win"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 3極"
+ ],
+ "hp_ohm": null,
+ "hp_power": "38mW @32Ω",
+ "gain_ja": "マイク 50dB",
+ "dac_ja": null,
+ "snr_db": 93,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm 4極",
+  "XLR"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": "ボイスチェンジャー(ロボット、悪魔、メガホン)",
+ "ports": [
+  {
+   "label": "USB-C",
+   "conn": "usb-c",
+   "dir": "both",
+   "ja": "PC・PlayStation・スマホ"
+  },
+  {
+   "label": "OPTICAL IN",
+   "conn": "optical",
+   "dir": "in",
+   "ja": "ゲーム機・テレビ(非圧縮の音声)"
+  },
+  {
+   "label": "MIC",
+   "conn": "combo",
+   "dir": "in",
+   "ja": "XLR / 6.35mmのマイク(+48V対応)"
+  },
+  {
+   "label": "ヘッドセット",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "3.5mmヘッドセット"
+  },
+  {
+   "label": "ヘッドホン",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン"
+  },
+  {
+   "label": "AUX IN",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "音楽などの音"
+  },
+  {
+   "label": "LINE OUT",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "2台目のPCなど"
+  }
+ ],
+ "stream_out_ja": "LINE OUT。USBは混ぜた音だけを出すため、2台のPCでの配信はすすめないとFIFINEが説明",
+ "power_ja": "USB給電",
+ "size_mm": null,
+ "weight_g": null,
+ "limits_ja": [
+  "Xboxでは音を聞くだけ(マイクは使えない)",
+  "PS5の切替スイッチの向きが、製品ページとサポート記事で違う。どちらが正しいかは未確認",
+  "光入力は非圧縮だけ"
+ ],
+ "good_ja": "PCやPS4で、ゲーム音とチャットのバランスをダイヤルで変えたい、予算を抑えたい人",
+ "unsure_ja": [
+  "PS5でGame/Chat Balanceダイヤルが効くか",
+  "PS4の正確な配線",
+  "SwitchとSwitch 2",
+  "寸法・重さ",
+  "端子の前面・背面の位置",
+  "fifine Genieの対応OS",
+  "発売年"
+ ],
+ "basis": "official",
+ "url": "https://fifinemicrophone.com/en-jp/products/fifine-ampligame-sc8-audio-mixer",
+ "sources": [
+  "https://fifinemicrophone.com/products/fifine-ampligame-sc8-audio-mixer",
+  "https://fifinemicrophone.com/en-jp/products/fifine-ampligame-sc8-audio-mixer",
+  "https://intercom.help/fifine/en/articles/13238131-device-compatibility-of-fifine-sc8",
+  "https://fifinemicrophone.com/blogs/news/which-audio-mixer-should-you-get-fifine-sc8-vs-sc3"
+ ],
+ "call": {}
+}
+]

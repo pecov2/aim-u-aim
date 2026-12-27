@@ -1,0 +1,3443 @@
+[
+{
+ "id": "fosi-k7",
+ "brand": "Fosi Audio",
+ "name": "K7",
+ "q": "Fosi Audio K7 ゲーミングDAC",
+ "kind": "dac",
+ "release": null,
+ "status": "current",
+ "status_ja": "公式ストアと e☆イヤホンで販売中(2026-12確認)",
+ "successor": null,
+ "jp": "retail",
+ "price": {
+  "yen": 33540,
+  "usd": 199.99,
+  "src": "e☆イヤホン 2026-12(公式ストアは199.99ドル)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "マイクを使うときはUAC1.0。UAC2.0(高音質側)にするとマイクは使えない。Windowsはドライバーが必要",
+   "src": "https://support.fosiaudio.com/products/k7",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "macOSはドライバー不要。マイクの動作は書かれていない",
+   "src": "https://fosiaudio.com/pages/fosi-audio-k7-dac-amp/fosiaudioglobal",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "本体をUAC1.0モードにする。マイクはUSB入力+UAC1.0のときだけ使える。光・同軸・Bluetooth入力ではマイクが使えない。PS5はUAC2.0に対応しない",
+   "src": "https://support.fosiaudio.com/products/k7",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "本体をUAC1.0モードにする。マイクはUSB入力+UAC1.0のときだけ使える。光・同軸・Bluetooth入力ではマイクが使えない",
+   "src": "https://support.fosiaudio.com/products/k7",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "対応機種にXboxの記載がない",
+   "src": "https://fosiaudio.com/ja/products/k7-dac-headphone-amp",
+   "ways": []
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "UAC1.0モードにする。Switchでマイクが使えるかは明記されていない",
+   "src": "https://support.fosiaudio.com/products/k7",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "公式ページにSwitch 2の記載あり。UAC1.0モードにする。マイクが使えるかは明記されていない",
+   "src": "https://fosiaudio.com/ja/products/k7-dac-headphone-amp",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mobile": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Bluetooth入力はあるが、スマホの対応表は見つからない。Bluetoothではマイクが使えない",
+   "src": "https://support.fosiaudio.com/products/k7",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない",
+ "eq_ja": "本体のつまみで低音・高音。ゲーム向けプリセット、バイパスあり",
+ "eq_onboard": true,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm 3極",
+  "4.4mm"
+ ],
+ "hp_ohm": "16–300Ω",
+ "hp_power": "4.4mm: 2100mW+2100mW @32Ω / 3.5mm: 600mW+600mW @32Ω",
+ "gain_ja": null,
+ "dac_ja": "AKM AK4493SEQ",
+ "snr_db": 121,
+ "rate_ja": "USB 最大384kHz/32bit・DSD256(UAC2.0時)。マイクは48kHz/16bit",
+ "mic_in": [
+  "3.5mm(マイク専用)"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": "ノイズ低減、マイク音量つまみ、ワンタッチのミュート。マイクの返しはWindowsの「このデバイスを聴く」で行う案内",
+ "ports": [
+  {
+   "label": "USB-C",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "PC・PS5・Switch"
+  },
+  {
+   "label": "OPT",
+   "conn": "optical",
+   "dir": "in",
+   "ja": "光デジタル(マイクは使えない)"
+  },
+  {
+   "label": "COAX",
+   "conn": "rca",
+   "dir": "in",
+   "ja": "同軸デジタル(マイクは使えない)"
+  },
+  {
+   "label": "MIC",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "マイク"
+  },
+  {
+   "label": "3.5mm",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン"
+  },
+  {
+   "label": "4.4mm",
+   "conn": "4.4",
+   "dir": "out",
+   "ja": "バランス接続のヘッドホン"
+  },
+  {
+   "label": "RCA",
+   "conn": "rca",
+   "dir": "out",
+   "ja": "スピーカー・アンプ"
+  },
+  {
+   "label": "DC 12V",
+   "conn": "dc",
+   "dir": "in",
+   "ja": "付属ACアダプター"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "付属の12V ACアダプター(DC 12V 2A)",
+ "size_mm": [
+  155,
+  95,
+  55
+ ],
+ "weight_g": 530,
+ "limits_ja": [
+  "3.5mm出力は4極ヘッドセットのマイクに対応しない(メーカーFAQ)。4極ヘッドセットは付属のY字ケーブルで音とマイクに分ける",
+  "マイクはUSB入力のUAC1.0モードだけ。UAC2.0・光・同軸・Bluetoothでは使えない",
+  "PS5はUAC2.0に対応しない"
+ ],
+ "good_ja": "PS5とPCを机で使い、4.4mmの有線ヘッドホンも挿したい人向け",
+ "unsure_ja": [
+  "PS5で相手のボイスチャットの音が聞こえるかは明記されていない",
+  "端子の前面・背面の位置は文章で確認できない",
+  "サイズと重量は販売店(Bloom Audio)の表",
+  "発売年"
+ ],
+ "basis": "official",
+ "url": "https://fosiaudio.com/ja/products/k7-dac-headphone-amp",
+ "sources": [
+  "https://fosiaudio.com/ja/products/k7-dac-headphone-amp",
+  "https://support.fosiaudio.com/products/k7",
+  "https://fosiaudio.com/pages/fosi-audio-k7-dac-amp/fosiaudioglobal",
+  "https://fosiaudio.com/it/pages/fosi-audio-k7-gaming-dac-headphone-amp-jp",
+  "https://bloomaudio.com/products/fosi-audio-k7",
+  "https://www.e-earphone.jp/products/694924"
+ ],
+ "call": {}
+},
+{
+ "id": "fosi-c3",
+ "brand": "Fosi Audio",
+ "name": "C3",
+ "q": "Fosi Audio C3 ゲーミングDAC",
+ "kind": "dac",
+ "release": 2026,
+ "status": "current",
+ "status_ja": "公式ストアと e☆イヤホンで販売中(2026-12確認)",
+ "successor": null,
+ "jp": "retail",
+ "price": {
+  "yen": 23800,
+  "usd": 129.99,
+  "src": "e☆イヤホン 2026-12(公式ストアは129.99ドル)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": true,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "足音強調(AI FPS)はUAC1.0のときだけ動く。Windowsは高音質再生用にドライバーがいる",
+   "src": "https://fosiaudio.com/ja/products/c3-gaming-sound-card-dac-amp",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Mac OS X 10.6以降はドライバー不要。マイクの記載なし",
+   "src": "https://fosiaudio.com/ja/products/c3-gaming-sound-card-dac-amp",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "UAC1.0モードで使う。ドライバー不要。ゲーム機でマイクが使えるかは明記されていない",
+   "src": "https://www.e-earphone.jp/products/768990",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PS4の記載がない",
+   "src": "https://fosiaudio.com/ja/products/c3-gaming-sound-card-dac-amp",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "対応機種にXboxの記載がない",
+   "src": "https://fosiaudio.com/ja/products/c3-gaming-sound-card-dac-amp",
+   "ways": []
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "UAC1.0モードで使う。ドライバー不要。ゲーム機でマイクが使えるかは明記されていない",
+   "src": "https://www.e-earphone.jp/products/768990",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "「Switch」とだけ書かれ、Switch 2の明記がない",
+   "src": "https://fosiaudio.com/ja/products/c3-gaming-sound-card-dac-amp",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの記載が見つからない",
+   "src": null,
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない",
+ "eq_ja": "プリセットとPEQ。ブラウザの設定ページ(cc.fosiaudio.com)で調整",
+ "eq_onboard": null,
+ "sur_ja": "7.1空間オーディオ(マルチチャンネル出力に対応したゲーム・映画で動く)。足音を検知して3〜9dB強調する機能",
+ "sur_onboard": true,
+ "app": {
+  "name": "cc.fosiaudio.com(ブラウザ設定)",
+  "os": []
+ },
+ "hp_out": [
+  "3.5mm"
+ ],
+ "hp_ohm": "16–300Ω",
+ "hp_power": "320mW+320mW @32Ω(THD+N<1%)",
+ "gain_ja": null,
+ "dac_ja": "CS43131",
+ "snr_db": 123,
+ "rate_ja": "UAC2.0: 最大384kHz/32bit・DSD256 / UAC1.0: 48kHz/16bit",
+ "mic_in": [
+  "3.5mm(マイク専用)"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": "ノイズ低減(最大40dB)、自分の声の返し",
+ "ports": [
+  {
+   "label": "USB-C",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "PC・PS5・Switch(給電とデータ)"
+  },
+  {
+   "label": "OPT",
+   "conn": "optical",
+   "dir": "in",
+   "ja": "光デジタル"
+  },
+  {
+   "label": "COAX",
+   "conn": "rca",
+   "dir": "in",
+   "ja": "同軸デジタル"
+  },
+  {
+   "label": "MIC",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "マイク"
+  },
+  {
+   "label": "3.5mm",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン"
+  },
+  {
+   "label": "RCA",
+   "conn": "rca",
+   "dir": "out",
+   "ja": "スピーカー"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電(DC 5V)",
+ "size_mm": null,
+ "weight_g": null,
+ "limits_ja": [
+  "足音強調(AI FPS)はUAC1.0モードだけ",
+  "7.1はマルチチャンネル出力に対応したゲームでだけ効く",
+  "ファームウェア更新はGoogle Chromeのみ対応で、UAC2.0モードにして行う"
+ ],
+ "good_ja": "足音強調を本体で処理したい、PC中心でPS5・Switchにもつなぐ人向け",
+ "unsure_ja": [
+  "PS5・Switchでマイク、7.1、足音強調が使えるか",
+  "光入力のときにマイクが使えるか",
+  "端子の位置、サイズ、重量",
+  "マイクの返しは販売店(e☆イヤホン)の記載",
+  "発売月",
+  "ドライバーについてメーカーは「Windowsは必要」、販売店は「不要(UAC1.0)」と書いている"
+ ],
+ "basis": "official",
+ "url": "https://fosiaudio.com/ja/products/c3-gaming-sound-card-dac-amp",
+ "sources": [
+  "https://fosiaudio.com/ja/products/c3-gaming-sound-card-dac-amp",
+  "https://www.e-earphone.jp/products/768990",
+  "https://eu.fosiaudio.com/products/c3-gaming-sound-card-dac-amp",
+  "https://support.fosiaudio.com/products/c3",
+  "https://fosiaudio.com/pages/c3-gaming-sound-card-dac-amp",
+  "https://www.notebookcheck.net/Fosi-Audio-launches-C3-gaming-sound-card-with-footsteps-enhancement-K7-gaming-DAC-AMP.1309460.0.html"
+ ],
+ "call": {}
+},
+{
+ "id": "fosi-k5-pro",
+ "brand": "Fosi Audio",
+ "name": "K5 Pro",
+ "q": "Fosi Audio K5 PRO ゲーミングDAC",
+ "kind": "dac",
+ "release": null,
+ "status": "current",
+ "status_ja": "公式ストアで販売中。サウンドハウスは取り寄せ",
+ "successor": null,
+ "jp": "retail",
+ "price": {
+  "yen": 11699,
+  "usd": 79.99,
+  "src": "サウンドハウス(確認 2026-12。ページの取得日は不明)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "マイクはUSB入力のときだけ。光・同軸では使えない",
+   "src": "https://support.fosiaudio.com/faqs",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "対応機種にMacの記載あり。マイクの動作は書かれていない",
+   "src": "https://support.fosiaudio.com/products/k5-pro",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": "Type-C to Type-Cケーブルで前面のUSB-C端子へ。Type-A側では起動しないとメーカーが案内",
+   "note_ja": "設定→サウンド→音声出力で「Fosi Audio K5PRO」を選び、入力と出力の両方をK5 Proにする。4極ヘッドセットは付属の分岐ケーブルを使う",
+   "src": "https://support.fosiaudio.com/products/k5-pro",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "説明書の対応機種にPS4・PS4 Proあり。マイクの動作は書かれていない",
+   "src": "https://support.fosiaudio.com/products/k5-pro",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "対応機種にXboxの記載がない",
+   "src": "https://support.fosiaudio.com/products/k5-pro",
+   "ways": []
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "説明書の対応機種にSwitchあり。マイクの動作は書かれていない",
+   "src": "https://support.fosiaudio.com/products/k5-pro",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Switch 2の記載がない",
+   "src": "https://support.fosiaudio.com/products/k5-pro",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": "iPhone(Lightning)はUSB-C to LightningのOTGケーブルがいる",
+   "note_ja": "スマホの給電が足りないときは補助電源がいる",
+   "src": "https://support.fosiaudio.com/faqs",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない",
+ "eq_ja": "本体のつまみで低音・高音",
+ "eq_onboard": true,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm"
+ ],
+ "hp_ohm": "16–300Ω",
+ "hp_power": "1000mW @16Ω / 500mW @32Ω / 80mW @300Ω",
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": 110,
+ "rate_ja": "USB 最大96kHz/24bit、光・同軸 最大192kHz/24bit",
+ "mic_in": [
+  "3.5mm(マイク専用)"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "USB-C",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "PC・PS5・Switch"
+  },
+  {
+   "label": "OPT",
+   "conn": "optical",
+   "dir": "in",
+   "ja": "光デジタル(マイクは使えない)"
+  },
+  {
+   "label": "COAX",
+   "conn": "rca",
+   "dir": "in",
+   "ja": "同軸デジタル(マイクは使えない)"
+  },
+  {
+   "label": "MIC",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "マイク"
+  },
+  {
+   "label": "3.5mm",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン"
+  },
+  {
+   "label": "RCA",
+   "conn": "rca",
+   "dir": "out",
+   "ja": "スピーカー"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電(DC 5V)",
+ "size_mm": [
+  112,
+  95,
+  30
+ ],
+ "weight_g": 251,
+ "limits_ja": [
+  "PS5では前面のUSB-CにType-C to Type-Cでつなぐ。Type-A to Type-Cでは起動しない(メーカーFAQ)",
+  "マイクは光・同軸入力では使えない"
+ ],
+ "good_ja": "PS5にマイク込みでつなぐ手順がメーカーFAQにある、1万円台前半の据え置き機がほしい人向け",
+ "unsure_ja": [
+  "PS5で相手のボイスチャットの音が聞こえるかは明記されていない",
+  "返しの設定方法はWindowsの「このデバイスを聴く」の案内で、ゲーム機で使えるかは不明",
+  "端子の前面・背面の位置",
+  "USBの最大対応値は公式ページ内で96kHzと192kHzの両方の記載がある",
+  "発売年"
+ ],
+ "basis": "official",
+ "url": "https://fosiaudio.com/products/fosi-audio-k5-pro-mini-stereo-gaming-dac-audio-for-pc",
+ "sources": [
+  "https://fosiaudio.com/products/fosi-audio-k5-pro-mini-stereo-gaming-dac-audio-for-pc",
+  "https://support.fosiaudio.com/products/k5-pro",
+  "https://support.fosiaudio.com/faqs",
+  "https://www.soundhouse.co.jp/en/products/detail/item/398757/"
+ ],
+ "call": {}
+},
+{
+ "id": "topping-dx1-ii",
+ "brand": "TOPPING",
+ "name": "DX1 II",
+ "q": "TOPPING DX1 II",
+ "kind": "dac",
+ "release": 2026,
+ "status": "current",
+ "status_ja": "公式ストアと国内で販売中。国内は2026-08-25発売",
+ "successor": null,
+ "jp": "retail",
+ "price": {
+  "yen": 24750,
+  "usd": 119,
+  "src": "e☆イヤホン(2026-10時点のページ。確認 2026-12)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "初期設定はUAC2.0。Windowsは専用ドライバーあり。マイクは設定メニューのMicrophoneをmONにする",
+   "src": "https://www.toppingaudio.com/faq-item/dx1-ii",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "macOSはドライバー不要。マイクの動作は書かれていない",
+   "src": "https://www.e-earphone.jp/collections/8/products/762888",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": "国内代理店の案内では、ゲーム機やスマホへのバスパワー接続に別売ケーブル TC-OTG-Y20(約1,485円)がいる",
+   "note_ja": "背面の切替をUAC1.0にして、USBケーブルを挿し直す。PS5でマイクが使えるかは明記されていない",
+   "src": "https://www.topping.store/products/topping-dx1-ii-gaming-dac-headphone-amplifier",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": "国内代理店の案内では、ゲーム機やスマホへのバスパワー接続に別売ケーブル TC-OTG-Y20(約1,485円)がいる",
+   "note_ja": "「PlayStation」はUAC1.0にする、という案内のみ。機種の明記なし",
+   "src": "https://www.toppingaudio.com/faq-item/dx1-ii",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Xboxの記載がない",
+   "src": "https://www.topping.store/products/topping-dx1-ii-gaming-dac-headphone-amplifier",
+   "ways": []
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": "国内代理店の案内では、ゲーム機やスマホへのバスパワー接続に別売ケーブル TC-OTG-Y20(約1,485円)がいる",
+   "note_ja": "UAC1.0にしてUSBケーブルを挿し直す。マイクが使えるかは明記されていない",
+   "src": "https://www.topping.store/products/topping-dx1-ii-gaming-dac-headphone-amplifier",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "「Nintendo Switch」とだけ書かれ、Switch 2の明記がない",
+   "src": "https://www.topping.store/products/topping-dx1-ii-gaming-dac-headphone-amplifier",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": "国内代理店の案内では、ゲーム機やスマホへのバスパワー接続に別売ケーブル TC-OTG-Y20(約1,485円)がいる",
+   "note_ja": "スマホによっては給電が足りず動かない",
+   "src": "https://www.toppingaudio.com/faq-item/dx1-ii",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない",
+ "eq_ja": "10バンドPEQ。ブラウザのTOPPING Homeで設定。192kHzまでの音源に効く",
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": "TOPPING Home(ブラウザ)",
+  "os": []
+ },
+ "hp_out": [
+  "3.5mm 4極",
+  "4.4mm"
+ ],
+ "hp_ohm": null,
+ "hp_power": "4.4mm: 1000mW×2 @32Ω(公式ストア。国内販売店の表は@64Ω)",
+ "gain_ja": "High / Low",
+ "dac_ja": "ESS ES9039Q2M",
+ "snr_db": null,
+ "rate_ja": "USB 最大384kHz/32bit・DSD256",
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": "マイク音量(0〜100)を本体メニューかTOPPING Homeで設定",
+ "ports": [
+  {
+   "label": "3.5mm",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "4極ヘッドセット"
+  },
+  {
+   "label": "4.4mm",
+   "conn": "4.4",
+   "dir": "out",
+   "ja": "バランス接続のヘッドホン"
+  },
+  {
+   "label": "USB-C",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "PC・ゲーム機(給電とデータ)"
+  },
+  {
+   "label": "OPT IN",
+   "conn": "optical",
+   "dir": "in",
+   "ja": "光デジタル(マイクは使えない)"
+  },
+  {
+   "label": "OPT OUT",
+   "conn": "optical",
+   "dir": "out",
+   "ja": "光デジタル出力"
+  },
+  {
+   "label": "RCA",
+   "conn": "rca",
+   "dir": "out",
+   "ja": "スピーカー"
+  },
+  {
+   "label": "4.4mm LINE OUT",
+   "conn": "4.4",
+   "dir": "out",
+   "ja": "バランスのラインアウト"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電(DC 5V/1A、約2.5W)",
+ "size_mm": [
+  100,
+  100,
+  32
+ ],
+ "weight_g": 275,
+ "limits_ja": [
+  "UAC1.0 / 2.0の切替は、USBケーブルを挿し直すまで反映されない",
+  "光入力のときはマイクが使えない",
+  "ヘッドセットはCTIA規格のもの。変換や延長をはさまず直結する",
+  "PCではマイクと再生のサンプルレートをそろえる"
+ ],
+ "good_ja": "4極ヘッドセットを1本で挿せて、PCとゲーム機を背面の切替で使い分けたい人向け",
+ "unsure_ja": [
+  "PS5・Switchでマイクが使えるか",
+  "PEQの設定が本体に残り、ゲーム機でも効くか",
+  "S/N比(公式ストアはノイズの数値のみ)",
+  "TC-OTG-Y20なしでPS5で動くか"
+ ],
+ "basis": "official",
+ "url": "https://www.topping.store/products/topping-dx1-ii-gaming-dac-headphone-amplifier",
+ "sources": [
+  "https://www.topping.store/products/topping-dx1-ii-gaming-dac-headphone-amplifier",
+  "https://www.toppingaudio.com/faq-item/dx1-ii",
+  "https://www.e-earphone.jp/collections/8/products/762888",
+  "https://www.topping.store/blogs/news/common-problems-and-solutions-for-dx1-ii",
+  "https://www.phileweb.com/sp/news/d-av/202608/18/65759.html",
+  "https://shenzhenaudio.com/blogs/news/gaming-ready-dac-headphone-amp-topping-dx1-ii"
+ ],
+ "call": {}
+},
+{
+ "id": "fiio-kg13",
+ "brand": "FIIO",
+ "name": "KG13",
+ "q": "FIIO KG13",
+ "kind": "dac",
+ "release": 2026,
+ "status": "current",
+ "status_ja": "2026年12月に中国で発売(499元)。海外店は予約・入荷待ち",
+ "successor": null,
+ "jp": "import",
+ "price": {
+  "yen": null,
+  "usd": 89.99,
+  "src": "HiFiGo 予約価格 2026-12(Aposは79.99ドル)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": true,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "MUSICモードはドライバー不要で最大384kHz",
+   "src": "https://www.fiio.com.cn/product-details/kg13.html",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Macの記載がない",
+   "src": "https://www.fiio.com.cn/product-details/kg13.html",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "対応の記載は販売店(HiFiGo)のもの。FIIOの仕様表にPS5の記載はない",
+   "src": "https://hifigo.com/products/fiio-kg13",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "販売店の記載は「PlayStation」のみ",
+   "src": "https://apos.audio/products/fiio-kg13-gaming-audio-hub",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "販売店(Apos)は「接続による」としてXboxを挙げるが、つなぎ方が書かれていない",
+   "src": "https://apos.audio/products/fiio-kg13-gaming-audio-hub",
+   "ways": []
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "FIIOの仕様表に「ドライバー不要モード(Switchモード)対応」とある。入れ方とマイクの可否は書かれていない",
+   "src": "https://www.fiio.com.cn/product-details/kg13.html",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Switch 2の明記がない",
+   "src": "https://www.fiio.com.cn/product-details/kg13.html",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの記載が見つからない",
+   "src": null,
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない(出力音量とマイク音量のつまみは別々にある)",
+ "eq_ja": "本体に高・中・低音のスライダー。音楽モードは10バンドPEQとAUTO EQ",
+ "eq_onboard": true,
+ "sur_ja": "7.1バーチャルサラウンド(本体ボタンで切替)。FPSなど4つのゲームモード",
+ "sur_onboard": true,
+ "app": {
+  "name": "FIIO Control(ブラウザ版あり)",
+  "os": []
+ },
+ "hp_out": [
+  "3.5mm 4極",
+  "4.4mm"
+ ],
+ "hp_ohm": "8–350Ω",
+ "hp_power": "4.4mm: 1200mW/ch @32Ω / 3.5mm: 450mW/ch @32Ω(High)",
+ "gain_ja": "High / Low",
+ "dac_ja": null,
+ "snr_db": 111,
+ "rate_ja": "USB 最大384kHz/32bit、同軸192kHz、光96kHz",
+ "mic_in": [
+  "3.5mm 4極",
+  "3.5mm 3極"
+ ],
+ "sidetone": true,
+ "mic_fx_ja": "AIノイズ低減、マイク音量つまみ、ミュートボタン、入力レベル表示",
+ "ports": [
+  {
+   "label": "USB Type-C",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "PC・ゲーム機(給電とデータ)"
+  },
+  {
+   "label": "POWER",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "給電専用"
+  },
+  {
+   "label": "COAX",
+   "conn": "rca",
+   "dir": "in",
+   "ja": "同軸デジタル"
+  },
+  {
+   "label": "OPT",
+   "conn": "optical",
+   "dir": "in",
+   "ja": "光デジタル"
+  },
+  {
+   "label": "3.5mm",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "4極ヘッドセット(CTIA)"
+  },
+  {
+   "label": "4.4mm",
+   "conn": "4.4",
+   "dir": "out",
+   "ja": "バランス接続のヘッドホン"
+  },
+  {
+   "label": "MIC",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "独立マイク"
+  },
+  {
+   "label": "RCA",
+   "conn": "rca",
+   "dir": "out",
+   "ja": "スピーカー"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電(DC 5V 2A以上)。給電専用のType-Cあり",
+ "size_mm": [
+  140.6,
+  89.8,
+  50.9
+ ],
+ "weight_g": 275,
+ "limits_ja": [
+  "国内代理店の発売案内は見つからない(2026-12時点)"
+ ],
+ "good_ja": "つまみとスライダーで手元で音を触りたい、4極ヘッドセットも単体マイクも使いたい人向け",
+ "unsure_ja": [
+  "PS5・Switch・Xboxでの対応の細かい条件とマイクの可否",
+  "UAC1.0 / 2.0の自動認識は販売店(Apos)の記載",
+  "端子の前面・背面の位置",
+  "国内発売と日本円の価格"
+ ],
+ "basis": "official",
+ "url": "https://www.fiio.com.cn/product-details/kg13.html",
+ "sources": [
+  "https://www.fiio.com.cn/product-details/kg13.html",
+  "https://www.fiio.com.cn/news-details/111.html",
+  "https://hifigo.com/products/fiio-kg13",
+  "https://apos.audio/products/fiio-kg13-gaming-audio-hub",
+  "https://notebookcheck.net/FiiO-launches-retro-gaming-amp-with-50-game-presets-and-physical-EQ-sliders.1486536.0.html"
+ ],
+ "call": {}
+},
+{
+ "id": "fiio-snowsky-mage",
+ "brand": "FIIO(Snowsky)",
+ "name": "MAGE",
+ "q": "Snowsky MAGE FIIO",
+ "kind": "dac",
+ "release": 2026,
+ "status": "current",
+ "status_ja": "2026年11月発表、海外で販売中",
+ "successor": null,
+ "jp": "import",
+ "price": {
+  "yen": null,
+  "usd": 21.99,
+  "src": "Amazon.com 2026-11(Notebookcheck記事。FIIOのAliExpress店は32.29ドル)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": true,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "PCの8ch音声を受けて7.1バーチャルにする",
+   "src": "https://www.fiio.com/mage",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Macの記載がない",
+   "src": "https://www.fiio.com/mage",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "FIIOのページにPS5の記載がない",
+   "src": "https://www.fiio.com/melody_parameters_11041915_530",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載がない",
+   "src": "https://www.fiio.com/melody_parameters_11041915_530",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載がない",
+   "src": "https://www.fiio.com/melody_parameters_11041915_530",
+   "ways": []
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "仕様表に「ドライバー不要モード(switch mode)」とあり、紹介記事もSwitchを例に挙げる。入れ方とマイクの可否は書かれていない",
+   "src": "https://www.fiio.com/melody_parameters_11041915_530",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Switch 2の明記がない",
+   "src": "https://www.fiio.com/melody_parameters_11041915_530",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "アプリ操作はAndroidだけ。使いながら充電するにはCCピンのある5ピンType-Cケーブルがいる",
+   "src": "https://www.fiio.com/mage",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない",
+ "eq_ja": "ゲーム4種・音楽7種のプリセット、10バンドPEQ",
+ "eq_onboard": true,
+ "sur_ja": "7.1バーチャルサラウンド(ボタン2度押しで切替)",
+ "sur_onboard": true,
+ "app": {
+  "name": "FIIO Control",
+  "os": [
+   "android"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 4極",
+  "3.5mm 3極"
+ ],
+ "hp_ohm": "8–100Ω",
+ "hp_power": "35mW/ch @16Ω / 27mW/ch @32Ω",
+ "gain_ja": null,
+ "dac_ja": "ES9068AS×2",
+ "snr_db": 105,
+ "rate_ja": "最大384kHz/32bit・DSD256",
+ "mic_in": [
+  "3.5mm 4極",
+  "3.5mm(マイク専用)"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": "AIノイズ低減、マイク音量、ミュートボタン(ランプつき)",
+ "ports": [
+  {
+   "label": "USB Type-C",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "PC・スマホ・ゲーム機"
+  },
+  {
+   "label": "POWER IN",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "充電器(PD 最大60W)"
+  },
+  {
+   "label": "マイク",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "独立マイク"
+  },
+  {
+   "label": "ヘッドセット",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "4極ヘッドセット(CTIA)"
+  },
+  {
+   "label": "ヘッドホン",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "ヘッドホン"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電(DC 5V 1A以上)",
+ "size_mm": [
+  55,
+  30,
+  13
+ ],
+ "weight_g": 15,
+ "limits_ja": [
+  "アプリからの操作はAndroid版だけ",
+  "充電の速さはつなぐ機器で変わる"
+ ],
+ "good_ja": "小型で、4極ヘッドセットと単体マイクの両方を挿したいスマホ・携帯機・PCの人向け",
+ "unsure_ja": [
+  "PS5への対応",
+  "「switch mode」がNintendo Switch向けという説明はページにない(同じ表記のKG13は「Switch模式」)",
+  "国内発売と日本円の価格"
+ ],
+ "basis": "official",
+ "url": "https://www.fiio.com/mage",
+ "sources": [
+  "https://www.fiio.com/mage",
+  "https://www.fiio.com/melody_parameters_11041915_530",
+  "https://fiio.com/newsinfo/1151659.html",
+  "https://apos.audio/blogs/news/new-fiio-snowsky-mage-gaming-dac-sound-card",
+  "https://gizmodo.jp/article/2611-gamepad-dac-headphone-amp",
+  "https://www.notebookcheck.net/Fiio-Mage-Hi-Fi-USB-C-gaming-sound-card-arrives-with-classic-controller-vibes.1449869.0.html"
+ ],
+ "call": {}
+},
+{
+ "id": "fiio-qx11",
+ "brand": "FIIO",
+ "name": "QX11",
+ "q": "FIIO QX11",
+ "kind": "dac",
+ "release": 2026,
+ "status": "current",
+ "status_ja": "国内は2026-10-17発売(エミライ扱い)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 29700,
+  "usd": 169.99,
+  "src": "発売時の想定価格(AV Watch 2026-10)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "ゲーミングモードは48kHz/16bitになる",
+   "src": "https://av.watch.impress.co.jp/docs/news/2146924.html",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Macの記載が見つからない",
+   "src": "https://www.fiio.com/qx11",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "ゲーム向けモードはあるが、FIIOの製品ページにも国内記事にもPS5の記載がない",
+   "src": "https://www.fiio.com/qx11",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載がない",
+   "src": "https://www.fiio.com/qx11",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載がない",
+   "src": "https://www.fiio.com/qx11",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載がない",
+   "src": "https://www.fiio.com/qx11",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載がない",
+   "src": "https://www.fiio.com/qx11",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "使いながらスマホを充電できる(PD 最大45W)",
+   "src": "https://www.fiio.com/qx11",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない",
+ "eq_ja": "FPSなど4種のゲーム用プリセット、10バンドEQ、AUTO EQ(ブラウザとアプリ)",
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": "FIIO Control(ブラウザ版あり)",
+  "os": []
+ },
+ "hp_out": [
+  "3.5mm 4極",
+  "4.4mm"
+ ],
+ "hp_ohm": "8–350Ω",
+ "hp_power": "4.4mm: 800mW / 3.5mm: 295mW(32Ω、外部給電時)。USBのみは360mW / 175mW",
+ "gain_ja": null,
+ "dac_ja": "ES9069Q×2",
+ "snr_db": 126,
+ "rate_ja": "HiFiモード 最大768kHz/32bit・DSD512 / ゲーミングモード 48kHz/16bit",
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": "本体内蔵マイク、AIによる環境音の低減",
+ "ports": [
+  {
+   "label": "USB Type-C",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "PC・スマホ"
+  },
+  {
+   "label": "POWER(オレンジ)",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "充電器・モバイル電源"
+  },
+  {
+   "label": "3.5mm",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "4極ヘッドセット。デジタル出力兼用"
+  },
+  {
+   "label": "4.4mm",
+   "conn": "4.4",
+   "dir": "out",
+   "ja": "バランス接続のヘッドホン"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電。別のType-Cから給電すると出力が上がる",
+ "size_mm": [
+  64,
+  28.8,
+  13
+ ],
+ "weight_g": 36,
+ "limits_ja": [
+  "4.4mm使用時は内蔵マイクが使える。机に置いた収音はゲーミングモードのみ(メーカー注記)"
+ ],
+ "good_ja": "PCやスマホで、音楽用とゲーム用を1台で切り替えたい人向け。ゲーム機目的なら対応の確認が先",
+ "unsure_ja": [
+  "PS5・Switchで使えるか(UAC1.0の記載がない)"
+ ],
+ "basis": "official",
+ "url": "https://www.fiio.com/qx11",
+ "sources": [
+  "https://www.fiio.com/qx11",
+  "https://www.fiio.com/qx11_parameters",
+  "https://av.watch.impress.co.jp/docs/news/2146924.html",
+  "https://www.phileweb.com/news/d-av/202610/09/66123.html",
+  "https://www.notebookcheck.net/FiiO-QX11-launches-with-dual-flagship-DACs-noise-cancellation-and-per-genre-EQ-presets.1378316.0.html"
+ ],
+ "call": {}
+},
+{
+ "id": "fiio-ka15",
+ "brand": "FIIO",
+ "name": "KA15",
+ "q": "FIIO KA15",
+ "kind": "dac",
+ "release": null,
+ "status": "current",
+ "status_ja": "公式ページ掲載、e☆イヤホンで販売中(2026-12確認)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 18936,
+  "usd": null,
+  "src": "e☆イヤホン 2026-12"
+ },
+ "plat": {
+  "pc": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "Windows対応。PCでのマイクの動作は書かれていない",
+   "src": "https://www.fiio.com/ka15",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "macOS対応。マイクの動作は書かれていない",
+   "src": "https://www.fiio.com/ka15",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "本体をUAC1.0モードにする。3.5mm端子は4極マイク対応だが、このゲーム機でマイクが使えるかは明記されていない",
+   "src": "https://www.fiio.com/ka15",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PS4の明記がない",
+   "src": "https://www.fiio.com/ka15",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載がない",
+   "src": "https://www.fiio.com/ka15",
+   "ways": []
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "本体をUAC1.0モードにする。3.5mm端子は4極マイク対応だが、このゲーム機でマイクが使えるかは明記されていない",
+   "src": "https://www.fiio.com/ka15",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Switch 2の明記がない",
+   "src": "https://www.fiio.com/ka15",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "iPhoneと一部のAndroidでは、OSの制限でマイクが使えないことがある。アプリはAndroid版のみ",
+   "src": "https://www.fiio.com/ka15",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない",
+ "eq_ja": "10バンドPEQ(ブラウザとAndroidアプリで設定)",
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": "FIIO Control",
+  "os": [
+   "android"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 4極",
+  "4.4mm"
+ ],
+ "hp_ohm": "3.5mm 16–150Ω / 4.4mm 16–300Ω",
+ "hp_power": "4.4mm: 560mW+560mW @32Ω / 3.5mm: 180mW+180mW @32Ω",
+ "gain_ja": null,
+ "dac_ja": "CS43198×2",
+ "snr_db": 123,
+ "rate_ja": "最大768kHz/32bit・DSD256(UAC2.0時)",
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "USB Type-C",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "PC・スマホ・ゲーム機"
+  },
+  {
+   "label": "3.5mm",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "4極ヘッドセット(CTIA)。デジタル出力兼用"
+  },
+  {
+   "label": "4.4mm",
+   "conn": "4.4",
+   "dir": "out",
+   "ja": "バランス接続のヘッドホン"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": [
+  52,
+  25,
+  11
+ ],
+ "weight_g": 21,
+ "limits_ja": [
+  "iPhoneと一部のAndroidではマイクが使えないことがある(メーカー注記)"
+ ],
+ "good_ja": "PS5・Switchで使えるとメーカーが書く、4.4mm付きの小型機がほしい人向け",
+ "unsure_ja": [
+  "PS5・Switchでマイクが使えるか",
+  "UAC1.0モードの入れ方",
+  "発売年"
+ ],
+ "basis": "official",
+ "url": "https://www.fiio.com/ka15",
+ "sources": [
+  "https://www.fiio.com/ka15",
+  "https://www.fiio.com/ka15_parameters",
+  "https://www.e-earphone.jp/products/511397"
+ ],
+ "call": {}
+},
+{
+ "id": "fiio-ka11",
+ "brand": "FIIO",
+ "name": "KA11",
+ "q": "FIIO KA11",
+ "kind": "dac",
+ "release": null,
+ "status": "current",
+ "status_ja": "e☆イヤホンで販売中(2026-12確認)",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 5220,
+  "usd": null,
+  "src": "e☆イヤホン 2026-12"
+ },
+ "plat": {
+  "pc": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": false,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "音だけ。KA11はヘッドセットのマイクに対応しないので、マイクは別に用意する",
+   "src": "https://www.fiio.com/newsinfo/895480.html",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Macの記載を確認できていない",
+   "src": "https://www.e-earphone.jp/products/432848",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": false,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": "Android版のFIIO Controlアプリで、先にUAC1.0へ切り替える",
+   "note_ja": "音だけ。KA11はヘッドセットのマイクに対応しないので、マイクは別に用意する",
+   "src": "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869862-can-i-connect-the-ka11-with-the-ns-or-ps5-",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PS4の明記がない",
+   "src": "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869862-can-i-connect-the-ka11-with-the-ns-or-ps5-",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載がない",
+   "src": "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869862-can-i-connect-the-ka11-with-the-ns-or-ps5-",
+   "ways": []
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": false,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": "Android版のFIIO Controlアプリで、先にUAC1.0へ切り替える",
+   "note_ja": "音だけ。KA11はヘッドセットのマイクに対応しないので、マイクは別に用意する",
+   "src": "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869862-can-i-connect-the-ka11-with-the-ns-or-ps5-",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Switch 2の明記がない",
+   "src": "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869862-can-i-connect-the-ka11-with-the-ns-or-ps5-",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": false,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "通話の声はイヤホンで聞けるが、話すのはスマホ本体のマイク",
+   "src": "https://www.fiio.com/newsinfo/895480.html",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない",
+ "eq_ja": "PEQなし",
+ "eq_onboard": false,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": "FIIO Control",
+  "os": [
+   "android"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 3極"
+ ],
+ "hp_ohm": null,
+ "hp_power": "200mW @32Ω",
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": 125,
+ "rate_ja": null,
+ "mic_in": [],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "USB Type-C",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "PC・スマホ・ゲーム機"
+  },
+  {
+   "label": "3.5mm",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "イヤホン・ヘッドホン"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": null,
+ "weight_g": 8.5,
+ "limits_ja": [
+  "ヘッドセットのマイクに対応しない(メーカーFAQ)",
+  "UAC1.0への切替はAndroidアプリが必要"
+ ],
+ "good_ja": "PS5・Switchで音だけ聞ければよい人向け。ボイスチャットもしたいなら、マイク対応のJA11など別の機種",
+ "unsure_ja": [
+  "発売年",
+  "サイズの向き(販売店の表は約44.5×9.7×10.5mm)"
+ ],
+ "basis": "official",
+ "url": "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869862-can-i-connect-the-ka11-with-the-ns-or-ps5-",
+ "sources": [
+  "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869862-can-i-connect-the-ka11-with-the-ns-or-ps5-",
+  "https://www.fiio.com/newsinfo/895480.html",
+  "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869880-the-comparison-between-ja11-and-ka11",
+  "https://www.e-earphone.jp/products/432848"
+ ],
+ "call": {}
+},
+{
+ "id": "fiio-ja11",
+ "brand": "FIIO(JadeAudio)",
+ "name": "JA11",
+ "q": "JadeAudio FIIO JA11",
+ "kind": "dac",
+ "release": null,
+ "status": "unknown",
+ "status_ja": "サポートページは現存。販売状況は確認できていない",
+ "successor": null,
+ "jp": "import",
+ "price": {
+  "yen": null,
+  "usd": null,
+  "src": null
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "FIIOのUSB DACドライバーを使うときは、アプリでマイク機能を切る必要がある",
+   "src": "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869871-does-the-ja11-support-in-line-remote-and-microphone-in-the-headphone-",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーの記載が見つからない",
+   "src": null,
+   "ways": []
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": "Android版のFIIO Controlアプリで、先にUAC1.0へ切り替える",
+   "note_ja": "JA11はリモコンマイクに対応するが、ゲーム機でマイクが使えるかは明記されていない",
+   "src": "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869872-can-i-connect-the-ja11-with-the-ns-or-ps5-",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PS4の明記がない",
+   "src": "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869872-can-i-connect-the-ja11-with-the-ns-or-ps5-",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載がない",
+   "src": "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869872-can-i-connect-the-ja11-with-the-ns-or-ps5-",
+   "ways": []
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": "Android版のFIIO Controlアプリで、先にUAC1.0へ切り替える",
+   "note_ja": "JA11はリモコンマイクに対応するが、ゲーム機でマイクが使えるかは明記されていない",
+   "src": "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869872-can-i-connect-the-ja11-with-the-ns-or-ps5-",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Switch 2の明記がない",
+   "src": "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869872-can-i-connect-the-ja11-with-the-ns-or-ps5-",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "マイク機能はFIIO Controlアプリでオンにする",
+   "src": "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869871-does-the-ja11-support-in-line-remote-and-microphone-in-the-headphone-",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない",
+ "eq_ja": "PEQあり",
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": {
+  "name": "FIIO Control",
+  "os": [
+   "android"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": "30mW @32Ω",
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": null,
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "USB",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "PC・スマホ・ゲーム機"
+  },
+  {
+   "label": "3.5mm",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "4極ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": null,
+ "weight_g": null,
+ "limits_ja": [
+  "PC用ドライバーを使うとマイクが正常に動かない。先にマイク機能を切る(メーカーFAQ)",
+  "UAC1.0への切替はAndroidアプリが必要"
+ ],
+ "good_ja": "KA11と違ってヘッドセットのマイクに対応する小型機。Androidスマホがないとゲーム機用の切替ができない点に注意",
+ "unsure_ja": [
+  "PS5・Switchでマイクが使えるか",
+  "国内価格と販売状況",
+  "端子形状(Type-C以外の版の有無)",
+  "サイズ・重量・発売年"
+ ],
+ "basis": "official",
+ "url": "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869872-can-i-connect-the-ja11-with-the-ns-or-ps5-",
+ "sources": [
+  "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869872-can-i-connect-the-ja11-with-the-ns-or-ps5-",
+  "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869871-does-the-ja11-support-in-line-remote-and-microphone-in-the-headphone-",
+  "https://fiiosupport.freshdesk.com/support/solutions/articles/69000869880-the-comparison-between-ja11-and-ka11"
+ ],
+ "call": {}
+},
+{
+ "id": "schiit-gunnr",
+ "brand": "Schiit",
+ "name": "Gunnr",
+ "q": "Schiit Gunnr",
+ "kind": "dac",
+ "release": 2024,
+ "status": "current",
+ "status_ja": "公式ページで販売中。Helの後継",
+ "successor": null,
+ "jp": "import",
+ "price": {
+  "yen": null,
+  "usd": 214,
+  "src": "公式サイト 2026-12(ACアダプターなし。付きは229ドル)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Windows 10/11のみ。ドライバー不要",
+   "src": "https://schiit.com/products/gunnr",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "ドライバー不要",
+   "src": "https://schiit.com/products/gunnr",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "USBでつなぐと自動でUAC1に切り替わる(操作不要)。ゲーム機でマイクが使えるかは明記されていない",
+   "src": "https://schiit.com/products/gunnr",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "USBでつなぐと自動でUAC1に切り替わる(操作不要)。ゲーム機でマイクが使えるかは明記されていない",
+   "src": "https://schiit.com/products/gunnr",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "対応機種にXboxはない。FAQはUAC対応をMicrosoftに聞くよう案内している",
+   "src": "https://schiit.com/products/gunnr",
+   "ways": []
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "USBでつなぐと自動でUAC1に切り替わる(操作不要)。ゲーム機でマイクが使えるかは明記されていない",
+   "src": "https://schiit.com/products/gunnr",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Switch 2の明記がない",
+   "src": "https://schiit.com/products/gunnr",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": "iPhone・iPadはACアダプターでの給電がいる",
+   "note_ja": "古いAndroidは専用アプリがいることがある",
+   "src": "https://schiit.com/products/gunnr",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない",
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": "前面つまみのWidth(広がり)とPresence。アナログ処理でソフト不要、どの入力でも効く",
+ "sur_onboard": true,
+ "app": null,
+ "hp_out": [],
+ "hp_ohm": null,
+ "hp_power": "2000mW @16Ω / 1500mW @32Ω / 200mW @300Ω(ACアダプター使用時)",
+ "gain_ja": "Negative / Low / High(前面スイッチ)",
+ "dac_ja": "ESS ES9018",
+ "snr_db": 114,
+ "rate_ja": "USB 最大384kHz/32bit、光 最大192kHz/24bit、マイク 48kHz",
+ "mic_in": [
+  "マイク端子(形状は公式ページに明記なし)"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "USB-C",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "PC・ゲーム機(給電とデータ)"
+  },
+  {
+   "label": "OPTICAL",
+   "conn": "optical",
+   "dir": "in",
+   "ja": "光デジタル"
+  },
+  {
+   "label": "MIC",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "マイク"
+  },
+  {
+   "label": "HEADPHONE",
+   "conn": null,
+   "dir": "out",
+   "ja": "ヘッドホン(端子サイズ未確認)"
+  },
+  {
+   "label": "LINE OUT",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "スピーカー(3.5mm→RCAケーブル)"
+  },
+  {
+   "label": "16VAC",
+   "conn": "dc",
+   "dir": "in",
+   "ja": "付属ACアダプター(付属版のみ)"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電(最大500mA)またはACアダプター。USBだけだと最大出力が10dB下がる",
+ "size_mm": [
+  127,
+  89,
+  35
+ ],
+ "weight_g": 454,
+ "limits_ja": [
+  "Windows 7 / 8.1は非対応",
+  "USB給電だけでは最大出力が10dB低い",
+  "4極(マイク付き)プラグのヘッドホンは、別の3極ケーブルに替えるよう公式ガイドが案内"
+ ],
+ "good_ja": "PS5・PS4・Switchで切替操作なしに使える、据え置きの大出力機がほしい人向け",
+ "unsure_ja": [
+  "PS5・Switchでマイクが使えるか",
+  "ヘッドホン端子とマイク端子の大きさ・極数・位置(MIC・LINE OUTを3.5mmとしたのは、公式の別売ケーブル説明と「1/8」表記からの読み取り)",
+  "国内の取扱店",
+  "サイズ・重量はインチ・ポンド表記から換算"
+ ],
+ "basis": "official",
+ "url": "https://schiit.com/products/gunnr",
+ "sources": [
+  "https://schiit.com/products/gunnr",
+  "https://www.schiit.com/products/gunnr",
+  "https://www.schiit.com/about/news/game-ender-gunnr",
+  "https://www.schiit.com/guides/gaming",
+  "https://www.schiit.com/guides/choosing-a-dacamp"
+ ],
+ "call": {}
+},
+{
+ "id": "schiit-fulla-e",
+ "brand": "Schiit",
+ "name": "Fulla E",
+ "q": "Schiit Fulla E",
+ "kind": "dac",
+ "release": null,
+ "status": "ended",
+ "status_ja": "メーカーの現行一覧に載っていない。旧FullaのページはいまVestriの内容になっている(2026-12確認)",
+ "successor": "後から出たVestri(99ドル)はマイク入力がない。マイク付きの現行機はGunnr",
+ "jp": "import",
+ "price": {
+  "yen": null,
+  "usd": null,
+  "src": "海外店の在庫のみ(Jaben 239シンガポールドル、時点不明)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "ドライバー不要",
+   "src": "https://addictedtoaudio.com.au/collections/desktop-headphone-amps-and-dacs/products/schiit-audio-fulla-e-dac-amp",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "ドライバー不要",
+   "src": "https://addictedtoaudio.com.au/collections/desktop-headphone-amps-and-dacs/products/schiit-audio-fulla-e-dac-amp",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "販売店の表にPS4・PS5・Switch対応とある。マイクがゲーム機で使えるかは明記されていない",
+   "src": "https://addictedtoaudio.com.au/collections/desktop-headphone-amps-and-dacs/products/schiit-audio-fulla-e-dac-amp",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "販売店の表にPS4・PS5・Switch対応とある。マイクがゲーム機で使えるかは明記されていない",
+   "src": "https://addictedtoaudio.com.au/collections/desktop-headphone-amps-and-dacs/products/schiit-audio-fulla-e-dac-amp",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "対応機種にXboxの記載がない",
+   "src": "https://addictedtoaudio.com.au/collections/desktop-headphone-amps-and-dacs/products/schiit-audio-fulla-e-dac-amp",
+   "ways": []
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "販売店の表にPS4・PS5・Switch対応とある。マイクがゲーム機で使えるかは明記されていない",
+   "src": "https://addictedtoaudio.com.au/collections/desktop-headphone-amps-and-dacs/products/schiit-audio-fulla-e-dac-amp",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Switch 2の明記がない",
+   "src": "https://addictedtoaudio.com.au/collections/desktop-headphone-amps-and-dacs/products/schiit-audio-fulla-e-dac-amp",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Android・タブレット対応の記載あり",
+   "src": "https://addictedtoaudio.com.au/collections/desktop-headphone-amps-and-dacs/products/schiit-audio-fulla-e-dac-amp",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない",
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [],
+ "hp_ohm": null,
+ "hp_power": "300mW @16Ω / 200mW @32Ω / 40mW @300Ω",
+ "gain_ja": null,
+ "dac_ja": "ESS ES9018",
+ "snr_db": 108,
+ "rate_ja": "最大192kHz/24bit",
+ "mic_in": [
+  "マイク端子(形状は未確認)"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": "自動の入力レベル調整",
+ "ports": [
+  {
+   "label": "USB",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "PC・ゲーム機(端子形状は未確認)"
+  },
+  {
+   "label": "POWER",
+   "conn": "usb-micro",
+   "dir": "in",
+   "ja": "補助給電(5V)"
+  },
+  {
+   "label": "OPTICAL",
+   "conn": "optical",
+   "dir": "in",
+   "ja": "光デジタル"
+  },
+  {
+   "label": "MIC",
+   "conn": "3.5",
+   "dir": "in",
+   "ja": "マイク(形状は未確認)"
+  },
+  {
+   "label": "PREAMP OUT",
+   "conn": "3.5",
+   "dir": "out",
+   "ja": "スピーカー"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電(0.8W)",
+ "size_mm": [
+  89,
+  64,
+  35
+ ],
+ "weight_g": 255,
+ "limits_ja": [],
+ "good_ja": "中古・在庫で見かけたとき用。新品で選ぶなら現行のGunnr",
+ "unsure_ja": [
+  "メーカーの終了告知そのものは見つからない",
+  "説明書PDFは本文を読めなかった",
+  "端子の形・極数",
+  "発売年",
+  "サイズ・重量はインチ・オンスから換算"
+ ],
+ "basis": "dealer",
+ "url": "https://addictedtoaudio.com.au/collections/desktop-headphone-amps-and-dacs/products/schiit-audio-fulla-e-dac-amp",
+ "sources": [
+  "https://addictedtoaudio.com.au/collections/desktop-headphone-amps-and-dacs/products/schiit-audio-fulla-e-dac-amp",
+  "https://jaben.com/products/schiit-audio-fulla",
+  "https://www.schiit.com/products/fulla-2",
+  "https://www.schiit.com/guides/choosing-a-dacamp"
+ ],
+ "call": {}
+},
+{
+ "id": "asus-rog-clavis",
+ "brand": "ASUS",
+ "name": "ROG Clavis",
+ "q": "ASUS ROG Clavis",
+ "kind": "dac",
+ "release": null,
+ "status": "current",
+ "status_ja": "ROG公式(グローバル)に掲載中。国内の販売状況は未確認",
+ "successor": null,
+ "jp": "import",
+ "price": {
+  "yen": null,
+  "usd": null,
+  "src": null
+ },
+ "plat": {
+  "pc": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": true,
+   "eq": true,
+   "need_ja": null,
+   "note_ja": "7.1、EQ、AIノイズ低減の設定はArmoury Crateで行う",
+   "src": "https://rog.asus.com/streaming-kits/rog-clavis-model",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "対応機種にMACの記載。マイクの動作は書かれていない",
+   "src": "https://rog.asus.com/headsets-audio/accessories/rog-clavis-model/spec/",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "USB-Cで直結、または付属のUSB-A変換を使う。マイクについて、使えないと注記があるのはSwitchだけ",
+   "src": "https://rog.asus.com/streaming-kits/rog-clavis-model",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "付属のUSB-A変換を使う。マイクの動作は明記なし",
+   "src": "https://rog.asus.com/headsets-audio/accessories/rog-clavis-model/spec/",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "対応機種にXboxの記載がない",
+   "src": "https://rog.asus.com/headsets-audio/accessories/rog-clavis-model/spec/",
+   "ways": []
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": false,
+   "mic": false,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "音は出るが、SwitchはUSB-Cヘッドホンの通話機能に対応しない、とASUSが注記。マイクは使えない",
+   "src": "https://rog.asus.com/streaming-kits/rog-clavis-model",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Switch 2の明記がない",
+   "src": "https://rog.asus.com/streaming-kits/rog-clavis-model",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "スマホはMobileモードで使う。USB-Cの仕様で対応が変わる",
+   "src": "https://rog.asus.com/streaming-kits/rog-clavis-model",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない",
+ "eq_ja": "Armoury Crateで設定",
+ "eq_onboard": null,
+ "sur_ja": "7.1バーチャルサラウンド(Armoury Crateで設定)",
+ "sur_onboard": null,
+ "app": {
+  "name": "Armoury Crate",
+  "os": [
+   "win"
+  ]
+ },
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": "300Ωまで",
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": "ESS 9281 QUAD DAC",
+ "snr_db": 130,
+ "rate_ja": "PCモード 最大384kHz/32bit",
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": "AIノイズ低減(単一指向性マイクを推奨)",
+ "ports": [
+  {
+   "label": "USB-C",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "PC・PS5・Switch・スマホ"
+  },
+  {
+   "label": "3.5mm",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "4極ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": null,
+ "weight_g": 26,
+ "limits_ja": [
+  "SwitchではUSB-Cヘッドホンの通話機能が使えない(ASUS注記)",
+  "USB-Cの仕様によって対応が変わる(ASUS注記)"
+ ],
+ "good_ja": "PCとPS5で4極ヘッドセットを使う人向け。Switchでは音だけ",
+ "unsure_ja": [
+  "国内価格・国内販売の有無",
+  "PS5でのマイクはASUSの明記なし",
+  "発売年",
+  "サイズ",
+  "EQ・7.1の設定が本体に残るか",
+  "USB給電は構造からの読み取り"
+ ],
+ "basis": "official",
+ "url": "https://rog.asus.com/streaming-kits/rog-clavis-model",
+ "sources": [
+  "https://rog.asus.com/streaming-kits/rog-clavis-model",
+  "https://rog.asus.com/headsets-audio/accessories/rog-clavis-model/spec/"
+ ],
+ "call": {}
+},
+{
+ "id": "sharkoon-gaming-dac-pro-s",
+ "brand": "Sharkoon",
+ "name": "Gaming DAC Pro S",
+ "q": "Sharkoon Gaming DAC Pro S",
+ "kind": "dac",
+ "release": 2019,
+ "status": "current",
+ "status_ja": "メーカーサイトに掲載中(資料はV4)。国内のツクモは在庫なし",
+ "successor": null,
+ "jp": "retail",
+ "price": {
+  "yen": 4928,
+  "usd": null,
+  "src": "ツクモ(在庫なし。確認 2026-12、ページの取得日は不明)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Windows・Linux対応。マイクの明記なし",
+   "src": "https://www.sharkoon.com/Download/Gaming/Head_Z/Gaming_DAC_Pro_S/ds_Gaming_DAC_Pro_S_V4_en_02.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "macOS対応。マイクの明記なし",
+   "src": "https://www.sharkoon.com/Download/Gaming/Head_Z/Gaming_DAC_Pro_S/ds_Gaming_DAC_Pro_S_V4_en_02.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps5": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "対応機種に記載あり。端子は4極(CTIA)だが、マイクが使えるかは明記されていない",
+   "src": "https://www.sharkoon.com/Download/Gaming/Head_Z/Gaming_DAC_Pro_S/ds_Gaming_DAC_Pro_S_V4_en_02.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "ps4": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "対応機種に記載あり。端子は4極(CTIA)だが、マイクが使えるかは明記されていない",
+   "src": "https://www.sharkoon.com/Download/Gaming/Head_Z/Gaming_DAC_Pro_S/ds_Gaming_DAC_Pro_S_V4_en_02.pdf",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "対応機種にXboxの記載がない",
+   "src": "https://en.sharkoon.com/product/27415",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "対応機種にSwitchの記載がない",
+   "src": "https://en.sharkoon.com/product/27415",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "対応機種にSwitch 2の記載がない",
+   "src": "https://en.sharkoon.com/product/27415",
+   "ways": []
+  },
+  "mobile": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": "Androidは別売のOTGアダプターがいる",
+   "note_ja": null,
+   "src": "https://www.sharkoon.com/Download/Gaming/Head_Z/Gaming_DAC_Pro_S/ds_Gaming_DAC_Pro_S_V4_en_02.pdf",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない",
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": "32–300Ω",
+ "hp_power": "最大250mW(負荷の記載なし)",
+ "gain_ja": null,
+ "dac_ja": "KT02F20+MAX97220A",
+ "snr_db": 103,
+ "rate_ja": "最大96kHz/24bit",
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "USB",
+   "conn": "usb-a",
+   "dir": "in",
+   "ja": "PC・PS5・PS4"
+  },
+  {
+   "label": "3.5mm",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "4極ヘッドセット(CTIA)"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": [
+  42,
+  17.3,
+  9.7
+ ],
+ "weight_g": 8,
+ "limits_ja": [
+  "Androidは別売のOTGアダプターが必要"
+ ],
+ "good_ja": "PS5・PS4とPCのUSBに挿すだけの小型機を探す人向け",
+ "unsure_ja": [
+  "マイクの可否(仕様は4極CTIA端子とADC 96kHzの記載まで)",
+  "USB端子がType-Aであること(資料は「USB」のみ、スマホはOTG変換が必要との記載から推定)",
+  "V2・V3・V4の違い",
+  "国内の在庫"
+ ],
+ "basis": "official",
+ "url": "https://en.sharkoon.com/product/27415",
+ "sources": [
+  "https://en.sharkoon.com/product/27415",
+  "https://www.sharkoon.com/Download/Gaming/Head_Z/Gaming_DAC_Pro_S/ds_Gaming_DAC_Pro_S_V4_en_02.pdf",
+  "https://www.sharkoon.com/Download/Gaming/Head_Z/Gaming_DAC_Pro_S/Manuals/mn_Gaming_DAC_Pro_S_V3_us_01.pdf",
+  "https://www.sharkoon.com/Download/Gaming/Head_Z/Gaming_DAC_Pro_S/Manuals/mn_Gaming_DAC_Pro_S_V3_jp_01.pdf",
+  "https://shop.tsukumo.co.jp/goods/4044951027415/"
+ ],
+ "call": {}
+},
+{
+ "id": "hi-unit-hse-ad02",
+ "brand": "Hi-Unit",
+ "name": "HSE-AD02",
+ "q": "Hi-Unit HSE-AD02",
+ "kind": "dac",
+ "release": 2026,
+ "status": "current",
+ "status_ja": "2026-12-12発売",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 2200,
+  "usd": null,
+  "src": "メーカーの市場想定価格 2026-12"
+ },
+ "plat": {
+  "pc": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PCの明記なし(USB音声出力に対応したType-C端子が条件)",
+   "src": "https://hi-unit.jp/blogs/products/hse-ad02",
+   "ways": []
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "明記なし",
+   "src": "https://hi-unit.jp/blogs/products/hse-ad02",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PS5の記載がない。UAC1.0の製品",
+   "src": "https://hi-unit.jp/blogs/products/hse-ad02",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載がない",
+   "src": "https://hi-unit.jp/blogs/products/hse-ad02",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載がない",
+   "src": "https://hi-unit.jp/blogs/products/hse-ad02",
+   "ways": []
+  },
+  "switch": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーが動作確認済と記載。マイクとリモコンは機器によって動かないことがある",
+   "src": "https://hi-unit.jp/blogs/products/hse-ad02",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "switch2": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "メーカーが動作確認済と記載。マイクは「機器により動作が異なる」。任天堂はSwitch 2のゲームチャットでUSB接続のマイク・ヘッドセットを案内している",
+   "src": "https://hi-unit.jp/blogs/products/hse-ad02",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mobile": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "マイク付きイヤホンで通話できる。USB Type-Cの音声出力に対応した機種のみ",
+   "src": "https://hi-unit.jp/blogs/news/hse-ad02",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない",
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "24bit",
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "USB Type-C",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "Switch・スマホ"
+  },
+  {
+   "label": "3.5mm",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "イヤホン・ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": null,
+ "weight_g": 6.7,
+ "limits_ja": [
+  "USB Type-Cが音声出力に対応していない機器では使えない",
+  "つなぐ機器やイヤホンによって、マイクやリモコンが動かないことがある"
+ ],
+ "good_ja": "Switch / Switch 2でメーカー動作確認済の、安い変換ケーブルがほしい人向け",
+ "unsure_ja": [
+  "Switch / Switch 2でマイクが使えるか",
+  "3.5mm端子が4極か(マイク付きイヤホン対応の記載から推定)",
+  "最大サンプリング周波数(メーカーが96kHzは誤記と訂正)",
+  "ケーブルの長さは約13.5cm"
+ ],
+ "basis": "official",
+ "url": "https://hi-unit.jp/blogs/products/hse-ad02",
+ "sources": [
+  "https://hi-unit.jp/blogs/products/hse-ad02",
+  "https://hi-unit.jp/blogs/news/hse-ad02",
+  "https://notebookcheck.net/New-affordable-USB-C-DAC-dongle-with-24-bit-audio-Switch-2-support-and-in-line-mic-unveiled.1471326.0.html",
+  "https://www.nintendo.com/en-gb/Support/Nintendo-Switch-2/Microphone-Doesn-t-Work-During-GameChat-2843778.html"
+ ],
+ "call": {}
+},
+{
+ "id": "azla-smart-dac-a150",
+ "brand": "AZLA",
+ "name": "Smart DAC A150",
+ "q": "AZLA Smart DAC A150",
+ "kind": "dac",
+ "release": 2025,
+ "status": "current",
+ "status_ja": "国内は2025-10-25発売(アユート扱い)。e☆イヤホンに掲載中",
+ "successor": null,
+ "jp": "official",
+ "price": {
+  "yen": 1980,
+  "usd": null,
+  "src": "e☆イヤホン 2026-12(発売時2,200円)"
+ },
+ "plat": {
+  "pc": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": "USB-A端子には付属の変換アダプターを使う",
+   "note_ja": "PCでのマイクの動作は明記なし",
+   "src": "https://www.e-earphone.jp/products/642376",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mac": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "明記なし",
+   "src": "https://www.e-earphone.jp/products/642376",
+   "ways": []
+  },
+  "ps5": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "PS5の記載がない。UAC2.0の製品で、UAC1.0の記載は見つからない",
+   "src": "https://www.e-earphone.jp/products/642376",
+   "ways": []
+  },
+  "ps4": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載がない",
+   "src": "https://www.e-earphone.jp/products/642376",
+   "ways": []
+  },
+  "xbox": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "記載がない",
+   "src": "https://www.e-earphone.jp/products/642376",
+   "ways": []
+  },
+  "switch": {
+   "ok": "unknown",
+   "game": null,
+   "vc": null,
+   "mic": null,
+   "bal": null,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "書かれているのはSwitch 2のみ。初代Switchの記載がない",
+   "src": "https://www.e-earphone.jp/products/642376",
+   "ways": []
+  },
+  "switch2": {
+   "ok": "part",
+   "game": true,
+   "vc": null,
+   "mic": null,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "Switch 2で使えると記載。端子は4極マイク対応だが、Switch 2でマイクが使えるかは明記されていない。任天堂はゲームチャットでUSB接続のマイク・ヘッドセットを案内している",
+   "src": "https://www.e-earphone.jp/products/642376",
+   "ways": [
+    {
+     "k": "U"
+    }
+   ]
+  },
+  "mobile": {
+   "ok": "full",
+   "game": true,
+   "vc": null,
+   "mic": true,
+   "bal": false,
+   "sur": null,
+   "eq": null,
+   "need_ja": null,
+   "note_ja": "リモコンマイク付きイヤホンに対応",
+   "src": "https://www.e-earphone.jp/products/642376",
+   "ways": []
+  }
+ },
+ "balance_ja": "ゲーム音とボイスチャットの音量比を変えるつまみは、公式仕様に見当たらない",
+ "eq_ja": null,
+ "eq_onboard": null,
+ "sur_ja": null,
+ "sur_onboard": null,
+ "app": null,
+ "hp_out": [
+  "3.5mm 4極"
+ ],
+ "hp_ohm": null,
+ "hp_power": null,
+ "gain_ja": null,
+ "dac_ja": null,
+ "snr_db": null,
+ "rate_ja": "最大384kHz/32bit(UAC2.0)",
+ "mic_in": [
+  "3.5mm 4極"
+ ],
+ "sidetone": null,
+ "mic_fx_ja": null,
+ "ports": [
+  {
+   "label": "USB Type-C",
+   "conn": "usb-c",
+   "dir": "in",
+   "ja": "Switch 2・スマホ・PC"
+  },
+  {
+   "label": "3.5mm",
+   "conn": "3.5",
+   "dir": "both",
+   "ja": "4極イヤホン・ヘッドセット"
+  }
+ ],
+ "stream_out_ja": null,
+ "power_ja": "USB給電",
+ "size_mm": null,
+ "weight_g": null,
+ "limits_ja": [
+  "付属のUSB-A変換アダプターは本製品専用"
+ ],
+ "good_ja": "Switch 2とスマホで使う、2千円前後の変換ケーブルがほしい人向け",
+ "unsure_ja": [
+  "Switch 2でマイクが使えるか",
+  "初代Switch・PS5で使えるか",
+  "出力の数値、重量"
+ ],
+ "basis": "dealer",
+ "url": "https://www.e-earphone.jp/products/642376",
+ "sources": [
+  "https://www.e-earphone.jp/products/642376",
+  "https://www.phileweb.com/news/d-av/202510/17/63642.html",
+  "https://www.nintendo.com/en-gb/Support/Nintendo-Switch-2/Microphone-Doesn-t-Work-During-GameChat-2843778.html"
+ ],
+ "call": {}
+}
+]

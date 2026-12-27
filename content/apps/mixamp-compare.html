@@ -1,0 +1,140 @@
+<link rel="stylesheet" href="ma.css?v=@V@">
+<nav class="ma-jump" aria-label="このページの中"><a href="#diag">配線を出す</a><a href="#picks">候補</a><a href="#knob">つまみを回してみる</a><a href="#free">なしで済ませる</a><a href="#trouble">音が出ないとき</a><a href="#compareTop">並べて比べる</a><a href="#listSec">一覧</a></nav>
+
+<section class="app-sec" id="diag">
+  <h2>何をどうつなぐか、配線図を出す</h2>
+  <div class="ma-two google-anno-skip">
+    <form class="ma-form" id="maForm" onsubmit="return false">
+      <fieldset><legend><i>1</i>遊ぶ機種</legend>
+        <div class="ma-seg six" id="fP"></div>
+        <div class="ma-sub" id="fSub"></div>
+      </fieldset>
+      <fieldset><legend><i>2</i>だれと、どこで話す?</legend>
+        <div class="ma-seg two" id="fV"></div>
+      </fieldset>
+      <fieldset><legend><i>3</i>使うヘッドセット</legend>
+        <div class="ma-seg three" id="fH"></div>
+      </fieldset>
+      <fieldset><legend><i>4</i>したいこと<small>いくつでも</small></legend>
+        <div class="ma-seg wrap" id="fW"></div>
+      </fieldset>
+      <details class="ma-more" id="fMore"><summary>予算・ほかの機種・お店でしぼる<small id="fMoreN"></small></summary>
+        <div class="ma-mg">
+          <label>予算<select id="fY"><option value="any">気にしない</option><option value="5000">5千円まで</option><option value="15000">1万5千円まで</option><option value="25000">2万5千円まで</option><option value="35000">3万5千円まで</option></select></label>
+          <label>売っている所<select id="fJ"><option value="jp">日本で買えるもの</option><option value="all">海外通販も含める</option><option value="old">終了した機種も含める</option></select></label>
+          <div class="ma-also"><p>ほかの機種でも使う</p><div class="ma-seg wrap s" id="fA"></div></div>
+        </div>
+      </details>
+      <div class="ma-ver" id="maVer" aria-live="polite"></div>
+    </form>
+    <div class="ma-board">
+      <div class="ma-tabs" id="maTabs" role="group" aria-label="配線図に出す機種"></div>
+      <div class="ma-way" id="maWay"></div>
+      <div class="ma-fig" id="maFig"></div>
+      <ul class="ma-key" aria-label="線の色"><li><i style="background:#FF6A33"></i>ゲーム音</li><li><i style="background:#62B0FF"></i>相手の声</li><li><i style="background:#5BD6A2"></i>自分の声</li><li><i style="background:#8C8F99"></i>映像</li><li id="keyQ"><i class="q"></i>公式に記載なし</li></ul>
+      <ul class="ma-caps" id="maCaps"></ul>
+    </div>
+  </div>
+  <div class="ma-steps" id="maSteps"></div>
+</section>
+
+<section class="app-sec" id="picks">
+  <div class="ma-hd"><h2><span id="maRh">この条件の候補</span><small id="maN"></small></h2><button type="button" class="ma-b" id="maShare">この条件のリンクをコピー</button></div>
+  <div class="ma-hint" id="maHint"></div>
+  <ol class="ma-rank" id="maRank"></ol>
+  <details class="ma-how"><summary>候補の選び方(計算のしかた)</summary>
+    <p>まず、選んだ機種と話し方で「音が届き、声の通り道がある」と公式に書かれているつなぎ方だけを残します。そこから、したいことに合うか、買い足すものが少ないか、日本で買えるか、価格、ほかの機種でも使えるかを足し引きして並べ、メーカーが重ならないように3台を選びます。配点はこのサイトが決めたものです。声やマイクが使えるか書かれていない機種は後ろに回します。広告かどうかは順番に使っていません。</p>
+    <p>音の良し悪しは点数に入れていません。実機を聴いて比べたページではないためです。</p>
+  </details>
+</section>
+
+<section class="app-sec" id="knob">
+  <h2>ミックスアンプのつまみを回してみる</h2>
+  <p class="ma-lead">ゲーム音と声の割合を、1つのつまみで変える。ミックスアンプの中心の働きはこれだけです。ブラウザで作った足音と話し声で、どう変わるかを確かめられます。</p>
+  <div class="ma-knob google-anno-skip">
+    <div class="ma-kn"><button type="button" class="ma-dial" id="kDial" role="slider" aria-label="ゲーム音と声の割合" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0"><svg viewBox="-100 -100 200 200" aria-hidden="true" id="kSvg"></svg></button><div class="ma-kl"><span>ゲーム</span><b id="kVal">同じ大きさ</b><span>声</span></div></div>
+    <div class="ma-kr">
+      <div class="ma-kb"><button type="button" class="ma-play" id="kPlay" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="a" d="M7 4l13 8-13 8z"/><path class="b" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span>音を出す</span></button><div class="ma-seg s" id="kEq"><label><input type="radio" name="keq" value="0" checked><span>EQなし</span></label><label><input type="radio" name="keq" value="1"><span>低音を下げる</span></label></div></div>
+      <div class="ma-meter" id="kMet"><p><span>足音・銃声</span><i><b id="kG"></b></i></p><p><span>味方の声</span><i><b id="kV" class="v"></b></i></p></div>
+      <p class="ma-kt" id="kTxt"></p>
+    </div>
+  </div>
+  <p class="small">合成した音の見本です。実際のゲームや製品の音ではありません。最初は小さめの音量で試してください。</p>
+</section>
+
+<section class="app-sec" id="free">
+  <h2>買わずに済ませる方法</h2>
+  <p class="ma-lead">割合を変えるだけなら、本体やアプリの機能で足りることがあります。買う前に、まずこちらを。メニューの名前は、本体の更新や表示言語で少し変わることがあります。</p>
+  <ul class="ma-free" id="maFree"></ul>
+</section>
+
+<section class="app-sec" id="trouble">
+  <h2>音が出ない・声が届かないとき</h2>
+  <div class="ma-tr google-anno-skip"><div class="ma-seg wrap" id="tS" role="group" aria-label="症状"></div><div class="ma-ts" id="tR" aria-live="polite"></div></div>
+</section>
+
+<section class="app-sec" id="compareTop">
+  <div class="ma-hd"><h2>並べて比べる</h2><button type="button" class="ma-b" id="cmpShare">この比較のリンクをコピー</button></div>
+  <div class="ma-pick"><label>1台目<select id="m0"></select></label><label>2台目<select id="m1"></select></label><label>3台目<select id="m2"></select></label></div>
+  <label class="ma-chk"><input type="checkbox" id="cOnly"><span>同じ内容の行をかくす</span></label>
+  <div class="ma-cmpw" id="maCmp"></div>
+  <p class="small">「記載なし」は、公式の案内に書かれていないという意味で、使えないという意味ではありません。お店へのリンクは広告(アフィリエイト)です。</p>
+</section>
+
+<section class="app-sec" id="listSec">
+  <h2>一覧から探す</h2>
+  <div class="ma-filters">
+    <div class="ma-f1"><input type="search" id="lQ" placeholder="名前で探す(例: G6、ミックスアンプ、BRIDGE CAST)" aria-label="名前で探す"><select id="lK" aria-label="種類"><option value="">種類すべて</option><option value="mixamp">ミックスアンプ</option><option value="inline">通話ミキサー(スマホ用など)</option><option value="stream">配信ミキサー</option><option value="dac">ゲーム用DAC</option></select><select id="lP" aria-label="使う機種"><option value="">機種を問わない</option><option value="ps5">PS5</option><option value="ps4">PS4</option><option value="xbox">Xbox</option><option value="switch">Switch</option><option value="switch2">Switch 2</option><option value="pc">PC</option></select><select id="lB" aria-label="販売"><option value="1">日本で買えるもの</option><option value="2">海外通販も含める</option><option value="">終了した機種も含める</option></select></div>
+    <div class="chips" id="lC"></div>
+    <div class="ma-cnt"><p id="lN" aria-live="polite"></p><label>並び順<select id="lS"><option value="fit">ミックスアンプから順に</option><option value="price">安い順</option><option value="new">新しい順</option></select></label></div>
+    <ul class="ma-jk" id="lKey"></ul>
+  </div>
+  <div class="ma-list" id="maList"></div>
+  <button type="button" class="ma-more-b" id="lMore" hidden></button>
+</section>
+
+<section class="about prose">
+  <h2>種類は4つ。目的で分かれます</h2>
+  <ul>
+    <li><b>ミックスアンプ:</b> ゲーム音と声を別々に受け取り、手元のつまみで割合を変える機械です。ASTRO MixAmp Pro TR、Sound Blaster GC7 などがあります。</li>
+    <li><b>通話ミキサー:</b> ゲーム機の音に、スマホやPCの通話を重ねる小さな機械です。SwitchでDiscordやLINEを使う人は、2千円台のこの種類で足ります。</li>
+    <li><b>配信ミキサー:</b> マイクやPC、ゲーム機の音をまとめ、聞く音と配信の音を別に作れます。BRIDGE CAST や ZG02 など。</li>
+    <li><b>ゲーム用DAC:</b> USBからヘッドセット用の音を取り出す機械です。EQや音量の余裕が目的で、ゲーム音と声の割合は変えられません。</li>
+  </ul>
+
+  <h2>PS5で「割合のつまみが効かない」わけ</h2>
+  <p>多くのミックスアンプは、<b>ゲーム音を光デジタル、声をUSB</b>で受け取り、2つを混ぜます。ところがPS5には光デジタル端子がありません。USB 1本でつなぐと、ゲーム音と声が混ざった状態で届くので、機械の側では分けられなくなります。</p>
+  <p>つまみを使うには、HDMIから光デジタルを取り出す変換器を足します。映像もその変換器を通るため、<b>4K/120HzやVRRに対応しているか</b>を買う前に確かめてください。ASTROのHDMIアダプター(HDMI 2.0b)の公式ページには、どちらの対応も書かれていません。</p>
+  <p>PS5は本体だけで割合を変えられるので、変換器を足してまで使う価値があるのは、試合中に手元で何度も変えたい人です。</p>
+
+  <h2>よくある質問</h2>
+  <h3 class="faq-q">ミックスアンプを使うと、足音は聞こえやすくなりますか?</h3>
+  <div class="faq-a"><p>割合のつまみだけでは、足音そのものは変わりません。声を小さくして、足音が埋もれないようにはできます。足音の聞こえ方を変えたいなら、ゲーム機でも効くEQを本体に持つ機種を選びます。元のヘッドセットやゲーム内の音の設定のほうが、影響は大きめです。</p></div>
+  <h3 class="faq-q">PS5にミックスアンプは必要ですか?</h3>
+  <div class="faq-a"><p>声の割合を変えるだけなら要りません。通話中にコントロールセンターのボイスチャットのカードを開くと「オーディオバランス」が出ます。Discordも本体だけで使えます。手元のつまみやEQが欲しい人だけ検討してください。</p></div>
+  <h3 class="faq-q">SwitchやSwitch 2で、スマホのDiscordとゲーム音を一緒に聞くには?</h3>
+  <div class="faq-a"><p>本体のイヤホン端子とスマホを、通話ミキサーにつなぎます。PCのDiscordなら、USBが2系統ある配信ミキサーも使えます。Switch 2での動作をメーカーが確認している通話ミキサーは、調べた範囲ではサイバーガジェットの CY-NSSAM-BK でした。</p></div>
+  <h3 class="faq-q">Xbox Series X|S で使えるミックスアンプはありますか?</h3>
+  <div class="faq-a"><p>XboxはUSBの音声機器を選びます。PS5やPC用のUSB DACは、つないでも音が出ません。使えるのは「Xbox用」と書かれた機種か、コントローラーの3.5mm端子やHDMIでつなぐ機種です。割合は、本体のチャットミキサーでも変えられます。</p></div>
+  <h3 class="faq-q">ワイヤレスヘッドセットやUSBヘッドセットは、ミックスアンプにつなげますか?</h3>
+  <div class="faq-a"><p>無線のレシーバーやUSBのままでは差せません。ミックスアンプのヘッドセット端子は3.5mmです。3.5mmケーブルでも使えるヘッドセットなら、ケーブルでつなげます。その場合、ヘッドセット側のボタンや専用アプリの機能は使えなくなることがあります。</p></div>
+  <h3 class="faq-q">音の遅れは増えますか?</h3>
+  <div class="faq-a"><p>有線の機種で、遅れの数字を公表しているものはほとんどありません。このページでも測っていないので、数字は出していません。スマホをBluetoothでつなぐ機種は、通話の声のほうが無線になります。</p></div>
+  <h3 class="faq-q">ASTRO MixAmp Pro TR は、まだ買えますか?</h3>
+  <div class="faq-a"><p>2026年12月27日の時点では、まだ買えました。ロジクールG日本の公式ストアからは製品ページが消えていますが、価格.comではコジマ・ソフマップ・ビックカメラなど5店が載せていて、最安は16,137円です。ビックカメラは「在庫限り」と書いているので、ほしい人は早めに在庫を見てください。PS5では、別売りのHDMI→光デジタル変換器も要ります。</p></div>
+
+  <h2>データについて</h2>
+  <ul>
+    <li>2026年12月27日に@N@機種を調べました。使える機種・端子・機能は、メーカーの製品ページ、説明書、サポートの記事からです。公式で読めないものは、販売店の仕様欄か発表記事を使い、詳細に書いています。</li>
+    <li>実物をつないで確かめたものではありません。同じ機種でも、本体の更新やファームウェアで変わることがあります。買う前に、詳細にあるメーカーのページを見てください。</li>
+    <li>「記載なし」は、公式に書かれているのを見つけられなかった項目です。推測で○や×にはしていません。</li>
+    <li>候補の順番、種類の分け方、「できること」の丸の数は、このサイトの判断です。</li>
+    <li>価格は、確かめた時期と出どころを付けています。いまの価格はお店で確かめてください。</li>
+  </ul>
+  <p>PCでの設定の手順は<a href="/archives/910/">ミックスアンプとは?PCでゲーム音とボイスチャットを分ける使い方</a>、ヘッドセットの選び方は<a href="/archives/1815/">FPS向けゲーミングヘッドセットの選び方</a>もどうぞ。</p>
+</section>
+
+<script src="js/data.js?v=@V@"></script>
+<script src="js/wire.js?v=@V@"></script>
+<script src="js/ma.js?v=@V@"></script>
+<script src="js/knob.js?v=@V@"></script>

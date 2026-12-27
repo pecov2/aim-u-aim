@@ -1,0 +1,5445 @@
+[
+ {
+  "id": "jbl-quantum-950-wireless",
+  "name": "Quantum 950 Wireless",
+  "brand": "JBL",
+  "q": "JBL Quantum 950 Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 398,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "据え置きのベースステーションがレシーバーと予備電池の充電台を兼ねる。USB-Cケーブルでつなぐ",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "usb",
+    "35"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "usb",
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "usb",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式の対応機種に Xbox はない。海外の 950X が Xbox に対応",
+   "mobile": "2.4GHz ではなく Bluetooth か有線でつなぐ",
+   "ps5": "USBの有線では、ミュートボタンとゲーム/チャットのダイヤルが効かない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHzでゲームをしながら、Bluetoothのスマホで通話できる",
+  "battery_h": 25,
+  "battery_note": "電池1個あたり、2.4GHzだけのとき。Bluetoothだけなら30時間、両方同時なら22時間。電池は2個付属",
+  "charge_ja": "交換電池が2個付属。1個をベースステーションで充電しておける。空から約3時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性。ノイズ低減はPCのソフトで使う",
+  "anc": true,
+  "surround_ja": "JBL Quantum空間サウンド。ヘッドトラッキングに対応",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど。スマホ用アプリもある",
+  "dac_ja": null,
+  "cable_ja": "USB-C–USB-C と USB-C–3.5mm の2本が付属",
+  "pads_ja": "形状記憶フォーム。外して交換できる(公式に交換品あり)",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "JBL公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 55000,
+   "src": "JBL公式ストア、2026年12月"
+  },
+  "point_ja": "交換電池2個付き。使っていない1個を充電台で充電しておける",
+  "note_ja": "Xbox では使えない。Xbox 対応は海外で売られている 950X",
+  "basis": "official",
+  "url": "https://jp.jbl.com/QUANTUM950.html",
+  "sources": [
+   "https://jp.jbl.com/QUANTUM950.html",
+   "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe35b1aca/pdfs/HP_JBL_Quantum_950_OM_SOP_V2_EN.pdf",
+   "https://game.watch.impress.co.jp/docs/news/2086910.html"
+  ]
+ },
+ {
+  "id": "jbl-quantum-950x-wireless",
+  "name": "Quantum 950X Wireless(Xbox対応版)",
+  "brand": "JBL",
+  "q": "JBL Quantum 950X",
+  "type": "over",
+  "back": null,
+  "weight": 398,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "据え置きのベースステーションがレシーバーを兼ねる。USB-A変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "usb",
+    "35"
+   ],
+   "xbox": [
+    "24g",
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "usb",
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "usb",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "ベースステーションをUSBでつなぐ。USBの有線接続は公式の対応に Xbox がない",
+   "pc": "自動で切り替わらないときは、ベースステーションのダイヤルを10秒押す"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHzでゲームをしながら、Bluetoothのスマホで通話できる",
+  "battery_h": 25,
+  "battery_note": "電池1個あたり、2.4GHzだけのとき。Bluetoothだけなら30時間、両方同時なら22時間。電池は2個付属",
+  "charge_ja": "交換電池が2個付属。1個をベースステーションで充電しておける。空から約3時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": true,
+  "surround_ja": "JBL Quantum空間サウンド。ヘッドトラッキングに対応",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど",
+  "dac_ja": null,
+  "cable_ja": "USB-C–USB-C と USB-C–3.5mm の2本が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "JBLの海外公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "1台で Xbox・PS5・Switch・PC に 2.4GHz でつながる",
+  "note_ja": "日本の公式ストアでは扱いがない",
+  "basis": "official",
+  "url": "https://global.jbl.com/gaming-headsets/QUANTUM950X.html",
+  "sources": [
+   "https://global.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dweadc2045/pdfs/JBL_Quantum_950X_Specsheet_EN.pdf",
+   "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8275e41d/pdfs/HP_JBL_Q950X_OM_AM_SOP_V3_EN.pdf"
+  ]
+ },
+ {
+  "id": "jbl-quantum-650-wireless",
+  "name": "Quantum 650 Wireless",
+  "brand": "JBL",
+  "q": "JBL Quantum 650 Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 331.5,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "USBレシーバー付属。端子の形は公式ページに書かれていない",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb"
+   ],
+   "ps5": [
+    "24g",
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "usb"
+   ],
+   "mobile": [
+    "bt",
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式の対応機種に Xbox はない。海外の 650X が Xbox に対応",
+   "mobile": "2.4GHz ではなく Bluetooth か USB-C の有線でつなぐ"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHzとBluetoothに同時につなげる",
+  "battery_h": 45,
+  "battery_note": "2.4GHzのとき。Bluetoothなら60時間",
+  "charge_ja": "電池は取り外して交換できる(1個付属、予備は別売り)。空から約3時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "JBL Quantum空間サウンド",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど。スマホ用アプリもある",
+  "dac_ja": null,
+  "cable_ja": "USB-C–USB-C が付属。3.5mm用のケーブルは別売り",
+  "pads_ja": "形状記憶フォーム。外して交換できる(公式に交換品あり)",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "JBL公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 22000,
+   "src": "JBL公式ストア、2026年12月"
+  },
+  "point_ja": "電池を抜き差しで交換でき、USB-Cの有線でもつながる",
+  "note_ja": "Xbox では使えない。3.5mmでつなぐには別売りのケーブルがいる",
+  "basis": "official",
+  "url": "https://jp.jbl.com/QUANTUM650.html",
+  "sources": [
+   "https://jp.jbl.com/QUANTUM650.html",
+   "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw22ad3e9e/pdfs/LS_JBL_Quantum_650_QSG_Multilingual.pdf",
+   "https://global.jbl.com/gaming-headsets/QUANTUM650.html"
+  ]
+ },
+ {
+  "id": "jbl-quantum-650x-wireless",
+  "name": "Quantum 650X Wireless(Xbox対応版)",
+  "brand": "JBL",
+  "q": "JBL Quantum 650X",
+  "type": "over",
+  "back": null,
+  "weight": 331.5,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "USBレシーバー付属。USB-A変換アダプター付き",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb"
+   ],
+   "ps5": [
+    "24g",
+    "usb"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g",
+    "usb"
+   ],
+   "mobile": [
+    "bt",
+    "usb"
+   ]
+  },
+  "plat_ja": null,
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHzとBluetoothに同時につなげる",
+  "battery_h": 45,
+  "battery_note": "2.4GHzのとき。Bluetoothなら60時間",
+  "charge_ja": "電池は取り外して交換できる(1個付属、予備は別売り)。空から3時間以内",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "JBL Quantum空間サウンド",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど",
+  "dac_ja": null,
+  "cable_ja": "USB-Cケーブルが付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "JBLの海外公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "1つのレシーバーで Xbox・PS5・Switch・PC に対応",
+  "note_ja": "日本の公式ストアでは扱いがない",
+  "basis": "official",
+  "url": "https://global.jbl.com/gaming-headsets/QUANTUM650X.html",
+  "sources": [
+   "https://global.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5eee2bf3/pdfs/JBL_Quantum_650X_Specsheet_EN.pdf"
+  ]
+ },
+ {
+  "id": "jbl-quantum-360-wireless",
+  "name": "Quantum 360 Wireless",
+  "brand": "JBL",
+  "q": "JBL Quantum 360 Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 255,
+  "weight_ja": "約",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USBレシーバー付属(公式の表記は「USBオーディオアダプター」)",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "switch": "2.4GHzはドックにつないだときだけ",
+   "xbox": "公式の対応機種に Xbox はない。海外の 360X が Xbox に対応"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 22,
+  "battery_note": "2.4GHzのとき。Bluetoothなら26時間",
+  "charge_ja": "5分の充電で約1時間。充電しながら使える",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "無指向性。ボタンでミュート",
+  "anc": null,
+  "surround_ja": "JBL QuantumSURROUND(PCのソフトを入れたときだけ)",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど。設定はPCだけ",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C–USB-A 約2m",
+  "pads_ja": "形状記憶フォーム",
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "JBL公式ストアに生産完了・流通在庫のみと表示、2026年12月",
+  "successor": "jbl-quantum-650-wireless",
+  "jp": "official",
+  "price": {
+   "yen": 16500,
+   "src": "JBL公式ストア、2026年12月"
+  },
+  "point_ja": "約255gで、2.4GHzとBluetoothの両方が使える",
+  "note_ja": "生産完了。公式の在庫がなくなりしだい終わり",
+  "basis": "official",
+  "url": "https://jp.jbl.com/QUANTUM360.html",
+  "sources": [
+   "https://jp.jbl.com/QUANTUM360.html"
+  ]
+ },
+ {
+  "id": "jbl-quantum-360p-console-wireless",
+  "name": "Quantum 360P Console Wireless",
+  "brand": "JBL",
+  "q": "JBL Quantum 360P Console Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 252,
+  "weight_ja": "マイク込みは約256g",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USBレシーバー付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "switch": "2.4GHzはドックにつないだときだけ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 22,
+  "battery_note": "2.4GHzのとき。Bluetoothなら26時間",
+  "charge_ja": "空から約2時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "無指向性",
+  "anc": null,
+  "surround_ja": "JBL QuantumSURROUND(PCのソフトを入れたときだけ)",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど。設定はPCだけ",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C–USB-A",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "JBL公式サイトの生産完了品のページに掲載、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 12800,
+   "src": "JBL公式サイト(売り切れ)、2026年12月"
+  },
+  "point_ja": "PlayStation に合わせた色の 360。中身は 360 とほぼ同じ",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.jbl.com/QUANTUM360PWIRELESS.html",
+  "sources": [
+   "https://jp.jbl.com/QUANTUM360PWIRELESS.html",
+   "https://jp.jbl.com/headphones-discontinued/"
+  ]
+ },
+ {
+  "id": "jbl-quantum-360x-wireless",
+  "name": "Quantum 360X Wireless for Xbox",
+  "brand": "JBL",
+  "q": "JBL Quantum 360X Wireless for Xbox",
+  "type": "over",
+  "back": null,
+  "weight": 253.1,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USBレシーバー付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "switch": "2.4GHzはドックにつないだときだけ"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲーム中にBluetoothのスマホの電話に出て、つなぎ直さず戻れる",
+  "battery_h": 22,
+  "battery_note": "2.4GHzのとき。Bluetoothなら26時間",
+  "charge_ja": "5分の充電で約1時間。充電しながら使える",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "公式の仕様表では無指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C–USB-A",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "海外公式に仕様書あり。販売状況は未確認",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "1つのレシーバーで Xbox・PS・Switch・PC に対応",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://global.jbl.com/gaming-headsets/QUANTUM360XWIRELESS.html",
+  "sources": [
+   "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw1c79db09/pdfs/JBL_Quantum%20360%20X_%20Specsheet_EN.pdf"
+  ]
+ },
+ {
+  "id": "jbl-quantum-350-wireless",
+  "name": "Quantum 350 Wireless",
+  "brand": "JBL",
+  "q": "JBL Quantum 350 Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 252,
+  "weight_ja": "約",
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "USBレシーバー付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": []
+  },
+  "plat_ja": {
+   "mobile": "Bluetooth も 3.5mm もないので、スマホにはつながらない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 22,
+  "battery_note": null,
+  "charge_ja": "5分の充電で約1時間。充電しながら使える",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "仕様表では無指向性",
+  "anc": false,
+  "surround_ja": "JBL QuantumSURROUND(PCのソフトを入れたときだけ)",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど。設定はPCだけ",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C–USB-A 約1m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "JBL公式サイトの生産完了品のページに掲載、2026年",
+  "successor": "jbl-quantum-360-wireless",
+  "jp": "official",
+  "price": null,
+  "point_ja": "つなぎかたは2.4GHzのレシーバーだけ、とシンプル",
+  "note_ja": "Xbox とスマホでは使えない",
+  "basis": "official",
+  "url": "https://jp.jbl.com/QUANTUM350WIRELESS-.html",
+  "sources": [
+   "https://jp.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwb690e031/pdfs/JBL%20Quantum%20350%20Wireless_Spec%20Sheet_JP.pdf",
+   "https://jp.jbl.com/headphones-discontinued/"
+  ]
+ },
+ {
+  "id": "jbl-quantum-250",
+  "name": "Quantum 250",
+  "brand": "JBL",
+  "q": "JBL Quantum 250",
+  "type": "over",
+  "back": null,
+  "weight": 282.6,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式の対応機種に Xbox の記載がない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": "JBL Quantum空間サウンド(PCのソフト)",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど",
+  "dac_ja": null,
+  "cable_ja": "着脱式 1.5m、3.5mm",
+  "pads_ja": "形状記憶フォーム。外して交換できる",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "JBL公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 11000,
+   "src": "JBL公式ストア、2026年12月"
+  },
+  "point_ja": "マイク・ケーブル・パッドを外して交換できる有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.jbl.com/QUANTUM250.html",
+  "sources": [
+   "https://jp.jbl.com/QUANTUM250.html",
+   "https://game.watch.impress.co.jp/docs/news/2086910.html"
+  ]
+ },
+ {
+  "id": "jbl-quantum-120",
+  "name": "Quantum 120",
+  "brand": "JBL",
+  "q": "JBL Quantum 120",
+  "type": "over",
+  "back": null,
+  "weight": 265,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": []
+  },
+  "plat_ja": {
+   "mobile": "公式の対応機種にスマホの記載がない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": "JBL Quantum空間サウンド(PCのソフト)",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど",
+  "dac_ja": null,
+  "cable_ja": "1.5m、3.5mm",
+  "pads_ja": "布。交換品が公式にある",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "JBL公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 6600,
+   "src": "JBL公式ストア、2026年12月"
+  },
+  "point_ja": "布のパッドとシリコンのヘッドバンド。色が4種類",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.jbl.com/QUANTUM120.html",
+  "sources": [
+   "https://jp.jbl.com/QUANTUM120.html"
+  ]
+ },
+ {
+  "id": "jbl-quantum-200",
+  "name": "Quantum 200",
+  "brand": "JBL",
+  "q": "JBL Quantum 200",
+  "type": "over",
+  "back": null,
+  "weight": 245,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート",
+  "anc": null,
+  "surround_ja": "Windows Sonic(Windows 10 と Xbox One)",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど",
+  "dac_ja": null,
+  "cable_ja": "1.2m、3.5mm。PC用の分岐ケーブル付き",
+  "pads_ja": "合成皮革",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "JBL公式ストアに掲載(売り切れ、入荷待ち)、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 5500,
+   "src": "JBL公式ストア(売り切れ)、2026年12月"
+  },
+  "point_ja": "3.5mmだけで PC・PS・Xbox・Switch・スマホに対応",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.jbl.com/QUANTUM200.html",
+  "sources": [
+   "https://jp.jbl.com/QUANTUM200.html"
+  ]
+ },
+ {
+  "id": "jbl-quantum-100",
+  "name": "Quantum 100",
+  "brand": "JBL",
+  "q": "JBL Quantum 100",
+  "type": "over",
+  "back": null,
+  "weight": 220,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "無指向性",
+  "anc": null,
+  "surround_ja": "Windows Sonic(Windows 10 と Xbox One)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.2m、3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "JBL公式ストアの一覧から消え、100M2 に替わっている、2026年12月",
+  "successor": "jbl-quantum-100m2",
+  "jp": "official",
+  "price": null,
+  "point_ja": "220gの軽い有線。マイクを外せる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://global.jbl.com/gaming-headsets/QUANTUM100.html",
+  "sources": [
+   "https://jp.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw9e5c3feb/pdfs/JBL_Quantum_100_SpecSheet_Japanese.pdf"
+  ]
+ },
+ {
+  "id": "jbl-quantum-910-wireless",
+  "name": "Quantum 910 Wireless",
+  "brand": "JBL",
+  "q": "JBL Quantum 910 Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 420,
+  "weight_ja": "約",
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-C。USB-A変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "3.5mmケーブルだけ。頭の動きに合わせる機能は使えない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームは2.4GHz、通話や音楽はBluetoothで同時に聞ける",
+  "battery_h": 39,
+  "battery_note": "2.4GHz、ライトを消したとき。BluetoothだけでANCも切ると45時間",
+  "charge_ja": "空から約2時間。充電しながら使える",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "単一指向性。跳ね上げるとミュート",
+  "anc": true,
+  "surround_ja": "QuantumSPHERE 360(PCのソフト)/ QuantumSPATIAL 360(PS・Switch)。頭の動きに合わせる",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど。DTS Headphone:X v2.0。設定はPCだけ",
+  "dac_ja": null,
+  "cable_ja": "3.5mm 1.2m、充電用USB 2m",
+  "pads_ja": "形状記憶フォーム",
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "JBL公式サイトの生産完了品のページに掲載、2026年",
+  "successor": "jbl-quantum-950-wireless",
+  "jp": "official",
+  "price": {
+   "yen": 36300,
+   "src": "JBL公式サイト(売り切れ)、2026年12月"
+  },
+  "point_ja": "頭の動きに合わせる立体音響とANCを積んだ旧最上位",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.jbl.com/QUANTUM910WIRELESS.html",
+  "sources": [
+   "https://jp.jbl.com/QUANTUM910WIRELESS.html",
+   "https://jp.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe8bf4c18/pdfs/JBL_Quantum%20910%20Wireless_%20Specsheet_JP.pdf"
+  ]
+ },
+ {
+  "id": "jbl-quantum-910x-wireless",
+  "name": "Quantum 910X Wireless for Xbox",
+  "brand": "JBL",
+  "q": "JBL Quantum 910X Wireless for Xbox",
+  "type": "over",
+  "back": null,
+  "weight": 420,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-C。USB-A変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "24g",
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": null,
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームは2.4GHz、通話や音楽はBluetoothで同時に聞ける",
+  "battery_h": 37,
+  "battery_note": "2.4GHz、ANC入り・ライトを消したとき。Bluetoothなら42時間、両方同時なら34時間",
+  "charge_ja": "空から約3.5時間。充電しながら使える",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "単一指向性。跳ね上げるとミュート",
+  "anc": true,
+  "surround_ja": "JBL QuantumSPATIAL 360(頭の動きに合わせる)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm と充電用USB",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "海外公式に仕様書あり。販売状況は未確認",
+  "successor": "jbl-quantum-950x-wireless",
+  "jp": "import",
+  "price": null,
+  "point_ja": "2.4GHzで Xbox にもつながる 910",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://global.jbl.com/gaming-headsets/QUANTUM910XWIRELESS.html",
+  "sources": [
+   "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw6163f122/pdfs/JBL_Quantum_910X_%20Specsheet_EN.pdf"
+  ]
+ },
+ {
+  "id": "jbl-quantum-810-wireless",
+  "name": "Quantum 810 Wireless",
+  "brand": "JBL",
+  "q": "JBL Quantum 810 Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 418,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USBレシーバー付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "3.5mmケーブルだけ",
+   "switch": "2.4GHzはドックにつないだときだけ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 43,
+  "battery_note": "ライトを消したとき",
+  "charge_ja": "空から約3.5時間。充電しながら使える",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "単一指向性。跳ね上げるとミュート",
+  "anc": true,
+  "surround_ja": "JBL QuantumSURROUND(PCのソフトを入れたときだけ)",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど。設定はPCだけ",
+  "dac_ja": null,
+  "cable_ja": "3.5mm と充電用USB",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "海外公式に仕様書あり。日本の公式ストアにはない、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "ANC付きで、2.4GHz・Bluetooth・3.5mmがそろう",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://global.jbl.com/gaming-headsets/QUANTUM810WIRELESS.html",
+  "sources": [
+   "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa5433bfc/pdfs/JBL_Quantum_810_Wireless_SpecSheet_English.pdf"
+  ]
+ },
+ {
+  "id": "jbl-quantum-610-wireless",
+  "name": "Quantum 610 Wireless",
+  "brand": "JBL",
+  "q": "JBL Quantum 610 Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 357,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "USBレシーバー付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "3.5mmケーブルだけ",
+   "switch": "2.4GHzはドックにつないだときだけ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 40,
+  "battery_note": "ライトを消したとき",
+  "charge_ja": "空から約3時間。充電しながら使える",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "単一指向性。動かすと自動でミュート",
+  "anc": null,
+  "surround_ja": "JBL QuantumSURROUND(PCのソフトを入れたときだけ)",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど。設定はPCだけ",
+  "dac_ja": null,
+  "cable_ja": "3.5mm と充電用USB",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "海外公式に仕様書あり。日本の公式ストアにはない、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "2.4GHzと3.5mmの2通り。ライトを消して40時間",
+  "note_ja": "Bluetooth はない",
+  "basis": "official",
+  "url": "https://global.jbl.com/gaming-headsets/QUANTUM610WIRELESS.html",
+  "sources": [
+   "https://uk.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw60fa581e/pdfs/JBL_Quantum_610_SpecSheet_English.pdf"
+  ]
+ },
+ {
+  "id": "jbl-quantum-800",
+  "name": "Quantum 800",
+  "brand": "JBL",
+  "q": "JBL Quantum 800",
+  "type": "over",
+  "back": null,
+  "weight": 410,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USBレシーバー付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "3.5mmケーブルだけ",
+   "switch": "3.5mmケーブルだけ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 14,
+  "battery_note": null,
+  "charge_ja": "空から2時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": null,
+  "anc": true,
+  "surround_ja": "JBL QuantumSURROUND(PCのソフトを入れたときだけ)",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど。設定はPCだけ",
+  "dac_ja": null,
+  "cable_ja": "3.5mm 約1.2m、充電用USB 約1.5m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "JBL公式サイトの生産完了品のページに掲載、2026年",
+  "successor": "jbl-quantum-910-wireless",
+  "jp": "official",
+  "price": null,
+  "point_ja": "ANC付きのワイヤレス。Xbox と Switch は3.5mmでつなぐ",
+  "note_ja": "ANC は USBレシーバーでつないだときだけ働く",
+  "basis": "official",
+  "url": "https://jp.jbl.com/QUANTUM800.html",
+  "sources": [
+   "https://jp.jbl.com/QUANTUM800.html",
+   "https://jp.jbl.com/headphones-discontinued/"
+  ]
+ },
+ {
+  "id": "jbl-quantum-400",
+  "name": "Quantum 400",
+  "brand": "JBL",
+  "q": "JBL Quantum 400",
+  "type": "over",
+  "back": null,
+  "weight": 274,
+  "weight_ja": null,
+  "connect": [
+   "usb",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "usb",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "3.5mmだけ",
+   "switch": "3.5mmだけ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": "JBL QuantumSURROUND(PCのソフトを入れたときだけ)",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど。設定はPCだけ",
+  "dac_ja": null,
+  "cable_ja": "USB-C–USB-A 3m と 3.5mm 1.2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "JBL公式サイトの生産完了品のページに掲載、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "USBと3.5mmの両方。ゲームとチャットの音量を分けるダイヤル付き",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.jbl.com/QUANTUM400.html",
+  "sources": [
+   "https://jp.jbl.com/QUANTUM400.html",
+   "https://jp.jbl.com/headphones-discontinued/"
+  ]
+ },
+ {
+  "id": "jbl-quantum-one",
+  "name": "Quantum ONE",
+  "brand": "JBL",
+  "q": "JBL Quantum ONE",
+  "type": "over",
+  "back": null,
+  "weight": 369,
+  "weight_ja": null,
+  "connect": [
+   "usb",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": null,
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "説明書にあるのは PS4(USB と 3.5mm)まで",
+   "xbox": "3.5mmでは、ミュートのボタンやダイヤルが働かない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性。耳のボタンでミュート",
+  "anc": true,
+  "surround_ja": "QuantumSPHERE 360(頭の動きに合わせる。PCのソフト)",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど",
+  "dac_ja": null,
+  "cable_ja": "着脱式 USB-C–USB-A(音量バランスのダイヤル付き)と 3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "JBL公式ストアの一覧にない、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "有線で、頭の動きに合わせる立体音響とANCを積む",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.jbl.com/quantum-series.html",
+  "sources": [
+   "https://jp.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw62b502cb/pdfs/JBL_Quantum_ONE_SpecSheet_Japanese.pdf"
+  ]
+ },
+ {
+  "id": "jbl-quantum-tws",
+  "name": "Quantum TWS",
+  "brand": "JBL",
+  "q": "JBL Quantum TWS",
+  "type": "ear",
+  "back": null,
+  "weight": 5.5,
+  "weight_ja": "片耳",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。充電ケースにしまえる。USB-Aで使うには別売りの変換アダプターがいる",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "mobile": "2.4GHzのレシーバーはスマホでは使えない",
+   "xbox": "公式の対応に Xbox の記載がない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "PCに2.4GHz、スマホにBluetoothで同時につながる。着信が来るとゲーム音は止まる",
+  "battery_h": 4,
+  "battery_note": "2.4GHz、ANCを切ったとき(入れると3.5時間)。Bluetoothなら8時間",
+  "charge_ja": "15分の充電で約3時間。ケースで約16時間分を追加",
+  "driver_mm": 10,
+  "driver": "dynamic",
+  "ohm": 16,
+  "mic": "builtin",
+  "mic_ja": "左右で合計6個",
+  "anc": true,
+  "surround_ja": "JBL QuantumSURROUND(PCのソフトを入れたときだけ)",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "JBL公式ストアに掲載(売り切れ)、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 19800,
+   "src": "JBL公式ストア、2026年10月"
+  },
+  "point_ja": "2.4GHzのレシーバーが付いた、ANC付きの完全ワイヤレス",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.jbl.com/QUANTUM-TWS.html",
+  "sources": [
+   "https://jp.jbl.com/QUANTUM-TWS.html",
+   "https://game.watch.impress.co.jp/docs/news/1425903.html",
+   "https://jp.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw9aaac36d/pdfs/JBL%20Quantum%20TWS_Spec%20Sheet_JP.pdf",
+   "https://jp.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw342ea202/pdfs/HP_JBL_Quantum_TWS_OM_SOP_JP_V7.pdf"
+  ]
+ },
+ {
+  "id": "jbl-quantum-tws-air",
+  "name": "Quantum TWS Air",
+  "brand": "JBL",
+  "q": "JBL Quantum TWS Air",
+  "type": "ear",
+  "back": null,
+  "weight": 4.4,
+  "weight_ja": "片耳",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。充電ケースにしまえる。USB-Aで使うには別売りの変換アダプターがいる",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式の対応に Xbox の記載がない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHzのPCとBluetoothのスマホに同時につなぎ、タッチで聞くほうを切り替える",
+  "battery_h": 5,
+  "battery_note": "2.4GHzのとき。Bluetoothなら8時間",
+  "charge_ja": "15分の充電で約3時間",
+  "driver_mm": 6.8,
+  "driver": "dynamic",
+  "ohm": 16,
+  "mic": "builtin",
+  "mic_ja": null,
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "日本語の説明書は公式にあるが、公式ストアの一覧にはない、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "片耳4.4g。2.4GHzのレシーバーをケースにしまえる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://support.jbl.com/product-registration/QUANTUM-TWS-AIR.html",
+  "sources": [
+   "https://jp.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwba9ebc2b/pdfs/HP_JBL_Quantum%20TWS%20Air_OM_SOP_JP_V1.pdf"
+  ]
+ },
+ {
+  "id": "jbl-quantum-50",
+  "name": "Quantum 50",
+  "brand": "JBL",
+  "q": "JBL Quantum 50",
+  "type": "ear",
+  "back": null,
+  "weight": 21.5,
+  "weight_ja": "両耳とケーブル込みの全体",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 8.6,
+  "driver": "dynamic",
+  "ohm": 16,
+  "mic": "builtin",
+  "mic_ja": "ケーブルの途中にある。ミュートの操作もここ",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm。音量スライダー付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "JBL公式ストアに掲載(売り切れ)、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 3168,
+   "src": "JBL公式ストア(売り切れ)、2026年12月"
+  },
+  "point_ja": "3.5mmのイヤホン型。手もとで音量とミュートを操作できる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.jbl.com/QUANTUM50-.html",
+  "sources": [
+   "https://jp.jbl.com/QUANTUM50-.html"
+  ]
+ },
+ {
+  "id": "jbl-quantum-100m2",
+  "name": "Quantum 100M2",
+  "brand": "JBL",
+  "q": "JBL Quantum 100M2",
+  "type": "over",
+  "back": null,
+  "weight": 220,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "ミュートできる。日本の公式ページでは無指向性",
+  "anc": null,
+  "surround_ja": "Windows Sonic(Windows 10 と Xbox One)",
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど",
+  "dac_ja": null,
+  "cable_ja": "1.2m、3.5mm",
+  "pads_ja": "形状記憶フォーム。交換品が公式にある",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "JBL公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 6050,
+   "src": "JBL公式ストア、2026年12月"
+  },
+  "point_ja": "220gで、3.5mmだけでどの機械にもつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.jbl.com/QUANTUM100M2.html",
+  "sources": [
+   "https://jp.jbl.com/QUANTUM100M2.html",
+   "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2971c5ef/pdfs/JBL_QUANTUM_100M2_Specsheet_EN.pdf"
+  ]
+ },
+ {
+  "id": "jbl-quantum-50c",
+  "name": "Quantum 50C",
+  "brand": "JBL",
+  "q": "JBL Quantum 50C",
+  "type": "ear",
+  "back": null,
+  "weight": 21.5,
+  "weight_ja": "両耳とケーブル込みの全体、約",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": null,
+   "switch": [
+    "usb"
+   ],
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "仕様書には Xbox があるが、対応機種の一覧にはない",
+   "mobile": "USB-C のスマホ。iPhone は 15 以降の機種が一覧にある",
+   "pc": "PC は USB-C ポートが必要。機種によって動かないことがある"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 8.6,
+  "driver": "dynamic",
+  "ohm": 16,
+  "mic": "builtin",
+  "mic_ja": "ケーブルの途中にある",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "JBL QuantumENGINE(Windows・Mac)。EQ、マイク、空間サウンドなど",
+  "dac_ja": null,
+  "cable_ja": "USB-C",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "JBL公式ストアに掲載。一覧では売り切れ、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 4950,
+   "src": "JBL公式ストア、2026年12月"
+  },
+  "point_ja": "USB-C で直接つなぐイヤホン型",
+  "note_ja": "3.5mm端子には挿せない。買う前に機種の対応を確かめる",
+  "basis": "official",
+  "url": "https://jp.jbl.com/QUANTUM50C.html",
+  "sources": [
+   "https://jp.jbl.com/QUANTUM50C.html",
+   "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw181cb17e/pdfs/HUD0324_045_1_JBL_Quantum_50C_COMPATIBILITY_GUIDE.pdf",
+   "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwd999c7ae/pdfs/JBL_QUANTUM_50C_Specsheet_EN.pdf"
+  ]
+ },
+ {
+  "id": "turtle-beach-stealth-700-gen-3-xbox",
+  "name": "Stealth 700 Gen 3(Xbox版)",
+  "brand": "Turtle Beach",
+  "q": "Turtle Beach Stealth 700 Gen 3 Xbox",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USBレシーバーが2個付属。2台につないだまま、ボタンで切り替える",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "switch": "国内の発表では Switch も対応とあるが、つなぎかたの説明がない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームは2.4GHz、通話や音楽はBluetoothで同時に聞ける。音量は別々に変えられる",
+  "battery_h": 80,
+  "battery_note": null,
+  "charge_ja": "15分の充電で約3時間",
+  "driver_mm": 60,
+  "driver": null,
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "単一指向性。跳ね上げるとミュート。AIで雑音を減らす",
+  "anc": null,
+  "surround_ja": "Waves 3D Audio(Swarm IIアプリ)",
+  "soft_ja": "Swarm II(PC・スマホ)。10バンドEQ、マイク、ボタンの割り当て",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-A–USB-C 0.7m",
+  "pads_ja": null,
+  "glasses_ja": "メガネの当たりをやわらげるパッド(ProSpecs)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "Turtle Beach公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 34918,
+   "src": "SB C&Sの希望小売価格(発売時)、2024年11月"
+  },
+  "point_ja": "レシーバー2個で、Xbox と PC などをボタンで切り替えられる",
+  "note_ja": "有線では音が出ない",
+  "basis": "official",
+  "url": "https://www.turtlebeach.com/products/stealth-700-gen-3-headset",
+  "sources": [
+   "https://www.turtlebeach.com/products/stealth-700-gen-3-headset",
+   "https://eu.turtlebeach.com/products/stealth-700-gen-3-headset?Platform=Xbox&Color=Black",
+   "https://www.gdm.or.jp/pressrelease/2024/1127/565192"
+  ]
+ },
+ {
+  "id": "turtle-beach-stealth-700-gen-3-ps",
+  "name": "Stealth 700 Gen 3(PS版 / PC版)",
+  "brand": "Turtle Beach",
+  "q": "Turtle Beach Stealth 700 Gen 3",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USBレシーバーが2個付属。2台につないだまま、ボタンで切り替える",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox で使うには Xbox版が必要",
+   "ps5": "PS5 の対応は PS版 のページで確認。PC版 のページにあるのは PC だけ",
+   "switch": "国内の発表では Switch も対応とあるが、つなぎかたの説明がない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームは2.4GHz、通話や音楽はBluetoothで同時に聞ける。音量は別々に変えられる",
+  "battery_h": 80,
+  "battery_note": null,
+  "charge_ja": "15分の充電で約3時間",
+  "driver_mm": 60,
+  "driver": null,
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "単一指向性。跳ね上げるとミュート。AIで雑音を減らす",
+  "anc": null,
+  "surround_ja": "Waves 3D Audio(Swarm IIアプリ)",
+  "soft_ja": "Swarm II(PC・スマホ)。10バンドEQ、マイク、ボタンの割り当て",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-A–USB-C 0.7m",
+  "pads_ja": null,
+  "glasses_ja": "メガネの当たりをやわらげるパッド(ProSpecs)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "Turtle Beach公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 34918,
+   "src": "SB C&Sの希望小売価格(発売時)、2024年11月"
+  },
+  "point_ja": "2.4GHzとBluetoothを同時に聞けて、最大80時間",
+  "note_ja": "Xbox では使えない。有線では音が出ない",
+  "basis": "official",
+  "url": "https://eu.turtlebeach.com/products/stealth-700-gen-3-headset?Platform=PlayStation&Color=Black",
+  "sources": [
+   "https://eu.turtlebeach.com/products/stealth-700-gen-3-headset?Platform=PlayStation&Color=Black",
+   "https://www.turtlebeach.com/products/stealth-700-gen-3-headset?Platform=PC&amp=&Color=Black",
+   "https://www.turtlebeach.com/products/stealth-700-gen-3-headset",
+   "https://www.gdm.or.jp/pressrelease/2024/1127/565192"
+  ]
+ },
+ {
+  "id": "turtle-beach-stealth-pro-ii-xbox",
+  "name": "Stealth Pro II(Xbox版)",
+  "brand": "Turtle Beach",
+  "q": "Turtle Beach Stealth Pro II Xbox",
+  "type": "over",
+  "back": null,
+  "weight": 382,
+  "weight_ja": "マイクを付けると393g",
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "USBレシーバー1個と、充電台を兼ねた送信機が付属。追加のレシーバーは別売り",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "switch": "公式の対応機種に Switch はない",
+   "ps5": "音は16bit/48kHzまで",
+   "xbox": "音は16bit/48kHzまで"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームは2.4GHz、スマホの音はBluetoothで同時に聞ける。音量は別々に変えられる",
+  "battery_h": 40,
+  "battery_note": "電池1個あたり。電池は2個付属",
+  "charge_ja": "交換電池2個。使っていない1個を充電台で充電できる",
+  "driver_mm": 60,
+  "driver": null,
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性。跳ね上げるとミュート。本体にもマイクを内蔵",
+  "anc": true,
+  "surround_ja": "Dolby Atmos",
+  "soft_ja": "Swarm II(PC・スマホ)。10バンドEQ、マイク、ボタンの割り当て",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-A–USB-C 2m",
+  "pads_ja": null,
+  "glasses_ja": "メガネの当たりをやわらげるパッド(ProSpecs)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年7月下旬に国内発売。公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 54800,
+   "src": "SB C&Sの希望小売価格(発売時)、2026年7月"
+  },
+  "point_ja": "最大4台を切り替えられ、電池も差し替えられる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.turtlebeach.com/products/stealth-pro-ii-headset",
+  "sources": [
+   "https://www.turtlebeach.com/products/stealth-pro-ii-headset",
+   "https://prtimes.jp/main/html/rd/p/000001052.000022656.html"
+  ]
+ },
+ {
+  "id": "turtle-beach-stealth-pro-ii-pc",
+  "name": "Stealth Pro II(PC / PlayStation版)",
+  "brand": "Turtle Beach",
+  "q": "Turtle Beach Stealth Pro II PC",
+  "type": "over",
+  "back": null,
+  "weight": 382,
+  "weight_ja": "マイクを付けると393g",
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "USBレシーバー1個と、充電台を兼ねた送信機が付属。追加のレシーバーは別売り",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox で使うには Xbox版が必要",
+   "switch": "公式の対応機種に Switch はない",
+   "ps5": "音は16bit/48kHzまで"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームは2.4GHz、スマホの音はBluetoothで同時に聞ける。音量は別々に変えられる",
+  "battery_h": 40,
+  "battery_note": "電池1個あたり。電池は2個付属",
+  "charge_ja": "交換電池2個。使っていない1個を充電台で充電できる",
+  "driver_mm": 60,
+  "driver": null,
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性。跳ね上げるとミュート。本体にもマイクを内蔵",
+  "anc": true,
+  "surround_ja": "Dolby Atmos",
+  "soft_ja": "Swarm II(PC・スマホ)。10バンドEQ、マイク、ボタンの割り当て",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-A–USB-C 2m",
+  "pads_ja": null,
+  "glasses_ja": "メガネの当たりをやわらげるパッド(ProSpecs)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年7月下旬に国内発売。公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 54800,
+   "src": "SB C&Sの希望小売価格(発売時)、2026年7月"
+  },
+  "point_ja": "最大4台を切り替えられ、電池も差し替えられる",
+  "note_ja": "この版は Xbox では使えない",
+  "basis": "official",
+  "url": "https://www.turtlebeach.com/products/stealth-pro-ii-headset",
+  "sources": [
+   "https://www.turtlebeach.com/products/stealth-pro-ii-headset",
+   "https://prtimes.jp/main/html/rd/p/000001052.000022656.html"
+  ]
+ },
+ {
+  "id": "turtle-beach-stealth-pro-xbox",
+  "name": "Stealth Pro(Xbox版)",
+  "brand": "Turtle Beach",
+  "q": "Turtle Beach Stealth Pro",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "充電台を兼ねた送信機。横のスイッチで Xbox と PlayStation を切り替える",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "switch": "公式の対応機種に Switch はない",
+   "ps5": "送信機のスイッチを切り替えて使う"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームは2.4GHz、通話や音楽はBluetoothで同時に聞ける",
+  "battery_h": 12,
+  "battery_note": "電池1個あたり「12時間以上」。電池は2個付属",
+  "charge_ja": "交換電池2個を送信機の台で充電。15分で約3時間",
+  "driver_mm": 50,
+  "driver": null,
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性。本体にもマイクを内蔵",
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": "Audio Hub(PC・Mac・スマホ)。10バンドEQ、ANCの強さ",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": "メガネの当たりをやわらげるパッド(ProSpecs)",
+  "release": null,
+  "status": "unknown",
+  "status_ja": "米国公式サイトに掲載、2026年10月",
+  "successor": "turtle-beach-stealth-pro-ii-xbox",
+  "jp": null,
+  "price": null,
+  "point_ja": "電池を差し替えながら使え、ANCも付く",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.turtlebeach.com/products/stealth-pro-headset",
+  "sources": [
+   "https://www.turtlebeach.com/products/stealth-pro-headset"
+  ]
+ },
+ {
+  "id": "turtle-beach-atlas-air",
+  "name": "Atlas Air",
+  "brand": "Turtle Beach",
+  "q": "Turtle Beach Atlas Air",
+  "type": "over",
+  "back": "open",
+  "weight": 301,
+  "weight_ja": "マイク込み。国内の発表は約300g",
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-Aのレシーバー付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "3.5mmの有線だけ",
+   "switch": "国内の発表で対応。2.4GHzで使えるかは書かれていない"
+  },
+  "simul": [],
+  "simul_ja": "ボタンで切り替える。同時に鳴るとは書かれていない",
+  "battery_h": 50,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性。跳ね上げるとミュート",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "Swarm II(PC・スマホ)。10バンドEQ、マイク、ボタンの割り当て",
+  "dac_ja": null,
+  "cable_ja": "3.5mm と、充電用 USB-A–USB-C 1.8m",
+  "pads_ja": "形状記憶フォーム",
+  "glasses_ja": "メガネの当たりをやわらげるパッド(ProSpecs)",
+  "release": 2024,
+  "status": "unknown",
+  "status_ja": "米国公式は新品の値段がなく再生品だけ、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 34850,
+   "src": "SB C&Sの希望小売価格(発売時)、2024年6月"
+  },
+  "point_ja": "数少ない、開放型のワイヤレス",
+  "note_ja": "開放型なので、まわりに音がもれる",
+  "basis": "official",
+  "url": "https://www.turtlebeach.com/products/atlas-air-headset",
+  "sources": [
+   "https://www.turtlebeach.com/products/atlas-air-headset",
+   "https://cas.softbank.jp/wp-content/uploads/2024/06/240619_01.pdf"
+  ]
+ },
+ {
+  "id": "turtle-beach-atlas-200",
+  "name": "Atlas 200",
+  "brand": "Turtle Beach",
+  "q": "Turtle Beach Atlas 200",
+  "type": "over",
+  "back": null,
+  "weight": 280,
+  "weight_ja": "約",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "switch": "公式は「3.5mm端子のあるゲーム機」とだけ書いている"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": null,
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "単一指向性。跳ね上げるとミュート",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.2m、3.5mm 4極",
+  "pads_ja": "布と形状記憶フォーム",
+  "glasses_ja": "メガネをかける人向けの二重フォームのパッド(ProSpecs)",
+  "release": null,
+  "status": "current",
+  "status_ja": "米国公式サイトで販売中、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "50mmドライバーで約280gの有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.turtlebeach.com/products/atlas-200-headset",
+  "sources": [
+   "https://www.turtlebeach.com/products/atlas-200-headset"
+  ]
+ },
+ {
+  "id": "turtle-beach-stealth-500-switch-2",
+  "name": "Stealth 500(Switch 2版)",
+  "brand": "Turtle Beach",
+  "q": "Turtle Beach Stealth 500 Switch 2",
+  "type": "over",
+  "back": null,
+  "weight": 233,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-Cのレシーバー付属",
+  "plat": {
+   "pc": [],
+   "ps5": [],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "switch": "公式の対応は Switch 2"
+  },
+  "simul": [],
+  "simul_ja": "ボタンで Switch 2 とスマホを切り替える",
+  "battery_h": 40,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "Swarm II(PC・スマホ)。音のプリセット、マイク",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-A–USB-C 0.7m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "米国公式サイトで販売中、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "Switch 2 用の USB-C レシーバーが付いた233g",
+  "note_ja": "PC・PS5・Xbox は公式の対応に入っていない",
+  "basis": "official",
+  "url": "https://www.turtlebeach.com/products/stealth-500-headset-nintendo-switch-2",
+  "sources": [
+   "https://www.turtlebeach.com/products/stealth-500-headset-nintendo-switch-2"
+  ]
+ },
+ {
+  "id": "turtle-beach-recon-70",
+  "name": "Recon 70",
+  "brand": "Turtle Beach",
+  "q": "Turtle Beach Recon 70",
+  "type": "over",
+  "back": "closed",
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート",
+  "anc": null,
+  "surround_ja": "Windows Sonic / Dolby Atmos / PS5の3Dオーディオ(機械の側の機能)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.2m、3.5mm(PC版は2m)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式サイトに掲載、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 6790,
+   "src": "SB C&Sの希望小売価格(発売時)、2024年5月"
+  },
+  "point_ja": "3.5mmだけの入門機。どの版も中身の対応機種は同じ",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.turtlebeach.com/products/recon-70-headset",
+  "sources": [
+   "https://www.turtlebeach.com/products/recon-70-headset",
+   "https://cas.softbank.jp/wp-content/uploads/2024/05/240522_01.pdf",
+   "https://cas.softbank.jp/wp-content/uploads/2023/08/230802_01.pdf"
+  ]
+ },
+ {
+  "id": "turtle-beach-recon-50",
+  "name": "Recon 50",
+  "brand": "Turtle Beach",
+  "q": "Turtle Beach Recon 50",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "無指向性。ケーブルのボタンでミュート",
+  "anc": null,
+  "surround_ja": "Windows Sonic(Xbox・Windows 10)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.2m、3.5mm。音量とミュートの操作付き",
+  "pads_ja": "合成皮革",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式サイトに掲載、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 3690,
+   "src": "SB C&Sの希望小売価格(発売時)、2024年5月(Recon 50 P)"
+  },
+  "point_ja": "マイクを外せる3千円台の有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.turtlebeach.com/products/recon-50-headset",
+  "sources": [
+   "https://www.turtlebeach.com/products/recon-50-headset",
+   "https://cas.softbank.jp/wp-content/uploads/2024/05/240522_01.pdf",
+   "https://cas.softbank.jp/wp-content/uploads/2023/08/230802_01.pdf"
+  ]
+ },
+ {
+  "id": "turtle-beach-airlite-fit",
+  "name": "Airlite Fit(Switch用)",
+  "brand": "Turtle Beach",
+  "q": "Turtle Beach Airlite Fit",
+  "type": "over",
+  "back": "closed",
+  "weight": 228,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [],
+   "ps5": [],
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": []
+  },
+  "plat_ja": {
+   "switch": "公式の対応は初代 Switch・Lite・有機ELモデル"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "双指向性。跳ね上げるとミュート",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.15m、3.5mm",
+  "pads_ja": "布(ジャージーニット)",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "米国公式サイトで販売中、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "Switch 用の228gの有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset",
+  "sources": [
+   "https://www.turtlebeach.com/products/airlite-fit-wired-gaming-headset"
+  ]
+ },
+ {
+  "id": "turtle-beach-stealth-600-gen-3-xbox",
+  "name": "Stealth 600 Gen 3(Xbox版)",
+  "brand": "Turtle Beach",
+  "q": "Turtle Beach Stealth 600 Gen 3 Xbox",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-A のレシーバー付属",
+  "plat": {
+   "pc": [
+    "bt"
+   ],
+   "ps5": [],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "bt"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "Bluetooth でつなぐ。レシーバーの対応は Xbox とだけ書かれている",
+   "switch": "Bluetooth でつなぐ",
+   "ps5": "PS5 で使うには PS版 が必要"
+  },
+  "simul": [],
+  "simul_ja": "ボタンで 2.4GHz と Bluetooth を切り替える",
+  "battery_h": 80,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": null,
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "単一指向性。跳ね上げるとミュート。AIで雑音を減らす",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "Swarm II(PC・スマホ)。10バンドEQ、マイク、ボタンの割り当て",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-A–USB-C 0.7m",
+  "pads_ja": null,
+  "glasses_ja": "メガネの当たりをやわらげるパッド(ProSpecs)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "Turtle Beach公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 19120,
+   "src": "SB C&Sの希望小売価格(発売時)、2024年6月"
+  },
+  "point_ja": "Xbox で 2.4GHz が最大80時間使える",
+  "note_ja": "有線では音が出ない。2つの音を同時には聞けない",
+  "basis": "official",
+  "url": "https://www.turtlebeach.com/products/stealth-600-headset",
+  "sources": [
+   "https://eu.turtlebeach.com/products/stealth-600-headset?Platform=Xbox&Color=Black",
+   "https://www.turtlebeach.com/products/stealth-600-headset?Platform=Xbox&amp=&Color=Black",
+   "https://cas.softbank.jp/wp-content/uploads/2024/06/240619_01.pdf"
+  ]
+ },
+ {
+  "id": "turtle-beach-stealth-600-gen-3-ps",
+  "name": "Stealth 600 Gen 3(PS版 / PC版)",
+  "brand": "Turtle Beach",
+  "q": "Turtle Beach Stealth 600 Gen 3",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-A のレシーバー付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox で使うには Xbox版 が必要",
+   "switch": "国内の発表では対応とあるが、欧州の公式の対応表にはない"
+  },
+  "simul": [],
+  "simul_ja": "ボタンで 2.4GHz と Bluetooth を切り替える",
+  "battery_h": 80,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": null,
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "単一指向性。跳ね上げるとミュート。AIで雑音を減らす",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "Swarm II(PC・スマホ)。10バンドEQ、マイク、ボタンの割り当て",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-A–USB-C 0.7m",
+  "pads_ja": null,
+  "glasses_ja": "メガネの当たりをやわらげるパッド(ProSpecs)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "Turtle Beach公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 19120,
+   "src": "SB C&Sの希望小売価格(発売時)、2024年6月"
+  },
+  "point_ja": "2.4GHz で最大80時間。PS5 と PC で使える",
+  "note_ja": "有線では音が出ない。2つの音を同時には聞けない",
+  "basis": "official",
+  "url": "https://eu.turtlebeach.com/products/stealth-600-headset?Platform=PlayStation&Color=Black",
+  "sources": [
+   "https://eu.turtlebeach.com/products/stealth-600-headset?Platform=PlayStation&Color=Black",
+   "https://www.turtlebeach.com/products/stealth-600-headset",
+   "https://cas.softbank.jp/wp-content/uploads/2024/06/240619_01.pdf",
+   "https://www.phileweb.com/news/d-av/202406/19/60553.html"
+  ]
+ },
+ {
+  "id": "turtle-beach-stealth-500-xbox",
+  "name": "Stealth 500(Xbox版)",
+  "brand": "Turtle Beach",
+  "q": "Turtle Beach Stealth 500 Xbox",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USBレシーバー付属",
+  "plat": {
+   "pc": [
+    "bt"
+   ],
+   "ps5": [],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "レシーバーでは PC の音が出ない。Bluetooth でつなぐ",
+   "ps5": "PS5 で使うには PS版 が必要"
+  },
+  "simul": [],
+  "simul_ja": "ボタンで 2.4GHz と Bluetooth を切り替える",
+  "battery_h": 40,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "Swarm II(PC・スマホ)。10バンドEQ、マイク、ボタンの割り当て",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-A–USB-C 2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "Turtle Beach公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 15490,
+   "src": "SB C&Sの希望小売価格(発売時)、2024年6月"
+  },
+  "point_ja": "Xbox で 2.4GHz が最大40時間使える",
+  "note_ja": "Xbox版 のレシーバーは、PC の音に対応していない",
+  "basis": "official",
+  "url": "https://eu.turtlebeach.com/products/stealth-500-headset?Platform=Xbox&Color=Black",
+  "sources": [
+   "https://eu.turtlebeach.com/products/stealth-500-headset?Platform=Xbox&Color=Black",
+   "https://cas.softbank.jp/wp-content/uploads/2024/06/240619_01.pdf"
+  ]
+ },
+ {
+  "id": "turtle-beach-stealth-500-ps",
+  "name": "Stealth 500(PS版 / PC版)",
+  "brand": "Turtle Beach",
+  "q": "Turtle Beach Stealth 500",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USBレシーバー付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox で使うには Xbox版 が必要",
+   "switch": "公式の対応表にない。Switch 2 には専用の版がある"
+  },
+  "simul": [],
+  "simul_ja": "ボタンで 2.4GHz と Bluetooth を切り替える",
+  "battery_h": 40,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "Swarm II(PC・スマホ)。10バンドEQ、マイク、ボタンの割り当て",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-A–USB-C 2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "Turtle Beach公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 15490,
+   "src": "SB C&Sの希望小売価格(発売時)、2024年6月"
+  },
+  "point_ja": "PS5 と PC で、2.4GHz が最大40時間使える",
+  "note_ja": "有線では音が出ない",
+  "basis": "official",
+  "url": "https://eu.turtlebeach.com/products/stealth-500-headset?Platform=PlayStation&Color=Black",
+  "sources": [
+   "https://eu.turtlebeach.com/products/stealth-500-headset?Platform=PlayStation&Color=Black",
+   "https://www.turtlebeach.com/products/stealth-500-headset?Platform=PC&amp=&Color=Black",
+   "https://cas.softbank.jp/wp-content/uploads/2024/06/240619_01.pdf"
+  ]
+ },
+ {
+  "id": "xbox-wireless-headset-2024",
+  "name": "Xbox ワイヤレス ヘッドセット(2024年版)",
+  "brand": "Microsoft",
+  "q": "Xbox ワイヤレス ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 320,
+  "weight_ja": null,
+  "connect": [
+   "xbw",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "レシーバーなし。本体どうしを直接つなぐ",
+  "plat": {
+   "pc": [
+    "bt",
+    "usb"
+   ],
+   "ps5": [],
+   "xbox": [
+    "xbw"
+   ],
+   "switch": [],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "Windows 10/11。Bluetooth 4.2以降か、別売りのUSB-Cケーブル",
+   "ps5": "公式の対応機種に PlayStation はない",
+   "switch": "公式の対応機種に Switch はない"
+  },
+  "simul": [
+   "xbw+bt"
+  ],
+  "simul_ja": "Xbox でゲームをしながら、スマホの通話で話せる",
+  "battery_h": 20,
+  "battery_note": null,
+  "charge_ja": "30分の充電で約4時間、満充電は約3時間。USB-C",
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": 32,
+  "mic": "fixed",
+  "mic_ja": "曲げられるアーム。自動ミュートと、声を取り出す機能",
+  "anc": null,
+  "surround_ja": "Dolby Atmos(追加料金なし)/ Windows Sonic / DTS Headphone:X",
+  "soft_ja": "Xbox アクセサリー アプリ。EQ、低音、自動ミュート",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "Xbox公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 15980,
+   "src": "Microsoft Store、2026年12月"
+  },
+  "point_ja": "レシーバーなしで Xbox に直接つながる",
+  "note_ja": "PS5・Switch では使えない",
+  "basis": "official",
+  "url": "https://www.xbox.com/ja-jp/accessories/headsets/xbox-wireless-headset",
+  "sources": [
+   "https://www.xbox.com/ja-jp/accessories/headsets/xbox-wireless-headset",
+   "https://www.microsoft.com/ja-jp/d/xbox-%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9-%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88/9203q8w23lhn"
+  ]
+ },
+ {
+  "id": "xbox-stereo-headset",
+  "name": "Xbox ステレオ ヘッドセット",
+  "brand": "Microsoft",
+  "q": "Xbox ステレオ ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [],
+   "xbox": [
+    "35"
+   ],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": {
+   "xbox": "コントローラーの3.5mm端子につなぐ",
+   "ps5": "公式の対応機種に PlayStation はない",
+   "switch": "公式の対応機種に Switch はない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": null,
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "使わないときは引っ込む",
+  "anc": false,
+  "surround_ja": "Windows Sonic / Dolby Atmos / DTS Headphone:X(一部は別に購入)",
+  "soft_ja": "Xbox アクセサリー アプリ",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "Microsoft Storeに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 7128,
+   "src": "Microsoft Store、2026年12月"
+  },
+  "point_ja": "コントローラーに挿すだけの純正品。充電いらず",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.microsoft.com/ja-jp/d/xbox-%E3%82%B9%E3%83%86%E3%83%AC%E3%82%AA-%E3%83%98%E3%83%83%E3%83%88%E3%82%BB%E3%83%83%E3%83%88/8qqqt5gcmj7b",
+  "sources": [
+   "https://www.microsoft.com/ja-jp/d/xbox-%E3%82%B9%E3%83%86%E3%83%AC%E3%82%AA-%E3%83%98%E3%83%83%E3%83%88%E3%82%BB%E3%83%83%E3%83%88/8qqqt5gcmj7b"
+  ]
+ },
+ {
+  "id": "hori-gaming-headset-pro-ps",
+  "name": "ホリ ゲーミングヘッドセット プロ for PS5 / PS4 / PC",
+  "brand": "HORI",
+  "q": "ホリ ゲーミングヘッドセット プロ",
+  "type": "over",
+  "back": null,
+  "weight": 250,
+  "weight_ja": "約",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": null,
+  "ohm": 32,
+  "mic": "retract",
+  "mic_ja": "単一指向性。本体に収納できる",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約1.5m、3.5mm 4極",
+  "pads_ja": "人工皮革とメッシュの2種類が付属",
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "unknown",
+  "status_ja": "HORI公式サイトに掲載。いま店で買えるかは未確認、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 7480,
+   "src": "HORI公式サイト、2026年11月"
+  },
+  "point_ja": "人工皮革とメッシュ、2種類のパッドが付く",
+  "note_ja": "公式の対応は PS5・PS4・PC だけ",
+  "basis": "official",
+  "url": "https://hori.jp/products/p5/hori_ghs_pro_bl/",
+  "sources": [
+   "https://hori.jp/products/p5/hori_ghs_pro_bl/"
+  ]
+ },
+ {
+  "id": "hori-gaming-headset-high-grade-ps",
+  "name": "ホリ ゲーミングヘッドセット ハイグレード for PS5 / PS4 / PC",
+  "brand": "HORI",
+  "q": "ホリ ゲーミングヘッドセット ハイグレード",
+  "type": "over",
+  "back": null,
+  "weight": 250,
+  "weight_ja": "約",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約1.5m、3.5mm 4極",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2019,
+  "status": "unknown",
+  "status_ja": "HORI公式サイトに掲載。いま店で買えるかは未確認、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 4928,
+   "src": "HORI公式サイト、2026年12月"
+  },
+  "point_ja": "マイクを外せる PS5・PC 用の有線",
+  "note_ja": "公式の対応は PS5・PS4・PC だけ",
+  "basis": "official",
+  "url": "https://hori.jp/products/p4/hori_ghs_hg_bk/",
+  "sources": [
+   "https://hori.jp/products/p4/hori_ghs_hg_bk/"
+  ]
+ },
+ {
+  "id": "hori-gaming-headset-high-grade-switch",
+  "name": "ホリ ゲーミングヘッドセット ハイグレード for Switch",
+  "brand": "HORI",
+  "q": "ホリ ゲーミングヘッドセット ハイグレード Switch",
+  "type": "over",
+  "back": null,
+  "weight": 250,
+  "weight_ja": "約",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [],
+   "ps5": [],
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": []
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約1.5m+約2.5mの延長ケーブル、3.5mm 4極",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2019,
+  "status": "unknown",
+  "status_ja": "HORI公式サイトに掲載。いま店で買えるかは未確認、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 5258,
+   "src": "HORI公式サイト、2026年11月"
+  },
+  "point_ja": "約2.5mの延長ケーブル付きで、TVモードの本体に届く",
+  "note_ja": "公式の対応は Switch だけ",
+  "basis": "official",
+  "url": "https://hori.jp/products/nsw/hori_ghs_hg_bk/",
+  "sources": [
+   "https://hori.jp/products/nsw/hori_ghs_hg_bk/"
+  ]
+ },
+ {
+  "id": "hori-gaming-headset-standard-ps",
+  "name": "ホリ ゲーミングヘッドセット スタンダード for PS5 / PS4 / PC",
+  "brand": "HORI",
+  "q": "ホリ ゲーミングヘッドセット スタンダード",
+  "type": "over",
+  "back": null,
+  "weight": 250,
+  "weight_ja": "約",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": 32,
+  "mic": "fixed",
+  "mic_ja": "曲げられるアーム",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約1.5m、3.5mm 4極",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2019,
+  "status": "unknown",
+  "status_ja": "HORI公式サイトに掲載。いま店で買えるかは未確認、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 3278,
+   "src": "HORI公式サイト、2026年12月"
+  },
+  "point_ja": "3千円台の PS5・PC 用の有線",
+  "note_ja": "公式の対応は PS5・PS4・PC だけ",
+  "basis": "official",
+  "url": "https://hori.jp/products/p4/hori_ghs_std_bk/",
+  "sources": [
+   "https://hori.jp/products/p4/hori_ghs_std_bk/"
+  ]
+ },
+ {
+  "id": "hori-gaming-headset-in-ear-ps",
+  "name": "ホリ ゲーミングヘッドセット インイヤー for PS5 / PS4 / PC",
+  "brand": "HORI",
+  "q": "ホリ ゲーミングヘッドセット インイヤー",
+  "type": "ear",
+  "back": null,
+  "weight": 25,
+  "weight_ja": "全体の重さ、約",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 10,
+  "driver": null,
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "無指向性。外せるアームのマイクと、ケーブルのマイクの2つ",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約1.2m、3.5mm 4極",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2019,
+  "status": "unknown",
+  "status_ja": "HORI公式サイトに掲載。いま店で買えるかは未確認、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 2508,
+   "src": "HORI公式サイト、2026年12月"
+  },
+  "point_ja": "アームのマイクが付くイヤホン型",
+  "note_ja": "公式の対応は PS5・PS4・PC だけ",
+  "basis": "official",
+  "url": "https://hori.jp/products/p4/hori_ghs_ie_bk/",
+  "sources": [
+   "https://hori.jp/products/p4/hori_ghs_ie_bk/"
+  ]
+ },
+ {
+  "id": "hori-gaming-headset-in-ear-switch-2",
+  "name": "ホリ ゲーミングヘッドセット インイヤー for Switch 2",
+  "brand": "HORI",
+  "q": "ホリ ゲーミングヘッドセット インイヤー Switch2",
+  "type": "ear",
+  "back": null,
+  "weight": 25,
+  "weight_ja": "全体の重さ、約",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [],
+   "ps5": [],
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": []
+  },
+  "plat_ja": {
+   "switch": "Switch 2 と Switch・Lite・有機ELモデル"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 10,
+  "driver": null,
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "無指向性。外せるアームのマイクと、ケーブルのマイク",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約1.2m、3.5mm 4極",
+  "pads_ja": "イヤーキャップ S・M・L",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "HORI公式サイトに掲載。2026年7月発売、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 3980,
+   "src": "HORI公式サイト、2026年12月"
+  },
+  "point_ja": "Switch 2 の公式ライセンス品のイヤホン型",
+  "note_ja": "ゲームがボイスチャットに対応していないと、マイクは使えない",
+  "basis": "official",
+  "url": "https://hori.jp/products/nsx/nsx-241/",
+  "sources": [
+   "https://hori.jp/products/nsx/nsx-241/"
+  ]
+ },
+ {
+  "id": "elecom-hs-gh60obk",
+  "name": "HS-GH60OBK",
+  "brand": "エレコム",
+  "q": "エレコム HS-GH60OBK",
+  "type": "over",
+  "back": null,
+  "weight": 174,
+  "weight_ja": "約、マイク込み",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-A と USB-C の両方に挿せる",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "switch": "Switch 2 のTVモードと携帯モード",
+   "xbox": "公式の説明に Xbox はない",
+   "mobile": "レシーバーは USB-C 端子のある機種。すべての機種の動作は保証されていない"
+  },
+  "simul": null,
+  "simul_ja": "本体のスイッチで、2.4GHz と Bluetooth を切り替える",
+  "battery_h": 33.5,
+  "battery_note": "2.4GHzのとき。Bluetoothなら約54時間",
+  "charge_ja": "約3時間。USB-C",
+  "driver_mm": 39.5,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "無指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式サイトで新商品。2026年9月下旬発売",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "約174gの軽いワイヤレス。USB-A と USB-C の両方に挿せる",
+  "note_ja": "有線では音が出ない",
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-GH60OBK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-GH60OBK.html",
+   "https://www.elecom.co.jp/news/new/20260930-04/"
+  ]
+ },
+ {
+  "id": "elecom-hs-gmw70bk",
+  "name": "HS-GMW70BK",
+  "brand": "エレコム",
+  "q": "エレコム HS-GMW70BK",
+  "type": "over",
+  "back": null,
+  "weight": 220,
+  "weight_ja": "約、付属品を除く",
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "USB-A / USB-C のアダプター。ミキサー機能付き",
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "公式に書かれているのは3.5mmの有線だけ",
+   "xbox": "公式の対応機種に Xbox はない"
+  },
+  "simul": null,
+  "simul_ja": "アダプターのミキサーで、ゲーム音と通話の音を同時に聞ける",
+  "battery_h": 16,
+  "battery_note": null,
+  "charge_ja": "約3.5時間。USB Micro-B",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm 4極(電池が切れても使える)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "ended",
+  "status_ja": "エレコム公式サイトに販売終了と表示、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 25080,
+   "src": "エレコム公式サイト(販売終了)、2026年12月"
+  },
+  "point_ja": "ゲーム音と通話を混ぜるミキサーが付いた2.4GHz",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-GMW70BK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-GMW70BK.html"
+  ]
+ },
+ {
+  "id": "elecom-hs-gmw100bk",
+  "name": "HS-GMW100BK",
+  "brand": "エレコム",
+  "q": "エレコム HS-GMW100BK",
+  "type": "over",
+  "back": null,
+  "weight": 312,
+  "weight_ja": "約、付属品を除く",
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "USB-A / USB-C のアダプター。ミキサー機能付き",
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "公式に書かれているのは3.5mmの有線だけ",
+   "xbox": "公式の対応機種に Xbox はない"
+  },
+  "simul": null,
+  "simul_ja": "アダプターのミキサーで、ゲーム音と通話の音を同時に聞ける",
+  "battery_h": 12,
+  "battery_note": "ライトを消したとき。つけると約7時間",
+  "charge_ja": "約3.5時間。USB Micro-B",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": "3Dサラウンド(本体のボタン)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm 4極(電池が切れても使える)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "ended",
+  "status_ja": "エレコム公式サイトに販売終了と表示、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 28996,
+   "src": "エレコム公式サイト(販売終了)、2026年12月"
+  },
+  "point_ja": "ミキサーと3Dサラウンドのボタンが付いた2.4GHz",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-GMW100BK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-GMW100BK.html"
+  ]
+ },
+ {
+  "id": "elecom-v-custom-ve300m",
+  "name": "V custom VE300M",
+  "brand": "エレコム",
+  "q": "エレコム HS-VE300MBK",
+  "type": "ear",
+  "back": null,
+  "weight": 6,
+  "weight_ja": "約、ケーブルとマイクを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "マイクと音声が分かれた3極の端子。4極への変換ケーブルが付属",
+   "ps5": "公式ページには書かれていない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 10,
+  "driver": "dynamic",
+  "ohm": 16,
+  "mic": "removable",
+  "mic_ja": "首にかけるアーム型の別マイク(約30g)。無指向性、ミュート付き",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式(MMCX)約1.5m、3.5mm。3極→4極の変換付き",
+  "pads_ja": "イヤーピース S・M・L・XL",
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "エレコム公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "イヤホンに、別体のアームマイクを組み合わせる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-VE300MBK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-VE300MBK.html",
+   "https://www.elecom.co.jp/news/new/20240730-04/index.html"
+  ]
+ },
+ {
+  "id": "hori-gaming-headset-standard-switch-2",
+  "name": "ホリ ゲーミングヘッドセット スタンダード for Switch 2",
+  "brand": "HORI",
+  "q": "ホリ ゲーミングヘッドセット スタンダード Switch2",
+  "type": "over",
+  "back": null,
+  "weight": 250,
+  "weight_ja": "約",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [],
+   "ps5": [],
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": []
+  },
+  "plat_ja": {
+   "switch": "Switch 2 と Switch・Lite・有機ELモデル"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約1.5m+約2.5mの延長ケーブル、3.5mm 4極",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "HORI公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 3980,
+   "src": "HORI公式サイト、2026年12月"
+  },
+  "point_ja": "約2.5mの延長ケーブル付きで、TVモードの Switch 2 に届く",
+  "note_ja": "公式の対応は Switch 2 と Switch だけ",
+  "basis": "official",
+  "url": "https://hori.jp/products/nsx/nsx-145/",
+  "sources": [
+   "https://hori.jp/products/nsx/nsx-145/"
+  ]
+ },
+ {
+  "id": "elecom-v-custom-vh300",
+  "name": "V custom VH300",
+  "brand": "エレコム",
+  "q": "エレコム HS-VH300BK",
+  "type": "over",
+  "back": null,
+  "weight": 240,
+  "weight_ja": "約、ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": []
+  },
+  "plat_ja": {
+   "switch": "マイクを下ろしてミュートを解除してからつなぐ",
+   "xbox": "公式の対応表に Xbox はない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": "全指向性。ミュート付き",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式 約1.5m、3.5mm 4極。PC用に3極2本への変換付き",
+  "pads_ja": "厚さの違う交換パッドが付属",
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "エレコム公式サイトに発売中と表示、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "厚さの違うパッドに付け替えられる有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-VH300BK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-VH300BK.html",
+   "https://www.elecom.co.jp/news/new/20231219-03/"
+  ]
+ },
+ {
+  "id": "elecom-v-custom-ve300",
+  "name": "V custom VE300(マイクなし)",
+  "brand": "エレコム",
+  "q": "エレコム HS-VE300BK",
+  "type": "ear",
+  "back": null,
+  "weight": 6,
+  "weight_ja": "約、ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "公式ページにあるのはヘッドホン端子のある PC だけ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 10,
+  "driver": "dynamic",
+  "ohm": 16,
+  "mic": "none",
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式(MMCX)約1.5m、3.5mm 3極",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "エレコム公式サイトに発売中と表示、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "ケーブルを替えられる、マイクなしのイヤホン型",
+  "note_ja": "マイクは付いていない。マイク付きは VE300M",
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-VE300BK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-VE300BK.html"
+  ]
+ },
+ {
+  "id": "elecom-hs-g09su",
+  "name": "HS-G09SUWH",
+  "brand": "エレコム",
+  "q": "エレコム HS-G09SUWH",
+  "type": "over",
+  "back": null,
+  "weight": 215,
+  "weight_ja": "約、ケーブルを除く",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [
+    "usb"
+   ],
+   "mobile": []
+  },
+  "plat_ja": {
+   "switch": "端子は USB-A",
+   "xbox": "公式の対応表に Xbox はない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "fixed",
+  "mic_ja": "単一指向性。ミュート付き",
+  "anc": false,
+  "surround_ja": "3Dサラウンド(手もとのボタン)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約1.8m、USB-A",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "エレコム公式サイトに発売中と表示、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "USB で PS5・Switch・PC につながる",
+  "note_ja": "3.5mm端子では使えない",
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-G09SUWH.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-G09SUWH.html"
+  ]
+ },
+ {
+  "id": "elecom-hs-g50",
+  "name": "HS-G50BK",
+  "brand": "エレコム",
+  "q": "エレコム HS-G50BK",
+  "type": "over",
+  "back": null,
+  "weight": 255,
+  "weight_ja": "約、ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": []
+  },
+  "plat_ja": {
+   "switch": "マイクを下ろしてミュートを解除してからつなぐ",
+   "xbox": "公式の対応表に Xbox はない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 21,
+  "mic": "flip",
+  "mic_ja": "全指向性。上げるとミュート",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約2.0m、3.5mm 4極。PC用に3極2本への変換付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "エレコム公式サイトに発売中と表示、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 10648,
+   "src": "エレコム公式サイト、2026年12月"
+  },
+  "point_ja": "マイクを上げるとミュートになる有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-G50BK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-G50BK.html"
+  ]
+ },
+ {
+  "id": "elecom-hs-g01",
+  "name": "HS-G01BK",
+  "brand": "エレコム",
+  "q": "エレコム HS-G01BK",
+  "type": "over",
+  "back": null,
+  "weight": 250,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": []
+  },
+  "plat_ja": {
+   "xbox": "公式の対応表に Xbox はない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 21,
+  "mic": null,
+  "mic_ja": "無指向性。ミュート付き",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約2.0m、3.5mm 4極。PC用に3極2本への変換付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "エレコム公式サイトに発売中と表示、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 12573,
+   "src": "エレコム公式サイト、2026年10月"
+  },
+  "point_ja": "50mmドライバーの有線。PS5 と Switch が公式の対応に入る",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-G01BK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-G01BK.html"
+  ]
+ },
+ {
+  "id": "elecom-hs-g40",
+  "name": "HS-G40BK",
+  "brand": "エレコム",
+  "q": "エレコム HS-G40BK",
+  "type": "over",
+  "back": null,
+  "weight": 234,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "公式の対応表は PS4 まで",
+   "xbox": "公式の対応表に Xbox はない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": "無指向性。ミュート付き",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約2.0m、3.5mm 4極。変換ケーブル付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "エレコム公式サイトに発売中と表示、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 9845,
+   "src": "エレコム公式サイト、2026年11月"
+  },
+  "point_ja": "スマホにも挿せる50mmドライバーの有線",
+  "note_ja": "公式の対応表は PS4 まで。PS5 の記載はない",
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-G40BK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-G40BK.html"
+  ]
+ },
+ {
+  "id": "elecom-hs-g30",
+  "name": "HS-G30BK",
+  "brand": "エレコム",
+  "q": "エレコム HS-G30BK",
+  "type": "over",
+  "back": null,
+  "weight": 182,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "公式の対応表は PS4 まで",
+   "xbox": "公式の対応表に Xbox はない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": "無指向性。ミュート付き",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約2.0m、3.5mm 4極。PC用に3極2本への変換付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "エレコム公式サイトに発売中と表示、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 7414,
+   "src": "エレコム公式サイト、2026年10月"
+  },
+  "point_ja": "182gの軽い有線",
+  "note_ja": "公式の対応表は PS4 まで。PS5 の記載はない",
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-G30BK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-G30BK.html"
+  ]
+ },
+ {
+  "id": "elecom-hs-gm02st",
+  "name": "HS-GM02STBK",
+  "brand": "エレコム",
+  "q": "エレコム HS-GM02STBK",
+  "type": "on",
+  "back": null,
+  "weight": 133,
+  "weight_ja": "約、ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式の対応表に Xbox はない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "fixed",
+  "mic_ja": "無指向性。ミュート付き",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約1.0m+約1.5mの延長、3.5mm 4極",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "エレコム公式サイトに発売中と表示、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 7095,
+   "src": "エレコム公式サイト、2026年12月"
+  },
+  "point_ja": "約133gの小さな有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-GM02STBK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-GM02STBK.html"
+  ]
+ },
+ {
+  "id": "elecom-hs-gm04mst",
+  "name": "HS-GM04MSTBK",
+  "brand": "エレコム",
+  "q": "エレコム HS-GM04MSTBK",
+  "type": "over",
+  "back": null,
+  "weight": 158,
+  "weight_ja": "約、ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式の対応表に Xbox はない"
+  },
+  "simul": null,
+  "simul_ja": "付属のアナログミキサーで、ゲーム音とスマホの通話を同時に聞ける",
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": "無指向性。ミュート付き",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": "アナログミキサーが付属",
+  "cable_ja": "約1.0m+約1.5mの延長、3.5mm 4極",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "エレコム公式サイトに発売中と表示、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 9405,
+   "src": "エレコム公式サイト、2026年12月"
+  },
+  "point_ja": "ゲーム音とスマホの通話を混ぜるミキサーが付く",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-GM04MSTBK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-GM04MSTBK.html"
+  ]
+ },
+ {
+  "id": "elecom-hs-arma100",
+  "name": "HS-ARMA100BK",
+  "brand": "エレコム",
+  "q": "エレコム HS-ARMA100BK",
+  "type": "over",
+  "back": null,
+  "weight": 232,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": []
+  },
+  "plat_ja": {
+   "ps5": "公式の対応表は PS4 まで",
+   "xbox": "公式の対応表に Xbox はない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "無指向性。ミュート付き",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約2.0m、3.5mm 4極。PC用に3極2本への変換付き",
+  "pads_ja": "低反発ウレタンとメッシュ",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "エレコム公式サイトに在庫限定と表示、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 12199,
+   "src": "エレコム公式サイト、2026年10月"
+  },
+  "point_ja": "メッシュのパッドで、マイクを外せる有線",
+  "note_ja": "公式の対応表は PS4 まで。PS5 の記載はない",
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-ARMA100BK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-ARMA100BK.html"
+  ]
+ },
+ {
+  "id": "elecom-hs-arma50e",
+  "name": "HS-ARMA50EBK",
+  "brand": "エレコム",
+  "q": "エレコム HS-ARMA50EBK",
+  "type": "ear",
+  "back": null,
+  "weight": 12,
+  "weight_ja": "両耳の全体、ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": []
+  },
+  "plat_ja": {
+   "ps5": "公式の対応表は PS4 まで",
+   "xbox": "公式の対応表に Xbox はない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 10,
+  "driver": "dynamic",
+  "ohm": 16,
+  "mic": null,
+  "mic_ja": "無指向性。130mmのアーム、ミュート付き",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約2.0m、3.5mm 4極。PC用に3極2本への変換付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "エレコム公式サイトに発売中と表示、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 12573,
+   "src": "エレコム公式サイト、2026年12月"
+  },
+  "point_ja": "アームのマイクが付くイヤホン型",
+  "note_ja": "公式の対応表は PS4 まで。PS5 の記載はない",
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-ARMA50EBK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-ARMA50EBK.html"
+  ]
+ },
+ {
+  "id": "elecom-hs-arma30e",
+  "name": "HS-ARMA30EBK",
+  "brand": "エレコム",
+  "q": "エレコム HS-ARMA30EBK",
+  "type": "ear",
+  "back": null,
+  "weight": 6,
+  "weight_ja": "両耳の全体、ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": []
+  },
+  "plat_ja": {
+   "ps5": "公式の対応表は PS4 まで",
+   "xbox": "公式の対応表に Xbox はない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 10,
+  "driver": "dynamic",
+  "ohm": 16,
+  "mic": "builtin",
+  "mic_ja": "無指向性",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約2.0m、3.5mm 4極。PC用に3極2本への変換付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "エレコム公式サイトに発売中と表示、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 7414,
+   "src": "エレコム公式サイト、2026年12月"
+  },
+  "point_ja": "約6gのイヤホン型",
+  "note_ja": "公式の対応表は PS4 まで。PS5 の記載はない",
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-ARMA30EBK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-ARMA30EBK.html"
+  ]
+ },
+ {
+  "id": "elecom-hs-gm30m",
+  "name": "HS-GM30MBK",
+  "brand": "エレコム",
+  "q": "エレコム HS-GM30MBK",
+  "type": "over",
+  "back": null,
+  "weight": 162,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "usb",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": [],
+   "switch": [
+    "usb",
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "switch": "付属ミキサーを USB-A か USB-C でつなぐ。ヘッドセットを直接挿すこともできる",
+   "ps5": "公式の対応表は PS4 まで",
+   "xbox": "公式の対応表に Xbox はない"
+  },
+  "simul": [
+   "usb+35"
+  ],
+  "simul_ja": "USBのゲーム音と、3.5mmのスマホの通話をミキサーで混ぜて聞ける",
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "fixed",
+  "mic_ja": "無指向性。ミュートはミキサーで操作",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": "USBのデジタルミキサーが付属",
+  "cable_ja": "ミキサーとヘッドセットの間は約1.0m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "エレコム公式サイトに販売終了と表示、2026年11月",
+  "successor": "elecom-hs-gm04mst",
+  "jp": "official",
+  "price": null,
+  "point_ja": "ゲーム音とスマホの通話を混ぜる USB ミキサー付き",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-GM30MBK.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-GM30MBK.html"
+  ]
+ },
+ {
+  "id": "elecom-hs-gm20",
+  "name": "HS-GM20WH",
+  "brand": "エレコム",
+  "q": "エレコム HS-GM20WH",
+  "type": "on",
+  "back": null,
+  "weight": 124,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "公式の対応表は PS4 まで",
+   "xbox": "公式の対応表に Xbox はない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "fixed",
+  "mic_ja": "無指向性。ミュート付き",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約1.0m+約1.5mの延長、3.5mm 4極",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "エレコム公式サイトに販売終了と表示、2026年12月",
+  "successor": "elecom-hs-gm02st",
+  "jp": "official",
+  "price": {
+   "yen": 4862,
+   "src": "エレコム公式サイト(販売終了)、2026年12月"
+  },
+  "point_ja": "124gの小さな有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.elecom.co.jp/products/HS-GM20WH.html",
+  "sources": [
+   "https://www.elecom.co.jp/products/HS-GM20WH.html"
+  ]
+ },
+ {
+  "id": "powera-wired-headset-switch-2",
+  "name": "有線ヘッドセット for Switch 2",
+  "brand": "PowerA",
+  "q": "PowerA ヘッドセット Switch2",
+  "type": "over",
+  "back": null,
+  "weight": 230,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [],
+   "ps5": [],
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": []
+  },
+  "plat_ja": {
+   "switch": "Switch 2 と Switch・Lite・有機ELモデル"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "ケーブルのスイッチでオン・オフ",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm。音量とマイクのスイッチ付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年6月発売、公式の楽天市場店に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 3800,
+   "src": "発売時の想定価格、2026年6月"
+  },
+  "point_ja": "Switch 2 の公式ライセンス品。マイクを外せる",
+  "note_ja": "公式の対応は Switch 2 と Switch だけ",
+  "basis": "news",
+  "url": "https://item.rakuten.co.jp/powera-japan/nshs0581jp-01/",
+  "sources": [
+   "https://www.famitsu.com/article/202606/76836",
+   "https://item.rakuten.co.jp/powera-japan/nshs0581jp-01/"
+  ]
+ },
+ {
+  "id": "cyber-headset-lite",
+  "name": "CYBER・ヘッドセット ライト",
+  "brand": "サイバーガジェット",
+  "q": "CYBER ヘッドセット ライト Switch2",
+  "type": "over",
+  "back": null,
+  "weight": 96,
+  "weight_ja": "約。資料によって93.5gと96gがある",
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "USB-C のレシーバー付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "35"
+   ],
+   "mobile": [
+    "24g",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式の対応機種に Xbox はない",
+   "switch": "Switch 2 と Switch",
+   "mobile": "公式はスマホ対応とだけ書き、どちらでつなぐかの説明がない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 35,
+  "battery_note": null,
+  "charge_ja": "約2.5時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "builtin",
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm 約1.2m と、充電用USB 約1.2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年2月発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 4378,
+   "src": "希望小売価格、2026年2月"
+  },
+  "point_ja": "約96gで、2.4GHz と 3.5mm の両方が使える",
+  "note_ja": "ゲーム機メーカーのライセンス品ではない。Bluetooth はない",
+  "basis": "official",
+  "url": "https://www.cybergadget.co.jp/assets/files/release/4544859036767.pdf",
+  "sources": [
+   "https://www.zaikei.co.jp/releases/3318796/",
+   "https://www.cybergadget.co.jp/assets/files/release/4544859036767.pdf"
+  ]
+ },
+ {
+  "id": "scuf-h1",
+  "name": "H1",
+  "brand": "SCUF",
+  "q": "SCUF H1 ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "公式の発表は「今の世代と次の世代のゲーム機」とだけ書いている"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": null,
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性か無指向性を選べる",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "いまの販売は未確認",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "マイクの指向性を選んで付け替えられる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.scufgaming.com/jp/en/gaming/news/other/scuf-gaming-unveils-its-first-gaming-headset-scuf-h1/",
+  "sources": [
+   "https://www.scufgaming.com/jp/en/gaming/news/other/scuf-gaming-unveils-its-first-gaming-headset-scuf-h1/"
+  ]
+ },
+ {
+  "id": "rig-600-pro-hs",
+  "name": "RIG 600 PRO HS",
+  "brand": "RIG",
+  "q": "RIG 600 PRO HS",
+  "type": "over",
+  "back": null,
+  "weight": 240,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C のレシーバー付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Nacon の表に Xbox はない。Xbox には HX が対応"
+  },
+  "simul": null,
+  "simul_ja": "両方つないでおける。ふだんはレシーバーの音が優先で、電話が来ると Bluetooth に移る",
+  "battery_h": 18,
+  "battery_note": "2.4GHzのとき。Bluetoothなら24時間",
+  "charge_ja": "USB-C",
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": 32,
+  "mic": "retract",
+  "mic_ja": "無指向性。たたむとミュート。外せない",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "600 PRO Navigator(スマホ)。EQ、マイク、モードの切り替え",
+  "dac_ja": null,
+  "cable_ja": "着脱式の充電用 USB-C",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 13980,
+   "src": "発売時(ホワイト)、2024年12月"
+  },
+  "point_ja": "USB-C のレシーバーで、PS5・Switch・PC につながる",
+  "note_ja": "国内の発表には Xbox も対応とあるが、公式の表にはない",
+  "basis": "official",
+  "url": "https://www.nacongaming.com/en-GB/rig-600-pro-hs",
+  "sources": [
+   "https://www.nacongaming.com/en-GB/rig-600-pro-hs",
+   "https://game.watch.impress.co.jp/docs/news/1601540.html",
+   "https://www.famitsu.com/article/202406/8530",
+   "https://www.famitsu.com/article/202411/23899"
+  ]
+ },
+ {
+  "id": "rig-600-pro-hx",
+  "name": "RIG 600 PRO HX",
+  "brand": "RIG",
+  "q": "RIG 600 PRO HX",
+  "type": "over",
+  "back": null,
+  "weight": 240,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C のレシーバー付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "よくある質問では対応。対応機種の表には載っていない",
+   "xbox": "ゲームとチャットの音量の調整は Xbox だけ"
+  },
+  "simul": null,
+  "simul_ja": "両方つないでおける。ふだんはレシーバーの音が優先で、電話が来ると Bluetooth に移る",
+  "battery_h": 18,
+  "battery_note": "2.4GHzのとき。Bluetoothなら24時間",
+  "charge_ja": "USB-C",
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。たたむとミュート",
+  "anc": null,
+  "surround_ja": "Dolby Atmos for Headphones",
+  "soft_ja": "600 PRO Navigator(スマホ)。EQ、マイク、モードの切り替え",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "米国公式サイトに掲載、2026年9月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "1つのレシーバーで Xbox と Switch の両方に対応",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.nacongaming.com/en-US/rig-600-pro-hx",
+  "sources": [
+   "https://www.nacongaming.com/en-US/rig-600-pro-hx"
+  ]
+ },
+ {
+  "id": "rig-900-max-hx",
+  "name": "RIG 900 MAX HX",
+  "brand": "RIG",
+  "q": "RIG 900 MAX HX",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-A のレシーバー付属。充電台に挿しても使える",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "すべての機能は保証されていない"
+  },
+  "simul": null,
+  "simul_ja": "ボタンで Bluetooth・USB・両方(Dual)を選ぶ",
+  "battery_h": 60,
+  "battery_note": "2.4GHzのとき。Bluetoothなら50時間",
+  "charge_ja": "付属の充電台に置く。満充電まで約5時間",
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "跳ね上げるとミュート",
+  "anc": null,
+  "surround_ja": "Dolby Atmos for Headphones",
+  "soft_ja": "900 MAX Navigator(スマホ)。EQ、マイク、モードの切り替え",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C–USB-A",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "米国公式サイトに掲載、2026年10月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "充電台付きで、2.4GHzで最大60時間",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.nacongaming.com/en-US/rig-900-max-hx",
+  "sources": [
+   "https://www.nacongaming.com/en-US/rig-900-max-hx"
+  ]
+ },
+ {
+  "id": "rig-r5-pro-hs",
+  "name": "RIG R5 PRO HS",
+  "brand": "RIG",
+  "q": "RIG R5 PRO HS",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "xbox": "コントローラーの3.5mm端子につなぐ",
+   "switch": "Switch と Switch 2"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "跳ね上げるとミュート",
+  "anc": false,
+  "surround_ja": "PS5の3Dオーディオ(機械の側の機能)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.5m、3.5mm。音量の操作付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "グラフェンを塗ったドライバーを使う有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.nacongaming.com/en/rig-r5-pro-hs",
+  "sources": [
+   "https://www.nacongaming.com/en/rig-r5-pro-hs"
+  ]
+ },
+ {
+  "id": "rig-300-pro",
+  "name": "RIG 300 PRO(HC / HS)",
+  "brand": "RIG",
+  "q": "RIG 300 PRO HC",
+  "type": "over",
+  "back": null,
+  "weight": 233,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "外せない",
+  "anc": false,
+  "surround_ja": "PS5の3Dオーディオ(機械の側の機能)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm。音量とミュートの操作付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 5478,
+   "src": "発売時、2024年6月"
+  },
+  "point_ja": "233gの有線。3.5mmでどの機械にもつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.nacongaming.com/en-GB/rig-300-pro-hs-white",
+  "sources": [
+   "https://www.nacongaming.com/en-GB/rig-300-pro-hs-white",
+   "https://www.famitsu.com/article/202406/8530"
+  ]
+ },
+ {
+  "id": "rig-800-pro-hs",
+  "name": "RIG 800 PRO HS",
+  "brand": "RIG",
+  "q": "RIG 800 PRO HS",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "スティック型のUSBレシーバー。充電台にも本体にも挿せる",
+  "plat": {
+   "pc": [],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": {
+   "xbox": "公式が非対応と書いている",
+   "pc": "公式の対応機種は PS5 と PS4 だけ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 24,
+  "battery_note": null,
+  "charge_ja": "付属の台に置いて充電",
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "跳ね上げるとミュート。外せない",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "英国公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "レシーバーを挿せる充電台が付く PS5 用",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.nacongaming.com/en-GB/rig-800-pro-hs",
+  "sources": [
+   "https://www.nacongaming.com/en-GB/rig-800-pro-hs"
+  ]
+ },
+ {
+  "id": "rig-800-pro-hx",
+  "name": "RIG 800 PRO HX",
+  "brand": "RIG",
+  "q": "RIG 800 PRO HX",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "スティック型のUSBレシーバー。充電台にも本体にも挿せる",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": {
+   "ps5": "公式の対応機種に PlayStation はない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 24,
+  "battery_note": null,
+  "charge_ja": "付属の台に置いて充電",
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "跳ね上げるとミュート。外せない",
+  "anc": false,
+  "surround_ja": "Dolby Atmos for Headphones",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "米国公式サイトに掲載、2026年10月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "レシーバーを挿せる充電台が付く Xbox・PC 用",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.nacongaming.com/en-US/rig-800-pro-hx",
+  "sources": [
+   "https://www.nacongaming.com/en-US/rig-800-pro-hx"
+  ]
+ },
+ {
+  "id": "nacon-stereo-gaming-headset",
+  "name": "ステレオゲーミングヘッドセット(PS5用)",
+  "brand": "Nacon",
+  "q": "Nacon ステレオゲーミングヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": null,
+  "ohm": null,
+  "mic": null,
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm。音量とミュートの操作付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "unknown",
+  "status_ja": "2024年12月に国内発売。いまの販売は未確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 3990,
+   "src": "発売時、2024年12月"
+  },
+  "point_ja": "3千円台の PS5 用の有線",
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://www.nacongaming.com/",
+  "sources": [
+   "https://www.famitsu.com/article/202411/23899"
+  ]
+ },
+ {
+  "id": "epos-h3-hybrid",
+  "name": "H3 Hybrid",
+  "brand": "EPOS",
+  "q": "EPOS H3 Hybrid",
+  "type": "over",
+  "back": "closed",
+  "weight": 278,
+  "weight_ja": "マイクのアームを除く。付けると298g",
+  "connect": [
+   "usb",
+   "35",
+   "bt"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35",
+    "bt"
+   ],
+   "ps5": [
+    "usb",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "3.5mmだけ",
+   "switch": "3.5mmだけ"
+  },
+  "simul": [
+   "35+bt",
+   "usb+bt"
+  ],
+  "simul_ja": "有線でゲームの音を聞きながら、Bluetoothのスマホの音も混ぜて聞ける",
+  "battery_h": 37,
+  "battery_note": "Bluetoothのとき。3.5mmとBluetoothを同時に使うと19時間",
+  "charge_ja": "1.5時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "双指向性。磁石で外せる。外すと耳のマイクに替わる",
+  "anc": null,
+  "surround_ja": "7.1サラウンド(PCのソフト)",
+  "soft_ja": "EPOS Gaming Suite(Windows)",
+  "dac_ja": null,
+  "cable_ja": "着脱式 USB-C–USB-A 2m と 3.5mm 1.5m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "親会社が2023年9月にゲーミング製品の終了を発表",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "有線のゲーム音と、Bluetoothの音を混ぜられる",
+  "note_ja": "2.4GHz のワイヤレスはない",
+  "basis": "official",
+  "url": "https://epi.eposaudio.com/globalassets/__pim/products/h3-series/h3-hybrid-white/e58bf2d6-07f6-448e-b70d-40507e5070f8_37476_fact-sheet-h3-hybrid_jp_original.pdf",
+  "sources": [
+   "https://epi.eposaudio.com/globalassets/__pim/products/h3-series/h3-hybrid-white/e58bf2d6-07f6-448e-b70d-40507e5070f8_37476_fact-sheet-h3-hybrid_jp_original.pdf",
+   "https://pcgamer.com/epos-gaming-to-wind-down-but-all-employees-have-already-lost-their-jobs"
+  ]
+ },
+ {
+  "id": "epos-gsp-600",
+  "name": "GSP 600",
+  "brand": "EPOS",
+  "q": "EPOS GSP 600",
+  "type": "over",
+  "back": "closed",
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "公式の資料に載っているのは PS4 まで"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": 28,
+  "mic": "flip",
+  "mic_ja": "単一指向性。上げるとミュート",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式。PC用 2.5m(3極2本)とゲーム機用 1.5m(4極)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "親会社が2023年9月にゲーミング製品の終了を発表",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "28Ωの密閉型。PC用とゲーム機用のケーブルが付く",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.eposaudio.com/globalassets/__pim/products/gsp-series/gsp-600/7d130c2e-00d0-4540-8018-8735fed68f63_35661_fact-sheet-gsp-600_en_original.pdf",
+  "sources": [
+   "https://www.eposaudio.com/globalassets/__pim/products/gsp-series/gsp-600/7d130c2e-00d0-4540-8018-8735fed68f63_35661_fact-sheet-gsp-600_en_original.pdf",
+   "https://pcgamer.com/epos-gaming-to-wind-down-but-all-employees-have-already-lost-their-jobs"
+  ]
+ },
+ {
+  "id": "epos-h3pro-hybrid",
+  "name": "H3PRO Hybrid",
+  "brand": "EPOS",
+  "q": "EPOS H3PRO Hybrid",
+  "type": "over",
+  "back": "closed",
+  "weight": 288,
+  "weight_ja": "マイクのアームを除く。付けると308g",
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "USB-A のレシーバー付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "usb",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "3.5mmだけ",
+   "switch": "3.5mmだけ"
+  },
+  "simul": null,
+  "simul_ja": "レシーバーと Bluetooth を同時につないだときの電池時間が、公式の表にある",
+  "battery_h": 30,
+  "battery_note": "2.4GHz、ANCを切ったとき(入れると19時間)。Bluetoothなら38時間(入れると22時間)",
+  "charge_ja": "2時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "双指向性",
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "USB 2m と 3.5mm 1.5m",
+  "pads_ja": "交換パッドが別売り",
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "親会社が2023年9月にゲーミング製品の終了を発表",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "2.4GHz・Bluetooth・USB・3.5mm の4通り。ANC付き",
+  "note_ja": "Xbox と Switch では有線だけ",
+  "basis": "official",
+  "url": "https://epi.eposaudio.com/globalassets/__pim/products/h3-series/h3pro-hybrid--white/70265f74-7da0-4dc2-a915-a97e19845f7c_37434_fact-sheet-h3pro-hybrid_jp_original.pdf",
+  "sources": [
+   "https://epi.eposaudio.com/globalassets/__pim/products/h3-series/h3pro-hybrid--white/70265f74-7da0-4dc2-a915-a97e19845f7c_37434_fact-sheet-h3pro-hybrid_jp_original.pdf",
+   "https://pcgamer.com/epos-gaming-to-wind-down-but-all-employees-have-already-lost-their-jobs"
+  ]
+ },
+ {
+  "id": "epos-h6pro-closed",
+  "name": "H6PRO(密閉型)",
+  "brand": "EPOS",
+  "q": "EPOS H6PRO 密閉型",
+  "type": "over",
+  "back": "closed",
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "国内の発表は「ゲーム機に対応」とだけ書いている"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 42,
+  "driver": null,
+  "ohm": 28,
+  "mic": "removable",
+  "mic_ja": "跳ね上げられて、外すこともできる",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "ended",
+  "status_ja": "親会社が2023年9月にゲーミング製品の終了を発表",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 23800,
+   "src": "発売時、2021年10月"
+  },
+  "point_ja": "同じ形で密閉型と開放型を選べる有線",
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://www.gdm.or.jp/pressrelease/2021/1005/410684",
+  "sources": [
+   "https://www.gdm.or.jp/pressrelease/2021/1005/410684",
+   "https://pcgamer.com/epos-gaming-to-wind-down-but-all-employees-have-already-lost-their-jobs"
+  ]
+ },
+ {
+  "id": "epos-h6pro-open",
+  "name": "H6PRO(開放型)",
+  "brand": "EPOS",
+  "q": "EPOS H6PRO 開放型",
+  "type": "over",
+  "back": "open",
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "国内の発表は「ゲーム機に対応」とだけ書いている"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 42,
+  "driver": null,
+  "ohm": 28,
+  "mic": "removable",
+  "mic_ja": "跳ね上げられて、外すこともできる",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "ended",
+  "status_ja": "親会社が2023年9月にゲーミング製品の終了を発表",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 23800,
+   "src": "発売時、2021年10月"
+  },
+  "point_ja": "同じ形で密閉型と開放型を選べる有線",
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://www.gdm.or.jp/pressrelease/2021/1005/410684",
+  "sources": [
+   "https://www.gdm.or.jp/pressrelease/2021/1005/410684",
+   "https://pcgamer.com/epos-gaming-to-wind-down-but-all-employees-have-already-lost-their-jobs"
+  ]
+ },
+ {
+  "id": "rig-r8-pro-hs",
+  "name": "RIG R8 PRO HS",
+  "brand": "RIG",
+  "q": "RIG R8 PRO HS",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "充電台を兼ねたベースステーションが付属",
+  "plat": {
+   "pc": null,
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox には HX が対応",
+   "pc": "公式の製品ページは PlayStation とだけ書いている"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHzのゲーム音に、Bluetoothの声を混ぜて聞ける",
+  "battery_h": 60,
+  "battery_note": null,
+  "charge_ja": "付属の台に置いて充電。電池は交換できる",
+  "driver_mm": 40,
+  "driver": null,
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": null,
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "RIG Navigator(スマホ)。EQ",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "ゲーム音と Bluetooth の声を混ぜられ、最大60時間",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.nacongaming.com/en/rig-r8-pro-hs",
+  "sources": [
+   "https://www.nacongaming.com/en/rig-r8-pro-hs",
+   "https://my.nacongaming.com/en-GB/support/product/RIGR8PROHX"
+  ]
+ }
+]

@@ -1,0 +1,4453 @@
+[
+ {
+  "id": "razer-blackshark-v3-pro",
+  "name": "BlackShark V3 Pro",
+  "brand": "Razer",
+  "q": "Razer BlackShark V3 Pro",
+  "type": "over",
+  "back": "closed",
+  "weight": 367,
+  "weight_ja": "マイクを除く",
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "USB-Cのレシーバー。USB-A用のケーブルが付属。ほかのRazer製品と共用できない",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "無線で使うには Xbox 版が必要。3.5mm端子のある機器なら線でつながるとマニュアルにあるが、Xboxの名前はない",
+   "ps5": "無線は日本の発表ではPC向け。米国の量販店はPlayStation対応と表示しているが、つなぎかたは不明。PS5で使うなら PlayStation 版が確実。3.5mm端子のある機器なら線でつながるとマニュアルにある",
+   "switch": "無線は米国の量販店は Switch 対応と表示しているが、つなぎかたは不明。公式ページに名前はない。3.5mm端子のある機器なら線でつながるとマニュアルにある",
+   "mobile": "Bluetoothか3.5mmでつなぐ"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHzとBluetoothの両方の音が混ざって聞こえる。ボタン2回押しで切り替えもできる",
+  "battery_h": 70,
+  "battery_note": "PCで使うとき",
+  "charge_ja": "15分で約6時間。満充電まで約4時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性。12mmの大きめのマイク",
+  "anc": true,
+  "surround_ja": "THX Spatial Audio 7.1.4ch(Windows 11 と Synapse を使うPCだけ)",
+  "soft_ja": "Razer Synapse 4(PC)/ Razer Audio(スマホ)。EQは本体に最大9つ保存できる",
+  "dac_ja": null,
+  "cable_ja": "USB-A - USB-C ケーブルと、3.5mm 4極 - USB-C の変換ケーブルが付属",
+  "pads_ja": "布(FlowKnit)と合皮の2層、メモリーフォーム",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 40780,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "4通りでつながり、ノイズキャンセリングも付く",
+  "note_ja": "PC向けの版。PS5 と Xbox で無線を使うなら、それぞれの専用版を選ぶ",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-blackshark-v3-pro",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-blackshark-v3-pro",
+   "https://www.razer.com/jp-jp/shop/audio/gaming-headsets",
+   "https://prtimes.com/main/html/rd/p/000000018.000163154.html",
+   "https://pc.watch.impress.co.jp/docs/news/2035079.html",
+   "https://www.4gamer.net/games/023/G002318/20251010074/",
+   "https://manuals.plus/m/998e5886fd27beec84f8bbbfaff1fc7af62650452965c5604b80ea7b3d5b81f7",
+   "https://www.bestbuy.com/product/razer-blackshark-v3-pro-anc-wireless-over-the-ear-gaming-headset-for-pc-mac-playstation-nintendo-switch-smartphone-black/J39HWFH4XY"
+  ]
+ },
+ {
+  "id": "razer-blackshark-v3-pro-playstation",
+  "name": "BlackShark V3 Pro for PlayStation",
+  "brand": "Razer",
+  "q": "Razer BlackShark V3 Pro PlayStation",
+  "type": "over",
+  "back": "closed",
+  "weight": 367,
+  "weight_ja": "マイクを除く",
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-Cのレシーバーを、付属のUSB-Aケーブルで PS5 につなぐ",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "無線で使うには Xbox 版が必要",
+   "switch": "公式ページに名前がない",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHzとBluetoothの両方の音が混ざって聞こえる。ボタン2回押しで切り替えもできる",
+  "battery_h": 70,
+  "battery_note": "PCで70時間、PS5で最大48時間",
+  "charge_ja": "15分で約6時間。満充電まで約4時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性。12mmの大きめのマイク",
+  "anc": true,
+  "surround_ja": "THX Spatial Audio 7.1.4ch(Windows 11 と Synapse を使うPCだけ)",
+  "soft_ja": "Razer Synapse 4(PC)/ Razer Audio(スマホ)。EQは本体に最大9つ保存できる",
+  "dac_ja": null,
+  "cable_ja": "USB-A - USB-C ケーブルが付属",
+  "pads_ja": "布(FlowKnit)と合皮の2層、メモリーフォーム",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 40780,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "PS5の公式ライセンス版。ノイズキャンセリング付き",
+  "note_ja": "PS5で使うと電池は最大48時間。Xbox には別の版がある",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/console-headsets/razer-blackshark-v3-pro-for-playstation",
+  "sources": [
+   "https://www.razer.com/jp-jp/console-headsets/razer-blackshark-v3-pro-for-playstation",
+   "https://www.razer.com/jp-jp/shop/audio/gaming-headsets",
+   "https://www.itmedia.co.jp/pcuser/articles/2512/10/news097.html",
+   "https://pc.watch.impress.co.jp/docs/news/2035079.html",
+   "https://www.4gamer.net/games/023/G002318/20251010074/"
+  ]
+ },
+ {
+  "id": "razer-blackshark-v3-pro-xbox",
+  "name": "BlackShark V3 Pro for Xbox",
+  "brand": "Razer",
+  "q": "Razer BlackShark V3 Pro Xbox",
+  "type": "over",
+  "back": "closed",
+  "weight": 367,
+  "weight_ja": "マイクを除く",
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "スイッチ付き。XBOX と USB(PC・PlayStation)を切り替える",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g",
+    "35"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "レシーバーのスイッチを XBOX にする",
+   "pc": "レシーバーのスイッチを USB にする",
+   "ps5": "レシーバーのスイッチを USB にする",
+   "switch": "公式ページに名前がない",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHzとBluetoothの両方の音が混ざって聞こえる。ボタン2回押しで切り替えもできる",
+  "battery_h": 70,
+  "battery_note": "PCで70時間、Xboxで最大48時間",
+  "charge_ja": "15分で約6時間。満充電まで約4時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性。12mmの大きめのマイク",
+  "anc": true,
+  "surround_ja": "THX Spatial Audio 7.1.4ch(Windows 11 と Synapse を使うPCだけ)",
+  "soft_ja": "Razer Synapse 4(PC)/ Razer Audio(スマホ)。EQは本体に最大9つ保存できる",
+  "dac_ja": null,
+  "cable_ja": "USB-A - USB-C ケーブルが付属",
+  "pads_ja": "布(FlowKnit)と合皮の2層、メモリーフォーム",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 40780,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "スイッチひとつで Xbox・PC・PS5 のどれでも無線で使える",
+  "note_ja": "ゲーム機で使うと電池は最大48時間",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/console-headsets/razer-blackshark-v3-pro-for-xbox",
+  "sources": [
+   "https://www.razer.com/jp-jp/console-headsets/razer-blackshark-v3-pro-for-xbox",
+   "https://www.razer.com/jp-jp/shop/audio/gaming-headsets",
+   "https://razer.com/console-headsets/razer-blackshark-v3-pro-for-xbox",
+   "https://prtimes.com/main/html/rd/p/000000018.000163154.html",
+   "https://pc.watch.impress.co.jp/docs/news/2035079.html",
+   "https://www.4gamer.net/games/023/G002318/20251010074/"
+  ]
+ },
+ {
+  "id": "razer-blackshark-v3",
+  "name": "BlackShark V3",
+  "brand": "Razer",
+  "q": "Razer BlackShark V3",
+  "type": "over",
+  "back": "closed",
+  "weight": 270,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "付属のUSBレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "無線で使うには Xbox 版が必要",
+   "ps5": "日本の発表ではPC向け。米国の量販店はPlayStation対応と表示しているが、つなぎかたは不明。PS5で使うなら PlayStation 版が確実",
+   "switch": "米国の量販店は Switch 対応と表示しているが、つなぎかたは不明。公式ページに名前はない",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHzとBluetoothの両方の音が混ざって聞こえる。ボタン2回押しで切り替えもできる",
+  "battery_h": 70,
+  "battery_note": null,
+  "charge_ja": "15分で約6時間。満充電まで約4時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "9.9mmの広帯域マイク",
+  "anc": false,
+  "surround_ja": "THX Spatial Audio 7.1.4ch(Windows 11 と Synapse を使うPCだけ)",
+  "soft_ja": "Razer Synapse 4(PC)/ Razer Audio(スマホ)。EQは本体に最大9つ保存できる",
+  "dac_ja": null,
+  "cable_ja": "USB-A - USB-C ケーブルが付属",
+  "pads_ja": "布と合皮のメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 21220,
+   "src": "Razer公式サイト、2026年12月(通常24,480円)"
+  },
+  "point_ja": "270gで、PCとスマホの音を同時に聞ける",
+  "note_ja": "PC向けの版。PS5 と Xbox には専用版がある。3.5mmでは使えない",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-blackshark-v3",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-blackshark-v3",
+   "https://www.razer.com/jp-jp/shop/audio/gaming-headsets",
+   "https://www.razer.com/gaming-headsets/razer-blackshark-v3",
+   "https://prtimes.com/main/html/rd/p/000000018.000163154.html",
+   "https://pc.watch.impress.co.jp/docs/news/2035079.html",
+   "https://manuals.plus/m/2c8f2f45163332e2a0a9332e4089a01c8f21c7558b86cc2cf741135145cdaf24"
+  ]
+ },
+ {
+  "id": "razer-blackshark-v3-playstation",
+  "name": "BlackShark V3 for PlayStation",
+  "brand": "Razer",
+  "q": "Razer BlackShark V3 PlayStation",
+  "type": "over",
+  "back": "closed",
+  "weight": 270,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-Cのレシーバーを、付属のUSB-Aケーブルで PS5 につなぐ",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "無線で使うには Xbox 版が必要",
+   "switch": "公式ページに名前がない",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHzとBluetoothの両方の音が混ざって聞こえる。ボタン2回押しで切り替えもできる",
+  "battery_h": 70,
+  "battery_note": "PCで70時間、PS5で最大48時間",
+  "charge_ja": "15分で約6時間。満充電まで約4時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "9.9mmの広帯域マイク",
+  "anc": false,
+  "surround_ja": "THX Spatial Audio 7.1.4ch(Windows 11 と Synapse を使うPCだけ)",
+  "soft_ja": "Razer Synapse 4(PC)/ Razer Audio(スマホ)。EQは本体に最大9つ保存できる",
+  "dac_ja": null,
+  "cable_ja": "USB-A - USB-C ケーブルが付属",
+  "pads_ja": "布と合皮のメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 21220,
+   "src": "Razer公式サイト、2026年12月(通常24,480円)"
+  },
+  "point_ja": "PS5の公式ライセンス版。270gで、スマホの音も同時に聞ける",
+  "note_ja": "PS5で使うと電池は最大48時間。Xbox には別の版がある",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/console-headsets/razer-blackshark-v3-for-playstation",
+  "sources": [
+   "https://www.razer.com/jp-jp/console-headsets/razer-blackshark-v3-for-playstation",
+   "https://www.razer.com/jp-jp/shop/audio/gaming-headsets",
+   "https://www.itmedia.co.jp/pcuser/articles/2512/10/news097.html"
+  ]
+ },
+ {
+  "id": "razer-blackshark-v3-xbox",
+  "name": "BlackShark V3 for Xbox",
+  "brand": "Razer",
+  "q": "Razer BlackShark V3 Xbox",
+  "type": "over",
+  "back": "closed",
+  "weight": 270,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "スイッチ付き。XBOX と USB(PC・PlayStation)を切り替える",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "レシーバーのスイッチを XBOX にする",
+   "pc": "レシーバーのスイッチを USB にする",
+   "ps5": "レシーバーのスイッチを USB にする",
+   "switch": "公式ページに名前がない",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHzとBluetoothの両方の音が混ざって聞こえる。ボタン2回押しで切り替えもできる",
+  "battery_h": 70,
+  "battery_note": "PCで70時間、Xboxで最大48時間",
+  "charge_ja": "15分で約6時間。満充電まで約4時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "9.9mmの広帯域マイク",
+  "anc": false,
+  "surround_ja": "THX Spatial Audio 7.1.4ch(Windows 11 と Synapse を使うPCだけ)",
+  "soft_ja": "Razer Synapse 4(PC)/ Razer Audio(スマホ)。EQは本体に最大9つ保存できる",
+  "dac_ja": null,
+  "cable_ja": "USB-A - USB-C ケーブルが付属",
+  "pads_ja": "布と合皮のメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 21220,
+   "src": "Razer公式サイト、2026年12月(通常24,480円)"
+  },
+  "point_ja": "スイッチひとつで Xbox・PC・PS5 のどれでも無線で使える。270g",
+  "note_ja": "ゲーム機で使うと電池は最大48時間",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/console-headsets/razer-blackshark-v3-for-xbox",
+  "sources": [
+   "https://www.razer.com/jp-jp/console-headsets/razer-blackshark-v3-for-xbox",
+   "https://www.razer.com/jp-jp/shop/audio/gaming-headsets",
+   "https://prtimes.com/main/html/rd/p/000000018.000163154.html"
+  ]
+ },
+ {
+  "id": "razer-blackshark-v3-x-hyperspeed",
+  "name": "BlackShark V3 X HyperSpeed",
+  "brand": "Razer",
+  "q": "Razer BlackShark V3 X HyperSpeed",
+  "type": "over",
+  "back": "closed",
+  "weight": 270,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "付属のUSBレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "無線で使うには Xbox 版が必要",
+   "ps5": "日本の発表ではPC向け。米国の量販店はPlayStation対応と表示しているが、つなぎかたは不明。PS5で使うなら PlayStation 版が確実",
+   "switch": "米国の量販店は Switch 対応と表示しているが、つなぎかたは不明。公式ページに名前はない",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [],
+  "simul_ja": "同時には鳴らない。SmartSwitchボタンで切り替える",
+  "battery_h": 70,
+  "battery_note": null,
+  "charge_ja": "15分で約6時間。満充電まで約4.5時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "7.1サラウンド(PCのSynapseを使うときだけ)",
+  "soft_ja": "Razer Synapse(PCだけ)。EQ、マイクの調整",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 14510,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "V3シリーズでいちばん安い無線。270g",
+  "note_ja": "スマホ通話とゲームの音を同時には聞けない。同時に聞くなら V3 以上が必要",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-blackshark-v3-x-hyperspeed",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-blackshark-v3-x-hyperspeed",
+   "https://www.razer.com/jp-jp/shop/audio/gaming-headsets",
+   "https://www.razer.com/gaming-headsets/razer-blackshark-v3-x-hyperspeed",
+   "https://prtimes.com/main/html/rd/p/000000018.000163154.html",
+   "https://pc.watch.impress.co.jp/docs/news/2035079.html",
+   "https://www.bestbuy.com/product/razer-blackshark-v3-x-hyperspeed-wireless-gaming-headset-for-pc-mac-playstation-nintendo-switch-smartphone-black/J39HWFH4SW"
+  ]
+ },
+ {
+  "id": "razer-blackshark-v3-x-hyperspeed-playstation",
+  "name": "BlackShark V3 X HyperSpeed for PlayStation",
+  "brand": "Razer",
+  "q": "Razer BlackShark V3 X HyperSpeed PlayStation",
+  "type": "over",
+  "back": "closed",
+  "weight": 270,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USBレシーバー。初期型のPS5では前面の端子にさすのがよいと公式にある",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "無線で使うには Xbox 版が必要",
+   "switch": "公式ページに名前がない",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [],
+  "simul_ja": "同時には鳴らない。SmartSwitchボタンで切り替える",
+  "battery_h": 70,
+  "battery_note": "PCで70時間、PS5で最大48時間",
+  "charge_ja": "15分で約6時間。満充電まで約4.5時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "7.1サラウンド(PCのSynapseを使うときだけ)",
+  "soft_ja": "Razer Synapse(PCだけ)。EQ、マイクの調整",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 14510,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "PS5の公式ライセンス版でいちばん安いBlackShark。270g",
+  "note_ja": "スマホ通話とゲームの音を同時には聞けない。同時に聞くなら V3 以上が必要",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/console-headsets/razer-blackshark-v3-x-hyperspeed-for-playstation",
+  "sources": [
+   "https://www.razer.com/jp-jp/console-headsets/razer-blackshark-v3-x-hyperspeed-for-playstation",
+   "https://www.razer.com/jp-jp/shop/audio/gaming-headsets",
+   "https://www.itmedia.co.jp/pcuser/articles/2512/10/news097.html"
+  ]
+ },
+ {
+  "id": "razer-blackshark-v3-x-hyperspeed-xbox",
+  "name": "BlackShark V3 X HyperSpeed for Xbox",
+  "brand": "Razer",
+  "q": "Razer BlackShark V3 X HyperSpeed Xbox",
+  "type": "over",
+  "back": "closed",
+  "weight": 270,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "付属のUSBレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [],
+   "xbox": [
+    "24g"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "公式の対応に名前がない。PlayStation 版が別にある",
+   "switch": "公式ページに名前がない",
+   "pc": "USBケーブルでつなぐと、充電しながら音も出る",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [],
+  "simul_ja": "同時には鳴らない。SmartSwitchボタンで切り替える",
+  "battery_h": 70,
+  "battery_note": "PCで70時間、Xboxで最大48時間",
+  "charge_ja": "15分で約6時間。満充電まで約4.5時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "7.1サラウンド(PCのSynapseを使うときだけ)",
+  "soft_ja": "Razer Synapse(PCだけ)。EQ、マイクの調整",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 14510,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "Xboxで使えるBlackSharkの無線でいちばん安い。270g",
+  "note_ja": "スマホ通話とゲームの音を同時には聞けない。同時に聞くなら V3 以上が必要",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/console-headsets/razer-blackshark-v3-x-hyperspeed-for-xbox",
+  "sources": [
+   "https://www.razer.com/jp-jp/console-headsets/razer-blackshark-v3-x-hyperspeed-for-xbox",
+   "https://www.razer.com/jp-jp/shop/audio/gaming-headsets",
+   "https://prtimes.com/main/html/rd/p/000000018.000163154.html"
+  ]
+ },
+ {
+  "id": "razer-blackshark-v2-pro-2023",
+  "name": "BlackShark V2 Pro(2023)",
+  "brand": "Razer",
+  "q": "Razer BlackShark V2 Pro アップグレード",
+  "type": "over",
+  "back": "closed",
+  "weight": 320,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "付属のUSBレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "無線で使うには Xbox 版が必要",
+   "ps5": "対応は米国の量販店の表示による(つなぎかたは書かれていない)",
+   "switch": "対応は米国の量販店の表示による(つなぎかたは書かれていない)",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [],
+  "simul_ja": "両方に同時につないでおけるが、聞こえるのは片方。ボタンで切り替える",
+  "battery_h": 70,
+  "battery_note": null,
+  "charge_ja": "15分で約6時間。満充電まで約3.5時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "広帯域マイク。単一指向性",
+  "anc": false,
+  "surround_ja": "THX Spatial Audio(PCのSynapse)",
+  "soft_ja": "Razer Synapse(PC)。EQは本体に保存できる",
+  "dac_ja": null,
+  "cable_ja": "USB-Cは充電用。有線では音が出ない",
+  "pads_ja": "布(FlowKnit)のメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": "razer-blackshark-v3-pro",
+  "jp": "official",
+  "price": {
+   "yen": 19420,
+   "src": "Razer公式サイト、2026年12月(通常29,880円)"
+  },
+  "point_ja": "V3 Proの1つ前。320gで最大70時間",
+  "note_ja": "後継の V3 Pro と V3 が出ている。有線では使えない",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-blackshark-v2-pro",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-blackshark-v2-pro",
+   "https://www.razer.com/gaming-headsets/razer-blackshark-v2-pro",
+   "https://kakaku.com/item/J0000041664/spec/",
+   "https://www.bestbuy.com/product/razer-blackshark-v2-pro-wireless-over-the-ear-gaming-headset-for-pc-playstation-and-nintendo-switch-black/J39HWFQTQ7"
+  ]
+ },
+ {
+  "id": "razer-blackshark-v2-pro-playstation",
+  "name": "BlackShark V2 Pro for PlayStation",
+  "brand": "Razer",
+  "q": "Razer BlackShark V2 Pro PlayStation",
+  "type": "over",
+  "back": "closed",
+  "weight": 320,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "付属のUSBレシーバー。PCでも使える",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "無線で使うには Xbox 版が必要",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 70,
+  "battery_note": "PCで70時間、ゲーム機で最大48時間",
+  "charge_ja": "USB-Cで充電",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "広帯域マイク",
+  "anc": false,
+  "surround_ja": "PS5は Tempest 3D Audio",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "unknown",
+  "status_ja": "公式ページはあるが価格の表示がない。国内の店では販売中、2026年12月(価格.com)",
+  "successor": "razer-blackshark-v3-pro-playstation",
+  "jp": "official",
+  "price": {
+   "yen": 19800,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "PS5とPCを無線で使え、スマホにはBluetoothでつながる",
+  "note_ja": "後継の V3 Pro for PlayStation が出ている",
+  "basis": "official",
+  "url": "https://razer.com/jp-jp/console-headsets/razer-blackshark-v2-pro-for-playstation-xbox",
+  "sources": [
+   "https://razer.com/jp-jp/console-headsets/razer-blackshark-v2-pro-for-playstation-xbox",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=2"
+  ]
+ },
+ {
+  "id": "razer-blackshark-v2-pro-xbox",
+  "name": "BlackShark V2 Pro for Xbox",
+  "brand": "Razer",
+  "q": "Razer BlackShark V2 Pro Xbox",
+  "type": "over",
+  "back": "closed",
+  "weight": 320,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "付属のUSBレシーバー。PCでも使える",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": null,
+   "xbox": [
+    "24g"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 70,
+  "battery_note": "PCで70時間、ゲーム機で最大48時間",
+  "charge_ja": "USB-Cで充電",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "広帯域マイク",
+  "anc": false,
+  "surround_ja": "Xboxは Windows Sonic",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "unknown",
+  "status_ja": "公式ページはあるが価格の表示がない。国内の店では販売中、2026年12月(価格.com)",
+  "successor": "razer-blackshark-v3-pro-xbox",
+  "jp": "official",
+  "price": {
+   "yen": 19980,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "Xboxに無線でつながる。ダイヤルでゲームとチャットの音量を分けられる",
+  "note_ja": "後継の V3 Pro for Xbox が出ている",
+  "basis": "official",
+  "url": "https://razer.com/jp-jp/console-headsets/razer-blackshark-v2-pro-for-playstation-xbox",
+  "sources": [
+   "https://razer.com/jp-jp/console-headsets/razer-blackshark-v2-pro-for-playstation-xbox",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=2"
+  ]
+ },
+ {
+  "id": "razer-blackshark-v2-hyperspeed",
+  "name": "BlackShark V2 HyperSpeed",
+  "brand": "Razer",
+  "q": "Razer BlackShark V2 HyperSpeed",
+  "type": "over",
+  "back": "closed",
+  "weight": 280,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "付属のUSBレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式にも量販店の対応表示にも Xbox はない",
+   "ps5": "対応は米国の量販店の表示による(つなぎかたは書かれていない)",
+   "switch": "対応は米国の量販店の表示による(つなぎかたは書かれていない)",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [],
+  "simul_ja": "両方に同時につないでおけるが、聞こえるのは片方。ボタンで切り替える",
+  "battery_h": 70,
+  "battery_note": null,
+  "charge_ja": "15分で約6時間。満充電まで約3.5〜4時間。充電しながら使える",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "fixed",
+  "mic_ja": "曲げて動かすマイク。外せない",
+  "anc": false,
+  "surround_ja": "THX Spatial Audio(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "USB-C - USB-A ケーブルが付属",
+  "pads_ja": "メモリーフォーム。工具なしで交換できる",
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年11月",
+  "successor": "razer-blackshark-v3-x-hyperspeed",
+  "jp": "official",
+  "price": {
+   "yen": 12850,
+   "src": "Razer公式サイト、2026年11月(通常20,880円)"
+  },
+  "point_ja": "280gで、2.4GHz・Bluetooth・USBの3通り",
+  "note_ja": "マイクは外せない",
+  "basis": "official",
+  "url": "https://razer.com/jp-jp/gaming-headsets/razer-blackshark-v2-hyperspeed",
+  "sources": [
+   "https://razer.com/jp-jp/gaming-headsets/razer-blackshark-v2-hyperspeed",
+   "https://www.gdm.or.jp/pressrelease/2023/1019/510534",
+   "https://www.razer.com/gaming-headsets/razer-blackshark-v2-hyperspeed",
+   "https://www.bestbuy.com/site/razer-blackshark-v2-hyperspeed-wireless-gaming-headset-for-pc-mac-playstation-nintendo-switch-mobile-and-tablet-black/6558724.p"
+  ]
+ },
+ {
+  "id": "razer-blackshark-v2-x",
+  "name": "BlackShark V2 X",
+  "brand": "Razer",
+  "q": "Razer BlackShark V2 X",
+  "type": "over",
+  "back": "closed",
+  "weight": 240,
+  "weight_ja": "PlayStation版・Xbox版は国内の販売情報で約250g",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "コントローラーの3.5mm端子につなぐ",
+   "xbox": "コントローラーの3.5mm端子につなぐ",
+   "switch": "本体の3.5mm端子につなぐ",
+   "mobile": "3.5mm端子が必要"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "fixed",
+  "mic_ja": "曲げて動かすマイク。単一指向性",
+  "anc": false,
+  "surround_ja": "7.1サラウンド(Windows 11 のPCだけ)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約1.3m、3.5mm 4極",
+  "pads_ja": "メモリーフォーム",
+  "glasses_ja": null,
+  "release": 2020,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 7599,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "3.5mmで、PC・PS5・Xbox・Switch・スマホで使える",
+  "note_ja": "PS版・Xbox版も中のつなぎかたは同じ3.5mm",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-blackshark-v2-x",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-blackshark-v2-x",
+   "https://game.watch.impress.co.jp/docs/news/1270139.html",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=1"
+  ]
+ },
+ {
+  "id": "razer-blackshark-v2-x-usb",
+  "name": "BlackShark V2 X USB",
+  "brand": "Razer",
+  "q": "Razer BlackShark V2 X USB",
+  "type": "over",
+  "back": "closed",
+  "weight": 240,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "USB-A",
+   "ps5": "公式ページに対応の記載がない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "fixed",
+  "mic_ja": "雑音を減らすマイク",
+  "anc": false,
+  "surround_ja": "7.1サラウンド(Windowsの64bit版だけ)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "USB-A(着脱できない)",
+  "pads_ja": "布と合皮のメモリーフォーム",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 7599,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "V2 XのUSB版。3.5mm端子のないPCで使える",
+  "note_ja": "USB専用。3.5mmのゲーム機コントローラーやスマホにはつなげない",
+  "basis": "official",
+  "url": "https://razer.com/jp-jp/gaming-headsets/razer-blackshark-v2-x-usb",
+  "sources": [
+   "https://razer.com/jp-jp/gaming-headsets/razer-blackshark-v2-x-usb",
+   "https://www.razer.com/gaming-headsets/razer-blackshark-v2-x-usb"
+  ]
+ },
+ {
+  "id": "razer-blackshark-v2",
+  "name": "BlackShark V2",
+  "brand": "Razer",
+  "q": "Razer BlackShark V2 RZ04-03230100",
+  "type": "over",
+  "back": "closed",
+  "weight": 262,
+  "weight_ja": null,
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "付属のUSBサウンドカードをつけると Synapse と THX が使える",
+   "ps5": "コントローラーの3.5mm端子につなぐ",
+   "xbox": "コントローラーの3.5mm端子につなぐ",
+   "switch": "本体の3.5mm端子につなぐ",
+   "mobile": "3.5mm端子が必要"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "THX Spatial Audio(PCのSynapse。USBサウンドカードを使うとき)",
+  "soft_ja": "Razer Synapse(PC)。マイクの調整。USBサウンドカードを使うとき",
+  "dac_ja": "USBサウンドカードが付属(PC用)",
+  "cable_ja": "約1.8m、3.5mm 4極",
+  "pads_ja": "布(FlowKnit)のメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2020,
+  "status": "unknown",
+  "status_ja": "公式ページはあるが価格の表示がない、2026年12月",
+  "successor": "razer-blackshark-v3",
+  "jp": "official",
+  "price": null,
+  "point_ja": "3.5mmの有線に、PC用のUSBサウンドカードが付く",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-blackshark-v2",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-blackshark-v2",
+   "https://game.watch.impress.co.jp/docs/news/1270139.html"
+  ]
+ },
+ {
+  "id": "razer-kraken-v4-pro",
+  "name": "Kraken V4 Pro",
+  "brand": "Razer",
+  "q": "Razer Kraken V4 Pro",
+  "type": "over",
+  "back": "closed",
+  "weight": 397,
+  "weight_ja": "OLEDコントロールハブを除く",
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "卓上のOLEDコントロールハブが付属。ハブがレシーバーを兼ねるかは公式に書かれていない",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式の対応に名前がない",
+   "ps5": "対応は公式にある(つなぎかたは書かれていない)",
+   "switch": "対応は公式にある(つなぎかたは書かれていない)",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHzとBluetoothの音を同時に聞ける",
+  "battery_h": 50,
+  "battery_note": "振動とライトを切り、2.4GHzのとき。ライトだけつけると35時間、両方つけると13時間",
+  "charge_ja": "15分で約5時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "広帯域マイク",
+  "anc": false,
+  "surround_ja": "THX Spatial Audio(PCのSynapse)",
+  "soft_ja": "Razer Synapse(PC)。EQ、振動、ライト",
+  "dac_ja": "OLEDコントロールハブが付属。3台までつないで入力を切り替え、音量・EQ・振動を変えられる。3.5mm端子はハブにある",
+  "cable_ja": null,
+  "pads_ja": "合皮のメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 69980,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "音に合わせて振動し、卓上のハブで音量や設定を変えられる",
+  "note_ja": "振動とライトをつけると電池は13時間まで縮む",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-v4-pro",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-v4-pro",
+   "https://www.razer.com/gaming-headsets/razer-kraken-v4-pro",
+   "https://www.phileweb.com/news/d-av/202409/29/61210.html"
+  ]
+ },
+ {
+  "id": "razer-kraken-v4",
+  "name": "Kraken V4",
+  "brand": "Razer",
+  "q": "Razer Kraken V4",
+  "type": "over",
+  "back": "closed",
+  "weight": 350,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "USB-C",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式にも量販店の対応表示にも Xbox はない",
+   "ps5": "対応は米国の量販店の表示による(つなぎかたは書かれていない)",
+   "switch": "対応は米国の量販店の表示による(つなぎかたは書かれていない)",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [],
+  "simul_ja": "2つの音を同時に聞けるのは V4 Pro だけ。2.4GHzの使用中にスマホの着信には出られる",
+  "battery_h": 70,
+  "battery_note": "ライトを切り、2.4GHzのとき。ライトをつけると35時間",
+  "charge_ja": "15分で約6時間。満充電まで約4時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "retract",
+  "mic_ja": "広帯域マイク",
+  "anc": false,
+  "surround_ja": "THX Spatial Audio(PCのSynapse)",
+  "soft_ja": "Razer Synapse(PC)。EQとライト",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": "布のメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 27540,
+   "src": "Razer公式サイト、2026年12月(通常30,980円)"
+  },
+  "point_ja": "光るイヤーカップの無線。USBケーブルでも音が出る",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-v4",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-v4",
+   "https://www.razer.com/gaming-headsets/razer-kraken-v4",
+   "https://www.phileweb.com/sp/news/d-av/202409/05/61014.html",
+   "https://www.bestbuy.com/product/razer-kraken-v4-wireless-over-the-ear-gaming-headset-for-pc-mac-playstation-nintendo-switch-steam-deck-mobile-and-tablet-black/J39HWFH8CX"
+  ]
+ },
+ {
+  "id": "razer-kraken-v4-x",
+  "name": "Kraken V4 X",
+  "brand": "Razer",
+  "q": "Razer Kraken V4 X",
+  "type": "over",
+  "back": "closed",
+  "weight": 310,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [
+    "usb"
+   ],
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式にも量販店の対応表示にも Xbox はない",
+   "ps5": "対応は米国の量販店の表示による",
+   "switch": "対応は米国の量販店の表示による",
+   "mobile": "USB-C端子のある機種でつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "7.1サラウンド(PC。製品登録をして専用アプリを入れる)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "USB-C。USB-A 変換アダプターが付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "公式ストアで Minecraft Edition を販売中、2026年11月。通常版は国内の店で販売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 13970,
+   "src": "ツクモ、読んだ時期は不明"
+  },
+  "point_ja": "USB-CとUSB-Aの両方につながる有線。PCにもスマホにもさせる",
+  "note_ja": "3.5mm端子はない",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-v4-x/RZ04-05180200-R3M1",
+  "sources": [
+   "https://www.razer.com/gaming-headsets/razer-kraken-v4-x",
+   "https://shop.tsukumo.co.jp/goods/4571585649084/",
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-v4-x/RZ04-05180200-R3M1",
+   "https://www.bestbuy.com/site/razer-kraken-v4-x-wired-gaming-headset-for-pc-mac-playstation-nintendo-switch-steam-deck-mobile-and-tablet-black/6586271.p?skuId=6586271"
+  ]
+ },
+ {
+  "id": "razer-kraken-v4-x-sensa",
+  "name": "Kraken V4 X Sensa HD Haptics",
+  "brand": "Razer",
+  "q": "Razer Kraken V4 X Sensa",
+  "type": "over",
+  "back": "closed",
+  "weight": 330,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [
+    "usb"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "USB-A。振動の機能はPC向け",
+   "ps5": "対応は米国の量販店の表示による。日本の発表で名前があるのはWindows 11だけ",
+   "switch": "対応は米国の量販店の表示による。日本の発表で名前があるのはWindows 11だけ",
+   "xbox": "公式にも量販店の対応表示にも Xbox はない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": null,
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "7.1サラウンド(PC。製品登録をして専用アプリを入れる)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "USB-A",
+  "pads_ja": "布(FlowKnit)のメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 16980,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "音に合わせて振動する有線ヘッドセットで16,980円",
+  "note_ja": "USB専用。3.5mm端子はない",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-v4-x-sensa-hd-haptics",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-v4-x-sensa-hd-haptics",
+   "https://www.razer.com/gaming-headsets/razer-kraken-v4-x-sensa-hd-haptics",
+   "https://pc.watch.impress.co.jp/docs/news/2141462.html",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=158913/",
+   "https://www.bestbuy.com/product/razer-kraken-v4-x-sensa-hd-haptics-wired-over-the-ear-gaming-headset-for-pc-mac-playstation-nintendo-switch-black/J39HWFTY4P"
+  ]
+ },
+ {
+  "id": "razer-kraken-v3",
+  "name": "Kraken V3",
+  "brand": "Razer",
+  "q": "Razer Kraken V3 USB",
+  "type": "over",
+  "back": null,
+  "weight": 322,
+  "weight_ja": "4Gamer掲載の公称値。価格.comでは332g",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "USB-A",
+   "ps5": "公式ページに対応の記載がない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "THX Spatial Audio(PCのSynapse)",
+  "soft_ja": "Razer Synapse(PC)",
+  "dac_ja": null,
+  "cable_ja": "約2m、USB-A",
+  "pads_ja": "布と合皮のメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "unknown",
+  "status_ja": "公式ページはあるが価格の表示がない。国内の店では販売中、2026年12月(価格.com)",
+  "successor": "razer-kraken-v4-x",
+  "jp": "official",
+  "price": {
+   "yen": 10480,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "マイクを外せるUSBの有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-v3",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-v3",
+   "https://www.4gamer.net/games/023/G002318/20211026033/",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=1"
+  ]
+ },
+ {
+  "id": "razer-kraken-v3-x",
+  "name": "Kraken V3 X",
+  "brand": "Razer",
+  "q": "Razer Kraken V3 X",
+  "type": "over",
+  "back": null,
+  "weight": 285,
+  "weight_ja": "改良版は国内の販売情報で約280g",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "USB-A",
+   "ps5": "発表時の仕様に「USB-Aのゲーム機」とある。公式ページで名前があるのはPS4"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "fixed",
+  "mic_ja": "曲げて動かすマイク。単一指向性",
+  "anc": false,
+  "surround_ja": "7.1サラウンド(Windowsの64bit版だけ)",
+  "soft_ja": "Razer Synapse(PC)。ライトの設定",
+  "dac_ja": null,
+  "cable_ja": "約2.1m、USB-A",
+  "pads_ja": "布のメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "unknown",
+  "status_ja": "公式ページはあるが価格の表示がない。国内の店では販売中、2026年12月(価格.com)",
+  "successor": "razer-kraken-v4-x",
+  "jp": "official",
+  "price": {
+   "yen": 7980,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "1万円を切るUSBの有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-v3-x",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-v3-x",
+   "https://game.watch.impress.co.jp/docs/news/1317365.html",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=1"
+  ]
+ },
+ {
+  "id": "razer-kraken-v3-pro",
+  "name": "Kraken V3 Pro",
+  "brand": "Razer",
+  "q": "Razer Kraken V3 Pro",
+  "type": "over",
+  "back": null,
+  "weight": 372,
+  "weight_ja": "マイクを含む",
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "USB-A",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "2.4GHzはPS5・PS4に対応",
+   "xbox": "無線は使えない。3.5mmでつなぐ",
+   "switch": "無線は使えない。3.5mmでつなぐ",
+   "mobile": "3.5mm端子が必要"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 44,
+  "battery_note": "振動とライトを切ったとき。両方つけると11時間",
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": "THX Spatial Audio(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約2m、3.5mm 4極",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "ended",
+  "status_ja": "公式の製品ページが後継の Kraken V4 シリーズの案内に変わっている、2026年12月",
+  "successor": "razer-kraken-v4-pro",
+  "jp": "official",
+  "price": {
+   "yen": 28600,
+   "src": "発売時、2022年3月 GAME Watch"
+  },
+  "point_ja": "音に合わせて振動する無線の旧モデル",
+  "note_ja": "公式の販売は終わり、後継の V4 シリーズに変わった",
+  "basis": "news",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-v3-pro",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-v3-pro",
+   "https://game.watch.impress.co.jp/docs/news/1394276.html",
+   "https://www.4gamer.net/games/023/G002318/20220310065/"
+  ]
+ },
+ {
+  "id": "razer-kraken-kitty-v3-pro",
+  "name": "Kraken Kitty V3 Pro",
+  "brand": "Razer",
+  "q": "Razer Kraken Kitty V3 Pro",
+  "type": "over",
+  "back": "closed",
+  "weight": 390,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "付属のUSBレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "2.4GHzのレシーバーは Xbox に対応しないと公式にある",
+   "switch": "公式の対応に名前がない",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 70,
+  "battery_note": "2.4GHzでライトを切ったとき",
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "広帯域マイク",
+  "anc": false,
+  "surround_ja": "THX Spatial Audio 7.1(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": "合皮のメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 28980,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "光る猫耳の無線。2.4GHz・Bluetooth・USBの3通り",
+  "note_ja": "約390gと重い",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-kitty-v3-pro",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-kitty-v3-pro",
+   "https://pc.watch.impress.co.jp/docs/news/2042298.html"
+  ]
+ },
+ {
+  "id": "razer-kraken-kitty-v3",
+  "name": "Kraken Kitty V3",
+  "brand": "Razer",
+  "q": "Razer Kraken Kitty V3",
+  "type": "over",
+  "back": "closed",
+  "weight": 315,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [
+    "usb"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "switch": "公式に名前があるのは Switch 2 と Switch Lite",
+   "xbox": "公式の対応に名前がない",
+   "pc": "USB-C端子が必要"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": null,
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "7.1サラウンド(PC)",
+  "soft_ja": "Razer Synapse(PC)。側音、雑音の低減、ライト",
+  "dac_ja": null,
+  "cable_ja": "約2.0m、USB-C",
+  "pads_ja": "布と合皮のメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 17580,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "光る猫耳の有線。USB-CでPC・PS5・Switch 2につながる",
+  "note_ja": "USB専用。3.5mm端子はない",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-kitty-v3",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-kitty-v3",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=1",
+   "https://www.phileweb.com/news/d-av/202610/22/66217.html",
+   "https://www.razer.com/jp-jp/shop/audio/gaming-headsets"
+  ]
+ },
+ {
+  "id": "razer-kraken-kitty-v3-x",
+  "name": "Kraken Kitty V3 X",
+  "brand": "Razer",
+  "q": "Razer Kraken Kitty V3 X",
+  "type": "over",
+  "back": "closed",
+  "weight": 270,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "コントローラーの3.5mm端子につなぐ",
+   "xbox": "公式は「ゲーム機」と書いている。コントローラーの3.5mm端子につなぐ",
+   "switch": "公式は「ゲーム機」と書いている。本体の3.5mm端子につなぐ",
+   "mobile": "3.5mm端子が必要"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": null,
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "7.1サラウンド",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": "布と合皮",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 9980,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "3.5mmでつなぐ猫耳。270gで9,980円",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-kitty-v3-x",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-kitty-v3-x",
+   "https://pc.watch.impress.co.jp/docs/news/2042298.html"
+  ]
+ },
+ {
+  "id": "razer-kraken-kitty-v2",
+  "name": "Kraken Kitty V2",
+  "brand": "Razer",
+  "q": "Razer Kraken Kitty V2",
+  "type": "over",
+  "back": null,
+  "weight": 325,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "公式ページに対応の記載がない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": null,
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "7.1サラウンド(Windowsの64bit版だけ)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年11月",
+  "successor": "razer-kraken-kitty-v3",
+  "jp": "official",
+  "price": {
+   "yen": 15980,
+   "src": "Razer公式サイト、2026年11月"
+  },
+  "point_ja": "光る猫耳のUSB有線",
+  "note_ja": "後継の Kitty V3 が出ている",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-kitty-v2",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-kitty-v2",
+   "https://game.watch.impress.co.jp/docs/news/1529366.html",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=1"
+  ]
+ },
+ {
+  "id": "razer-kraken-kitty-v2-pro",
+  "name": "Kraken Kitty V2 Pro",
+  "brand": "Razer",
+  "q": "Razer Kraken Kitty V2 Pro",
+  "type": "over",
+  "back": null,
+  "weight": 332,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "USB-A",
+   "ps5": "公式ページに対応の記載がない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "THX Spatial Audio(Windowsの64bit版だけ)",
+  "soft_ja": "Razer Synapse(PC)。ライト",
+  "dac_ja": null,
+  "cable_ja": "USB-A",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": "公式ページはあるが価格の表示がない。国内の店では販売中、2026年12月(価格.com)",
+  "successor": "razer-kraken-kitty-v3-pro",
+  "jp": "official",
+  "price": {
+   "yen": 11880,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "耳を猫・クマ・ウサギの3種類に付け替えられる",
+  "note_ja": "名前は Pro だが有線(USB)",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-kitty-v2-pro",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-kitty-v2-pro",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=1"
+  ]
+ },
+ {
+  "id": "razer-kraken-kitty-v2-bt",
+  "name": "Kraken Kitty V2 BT",
+  "brand": "Razer",
+  "q": "Razer Kraken Kitty V2 BT",
+  "type": "over",
+  "back": null,
+  "weight": 325,
+  "weight_ja": null,
+  "connect": [
+   "bt"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": null,
+   "ps5": [],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "Bluetooth専用なので使えない",
+   "xbox": "Bluetooth専用なので使えない",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 40,
+  "battery_note": null,
+  "charge_ja": "USB-Cで充電",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "イヤーカップに内蔵(アームなし)",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 15980,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "スマホ向けの、Bluetoothだけでつなぐ猫耳",
+  "note_ja": "Bluetooth専用。PS5・Xboxでは使えない",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/mobile-headsets/razer-kraken-kitty-v2-bt",
+  "sources": [
+   "https://www.razer.com/jp-jp/mobile-headsets/razer-kraken-kitty-v2-bt",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=2"
+  ]
+ },
+ {
+  "id": "razer-barracuda-v2-pro",
+  "name": "Barracuda V2 Pro",
+  "brand": "Razer",
+  "q": "Razer Barracuda V2 Pro",
+  "type": "over",
+  "back": "closed",
+  "weight": 285,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "USBレシーバー。左のイヤーカップにしまえる",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": [
+    "usb"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "公式は「ゲーム機は2.4GHzで」と書いている(機種名はない)",
+   "xbox": "公式は「ゲーム機」とだけ書いていて、Xbox の名前はない",
+   "switch": "公式に名前があるのは Switch 2。USB-Cケーブルでつなぐ",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音を聞きながら、スマホの通話や音楽も聞ける",
+  "battery_h": 70,
+  "battery_note": "ANCオフのとき。オンで50時間",
+  "charge_ja": "15分で約6時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "外せるブームマイクと内蔵マイクの両方。外すと内蔵に自動で切り替わる",
+  "anc": true,
+  "surround_ja": "THX Spatial Audio+ 7.1.4ch(Windows 11 と Synapse を使うPCだけ)",
+  "soft_ja": "Razer Synapse 4(PC)/ Razer Audio(スマホ)。EQとANCの強さ",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": "合皮のメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 35480,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "285gで折りたためる。家ではブームマイク、外では内蔵マイク",
+  "note_ja": "Xboxで使えるかは公式に書かれていない",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-barracuda-v2-pro",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-barracuda-v2-pro",
+   "https://www.razer.com/gaming-headsets/razer-barracuda-v2-pro",
+   "https://www.4gamer.net/games/023/G002318/20261016013/",
+   "https://www.razer.com/jp-jp/shop/audio/gaming-headsets"
+  ]
+ },
+ {
+  "id": "razer-barracuda-pro",
+  "name": "Barracuda Pro",
+  "brand": "Razer",
+  "q": "Razer Barracuda Pro",
+  "type": "over",
+  "back": "closed",
+  "weight": 340,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "対応は米国の量販店の表示による(つなぎかたは書かれていない)。PlayStation を省いた表示もある",
+   "switch": "対応は米国の量販店の表示による(つなぎかたは書かれていない)",
+   "xbox": "公式にも量販店の対応表示にも Xbox はない",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [],
+  "simul_ja": "両方に同時につないでおけるが、聞こえるのは片方。ボタンで切り替える",
+  "battery_h": 40,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "builtin",
+  "mic_ja": "イヤーカップに内蔵(アームなし)",
+  "anc": true,
+  "surround_ja": "THX Spatial Audio(Windowsの64bit版だけ)",
+  "soft_ja": "Razer Audio(スマホ)/ Razer Synapse(PC)。EQ、ANC",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "公式ページはあるが価格の表示がない。国内の店では販売中、2026年12月(価格.com)",
+  "successor": "razer-barracuda-v2-pro",
+  "jp": "official",
+  "price": {
+   "yen": 33800,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "ブームマイクがなく、外でもそのまま使えるノイズキャンセリング機",
+  "note_ja": "後継の V2 Pro が出ている",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-barracuda-pro",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-barracuda-pro",
+   "https://av.watch.impress.co.jp/docs/news/1415166.html",
+   "https://game.watch.impress.co.jp/docs/news/1415150.html",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=2",
+   "https://www.bestbuy.com/site/razer-barracuda-pro-wireless-gaming-headset-for-pc-playstation-nintendo-switch-and-mobile-black/6502761.p?skuId=6502761"
+  ]
+ },
+ {
+  "id": "razer-barracuda",
+  "name": "Barracuda",
+  "brand": "Razer",
+  "q": "Razer Barracuda RZ04-03790100",
+  "type": "over",
+  "back": "closed",
+  "weight": 300,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-C",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "対応は米国の量販店の表示による(つなぎかたは書かれていない)",
+   "switch": "対応は米国の量販店の表示による(つなぎかたは書かれていない)",
+   "xbox": "公式にも量販店の対応表示にも Xbox はない",
+   "mobile": "Bluetoothか、付属の3.5mmケーブルでつなぐ"
+  },
+  "simul": [],
+  "simul_ja": "両方に同時につないでおけるが、聞こえるのは片方。ボタンで切り替える",
+  "battery_h": 40,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "builtin",
+  "mic_ja": "イヤーカップに内蔵(アームなし)。有線でも電源を入れれば使える",
+  "anc": false,
+  "surround_ja": "THX Spatial Audio(PC)",
+  "soft_ja": "Razer Audio(スマホ)/ Razer Synapse(PC)",
+  "dac_ja": null,
+  "cable_ja": "3.5mm 4極ケーブルが付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "公式ページはあるが価格の表示がない、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 25300,
+   "src": "発売時、2022年6月 GAME Watch"
+  },
+  "point_ja": "ブームマイクのない見た目で、2.4GHz・Bluetooth・3.5mmの3通り",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-barracuda",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-barracuda",
+   "https://av.watch.impress.co.jp/docs/news/1415166.html",
+   "https://game.watch.impress.co.jp/docs/news/1415150.html",
+   "https://www.bestbuy.com/product/razer-barracuda-wireless-stereo-gaming-headset-for-pc-ps5-ps4-switch-and-mobile-black/J3GTVWWJTC"
+  ]
+ },
+ {
+  "id": "razer-barracuda-x-2022",
+  "name": "Barracuda X(2022)",
+  "brand": "Razer",
+  "q": "Razer Barracuda X",
+  "type": "over",
+  "back": "closed",
+  "weight": 250,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-C",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "35"
+   ],
+   "mobile": [
+    "24g",
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "無線は使えない。3.5mm端子のある機器なら線でつながると公式にあるが、Xbox の名前はない",
+   "ps5": "対応は米国の量販店の表示による(つなぎかたは書かれていない)",
+   "switch": "対応は米国の量販店の表示による(つなぎかたは書かれていない)",
+   "mobile": "Bluetoothのほか、USB-Cの音声に対応するスマホならレシーバーも使える"
+  },
+  "simul": [],
+  "simul_ja": "両方に同時につないでおけるが、聞こえるのは片方。ボタンで切り替える",
+  "battery_h": 50,
+  "battery_note": null,
+  "charge_ja": "USB-Cで充電",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "なし。THX Spatial Audio は有料で追加(PC)",
+  "soft_ja": "Razer Audio(スマホ)。EQ",
+  "dac_ja": null,
+  "cable_ja": "3.5mm 4極ケーブルが付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": "razer-barracuda-x-chroma",
+  "jp": "official",
+  "price": {
+   "yen": 12700,
+   "src": "Razer公式サイト、2026年12月(通常15,880円)"
+  },
+  "point_ja": "250gの無線。3.5mmケーブルも付いて、つながる機械が多い",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-barracuda-x",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-barracuda-x",
+   "https://www.razer.com/gaming-headsets/razer-barracuda-x",
+   "https://www.4gamer.net/games/023/G002318/20220601023/",
+   "https://www.bestbuy.com/product/razer-barracuda-x-2022-edition-wireless-over-the-ear-gaming-headset-for-pc-mac-playstation-switch-steam-deck-mobile-quartz/J39HWFQH5V"
+  ]
+ },
+ {
+  "id": "razer-barracuda-x-chroma",
+  "name": "Barracuda X Chroma",
+  "brand": "Razer",
+  "q": "Razer Barracuda X Chroma",
+  "type": "over",
+  "back": "closed",
+  "weight": 285,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xboxの無線には対応しないと公式にある",
+   "mobile": "Bluetoothのほか、USB-C端子のある機種ならレシーバーも使える"
+  },
+  "simul": [],
+  "simul_ja": "両方に同時につないでおけるが、聞こえるのは片方。ボタンで切り替える",
+  "battery_h": 70,
+  "battery_note": "ライトを切り、2.4GHzのとき。ライトをつけると30時間",
+  "charge_ja": "15分で約6時間。満充電まで約4時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "7.1サラウンド(PC)。THX Spatial Audio は有料で追加",
+  "soft_ja": "Razer Synapse 4(PC)/ Razer Audio(スマホ)。EQ、ライト",
+  "dac_ja": null,
+  "cable_ja": "USB-Cは充電用。3.5mm端子はない",
+  "pads_ja": "布のメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 20760,
+   "src": "Razer公式サイト、2026年12月(通常22,480円)"
+  },
+  "point_ja": "PC・PS5・Switch・スマホに、USB-Cのレシーバー1つでつながる",
+  "note_ja": "有線では使えない。3.5mm端子がない",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/gaming-headsets/razer-barracuda-x-chroma",
+  "sources": [
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-barracuda-x-chroma",
+   "https://www.razer.com/jp-jp/shop/audio/gaming-headsets",
+   "https://www.razer.com/gaming-headsets/razer-barracuda-x-chroma",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=2"
+  ]
+ },
+ {
+  "id": "razer-kaira-pro-hyperspeed-playstation",
+  "name": "Kaira Pro HyperSpeed for PlayStation",
+  "brand": "Razer",
+  "q": "Razer Kaira Pro HyperSpeed PlayStation",
+  "type": "over",
+  "back": null,
+  "weight": 333,
+  "weight_ja": "発表時の公称値。価格.comでは365g",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "PlayStation用。Xbox の名前はない",
+   "mobile": "Bluetoothか、USB-C端子にレシーバーをさす"
+  },
+  "simul": [],
+  "simul_ja": "同時には聞けないと公式にある",
+  "battery_h": 30,
+  "battery_note": "公式ページの値。発表時は振動ありで50時間、ライトもつけて11時間とされた",
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "外せるマイクと内蔵マイクの両方",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": "公式ページはあるが価格の表示がない。国内の店では販売中、2026年12月(価格.com)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 31980,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "PS5用で、音に合わせて振動する",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/console-headsets/razer-kaira-pro-hyperspeed-for-playstation",
+  "sources": [
+   "https://www.razer.com/jp-jp/console-headsets/razer-kaira-pro-hyperspeed-for-playstation",
+   "https://av.watch.impress.co.jp/docs/news/1479289.html",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=2",
+   "https://www.gdm.or.jp/pressrelease/2023/0216/477168"
+  ]
+ },
+ {
+  "id": "razer-kaira-hyperspeed-playstation",
+  "name": "Kaira HyperSpeed for PlayStation",
+  "brand": "Razer",
+  "q": "Razer Kaira HyperSpeed PlayStation",
+  "type": "over",
+  "back": null,
+  "weight": 302,
+  "weight_ja": "AV Watch掲載の公称値。価格.comでは283g",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "PlayStation用。Xbox は別の版",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 30,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "fixed",
+  "mic_ja": "曲げて動かすマイク。単一指向性",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": "公式ページはあるが価格の表示がない。国内の店では販売中、2026年12月(価格.com)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 20900,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "PS5用の無線。スマホにはBluetoothでつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/console-headsets/razer-kaira-hyperspeed-for-playstation",
+  "sources": [
+   "https://www.razer.com/jp-jp/console-headsets/razer-kaira-hyperspeed-for-playstation",
+   "https://av.watch.impress.co.jp/docs/news/1479289.html",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=2"
+  ]
+ },
+ {
+  "id": "razer-kaira-hyperspeed-xbox",
+  "name": "Kaira HyperSpeed for Xbox",
+  "brand": "Razer",
+  "q": "Razer Kaira HyperSpeed Xbox",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C",
+  "plat": {
+   "pc": null,
+   "ps5": null,
+   "xbox": [
+    "24g"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 30,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "fixed",
+  "mic_ja": "曲げて動かすマイク。単一指向性",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": "公式ページはあるが価格の表示がない。国内の店では販売中、2026年12月(価格.com)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 8960,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "Xboxの公式ライセンスの無線。国内の店では1万円を切る",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/console-headsets/razer-kaira-hyperspeed-for-xbox",
+  "sources": [
+   "https://www.razer.com/jp-jp/console-headsets/razer-kaira-hyperspeed-for-xbox",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=2"
+  ]
+ },
+ {
+  "id": "razer-kaira-pro-xbox",
+  "name": "Kaira Pro for Xbox",
+  "brand": "Razer",
+  "q": "Razer Kaira Pro Xbox",
+  "type": "over",
+  "back": null,
+  "weight": 330,
+  "weight_ja": null,
+  "connect": [
+   "xbw",
+   "bt"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "xbw"
+   ],
+   "ps5": [],
+   "xbox": [
+    "xbw"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "レシーバーなしで直接つながる",
+   "pc": "別売りの Xbox ワイヤレスアダプターが必要(Windows 10以降)",
+   "ps5": "Xbox用。PS5では使えない",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 20,
+  "battery_note": "ライトを切ったとき。ライトをつけると15時間",
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "外せるマイクと、スマホ用の内蔵マイク",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "公式ページはあるが価格の表示がない、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 20900,
+   "src": "発売時(ホワイト)、2022年3月 GAME Watch"
+  },
+  "point_ja": "レシーバーなしで Xbox に直接つながり、スマホにはBluetooth",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/console-headsets/razer-kaira-pro-for-xbox",
+  "sources": [
+   "https://www.razer.com/jp-jp/console-headsets/razer-kaira-pro-for-xbox",
+   "https://game.watch.impress.co.jp/docs/news/1396002.html"
+  ]
+ },
+ {
+  "id": "razer-kaira-xbox",
+  "name": "Kaira(Xbox)",
+  "brand": "Razer",
+  "q": "Razer Kaira Xbox ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "xbw"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": null,
+   "ps5": [],
+   "xbox": [
+    "xbw"
+   ],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": {
+   "xbox": "レシーバーなしで直接つながる",
+   "ps5": "Xbox用。PS5では使えない",
+   "mobile": "Bluetoothはない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": null,
+  "ohm": null,
+  "mic": null,
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "いまの公式の一覧に見当たらない、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 13750,
+   "src": "発売時(ホワイト)、2022年3月 GAME Watch"
+  },
+  "point_ja": "レシーバーなしで Xbox に直接つながる",
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://game.watch.impress.co.jp/docs/news/1396002.html",
+  "sources": [
+   "https://game.watch.impress.co.jp/docs/news/1396002.html"
+  ]
+ },
+ {
+  "id": "razer-kaira-playstation",
+  "name": "Kaira for PlayStation",
+  "brand": "Razer",
+  "q": "Razer Kaira for PlayStation",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "PlayStation用。Xbox は別の版",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [],
+  "simul_ja": "SmartSwitchボタンで切り替える",
+  "battery_h": 30,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": null,
+  "ohm": null,
+  "mic": null,
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "国内の店では販売中、2026年12月(価格.com)",
+  "successor": "razer-kaira-hyperspeed-playstation",
+  "jp": "official",
+  "price": {
+   "yen": 8980,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "PS5・PS4・PCで使える無線。国内の店では1万円を切る",
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://game.watch.impress.co.jp/docs/news/1396002.html",
+  "sources": [
+   "https://game.watch.impress.co.jp/docs/news/1396002.html",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=2"
+  ]
+ },
+ {
+  "id": "razer-kaira-x-playstation",
+  "name": "Kaira X for PlayStation",
+  "brand": "Razer",
+  "q": "Razer Kaira X PlayStation",
+  "type": "over",
+  "back": null,
+  "weight": 283,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "コントローラーの3.5mm端子につなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": null,
+  "ohm": null,
+  "mic": null,
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約1.3m、3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": "国内の店では販売中、2026年12月(価格.com)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 9900,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "PS5コントローラーの3.5mm端子につなぐ有線",
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://av.watch.impress.co.jp/docs/news/1479289.html",
+  "sources": [
+   "https://av.watch.impress.co.jp/docs/news/1479289.html",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=1"
+  ]
+ },
+ {
+  "id": "razer-kaira-x-xbox",
+  "name": "Kaira X for Xbox",
+  "brand": "Razer",
+  "q": "Razer Kaira X Xbox",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "コントローラーの3.5mm端子につなぐ。古いコントローラーでは別売りのステレオアダプターが必要",
+   "ps5": "公式は「ほかのゲーム機」と書いている。コントローラーの3.5mm端子につなぐ",
+   "switch": "公式は「ほかのゲーム機」と書いている",
+   "mobile": "3.5mm端子が必要"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "fixed",
+  "mic_ja": "曲げて動かすマイク。単一指向性",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "unknown",
+  "status_ja": "公式ページはあるが価格の表示がない。国内の店では販売中、2026年12月(価格.com)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 6480,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "Xbox向けの3.5mm有線。ほかの機械でも使える",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/console-headsets/razer-kaira-x-for-xbox",
+  "sources": [
+   "https://www.razer.com/jp-jp/console-headsets/razer-kaira-x-for-xbox",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=1"
+  ]
+ },
+ {
+  "id": "razer-hammerhead-v3-hyperspeed",
+  "name": "Hammerhead V3 HyperSpeed",
+  "brand": "Razer",
+  "q": "Razer Hammerhead V3 HyperSpeed",
+  "type": "ear",
+  "back": null,
+  "weight": 5.6,
+  "weight_ja": "片耳。国内の販売情報の値",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "小さなレシーバーをケースにしまう。さしたままケース自体をレシーバーにもできる",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式の対応に名前がない。V3 X の Xbox 版がある",
+   "mobile": "iPhoneもAndroidも可と公式にある"
+  },
+  "simul": [],
+  "simul_ja": "SmartSwitch(3回タップ)で切り替える",
+  "battery_h": 10,
+  "battery_note": "イヤホンだけの時間。ANCのオン・オフ別は書かれていない。ケース込みの合計は公式ページの中で30時間と40時間に分かれる",
+  "charge_ja": "ケースをUSB-Cで充電しながら使える",
+  "driver_mm": 11,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": null,
+  "anc": true,
+  "surround_ja": "THX Spatial Audio 7.1(Windows 11 と Synapse を使うPCだけ)",
+  "soft_ja": "Razer Synapse(PC)/ Razer Audio(スマホ)",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 21980,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "充電ケースが2.4GHzのレシーバーになるノイズキャンセリングイヤホン",
+  "note_ja": "Xboxには対応しない",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/mobile-earphones/razer-hammerhead-v3-hyperspeed",
+  "sources": [
+   "https://www.razer.com/jp-jp/mobile-earphones/razer-hammerhead-v3-hyperspeed",
+   "https://www.razer.com/mena-en/mobile-earphones/razer-hammerhead-v3-hyperspeed",
+   "https://www.gdm.or.jp/pressrelease/2026/0410/630325",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=2"
+  ]
+ },
+ {
+  "id": "razer-hammerhead-v3-x-hyperspeed",
+  "name": "Hammerhead V3 X HyperSpeed",
+  "brand": "Razer",
+  "q": "Razer Hammerhead V3 X HyperSpeed",
+  "type": "ear",
+  "back": null,
+  "weight": 5.3,
+  "weight_ja": "片耳。国内の販売情報の値",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "充電ケースがレシーバー。付属の USB-C - USB-A ケーブルでつなぐ",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox 版が必要",
+   "mobile": "iPhoneもAndroidも可と公式にある"
+  },
+  "simul": [],
+  "simul_ja": "SmartSwitch(3回タップ)で切り替える",
+  "battery_h": 10,
+  "battery_note": "イヤホンだけの時間。ケース込みの合計は公式ページの中で25時間と35時間に分かれる",
+  "charge_ja": "ケースをつないだまま、充電しながら使える",
+  "driver_mm": 11,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": "THX Spatial Audio 7.1(Windows 11 と Synapse を使うPCだけ)",
+  "soft_ja": "Razer Synapse(PC)/ Razer Audio(スマホ)",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 13980,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "充電ケースが2.4GHzのレシーバーになるイヤホン",
+  "note_ja": "ノイズキャンセリングはない",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/mobile-earphones/razer-hammerhead-v3-x-hyperspeed",
+  "sources": [
+   "https://www.razer.com/jp-jp/mobile-earphones/razer-hammerhead-v3-x-hyperspeed",
+   "https://www.gdm.or.jp/pressrelease/2026/0410/630325",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=2"
+  ]
+ },
+ {
+  "id": "razer-hammerhead-v3-x-hyperspeed-playstation",
+  "name": "Hammerhead V3 X HyperSpeed for PlayStation",
+  "brand": "Razer",
+  "q": "Razer Hammerhead V3 X HyperSpeed PlayStation",
+  "type": "ear",
+  "back": null,
+  "weight": 5.3,
+  "weight_ja": "片耳。国内の販売情報の値",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "充電ケースがレシーバー。付属の USB-C - USB-A ケーブルでつなぐ",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox 版が必要"
+  },
+  "simul": [],
+  "simul_ja": "SmartSwitch(3回タップ)で切り替える",
+  "battery_h": 10,
+  "battery_note": "イヤホンだけの時間。PS5では最大8時間。ケース込みの合計は公式ページの中で25時間と35時間に分かれる",
+  "charge_ja": "ケースをつないだまま、充電しながら使える",
+  "driver_mm": 11,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": "THX Spatial Audio 7.1(Windows 11 と Synapse を使うPCだけ)",
+  "soft_ja": "Razer Synapse(PC)/ Razer Audio(スマホ)",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 13980,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "PS5用の公式ライセンス版。充電ケースがレシーバーになる",
+  "note_ja": "PS5で使うと最大8時間。ノイズキャンセリングはない",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/console-earphones/razer-hammerhead-v3-x-hyperspeed-for-playstation",
+  "sources": [
+   "https://www.razer.com/jp-jp/console-earphones/razer-hammerhead-v3-x-hyperspeed-for-playstation",
+   "https://www.inside-games.jp/release/prtimes/20260709/295681.html",
+   "https://www.gdm.or.jp/pressrelease/2026/0410/630325",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=2"
+  ]
+ },
+ {
+  "id": "razer-hammerhead-v3-x-hyperspeed-xbox",
+  "name": "Hammerhead V3 X HyperSpeed for Xbox",
+  "brand": "Razer",
+  "q": "Razer Hammerhead V3 X HyperSpeed Xbox",
+  "type": "ear",
+  "back": null,
+  "weight": 5.3,
+  "weight_ja": "片耳。国内の販売情報の値",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "充電ケースがレシーバー。付属の USB-C - USB-A ケーブルでつなぐ",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Series X|S と One に対応"
+  },
+  "simul": [],
+  "simul_ja": "SmartSwitch(3回タップ)で切り替える",
+  "battery_h": 10,
+  "battery_note": "イヤホンだけの時間。Xboxでは最大8時間。ケース込みの合計は公式ページの中で25時間と35時間に分かれる",
+  "charge_ja": "ケースをつないだまま、充電しながら使える",
+  "driver_mm": 11,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": "THX Spatial Audio 7.1(Windows 11 と Synapse を使うPCだけ)",
+  "soft_ja": "Razer Synapse(PC)/ Razer Audio(スマホ)",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 13980,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "Xbox・PS5・PC・Switchのすべてに2.4GHzでつながるイヤホン",
+  "note_ja": "Xboxで使うと最大8時間。ノイズキャンセリングはない",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/console-earphones/razer-hammerhead-v3-x-hyperspeed-for-xbox",
+  "sources": [
+   "https://www.razer.com/jp-jp/console-earphones/razer-hammerhead-v3-x-hyperspeed-for-xbox",
+   "https://www.inside-games.jp/release/prtimes/20260709/295681.html",
+   "https://www.gdm.or.jp/pressrelease/2026/0410/630325",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=2"
+  ]
+ },
+ {
+  "id": "razer-hammerhead-v3-chroma",
+  "name": "Hammerhead V3 Chroma",
+  "brand": "Razer",
+  "q": "Razer Hammerhead V3 Chroma",
+  "type": "ear",
+  "back": null,
+  "weight": 27.1,
+  "weight_ja": "ケーブルを含む全体。国内の販売情報の値",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "pc": "USB-C端子が必要",
+   "ps5": "公式ページに対応の記載がない",
+   "switch": "携帯型ゲーム機向けとあるが、Switch の名前はない",
+   "mobile": "USB-C端子のある機種でつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": null,
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "ケーブルにリモコンとマイク。無指向性",
+  "anc": true,
+  "surround_ja": "THX 7.1サラウンド(Synapse 4 を使うPCだけ)",
+  "soft_ja": "Razer Synapse 4(PC)",
+  "dac_ja": null,
+  "cable_ja": "USB-C(L字)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに価格つきで掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 14280,
+   "src": "Razer公式サイト、2026年12月"
+  },
+  "point_ja": "USB-Cにさすだけでノイズキャンセリングが使える有線イヤホン",
+  "note_ja": "3.5mm端子では使えない",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/mobile-earphones/razer-hammerhead-v3-chroma",
+  "sources": [
+   "https://www.razer.com/jp-jp/mobile-earphones/razer-hammerhead-v3-chroma",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=1"
+  ]
+ },
+ {
+  "id": "razer-hammerhead-hyperspeed-xbox",
+  "name": "Hammerhead HyperSpeed for Xbox",
+  "brand": "Razer",
+  "q": "Razer Hammerhead HyperSpeed Xbox",
+  "type": "ear",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。スイッチで XBOX と USB を切り替える。本体やケースにはしまえない",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": null,
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "レシーバーのスイッチを XBOX にする",
+   "ps5": "レシーバーのスイッチを USB にする",
+   "pc": "レシーバーのスイッチを USB にする",
+   "mobile": "BluetoothかUSB-C端子でつなぐ"
+  },
+  "simul": [],
+  "simul_ja": "同時には聞けないと公式にある",
+  "battery_h": null,
+  "battery_note": "ケース込みの合計だけが公式にある。スマホで30時間、Xboxで15時間",
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": null,
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": null,
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": "Razer Audio(スマホ)",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "公式ページはあるが価格の表示がない。国内の店では販売中、2026年12月(価格.com)",
+  "successor": "razer-hammerhead-v3-x-hyperspeed-xbox",
+  "jp": "official",
+  "price": {
+   "yen": 19800,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "Xbox・PS5・PCで使える、ノイズキャンセリング付きイヤホン",
+  "note_ja": "後継の V3 X HyperSpeed for Xbox が出ているが、そちらにノイズキャンセリングはない",
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/console-earphones/razer-hammerhead-hyperspeed-for-xbox",
+  "sources": [
+   "https://www.razer.com/jp-jp/console-earphones/razer-hammerhead-hyperspeed-for-xbox",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=2"
+  ]
+ },
+ {
+  "id": "razer-hammerhead-hyperspeed-playstation",
+  "name": "Hammerhead HyperSpeed for PlayStation",
+  "brand": "Razer",
+  "q": "Razer Hammerhead HyperSpeed PlayStation 5",
+  "type": "ear",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "発表に名前がない。Xbox は別の版",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": "ケース込みの合計で30時間",
+  "charge_ja": null,
+  "driver_mm": 10,
+  "driver": "dynamic",
+  "ohm": 16,
+  "mic": "builtin",
+  "mic_ja": null,
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": "国内の店では販売中、2026年12月(価格.com)",
+  "successor": "razer-hammerhead-v3-x-hyperspeed-playstation",
+  "jp": "official",
+  "price": {
+   "yen": 24970,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "PS5・Switch・PCに2.4GHzでつながるANC付きイヤホン",
+  "note_ja": "後継の V3 X HyperSpeed for PlayStation が出ているが、そちらにノイズキャンセリングはない",
+  "basis": "news",
+  "url": "https://dime.jp/genre/1582448/",
+  "sources": [
+   "https://dime.jp/genre/1582448/",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=2"
+  ]
+ },
+ {
+  "id": "razer-hammerhead-v3-wired",
+  "name": "Hammerhead V3(有線)",
+  "brand": "Razer",
+  "q": "Razer Hammerhead V3 有線",
+  "type": "ear",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "usb",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "付属のUSB-C DACアダプターか3.5mmでつなぐ",
+   "switch": "「携帯型ゲーム機」とあるが、Switch の名前はない",
+   "mobile": "USB-C端子(iPhone 15以降など)か3.5mm端子でつなぐ",
+   "ps5": "公式ページに名前がない",
+   "xbox": "公式ページに名前がない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 11,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "ケーブルにリモコンとマイク",
+  "anc": false,
+  "surround_ja": "THX 7.1サラウンド(PCのSynapse)",
+  "soft_ja": "Razer Synapse(PC)。マイク感度",
+  "dac_ja": "USB-C DACアダプターが付属",
+  "cable_ja": "約1.2m、3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "Razer日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 7980,
+   "src": "希望小売価格、2025年7月 ファミ通"
+  },
+  "point_ja": "3.5mmとUSB-Cの両方につながる有線イヤホンで7,980円",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.razer.com/jp-jp/mobile-earphones/razer-hammerhead-v3-wired-earbuds",
+  "sources": [
+   "https://www.razer.com/jp-jp/mobile-earphones/razer-hammerhead-v3-wired-earbuds",
+   "https://www.famitsu.com/article/202507/48228",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=791&pdf_Spec105=1"
+  ]
+ },
+ {
+  "id": "razer-kraken-x",
+  "name": "Kraken X",
+  "brand": "Razer",
+  "q": "Razer Kraken X",
+  "type": "over",
+  "back": "closed",
+  "weight": 250,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "付属の分岐ケーブルで、マイクと音声の2端子にもつなげる"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "fixed",
+  "mic_ja": "曲げて動かすマイク。単一指向性",
+  "anc": false,
+  "surround_ja": "7.1サラウンド(Windows 10 のPCだけ)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm 4極。3極2本への分岐付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2019,
+  "status": "ended",
+  "status_ja": "公式の製品ページが後継の Kraken V3 X の内容に変わっている、2026年11月",
+  "successor": "razer-kraken-v3-x",
+  "jp": "official",
+  "price": null,
+  "point_ja": "250gの3.5mm有線の旧モデル",
+  "note_ja": "公式の販売は終わっている",
+  "basis": "news",
+  "url": "https://www.phileweb.com/news/d-av/201908/22/48198.html",
+  "sources": [
+   "https://www.phileweb.com/news/d-av/201908/22/48198.html",
+   "https://www.razer.com/jp-jp/gaming-headsets/razer-kraken-x"
+  ]
+ },
+ {
+  "id": "sony-inzone-h9-ii",
+  "name": "INZONE H9 II",
+  "brand": "Sony",
+  "q": "INZONE H9 II",
+  "type": "over",
+  "back": "closed",
+  "weight": 260,
+  "weight_ja": "マイク・ケーブルを除く。マイク込みで約273g",
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-C。スイッチで PC と OTHER(PS5・スマホ)を切り替える",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "レシーバーのスイッチを PC に合わせる",
+   "ps5": "レシーバーのスイッチを OTHER に合わせる",
+   "switch": "対応は米国の量販店の表示による(つなぎかたは書かれていない)",
+   "xbox": "レシーバーもBluetoothも使えない。3.5mmは鳴る場合があるが、ソニーは動作を保証していない",
+   "mobile": "レシーバーは USB-C のあるスマホで使えるが、すべての機種の動作は保証されていない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音を聞きながら、スマホの音や通話も聞ける。3.5mmケーブルをさすと無線はすべて切れる",
+  "battery_h": 30,
+  "battery_note": "ゲームとチャットの音を使うとき、NCオフで30時間・NCオンで20時間。ゲームの音だけならオフ40時間・オン24時間",
+  "charge_ja": "満充電まで約3.5時間",
+  "driver_mm": 30,
+  "driver": "dynamic",
+  "ohm": 21,
+  "mic": "removable",
+  "mic_ja": "単一指向性のブームマイク。AIで雑音を減らす",
+  "anc": true,
+  "surround_ja": "360 Spatial Sound for Gaming(PCのINZONE Hubで使う)",
+  "soft_ja": "INZONE Hub(PCだけ)。EQ、立体音響の個人最適化など",
+  "dac_ja": null,
+  "cable_ja": "着脱式 約2.0m、3.5mm 4極(CTIA)。充電用USBケーブルも付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "ソニー公式サイトに新発売として掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 28709,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "ノイズキャンセリング付きで約260g。PC・PS5とスマホの音を同時に聞ける",
+  "note_ja": "PS5では、3.5mmではなくレシーバーでつなぐのが公式の案内",
+  "basis": "official",
+  "url": "https://www.sony.jp/inzone/products/INZONE_H9II/",
+  "sources": [
+   "https://www.sony.jp/inzone/products/INZONE_H9II",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_se=16",
+   "https://www.sony.jp/inzone/products/INZONE_H9II/spec",
+   "https://helpguide.sony.net/mdr/2987/v1/ja/print.pdf",
+   "https://www.sony.co.uk/electronics/support/articles/00376859",
+   "https://pc.watch.impress.co.jp/docs/news/2039592.html",
+   "https://pc.watch.impress.co.jp/docs/news/2146206.html",
+   "https://www.sony.co.uk/electronics/support/headphones-gaming-headphones/inzone-h7/articles/00282678",
+   "https://www.bestbuy.com/product/sony-inzone-h9-ii-wireless-noise-cancelling-gaming-headset-for-pc-ps5-switch-and-mobile-black/J7XSRH5WJ8/sku/6641367"
+  ]
+ },
+ {
+  "id": "sony-inzone-h9",
+  "name": "INZONE H9",
+  "brand": "Sony",
+  "q": "INZONE H9 WH-G900N",
+  "type": "over",
+  "back": "closed",
+  "weight": 330,
+  "weight_ja": "白の値。黒は約335g",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "スイッチで PC と PS5 を切り替える",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "Bluetoothでもつながるが、EQや立体音響の設定が使えないため公式はすすめていない",
+   "xbox": "レシーバーもBluetoothも使えない。3.5mm端子もない",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音を聞きながら、スマホの音や通話も聞ける",
+  "battery_h": 32,
+  "battery_note": "NCオフのとき",
+  "charge_ja": "10分で約60分。充電しながら使える",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "跳ね上げるとミュート。双指向性",
+  "anc": true,
+  "surround_ja": "360 Spatial Sound for Gaming(PCのINZONE Hubで使う)",
+  "soft_ja": "INZONE Hub(PCだけ)。EQ、立体音響の個人最適化など",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C - USB-A 約1.5m",
+  "pads_ja": "ソフトな合皮(レザー調)",
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "ソニーストアで販売中、2026年12月",
+  "successor": "sony-inzone-h9-ii",
+  "jp": "official",
+  "price": {
+   "yen": 30800,
+   "src": "ソニーストア、2026年12月"
+  },
+  "point_ja": "ノイズキャンセリング付きで、PC・PS5とスマホを同時につなげる",
+  "note_ja": "3.5mmの有線では使えない。2025年に後継の H9 II が出ている",
+  "basis": "official",
+  "url": "https://www.sony.jp/inzone/products/INZONE_H9/",
+  "sources": [
+   "https://www.sony.jp/inzone/products/INZONE_H9/",
+   "https://www.sony.co.uk/electronics/support/headphones-gaming-headphones/inzone-h7/articles/00282678",
+   "https://www.sony.co.uk/electronics/get-started-with-your-inzone",
+   "https://helpguide.sony.net/mdr/295960/v1/ja/print.pdf",
+   "https://www.sony.jp/CorporateCruise/Press/202206/22-0629/"
+  ]
+ },
+ {
+  "id": "sony-inzone-h7",
+  "name": "INZONE H7",
+  "brand": "Sony",
+  "q": "INZONE H7 WH-G700",
+  "type": "over",
+  "back": "closed",
+  "weight": 325,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "スイッチで PC と PS5 を切り替える",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "Bluetoothでもつながるが、EQや立体音響の設定が使えないため公式はすすめていない",
+   "xbox": "レシーバーもBluetoothも使えない。3.5mm端子もない",
+   "mobile": "Bluetoothでつなぐ"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音を聞きながら、スマホの音や通話も聞ける",
+  "battery_h": 40,
+  "battery_note": null,
+  "charge_ja": "10分で約60分",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": null,
+  "mic_ja": "双指向性",
+  "anc": false,
+  "surround_ja": "360 Spatial Sound for Gaming(PCのINZONE Hubで使う)",
+  "soft_ja": "INZONE Hub(PCだけ)。EQ、立体音響の個人最適化など",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C - USB-A 約1.5m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "ended",
+  "status_ja": "ソニー公式サイトに生産完了と表示、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 17600,
+   "src": "ソニーストア(生産完了品の表示価格)、2026年12月"
+  },
+  "point_ja": "PC・PS5とスマホを同時につなげて、最大40時間もつ",
+  "note_ja": "生産は終わっている。3.5mmの有線では使えない",
+  "basis": "official",
+  "url": "https://www.sony.jp/inzone/products/INZONE_H7/",
+  "sources": [
+   "https://www.sony.jp/inzone/products/INZONE_H7/",
+   "https://www.sony.co.uk/electronics/support/headphones-gaming-headphones/inzone-h7/articles/00282678",
+   "https://helpguide.sony.net/mdr/295960/v1/ja/print.pdf"
+  ]
+ },
+ {
+  "id": "sony-inzone-h6-air",
+  "name": "INZONE H6 Air",
+  "brand": "Sony",
+  "q": "INZONE H6 Air",
+  "type": "over",
+  "back": "open",
+  "weight": 199,
+  "weight_ja": "マイク・ケーブルを除く",
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "付属のUSBオーディオボックス(USB-C)でつなぐと INZONE Hub の設定が使える",
+   "ps5": "コントローラーの3.5mm端子につなぐ。USBオーディオボックスでの接続は動作保証外",
+   "xbox": "対応は米国の量販店の表示による。コントローラーの3.5mm端子につなぐ",
+   "switch": "公式のガイドに名前がない",
+   "mobile": "対応は米国の量販店の表示による。3.5mm端子が必要"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 28,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "360 Spatial Sound for Gaming(PCのINZONE Hubで使う)",
+  "soft_ja": "INZONE Hub(PCだけ)。EQ、立体音響の個人最適化など。付属のUSBオーディオボックスでつないだとき",
+  "dac_ja": "USBオーディオボックス(USB-C)が付属。INZONE E9 の付属品とは中身が違い、使い回せない",
+  "cable_ja": "着脱式 約2.0m、3.5mm 4極 L字",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "ソニー公式サイトに掲載、2026年12月。2026年4月24日発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 19800,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "INZONEで初の開放型。約199gで有線",
+  "note_ja": "開放型なので、音が外にもれ、まわりの音も入る",
+  "basis": "official",
+  "url": "https://www.sony.jp/inzone/products/INZONE_H6Air/",
+  "sources": [
+   "https://www.sony.jp/inzone/products/INZONE_H6Air/",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_se=16",
+   "https://www.sony.jp/inzone/products/INZONE_H6Air/spec",
+   "https://av.watch.impress.co.jp/docs/news/2101609.html",
+   "https://helpguide.sony.net/mdr/2990/v1/ja/print.pdf",
+   "https://www.bestbuy.com/product/sony-inzone-h6-air-wired-open-back-gaming-headset-for-pc-ps5-ps4-xbox-and-mobile-black/J7XSRH5W4W"
+  ]
+ },
+ {
+  "id": "sony-inzone-h5",
+  "name": "INZONE H5",
+  "brand": "Sony",
+  "q": "INZONE H5 WH-G500",
+  "type": "over",
+  "back": "closed",
+  "weight": 260,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "USB-A。スイッチで PC と PS5 を切り替える",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "3.5mmでは本体の音量調整・ゲーム/チャットのバランス・INZONE Hub が使えない",
+   "ps5": "3.5mmはコントローラーの端子につなぐ",
+   "xbox": "レシーバーもBluetoothも使えない。3.5mmは鳴る場合があるが、ソニーは動作を保証していない",
+   "mobile": "Bluetoothはない。3.5mmケーブルでつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 28,
+  "battery_note": null,
+  "charge_ja": "満充電まで約3.5時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 21,
+  "mic": null,
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": "360 Spatial Sound for Gaming(PCのINZONE Hubで使う)",
+  "soft_ja": "INZONE Hub(PCだけ)。EQ、立体音響の個人最適化など",
+  "dac_ja": null,
+  "cable_ja": "着脱式 約1.5m、3.5mm 4極 L字",
+  "pads_ja": "布",
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "ソニー公式サイトに掲載(生産完了の表示なし)、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 16335,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "約260gの無線。PC・PS5は2.4GHz、ほかの機械は3.5mmでもつなげる",
+  "note_ja": "Bluetoothはない",
+  "basis": "official",
+  "url": "https://www.sony.jp/inzone/products/INZONE_H5/",
+  "sources": [
+   "https://www.sony.jp/inzone/products/INZONE_H5/",
+   "https://www.phileweb.com/news/mobile_pc/202310/11/3483.html",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_se=16",
+   "https://www.sony.jp/inzone/products/INZONE_H5/spec.html",
+   "https://www.sony.co.uk/electronics/support/headphones-gaming-headphones/inzone-h7/articles/00282678",
+   "https://www.sony.co.uk/electronics/get-started-with-your-inzone",
+   "https://av.watch.impress.co.jp/docs/news/1537816.html"
+  ]
+ },
+ {
+  "id": "sony-inzone-h3",
+  "name": "INZONE H3",
+  "brand": "Sony",
+  "q": "INZONE H3 MDR-G300",
+  "type": "over",
+  "back": "closed",
+  "weight": 299,
+  "weight_ja": null,
+  "connect": [
+   "usb",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "3.5mmでも鳴るが、INZONE Hub と立体音響はUSBオーディオボックスでつないだときだけ",
+   "ps5": "コントローラーの3.5mm端子につなぐ",
+   "xbox": "レシーバーもBluetoothも使えない。3.5mmは鳴る場合があるが、ソニーは動作を保証していない",
+   "mobile": "3.5mm端子(CTIA)が必要"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 36,
+  "mic": "flip",
+  "mic_ja": "跳ね上げるとミュート。単一指向性",
+  "anc": false,
+  "surround_ja": "360 Spatial Sound for Gaming(PCのINZONE Hubで使う)",
+  "soft_ja": "INZONE Hub(PCだけ)。EQ、立体音響の個人最適化など",
+  "dac_ja": "USBオーディオボックスが付属",
+  "cable_ja": "約1.2m、3.5mm 4極",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "ソニーストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 8250,
+   "src": "ソニーストア、2026年12月"
+  },
+  "point_ja": "有線で、USBオーディオボックスが付いて8,250円",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.sony.jp/inzone/products/INZONE_H3/",
+  "sources": [
+   "https://www.sony.jp/inzone/products/INZONE_H3/",
+   "https://www.sony.co.uk/electronics/support/headphones-gaming-headphones/inzone-h7/articles/00282678",
+   "https://www.sony.co.uk/electronics/get-started-with-your-inzone"
+  ]
+ },
+ {
+  "id": "sony-inzone-buds",
+  "name": "INZONE Buds",
+  "brand": "Sony",
+  "q": "INZONE Buds WF-G700N",
+  "type": "ear",
+  "back": "closed",
+  "weight": 6.5,
+  "weight_ja": "片耳。イヤーピースM込み。Glass Purple は約6.7g",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。スイッチで PC と PS5/MOBILE を切り替える",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "レシーバーもBluetoothも使えない",
+   "mobile": "BluetoothはLE Audio(LC3)対応のスマホだけ。レシーバーは USB-C のスマホで使えるが、iPhoneは非対応",
+   "ps5": "レシーバーのスイッチを PS5/MOBILE に合わせる"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "レシーバーとBluetoothを同時につなげる(Bluetooth側もLE Audio対応機に限る)",
+  "battery_h": 12,
+  "battery_note": "2.4GHz・NCオフ。NCオンで11時間。ケース込み24時間。LE Audioではオフ24時間・オン18時間",
+  "charge_ja": "5分で約60分。満充電まで約2時間",
+  "driver_mm": 8.4,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": null,
+  "anc": true,
+  "surround_ja": "360 Spatial Sound for Gaming(PCのINZONE Hubで使う)",
+  "soft_ja": "INZONE Hub(PCだけ)。EQ、立体音響の個人最適化など",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "ソニー公式サイトに掲載(生産完了の表示なし)、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 20294,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "片耳約6.5gの完全ワイヤレス。2.4GHzで最大12時間",
+  "note_ja": "ふつうのBluetooth(クラシック)には対応しない。スマホで使うなら対応を先に確かめる",
+  "basis": "official",
+  "url": "https://www.sony.jp/inzone/products/INZONE_Buds/",
+  "sources": [
+   "https://www.sony.jp/inzone/products/INZONE_Buds/",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_se=16",
+   "https://www.sony.jp/inzone/products/INZONE_Buds/spec.html",
+   "https://www.sony.co.th/en/electronics/support/articles/00376857",
+   "https://www.sony.co.uk/electronics/get-started-with-your-inzone",
+   "https://www.sony.co.uk/electronics/support/headphones-gaming-headphones/inzone-h7/articles/00282678"
+  ]
+ },
+ {
+  "id": "sony-inzone-e9",
+  "name": "INZONE E9",
+  "brand": "Sony",
+  "q": "INZONE E9",
+  "type": "ear",
+  "back": "closed",
+  "weight": 4.7,
+  "weight_ja": "ケーブルを除く。公式の書き方では片耳か両耳か不明",
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "付属のUSBオーディオボックス(USB-C)でつなぐと INZONE Hub の設定が使える",
+   "ps5": "コントローラーの3.5mm端子につなぐ。USBオーディオボックスでの接続は動作保証外",
+   "switch": "公式のガイドに名前がない",
+   "xbox": "公式のガイドに名前がない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 5,
+  "driver": "dynamic",
+  "ohm": 16,
+  "mic": "none",
+  "mic_ja": "マイクはない。通話には別のマイクが必要",
+  "anc": false,
+  "surround_ja": "360 Spatial Sound for Gaming(PCのINZONE Hubで使う)",
+  "soft_ja": "INZONE Hub(PCだけ)。EQ、立体音響の個人最適化など。付属のUSBオーディオボックスでつないだとき",
+  "dac_ja": "USBオーディオボックス(USB-C)が付属",
+  "cable_ja": "着脱式(INZONE専用端子) 約1.8m、3.5mm L字",
+  "pads_ja": "遮音タイプとハイブリッドの2種類のイヤーピースが付属",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "ソニー公式サイトに新発売として掲載、2026年11月。2025年9月5日発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 12869,
+   "src": "価格.com の最安、2026年12月"
+  },
+  "point_ja": "FPS向けの有線イヤホン。USBオーディオボックスが付く",
+  "note_ja": "マイクが付いていない",
+  "basis": "official",
+  "url": "https://www.sony.jp/inzone/products/INZONE_E9/",
+  "sources": [
+   "https://www.sony.jp/inzone/products/INZONE_E9/",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_se=16",
+   "https://www.sony.jp/inzone/products/INZONE_E9/spec",
+   "https://helpguide.sony.net/mdr/2989/v1/ja/print.pdf",
+   "https://av.watch.impress.co.jp/docs/news/2039211.html",
+   "https://pc.watch.impress.co.jp/docs/news/2146206.html"
+  ]
+ },
+ {
+  "id": "sony-pulse-elite",
+  "name": "PULSE Elite ワイヤレスヘッドセット",
+  "brand": "Sony",
+  "q": "PULSE Elite ヘッドセット CFI-ZWH2J",
+  "type": "over",
+  "back": null,
+  "weight": 347,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "PlayStation Link USBアダプター(USB-A)。独自の無線",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "付属のUSBアダプターでつなぐ。Macも可",
+   "ps5": "付属アダプターを前面のUSB端子にさすとつながりやすいと公式にある",
+   "xbox": "無線は使えない。3.5mm端子のある機器なら線でつながると公式にあるが、Xboxの名前はない",
+   "switch": "3.5mm端子のある機器なら線でつながると公式にあるが、Switchの名前はない",
+   "mobile": "3.5mmでマイクも使うには4極ケーブルが必要"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "PS5の音を聞きながら、スマホの通話や音楽も聞ける。3.5mmは無線と同時に使えない",
+  "battery_h": 30,
+  "battery_note": null,
+  "charge_ja": "10分で約2時間。満充電まで約2.5時間。充電用ハンガーが付属",
+  "driver_mm": null,
+  "driver": "planar",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "AIで雑音を減らす",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mmケーブルは別売り",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "PlayStation公式サイトに掲載、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 22980,
+   "src": "メーカー希望小売価格、2026年12月 価格.com"
+  },
+  "point_ja": "PS5とスマホの音を同時に聞け、PlayStation Portalにもつながる",
+  "note_ja": "3.5mmケーブルは付いていない",
+  "basis": "official",
+  "url": "https://www.playstation.com/ja-jp/accessories/pulse-elite-wireless-headset/",
+  "sources": [
+   "https://www.playstation.com/ja-jp/accessories/pulse-elite-wireless-headset/",
+   "https://www.playstation.com/ja-jp/support/hardware/connect-pulse-elite-other/",
+   "https://kakaku.com/item/J0000046976/spec/"
+  ]
+ },
+ {
+  "id": "sony-pulse-explore",
+  "name": "PULSE Explore ワイヤレスイヤホン",
+  "brand": "Sony",
+  "q": "PULSE Explore イヤホン CFI-ZWE1J",
+  "type": "ear",
+  "back": null,
+  "weight": 6.1,
+  "weight_ja": "片耳。国内の販売情報の値",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "PlayStation Link USBアダプター。独自の無線",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "付属のUSBアダプターでつなぐ。Macも可",
+   "xbox": "公式の案内に名前がない",
+   "switch": "公式の案内に名前がない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "PS5の音を聞きながら、スマホの通話や音楽も聞ける",
+  "battery_h": 5,
+  "battery_note": "イヤホンだけの時間。ケースでさらに10時間",
+  "charge_ja": "満充電まで約40分",
+  "driver_mm": null,
+  "driver": "planar",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "左右にマイク。AIで雑音を減らす",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "PlayStation公式サイトに掲載、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 22980,
+   "src": "メーカー希望小売価格(2026年9月に改定)、価格.com"
+  },
+  "point_ja": "PS5とスマホの音を同時に聞け、Portalにもつながるイヤホン",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.playstation.com/ja-jp/accessories/pulse-explore-wireless-earbuds/",
+  "sources": [
+   "https://www.playstation.com/ja-jp/accessories/pulse-explore-wireless-earbuds/",
+   "https://kakaku.com/item/J0000046975/spec/"
+  ]
+ },
+ {
+  "id": "sony-pulse-3d",
+  "name": "PULSE 3D ワイヤレスヘッドセット",
+  "brand": "Sony",
+  "q": "PULSE 3D ヘッドセット CFI-ZWH1J",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "付属のUSBワイヤレスアダプター",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "WindowsとMacに付属アダプターでつなぐ",
+   "mobile": "付属の3.5mmケーブルでつなぐ。本体のボタンは使えない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 12,
+  "battery_note": null,
+  "charge_ja": "USB-Cで充電",
+  "driver_mm": null,
+  "driver": null,
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "2つのマイクを本体に内蔵(アームなし)",
+  "anc": false,
+  "surround_ja": "PS5の3Dオーディオ(対応ゲーム)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mmケーブルが付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2020,
+  "status": "unknown",
+  "status_ja": "PlayStation公式サイトにページはある。国内の店の在庫はわずか、2026年11月(価格.com)",
+  "successor": "sony-playstation-pulse",
+  "jp": "official",
+  "price": null,
+  "point_ja": "PS5・PS4・PCで使える、Bluetoothなしの無線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.playstation.com/ja-jp/accessories/gold-wireless-headset/",
+  "sources": [
+   "https://www.playstation.com/ja-jp/accessories/gold-wireless-headset/",
+   "https://kakaku.com/item/K0001292081"
+  ]
+ },
+ {
+  "id": "sony-playstation-pulse",
+  "name": "PlayStation PULSE ワイヤレスヘッドセット",
+  "brand": "Sony",
+  "q": "PlayStation PULSE ワイヤレスヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "PlayStation Link USBアダプター(USB-C)。独自の無線",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "付属のUSBアダプターでつなぐ。Macも可",
+   "ps5": "付属アダプターは USB-C"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "PS5の音を聞きながら、スマホの音も聞ける",
+  "battery_h": 30,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "planar",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "AIで雑音を減らす",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本で2026年11月19日発売(ファミ通、AV Watch)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 15980,
+   "src": "希望小売価格、2026年10月 公式ブログ"
+  },
+  "point_ja": "平面駆動で15,980円。PS5とスマホの音を同時に聞ける",
+  "note_ja": "3.5mm端子はない。ノイズキャンセリングもない(上位の PULSE Edge は2027年はじめの予定)",
+  "basis": "official",
+  "url": "https://blog.playstation.com/2026/09/15/introducing-the-next-line-of-ps5-audio-products-playstation-pulse-and-pulse-edge-wireless-headsets/",
+  "sources": [
+   "https://blog.playstation.com/2026/09/15/introducing-the-next-line-of-ps5-audio-products-playstation-pulse-and-pulse-edge-wireless-headsets/",
+   "https://www.famitsu.com/article/202609/88105",
+   "https://av.watch.impress.co.jp/docs/news/2150265.html",
+   "https://famitsu.com/article/202610/92511"
+  ]
+ }
+]

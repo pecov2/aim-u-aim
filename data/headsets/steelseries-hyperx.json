@@ -1,0 +1,3981 @@
+[
+ {
+  "id": "steelseries-arctis-nova-1",
+  "name": "Arctis Nova 1 / 1P / 1X",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova 1",
+  "type": "over",
+  "back": null,
+  "weight": 236,
+  "weight_ja": "公式ページの中で 236g と 253g の両方の表示がある",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "コントローラーの 3.5mm 端子につなぐ",
+   "xbox": "コントローラーの 3.5mm 端子につなぐ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "ClearCast Gen 2。本体のボタンで消音",
+  "anc": false,
+  "surround_ja": "PS5 の Tempest 3D、Xbox/Windows の Microsoft 立体音響に対応",
+  "soft_ja": "GG の Sonar(PC)で EQ や音の調整",
+  "dac_ja": null,
+  "cable_ja": "3.5mm。長さ 1.2m",
+  "pads_ja": "AirWeave メモリーフォーム",
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "公式の日本語ページに掲載、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "3.5mm だけで PC・PS5・Xbox・Switch につながる",
+  "note_ja": "1・1P・1X は色と箱の対象機種の違いで、つなぎかたは同じ 3.5mm",
+  "basis": "official",
+  "url": "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-1p",
+  "sources": [
+   "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-1p",
+   "https://steelseries.com/gaming-headsets/arctis-nova-1",
+   "https://kakaku.com/item/J0000039818/spec/",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S",
+   "https://steelseries.com/ja-jp/gaming-headsets"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-3",
+  "name": "Arctis Nova 3(有線)",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova 3 有線",
+  "type": "over",
+  "back": null,
+  "weight": 253,
+  "weight_ja": null,
+  "connect": [
+   "usb",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "usb",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "USB か、コントローラーの 3.5mm 端子",
+   "xbox": "コントローラーの 3.5mm 端子だけ。USB では使えない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 36,
+  "mic": "retract",
+  "mic_ja": "双方向ノイズキャンセル。周波数 100〜10,000Hz",
+  "anc": false,
+  "surround_ja": "360° Spatial Audio(PC で Sonar を使うとき)",
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)",
+  "dac_ja": null,
+  "cable_ja": "USB-C 1.2m、USB-A への延長 1.5m、USB-C→3.5mm 1.2m が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "国内専門店で販売の表示、2026年11月",
+  "successor": null,
+  "jp": "retail",
+  "price": {
+   "yen": 17160,
+   "src": "e☆イヤホン、2026年11月"
+  },
+  "point_ja": "USB と 3.5mm のケーブルが両方付いてくる有線モデル",
+  "note_ja": "同じ名前の無線版(Nova 3P / 3X Wireless)とは別の製品",
+  "basis": "dealer",
+  "url": "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-3",
+  "sources": [
+   "https://www.e-earphone.jp/products/287974",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-3p-wireless",
+  "name": "Arctis Nova 3P Wireless(PC・PlayStation 用)",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova 3P Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 260,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "小型 USB-C。USB-A に差すには別売りの変換が必要",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox で使うには 3X Wireless が必要",
+   "switch": "Bluetooth はゲームの音だけで、マイクは使えない。ドックでは USB-A 変換(別売り)が必要"
+  },
+  "simul": [],
+  "simul_ja": "ボタンで切り替え。2.4GHz で遊んでいるときに電話に出ると Bluetooth に移り、切れば戻る",
+  "battery_h": 30,
+  "battery_note": "2.4GHz で最大30時間、Bluetooth で最大40時間",
+  "charge_ja": "15分で最大9時間",
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "ClearCast。32kHz/16bit",
+  "anc": false,
+  "surround_ja": "360° Spatial Audio(PC は Sonar)。PS5 は Tempest 3D に対応",
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)/ Arctis Companion(スマホ)",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C 0.3m。有線では音が出ない(3.5mm 端子なし)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式の日本語ページに掲載、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "260g の無線。PS5 も PC も Switch もスマホも1台で使える",
+  "note_ja": "Xbox では使えない",
+  "basis": "official",
+  "url": "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-3?connectivityType=wireless&color=black&primaryPlatform=ps5",
+  "sources": [
+   "https://steelseries.com/gaming-headsets/arctis-nova-3?connectivityType=wireless&color=black&primaryPlatform=ps5",
+   "https://downloads.steelseriescdn.com/guides/HS_arctis_nova_3p_wl_digipig_en_us.pdf",
+   "https://game.watch.impress.co.jp/docs/news/2019680.html",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S",
+   "https://support.steelseries.com/hc/en-us/articles/115000043712-How-do-I-connect-my-SteelSeries-wireless-headset-to-Nintendo-Switch-or-Switch-2",
+   "https://steelseries.com/ja-jp/gaming-headsets"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-3x-wireless",
+  "name": "Arctis Nova 3X Wireless(Xbox 用)",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova 3X Wireless",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。Xbox / PC の切り替えスイッチ付き。USB-A 変換付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "レシーバーのスイッチを XBOX にする",
+   "ps5": "レシーバーのスイッチを PC にする",
+   "pc": "レシーバーのスイッチを PC にする",
+   "switch": "レシーバーのスイッチを PC にする。Bluetooth はゲームの音だけで、マイクは使えない"
+  },
+  "simul": [],
+  "simul_ja": "ボタンで切り替え。2.4GHz で遊んでいるときに電話に出ると Bluetooth に移り、切れば戻る",
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "ClearCast",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)/ Arctis Companion(スマホ)",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C 0.3m。有線では音が出ない(3.5mm 端子なし)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式の日本語ページに掲載、2026年10月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "スイッチ1つで Xbox にも PS5 や PC にもつながる無線モデル",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-3?color=black&connectivityType=wireless&primaryPlatform=xbox",
+  "sources": [
+   "https://downloads.steelseriescdn.com/guides/arctis_nova_3x_wl_digipig_en_us.pdf",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S",
+   "https://support.steelseries.com/hc/en-us/articles/115000043712-How-do-I-connect-my-SteelSeries-wireless-headset-to-Nintendo-Switch-or-Switch-2",
+   "https://steelseries.com/ja-jp/gaming-headsets"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-4",
+  "name": "Arctis Nova 4 / 4P Wireless",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova 4 Wireless",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換ケーブル付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox で使うには 4X が必要",
+   "mobile": "Android の USB-C に差す"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 36,
+  "battery_note": null,
+  "charge_ja": "15分で6時間",
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "ClearCast Gen 2",
+  "anc": false,
+  "surround_ja": "360° Spatial Audio",
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C。有線では音が出ない(3.5mm 端子なし)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "米国の公式一覧に掲載、2026年10月。日本の一覧では見つからない",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "2.4GHz だけの単純なつくりで、1回の充電で36時間",
+  "note_ja": "Bluetooth はない",
+  "basis": "official",
+  "url": "https://steelseries.com/gaming-headsets/arctis-nova-4",
+  "sources": [
+   "https://media.steelseriescdn.com/filer_public/21/a9/21a9bfe3-9f59-407a-aee4-29dc8e2af851/hs_arctis_nova_4_pig_web.pdf",
+   "https://steelseries.com/gaming-headsets/arctis-nova-4?primaryPlatform=xbox",
+   "https://steelseries.com/gaming-headsets"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-4x",
+  "name": "Arctis Nova 4X Wireless(Xbox 用)",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova 4X Wireless",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "USB-C。Xbox / USB の切り替えスイッチ付き。USB-A 変換ケーブル付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "レシーバーのスイッチを Xbox にする",
+   "ps5": "スイッチを USB にする",
+   "pc": "スイッチを USB にする",
+   "switch": "スイッチを USB にする",
+   "mobile": "Android の USB-C に差す。スイッチは USB"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 36,
+  "battery_note": null,
+  "charge_ja": "15分で6時間",
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "ClearCast Gen 2",
+  "anc": false,
+  "surround_ja": "360° Spatial Audio",
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C。有線では音が出ない(3.5mm 端子なし)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "米国の公式一覧に掲載、2026年10月。日本の一覧では見つからない",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "スイッチ1つで Xbox と、PC・PS5・Switch の両方に対応",
+  "note_ja": "Bluetooth はない",
+  "basis": "official",
+  "url": "https://steelseries.com/gaming-headsets/arctis-nova-4?primaryPlatform=xbox",
+  "sources": [
+   "https://media.steelseriescdn.com/filer_public/2e/05/2e05e339-1685-434d-99d0-cae8f2a4b11c/hs_arctis_nova_4_x_pig_web.pdf",
+   "https://steelseries.com/gaming-headsets/arctis-nova-4?primaryPlatform=xbox",
+   "https://steelseries.com/gaming-headsets"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-5",
+  "name": "Arctis Nova 5 / 5P Wireless",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova 5 Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 265,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "小型 USB-C。USB-A 変換ケーブル 1.5m 付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox で無線を使えるのは 5X だけ",
+   "switch": "Bluetooth はゲームの音だけで、マイクは使えない",
+   "mobile": "USB-C のスマホはレシーバーも使える"
+  },
+  "simul": [],
+  "simul_ja": "ボタンで切り替え。2.4GHz で遊んでいるときに電話に出ると Bluetooth に移り、切れば戻る",
+  "battery_h": 50,
+  "battery_note": "2.4GHz で最大50時間、Bluetooth で最大60時間",
+  "charge_ja": "15分で約6時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 36,
+  "mic": "retract",
+  "mic_ja": "ClearCast Gen 2.X。双方向ノイズキャンセル、32kHz/16bit",
+  "anc": false,
+  "surround_ja": "360° Spatial Audio(PC は Sonar)",
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)/ Arctis Companion(スマホ)",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C→A 1.5m。有線では音が出ない(3.5mm 端子なし)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "公式の日本語ページに掲載、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 17560,
+   "src": "e☆イヤホン、2026年12月"
+  },
+  "point_ja": "265g で 2.4GHz 最大50時間。スマホのアプリで音の設定を変えられる",
+  "note_ja": "Xbox では使えない。無印と 5P は色などの違いで、つなぎかたは同じ",
+  "basis": "official",
+  "url": "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-5",
+  "sources": [
+   "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-5/specifications",
+   "https://support.steelseries.com/hc/en-us/article_attachments/26537501228429",
+   "https://www.e-earphone.jp/products/detail/1623327/",
+   "https://game.watch.impress.co.jp/docs/news/1594125.html",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S",
+   "https://support.steelseries.com/hc/en-us/articles/115000043712-How-do-I-connect-my-SteelSeries-wireless-headset-to-Nintendo-Switch-or-Switch-2"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-7-gen-2",
+  "name": "Arctis Nova 7 / 7P Wireless Gen 2",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova 7 Gen 2",
+  "type": "over",
+  "back": null,
+  "weight": 325,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox で無線を使えるのは 7X 系だけ(日本では流通なし)",
+   "switch": "Bluetooth はゲームの音だけで、マイクは使えない",
+   "mobile": "USB-C の Android はレシーバーも使える"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音を聞きながら、スマホの音楽や通話も聞ける。マイクの声が行くのは片方だけ",
+  "battery_h": 54,
+  "battery_note": "2.4GHz で最大54時間、Bluetooth で42時間、同時使用で38時間",
+  "charge_ja": "15分で6時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "ClearCast Gen 2。双方向ノイズキャンセル",
+  "anc": false,
+  "surround_ja": "360° Spatial Audio(PC は Sonar)",
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)/ Arctis Companion(スマホ)",
+  "dac_ja": null,
+  "cable_ja": "3.5mm ケーブル 1m 付属(どの機械用かの指定は公式になし)。充電用 USB-C→A 1.5m",
+  "pads_ja": "AirWeave メモリーフォーム",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式の日本語ページに掲載、国内専門店で販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 26350,
+   "src": "e☆イヤホン、2026年12月"
+  },
+  "point_ja": "2.4GHz と Bluetooth を同時に聞けて、最大54時間",
+  "note_ja": "Xbox では無線を使えない。7P は PS 向けで、ダイヤルがマイクのモニター音量になる",
+  "basis": "official",
+  "url": "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-7-gen-2?color=black&primaryPlatform=pc",
+  "sources": [
+   "https://steelseries.com/gaming-headsets/arctis-nova-7-gen-2?color=black&primaryPlatform=pc",
+   "https://downloads.steelseriescdn.com/guides/HS_arctis_nova_7_wl_gen_2_pig_pc_web.pdf",
+   "https://www.e-earphone.jp/products/682235",
+   "https://game.watch.impress.co.jp/docs/review/rev1/2097011.html",
+   "https://support.steelseries.com/hc/en-us/articles/8602059869837-Can-Arctis-Nova-7-Use-Bluetooth-and-2-4GHz-at-the-Same-Time",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S",
+   "https://support.steelseries.com/hc/en-us/articles/115000043712-How-do-I-connect-my-SteelSeries-wireless-headset-to-Nintendo-Switch-or-Switch-2"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-7x-gen-2",
+  "name": "Arctis Nova 7X Wireless Gen 2(Xbox 用)",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova 7X Gen 2",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。XBOX / USB の切り替えスイッチ付き。USB-A ケーブルで Xbox につなぐ",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "レシーバーのスイッチを XBOX にする",
+   "pc": "レシーバーのスイッチを USB にする",
+   "switch": "Bluetooth はゲームの音だけで、マイクは使えない",
+   "mobile": "レシーバーはタブレットにも対応"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音を聞きながら、スマホの Bluetooth の音も聞ける",
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "ClearCast Gen 2",
+  "anc": false,
+  "surround_ja": "360° Spatial Audio",
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)/ Arctis Companion(スマホ)",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式の発表で確認。日本では流通なし、2026年1月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "Nova 7 Gen 2 のうち、Xbox でも無線で使える版",
+  "note_ja": "日本では売られていない(海外通販のみ)",
+  "basis": "official",
+  "url": "https://steelseries.com/gaming-headsets/arctis-nova-7-gen-2",
+  "sources": [
+   "https://steelseries.com/ja-jp/blog/introducing-arctis-nova-7-wireless-gen-2",
+   "https://support.steelseries.com/hc/en-us/articles/8602492144269-How-does-the-headset-Nova-7X-Nova-7X-Gen-2-connect-to-the-XBOX",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S",
+   "https://support.steelseries.com/hc/en-us/articles/115000043712-How-do-I-connect-my-SteelSeries-wireless-headset-to-Nintendo-Switch-or-Switch-2",
+   "https://game.watch.impress.co.jp/docs/review/rev1/2097011.html",
+   "https://support.steelseries.com/hc/en-us/articles/48798685936653-Arctis-Nova-7X-Nova-7X-Gen-2-Dongle-Not-Detected-at-Startup",
+   "https://steelseries.com/en-ca/gaming-accessories/arctis-nova-dongle?arctis-nova-dongle-model=arctis-nova-5x&arctis-nova-dongle-color=black"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-7",
+  "name": "Arctis Nova 7 / 7P Wireless(初代)",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova 7 Wireless",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換ケーブル 1.5m 付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox で無線を使えるのは 7X だけ",
+   "switch": "Bluetooth はゲームの音だけで、マイクは使えない",
+   "mobile": "タブレットはレシーバーも使える"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音を聞きながら、スマホの音楽や通話も聞ける。マイクの声が行くのは片方だけ",
+  "battery_h": 38,
+  "battery_note": "2.4GHz で最大38時間、Bluetooth と同時で26時間",
+  "charge_ja": "15分で6時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 36,
+  "mic": "retract",
+  "mic_ja": "ClearCast Gen 2。双方向ノイズキャンセル",
+  "anc": false,
+  "surround_ja": "360° Spatial Audio(PC は Sonar)。PS5 は Tempest 3D に対応",
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)",
+  "dac_ja": null,
+  "cable_ja": "3.5mm ケーブル 1.2m 付属(どの機械用かの指定は公式になし)。充電用 USB-C→A 1.5m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "後継の Gen 2 が発売済み。米国の公式一覧には残る、2026年10月",
+  "successor": "steelseries-arctis-nova-7-gen-2",
+  "jp": "official",
+  "price": {
+   "yen": 33310,
+   "src": "e☆イヤホン(7P の定価)、2026年12月"
+  },
+  "point_ja": "2.4GHz と Bluetooth を同時に聞ける。Gen 2 の前の世代",
+  "note_ja": "Xbox では無線を使えない。Gen 2 は連続使用が54時間に延びた",
+  "basis": "official",
+  "url": "https://steelseries.com/gaming-headsets/arctis-nova-7",
+  "sources": [
+   "https://steelseries.com/gaming-headsets/arctis-nova-7",
+   "https://www.e-earphone.jp/products/287997",
+   "https://kakaku.com/item/K0001479460/spec/",
+   "https://support.steelseries.com/hc/en-us/articles/8602059869837-Can-Arctis-Nova-7-Use-Bluetooth-and-2-4GHz-at-the-Same-Time",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S",
+   "https://support.steelseries.com/hc/en-us/articles/115000043712-How-do-I-connect-my-SteelSeries-wireless-headset-to-Nintendo-Switch-or-Switch-2"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-pro-wired",
+  "name": "Arctis Nova Pro(有線・PC・PlayStation 用)",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova Pro 有線 GameDAC",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [
+    "usb"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "xbox": "Xbox で使うには for Xbox 版が必要",
+   "switch": "TV モードで、GameDAC を USB でつなぐ",
+   "mobile": "Android は対応表にあるが、つなぎかたの説明がない"
+  },
+  "simul": [],
+  "simul_ja": "GameDAC に2台つなげるが、入力はメニューで切り替え",
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "ClearCast Gen 2。双方向",
+  "anc": null,
+  "surround_ja": "360° Spatial Audio(PC は Sonar)",
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)",
+  "dac_ja": "GameDAC Gen 2 が付属(USB 2口、ライン入力・出力)。96kHz/24bit",
+  "cable_ja": "本体の 3.5mm 端子と GameDAC をケーブルでつなぐ。GameDAC から機械へは USB",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "公式の一覧(2026年10月)で見えるのは有線では Xbox 用だけ",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "付属の GameDAC に PC と PS5 をつないだまま切り替えられる",
+  "note_ja": "Xbox では使えない。Xbox 用は別の版",
+  "basis": "official",
+  "url": "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-pro?primaryPlatform=pc",
+  "sources": [
+   "https://support.steelseries.com/hc/en-us/article_attachments/6446564141965",
+   "https://support.steelseries.com/hc/en-us/articles/6611223038605-Arctis-Nova-Pro-Multi-system-Connect-Guide",
+   "https://steelseries.com/gaming-headsets/arctis-nova-pro-wireless-xbox-pc?color=black",
+   "https://steelseries.com/ja-jp/gaming-headsets",
+   "https://game.watch.impress.co.jp/docs/news/1427768.html"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-pro-wired-xbox",
+  "name": "Arctis Nova Pro for Xbox(有線)",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova Pro for Xbox 有線",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": [
+    "usb"
+   ],
+   "switch": [
+    "usb"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "xbox": "GameDAC の Xbox 専用ポートにつなぐ",
+   "pc": "GameDAC のもう1つの USB ポートにつなぐ"
+  },
+  "simul": [],
+  "simul_ja": "GameDAC に2台つなげるが、ボタンで切り替え",
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "双方向。マイクの騒音を 25dB 減らすとうたう",
+  "anc": null,
+  "surround_ja": "360° Spatial Audio。Microsoft 立体音響と PS5 の Tempest 3D に対応",
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)",
+  "dac_ja": "GameDAC Gen 2 が付属(USB と Xbox 専用ポート)。96kHz/24bit",
+  "cable_ja": "本体の 3.5mm 端子と GameDAC をケーブルでつなぐ。GameDAC から機械へは USB",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の日本語ページに掲載、2026年10月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "付属の GameDAC で Xbox と PC をつないだまま切り替えられる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-pro-xbox",
+  "sources": [
+   "https://steelseries.com/gaming-headsets/arctis-nova-pro-wireless-xbox-pc?color=black",
+   "https://support.steelseries.com/hc/en-us/articles/6611223038605-Arctis-Nova-Pro-Multi-system-Connect-Guide",
+   "https://steelseries.com/ja-jp/gaming-headsets",
+   "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-pro-xbox"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-pro-wireless",
+  "name": "Arctis Nova Pro Wireless(PC・PlayStation 用)",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova Pro Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 336,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "据え置きのベースステーション(USB 2口)がレシーバー",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox で使うには for Xbox 版が必要",
+   "switch": "2.4GHz はドックにつないだときだけ。Bluetooth はゲームの音だけで、マイクは使えない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音を聞きながら、スマホの Bluetooth の音や通話も聞ける",
+  "battery_h": 22,
+  "battery_note": "電池1個で最大22時間、付属の2個で合計44時間(2.4GHz)。Bluetooth と同時なら2個で36時間",
+  "charge_ja": "電池2個を入れ替えて使う。もう1個はベースステーションで充電。15分で3時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 38,
+  "mic": "retract",
+  "mic_ja": "ClearCast Gen 2。双方向ノイズキャンセル",
+  "anc": true,
+  "surround_ja": "360° Spatial Audio(PC は Sonar)",
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)",
+  "dac_ja": null,
+  "cable_ja": "3.5mm ケーブル 1.2m(どの機械で使えるかの指定は公式になし)、USB-C→A 1.5m 2本が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "公式の日本語ページに掲載、国内専門店で販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 66640,
+   "src": "e☆イヤホン、2026年12月"
+  },
+  "point_ja": "電池2個を入れ替えて使えて、充電で止まらない。ANC 付き",
+  "note_ja": "Xbox では使えない。Xbox 用は別の版",
+  "basis": "dealer",
+  "url": "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-pro?connectivityType=wireless&color=white&primaryPlatform=pc%2Fps",
+  "sources": [
+   "https://www.e-earphone.jp/products/275030",
+   "https://kakaku.com/item/K0001623340/spec/",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S",
+   "https://support.steelseries.com/hc/en-us/articles/115000043712-How-do-I-connect-my-SteelSeries-wireless-headset-to-Nintendo-Switch-or-Switch-2",
+   "https://steelseries.com/ja-jp/gaming-headsets",
+   "https://game.watch.impress.co.jp/docs/news/1427768.html",
+   "https://kakaku.com/item/K0001460967/"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-pro-wireless-xbox",
+  "name": "Arctis Nova Pro Wireless for Xbox",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova Pro Wireless Xbox",
+  "type": "over",
+  "back": null,
+  "weight": 336,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "据え置きのベースステーションがレシーバー。Xbox 専用ポート付き",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "ベースステーションの Xbox 専用ポートにつなぐ",
+   "ps5": "もう1つの USB ポートにつなぐ",
+   "switch": "2.4GHz はドックにつないだときだけ。Bluetooth はゲームの音だけで、マイクは使えない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音を聞きながら、スマホの Bluetooth の音や通話も聞ける",
+  "battery_h": 22,
+  "battery_note": "電池1個で最大22時間、付属の2個で合計44時間(2.4GHz)。Bluetooth と同時なら2個で36時間",
+  "charge_ja": "電池2個を入れ替えて使う。もう1個はベースステーションで充電。15分で3時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 38,
+  "mic": "retract",
+  "mic_ja": "ClearCast Gen 2。双方向ノイズキャンセル",
+  "anc": true,
+  "surround_ja": "360° Spatial Audio(PC は Sonar)",
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)",
+  "dac_ja": null,
+  "cable_ja": "3.5mm ケーブル 1.2m(どの機械で使えるかの指定は公式になし)、USB-C→A 1.5m 2本が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の日本語ページに掲載、国内専門店で販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 66640,
+   "src": "e☆イヤホン、2026年12月"
+  },
+  "point_ja": "Xbox と PC・PS5 を同じベースステーションにつないでおける",
+  "note_ja": null,
+  "basis": "dealer",
+  "url": "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-pro?connectivityType=wireless&primaryPlatform=xbox",
+  "sources": [
+   "https://www.e-earphone.jp/products/275030",
+   "https://kakaku.com/item/K0001623340/spec/",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S",
+   "https://support.steelseries.com/hc/en-us/articles/115000043712-How-do-I-connect-my-SteelSeries-wireless-headset-to-Nintendo-Switch-or-Switch-2",
+   "https://steelseries.com/ja-jp/gaming-headsets"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-pro-omni",
+  "name": "Arctis Nova Pro Omni",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova Pro Omni",
+  "type": "over",
+  "back": null,
+  "weight": 339,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "据え置きの GameHub(USB-C 3口)がレシーバー",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "GameHub の USB 1 につなぐ(GG と Sonar は USB 1 だけ)",
+   "xbox": "GameHub の USB 3 につなぐ",
+   "switch": "説明書では TV モードのみ。Bluetooth はゲームの音だけで、マイクは使えない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "USB 2系統・Bluetooth・ライン入力の最大4つを混ぜて聞ける。PC と PS5 の音も同時",
+  "battery_h": 30,
+  "battery_note": "電池1個で最大30時間(ANC 切)、付属の2個で合計60時間。Bluetooth だけなら1個で50時間",
+  "charge_ja": "電池2個を入れ替えて使う。もう1個は GameHub で充電。15分で最大4時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "ClearCast Pro。全指向性、AI ノイズ除去。しまうと消音",
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)/ Arctis Companion(スマホ)",
+  "dac_ja": null,
+  "cable_ja": "本体に 3.5mm 端子(ケーブルは別売り。どの機械で使えるかの指定は公式になし)。USB-C→A 1.5m 2本が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式の日本語ページに掲載、国内専門店で販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 60420,
+   "src": "e☆イヤホン、2026年12月"
+  },
+  "point_ja": "PC・PS5・Xbox・Switch に対応し、最大4つの音を混ぜられる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-pro-omni?color=black",
+  "sources": [
+   "https://steelseries.com/gaming-headsets/arctis-nova-pro-omni?color=black",
+   "https://downloads.steelseriescdn.com/guides/arctis_nova_pro_omni_pig_global_web.pdf",
+   "https://www.e-earphone.jp/products/732908",
+   "https://game.watch.impress.co.jp/docs/news/2107255.html",
+   "https://support.steelseries.com/hc/en-us/articles/115000043712-How-do-I-connect-my-SteelSeries-wireless-headset-to-Nintendo-Switch-or-Switch-2"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-elite",
+  "name": "Arctis Nova Elite",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova Elite",
+  "type": "over",
+  "back": null,
+  "weight": 380,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "据え置きの GameHub(USB-C 3口)がレシーバー",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "GameHub の USB 1 につなぐ(GG と Sonar は USB 1 だけ)",
+   "xbox": "GameHub の USB 3 につなぐ",
+   "switch": "2.4GHz は TV モードのみ。Bluetooth はゲームの音だけで、マイクは使えない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "USB・Bluetooth・ライン入力の最大4つを混ぜて聞ける",
+  "battery_h": 30,
+  "battery_note": "電池1個で約30時間、付属の2個で合計約60時間",
+  "charge_ja": "電池2個を入れ替えて使う。もう1個は GameHub で充電。15分で最大4時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "ブームは双方向。しまうと耳元のマイク(全指向性)に切り替わる",
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)/ Arctis Companion(スマホ)",
+  "dac_ja": null,
+  "cable_ja": "3.5mm ケーブル 1.2m(どの機械で使えるかの指定は公式になし)、USB-C→A 1.5m 3本が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式の日本語ページに掲載、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 83052,
+   "src": "価格.com の最安、2026年12月1日"
+  },
+  "point_ja": "PC・PS5・Xbox を同時につなぎ、最大4つの音を混ぜられる",
+  "note_ja": "380g と重め",
+  "basis": "official",
+  "url": "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-elite?color=sage-and-gold",
+  "sources": [
+   "https://downloads.steelseriescdn.com/guides/HS_arctis_nova_elite_pig_web.pdf",
+   "https://game.watch.impress.co.jp/docs/news/2053407.html",
+   "https://kakaku.com/item/K0001714222/spec/",
+   "https://support.steelseries.com/hc/en-us/articles/115000043712-How-do-I-connect-my-SteelSeries-wireless-headset-to-Nintendo-Switch-or-Switch-2",
+   "https://steelseries.com/ja-jp/gaming-headsets"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-gamebuds",
+  "name": "Arctis GameBuds(PlayStation 用)",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis GameBuds",
+  "type": "ear",
+  "back": null,
+  "weight": 5.3,
+  "weight_ja": "片耳",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox で使うには for Xbox 版が必要",
+   "ps5": "Bluetooth ではつながらない",
+   "switch": "Bluetooth はゲームの音だけで、マイクは使えない"
+  },
+  "simul": [],
+  "simul_ja": "イヤホンを3回たたいて切り替え。同時には鳴らない",
+  "battery_h": 10,
+  "battery_note": "イヤホンだけで10時間、ケース込みで最大40時間(2.4GHz、ノイズ制御を切ったとき)",
+  "charge_ja": "15分で3時間。ケースは Qi のワイヤレス充電にも対応",
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "イヤホン内蔵",
+  "anc": true,
+  "surround_ja": "360° 空間オーディオ。PS5 は Tempest 3D に対応",
+  "soft_ja": "Arctis Companion(スマホ)。100以上のゲーム用プリセット",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C 0.3m",
+  "pads_ja": "シリコンのイヤーチップ S/M/L",
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "公式の日本語ページに掲載、国内専門店で販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 23050,
+   "src": "e☆イヤホン、2026年12月"
+  },
+  "point_ja": "2.4GHz のレシーバーが付く ANC イヤホン。PS5 でも遅れが少ない接続",
+  "note_ja": "Xbox では使えない。Xbox 用は別の版",
+  "basis": "official",
+  "url": "https://steelseries.com/ja-jp/gaming-in-ear-headsets/arctis-gamebuds",
+  "sources": [
+   "https://steelseries.com/ja-jp/gaming-in-ear-headsets/arctis-gamebuds",
+   "https://www.e-earphone.jp/products/501308",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S",
+   "https://support.steelseries.com/hc/en-us/articles/115000043712-How-do-I-connect-my-SteelSeries-wireless-headset-to-Nintendo-Switch-or-Switch-2",
+   "https://www.famitsu.com/article/202409/19418"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-gamebuds-xbox",
+  "name": "Arctis GameBuds for Xbox",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis GameBuds Xbox",
+  "type": "ear",
+  "back": null,
+  "weight": 5.3,
+  "weight_ja": "片耳",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。Xbox / PC の切り替えスイッチ付き。USB-A 変換ケーブル付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "レシーバーのスイッチを Xbox にする。Bluetooth ではつながらない",
+   "ps5": "レシーバーのスイッチを PC にする",
+   "pc": "レシーバーのスイッチを PC にする",
+   "switch": "スイッチは PC。Bluetooth はゲームの音だけで、マイクは使えない",
+   "mobile": "Android はレシーバーも使える"
+  },
+  "simul": [],
+  "simul_ja": "イヤホンを3回たたいて切り替え。同時には鳴らない",
+  "battery_h": 10,
+  "battery_note": "イヤホンだけで10時間、ケース込みで最大40時間(2.4GHz、ノイズ制御を切ったとき)",
+  "charge_ja": "15分で3時間。ケースは Qi のワイヤレス充電にも対応",
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "イヤホン内蔵",
+  "anc": true,
+  "surround_ja": "360° 空間オーディオ。PS5 は Tempest 3D に対応",
+  "soft_ja": "Arctis Companion(スマホ)。100以上のゲーム用プリセット",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C 0.3m",
+  "pads_ja": "シリコンのイヤーチップ S/M/L",
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "公式の日本語ページに掲載、国内専門店で販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 23050,
+   "src": "e☆イヤホン、2026年12月"
+  },
+  "point_ja": "スイッチ1つで Xbox にも PS5 や PC にもつながるイヤホン",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://steelseries.com/ja-jp/gaming-in-ear-headsets/arctis-gamebuds",
+  "sources": [
+   "https://downloads.steelseriescdn.com/guides/arctis_gamebuds_x_digipig_en_us_web.pdf",
+   "https://www.e-earphone.jp/products/501308",
+   "https://steelseries.com/ja-jp/gaming-in-ear-headsets/arctis-gamebuds",
+   "https://support.steelseries.com/hc/en-us/articles/115000043712-How-do-I-connect-my-SteelSeries-wireless-headset-to-Nintendo-Switch-or-Switch-2",
+   "https://www.famitsu.com/article/202409/19418"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-7-plus",
+  "name": "Arctis 7+ / 7P+ Wireless",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis 7+",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "小型 USB-C",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g"
+   ]
+  },
+  "plat_ja": {
+   "mobile": "Android の USB-C に差す",
+   "xbox": "Xbox 用は 7X+"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 30,
+  "battery_note": null,
+  "charge_ja": "15分で約3時間",
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "ClearCast。双方向ノイズキャンセル",
+  "anc": false,
+  "surround_ja": "PS5 は Tempest 3D に対応",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "公式の個別ページは残るが、2026年10月の公式一覧では見つからない",
+  "successor": "steelseries-arctis-nova-7",
+  "jp": null,
+  "price": null,
+  "point_ja": "レシーバー1つで PS5・PC・Switch・Android に対応",
+  "note_ja": "Nova 7 より前の世代",
+  "basis": "official",
+  "url": "https://steelseries.com/gaming-headsets/arctis-7-plus?color=white",
+  "sources": [
+   "https://steelseries.com/gaming-headsets/arctis-7-plus?color=white",
+   "https://steelseries.com/gaming-headsets"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-7x-plus",
+  "name": "Arctis 7X+ Wireless(Xbox 用)",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis 7X+",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "小型 USB-C",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": null,
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g"
+   ],
+   "mobile": null
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 30,
+  "battery_note": null,
+  "charge_ja": "15分で約3時間",
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "ClearCast。双方向ノイズキャンセル",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "公式の個別ページは残るが、2026年10月の公式一覧では見つからない",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "Xbox・PC・Switch に 2.4GHz でつながる旧モデル",
+  "note_ja": "Nova 7X より前の世代",
+  "basis": "official",
+  "url": "https://steelseries.com/gaming-headsets/arctis-7p-plus?color=black&country=US&mpa=1",
+  "sources": [
+   "https://steelseries.com/gaming-headsets/arctis-7p-plus?color=black&country=US&mpa=1",
+   "https://steelseries.com/gaming-headsets"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-alpha-2-wireless",
+  "name": "Cloud Alpha 2 Wireless",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Alpha 2 Wireless",
+  "type": "over",
+  "back": "closed",
+  "weight": 345,
+  "weight_ja": "マイク(12g)を除く",
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "据え置きの RGB ベースステーションがレシーバー(USB)",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "3.5mm ケーブルだけ。無線では使えない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHz と Bluetooth を同時に聞ける",
+  "battery_h": 250,
+  "battery_note": "2.4GHz だけで最大250時間、Bluetooth と同時で最大125時間",
+  "charge_ja": "充電は6時間未満",
+  "driver_mm": 53,
+  "driver": "dynamic",
+  "ohm": 64,
+  "mic": "removable",
+  "mic_ja": "単一指向性。外すと本体の内蔵マイクが使える",
+  "anc": false,
+  "surround_ja": "HyperX Audio Engine の立体音響(PC)",
+  "soft_ja": "NGENUITY(PC。Windows)で EQ など",
+  "dac_ja": null,
+  "cable_ja": "3.5mm 1.5m、USB-C 1.5m と 0.5m が付属",
+  "pads_ja": "マイクロファイバー",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本HP の公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 35600,
+   "src": "日本HP 公式ストア、2026年12月"
+  },
+  "point_ja": "2.4GHz で最大250時間。Bluetooth と同時に聞ける",
+  "note_ja": "Xbox は 3.5mm ケーブルでの接続だけ",
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/accessories/personal/hyperx/headset/cloud_alpha_2_wireless/",
+  "sources": [
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/cloud_alpha_2_wireless/",
+   "https://ca.hyperx.com/blogs/news/best-gaming-headset-guide-2026",
+   "https://hyperx.com/products/hyperx-cloud-alpha-2-wireless-gaming-headset"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-iii-s-wireless",
+  "name": "Cloud III S Wireless",
+  "brand": "HyperX",
+  "q": "HyperX Cloud III S Wireless",
+  "type": "over",
+  "back": "closed",
+  "weight": 340,
+  "weight_ja": "ブームマイク(12g)は別。海外の公式仕様",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": "同時に聞けるかは公式に書かれていない",
+  "battery_h": 120,
+  "battery_note": "2.4GHz で最大120時間、Bluetooth で最大200時間",
+  "charge_ja": "充電は5時間",
+  "driver_mm": 53,
+  "driver": "dynamic",
+  "ohm": 64,
+  "mic": "removable",
+  "mic_ja": "10mm、単一指向性、消音の LED 付き。外すと内蔵マイク(無指向性)が使える",
+  "anc": false,
+  "surround_ja": "DTS Headphone:X(PC)",
+  "soft_ja": "NGENUITY(PC。Windows)で EQ など",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C。3.5mm の記載はない",
+  "pads_ja": "メモリーフォームとレザーレット",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本HP の公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 22980,
+   "src": "日本HP 公式ストア、2026年12月"
+  },
+  "point_ja": "2.4GHz で最大120時間、Bluetooth なら最大200時間",
+  "note_ja": "Xbox は公式の対応機種に入っていない",
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/accessories/personal/hyperx/headset/cloud_iii_s_wireless/",
+  "sources": [
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/cloud_iii_s_wireless/",
+   "https://jp.ext.hp.com/info/newsroom/2026/20261023/",
+   "https://ca.hyperx.com/blogs/news/best-gaming-headset-guide-2026",
+   "https://row.hyperx.com/products/hyperx-cloud-iii-s-wireless-gaming-headset",
+   "https://www.hp.com/sa-en/products/accessories/product-details/product-specifications/2102997837",
+   "https://game.watch.impress.co.jp/docs/news/2014755.html"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-iii",
+  "name": "Cloud III(有線)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud III",
+  "type": "over",
+  "back": "closed",
+  "weight": 308,
+  "weight_ja": "マイクを除く。マイク込みで 320g",
+  "connect": [
+   "usb",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "USB で使えるかは公式に書き分けがない。3.5mm はつながる",
+   "xbox": "USB で使えるかは公式に書き分けがない。3.5mm はつながる",
+   "switch": "USB で使えるかは公式に書き分けがない。3.5mm はつながる",
+   "mobile": "USB で使えるかは公式に書き分けがない。3.5mm はつながる"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 53,
+  "driver": "dynamic",
+  "ohm": 64,
+  "mic": "removable",
+  "mic_ja": "10mm。日本の公式仕様では無指向性、海外の公式では単一指向性",
+  "anc": false,
+  "surround_ja": "DTS Headphone:X(PC)",
+  "soft_ja": null,
+  "dac_ja": "USB-C の小型アダプター(サウンドカード)が付属",
+  "cable_ja": "本体 3.5mm 4極 1.2m。付属の USB アダプター 1.3m で USB-C / USB-A に差せる",
+  "pads_ja": "メモリーフォームとレザーレット",
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "日本HP の公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 12980,
+   "src": "日本HP 公式ストア、2026年12月"
+  },
+  "point_ja": "3.5mm と USB のどちらでもつながる有線モデル",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/accessories/personal/hyperx/headset/cloud_iii/",
+  "sources": [
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/cloud_iii/",
+   "https://row.hyperx.com/products/hyperx-cloud-iii-wired-gaming-headset",
+   "https://www.hp.com/us-en/shop/pdp/hyperx-cloud-iii-gaming-headset-%28black%29",
+   "https://www.gamespark.jp/article/2023/05/30/130432.html"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-iii-wireless",
+  "name": "Cloud III Wireless",
+  "brand": "HyperX",
+  "q": "HyperX Cloud III Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 330,
+  "weight_ja": "マイクを除く",
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": []
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 120,
+  "battery_note": null,
+  "charge_ja": "充電は4.5時間",
+  "driver_mm": 53,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性、消音の LED 付き",
+  "anc": false,
+  "surround_ja": "DTS Headphone:X(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "充電用 USB 0.5m。有線では音が出ない",
+  "pads_ja": "低反発クッションとレザーレット",
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "ended",
+  "status_ja": "米国の公式ページに生産終了の表示、2026年12月",
+  "successor": "hyperx-cloud-iii-s-wireless",
+  "jp": "official",
+  "price": {
+   "yen": 23080,
+   "src": "日本HP 公式の比較表、2026年11月"
+  },
+  "point_ja": "2.4GHz で最大120時間。III S の前の世代",
+  "note_ja": "Bluetooth はない。後継の III S は Bluetooth も使える",
+  "basis": "official",
+  "url": "https://hyperx.com/products/hyperx-cloud-iii-wireless-gaming-headset",
+  "sources": [
+   "https://hyperx.com/products/hyperx-cloud-iii-wireless-gaming-headset",
+   "https://jp.ext.hp.com/campaign/personal/others/hyperx_spec/"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-stinger-3-wireless",
+  "name": "Cloud Stinger 3 Wireless(PC 用 / PS 用)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Stinger 3 Wireless",
+  "type": "over",
+  "back": "closed",
+  "weight": 280,
+  "weight_ja": "公式の表記は 280±20g",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-A",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "switch": "ドックにつないだときだけ"
+  },
+  "simul": [],
+  "simul_ja": "2.4GHz と Bluetooth は切り替え",
+  "battery_h": 80,
+  "battery_note": "2.4GHz、音量50%での値",
+  "charge_ja": "充電は4時間未満",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "単一指向性。上げると消音",
+  "anc": false,
+  "surround_ja": "立体音響は PC の NGENUITY を使うときだけ",
+  "soft_ja": "NGENUITY(PC。Windows)で EQ など",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C 0.5m",
+  "pads_ja": "レザーレットとメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本HP の公式ストアで販売中、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 13800,
+   "src": "日本HP 公式ストア、2026年11月"
+  },
+  "point_ja": "1万円台前半で 2.4GHz と Bluetooth に対応。最大80時間",
+  "note_ja": "黒が PC 用、白が PS 用の名前だが、仕様の違いは書かれていない。Xbox は別の版",
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/accessories/personal/cloud_stinger_3_wireless/",
+  "sources": [
+   "https://jp.ext.hp.com/accessories/personal/cloud_stinger_3_wireless/",
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/",
+   "https://row.hyperx.com/products/hyperx-cloud-stinger-3-wireless-gaming-headset",
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/cloud_stinger_3_wireless/",
+   "https://www.hp.com/us-en/newsroom/press-releases/2026/hyperx-expands-player-potential-and-software-ecosystem.html",
+   "https://www.hp.com/emea_africa-en/products/accessories/product-details/product-specifications/2103146342"
+  ]
+ },
+ {
+  "id": "hyperx-cloudx-stinger-3-wireless",
+  "name": "CloudX Stinger 3 Wireless(Xbox 用)",
+  "brand": "HyperX",
+  "q": "HyperX CloudX Stinger 3 Wireless",
+  "type": "over",
+  "back": "closed",
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB レシーバー付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 80,
+  "battery_note": null,
+  "charge_ja": "充電は4時間未満",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "上げると消音",
+  "anc": false,
+  "surround_ja": "立体音響は PC の NGENUITY を使うときだけ",
+  "soft_ja": "NGENUITY(PC。Windows)で EQ など",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C 0.5m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載(在庫切れ)、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "Xbox でも 2.4GHz の無線で使える Stinger 3",
+  "note_ja": "日本の公式ストアでは見つからない",
+  "basis": "official",
+  "url": "https://hyperx.com/products/hyperx-cloudx-stinger-3-wireless-gaming-headset",
+  "sources": [
+   "https://hyperx.com/products/hyperx-cloudx-stinger-3-wireless-gaming-headset",
+   "https://row.hyperx.com/collections/gaming-headsets",
+   "https://www.hp.com/us-en/newsroom/press-releases/2026/hyperx-expands-player-potential-and-software-ecosystem.html"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-stinger-3",
+  "name": "Cloud Stinger 3(有線・PC 用 / PS 用)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Stinger 3",
+  "type": "over",
+  "back": "closed",
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "switch": "公式の注意書きは「ドックモードだけ」",
+   "xbox": "Xbox 用は CloudX Stinger 3"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "単一指向性、ノイズキャンセル。上げると消音",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm。延長ケーブル付属",
+  "pads_ja": "レザーレットとメモリーフォーム",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本HP の公式ストアで販売中、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 7800,
+   "src": "日本HP 公式ストア、2026年11月"
+  },
+  "point_ja": "3.5mm でつなぐ、7,800円の有線モデル",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/accessories/personal/cloud_stinger_3/",
+  "sources": [
+   "https://jp.ext.hp.com/accessories/personal/cloud_stinger_3/",
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/",
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/cloud_stinger_3/",
+   "https://row.hyperx.com/products/hyperx-cloud-stinger-3-wired-gaming-headset",
+   "https://www.hp.com/us-en/newsroom/press-releases/2026/hyperx-expands-player-potential-and-software-ecosystem.html"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-jet",
+  "name": "Cloud Jet Dual Wireless",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Jet",
+  "type": "over",
+  "back": "closed",
+  "weight": 298,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB レシーバー(4.3g)",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "switch": "公式の対応機種に入っていない",
+   "xbox": "公式の対応機種に入っていない"
+  },
+  "simul": [],
+  "simul_ja": "2.4GHz と Bluetooth は切り替え",
+  "battery_h": 20,
+  "battery_note": "2.4GHz で最大20時間、Bluetooth で最大25時間",
+  "charge_ja": "充電は約4.5時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "6mm、単一指向性。上げると消音",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C→A 1.5m。3.5mm の記載はない",
+  "pads_ja": "メッシュのフォーム",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本HP の公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 8800,
+   "src": "日本HP 公式ストア、2026年12月"
+  },
+  "point_ja": "8,800円で 2.4GHz と Bluetooth の両方に対応",
+  "note_ja": "Switch と Xbox は公式の対応機種に入っていない",
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/accessories/personal/cloud_jet/",
+  "sources": [
+   "https://jp.ext.hp.com/accessories/personal/cloud_jet/",
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/",
+   "https://row.hyperx.com/products/hyperx-cloud-jet-wireless-gaming-headset",
+   "https://game.watch.impress.co.jp/docs/news/2014755.html"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-mix-2",
+  "name": "Cloud MIX 2",
+  "brand": "HyperX",
+  "q": "HyperX Cloud MIX 2",
+  "type": "over",
+  "back": null,
+  "weight": 270,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-C(2.5g)。延長アダプター付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "mobile": "レシーバーは USB-C の Android と iPhone に対応"
+  },
+  "simul": null,
+  "simul_ja": "同時に聞けるかは公式に書かれていない",
+  "battery_h": 72,
+  "battery_note": "2.4GHz は ANC 切で72時間、入で52時間。Bluetooth は切で110時間、入で70時間",
+  "charge_ja": "充電は3時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "builtin",
+  "mic_ja": "内蔵の MEMS、無指向性、AI ノイズ低減",
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": "NGENUITY(PC・スマホ)",
+  "dac_ja": null,
+  "cable_ja": "着脱式 3.5mm 1.2m(音だけでマイクは使えない。どの機械で使えるかの指定は公式になし)、充電用 USB-C→A が付属",
+  "pads_ja": "形状記憶フォームとレザーレット",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本HP の公式ストアに掲載(欠品中・再入荷未定)、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 20299,
+   "src": "日本HP 公式ストア、2026年11月"
+  },
+  "point_ja": "ANC 付きで、マイクのアームがない外出兼用の形",
+  "note_ja": "3.5mm でつなぐとマイクは使えない。日本の公式ストアでは欠品中(2026年11月)",
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/accessories/personal/cloud_mix2/",
+  "sources": [
+   "https://jp.ext.hp.com/accessories/personal/cloud_mix2/",
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/",
+   "https://row.hyperx.com/products/hyperx-cloud-mix-2-gaming-headset"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-ii",
+  "name": "Cloud II(有線)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud II",
+  "type": "over",
+  "back": "closed",
+  "weight": 320,
+  "weight_ja": "マイク込みで 330g",
+  "connect": [
+   "usb",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "USB サウンドカードで 7.1ch が使えるのは PC と Mac",
+   "ps5": "コントローラーの 3.5mm 端子につなぐ",
+   "xbox": "コントローラーの 3.5mm 端子につなぐ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 53,
+  "driver": "dynamic",
+  "ohm": 60,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "バーチャル 7.1ch(付属の USB サウンドカードを使うとき)",
+  "soft_ja": null,
+  "dac_ja": "USB サウンドカード付属(16bit、最大 48kHz)",
+  "cable_ja": "本体 1m(3.5mm 4極)+サウンドカード側 2m",
+  "pads_ja": "ベロア(布)の替えパッド付属",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "米国の公式ストアで在庫あり、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "USB サウンドカードと布の替えパッドが付く定番の有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://hyperx.com/products/hyperx-cloud-ii?variant=40998813794461",
+  "sources": [
+   "https://supportcenter.hyperx.com/articles/cloud-ii/cloud-ii-specifications/69209b1772a3bb665a2a7e5a",
+   "https://hyperx.com/products/hyperx-cloud-ii?variant=40998813794461",
+   "https://www.kingston.com/datasheets/KHX-HSCP_us.pdf"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-ii-wireless",
+  "name": "Cloud II Wireless",
+  "brand": "HyperX",
+  "q": "HyperX Cloud II Wireless",
+  "type": "over",
+  "back": "closed",
+  "weight": 300,
+  "weight_ja": "マイク込みで 309g",
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "USB レシーバー",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 30,
+  "battery_note": null,
+  "charge_ja": "充電は3時間",
+  "driver_mm": 53,
+  "driver": "dynamic",
+  "ohm": 60,
+  "mic": "removable",
+  "mic_ja": "双指向性、消音の LED 付き",
+  "anc": false,
+  "surround_ja": "7.1ch サラウンド",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "充電用 0.5m。有線では音が出ない",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "米国の公式ストアで在庫切れ、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "Cloud II の無線版。2.4GHz で最大30時間",
+  "note_ja": "Bluetooth はなく、Xbox も公式の対応外",
+  "basis": "official",
+  "url": "https://hyperx.com/products/hyperx-cloud-ii-wireless",
+  "sources": [
+   "https://hyperx.com/products/hyperx-cloud-ii-wireless",
+   "https://supportcenter.hyperx.com/articles/cloud-ii-wireless/cloud-ii-wireless-specification/68d6f17e1498c079f6ba8d95"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-alpha",
+  "name": "Cloud Alpha(有線)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Alpha",
+  "type": "over",
+  "back": "closed",
+  "weight": 295,
+  "weight_ja": "公式の 0.65 ポンドを換算",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "コントローラーの 3.5mm 端子につなぐ",
+   "ps5": "コントローラーの 3.5mm 端子につなぐ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "双指向性、ノイズキャンセル",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式 1.3m(手元リモコン付き)+PC 用延長 2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "米国の公式ストアで在庫あり、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "ケーブルもマイクも外せる 3.5mm の有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://hyperx.com/products/hyperx-cloud-alpha",
+  "sources": [
+   "https://hyperx.com/products/hyperx-cloud-alpha"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-alpha-wireless",
+  "name": "Cloud Alpha Wireless",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Alpha Wireless",
+  "type": "over",
+  "back": "closed",
+  "weight": 322,
+  "weight_ja": "マイクを除く。マイク込みで 335g",
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "USB レシーバー",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [],
+   "xbox": [],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 300,
+  "battery_note": null,
+  "charge_ja": "充電は4.5時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 62,
+  "mic": "removable",
+  "mic_ja": "双指向性、ノイズキャンセル",
+  "anc": false,
+  "surround_ja": "DTS Headphone:X(PC)",
+  "soft_ja": "NGENUITY(PC)で EQ と電池残量",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB 0.5m。有線では音が出ない",
+  "pads_ja": "メモリーフォームとレザーレット",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "米国の公式ストアで在庫あり、2026年12月",
+  "successor": "hyperx-cloud-alpha-2-wireless",
+  "jp": null,
+  "price": null,
+  "point_ja": "1回の充電で最大300時間",
+  "note_ja": "公式の対応機種は PC だけ。Bluetooth もない",
+  "basis": "official",
+  "url": "https://hyperx.com/products/hyperx-cloud-alpha-wireless",
+  "sources": [
+   "https://supportcenter.hyperx.com/articles/cloud-alpha-wireless/cloud-alpha-wireless-specifications/68d6f6271498c079f6bb0a6a",
+   "https://hyperx.com/products/hyperx-cloud-alpha-wireless"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-alpha-air",
+  "name": "Cloud Alpha Air(有線)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Alpha Air",
+  "type": "over",
+  "back": "open",
+  "weight": 272,
+  "weight_ja": "マイクを除く。公式の 0.60 ポンドを換算",
+  "connect": [
+   "usb",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "usb",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "usb",
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "xbox": "3.5mm だけ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "NGENUITY(PC)",
+  "dac_ja": "USB-C の小型アダプター(サウンドカード)が付属",
+  "cable_ja": "着脱式 1.2m、PC 用の2分岐 1m、USB-C アダプター 1.3m(USB-A 変換付き)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "米国の公式ストアに掲載(在庫切れ)、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "耳当ての外側が開いた開放型。USB と 3.5mm の両方でつながる",
+  "note_ja": "開放型なので、音が外にもれる",
+  "basis": "official",
+  "url": "https://hyperx.com/products/hyperx-cloud-alpha-air-open-back-gaming-headset",
+  "sources": [
+   "https://hyperx.com/products/hyperx-cloud-alpha-air-open-back-gaming-headset",
+   "https://supportcenter.hyperx.com/articles/cloud-alpha-air/cloud-alpha-air-overview/6aa84dd6d0a4ac8fe232b8af",
+   "https://www.hp.com/us-en/shop/pdp/hyperx-cloud-alpha-air-open-back-gaming-headset"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-flight-2",
+  "name": "Cloud Flight 2",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Flight 2",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB レシーバー。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox 用は CloudX Flight 2"
+  },
+  "simul": null,
+  "simul_ja": "同時に聞けるかは公式に書かれていない",
+  "battery_h": 100,
+  "battery_note": "ライトを消して 2.4GHz 100時間、Bluetooth 150時間。ライトを点けると 2.4GHz 約20時間",
+  "charge_ja": "充電は3.5時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "10mm。外すと内蔵マイクが使える",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "NGENUITY(PC。Windows)で EQ など",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "ライトを消せば 2.4GHz で最大100時間",
+  "note_ja": "ライトを点けると約20時間に縮む。Xbox は別の版",
+  "basis": "official",
+  "url": "https://row.hyperx.com/products/hyperx-cloud-flight-2-wireless-gaming-headset",
+  "sources": [
+   "https://row.hyperx.com/products/hyperx-cloud-flight-2-wireless-gaming-headset",
+   "https://ca.hyperx.com/blogs/news/best-gaming-headset-guide-2026",
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/"
+  ]
+ },
+ {
+  "id": "hyperx-cloudx-flight-2",
+  "name": "CloudX Flight 2(Xbox 用)",
+  "brand": "HyperX",
+  "q": "HyperX CloudX Flight 2",
+  "type": "over",
+  "back": "closed",
+  "weight": 336,
+  "weight_ja": "マイクを除く。公式の 0.74 ポンドを換算",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB レシーバー。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": "Bluetooth と Xbox のゲームの音は同時に聞けない",
+  "battery_h": 100,
+  "battery_note": "ライトを消して 2.4GHz 100時間、Bluetooth 150時間。ライトを点けると 2.4GHz 約20時間",
+  "charge_ja": "充電は3.5時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "10mm。外すと内蔵マイクが使える",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "NGENUITY(PC。Windows)で EQ など",
+  "dac_ja": null,
+  "cable_ja": "充電用 0.5m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "米国の公式ストアで在庫あり、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "Xbox でも PC・PS5・Switch でも 2.4GHz で使える",
+  "note_ja": "ライトを点けると約20時間に縮む",
+  "basis": "official",
+  "url": "https://hyperx.com/products/hyperx-cloudx-flight-2-wireless-gaming-headset",
+  "sources": [
+   "https://hyperx.com/products/hyperx-cloudx-flight-2-wireless-gaming-headset"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-stinger-2",
+  "name": "Cloud Stinger 2(有線)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Stinger 2",
+  "type": "over",
+  "back": "closed",
+  "weight": 275,
+  "weight_ja": "米国の公式値。日本HP の表では 286g",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "コントローラーの 3.5mm 端子につなぐ",
+   "xbox": "コントローラーの 3.5mm 端子につなぐ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "双指向性、ノイズキャンセル。上げると消音",
+  "anc": false,
+  "surround_ja": "DTS Headphone:X(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm 4極 2m、PC 用の2分岐 15cm 付属",
+  "pads_ja": "メモリーフォームとレザーレット",
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "日本HP の公式ストアで納期未定、完売の表示もある、2026年11月",
+  "successor": "hyperx-cloud-stinger-3",
+  "jp": "official",
+  "price": {
+   "yen": 5900,
+   "src": "日本HP 公式ストア、2026年11月"
+  },
+  "point_ja": "5,900円の 3.5mm 有線モデル",
+  "note_ja": "日本の公式ストアでは手に入りにくい(2026年11月)",
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/accessories/personal/cloud_stinger_2/",
+  "sources": [
+   "https://supportcenter.hyperx.com/articles/cloud-stinger-2/hyperx-cloud-stinger-2-specifications/695e9dab3766c437b1bb3963",
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/",
+   "https://jp.ext.hp.com/campaign/personal/others/hyperx_spec/",
+   "https://jp.ext.hp.com/accessories/personal/cloud_stinger_2/"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-stinger-2-core",
+  "name": "Cloud Stinger 2 Core(有線)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Stinger 2 Core",
+  "type": "over",
+  "back": "closed",
+  "weight": 266,
+  "weight_ja": "日本HP の表の値",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "コントローラーの 3.5mm 端子につなぐ",
+   "xbox": "コントローラーの 3.5mm 端子につなぐ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32.5,
+  "mic": "flip",
+  "mic_ja": "双指向性、ノイズキャンセル。上げると消音",
+  "anc": false,
+  "surround_ja": "DTS Headphone:X(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm 4極 2m、PC 用の2分岐付属",
+  "pads_ja": "布とフォーム",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本HP の公式ストアに掲載、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 4800,
+   "src": "日本HP 公式ストア、2026年11月"
+  },
+  "point_ja": "4,800円。布のパッドの 3.5mm 有線モデル",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/accessories/personal/cloud_stinger_2_core/",
+  "sources": [
+   "https://supportcenter.hyperx.com/articles/cloud-stinger-2-core/hyperx-cloud-stinger-2-core-specifications/695e9c45d0fb380a4727868f",
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/",
+   "https://jp.ext.hp.com/campaign/personal/others/hyperx_spec/",
+   "https://jp.ext.hp.com/accessories/personal/cloud_stinger_2_core/"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-stinger-2-core-ps",
+  "name": "Cloud Stinger 2 Core PS(PlayStation 用・有線)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Stinger 2 Core PS",
+  "type": "over",
+  "back": null,
+  "weight": 260,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": null,
+   "ps5": [
+    "35"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "コントローラーの 3.5mm 端子につなぐ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "上げると消音",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm",
+  "pads_ja": "布とフォーム",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本HP の公式ストアに掲載(納期未定)、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 4980,
+   "src": "日本HP 公式ストア、2026年11月"
+  },
+  "point_ja": "PlayStation 向けの 4,980円の有線モデル",
+  "note_ja": "マイクと音の端子が分かれた PC では、別売りの2分岐が必要",
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/accessories/personal/stinger_2_core_ps/",
+  "sources": [
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/",
+   "https://jp.ext.hp.com/campaign/personal/others/hyperx_spec/",
+   "https://jp.ext.hp.com/accessories/personal/stinger_2_core_ps/"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-stinger-2-wireless",
+  "name": "Cloud Stinger 2 Wireless",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Stinger 2 Wireless",
+  "type": "over",
+  "back": "closed",
+  "weight": 275,
+  "weight_ja": null,
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "USB レシーバー",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [],
+   "xbox": [],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 20,
+  "battery_note": null,
+  "charge_ja": "充電は3.5時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "双指向性、ノイズキャンセル。上げると消音",
+  "anc": false,
+  "surround_ja": "DTS Headphone:X(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "充電用 USB 0.5m。有線では音が出ない",
+  "pads_ja": "メモリーフォームとレザーレット",
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": "hyperx-cloud-stinger-3-wireless",
+  "jp": null,
+  "price": null,
+  "point_ja": "2.4GHz だけの軽い無線モデル。最大20時間",
+  "note_ja": "公式の対応機種は PC だけ。Bluetooth もない",
+  "basis": "official",
+  "url": "https://row.hyperx.com/products/hyperx-cloud-stinger-2-wireless-gaming-headset",
+  "sources": [
+   "https://supportcenter.hyperx.com/articles/cloud-stinger-2-wireless/hyperx-cloud-stinger-2-wireless-specifications/68d6e1041498c079f6b8f566",
+   "https://row.hyperx.com/collections/gaming-headsets",
+   "https://row.hyperx.com/products/hyperx-cloud-stinger-2-wireless-gaming-headset",
+   "https://hyperx.com/blogs/press/hyperx-now-shipping-cloud-stinger-2-wireless-gaming-headset"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-mini-wireless",
+  "name": "Cloud Mini Wireless",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Mini Wireless",
+  "type": "on",
+  "back": "closed",
+  "weight": 132,
+  "weight_ja": "公式の 0.29 ポンドを換算",
+  "connect": [
+   "bt",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "bt",
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "Bluetooth は使えない。3.5mm でつなぐ",
+   "xbox": "Bluetooth は使えない。3.5mm でつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 25,
+  "battery_note": null,
+  "charge_ja": "充電は2時間",
+  "driver_mm": 30,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "無指向性。上げると消音、しまえる",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式 3.5mm 4極 1.2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "米国の公式ストアで在庫あり、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "約130g の小さめのオンイヤー。Bluetooth と 3.5mm",
+  "note_ja": "2.4GHz のレシーバーはない",
+  "basis": "official",
+  "url": "https://hyperx.com/products/hyperx-cloud-mini-wireless-headset",
+  "sources": [
+   "https://hyperx.com/products/hyperx-cloud-mini-wireless-headset"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-earbuds-ii",
+  "name": "Cloud Earbuds II(有線イヤホン)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Earbuds II",
+  "type": "ear",
+  "back": null,
+  "weight": 18,
+  "weight_ja": "全体。公式の 0.04 ポンドを換算",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 14,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "ケーブルの途中。無指向性",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "直付け 1.2m、3.5mm(L字)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "米国の公式ストアで在庫あり、2026年12月",
+  "successor": "hyperx-cloud-earbuds-iii",
+  "jp": null,
+  "price": null,
+  "point_ja": "Switch や Steam Deck に合う 3.5mm の有線イヤホン",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://hyperx.com/products/hyperx-cloud-gaming-earbuds-ii",
+  "sources": [
+   "https://hyperx.com/products/hyperx-cloud-gaming-earbuds-ii"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-earbuds-iii",
+  "name": "Cloud Earbuds III(有線イヤホン・3.5mm)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Earbuds III",
+  "type": "ear",
+  "back": null,
+  "weight": 21.2,
+  "weight_ja": "ケーブル込みの全体",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "switch": "公式の表記は「携帯ゲーム機」"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 14.3,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "builtin",
+  "mic_ja": "ケーブルの途中。無指向性、消音ボタン付き",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "直付け 1.2m、3.5mm 4極(L字)",
+  "pads_ja": "シリコンのイヤーチップ 4サイズ",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本HP の公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 5480,
+   "src": "日本HP 公式ストア、2026年12月"
+  },
+  "point_ja": "3.5mm でつなぐ 21g の有線イヤホン",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/accessories/personal/cloud_earbuds_iii/",
+  "sources": [
+   "https://jp.ext.hp.com/accessories/personal/cloud_earbuds_iii/",
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-earbuds-iii-s",
+  "name": "Cloud Earbuds III S(有線イヤホン・USB-C)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Earbuds III S",
+  "type": "ear",
+  "back": null,
+  "weight": 26.7,
+  "weight_ja": "ケーブル込みの全体",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": [
+    "usb"
+   ],
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "switch": "公式の表記は「携帯ゲーム機」",
+   "mobile": "USB-C のスマホだけ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 14.3,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "builtin",
+  "mic_ja": "ケーブルの途中。無指向性、消音ボタン付き",
+  "anc": false,
+  "surround_ja": "バーチャルサラウンド。手元のボタンで入切",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "直付け USB-C 1.2m、USB-A への延長 1.3m 付属",
+  "pads_ja": "シリコンのイヤーチップ 4サイズ",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本HP の公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 6480,
+   "src": "日本HP 公式ストア、2026年12月"
+  },
+  "point_ja": "USB-C に直接差す有線イヤホン。サラウンドを手元で入切",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/accessories/personal/cloud_earbuds_iiis/",
+  "sources": [
+   "https://jp.ext.hp.com/accessories/personal/cloud_earbuds_iiis/",
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-mix-buds-2",
+  "name": "Cloud MIX Buds 2",
+  "brand": "HyperX",
+  "q": "HyperX Cloud MIX Buds 2",
+  "type": "ear",
+  "back": null,
+  "weight": 4.4,
+  "weight_ja": "片耳",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。延長アダプター付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": "レシーバーと Bluetooth は切り替え",
+  "battery_h": 7,
+  "battery_note": "イヤホンだけで最大7時間、ケース込みで最大26時間",
+  "charge_ja": "イヤホン 1.5時間、ケース 2時間",
+  "driver_mm": 9,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "ビームフォーミングと AI ノイズ低減",
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": "イヤーチップ 3サイズ",
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "日本HP の公式ストアで完売の表示、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 27500,
+   "src": "日本HP 公式ストア(完売)、2026年11月"
+  },
+  "point_ja": "2.4GHz のレシーバーが付く ANC イヤホン",
+  "note_ja": "日本の公式ストアでは完売",
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/accessories/personal/cloud_mix_buds2/",
+  "sources": [
+   "https://jp.ext.hp.com/accessories/personal/cloud_mix_buds2/",
+   "https://jp.ext.hp.com/accessories/personal/hyperx/headset/"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-5x",
+  "name": "Arctis Nova 5X Wireless(Xbox 用)",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova 5X Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 265,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "小型 USB-C。Xbox とほかの機械を切り替えられる",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Nova 5 シリーズで Xbox の無線に対応するのはこの版だけ",
+   "switch": "Bluetooth はゲームの音だけで、マイクは使えない",
+   "mobile": "USB-C のスマホはレシーバーも使える"
+  },
+  "simul": [],
+  "simul_ja": "ボタンで切り替え。2.4GHz で遊んでいるときに電話に出ると Bluetooth に移り、切れば戻る",
+  "battery_h": 50,
+  "battery_note": "2.4GHz で最大50時間、Bluetooth で最大60時間",
+  "charge_ja": "15分で約6時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 36,
+  "mic": "retract",
+  "mic_ja": "ClearCast Gen 2.X。双方向ノイズキャンセル、32kHz/16bit",
+  "anc": false,
+  "surround_ja": "360° Spatial Audio(PC は Sonar)",
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)/ Arctis Companion(スマホ)",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C→A 1.5m。有線では音が出ない(3.5mm 端子なし)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "公式の日本語ページに掲載、2026年10月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "Xbox と PC・PS5・Switch の両方に 2.4GHz でつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://steelseries.com/ja-jp/gaming-headsets/arctis-nova-5?primaryPlatform=xbox",
+  "sources": [
+   "https://steelseries.com/gaming-headsets/arctis-nova-5?primaryPlatform=xbox&color=black",
+   "https://steelseries.com/en-ca/gaming-accessories/arctis-nova-dongle?arctis-nova-dongle-model=arctis-nova-5x&arctis-nova-dongle-color=black",
+   "https://www.e-earphone.jp/products/detail/1623327/",
+   "https://game.watch.impress.co.jp/docs/news/1594125.html",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S",
+   "https://support.steelseries.com/hc/en-us/articles/115000043712-How-do-I-connect-my-SteelSeries-wireless-headset-to-Nintendo-Switch-or-Switch-2"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-nova-7x",
+  "name": "Arctis Nova 7X Wireless(初代・Xbox 用)",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis Nova 7X Wireless",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。XBOX / USB の切り替えスイッチ付き",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "レシーバーのスイッチを XBOX にする",
+   "pc": "レシーバーのスイッチを USB にする",
+   "switch": "Bluetooth はゲームの音だけで、マイクは使えない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音を聞きながら、スマホの音楽や通話も聞ける。マイクの声が行くのは片方だけ",
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "ClearCast Gen 2",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "GG(PC。Engine で EQ、Sonar で ChatMix や立体音響)",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "後継の Gen 2 が発売済み",
+  "successor": "steelseries-arctis-nova-7x-gen-2",
+  "jp": "import",
+  "price": null,
+  "point_ja": "初代 Nova 7 のうち、Xbox でも無線で使える版",
+  "note_ja": "日本では流通していない(Game Watch、2026年1月)",
+  "basis": "official",
+  "url": "https://steelseries.com/gaming-headsets/arctis-nova-7",
+  "sources": [
+   "https://support.steelseries.com/hc/en-us/articles/8602492144269-How-does-the-headset-Nova-7X-Nova-7X-Gen-2-connect-to-the-XBOX",
+   "https://support.steelseries.com/hc/en-us/articles/48798685936653-Arctis-Nova-7X-Nova-7X-Gen-2-Dongle-Not-Detected-at-Startup",
+   "https://steelseries.com/en-ca/gaming-accessories/arctis-nova-dongle?arctis-nova-dongle-model=arctis-nova-5x&arctis-nova-dongle-color=black",
+   "https://support.steelseries.com/hc/en-us/articles/8602059869837-Can-Arctis-Nova-7-Use-Bluetooth-and-2-4GHz-at-the-Same-Time",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S",
+   "https://support.steelseries.com/hc/en-us/articles/115000043712-How-do-I-connect-my-SteelSeries-wireless-headset-to-Nintendo-Switch-or-Switch-2",
+   "https://game.watch.impress.co.jp/docs/review/rev1/2097011.html"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-9",
+  "name": "Arctis 9 Wireless",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis 9 Wireless",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "専用の USB トランスミッター",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "switch": "公式ページの見出しに名前はあるが、説明がない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "PC でゲームをしながら、スマホの通話アプリの声も聞ける",
+  "battery_h": 20,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "retract",
+  "mic_ja": "ClearCast。双方向ノイズキャンセル",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "有線(3.5mm)では使えない",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "unknown",
+  "status_ja": "国内専門店で販売の表示、2026年12月。公式の一覧では見つからない",
+  "successor": null,
+  "jp": "retail",
+  "price": {
+   "yen": 23634,
+   "src": "e☆イヤホン、2026年12月"
+  },
+  "point_ja": "2.4GHz と Bluetooth を同時に聞ける、Nova より前の世代",
+  "note_ja": "有線では使えない",
+  "basis": "dealer",
+  "url": "https://steelseries.com/ja-jp/gaming-headsets/arctis-9",
+  "sources": [
+   "https://steelseries.com/ja-jp/gaming-headsets/arctis-9",
+   "https://www.e-earphone.jp/products/198602",
+   "https://game.watch.impress.co.jp/docs/news/1346610.html",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S"
+  ]
+ },
+ {
+  "id": "steelseries-arctis-9x",
+  "name": "Arctis 9X(Xbox 用)",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Arctis 9X",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "xbw",
+   "bt"
+  ],
+  "dongle_ja": "Xbox にはレシーバーなしで直接つながる",
+  "plat": {
+   "pc": [
+    "xbw"
+   ],
+   "ps5": [],
+   "xbox": [
+    "xbw"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "Windows 10 以降で、Xbox ワイヤレス内蔵の PC か、別売りの Xbox ワイヤレスアダプターが必要",
+   "ps5": "公式の PS5 対応表に入っていない"
+  },
+  "simul": [
+   "xbw+bt"
+  ],
+  "simul_ja": "Xbox とスマホ(Bluetooth)を同時につなげる",
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "本体のボタンで消音",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "充電用の micro-USB",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "公式の一覧(2026年10月)では見つからない。サポートページは残る",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "Xbox にレシーバーなしで直接つながる",
+  "note_ja": "PS5 には対応しない",
+  "basis": "official",
+  "url": "https://support.steelseries.com/hc/en-us/articles/360027273532-Arctis-9X-Features-and-User-Manual",
+  "sources": [
+   "https://support.steelseries.com/hc/en-us/articles/360027273532-Arctis-9X-Features-and-User-Manual",
+   "https://downloads.steelseriescdn.com/guides/Arctis_9X_PIG_11_MP_Web.pdf",
+   "https://support.steelseries.com/hc/en-us/articles/360049667072-Arctis-headset-compatibility-with-PlayStation-5-XBOX-Series-X-XBOX-Series-S"
+  ]
+ },
+ {
+  "id": "steelseries-tusq",
+  "name": "Tusq(有線イヤホン)",
+  "brand": "SteelSeries",
+  "q": "SteelSeries Tusq",
+  "type": "ear",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "3.5mm 端子のあるコントローラーだけ",
+   "mobile": "公式の表記は Android"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "外せるブームマイクと、ケーブルの途中の予備マイクの2つ",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm 4極",
+  "pads_ja": "シリコンのイヤーチップ 3サイズ",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の日本語ページに掲載、2026年10月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "ブームマイクが付く 3.5mm の有線イヤホン",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://steelseries.com/ja-jp/gaming-in-ear-headsets/tusq",
+  "sources": [
+   "https://steelseries.com/ja-jp/gaming-in-ear-headsets/tusq",
+   "https://jp.steelseries.com/en-gb/gaming-headsets/tusq",
+   "https://www.phileweb.com/news/d-av/202101/19/51954.html",
+   "https://steelseries.com/ja-jp/gaming-headsets"
+  ]
+ },
+ {
+  "id": "hyperx-cloudx-stinger-3",
+  "name": "CloudX Stinger 3(有線・Xbox 用)",
+  "brand": "HyperX",
+  "q": "HyperX CloudX Stinger 3",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": null,
+   "ps5": null,
+   "xbox": [
+    "35"
+   ],
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "xbox": "コントローラーの 3.5mm 端子につなぐ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "単一指向性、ノイズキャンセル。上げると消音",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "Xbox 向けに作られた Stinger 3 の有線版",
+  "note_ja": "公式の対応機種は Xbox だけ",
+  "basis": "official",
+  "url": "https://row.hyperx.com/products/hyperx-cloudx-stinger-3-wired-gaming-headset",
+  "sources": [
+   "https://row.hyperx.com/products/hyperx-cloudx-stinger-3-wired-gaming-headset",
+   "https://www.hp.com/us-en/newsroom/press-releases/2026/hyperx-expands-player-potential-and-software-ecosystem.html",
+   "https://row.hyperx.com/collections/gaming-headsets"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-stinger-2-ps",
+  "name": "Cloud Stinger 2(有線・PlayStation 用)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Stinger 2 PlayStation",
+  "type": "over",
+  "back": null,
+  "weight": 275,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": null,
+   "ps5": [
+    "35"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "コントローラーの 3.5mm 端子につなぐ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "単一指向性。上げると消音",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm 4極 1.2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "コントローラーに合う 1.2m ケーブルの PlayStation 用",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://row.hyperx.com/products/hyperx-cloud-stinger-2-wired-gaming-headset-playstation",
+  "sources": [
+   "https://hyperx.com/blogs/press/hyperx-expands-console-gaming-headset-lineup-with-cloud-stinger-2-for-playstation-and-cloudx-stinger-2-for-xbox",
+   "https://row.hyperx.com/collections/gaming-headsets"
+  ]
+ },
+ {
+  "id": "hyperx-cloudx-stinger-2",
+  "name": "CloudX Stinger 2(有線・Xbox 用)",
+  "brand": "HyperX",
+  "q": "HyperX CloudX Stinger 2",
+  "type": "over",
+  "back": null,
+  "weight": 275,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": null,
+   "ps5": null,
+   "xbox": [
+    "35"
+   ],
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "xbox": "コントローラーの 3.5mm 端子につなぐ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "単一指向性。上げると消音",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm 4極 1.2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載(米国は在庫切れ)、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "コントローラーに合う 1.2m ケーブルの Xbox 公式ライセンス品",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://hyperx.com/products/hyperx-cloudx-stinger-2-wired-xbox-headset",
+  "sources": [
+   "https://hyperx.com/products/hyperx-cloudx-stinger-2-wired-xbox-headset",
+   "https://hyperx.com/blogs/press/hyperx-expands-console-gaming-headset-lineup-with-cloud-stinger-2-for-playstation-and-cloudx-stinger-2-for-xbox",
+   "https://row.hyperx.com/collections/gaming-headsets"
+  ]
+ },
+ {
+  "id": "hyperx-cloudx-stinger-2-core",
+  "name": "CloudX Stinger 2 Core(有線・Xbox 用)",
+  "brand": "HyperX",
+  "q": "HyperX CloudX Stinger 2 Core",
+  "type": "over",
+  "back": "closed",
+  "weight": 275,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": null,
+   "ps5": null,
+   "xbox": [
+    "35"
+   ],
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "xbox": "コントローラーの 3.5mm 端子につなぐ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32.5,
+  "mic": null,
+  "mic_ja": "双指向性、ノイズキャンセル",
+  "anc": false,
+  "surround_ja": "DTS Headphone:X",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm 4極 2m、PC 用の2分岐 15cm 付属",
+  "pads_ja": "布とフォーム",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "Xbox 向けの手ごろな有線モデル",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://row.hyperx.com/products/hyperx-cloudx-stinger-2-core-wired-gaming-headset-xbox",
+  "sources": [
+   "https://supportcenter.hyperx.com/articles/cloudx-stinger-2-core/hyperx-cloudx-stinger-2-core-xbox-specifications/695e94a33766c437b1ba96de",
+   "https://row.hyperx.com/collections/gaming-headsets"
+  ]
+ },
+ {
+  "id": "hyperx-cloudx-stinger-core-wireless",
+  "name": "CloudX Stinger Core Wireless(Xbox 用)",
+  "brand": "HyperX",
+  "q": "HyperX CloudX Stinger Core Wireless",
+  "type": "over",
+  "back": "closed",
+  "weight": 272,
+  "weight_ja": "公式の 0.6 ポンドを換算",
+  "connect": [
+   "xbw"
+  ],
+  "dongle_ja": "レシーバーなし。Xbox に直接つながる",
+  "plat": {
+   "pc": [],
+   "ps5": [],
+   "xbox": [
+    "xbw"
+   ],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 17,
+  "battery_note": null,
+  "charge_ja": "充電は3時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "単一指向性。上げると消音",
+  "anc": false,
+  "surround_ja": "Windows Sonic",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C→A 0.5m",
+  "pads_ja": "布とフォーム(仕様表)",
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "米国の公式ストアで在庫切れ、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "Xbox にレシーバーなしで直接つながる",
+  "note_ja": "公式の対応機種は Xbox だけ",
+  "basis": "official",
+  "url": "https://hyperx.com/products/hyperx-cloudx-stinger-core-wireless-xbox",
+  "sources": [
+   "https://hyperx.com/products/hyperx-cloudx-stinger-core-wireless-xbox"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-stinger-core-wireless-ps",
+  "name": "Cloud Stinger Core Wireless(PlayStation 用)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Stinger Core Wireless PS",
+  "type": "over",
+  "back": "closed",
+  "weight": 240,
+  "weight_ja": "公式の 0.53 ポンドを換算",
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "USB レシーバー",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 17,
+  "battery_note": null,
+  "charge_ja": "充電は3時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "単一指向性。上げると消音",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C 0.5m",
+  "pads_ja": "布とフォーム",
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "米国の公式ストアで在庫切れ、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "約240g の軽い PS5・PC 用の無線モデル",
+  "note_ja": "Bluetooth はない",
+  "basis": "official",
+  "url": "https://hyperx.com/products/hyperx-cloud-stinger-core-wireless-ps5",
+  "sources": [
+   "https://hyperx.com/products/hyperx-cloud-stinger-core-wireless-ps5"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-flight",
+  "name": "Cloud Flight Wireless(初代)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Flight",
+  "type": "over",
+  "back": "closed",
+  "weight": 300,
+  "weight_ja": "マイク込みで 315g",
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "USB レシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "説明書でレシーバーが使えると書いてあるのは PS4 まで。3.5mm ではマイクが使えない",
+   "pc": "3.5mm ではマイクが使えない",
+   "xbox": "3.5mm だけ。マイクは使えない",
+   "switch": "3.5mm だけ。マイクは使えない",
+   "mobile": "3.5mm だけ。マイクは使えない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 30,
+  "battery_note": "ライト切で30時間、点滅で18時間、点灯で13時間",
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "3.5mm でつなぐとマイクも音量ダイヤルも使えない",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式 3.5mm 1.3m、充電用 USB 1m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "海外の公式の一覧では見つからない(後継は Cloud Flight 2)、2026年12月",
+  "successor": "hyperx-cloud-flight-2",
+  "jp": null,
+  "price": null,
+  "point_ja": "2.4GHz のほか、3.5mm でどの機械の音も聞ける",
+  "note_ja": "3.5mm でつないだときはマイクが使えない",
+  "basis": "official",
+  "url": "https://files.hyperx.com/Manuals/Headsets/Cloud_Flight/HyperX_Cloud_Flight_User_Manual.pdf",
+  "sources": [
+   "https://files.hyperx.com/Manuals/Headsets/Cloud_Flight/HyperX_Cloud_Flight_User_Manual.pdf",
+   "https://row.hyperx.com/collections/gaming-headsets"
+  ]
+ },
+ {
+  "id": "hyperx-cirro-buds-pro",
+  "name": "Cirro Buds Pro",
+  "brand": "HyperX",
+  "q": "HyperX Cirro Buds Pro",
+  "type": "ear",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "bt"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "bt"
+   ],
+   "ps5": [],
+   "xbox": [],
+   "switch": [
+    "bt"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 7,
+  "battery_note": "イヤホンだけで7時間、ケース込みで35時間",
+  "charge_ja": "約40分で満充電",
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "片耳に2個",
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": "イヤーチップ 3組",
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "海外の公式ページに掲載、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "Bluetooth だけの ANC イヤホン。遅れを減らすゲームモード付き",
+  "note_ja": "レシーバーがないので PS5 と Xbox では使えない",
+  "basis": "official",
+  "url": "https://row.hyperx.com/products/hyperx-cirro-buds-pro-true-wireless-earbuds",
+  "sources": [
+   "https://row.hyperx.com/products/hyperx-cirro-buds-pro-true-wireless-earbuds",
+   "https://www.gamespark.jp/article/2023/05/30/130432.html"
+  ]
+ },
+ {
+  "id": "hyperx-cloud-mini",
+  "name": "Cloud Mini(有線)",
+  "brand": "HyperX",
+  "q": "HyperX Cloud Mini",
+  "type": "on",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "コントローラーの 3.5mm 端子につなぐ",
+   "xbox": "コントローラーの 3.5mm 端子につなぐ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 30,
+  "driver": "dynamic",
+  "ohm": 114,
+  "mic": "flip",
+  "mic_ja": "無指向性。上げると消音、しまえる",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm 4極",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "音量を 85dB 未満におさえる設計の、小さめの有線モデル",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://row.hyperx.com/products/hyperx-cloud-mini-wired-headset",
+  "sources": [
+   "https://row.hyperx.com/products/hyperx-cloud-mini-wired-headset",
+   "https://hyperx.com/products/hyperx-cloud-mini-wireless-headset"
+  ]
+ }
+]

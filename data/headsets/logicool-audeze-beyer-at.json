@@ -1,0 +1,3453 @@
+[
+ {
+  "id": "logitech-g-pro-x3-lightspeed",
+  "name": "PRO X3 LIGHTSPEED",
+  "brand": "Logicool G",
+  "q": "PRO X3 LIGHTSPEED ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 356,
+  "weight_ja": "日本の発表値。米国の公式ページは345g(欧州向け362g)",
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB レシーバー。3.5mm の入力端子つき",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "3.5mm は本体の電源を切って使う",
+   "ps5": "USB レシーバーを本体に挿す。3.5mm での対応は公式に機種名の記載がない",
+   "xbox": "公式の対応一覧に Xbox はない",
+   "switch": "USB レシーバーを挿す",
+   "mobile": "Bluetooth。3.5mm は音の出る端子がある機種だけ"
+  },
+  "simul": [
+   "24g+35"
+  ],
+  "simul_ja": "Bluetooth とは切り替え。レシーバーの3.5mm端子に入れた別の機械の音は、ゲームの音に混ぜられる(音量は固定)",
+  "battery_h": 70,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 38,
+  "mic": "removable",
+  "mic_ja": "無指向性(日本の公式ページ)。本体のボタンでミュート",
+  "anc": false,
+  "surround_ja": "DTS Headphone:X 2.0(7.1ch。G HUB で設定)",
+  "soft_ja": "G HUB(PC)。10バンドの EQ、マイクの BLUE VO!CE",
+  "dac_ja": null,
+  "cable_ja": "3.5mm ケーブル、USB 充電ケーブルが付属",
+  "pads_ja": "合皮(取り付け済み)とベロアの2組が付属。交換できる",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 40480,
+   "src": "ロジクール公式ストア、2026年12月"
+  },
+  "point_ja": "70時間使え、レシーバーに別の機械の音を混ぜて入れられる",
+  "note_ja": "2.4GHz と Bluetooth は切り替え式で、同時には鳴らない",
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/pro-x3-lightspeed.981-001744",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/p/pro-x3-lightspeed.981-001744",
+   "https://www.logitech.com/content/dam/support/g-audio/pro-x3-lightspeed/pro-x3-lightspeed-amr.pdf",
+   "https://support.logi.com/hc/en-001/articles/13085424595223-Can-I-mix-my-AUX-and-LIGHTSPEED-audio-sources-using-my-PRO-X2-PRO-X3-headset",
+   "https://www.logitechg.com/en-us/discover/learn/pro-x3-vs-pro-x2-lightspeed",
+   "https://pc.watch.impress.co.jp/docs/news/2143006.html",
+   "https://game.watch.impress.co.jp/docs/review/rev1/2147434.html"
+  ]
+ },
+ {
+  "id": "logitech-g-pro-x-2-lightspeed",
+  "name": "PRO X 2 LIGHTSPEED",
+  "brand": "Logicool G",
+  "q": "PRO X 2 LIGHTSPEED ヘッドセット G-PHS-005",
+  "type": "over",
+  "back": null,
+  "weight": 345,
+  "weight_ja": "マイク(6g)とケーブルを除く",
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-A。3.5mm の入力端子つき",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "USB ケーブルは充電だけで、音は出ない。3.5mm は本体の電源を切って使う",
+   "ps5": "USB レシーバーか3.5mm。無線はステレオだけ",
+   "xbox": "公式にも店の対応表にも Xbox はない",
+   "switch": "USB レシーバー。ドックに置いたときだけ",
+   "mobile": "Bluetooth。3.5mm は音の出る端子がある機種だけ"
+  },
+  "simul": [
+   "24g+35"
+  ],
+  "simul_ja": "Bluetooth とは切り替え。レシーバーの3.5mm端子に入れた別の機械の音は、ゲームの音に混ぜられる(音量は固定)",
+  "battery_h": 50,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 38,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "DTS Headphone:X 2.0(G HUB で設定)",
+  "soft_ja": "G HUB(PC)。5バンドの EQ、マイクの BLUE VO!CE",
+  "dac_ja": null,
+  "cable_ja": "3.5mm 1.8m、USB-C→USB-A 充電ケーブル 1.8m",
+  "pads_ja": "合皮(取り付け済み)と布の2組が付属。交換できる",
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": "logitech-g-pro-x3-lightspeed",
+  "jp": "official",
+  "price": {
+   "yen": 35750,
+   "src": "ロジクール公式ストア、2026年12月(色により24,500円から)"
+  },
+  "point_ja": "2.4GHz・Bluetooth・3.5mm の3通りでつながる",
+  "note_ja": "2.4GHz と Bluetooth は切り替え式で、同時には鳴らない",
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/pro-x-2-wireless-headset",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/p/pro-x-2-wireless-headset",
+   "https://support.logi.com/hc/en-us/articles/11491199246615-Specification-Logitech-G-PRO-X-2",
+   "https://support.logi.com/hc/en-001/articles/13085424595223-Can-I-mix-my-AUX-and-LIGHTSPEED-audio-sources-using-my-PRO-X2-PRO-X3-headset",
+   "https://www.logitechg.com/en-us/discover/learn/pro-x3-vs-pro-x2-lightspeed",
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio",
+   "https://www.logitech.com/assets/66297/pro-x-2-headset-qsg.pdf",
+   "https://www.logitech.com/en-us/discover/a/ps5-wireless-headsets",
+   "https://www.logitech.com/en-us/discover/a/ps5-headsets",
+   "https://game.watch.impress.co.jp/docs/news/1502691.html",
+   "https://www.pc-koubou.jp/magazine/81377"
+  ]
+ },
+ {
+  "id": "logitech-g-pro-x-wireless",
+  "name": "PRO X WIRELESS LIGHTSPEED",
+  "brand": "Logicool G",
+  "q": "ロジクール PRO X WIRELESS G-PHS-004WL",
+  "type": "over",
+  "back": null,
+  "weight": 370,
+  "weight_ja": "マイク込み",
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "USB レシーバー",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": []
+  },
+  "plat_ja": {
+   "ps5": "公式の PS5 向け記事に載っている。USB レシーバーを挿す",
+   "xbox": "仕様表は Windows だけ。Xbox の記載はない",
+   "switch": "仕様表に Switch の記載はない"
+  },
+  "simul": [],
+  "simul_ja": "つなぎかたは2.4GHz だけ",
+  "battery_h": 20,
+  "battery_note": "音量50%のとき",
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性(カーディオイド)",
+  "anc": false,
+  "surround_ja": "DTS Headphone:X 2.0(PC の G HUB で設定)",
+  "soft_ja": "G HUB(PC)で音質・マイクの設定(BLUE VO!CE)",
+  "dac_ja": null,
+  "cable_ja": "USB 充電ケーブル 1.8m",
+  "pads_ja": "合皮とベロアの2組が付属。交換できる",
+  "glasses_ja": null,
+  "release": 2020,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": "logitech-g-pro-x-2-lightspeed",
+  "jp": "official",
+  "price": {
+   "yen": 29150,
+   "src": "ロジクール公式ストア、2026年12月"
+  },
+  "point_ja": "PRO シリーズの初代ワイヤレス。パッド2種が付属",
+  "note_ja": "Bluetooth も3.5mm もない。つなげるのは USB レシーバーを挿せる機械だけ",
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/pro-x-wireless-headset.981-000911",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio",
+   "https://support.logi.com/hc/en-001/articles/360052715513-Pro-X-Wireless-Gaming-Headset-Technical-Specifications",
+   "https://www.logitechg.com/en-us/products/gaming-audio/pro-x-wireless-headset.html",
+   "https://www.logitech.com/en-us/discover/a/ps5-headsets",
+   "https://pc.watch.impress.co.jp/docs/news/1268307.html",
+   "https://gaming.logicool.co.jp/ja-jp/shop/p/pro-x-wireless-headset.981-000911"
+  ]
+ },
+ {
+  "id": "logitech-g-pro-x",
+  "name": "PRO X(有線)",
+  "brand": "Logicool G",
+  "q": "ロジクール PRO X ヘッドセット 有線 G-PHS-003",
+  "type": "over",
+  "back": null,
+  "weight": 320,
+  "weight_ja": "マイク込み",
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "USB は付属のサウンドカード経由。3.5mm は2分岐で",
+   "ps5": "3.5mm をコントローラーへ。音はステレオだけ",
+   "xbox": "3.5mm をコントローラーへ。古い Xbox One のコントローラーは変換が必要",
+   "switch": "3.5mm",
+   "mobile": "スマホ用ケーブル。3.5mm の端子がある機種だけ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 35,
+  "mic": "removable",
+  "mic_ja": "単一指向性(カーディオイド)。ミュートはケーブルのスイッチ",
+  "anc": false,
+  "surround_ja": "DTS Headphone:X 2.0(USB サウンドカードと PC の G HUB で)",
+  "soft_ja": "G HUB(PC)で音質・マイクの設定(USB 接続時。BLUE VO!CE)",
+  "dac_ja": "USB サウンドカードが付属",
+  "cable_ja": "着脱式。PC用 2m(音量・ミュートつき)、スマホ用 1.5m、2分岐 12cm",
+  "pads_ja": "合皮とベロアの2組が付属。交換できる",
+  "glasses_ja": null,
+  "release": 2019,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 16390,
+   "src": "ロジクール公式ストア、2026年12月(型番により9,880円から)"
+  },
+  "point_ja": "有線。USB サウンドカードでも3.5mm でもつながる",
+  "note_ja": "7.1ch や BLUE VO!CE が使えるのは、PC に USB でつないだときだけ",
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/pro-x-gaming-headset-blue-voice-mic-tech",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio",
+   "https://support.logi.com/hc/en-ca/articles/360055249533-PRO-X-Gaming-Headset-Technical-Specifications",
+   "https://www.logitechg.com/en-us/shop/p/pro-x-gaming-headset-blue-voice-mic-tech",
+   "https://www.logitech.com/assets/65836/g-pro-x-headset-qsg.pdf",
+   "https://gaming.logicool.co.jp/ja-jp/shop/p/pro-x-gaming-headset-blue-voice-mic-tech"
+  ]
+ },
+ {
+  "id": "logitech-g-pro-x-se",
+  "name": "PRO X SE",
+  "brand": "Logicool G",
+  "q": "Logitech PRO X SE headset",
+  "type": "over",
+  "back": null,
+  "weight": 320,
+  "weight_ja": "マイク込み",
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "USB は付属のサウンドカード経由。3.5mm は2分岐で",
+   "ps5": "公式は対応とだけ書き、つなぎかたの説明がない",
+   "xbox": "公式は対応とだけ書き、つなぎかたの説明がない",
+   "switch": "公式は対応とだけ書き、つなぎかたの説明がない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性(カーディオイド)。ミュートはケーブルのスイッチ",
+  "anc": false,
+  "surround_ja": "DTS Headphone:X 2.0(USB サウンドカードと PC の G HUB で)",
+  "soft_ja": "G HUB(PC)で音質・マイクの設定(USB 接続時。BLUE VO!CE)",
+  "dac_ja": "USB サウンドカードが付属",
+  "cable_ja": "着脱式 2m(音量・ミュートつき)、マイクとヘッドホンの2分岐 12cm",
+  "pads_ja": "合皮(箱の中身の一覧による。交換用の付属なし)",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "米国の公式ストアで販売中、2026年12月。日本の公式ストアの一覧にはない",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "PRO X とほぼ同じ作りで、付属品を減らした海外向けの版",
+  "note_ja": "日本の公式ストアでは売っていない",
+  "basis": "official",
+  "url": "https://www.logitechg.com/en-us/products/gaming-audio/pro-x-se-wired-gaming-headset.html",
+  "sources": [
+   "https://support.logi.com/hc/en-us/articles/21542391039127-Specification-Logitech-G-PRO-X-SE-Headset",
+   "https://gaming.logicool.co.jp/en-us/shop/c/gaming-headsets-audio",
+   "https://www.logitechg.com/en-us/products/gaming-audio/pro-x-se-wired-gaming-headset.html"
+  ]
+ },
+ {
+  "id": "logitech-g-g522-lightspeed",
+  "name": "G522 LIGHTSPEED",
+  "brand": "Logicool G",
+  "q": "G522 LIGHTSPEED ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 290,
+  "weight_ja": "マイク込み",
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "USB-A",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [
+    "24g",
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [
+    "usb"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "USB レシーバーか USB ケーブルを本体に挿す",
+   "xbox": "公式の仕様表に Xbox はない",
+   "switch": "説明書は、ドックに USB ケーブルでつなぐ方法だけを載せる"
+  },
+  "simul": [],
+  "simul_ja": "2.4GHz・Bluetooth・USB はボタンやケーブルで切り替え。同時には鳴らない",
+  "battery_h": 80,
+  "battery_note": "仕様表の値(ライトを消したとき)。点けると35時間。別の公式記事は90時間と40時間",
+  "charge_ja": "約4時間50分で満充電。USB でつなぐと充電しながら聞ける",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 38,
+  "mic": null,
+  "mic_ja": "アーム型(箱に別に入っている)。無指向性。ミュート中は先端が赤く光る",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "G HUB(PC)/ G アプリ(スマホ)。音の設定を3つまで本体に保存できる",
+  "dac_ja": null,
+  "cable_ja": "USB-A→USB-C 1.8m(着脱式)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 25080,
+   "src": "ロジクール公式ストア、2026年12月(色により16,500円から)"
+  },
+  "point_ja": "USB ケーブルでも音が出て、充電しながら遊べる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/g522-lightspeed",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/p/g522-lightspeed",
+   "https://support.logi.com/hc/en-hk/articles/29802886723095-Specification-G522-Lightspeed-Gaming-Headset",
+   "https://support.logi.com/hc/en-za/articles/31239405798935-What-are-the-buttons-on-the-G522-LIGHTSPEED-Headset",
+   "https://www.logitech.com/assets/70276/g522_lightspeed_web_qsg_amr.pdf",
+   "https://www.4gamer.net/games/023/G002336/20250625051/",
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio",
+   "https://www.logitech.com/en-us/discover/a/ps5-wireless-headsets",
+   "https://www.logitechg.com/en-nz/discover/learn/g522-lightspeed-vs-g733"
+  ]
+ },
+ {
+  "id": "logitech-g-g733",
+  "name": "G733 LIGHTSPEED",
+  "brand": "Logicool G",
+  "q": "ロジクール G733 ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 266,
+  "weight_ja": "2025年の G733n の値。それより前の型は278g",
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "USB-A",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": []
+  },
+  "plat_ja": {
+   "ps5": "公式の PlayStation 向け記事に載っている。USB レシーバーを挿す",
+   "xbox": "公式ページに対応機種の一覧がない",
+   "switch": "公式ページに対応機種の一覧がない"
+  },
+  "simul": [],
+  "simul_ja": "つなぎかたは2.4GHz だけ",
+  "battery_h": 58,
+  "battery_note": "ライトを消したとき(2025年の G733n)。点けると25時間。前の型は29時間と20時間",
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 39,
+  "mic": "removable",
+  "mic_ja": "単一指向性(カーディオイド)",
+  "anc": false,
+  "surround_ja": "DTS Headphone:X 2.0(PC の G HUB で)",
+  "soft_ja": "G HUB(PC)。ライト、音質、マイク",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2020,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 21890,
+   "src": "ロジクール公式ストア、2026年12月"
+  },
+  "point_ja": "266g で前面が光る。2025年の型は電池が58時間",
+  "note_ja": "Bluetooth も3.5mm もない。古い型の在庫は電池が29時間なので、型番を確認",
+  "basis": "news",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/g733-rgb-wireless-headset.981-001690",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio",
+   "https://support.logi.com/hc/en-us/articles/17207077246871-Specification-G733",
+   "https://www.logitechg.com/en-us/shop/p/g733-rgb-wireless-headset",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=151641/",
+   "https://game.watch.impress.co.jp/docs/news/1272971.html",
+   "https://www.logitech.com/en-us/discover/a/playstation-headphones-guide",
+   "https://gaming.logicool.co.jp/ja-jp/shop/p/g733-rgb-wireless-headset.981-001690"
+  ]
+ },
+ {
+  "id": "logitech-g-g535",
+  "name": "G535 LIGHTSPEED",
+  "brand": "Logicool G",
+  "q": "ロジクール G535 ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 236,
+  "weight_ja": "日本の公式値。サポートの仕様表は230g",
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "USB レシーバー",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": {
+   "ps5": "USB レシーバーを本体に挿す",
+   "xbox": "公式の仕様表に Xbox はない",
+   "switch": "公式の仕様表に Switch はない"
+  },
+  "simul": [],
+  "simul_ja": "つなぎかたは2.4GHz だけ",
+  "battery_h": 33,
+  "battery_note": "音量50%のとき",
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "跳ね上げるとミュート",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "G HUB(PC)で音質・マイクの設定",
+  "dac_ja": null,
+  "cable_ja": "USB-A→USB-C 充電ケーブル 1.8m",
+  "pads_ja": "メッシュ",
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 18590,
+   "src": "ロジクール公式ストア、2026年12月"
+  },
+  "point_ja": "236g の軽いワイヤレス。33時間使える",
+  "note_ja": "Bluetooth も3.5mm もない",
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/g535-wireless-headset.981-000976",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio",
+   "https://support.logi.com/hc/en-150/articles/22103753011735-Specification-G535-Wireless-Gaming-Headset",
+   "https://gaming.logicool.co.jp/ja-jp/shop/p/g535-wireless-headset.981-000976",
+   "https://game.watch.impress.co.jp/docs/news/1425952.html"
+  ]
+ },
+ {
+  "id": "logitech-g-g335",
+  "name": "G335",
+  "brand": "Logicool G",
+  "q": "ロジクール G335 ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 240,
+  "weight_ja": "ケーブル込み",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "3.5mm をコントローラーの端子に挿す",
+   "xbox": "3.5mm をコントローラーの端子に挿す",
+   "mobile": "3.5mm の端子がある機種だけ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "跳ね上げるとミュート",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm",
+  "pads_ja": "メッシュ",
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 5480,
+   "src": "ロジクール公式ストア、2026年12月(セール価格。通常8,140円)"
+  },
+  "point_ja": "3.5mm を挿すだけ。PC・PS5・Xbox・Switch・スマホで使える",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/g335-gaming-headset.981-000982",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio",
+   "https://www.logitechg.com/en-us/products/gaming-audio/g335-gaming-headset.html",
+   "https://game.watch.impress.co.jp/docs/news/1334556.html"
+  ]
+ },
+ {
+  "id": "logitech-g-g431",
+  "name": "G431",
+  "brand": "Logicool G",
+  "q": "ロジクール G431 ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 280,
+  "weight_ja": "同じ製品の海外名 G432 の値",
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": null,
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35",
+    "usb"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "USB は付属の USB DAC 経由",
+   "ps5": "公式の説明は PS4 まで(3.5mm か USB DAC)。PS5 の記載はない",
+   "xbox": "公式の対応表は Xbox One まで。変換アダプターが要る場合がある",
+   "switch": "3.5mm。ドックに置いたときは USB DAC も使える",
+   "mobile": "3.5mm の端子がある機種だけ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "単一指向性(カーディオイド)。跳ね上げるとミュート",
+  "anc": false,
+  "surround_ja": "DTS Headphone:X 2.0(Windows の G HUB と USB DAC で)",
+  "soft_ja": "G HUB(Windows)。EQ",
+  "dac_ja": "USB DAC が付属",
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2019,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 9900,
+   "src": "ロジクール公式ストア、2026年12月"
+  },
+  "point_ja": "3.5mm でも、付属の USB DAC でも PC につながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/g432-7-1-surround-sound-gaming-headset.981-000778",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio",
+   "https://support.logi.com/hc/en-ca/articles/360023192014-G432-G431-Supported-gaming-consoles",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=81919/",
+   "https://www.logitechg.com/en-hk/products/gaming-audio/g431-7-1-surround-sound-gaming-headset.html",
+   "https://gaming.logicool.co.jp/en-in/shop/p/g431-7-1-surround-sound-gaming-headset",
+   "https://www.logitech.com/en-us/discover/a/ps5-headsets"
+  ]
+ },
+ {
+  "id": "logitech-g-g321",
+  "name": "G321 LIGHTSPEED",
+  "brand": "Logicool G",
+  "q": "ロジクール G321 ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 210,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB レシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "USB レシーバーを本体に挿す",
+   "xbox": "公式の対応一覧に Xbox はない",
+   "switch": "海外の製品ページは対応と書くが、つなぎかたの説明がない"
+  },
+  "simul": [],
+  "simul_ja": "ボタンで切り替え。同時には鳴らない",
+  "battery_h": 20,
+  "battery_note": "公式は「20時間以上」",
+  "charge_ja": "約2時間で満充電(USB-C)",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "発売時は設定ソフトに非対応",
+  "dac_ja": null,
+  "cable_ja": "充電ケーブル 0.9m",
+  "pads_ja": "ニット生地の低反発",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 9680,
+   "src": "ロジクール公式ストア、2026年12月(型番により6,980円から)"
+  },
+  "point_ja": "1万円以下で、2.4GHz と Bluetooth の両方が使える",
+  "note_ja": "EQ などの設定ソフトは使えない",
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/g321",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/p/g321",
+   "https://support.logi.com/hc/en-gb/articles/33763583434647-Specification-G321-LIGHTSPEED-Wireless-Gaming-Headset",
+   "https://www.logitech.com/content/dam/support/g-audio/g321/g321-lightspeed-setup-guide-emea.pdf",
+   "https://www.logitechg.com/en-in/products/gaming-audio/g321.html",
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio",
+   "https://www.logitech.com/en-us/discover/a/ps5-wireless-headsets"
+  ]
+ },
+ {
+  "id": "logitech-g-g325",
+  "name": "G325 LIGHTSPEED",
+  "brand": "Logicool G",
+  "q": "ロジクール G325 ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 212,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-A",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "USB レシーバーを本体に挿す",
+   "xbox": "日本の製品ページは対応と書くが、説明書と仕様表に Xbox のつなぎかたがない。買う前に確認を",
+   "switch": "USB レシーバーを挿す"
+  },
+  "simul": [],
+  "simul_ja": "ボタンで切り替え。同時には鳴らない",
+  "battery_h": 24,
+  "battery_note": "音量50%のとき。公式は「24時間以上」",
+  "charge_ja": "2時間以内に満充電(USB-C)。電池は自分で交換できる",
+  "driver_mm": 32,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "builtin",
+  "mic_ja": "アームなし。2つのマイクで声を拾う",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "G HUB(PC)/ G アプリ(スマホ)。EQ とサイドトーン",
+  "dac_ja": null,
+  "cable_ja": "充電ケーブル 0.6m",
+  "pads_ja": "2層の低反発。ヘッドバンドはニット",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 14080,
+   "src": "ロジクール公式ストア、2026年12月(色・型番により9,980円から)"
+  },
+  "point_ja": "マイクのアームがなく、外でも使いやすい212g",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/g325-lightspeed-headset",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/p/g325-lightspeed-headset",
+   "https://support.logi.com/hc/en-gb/articles/36937927155223-Specification-G325-LIGHTSPEED-Wireless-Gaming-Headset",
+   "https://www.logitech.com/content/dam/support/g-audio/g325/g325-lightspeed-setup-guide-amr.pdf",
+   "https://support.logi.com/hc/en-ca/articles/36954022220311-Can-I-mix-Bluetooth-and-LIGHTSPEED-audio-sources-using-my-G325-LIGHTSPEED-headset",
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio"
+  ]
+ },
+ {
+  "id": "logitech-g-astro-a50-x",
+  "name": "ASTRO A50 X",
+  "brand": "Logicool G",
+  "q": "ASTRO A50 X ヘッドセット",
+  "type": "over",
+  "back": "open",
+  "weight": 363,
+  "weight_ja": "充電台(320g)は別",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "充電台がレシーバー。HDMI 2.1 入力2・出力1、USB-C 入力3",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "充電台と USB-C でつなぐ",
+   "ps5": "充電台と HDMI でつなぐ。映像は充電台を通ってモニターへ",
+   "xbox": "充電台と HDMI でつなぐ",
+   "switch": "ドックの HDMI を充電台の XBOX 端子へ。携帯モードは Bluetooth",
+   "mobile": "充電台の近くでだけ使える"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音に、スマホの通話や音楽を混ぜて聞ける(充電台が混ぜる)",
+  "battery_h": 24,
+  "battery_note": null,
+  "charge_ja": "充電台に置くと充電。空から約3時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート",
+  "anc": false,
+  "surround_ja": "Dolby Atmos(Xbox・PC)、3Dオーディオ(PS5)",
+  "soft_ja": "G HUB(PC)/ G アプリ(スマホ)",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 47960,
+   "src": "ロジクール公式ストア、2026年12月(セール価格。通常59,950円)"
+  },
+  "point_ja": "PC・PS5・Xbox の音と映像を、ボタン1つで切り替えられる",
+  "note_ja": "3.5mm はない。充電台から12mほどの範囲で使う据え置き向け",
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/a50-x-astro-wireless-headset.939-002131",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/p/a50-x-astro-wireless-headset.939-002131",
+   "https://support.logi.com/hc/en-ca/articles/14354642060311-Specification-A50-X-Wireless-Gaming-Headset",
+   "https://support.logi.com/hc/en-001/articles/18958965398935-Can-I-use-my-A50-A50X-with-Nintendo-Switch",
+   "https://support.logi.com/hc/en-us/articles/38988206462359-How-does-the-Bluetooth-feature-work-on-the-A50-X-headset",
+   "https://game.watch.impress.co.jp/docs/news/1636660.html",
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio"
+  ]
+ },
+ {
+  "id": "logitech-g-astro-a50-gen5",
+  "name": "ASTRO A50(第5世代)",
+  "brand": "Logicool G",
+  "q": "ASTRO A50 第5世代 ヘッドセット",
+  "type": "over",
+  "back": "open",
+  "weight": 375,
+  "weight_ja": "仕様表の値。別の公式記事は363g。充電台(305g)は別",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "充電台がレシーバー。USB-C 入力3",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "充電台と USB-C でつなぐ",
+   "ps5": "充電台と USB でつなぐ",
+   "xbox": "充電台と USB でつなぐ",
+   "switch": "ドックの USB-A を充電台の PS5 端子へ。携帯モードは Bluetooth"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音に Bluetooth の音を混ぜて聞ける",
+  "battery_h": 24,
+  "battery_note": null,
+  "charge_ja": "充電台に置くと充電。空から約3時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート",
+  "anc": false,
+  "surround_ja": "Dolby Atmos(Xbox・PC)、3Dオーディオ(PS5)",
+  "soft_ja": "G HUB(PC)/ G アプリ(スマホ)。EQ、ノイズ低減、サイドトーン",
+  "dac_ja": null,
+  "cable_ja": "充電台用の USB-A→C と USB-C→C が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 43780,
+   "src": "ロジクール公式ストア、2026年12月(セール価格。通常54,780円)"
+  },
+  "point_ja": "PC・PS5・Xbox を USB でつないだまま、ボタンで切り替えられる",
+  "note_ja": "3.5mm はない。映像の切り替えはできない(できるのは A50 X)",
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/a50-gen-5.939-002234",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/p/a50-gen-5.939-002234",
+   "https://support.logi.com/hc/en-us/articles/23905995438231-Specification-Logitech-G-A50",
+   "https://support.logi.com/hc/en-001/articles/18958965398935-Can-I-use-my-A50-A50X-with-Nintendo-Switch",
+   "https://game.watch.impress.co.jp/docs/news/1636660.html",
+   "https://akiba-pc.watch.impress.co.jp/docs/news/news/1640074.html",
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio",
+   "https://www.logitech.com/en-us/discover/a/ps5-headsets"
+  ]
+ },
+ {
+  "id": "logitech-g-astro-a20-x",
+  "name": "ASTRO A20 X",
+  "brand": "Logicool G",
+  "q": "ASTRO A20 X ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 290,
+  "weight_ja": "PLAYSYNC ベース(48g)は別",
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "小さなベースがレシーバー。2台の機械を USB でつなぐ",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [
+    "24g",
+    "usb"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "USB ケーブルを挿すと有線に自動で切り替わる",
+   "ps5": "USB ケーブルを挿すと有線に自動で切り替わる",
+   "xbox": "付属のベース経由",
+   "switch": "付属のベース経由"
+  },
+  "simul": [],
+  "simul_ja": "2.4GHz と Bluetooth は切り替え。2台のゲーム機もボタンで切り替え",
+  "battery_h": 90,
+  "battery_note": "ライトを消したとき。点けると40時間",
+  "charge_ja": "約4時間45分で満充電(USB-C)",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "無指向性。ミュート中は先端が赤く光る",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "G HUB(PC)/ G アプリ(スマホ)",
+  "dac_ja": null,
+  "cable_ja": "USB-A→USB-C が2本(1本は1.8m)",
+  "pads_ja": "低反発",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 27280,
+   "src": "ロジクール公式ストア、2026年12月"
+  },
+  "point_ja": "PS5・Xbox・PC・Switch のうち2台をつなぎ、ボタンで切り替えられる",
+  "note_ja": "Bluetooth とゲームの音は同時には鳴らない",
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/astro-a20-x.939-002251",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/p/astro-a20-x.939-002251",
+   "https://support.logi.com/hc/en-us/articles/33772409605911-Specification-Logitech-G-A20-X",
+   "https://support.logi.com/hc/en-001/articles/34036840444567-What-are-the-buttons-controls-on-the-A20-X-Headset",
+   "https://www.logitech.com/blog/2025/09/17/introducing-the-a20-x-the-ultimate-console-gaming-headset/",
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio"
+  ]
+ },
+ {
+  "id": "logitech-g-astro-a10-gen2",
+  "name": "ASTRO A10(第2世代)",
+  "brand": "Logicool G",
+  "q": "ASTRO A10 Gen 2 ヘッドセット",
+  "type": "over",
+  "back": "closed",
+  "weight": 246,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "3.5mm をコントローラーの端子に挿す",
+   "xbox": "3.5mm をコントローラーの端子に挿す"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 32,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "単一指向性。跳ね上げるとミュート",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm。途中に音量つまみ",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 6490,
+   "src": "ロジクール公式ストア、2026年12月(セール価格。通常8,910円)"
+  },
+  "point_ja": "3.5mm を挿すだけ。マイクは跳ね上げてミュート",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/a10-gen-2.939-002082",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio",
+   "https://www.logitechg.com/en-us/products/gaming-audio/a10-gen-2.html",
+   "https://www.logitech.com/en-us/discover/a/ps5-headsets",
+   "https://gaming.logicool.co.jp/ja-jp/shop/p/a10-gen-2.939-002082"
+  ]
+ },
+ {
+  "id": "audeze-maxwell-ps",
+  "name": "Maxwell(PlayStation版)",
+  "brand": "Audeze",
+  "q": "Audeze Maxwell PlayStation",
+  "type": "over",
+  "back": "closed",
+  "weight": 490,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換ケーブル付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb",
+    "35",
+    "bt"
+   ],
+   "ps5": [
+    "24g",
+    "usb",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "usb",
+    "bt",
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "レシーバーか USB ケーブルを本体に挿す。3.5mm はコントローラーへ",
+   "xbox": "レシーバーと USB は使えない。3.5mm だけ",
+   "switch": "USB-C レシーバー(PC側に切り替え)が公式のおすすめ。ドックでも携帯モードでも使える。Bluetooth はマイクが使えない。3.5mm は携帯モードだけ"
+  },
+  "simul": [
+   "usb+bt",
+   "35+bt"
+  ],
+  "simul_ja": "ケーブルでつないだ音と Bluetooth は同時に鳴る。2.4GHz と Bluetooth は同時に鳴らない",
+  "battery_h": 80,
+  "battery_note": "公式は「80時間以上」",
+  "charge_ja": "20分で約25%、約2時間で満充電",
+  "driver_mm": 90,
+  "driver": "planar",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "ハイパーカーディオイド。外しても内蔵マイクで話せる",
+  "anc": false,
+  "surround_ja": "Tempest 3D(PS5)",
+  "soft_ja": "Audeze アプリ",
+  "dac_ja": null,
+  "cable_ja": "USB-C 1.5m、USB-A 変換 0.3m、3.5mm 4極 1.2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "ended",
+  "status_ja": "公式の製品ページに「販売終了の旧製品」とある、2026年12月",
+  "successor": "audeze-maxwell-2-ps",
+  "jp": "official",
+  "price": null,
+  "point_ja": "平面駆動の90mm。80時間以上使える",
+  "note_ja": "PS版と Xbox版は別物。レシーバーを入れ替えても使えない",
+  "basis": "official",
+  "url": "https://www.audeze.com/products/maxwell",
+  "sources": [
+   "https://www.audeze.com/products/maxwell",
+   "https://support.audeze.com/hc/en-us/articles/11454018172173-Maxwell-FAQs",
+   "https://support.audeze.com/hc/en-us/articles/16234974732557-Maxwell-Connection-Priority-System",
+   "https://support.audeze.com/hc/en-us/articles/37232382988941-Audeze-Maxwell-Setup-Guide-for-Nintendo-Switch-2"
+  ]
+ },
+ {
+  "id": "audeze-maxwell-2-ps",
+  "name": "Maxwell 2(PlayStation版)",
+  "brand": "Audeze",
+  "q": "Audeze Maxwell 2 PlayStation",
+  "type": "over",
+  "back": "closed",
+  "weight": 560,
+  "weight_ja": "電池込み。マイク・ケーブルを含むかは書いていない",
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換ケーブル付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb",
+    "35",
+    "bt"
+   ],
+   "ps5": [
+    "24g",
+    "usb",
+    "35"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "bt",
+    "usb",
+    "35"
+   ],
+   "mobile": [
+    "24g",
+    "bt",
+    "usb",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "レシーバーか USB ケーブルを本体に挿す。ゲームとチャットの音量調整は本体の設定で",
+   "xbox": "Xbox では使えない(国内発表)。3.5mm ならどうかは書いていない",
+   "mobile": "USB-C の端子がある機種。Lightning は変換が必要"
+  },
+  "simul": [
+   "usb+bt",
+   "35+bt"
+  ],
+  "simul_ja": "ケーブルでつないだ音と Bluetooth は同時に鳴る。2.4GHz と Bluetooth は同時に鳴らない",
+  "battery_h": 80,
+  "battery_note": "公式は「80時間以上」",
+  "charge_ja": "20分で約25%、約2時間で満充電",
+  "driver_mm": 90,
+  "driver": "planar",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "ハイパーカーディオイド。外しても内蔵マイクで話せる",
+  "anc": false,
+  "surround_ja": "Tempest 3D(PS5)",
+  "soft_ja": "Audeze HQ(PC・スマホ)。EQ、本体の更新",
+  "dac_ja": null,
+  "cable_ja": "USB-C 1.5m、USB-A 変換 0.3m、3.5mm 4極 1.2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式サイトに掲載中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 72600,
+   "src": "完実電気の直販、発売時(2026年4月)"
+  },
+  "point_ja": "平面駆動の90mm。80時間使え、USB と Bluetooth は同時に鳴る",
+  "note_ja": "PS版は Xbox で、Xbox版は PS5 で使えない。買う版をまちがえないこと。560g と重い",
+  "basis": "official",
+  "url": "https://www.audeze.com/products/maxwell-2-wireless-gaming-headset",
+  "sources": [
+   "https://www.audeze.com/products/maxwell-2-wireless-gaming-headset",
+   "https://support.audeze.com/hc/en-us/articles/42872462380941-Maxwell-2-User-Guide-Connection-Priority",
+   "https://support.audeze.com/hc/en-us/articles/42872522338957-Maxwell-2-User-Guide-Maxwell-2-PlayStation",
+   "https://av.watch.impress.co.jp/docs/news/2102124.html"
+  ]
+ },
+ {
+  "id": "audeze-maxwell-2-anc-ps",
+  "name": "Maxwell 2 ANC(PlayStation版)",
+  "brand": "Audeze",
+  "q": "Audeze Maxwell 2 ANC PlayStation",
+  "type": "over",
+  "back": "closed",
+  "weight": 560,
+  "weight_ja": "電池込み。マイク・ケーブルを含むかは書いていない",
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換ケーブル付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb",
+    "35",
+    "bt"
+   ],
+   "ps5": [
+    "24g",
+    "usb",
+    "35"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "bt",
+    "usb",
+    "35"
+   ],
+   "mobile": [
+    "24g",
+    "bt",
+    "usb",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "レシーバーか USB ケーブルを本体に挿す。ゲームとチャットの音量調整は本体の設定で",
+   "xbox": "Xbox では使えない(国内発表)。3.5mm ならどうかは書いていない",
+   "mobile": "USB-C の端子がある機種。Lightning は変換が必要"
+  },
+  "simul": [
+   "usb+bt",
+   "35+bt"
+  ],
+  "simul_ja": "ケーブルでつないだ音と Bluetooth は同時に鳴る。2.4GHz と Bluetooth は同時に鳴らない",
+  "battery_h": 40,
+  "battery_note": "ANC オフのとき。オンは35時間",
+  "charge_ja": "20分で約25%、約2時間で満充電",
+  "driver_mm": 90,
+  "driver": "planar",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "ハイパーカーディオイド。外しても内蔵マイクで話せる",
+  "anc": true,
+  "surround_ja": "Tempest 3D(PS5)",
+  "soft_ja": "Audeze HQ(PC・スマホ)。EQ、本体の更新",
+  "dac_ja": null,
+  "cable_ja": "USB-C 1.5m、USB-A 変換 0.3m、3.5mm 4極 1.2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式サイトに掲載中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 90750,
+   "src": "国内直販、発売時(2026年10月)"
+  },
+  "point_ja": "Maxwell 2 に、騒音を消す ANC(最大35dB)を足した版",
+  "note_ja": "PS版は Xbox で、Xbox版は PS5 で使えない。買う版をまちがえないこと。560g と重い",
+  "basis": "official",
+  "url": "https://www.audeze.com/products/maxwell-2-anc-wireless-gaming-headset",
+  "sources": [
+   "https://www.audeze.com/products/maxwell-2-anc-wireless-gaming-headset",
+   "https://support.audeze.com/hc/en-us/articles/47463982541965-Maxwell-2-ANC-User-Guide-Connection-Priority",
+   "https://av.watch.impress.co.jp/docs/news/2151949.html"
+  ]
+ },
+ {
+  "id": "audeze-maxwell-xbox",
+  "name": "Maxwell(Xbox版)",
+  "brand": "Audeze",
+  "q": "Audeze Maxwell Xbox",
+  "type": "over",
+  "back": "closed",
+  "weight": 490,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換ケーブル付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb",
+    "35",
+    "bt"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "24g",
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "usb",
+    "bt",
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "USB-C レシーバーを本体に挿す。3.5mm はコントローラーへ",
+   "ps5": "レシーバーは公式に非対応。USB 有線は音量などが制限されることがある。3.5mm は使える",
+   "switch": "USB-C レシーバー(PC側に切り替え)が公式のおすすめ。ドックでも携帯モードでも使える。Bluetooth はマイクが使えない。3.5mm は携帯モードだけ"
+  },
+  "simul": [
+   "usb+bt",
+   "35+bt"
+  ],
+  "simul_ja": "ケーブルでつないだ音と Bluetooth は同時に鳴る。2.4GHz と Bluetooth は同時に鳴らない",
+  "battery_h": 80,
+  "battery_note": "公式は「80時間以上」",
+  "charge_ja": "20分で約25%、約2時間で満充電",
+  "driver_mm": 90,
+  "driver": "planar",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "ハイパーカーディオイド。外しても内蔵マイクで話せる",
+  "anc": false,
+  "surround_ja": "Dolby Atmos(Xbox・PC。ライセンス込み)",
+  "soft_ja": "Audeze アプリ",
+  "dac_ja": null,
+  "cable_ja": "USB-C 1.5m、USB-A 変換 0.3m、3.5mm 4極 1.2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "ended",
+  "status_ja": "公式の製品ページに「販売終了の旧製品」とある、2026年12月",
+  "successor": "audeze-maxwell-2-xbox",
+  "jp": "official",
+  "price": null,
+  "point_ja": "平面駆動の90mm。80時間以上使える",
+  "note_ja": "PS版と Xbox版は別物。レシーバーを入れ替えても使えない",
+  "basis": "official",
+  "url": "https://www.audeze.com/products/maxwell",
+  "sources": [
+   "https://www.audeze.com/products/maxwell",
+   "https://support.audeze.com/hc/en-us/articles/11454018172173-Maxwell-FAQs",
+   "https://support.audeze.com/hc/en-us/articles/16234974732557-Maxwell-Connection-Priority-System",
+   "https://support.audeze.com/hc/en-us/articles/37232382988941-Audeze-Maxwell-Setup-Guide-for-Nintendo-Switch-2"
+  ]
+ },
+ {
+  "id": "audeze-maxwell-2-xbox",
+  "name": "Maxwell 2(Xbox版)",
+  "brand": "Audeze",
+  "q": "Audeze Maxwell 2 Xbox",
+  "type": "over",
+  "back": "closed",
+  "weight": 560,
+  "weight_ja": "電池込み。マイク・ケーブルを含むかは書いていない",
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換ケーブル付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb",
+    "35",
+    "bt"
+   ],
+   "ps5": [],
+   "xbox": [
+    "24g",
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "bt",
+    "usb",
+    "35"
+   ],
+   "mobile": [
+    "24g",
+    "bt",
+    "usb",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "USB-C レシーバーを本体に挿す。3.5mm はコントローラーへ。Xbox は USB 有線の対応表にない",
+   "ps5": "PS5 では使えない(国内発表)。3.5mm ならどうかは書いていない",
+   "mobile": "USB-C の端子がある機種。Lightning は変換が必要"
+  },
+  "simul": [
+   "usb+bt",
+   "35+bt"
+  ],
+  "simul_ja": "ケーブルでつないだ音と Bluetooth は同時に鳴る。2.4GHz と Bluetooth は同時に鳴らない",
+  "battery_h": 80,
+  "battery_note": "公式は「80時間以上」",
+  "charge_ja": "20分で約25%、約2時間で満充電",
+  "driver_mm": 90,
+  "driver": "planar",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "ハイパーカーディオイド。外しても内蔵マイクで話せる",
+  "anc": false,
+  "surround_ja": "Dolby Atmos(Xbox・PC。ライセンス込み)",
+  "soft_ja": "Audeze HQ(PC・スマホ)。EQ、本体の更新",
+  "dac_ja": null,
+  "cable_ja": "USB-C 1.5m、USB-A 変換 0.3m、3.5mm 4極 1.2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式サイトに掲載中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 82280,
+   "src": "完実電気の直販、発売時(2026年4月)"
+  },
+  "point_ja": "平面駆動の90mm。80時間使え、USB と Bluetooth は同時に鳴る",
+  "note_ja": "PS版は Xbox で、Xbox版は PS5 で使えない。買う版をまちがえないこと。560g と重い",
+  "basis": "official",
+  "url": "https://www.audeze.com/products/maxwell-2-wireless-gaming-headset",
+  "sources": [
+   "https://www.audeze.com/products/maxwell-2-wireless-gaming-headset",
+   "https://support.audeze.com/hc/en-us/articles/42872462380941-Maxwell-2-User-Guide-Connection-Priority",
+   "https://support.audeze.com/hc/en-us/articles/42872537615245-Maxwell-2-User-Guide-Maxwell-2-Xbox",
+   "https://av.watch.impress.co.jp/docs/news/2102124.html"
+  ]
+ },
+ {
+  "id": "audeze-maxwell-2-anc-xbox",
+  "name": "Maxwell 2 ANC(Xbox版)",
+  "brand": "Audeze",
+  "q": "Audeze Maxwell 2 ANC Xbox",
+  "type": "over",
+  "back": "closed",
+  "weight": 560,
+  "weight_ja": "電池込み。マイク・ケーブルを含むかは書いていない",
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換ケーブル付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb",
+    "35",
+    "bt"
+   ],
+   "ps5": [],
+   "xbox": [
+    "24g",
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "bt",
+    "usb",
+    "35"
+   ],
+   "mobile": [
+    "24g",
+    "bt",
+    "usb",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "USB-C レシーバーを本体に挿す。3.5mm はコントローラーへ。Xbox は USB 有線の対応表にない",
+   "ps5": "PS5 では使えない(国内発表)。3.5mm ならどうかは書いていない",
+   "mobile": "USB-C の端子がある機種。Lightning は変換が必要"
+  },
+  "simul": [
+   "usb+bt",
+   "35+bt"
+  ],
+  "simul_ja": "ケーブルでつないだ音と Bluetooth は同時に鳴る。2.4GHz と Bluetooth は同時に鳴らない",
+  "battery_h": 40,
+  "battery_note": "ANC オフのとき。オンは35時間",
+  "charge_ja": "20分で約25%、約2時間で満充電",
+  "driver_mm": 90,
+  "driver": "planar",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "ハイパーカーディオイド。外しても内蔵マイクで話せる",
+  "anc": true,
+  "surround_ja": "Dolby Atmos(Xbox・PC。ライセンス込み)",
+  "soft_ja": "Audeze HQ(PC・スマホ)。EQ、本体の更新",
+  "dac_ja": null,
+  "cable_ja": "USB-C 1.5m、USB-A 変換 0.3m、3.5mm 4極 1.2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式サイトに掲載中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 96800,
+   "src": "国内直販、発売時(2026年10月)"
+  },
+  "point_ja": "Maxwell 2 に、騒音を消す ANC(最大35dB)を足した版",
+  "note_ja": "PS版は Xbox で、Xbox版は PS5 で使えない。買う版をまちがえないこと。560g と重い",
+  "basis": "official",
+  "url": "https://www.audeze.com/products/maxwell-2-anc-wireless-gaming-headset",
+  "sources": [
+   "https://www.audeze.com/products/maxwell-2-anc-wireless-gaming-headset",
+   "https://support.audeze.com/hc/en-us/articles/47463982541965-Maxwell-2-ANC-User-Guide-Connection-Priority",
+   "https://av.watch.impress.co.jp/docs/news/2151949.html"
+  ]
+ },
+ {
+  "id": "beyerdynamic-mmx-150-wireless",
+  "name": "MMX 150 wireless",
+  "brand": "beyerdynamic",
+  "q": "beyerdynamic MMX 150 wireless",
+  "type": "over",
+  "back": "closed",
+  "weight": 336,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "bt",
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "付属のアナログケーブルをコントローラーへ。無線は使えない",
+   "switch": "Bluetooth か、アナログケーブル"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 50,
+  "battery_note": null,
+  "charge_ja": "15分で最大5時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "カーディオイド",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "beyerdynamic アプリ(スマホ)。EQ、サイドトーン、本体の更新",
+  "dac_ja": null,
+  "cable_ja": "USB-C 充電ケーブル、USB-C→3.5mm ケーブル",
+  "pads_ja": "ベロア。交換できる",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "国内サイトに掲載中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 33330,
+   "src": "国内発表、発売時(2025年12月)"
+  },
+  "point_ja": "2.4GHz・Bluetooth・有線の3通り。50時間使える",
+  "note_ja": "Xbox で使えるのは有線だけ",
+  "basis": "official",
+  "url": "https://beyerdynamic.co.jp/product/mmx-150-wireless/",
+  "sources": [
+   "https://beyerdynamic.co.jp/product/mmx-150-wireless/",
+   "https://europe.beyerdynamic.com/p/mmx-150-wireless",
+   "https://blog-na.beyerdynamic.com/comparison-mmx-serie/",
+   "https://www.phileweb.com/sp/news/d-av/202512/02/63961.html"
+  ]
+ },
+ {
+  "id": "beyerdynamic-mmx-230-wireless",
+  "name": "MMX 230 wireless",
+  "brand": "beyerdynamic",
+  "q": "beyerdynamic MMX 230 wireless",
+  "type": "over",
+  "back": "closed",
+  "weight": 320,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属。イヤーカップの中にしまえる",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式の比較表で非対応",
+   "switch": "国内サイトに対応と書いてあるが、つなぎかたの説明がない",
+   "pc": "USB ケーブルでも音が出る"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 60,
+  "battery_note": "公式は「最大60時間」。ANC を入れたときの値は書いていない",
+  "charge_ja": "充電しながら使える。電池は自分で交換できる",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "国内サイトは「跳ね上げでミュート」、米国の比較表は「着脱式」。2つのマイク(無指向性)",
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": "beyerdynamic アプリ(スマホ)。EQ、ANC の強さ。設定は本体に保存",
+  "dac_ja": null,
+  "cable_ja": "USB-C 充電ケーブル 1.8m",
+  "pads_ja": "ベロア",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "国内サイトに掲載中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 38280,
+   "src": "国内代理店のストア、2026年12月(セール価格、2027年1月12日まで。通常47,850円)"
+  },
+  "point_ja": "ANC つき。レシーバーを本体の中にしまえる",
+  "note_ja": "Xbox では使えない",
+  "basis": "official",
+  "url": "https://beyerdynamic.co.jp/product/mmx-230-wireless/",
+  "sources": [
+   "https://beyerdynamic.co.jp/product/mmx-230-wireless/",
+   "https://blog-na.beyerdynamic.com/comparison-mmx-serie/",
+   "https://store.minet.jp/item/MMX230WLAWH.html"
+  ]
+ },
+ {
+  "id": "beyerdynamic-mmx-100-wireless",
+  "name": "MMX 100 wireless",
+  "brand": "beyerdynamic",
+  "q": "beyerdynamic MMX 100 wireless",
+  "type": "over",
+  "back": "closed",
+  "weight": 275,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-C",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "bt",
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "付属のアナログケーブルをコントローラーへ。無線は使えない",
+   "switch": "Bluetooth か、有線ケーブル"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 80,
+  "battery_note": "公式は「80時間以上」",
+  "charge_ja": "充電しながら使える。電池は自分で交換できる",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "beyerdynamic アプリ(スマホ)。EQ、サイドトーン、本体の更新",
+  "dac_ja": null,
+  "cable_ja": "オーディオケーブル 1.8m",
+  "pads_ja": "ベロア",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "国内サイトに掲載中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 19030,
+   "src": "国内代理店のストア、2026年12月"
+  },
+  "point_ja": "275g と軽く、80時間使える。電池を自分で替えられる",
+  "note_ja": "Xbox で使えるのは有線だけ",
+  "basis": "official",
+  "url": "https://beyerdynamic.co.jp/product/mmx-100-wireless/",
+  "sources": [
+   "https://beyerdynamic.co.jp/product/mmx-100-wireless/",
+   "https://blog-na.beyerdynamic.com/comparison-mmx-serie/",
+   "https://av.watch.impress.co.jp/docs/news/2137327.html",
+   "https://store.minet.jp/item/MMX100WAW.html"
+  ]
+ },
+ {
+  "id": "beyerdynamic-mmx-200-wireless",
+  "name": "MMX 200 wireless",
+  "brand": "beyerdynamic",
+  "q": "beyerdynamic MMX 200 wireless",
+  "type": "over",
+  "back": "closed",
+  "weight": 360,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "USB-C レシーバーを本体に挿す",
+   "xbox": "代理店の対応機種に Xbox はない",
+   "switch": "対応と書いてあるが、つなぎかたの説明がない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 35,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "カーディオイド。外すと内蔵マイクに切り替わる",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "USB ケーブル 2m",
+  "pads_ja": "ソフトスキン(低反発)",
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "unknown",
+  "status_ja": "国内代理店のストアで残りわずか、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 39380,
+   "src": "国内代理店のストア、2026年12月"
+  },
+  "point_ja": "マイクを外しても、内蔵マイクで話せる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://beyerdynamic.co.jp/product/mmx-200-wireless/",
+  "sources": [
+   "https://beyerdynamic.co.jp/product/mmx-200-wireless/",
+   "https://store.minet.jp/item/MMX200WLB.html",
+   "https://beyerdynamic.co.jp/1570/"
+  ]
+ },
+ {
+  "id": "beyerdynamic-mmx-100",
+  "name": "MMX 100(有線)",
+  "brand": "beyerdynamic",
+  "q": "beyerdynamic MMX 100 有線",
+  "type": "over",
+  "back": "closed",
+  "weight": 296,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "コントローラーの端子に挿す",
+   "xbox": "コントローラーの端子に挿す"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "カーディオイド。本体のスイッチでミュート",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式。ゲーム機用 1.2m(4極)と PC用 2m",
+  "pads_ja": "ソフトスキン。交換できる",
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "国内サイトに掲載中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "3.5mm の有線。ゲーム機用と PC用のケーブルが付く",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://beyerdynamic.co.jp/product/mmx-100/",
+  "sources": [
+   "https://beyerdynamic.co.jp/product/mmx-100/",
+   "https://av.watch.impress.co.jp/docs/news/1395179.html"
+  ]
+ },
+ {
+  "id": "beyerdynamic-mmx-150",
+  "name": "MMX 150(USB)",
+  "brand": "beyerdynamic",
+  "q": "beyerdynamic MMX 150 USB",
+  "type": "over",
+  "back": "closed",
+  "weight": 304,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "usb",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "usb",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "usb",
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "USB か、コントローラーの3.5mm",
+   "xbox": "3.5mm だけ。外の音を取り込む機能は使えない",
+   "switch": "対応と書いてあるが、USB と3.5mm の区別はない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "カーディオイド",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式。USB 2.4m と、3.5mm(4極)1.2m",
+  "pads_ja": "ソフトスキン。交換できる",
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "国内サイトに掲載中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "USB でも3.5mm でもつながる有線",
+  "note_ja": "外の音を取り込む機能は USB でつないだときだけ",
+  "basis": "official",
+  "url": "https://beyerdynamic.co.jp/product/mmx-150/",
+  "sources": [
+   "https://beyerdynamic.co.jp/product/mmx-150/",
+   "https://av.watch.impress.co.jp/docs/news/1395179.html"
+  ]
+ },
+ {
+  "id": "beyerdynamic-mmx-300-pro",
+  "name": "MMX 300 PRO",
+  "brand": "beyerdynamic",
+  "q": "beyerdynamic MMX 300 PRO",
+  "type": "over",
+  "back": "closed",
+  "weight": 314,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "付属アダプターでコントローラーへ",
+   "xbox": "付属アダプターでコントローラーへ",
+   "switch": "付属アダプターで本体へ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": 48,
+  "mic": "fixed",
+  "mic_ja": "コンデンサー、カーディオイド。本体に組み込み",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式 2.5m。3.5mm×2(PC)、ゲーム機用のアダプター付属",
+  "pads_ja": "ベロア。交換できる",
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "国内サイトに掲載中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "ドイツ製の有線。パッドもケーブルも交換できる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://beyerdynamic.co.jp/product/mmx-300-pro/",
+  "sources": [
+   "https://beyerdynamic.co.jp/product/mmx-300-pro/",
+   "https://blog-na.beyerdynamic.com/comparison-mmx-serie/",
+   "https://europe.beyerdynamic.com/p/mmx-300-pro",
+   "https://av.watch.impress.co.jp/docs/news/1618397.html"
+  ]
+ },
+ {
+  "id": "beyerdynamic-mmx-330-pro",
+  "name": "MMX 330 PRO",
+  "brand": "beyerdynamic",
+  "q": "beyerdynamic MMX 330 PRO",
+  "type": "over",
+  "back": "open",
+  "weight": 318,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "付属アダプターでコントローラーへ",
+   "xbox": "付属アダプターでコントローラーへ",
+   "switch": "付属アダプターで本体へ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": 48,
+  "mic": null,
+  "mic_ja": "コンデンサー、カーディオイド",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式。3.5mm×2(PC)、ゲーム機用の Y アダプター付属",
+  "pads_ja": "ベロア。交換できる",
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "国内サイトに掲載中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 47256,
+   "src": "国内代理店のストア、2026年12月(セール価格。通常59,070円)"
+  },
+  "point_ja": "開放型の有線。パッドもケーブルも交換できる",
+  "note_ja": "開放型なので、音が外にもれ、周りの音も入る",
+  "basis": "official",
+  "url": "https://beyerdynamic.co.jp/product/mmx-330-pro/",
+  "sources": [
+   "https://beyerdynamic.co.jp/product/mmx-330-pro/",
+   "https://blog-na.beyerdynamic.com/comparison-mmx-serie/",
+   "https://europe.beyerdynamic.com/p/mmx-330-pro",
+   "https://store.minet.jp/category/_BEYER_HEADSET/MMX330PRO.html"
+  ]
+ },
+ {
+  "id": "audio-technica-ath-gl3",
+  "name": "ATH-GL3",
+  "brand": "オーディオテクニカ",
+  "q": "ATH-GL3",
+  "type": "over",
+  "back": "closed",
+  "weight": 230,
+  "weight_ja": "コードとマイクを除く。マイク込みは237g",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "3.5mm をコントローラーの端子に挿す",
+   "xbox": "3.5mm をコントローラーの端子に挿す"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 45,
+  "driver": "dynamic",
+  "ohm": 45,
+  "mic": "removable",
+  "mic_ja": "ハイパーカーディオイド。左の本体のスイッチでミュート",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式。ゲーム機用 1.2m(4極)と PC用 3.0m(3.5mm×2)",
+  "pads_ja": "交換できる(別売り HP-GL3)。ヘッドパッドは水洗いできる",
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "unknown",
+  "status_ja": "公式サイトに掲載。価格.com で16店が販売、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "密閉型で230g。3.5mm の機械ならどれでもつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.audio-technica.co.jp/product/ATH-GL3",
+  "sources": [
+   "https://www.audio-technica.co.jp/product/ATH-GL3",
+   "https://search.kakaku.com/ATH-GL3/"
+  ]
+ },
+ {
+  "id": "audio-technica-ath-gdl3",
+  "name": "ATH-GDL3",
+  "brand": "オーディオテクニカ",
+  "q": "ATH-GDL3",
+  "type": "over",
+  "back": "open",
+  "weight": 220,
+  "weight_ja": "コードとマイクを除く。マイク込みは227g",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "3.5mm をコントローラーの端子に挿す",
+   "xbox": "3.5mm をコントローラーの端子に挿す"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 45,
+  "driver": "dynamic",
+  "ohm": 45,
+  "mic": "removable",
+  "mic_ja": "ハイパーカーディオイド。左の本体のスイッチでミュート",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式。ゲーム機用 1.2m(4極)と PC用 3.0m(3.5mm×2)",
+  "pads_ja": "交換できる(別売り HP-GDL3)。ヘッドパッドは水洗いできる",
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "unknown",
+  "status_ja": "公式サイトに掲載。販売状況は読み取れず、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "開放型で220g。3.5mm の機械ならどれでもつながる",
+  "note_ja": "開放型なので、音が外にもれ、周りの音も入る",
+  "basis": "official",
+  "url": "https://www.audio-technica.co.jp/product/ATH-GDL3",
+  "sources": [
+   "https://www.audio-technica.co.jp/product/ATH-GDL3"
+  ]
+ },
+ {
+  "id": "audio-technica-ath-g1wl",
+  "name": "ATH-G1WL",
+  "brand": "オーディオテクニカ",
+  "q": "ATH-G1WL",
+  "type": "over",
+  "back": "closed",
+  "weight": 290,
+  "weight_ja": "マイク込みは297g",
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "USB-A",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": []
+  },
+  "plat_ja": {
+   "pc": "Windows と Mac",
+   "ps5": "公式はゲーム機について「一部で使えないことがある」とだけ書く"
+  },
+  "simul": [],
+  "simul_ja": "つなぎかたは2.4GHz だけ",
+  "battery_h": 15,
+  "battery_note": null,
+  "charge_ja": "約7時間で満充電(micro USB)。充電しながら使える",
+  "driver_mm": 45,
+  "driver": "dynamic",
+  "ohm": 45,
+  "mic": "removable",
+  "mic_ja": "ハイパーカーディオイド",
+  "anc": false,
+  "surround_ja": "バーチャルサラウンド(PC)",
+  "soft_ja": "Immerse(PC)。空間オーディオ",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-A→micro USB 2.0m",
+  "pads_ja": "交換できる。予備が1組付属",
+  "glasses_ja": null,
+  "release": 2019,
+  "status": "unknown",
+  "status_ja": "公式サイトに掲載。販売状況は読み取れず、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "PC 用の2.4GHz ワイヤレス。予備のパッド付き",
+  "note_ja": "充電の端子が micro USB",
+  "basis": "official",
+  "url": "https://www.audio-technica.co.jp/product/ATH-G1WL",
+  "sources": [
+   "https://www.audio-technica.co.jp/product/ATH-G1WL"
+  ]
+ },
+ {
+  "id": "audio-technica-ath-m50xsts",
+  "name": "ATH-M50xSTS(XLR)",
+  "brand": "オーディオテクニカ",
+  "q": "ATH-M50xSTS",
+  "type": "over",
+  "back": "closed",
+  "weight": 330,
+  "weight_ja": "コードを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "音は3.5mm。マイクは XLR なので、別にオーディオインターフェースが必要(ファンタム電源 11〜52V)"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 45,
+  "driver": "dynamic",
+  "ohm": 38,
+  "mic": "flip",
+  "mic_ja": "単一指向性。跳ね上げるとミュート",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "固定式 2.0m。マイクは XLR、音は3.5mm(6.3mm 変換付属)",
+  "pads_ja": "メッシュ(取り付け済み)とレザーの2組が付属。交換できる",
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": "公式サイトに掲載。販売状況は読み取れず、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "マイクが XLR 端子。配信用の機材につなげる",
+  "note_ja": "マイクはゲーム機やスマホに直接つなげない",
+  "basis": "official",
+  "url": "https://www.audio-technica.co.jp/product/ATH-M50xSTS",
+  "sources": [
+   "https://www.audio-technica.co.jp/product/ATH-M50xSTS"
+  ]
+ },
+ {
+  "id": "audio-technica-ath-m50xsts-usb",
+  "name": "ATH-M50xSTS-USB",
+  "brand": "オーディオテクニカ",
+  "q": "ATH-M50xSTS-USB",
+  "type": "over",
+  "back": "closed",
+  "weight": 330,
+  "weight_ja": "コードを除く",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "Windows と Mac。USB-C 変換アダプター付属"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 45,
+  "driver": "dynamic",
+  "ohm": 38,
+  "mic": "flip",
+  "mic_ja": "単一指向性。跳ね上げるとミュート",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "2.0m、USB-A(USB-C 変換付属)",
+  "pads_ja": "メッシュ(取り付け済み)とレザーの2組が付属。交換できる",
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": "公式サイトに掲載。販売状況は読み取れず、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "USB を挿すだけで使える、配信向けの有線",
+  "note_ja": "ゲーム機で使えるかは公式に書いていない",
+  "basis": "official",
+  "url": "https://www.audio-technica.co.jp/product/ATH-M50xSTS-USB",
+  "sources": [
+   "https://www.audio-technica.co.jp/product/ATH-M50xSTS-USB"
+  ]
+ },
+ {
+  "id": "audio-technica-ath-m50xsts-wl",
+  "name": "ATH-M50xSTS-WL",
+  "brand": "オーディオテクニカ",
+  "q": "ATH-M50xSTS-WL",
+  "type": "over",
+  "back": "closed",
+  "weight": 365,
+  "weight_ja": "コードを除く",
+  "connect": [
+   "24g",
+   "usb"
+  ],
+  "dongle_ja": "USB-A。USB-C 変換ケーブル付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": [
+    "24g"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "Windows 11 と Mac",
+   "ps5": "USB レシーバーを本体に挿す(公式は「ゲーム機」とだけ書き、PS5 は PHILE WEB の記事で確認)",
+   "switch": "公式は「ゲーム機」とだけ書き、Switch 2 は PHILE WEB の記事で確認",
+   "xbox": "公式に機種名の記載がない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 24,
+  "battery_note": null,
+  "charge_ja": "約3.5時間で満充電。USB でつないで充電しながら使える",
+  "driver_mm": 45,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "単一指向性。跳ね上げるとミュート",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "USB-C→USB-A 2.0m",
+  "pads_ja": "メッシュ(取り付け済み)とレザーの2組が付属。交換できる",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年10月30日発売",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "M50x のワイヤレス配信版。24時間、USB 有線でも使える",
+  "note_ja": "公式の仕様に Bluetooth の記載がない",
+  "basis": "official",
+  "url": "https://www.audio-technica.co.jp/product/ATH-M50xSTS-WL",
+  "sources": [
+   "https://www.audio-technica.co.jp/product/ATH-M50xSTS-WL",
+   "https://www.phileweb.com/review/article/202612/17/6794.html"
+  ]
+ },
+ {
+  "id": "audio-technica-ath-m20xsts",
+  "name": "ATH-M20xSTS",
+  "brand": "オーディオテクニカ",
+  "q": "ATH-M20xSTS",
+  "type": "over",
+  "back": "closed",
+  "weight": 236,
+  "weight_ja": "コードを除く",
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": null,
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35",
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "pc": "USB は付属の変換アダプター(USB-A / USB-C)",
+   "ps5": "コントローラーの端子に挿す(公式は「ゲーム機」とだけ書き、PS5 は PHILE WEB の記事で確認)",
+   "switch": "公式は「ゲーム機」とだけ書き、Switch 2 は PHILE WEB の記事で確認",
+   "xbox": "公式に機種名の記載がない",
+   "mobile": "USB-C か3.5mm の端子がある機種"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 47,
+  "mic": "flip",
+  "mic_ja": "単一指向性。跳ね上げるとミュート",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": "USB-A と USB-C の変換アダプターが付属",
+  "cable_ja": "着脱式 2.0m、3.5mm 4極",
+  "pads_ja": "メッシュ。交換できる(別売り HP-M20xSTS)",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年8月28日発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 16940,
+   "src": "公式直販、発売時(2026年8月)"
+  },
+  "point_ja": "236g の有線。3.5mm・USB-A・USB-C のどれでもつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.audio-technica.co.jp/product/ATH-M20xSTS",
+  "sources": [
+   "https://www.audio-technica.co.jp/product/ATH-M20xSTS",
+   "https://av.watch.impress.co.jp/docs/news/2135784.html",
+   "https://www.phileweb.com/review/article/202612/17/6794.html"
+  ]
+ },
+ {
+  "id": "logitech-g-g435",
+  "name": "G435 LIGHTSPEED",
+  "brand": "Logicool G",
+  "q": "ロジクール G435 ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 165,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB レシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "USB レシーバーを本体に挿す",
+   "xbox": "製品ページは対応と書くが、2.4GHz の対応は PC・Mac・PS4・PS5 だけ",
+   "switch": "製品ページは対応と書くが、Bluetooth でつながらないことがあるとも案内している"
+  },
+  "simul": [],
+  "simul_ja": "ボタンの長押しで切り替え。同時には鳴らない",
+  "battery_h": 18,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "アームなし。2つのマイクで声を拾う",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "ended",
+  "status_ja": "日本の公式ストアの一覧にない、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "165g。最大音量を85dBに抑える設定がある",
+  "note_ja": "Bluetooth と2.4GHz は同時に鳴らない",
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/en-us/shop/p/g435-wireless-bluetooth-gaming-headset",
+  "sources": [
+   "https://gaming.logicool.co.jp/en-us/shop/p/g435-wireless-bluetooth-gaming-headset",
+   "https://www.logitech.com/assets/66152/2/g435-wireless-gaming-headset-qsg.pdf",
+   "https://www.logitech.com/en-us/discover/a/ps5-headsets",
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio"
+  ]
+ },
+ {
+  "id": "logitech-g-g735",
+  "name": "G735",
+  "brand": "Logicool G",
+  "q": "ロジクール G735 ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 273,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB レシーバー。延長アダプターとケーブル付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "公式の PS5 向け記事に載っている。USB レシーバーを挿す",
+   "xbox": "公式は PC とスマホ向けと書く。Xbox の記載はない",
+   "switch": "公式は PC とスマホ向けと書く。Switch の記載はない"
+  },
+  "simul": [
+   "24g+bt",
+   "35+bt"
+  ],
+  "simul_ja": "ゲームの音とスマホの音を同時に聞き、本体のボタンで割合を変えられる",
+  "battery_h": 56,
+  "battery_note": "ライトを消し、音量50%のとき。点けると16時間",
+  "charge_ja": "USB-C",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": "Dolby Atmos・Windows Sonic に対応(PC)",
+  "soft_ja": "G HUB(PC)。EQ、ライト、BLUE VO!CE",
+  "dac_ja": null,
+  "cable_ja": "3.5mm ケーブルは、付属と書くページと別売りと書く説明書がある",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "日本の公式ストアの一覧になく、米国でも在庫なし、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "2.4GHz のゲーム音と Bluetooth のスマホの音を同時に聞ける",
+  "note_ja": "公式の在庫がなく、手に入りにくい",
+  "basis": "official",
+  "url": "https://www.logitechg.com/en-us/shop/p/g735-wireless-bluetooth-headset",
+  "sources": [
+   "https://www.logitechg.com/en-us/shop/p/g735-wireless-bluetooth-headset",
+   "https://www.logitech.com/assets/66194/3/g735-gaming-headset-qsg.pdf",
+   "https://gaming.logicool.co.jp/en-my/shop/p/g735-wireless-bluetooth-headset",
+   "https://www.logitech.com/en-us/discover/a/ps5-headsets",
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio"
+  ]
+ },
+ {
+  "id": "logitech-g-g333",
+  "name": "G333 ゲーミングイヤホン",
+  "brand": "Logicool G",
+  "q": "ロジクール G333 イヤホン",
+  "type": "ear",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35",
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "pc": "USB-C は付属の変換アダプター",
+   "ps5": "3.5mm をコントローラーの端子に挿す",
+   "xbox": "3.5mm をコントローラーの端子に挿す",
+   "switch": "3.5mm",
+   "mobile": "3.5mm か、付属の USB-C 変換アダプター"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "ケーブルの途中にマイクと音量ボタン",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm。USB-C 変換アダプター付属",
+  "pads_ja": "シリコンのイヤーチップ3サイズ",
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "ロジクール公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 5390,
+   "src": "ロジクール公式ストア、2026年12月(セール価格。通常7,590円)"
+  },
+  "point_ja": "イヤホン型。3.5mm でも USB-C でもつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://gaming.logicool.co.jp/ja-jp/shop/p/g333-gaming-earphones.981-000940",
+  "sources": [
+   "https://gaming.logicool.co.jp/ja-jp/shop/p/g333-gaming-earphones.981-000940",
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio"
+  ]
+ },
+ {
+  "id": "logitech-g-astro-a30-ps",
+  "name": "ASTRO A30(PlayStation版)",
+  "brand": "Logicool G",
+  "q": "ASTRO A30 headset PlayStation",
+  "type": "over",
+  "back": "closed",
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB レシーバー。別の機械用のレシーバーは別売り",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "この版の対応は PS5 と PC・Mac。もう一方のゲーム機は別売りのレシーバーが必要",
+   "switch": "公式は対応と書くが、つなぎかたの説明がない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "複数の機械の音を混ぜて、割合を変えられる",
+  "battery_h": 27,
+  "battery_note": "公式は「27時間以上」",
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "外しても内蔵マイクで話せる",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "日本の公式ストアの一覧にない。米国でも PS版は在庫なし、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "2.4GHz と Bluetooth の音を混ぜて聞ける",
+  "note_ja": "PS版と Xbox版がある。買う版をまちがえないこと",
+  "basis": "official",
+  "url": "https://www.logitechg.com/en-us/shop/p/a30",
+  "sources": [
+   "https://www.logitechg.com/en-us/shop/p/a30",
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio"
+  ]
+ },
+ {
+  "id": "logitech-g-astro-a30-xbox",
+  "name": "ASTRO A30(Xbox版)",
+  "brand": "Logicool G",
+  "q": "ASTRO A30 headset Xbox",
+  "type": "over",
+  "back": "closed",
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB レシーバー。別の機械用のレシーバーは別売り",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": null,
+   "xbox": [
+    "24g"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "この版の対応は Xbox Series X|S と PC・Mac。もう一方のゲーム機は別売りのレシーバーが必要",
+   "switch": "公式は対応と書くが、つなぎかたの説明がない"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "複数の機械の音を混ぜて、割合を変えられる",
+  "battery_h": 27,
+  "battery_note": "公式は「27時間以上」",
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "外しても内蔵マイクで話せる",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "日本の公式ストアの一覧にない。米国でも PS版は在庫なし、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "2.4GHz と Bluetooth の音を混ぜて聞ける",
+  "note_ja": "PS版と Xbox版がある。買う版をまちがえないこと",
+  "basis": "official",
+  "url": "https://www.logitechg.com/en-us/shop/p/a30",
+  "sources": [
+   "https://www.logitechg.com/en-us/shop/p/a30",
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio"
+  ]
+ },
+ {
+  "id": "logitech-g-astro-a40-tr-gen4",
+  "name": "ASTRO A40 TR(第4世代)",
+  "brand": "Logicool G",
+  "q": "ASTRO A40 TR ヘッドセット",
+  "type": "over",
+  "back": "open",
+  "weight": 369,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "3.5mm をコントローラーの端子に挿す",
+   "xbox": "3.5mm をコントローラーの端子に挿す",
+   "switch": "3.5mm"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 48,
+  "mic": "removable",
+  "mic_ja": "単一指向性。左右どちらにも付けられる",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": "MixAmp Pro TR とのセットもある",
+  "cable_ja": "着脱式。3.5mm 5極、PC用の2分岐付き",
+  "pads_ja": "別売りの Mod Kit で密閉型に変えられる",
+  "glasses_ja": null,
+  "release": 2019,
+  "status": "unknown",
+  "status_ja": "日本の公式ストアの一覧にない。海外の公式ページでは在庫あり、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "3.5mm の開放型。別売りの部品で密閉型に変えられる",
+  "note_ja": "開放型なので、音が外にもれ、周りの音も入る",
+  "basis": "official",
+  "url": "https://www.logitechg.com/en-za/shop/p/a40-tr-gen-4",
+  "sources": [
+   "https://www.logitechg.com/en-za/shop/p/a40-tr-gen-4",
+   "https://support.logi.com/hc/en-us/articles/15852902853783-Specification-A40-TR-Headset-Gen-4-PS4",
+   "https://gaming.logicool.co.jp/ja-jp/shop/c/gaming-headsets-audio"
+  ]
+ },
+ {
+  "id": "audeze-penrose",
+  "name": "Penrose(PlayStation版)",
+  "brand": "Audeze",
+  "q": "Audeze Penrose",
+  "type": "over",
+  "back": null,
+  "weight": 320,
+  "weight_ja": "電池込み",
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB レシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "Xbox には Penrose X(別の版)が必要",
+   "ps5": "USB レシーバーを本体に挿す"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHz と Bluetooth を同時につなげる",
+  "battery_h": 15,
+  "battery_note": null,
+  "charge_ja": "4〜5時間で満充電",
+  "driver_mm": 100,
+  "driver": "planar",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm、充電用 USB-A→C",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "公式サイトに「販売終了の旧製品」とある、2026年12月",
+  "successor": "audeze-maxwell-ps",
+  "jp": null,
+  "price": null,
+  "point_ja": "平面駆動の100mm。2.4GHz と Bluetooth を同時につなげる",
+  "note_ja": "販売は終わっている",
+  "basis": "official",
+  "url": "https://www.audeze.com/products/penrose-wireless-planar-magnetic-headset",
+  "sources": [
+   "https://www.audeze.com/products/penrose-wireless-planar-magnetic-headset"
+  ]
+ },
+ {
+  "id": "audeze-penrose-x",
+  "name": "Penrose X(Xbox版)",
+  "brand": "Audeze",
+  "q": "Audeze Penrose X",
+  "type": "over",
+  "back": null,
+  "weight": 320,
+  "weight_ja": "電池込み",
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB レシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [],
+   "xbox": [
+    "24g"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "PS5 には Penrose(別の版)が必要",
+   "xbox": "USB レシーバーを本体に挿す"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHz と Bluetooth を同時につなげる",
+  "battery_h": 15,
+  "battery_note": null,
+  "charge_ja": "4〜5時間で満充電",
+  "driver_mm": 100,
+  "driver": "planar",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm、充電用 USB-A→C",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "公式サイトに「販売終了の旧製品」とある、2026年12月",
+  "successor": "audeze-maxwell-xbox",
+  "jp": null,
+  "price": null,
+  "point_ja": "平面駆動の100mm。2.4GHz と Bluetooth を同時につなげる",
+  "note_ja": "販売は終わっている",
+  "basis": "official",
+  "url": "https://www.audeze.com/products/penrose-wireless-planar-magnetic-headset",
+  "sources": [
+   "https://www.audeze.com/products/penrose-wireless-planar-magnetic-headset"
+  ]
+ },
+ {
+  "id": "audeze-mobius",
+  "name": "Mobius",
+  "brand": "Audeze",
+  "q": "Audeze Mobius",
+  "type": "over",
+  "back": null,
+  "weight": 350,
+  "weight_ja": "電池込み",
+  "connect": [
+   "usb",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "公式は「ゲーム機によっては3.5mm だけ」と書く",
+   "xbox": "公式は「ゲーム機によっては3.5mm だけ」と書く",
+   "switch": "公式は「ゲーム機によっては3.5mm だけ」と書く"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 100,
+  "driver": "planar",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": "頭の動きに音が付いてくるヘッドトラッキングを本体に内蔵",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "USB-C、USB-A、3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "公式サイトに「販売終了の旧製品」とある、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "頭の向きに合わせて音の位置が変わる機能を内蔵",
+  "note_ja": "販売は終わっている。2.4GHz の無線はない",
+  "basis": "official",
+  "url": "https://www.audeze.com/products/mobius",
+  "sources": [
+   "https://www.audeze.com/products/mobius",
+   "https://support.audeze.com/hc/en-us/articles/11454018172173-Maxwell-FAQs"
+  ]
+ },
+ {
+  "id": "beyerdynamic-mmx-130-wireless",
+  "name": "MMX 130 wireless",
+  "brand": "beyerdynamic",
+  "q": "beyerdynamic MMX 130 wireless",
+  "type": "over",
+  "back": "open",
+  "weight": 265,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "USB-C",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "販売店の対応表に Xbox はない",
+   "switch": "販売店の対応表に載るが、つなぎかたの説明がない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 80,
+  "battery_note": "「80時間以上」",
+  "charge_ja": "充電しながら使える",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "コンデンサー、カーディオイド",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式 1.8m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "海外で販売中。日本の公式サイトの一覧にはない、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "開放型のワイヤレス。265g で80時間使える",
+  "note_ja": "開放型なので、音が外にもれ、周りの音も入る。日本では未発売",
+  "basis": "dealer",
+  "url": "https://blog-na.beyerdynamic.com/comparison-mmx-serie/",
+  "sources": [
+   "https://blog-na.beyerdynamic.com/comparison-mmx-serie/",
+   "https://www.caseking.de/en/beyerdynamic-mmx-130-black-wireless-gaming-headset/GAPL-1636.html",
+   "https://beyerdynamic.co.jp/product_category/h-application-gaming/"
+  ]
+ },
+ {
+  "id": "audio-technica-ath-g1",
+  "name": "ATH-G1",
+  "brand": "オーディオテクニカ",
+  "q": "ATH-G1 オーディオテクニカ ヘッドセット",
+  "type": "over",
+  "back": "closed",
+  "weight": 250,
+  "weight_ja": "コードとマイクを除く。マイク込みは257g",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "3.5mm をコントローラーの端子に挿す",
+   "xbox": "公式の対応表は Xbox One まで",
+   "switch": "公式の対応機種に Switch の名前はない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 45,
+  "driver": "dynamic",
+  "ohm": 45,
+  "mic": "removable",
+  "mic_ja": "ハイパーカーディオイド",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "2.0m、3.5mm 4極。PC用の2分岐付き",
+  "pads_ja": "交換できる(別売り)",
+  "glasses_ja": null,
+  "release": 2019,
+  "status": "unknown",
+  "status_ja": "公式サイトに掲載。販売状況は読み取れず、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "密閉型で250g。2.0m の3.5mm ケーブル",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.audio-technica.co.jp/product/ATH-G1",
+  "sources": [
+   "https://www.audio-technica.co.jp/product/ATH-G1"
+  ]
+ }
+]

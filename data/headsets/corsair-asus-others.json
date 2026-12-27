@@ -1,0 +1,5310 @@
+[
+ {
+  "id": "corsair-hs80-v2-max-wireless",
+  "name": "HS80 v2 MAX WIRELESS",
+  "brand": "Corsair",
+  "q": "Corsair HS80 v2 MAX",
+  "type": "over",
+  "back": null,
+  "weight": 370,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "対応機種に Xbox の記載がない",
+   "ps5": "USB レシーバーを本体に差す",
+   "switch": "USB レシーバーを差して 2.4GHz でつなぐ"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音を聞きながら、スマホの通話や音楽も同時に鳴らせる",
+  "battery_h": 110,
+  "battery_note": "LED を消し、音量50%のとき。LED 点灯では65時間。Bluetooth は130時間(点灯80時間)",
+  "charge_ja": "15分の充電で6時間。充電しながら無線で使える",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート。取り外せない",
+  "anc": null,
+  "surround_ja": "Dolby Atmos(PC だけ。Dolby Access アプリが必要)",
+  "soft_ja": "iCUE(PC)。EQ、LED、NVIDIA Broadcast の設定",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB ケーブル 1.8m が付属",
+  "pads_ja": "形状記憶フォーム、布張り",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式ストア(米国)で在庫あり、2026年12月。国内は11月27日発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 33980,
+   "src": "発売時の市場想定価格(価格.com ニュース、2026年11月)"
+  },
+  "point_ja": "電池が最大110時間。2.4GHz と Bluetooth を同時に聞ける",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011414-ww/hs80-v2-max-wireless-gaming-headset-ca-9011414-ww",
+  "sources": [
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011414-ww/hs80-v2-max-wireless-gaming-headset-ca-9011414-ww",
+   "https://www.corsair.com/newsroom/press-release/corsair-launches-the-hs80-v2-max-wireless-gaming-headset-engineered-for-competitive-gamers-and-built-to-win",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=160557/"
+  ]
+ },
+ {
+  "id": "corsair-hs35-v3-wireless",
+  "name": "HS35 v3 WIRELESS",
+  "brand": "Corsair",
+  "q": "Corsair HS35 v3 WIRELESS",
+  "type": "over",
+  "back": null,
+  "weight": 250,
+  "weight_ja": "米国公式の値。日本の発表は有線版と共通で230g と書いている",
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "USB レシーバー。USB-A と USB-C のどちらにも差せる",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [
+    "24g",
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "mobile": [
+    "24g",
+    "bt",
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "対応機種に Xbox の記載がない",
+   "ps5": "Bluetooth では使えない",
+   "switch": "初代 Switch はレシーバーを本体の USB-C に差すときだけ(ドックでは使えない)。Switch 2 は両方で使える"
+  },
+  "simul": [],
+  "simul_ja": "ボタンで切り替え。2.4GHz と Bluetooth は同時につながらない",
+  "battery_h": 30,
+  "battery_note": "2.4GHz、音量50%のとき。Bluetooth は最大32時間",
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "無指向性",
+  "anc": null,
+  "surround_ja": "Dolby Atmos(PC だけ。Dolby Access アプリが必要)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "USB ケーブル 1.8m(充電と有線接続を兼ねる)",
+  "pads_ja": "布張り",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式ストア(米国)で在庫あり、2026年12月。国内は7月発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 9973,
+   "src": "価格.com の最安価格、2026年11月"
+  },
+  "point_ja": "1万円前後で 2.4GHz・Bluetooth・USB の3通りにつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011401-ww/hs35-v3-wireless-gaming-headset-carbon-ca-9011401-ww",
+  "sources": [
+   "https://www.corsair.com/hs35-v3-wireless",
+   "https://www.corsair.com/us/en/explorer/gamer/headsets/hs35-v3-wireless/",
+   "https://www.gdm.or.jp/pressrelease/2026/0622/640337",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=157090/",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=694"
+  ]
+ },
+ {
+  "id": "corsair-hs35-v3",
+  "name": "HS35 v3",
+  "brand": "Corsair",
+  "q": "Corsair HS35 v3 有線",
+  "type": "over",
+  "back": null,
+  "weight": 230,
+  "weight_ja": "発表資料の値。米国の製品ページの FAQ では250g",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "コントローラーの 3.5mm 端子に差す。機種により別売りの Microsoft 製アダプターが必要",
+   "mobile": "3.5mm 端子のある機種だけ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "fixed",
+  "mic_ja": "無指向性。取り外せない",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.8m、3.5mm",
+  "pads_ja": "布張り",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式ストア(米国)で在庫あり、2026年12月。国内は6月26日発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 5980,
+   "src": "価格.com の最安価格、2026年11月"
+  },
+  "point_ja": "230g の有線。3.5mm でほとんどの機械につながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011399-ww/hs35-v3-gaming-headset-carbon-ca-9011399-ww",
+  "sources": [
+   "https://www.corsair.com/hs35-v3",
+   "https://www.corsair.com/newsroom/press-release/corsair-expands-its-gaming-ecosystem-at-computex-2026-with-advanced-hall-effect-technology-stream-deck-integrated-performance-and-all-day-audio?amp=1",
+   "https://www.gdm.or.jp/pressrelease/2026/0622/640337",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=694"
+  ]
+ },
+ {
+  "id": "corsair-hs35-surround-v2",
+  "name": "HS35 SURROUND v2",
+  "brand": "Corsair",
+  "q": "Corsair HS35 SURROUND v2",
+  "type": "over",
+  "back": null,
+  "weight": 252,
+  "weight_ja": "国内発表の値。米国公式は250g",
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "付属の USB アダプターを使うとサラウンドが使える",
+   "xbox": "コントローラーの 3.5mm 端子に差す。端子がない古い型は別売りアダプターが必要",
+   "ps5": "コントローラーの 3.5mm 端子に差す"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "fixed",
+  "mic_ja": "無指向性。取り外せない。本体のボタンでミュート",
+  "anc": null,
+  "surround_ja": "Dolby Audio 7.1(付属の USB アダプターを PC・Mac につないだときだけ)",
+  "soft_ja": "iCUE(PC)",
+  "dac_ja": "USB アダプター付属",
+  "cable_ja": "1.8m、3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "公式ストア(米国)で在庫あり、2026年12月",
+  "successor": "corsair-hs35-v3",
+  "jp": "official",
+  "price": {
+   "yen": 5073,
+   "src": "価格.com の最安価格、2026年11月"
+  },
+  "point_ja": "3.5mm と USB アダプターの両方が付き、PC ではサラウンドも使える",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011386-na/hs35-surround-v2-multiplatform-gaming-headset-ca-9011386-na",
+  "sources": [
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011386-na/hs35-surround-v2-multiplatform-gaming-headset-ca-9011386-na",
+   "https://www.corsair.com/us/en/explorer/gamer/headsets/corsair-hs35-surround-v2-and-hs35-v2-everything-you-need-to-know/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=139758/",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=694"
+  ]
+ },
+ {
+  "id": "corsair-hs35-v2",
+  "name": "HS35 v2",
+  "brand": "Corsair",
+  "q": "Corsair HS35 v2",
+  "type": "over",
+  "back": null,
+  "weight": 250,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "コントローラーの 3.5mm 端子に差す。端子がない古い型は別売りアダプターが必要",
+   "ps5": "コントローラーの 3.5mm 端子に差す"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "fixed",
+  "mic_ja": "無指向性。取り外せない",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.8m、3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式ストア(米国)で在庫あり、2026年12月。後継の v3 が出ている",
+  "successor": "corsair-hs35-v3",
+  "jp": null,
+  "price": null,
+  "point_ja": "3.5mm だけの安い有線モデル",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011384-na/hs35-v2-multiplatform-gaming-headset-red-ca-9011384-na",
+  "sources": [
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011384-na/hs35-v2-multiplatform-gaming-headset-red-ca-9011384-na",
+   "https://www.corsair.com/us/en/explorer/gamer/headsets/corsair-hs35-surround-v2-and-hs35-v2-everything-you-need-to-know/"
+  ]
+ },
+ {
+  "id": "corsair-void-wireless-v2",
+  "name": "VOID WIRELESS v2",
+  "brand": "Corsair",
+  "q": "Corsair VOID WIRELESS v2",
+  "type": "over",
+  "back": null,
+  "weight": 303,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-A のレシーバー",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "対応機種に Xbox の記載がない",
+   "ps5": "USB レシーバーを本体に差す",
+   "switch": "米国の宣伝文には Switch もあるが、仕様表と日本の発表にはない"
+  },
+  "simul": [],
+  "simul_ja": "ボタンで切り替え。2.4GHz で遊ぶ間、スマホからは通話だけ受けられる",
+  "battery_h": 70,
+  "battery_note": "2.4GHz、LED オフ。Bluetooth は130時間",
+  "charge_ja": "15分の充電で6時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。取り外せない",
+  "anc": null,
+  "surround_ja": "Dolby Atmos(PC)",
+  "soft_ja": "iCUE(PC)。EQ、LED、SoundID",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB ケーブルが付属",
+  "pads_ja": "形状記憶フォーム、マイクロファイバーの布",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "国内代理店が2026年5月に新色を発売。米国公式で在庫あり、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 15800,
+   "src": "価格.com の最安価格、2026年11月"
+  },
+  "point_ja": "303g で電池70時間。スマホにも Bluetooth でつながる",
+  "note_ja": "USB-C は充電だけ。USB ケーブルで音は出ない",
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011379-ww/void-wireless-v2-gaming-headset-carbon-ca-9011379-ww",
+  "sources": [
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011393-ww/void-wireless-v2-gaming-headset-dual-tone-ca-9011393-ww",
+   "https://www.corsair.com/us/en/explorer/gamer/headsets/void-wireless-v2/",
+   "https://www.corsair.com/us/ja/explorer/gamer/headsets/corsair-void-v2-max-vs-void-v2-wireless-whats-the-difference/",
+   "https://www.gdm.or.jp/pressrelease/2026/0427/632521",
+   "https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support",
+   "https://www.4gamer.net/games/142/G014279/20250418013/",
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011379-ww/void-wireless-v2-gaming-headset-carbon-ca-9011379-ww",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=694"
+  ]
+ },
+ {
+  "id": "corsair-void-v2-max-wireless",
+  "name": "VOID v2 MAX WIRELESS",
+  "brand": "Corsair",
+  "q": "Corsair VOID v2 MAX",
+  "type": "over",
+  "back": null,
+  "weight": 303,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-A のレシーバー",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "bt"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "別売りの Xbox 版が必要",
+   "switch": "Bluetooth でつなぐ。レシーバーは Switch に対応しない",
+   "ps5": "USB レシーバーを本体に差す"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音とスマホの音が自動で混ざって聞こえる",
+  "battery_h": 70,
+  "battery_note": "2.4GHz、LED オフ。Bluetooth は130時間",
+  "charge_ja": "15分の充電で6時間。充電しながら使える",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート。取り外せない",
+  "anc": null,
+  "surround_ja": "Dolby Atmos(PC)",
+  "soft_ja": "iCUE(PC)。EQ、LED、SoundID",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB ケーブル 0.5m が付属",
+  "pads_ja": "形状記憶フォーム、マイクロファイバーの布",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式ストア(米国)で在庫あり、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 19980,
+   "src": "発売時の市場想定価格(4Gamer、2025年9月)"
+  },
+  "point_ja": "303g で 2.4GHz と Bluetooth を同時に聞ける",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011388-ww/void-v2-max-wireless-gaming-headset-carbon-ca-9011388-ww",
+  "sources": [
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011388-ww/void-v2-max-wireless-gaming-headset-carbon-ca-9011388-ww",
+   "https://www.corsair.com/us/ja/explorer/gamer/headsets/corsair-void-v2-max-vs-void-v2-wireless-whats-the-difference/",
+   "https://www.4gamer.net/games/142/G014279/20250924054/",
+   "https://www.corsair.com/us/en/explorer/gamer/headsets/void-max-wireless-v2/"
+  ]
+ },
+ {
+  "id": "corsair-void-v2-max-wireless-xbox",
+  "name": "VOID v2 MAX WIRELESS for Xbox",
+  "brand": "Corsair",
+  "q": "Corsair VOID v2 MAX Xbox",
+  "type": "over",
+  "back": null,
+  "weight": 303,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-A のレシーバー",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "USB レシーバーを本体に差す"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "Xbox の音を聞きながらスマホの通話や音楽も同時に鳴らせる",
+  "battery_h": 70,
+  "battery_note": "2.4GHz、LED オフ。Bluetooth は130時間",
+  "charge_ja": "15分の充電で6時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。取り外せない",
+  "anc": null,
+  "surround_ja": "Dolby Atmos",
+  "soft_ja": "iCUE(PC)",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB ケーブル 0.5m が付属",
+  "pads_ja": "形状記憶フォーム、布張り",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式ストア(米国)で販売中、2026年",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "1つのレシーバーで Xbox・PS5・PC につながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011381-ww/void-v2-max-wireless-gaming-headset-for-xbox-carbon-ca-9011381-ww",
+  "sources": [
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011381-ww/void-v2-max-wireless-gaming-headset-for-xbox-carbon-ca-9011381-ww",
+   "https://www.corsair.com/jp/ja/explorer/gamer/headsets/whats-new-in-xbox-headsets/"
+  ]
+ },
+ {
+  "id": "corsair-hs80-max-wireless",
+  "name": "HS80 MAX WIRELESS",
+  "brand": "Corsair",
+  "q": "Corsair HS80 MAX",
+  "type": "over",
+  "back": null,
+  "weight": 352,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "別売りの Xbox 版が必要",
+   "switch": "日本の製品ページは Switch も対応に挙げるが、つなぎかたの説明がない"
+  },
+  "simul": null,
+  "simul_ja": "製品ページは「ボタンで切り替え」とだけ書き、同時に鳴るとは書いていない",
+  "battery_h": 65,
+  "battery_note": "LED オフ。点灯では24時間。Bluetooth は130時間",
+  "charge_ja": "充電用 USB ケーブル付属",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート。取り外せない",
+  "anc": null,
+  "surround_ja": "Dolby Atmos(PC)",
+  "soft_ja": "iCUE(PC)",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB ケーブル 1.8m が付属",
+  "pads_ja": "形状記憶フォーム、布張り",
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "公式サイト(日本)に掲載、2026年12月。後継の v2 が出ている",
+  "successor": "corsair-hs80-v2-max-wireless",
+  "jp": "official",
+  "price": {
+   "yen": 18973,
+   "src": "価格.com の最安価格、2026年11月"
+  },
+  "point_ja": "LED を消せば電池65時間。Bluetooth でスマホにもつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/jp/ja/p/gaming-headsets/ca-9011295-ap/hs80-max-wireless-gaming-headset-steel-gray-ap-ca-9011295-ap",
+  "sources": [
+   "https://www.corsair.com/jp/ja/p/gaming-headsets/ca-9011295-ap/hs80-max-wireless-gaming-headset-steel-gray-ap-ca-9011295-ap",
+   "https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support",
+   "https://www.corsair.com/us/en/explorer/gamer/headsets/corsair-hs80-max-everything-you-need-to-know/",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=694",
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011295-na/hs80-max-wireless-gaming-headset-steel-gray-ca-9011295-na"
+  ]
+ },
+ {
+  "id": "corsair-hs80-max-wireless-xbox",
+  "name": "HS80 MAX WIRELESS for Xbox",
+  "brand": "Corsair",
+  "q": "Corsair HS80 MAX Xbox",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-A のレシーバー",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "USB レシーバーを本体に差す"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音とスマホの音を同時に鳴らせる",
+  "battery_h": 65,
+  "battery_note": "2.4GHz。Bluetooth は130時間",
+  "charge_ja": "15分の充電で6時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性",
+  "anc": null,
+  "surround_ja": "Dolby Atmos",
+  "soft_ja": "iCUE(PC)",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式ストア(米国)で在庫あり、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "1つのレシーバーで Xbox・PS5・PC につながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011387-ww/hs80-max-premium-wireless-gaming-headset-for-xbox-with-spatial-audio-ca-9011387-ww",
+  "sources": [
+   "https://www.corsair.com/jp/ja/explorer/gamer/headsets/whats-new-in-xbox-headsets/",
+   "https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support",
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011387-ww/hs80-max-premium-wireless-gaming-headset-for-xbox-with-spatial-audio-ca-9011387-ww"
+  ]
+ },
+ {
+  "id": "corsair-hs80-rgb-wireless",
+  "name": "HS80 RGB WIRELESS",
+  "brand": "Corsair",
+  "q": "Corsair HS80 RGB WIRELESS",
+  "type": "over",
+  "back": null,
+  "weight": 367,
+  "weight_ja": "国内販売店の仕様欄の値",
+  "connect": [
+   "24g",
+   "usb"
+  ],
+  "dongle_ja": "USB レシーバー。1個に対応機器を3台までつなげる",
+  "plat": {
+   "pc": [
+    "24g",
+    "usb"
+   ],
+   "ps5": [
+    "24g",
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": {
+   "xbox": "公式の対応表に載っていない",
+   "switch": "公式の対応表に載っていない",
+   "mobile": "Bluetooth がない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 20,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。取り外せない",
+  "anc": null,
+  "surround_ja": "Dolby Atmos(PC だけ)",
+  "soft_ja": "iCUE(PC)",
+  "dac_ja": null,
+  "cable_ja": "USB ケーブル 1.8m(充電と有線接続)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "current",
+  "status_ja": "公式ストア(日本)で在庫あり、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 16980,
+   "src": "コルセア公式ストア、2026年(通常21,480円)"
+  },
+  "point_ja": "USB ケーブルでも使え、充電が切れても遊べる",
+  "note_ja": "Bluetooth と 3.5mm はない",
+  "basis": "official",
+  "url": "https://www.corsair.com/jp/ja/p/gaming-headsets/ca-9011235-ap/hs80-rgb-wireless-premium-gaming-headset-with-spatial-audio-carbon-ap-ca-9011235-ap",
+  "sources": [
+   "https://www.corsair.com/jp/ja/p/gaming-headsets/ca-9011235-ap/hs80-rgb-wireless-premium-gaming-headset-with-spatial-audio-carbon-ap-ca-9011235-ap",
+   "https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support",
+   "https://www.ark-pc.co.jp/i/50288542/"
+  ]
+ },
+ {
+  "id": "corsair-hs80-rgb-usb",
+  "name": "HS80 RGB USB",
+  "brand": "Corsair",
+  "q": "Corsair HS80 RGB USB",
+  "type": "over",
+  "back": null,
+  "weight": 373,
+  "weight_ja": "価格.com の仕様欄の値",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [],
+   "xbox": [],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": {
+   "ps5": "公式の対応表は PC だけ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート。取り外せない",
+  "anc": null,
+  "surround_ja": "Dolby Audio 7.1(PC)",
+  "soft_ja": "iCUE(PC)",
+  "dac_ja": null,
+  "cable_ja": "1.8m、USB",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 11980,
+   "src": "価格.com の最安価格、2026年11月"
+  },
+  "point_ja": "PC 専用。USB ケーブル1本でつなぐ",
+  "note_ja": "公式の対応機種は PC だけ",
+  "basis": "official",
+  "url": "https://www.corsair.com/jp/ja/p/gaming-headsets/ca-9011238-ap/hs80-rgb-usb-wired-gaming-headset-white-ap-ca-9011238-ap",
+  "sources": [
+   "https://www.corsair.com/jp/ja/p/gaming-headsets/ca-9011238-ap/hs80-rgb-usb-wired-gaming-headset-white-ap-ca-9011238-ap",
+   "https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=694",
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011237-na/hs80-rgb-usb-wired-gaming-headset-carbon-ca-9011237-na"
+  ]
+ },
+ {
+  "id": "corsair-hs55-surround-v2",
+  "name": "HS55 SURROUND v2",
+  "brand": "Corsair",
+  "q": "Corsair HS55 SURROUND v2",
+  "type": "over",
+  "back": null,
+  "weight": 273,
+  "weight_ja": null,
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "付属の USB アダプターを使うとサラウンドが使える",
+   "xbox": "コントローラーの 3.5mm 端子に差す。端子がない古い型は別売りアダプターが必要",
+   "ps5": "コントローラーの 3.5mm 端子に差す"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート。取り外せない",
+  "anc": null,
+  "surround_ja": "Dolby Audio 7.1(付属の USB アダプターと iCUE を使う PC・Mac だけ)",
+  "soft_ja": "iCUE(PC)",
+  "dac_ja": "USB サラウンドアダプター付属",
+  "cable_ja": "1.8m、3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式ストア(米国)で在庫あり、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "3.5mm と USB アダプターの両方でつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011389-ww/hs55-surround-v2-wired-gaming-headset-carbon-ca-9011389-ww",
+  "sources": [
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011389-ww/hs55-surround-v2-wired-gaming-headset-carbon-ca-9011389-ww"
+  ]
+ },
+ {
+  "id": "corsair-hs55-surround",
+  "name": "HS55 SURROUND",
+  "brand": "Corsair",
+  "q": "Corsair HS55 SURROUND",
+  "type": "over",
+  "back": null,
+  "weight": 273,
+  "weight_ja": null,
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "付属の USB アダプターを使うとサラウンドが使える",
+   "xbox": "コントローラーの 3.5mm 端子に差す。端子がない古い型は別売りアダプターが必要",
+   "switch": "3.5mm でつなぐ。メーカーは Switch の 3.5mm 端子ではマイクが使えないと案内",
+   "ps5": "コントローラーの 3.5mm 端子に差す"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート。取り外せない",
+  "anc": null,
+  "surround_ja": "Dolby Audio 7.1(付属の USB アダプターと iCUE を使う PC・Mac だけ)",
+  "soft_ja": "iCUE(PC)",
+  "dac_ja": "USB サラウンドアダプター付属",
+  "cable_ja": "1.8m、3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": "corsair-hs55-surround-v2",
+  "jp": "official",
+  "price": {
+   "yen": 8980,
+   "src": "発売時(PC Watch、2022年5月)"
+  },
+  "point_ja": "3.5mm と USB アダプターの両方でつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/ww/en/p/gaming-headsets/ca-9011266-ap/hs55-surround-wired-gaming-headset-white-ap-ca-9011266-ap",
+  "sources": [
+   "https://www.corsair.com/ww/en/p/gaming-headsets/ca-9011266-ap/hs55-surround-wired-gaming-headset-white-ap-ca-9011266-ap",
+   "https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support",
+   "https://pc.watch.impress.co.jp/docs/news/1408912.html"
+  ]
+ },
+ {
+  "id": "corsair-hs55-stereo",
+  "name": "HS55 STEREO",
+  "brand": "Corsair",
+  "q": "Corsair HS55 STEREO",
+  "type": "over",
+  "back": null,
+  "weight": 273,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "コントローラーの 3.5mm 端子に差す。端子がない古い型は別売りアダプターが必要",
+   "switch": "3.5mm でつなぐ。メーカーは Switch の 3.5mm 端子ではマイクが使えないと案内",
+   "ps5": "コントローラーの 3.5mm 端子に差す"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート。取り外せない",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.8m、3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 7391,
+   "src": "価格.com の最安価格、2026年11月"
+  },
+  "point_ja": "3.5mm だけのシンプルな有線モデル",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011260-na/hs55-stereo-wired-gaming-headset-carbon-ca-9011260-na",
+  "sources": [
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011260-na/hs55-stereo-wired-gaming-headset-carbon-ca-9011260-na",
+   "https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support",
+   "https://pc.watch.impress.co.jp/docs/news/1408912.html",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=694"
+  ]
+ },
+ {
+  "id": "corsair-hs55-wireless",
+  "name": "HS55 WIRELESS",
+  "brand": "Corsair",
+  "q": "Corsair HS55 WIRELESS",
+  "type": "over",
+  "back": null,
+  "weight": 266,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式の対応表に載っていない",
+   "switch": "公式の対応表に載っていない"
+  },
+  "simul": null,
+  "simul_ja": "2.4GHz と Bluetooth をボタンで切り替え。同時に鳴るかは書いていない",
+  "battery_h": 24,
+  "battery_note": "2.4GHz。Bluetooth は37時間",
+  "charge_ja": "15分の充電で6時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート",
+  "anc": null,
+  "surround_ja": "Dolby Audio 7.1(iCUE を入れた PC・Mac だけ)",
+  "soft_ja": "iCUE(PC)",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB ケーブル 1.8m が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 9800,
+   "src": "価格.com の最安価格、2026年11月"
+  },
+  "point_ja": "266g の無線。Bluetooth でスマホにもつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/uk/en/p/gaming-headsets/ca-9011280-eu/hs55-wireless-gaming-headset-carbon-ca-9011280-eu",
+  "sources": [
+   "https://www.corsair.com/us/en/p/revival-series/ca-9011280-na-rv/hs55-wireless-gaming-headset-carbon-revival-series-ca-9011280-na-rv",
+   "https://www.corsair.com/newsroom/press-release/play-to-your-own-beat-corsair-launches-new-hs65-and-hs55-wireless-gaming-headsets",
+   "https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=694"
+  ]
+ },
+ {
+  "id": "corsair-hs55-wireless-core",
+  "name": "HS55 WIRELESS CORE",
+  "brand": "Corsair",
+  "q": "Corsair HS55 WIRELESS CORE",
+  "type": "over",
+  "back": null,
+  "weight": 266,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式の対応表に載っていない",
+   "switch": "公式の対応表に載っていない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 24,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート。取り外せない",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "iCUE(PC)",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB ケーブル 1.8m が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "266g の無線。HS55 WIRELESS からサラウンドを省いた版",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011290-na/hs55-wireless-core-gaming-headset-ca-9011290-na",
+  "sources": [
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011290-na/hs55-wireless-core-gaming-headset-ca-9011290-na",
+   "https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support",
+   "https://www.gdm.or.jp/pressrelease/2022/0921/456576"
+  ]
+ },
+ {
+  "id": "corsair-hs65-wireless",
+  "name": "HS65 WIRELESS",
+  "brand": "Corsair",
+  "q": "Corsair HS65 WIRELESS",
+  "type": "over",
+  "back": null,
+  "weight": 275,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式の対応表に載っていない",
+   "switch": "公式の対応表に載っていない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 24,
+  "battery_note": "2.4GHz。Bluetooth は37時間",
+  "charge_ja": "15分の充電で6時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート。取り外せない",
+  "anc": null,
+  "surround_ja": "Dolby Audio 7.1(iCUE を入れた PC・Mac だけ)",
+  "soft_ja": "iCUE(PC)。SoundID で好みの音に合わせられる",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB ケーブル 1.8m が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "公式ストア(米国)で在庫あり、2026年12月。価格.com にも国内の販売店が載っている",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 16980,
+   "src": "価格.com の最安価格、2026年11月"
+  },
+  "point_ja": "275g の無線。Bluetooth でスマホにもつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011286-na2/hs65-wireless-gaming-headset-white-ca-9011286-na2",
+  "sources": [
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011286-na2/hs65-wireless-gaming-headset-white-ca-9011286-na2",
+   "https://www.corsair.com/newsroom/press-release/play-to-your-own-beat-corsair-launches-new-hs65-and-hs55-wireless-gaming-headsets",
+   "https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support",
+   "https://www.ark-pc.co.jp/i/50285008/",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=694"
+  ]
+ },
+ {
+  "id": "corsair-hs65-surround",
+  "name": "HS65 SURROUND",
+  "brand": "Corsair",
+  "q": "Corsair HS65 SURROUND",
+  "type": "over",
+  "back": null,
+  "weight": 282,
+  "weight_ja": null,
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "付属の USB アダプターを使うとサラウンドが使える",
+   "xbox": "コントローラーの 3.5mm 端子に差す。端子がない古い型は別売りアダプターが必要",
+   "switch": "3.5mm でつなぐ。メーカーは Switch の 3.5mm 端子ではマイクが使えないと案内",
+   "ps5": "コントローラーの 3.5mm 端子に差す"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "無指向性。跳ね上げるとミュート。取り外せない",
+  "anc": null,
+  "surround_ja": "Dolby Audio 7.1(付属の USB アダプターと iCUE を使う PC・Mac だけ)",
+  "soft_ja": "iCUE(PC)。SoundID で好みの音に合わせられる",
+  "dac_ja": "USB サラウンドアダプター付属",
+  "cable_ja": "1.8m、3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 8527,
+   "src": "価格.com の最安価格、2026年11月"
+  },
+  "point_ja": "3.5mm と USB アダプターの両方でつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/jp/ja/p/gaming-headsets/ca-9011271-ap/hs65-surround-wired-gaming-headset-white-ap-ca-9011271-ap",
+  "sources": [
+   "https://www.corsair.com/jp/ja/p/gaming-headsets/ca-9011271-ap/hs65-surround-wired-gaming-headset-white-ap-ca-9011271-ap",
+   "https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=694"
+  ]
+ },
+ {
+  "id": "corsair-virtuoso-max-wireless",
+  "name": "VIRTUOSO MAX WIRELESS",
+  "brand": "Corsair",
+  "q": "Corsair VIRTUOSO MAX",
+  "type": "over",
+  "back": null,
+  "weight": 417,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-A のレシーバー",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "別売りの Xbox 版が必要。FAQ に「有線なら使える」とあるが、公式の対応表には Xbox がない",
+   "switch": "製品ページに「有線で使える」とあるが、公式の対応表には Switch がない",
+   "ps5": "USB レシーバーを本体に差す"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音を聞きながらスマホの通話に出られる。音量も別々に変えられる",
+  "battery_h": 60,
+  "battery_note": "2.4GHz、LED オフ。点灯では30時間。Bluetooth は130時間",
+  "charge_ja": "15分の充電で6時間。充電しながら使える",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "無指向性",
+  "anc": true,
+  "surround_ja": "Dolby Atmos(PC。Dolby Access アプリが必要)",
+  "soft_ja": "iCUE(PC)。EQ、SoundID、サイドトーン",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C ケーブル 1.8m が付属",
+  "pads_ja": "形状記憶フォーム",
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "公式ストア(米国)で在庫あり、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 46979,
+   "src": "価格.com の最安価格、2026年11月"
+  },
+  "point_ja": "ノイズキャンセリングと、2.4GHz+Bluetooth の同時再生",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011372-ww/virtuoso-max-wireless-gaming-headset-carbon-ca-9011372-ww",
+  "sources": [
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011372-ww/virtuoso-max-wireless-gaming-headset-carbon-ca-9011372-ww",
+   "https://www.corsair.com/us/en/explorer/gamer/headsets/virtuoso-max/",
+   "https://www.phileweb.com/news/d-av/202411/21/61566.html",
+   "https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=694",
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011373-ww/virtuoso-max-wireless-gaming-headset-silver-ca-9011373-ww"
+  ]
+ },
+ {
+  "id": "corsair-virtuoso-max-wireless-xbox",
+  "name": "VIRTUOSO MAX WIRELESS for Xbox",
+  "brand": "Corsair",
+  "q": "Corsair VIRTUOSO MAX Xbox",
+  "type": "over",
+  "back": null,
+  "weight": 412,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "24g"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "USB レシーバーを本体に差す"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "Xbox の音を聞きながらスマホの通話に出られる",
+  "battery_h": 60,
+  "battery_note": "LED オフ。点灯では30時間",
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "無指向性",
+  "anc": true,
+  "surround_ja": "Dolby Atmos",
+  "soft_ja": "iCUE(PC)",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB ケーブル 1.8m が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式ストア(米国)で販売中、2026年",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "1つのレシーバーで Xbox・PS5・PC につながり、ノイズキャンセリング付き",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011374-ww/virtuoso-max-wireless-for-xbox-gaming-headset-carbon-ca-9011374-ww",
+  "sources": [
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011374-ww/virtuoso-max-wireless-for-xbox-gaming-headset-carbon-ca-9011374-ww",
+   "https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support"
+  ]
+ },
+ {
+  "id": "corsair-virtuoso-pro",
+  "name": "VIRTUOSO PRO",
+  "brand": "Corsair",
+  "q": "Corsair VIRTUOSO PRO",
+  "type": "over",
+  "back": "open",
+  "weight": 338,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "コントローラーの 3.5mm 端子に差す。端子がない古い型は別売りアダプターが必要",
+   "switch": "3.5mm でつなぐ。メーカーは Switch の 3.5mm 端子ではマイクが使えないと案内",
+   "ps5": "コントローラーの 3.5mm 端子に差す"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性。マイク付きケーブルと、マイクなしケーブルを差し替える",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式 1.8m。3.5mm 4極、PC 用の2分岐付き。4.4mm は別売り",
+  "pads_ja": "形状記憶フォーム",
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "公式ストア(米国)で在庫あり、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 17914,
+   "src": "価格.com の最安価格、2026年11月"
+  },
+  "point_ja": "開放型の有線。マイクなしケーブルに替えて音楽用にも使える",
+  "note_ja": "開放型なので音が外に漏れる。USB と無線はない",
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011370-na/virtuoso-pro-open-back-streaming-gaming-headset-carbon-ca-9011370-na",
+  "sources": [
+   "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011370-na/virtuoso-pro-open-back-streaming-gaming-headset-carbon-ca-9011370-na",
+   "https://www.corsair.com/us/en/explorer/gamer/headsets/corsair-virtuoso-pro-everything-you-need-to-know/",
+   "https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=694"
+  ]
+ },
+ {
+  "id": "corsair-virtuoso-rgb-wireless-xt",
+  "name": "VIRTUOSO RGB WIRELESS XT",
+  "brand": "Corsair",
+  "q": "Corsair VIRTUOSO XT",
+  "type": "over",
+  "back": null,
+  "weight": 382,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "24g",
+    "usb",
+    "35",
+    "bt"
+   ],
+   "ps5": [
+    "24g",
+    "usb",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "コントローラーの 3.5mm 端子に差す。端子がない古い型は別売りアダプターが必要",
+   "switch": "3.5mm でつなぐ。メーカーは Switch の 3.5mm 端子ではマイクが使えないと案内"
+  },
+  "simul": [
+   "24g+bt",
+   "usb+bt",
+   "24g+35"
+  ],
+  "simul_ja": "2.4GHz と USB の組み合わせだけは同時に使えない",
+  "battery_h": 15,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "無指向性",
+  "anc": null,
+  "surround_ja": "Dolby Atmos(PC)",
+  "soft_ja": "iCUE(PC)",
+  "dac_ja": null,
+  "cable_ja": "USB 1.8m と、音量・ミュート付き 3.5mm 1.5m が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 27000,
+   "src": "価格.com の最安価格、2026年11月"
+  },
+  "point_ja": "2.4GHz・Bluetooth・USB・3.5mm の4通りにつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.corsair.com/ww/en/p/gaming-headsets/ca-9011188-ap/virtuoso-rgb-wireless-xt-high-fidelity-gaming-headset-slate-ap-ca-9011188-ap",
+  "sources": [
+   "https://www.corsair.com/ww/en/p/gaming-headsets/ca-9011188-ap/virtuoso-rgb-wireless-xt-high-fidelity-gaming-headset-slate-ap-ca-9011188-ap",
+   "https://www.phileweb.com/news/d-av/202109/17/53605.html",
+   "https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=694"
+  ]
+ },
+ {
+  "id": "asus-rog-delta-ii",
+  "name": "ROG Delta II",
+  "brand": "ASUS",
+  "q": "ASUS ROG Delta II",
+  "type": "over",
+  "back": null,
+  "weight": 318,
+  "weight_ja": "通常版の値。コラボ版は325g",
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "mobile": [
+    "24g",
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "3.5mm ケーブルでつないだときだけ使える"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2台の音を同時に聞ける。ボタンでスマホの電話に出られ、音量も別々に変えられる",
+  "battery_h": 110,
+  "battery_note": "2.4GHz、LED オフ。点灯では24時間。Bluetooth は140時間(点灯27時間)",
+  "charge_ja": "15分の充電で11時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性。本体のボタンでミュートし、マイク先端が光って知らせる",
+  "anc": false,
+  "surround_ja": "バーチャル 7.1(Armoury Crate を使う PC)",
+  "soft_ja": "Gear Link(ブラウザー)と Armoury Crate(PC)。EQ、LED",
+  "dac_ja": null,
+  "cable_ja": "3.5mm 2m と、充電用 USB-C 1.5m が付属",
+  "pads_ja": "合成皮革と、メッシュの2組が付属",
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月。公式サイト(日本)にも掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 38700,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "2.4GHz と Bluetooth を同時に聞け、電池は最大110時間",
+  "note_ja": "LED を点けたままだと電池は24時間まで短くなる",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/headsets-audio/headsets/wireless-headsets/rog-delta-ii/",
+  "sources": [
+   "https://rog.asus.com/jp/headsets-audio/headsets/wireless-headsets/rog-delta-ii/spec/",
+   "https://rog.asus.com/jp/headsets-audio/headsets/wireless-headsets/rog-delta-ii/",
+   "https://www.phileweb.com/news/d-av/202409/26/61190.html",
+   "https://rog.asus.com/headsets-audio/headsets/wireless-headsets/rog-delta-ii/",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=27"
+  ]
+ },
+ {
+  "id": "asus-rog-pelta",
+  "name": "ROG Pelta",
+  "brand": "ASUS",
+  "q": "ASUS ROG Pelta",
+  "type": "over",
+  "back": null,
+  "weight": 309,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [
+    "24g",
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "mobile": [
+    "24g",
+    "bt",
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "対応機種に Xbox の記載がない",
+   "switch": "レシーバーが使えるのは初代 Switch だけ。Bluetooth ではマイクが使えない。Switch 2 は USB か Bluetooth"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 70,
+  "battery_note": "2.4GHz、LED オフ、マイクミュート。点灯では45時間。Bluetooth は90時間(点灯60時間)",
+  "charge_ja": "15分の充電で3時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "Gear Link(ブラウザー)と Armoury Crate(PC)。EQ、LED",
+  "dac_ja": null,
+  "cable_ja": "USB-C to A 1.8m(充電と有線接続)",
+  "pads_ja": "メッシュの布",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月。公式サイト(日本)にも掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 17280,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "309g で 2.4GHz・Bluetooth・USB の3通りにつながる",
+  "note_ja": "Switch 2 では 2.4GHz のレシーバーが使えない",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/headsets-audio/headsets/wireless-headsets/rog-pelta/",
+  "sources": [
+   "https://rog.asus.com/jp/headsets-audio/headsets/usb-headsets/rog-pelta/spec/",
+   "https://rog.asus.com/jp/headsets-audio/headsets/wireless-headsets/rog-pelta/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=152116/",
+   "https://rog.asus.com/headsets-audio/headsets/wireless-headsets/rog-pelta/",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=27"
+  ]
+ },
+ {
+  "id": "asus-rog-pelta-core",
+  "name": "ROG Pelta Core",
+  "brand": "ASUS",
+  "q": "ASUS ROG Pelta Core",
+  "type": "over",
+  "back": null,
+  "weight": 300,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [
+    "usb"
+   ],
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "対応機種に Xbox の記載がない",
+   "switch": "Switch と Switch 2 の両方に対応",
+   "mobile": "USB-C 端子のある機種"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性。本体のボタンでミュートし、マイク先端が光って知らせる",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "Gear Link(ブラウザーで開く。EQ、ボタン、LED)",
+  "dac_ja": null,
+  "cable_ja": "USB-C 1.8m。USB-A 変換アダプター付属",
+  "pads_ja": "メッシュの布",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月。公式サイト(日本)にも掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 15109,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "USB-C ケーブル1本で PC・PS5・Switch 2・スマホにつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/headsets-audio/headsets/usb-headsets/rog-pelta-core/",
+  "sources": [
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=158452/",
+   "https://rog.asus.com/headsets-audio/headsets/usb-headsets/rog-pelta-core/",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=27"
+  ]
+ },
+ {
+  "id": "asus-rog-kithara",
+  "name": "ROG Kithara",
+  "brand": "ASUS",
+  "q": "ASUS ROG Kithara",
+  "type": "over",
+  "back": "open",
+  "weight": 420,
+  "weight_ja": null,
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "3.5mm でつなぐ",
+   "pc": "付属の USB-C アダプターでも使える"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 100,
+  "driver": "planar",
+  "ohm": 16,
+  "mic": "removable",
+  "mic_ja": "ブームマイク一体のケーブルと、マイクなしのケーブルを差し替える",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": "USB-C to 3.5mm×2 アダプター付属",
+  "cable_ja": "着脱式 1.8m が2本。マイク付き(3.5mm)と、プラグ交換式(3.5mm・6.3mm・4.4mm)",
+  "pads_ja": "ベロアと、合成皮革+メッシュの2組が付属",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月。公式サイト(日本)にも掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 42800,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "100mm の平面駆動ドライバーを積んだ開放型の有線",
+  "note_ja": "420g と重く、開放型なので音が外に漏れる",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/headsets-audio/headsets/3-5mm-headsets/rog-kithara/",
+  "sources": [
+   "https://rog.asus.com/jp/headsets-audio/headsets/3-5mm-headsets/rog-kithara/spec/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=156762/",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=27"
+  ]
+ },
+ {
+  "id": "asus-rog-delta-s-wireless",
+  "name": "ROG Delta S Wireless",
+  "brand": "ASUS",
+  "q": "ASUS ROG Delta S Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 318,
+  "weight_ja": "公式の値。発売時の記事は310g",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属。右の耳あてにしまえる",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "対応機種に Xbox の記載がない",
+   "ps5": "付属の USB-A アダプターを使う"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 25,
+  "battery_note": null,
+  "charge_ja": "15分の充電で3時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "アームのない内蔵マイク。AI で周りの音を減らす",
+  "anc": null,
+  "surround_ja": "バーチャル 7.1(Armoury Crate を使う PC)",
+  "soft_ja": "Armoury Crate(PC)",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": "合成皮革と、布との組み合わせの2組が付属",
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月。公式サイト(日本)にも掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 21970,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "マイクのアームがなく、2.4GHz と Bluetooth につながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/headsets-audio/headsets/wireless-headsets/rog-delta-s-wireless-model/",
+  "sources": [
+   "https://rog.asus.com/jp/headsets-audio/headsets/wireless-headsets/rog-delta-s-wireless-model/",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=27",
+   "https://pc.watch.impress.co.jp/docs/news/1427254.html"
+  ]
+ },
+ {
+  "id": "asus-rog-delta-s",
+  "name": "ROG Delta S",
+  "brand": "ASUS",
+  "q": "ASUS ROG Delta S USB-C",
+  "type": "over",
+  "back": null,
+  "weight": 300,
+  "weight_ja": "マイクを除く",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [
+    "usb"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "USB-C、または付属の USB-A アダプター",
+   "ps5": "付属の USB-A アダプターを使う",
+   "xbox": "対応機種に Xbox の記載がない",
+   "mobile": "iPad Pro は USB-C で音だけ出る"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性。AI で周りの音を減らす",
+  "anc": null,
+  "surround_ja": "バーチャル 7.1",
+  "soft_ja": "Armoury Crate(PC)",
+  "dac_ja": "本体に ESS 9281 の DAC を内蔵",
+  "cable_ja": "USB-C 1.5m、USB-A 変換 1m",
+  "pads_ja": "合成皮革と、布との組み合わせの2組が付属",
+  "glasses_ja": null,
+  "release": 2020,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月。公式サイト(日本)にも掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 21400,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "USB-C で PC・PS5・Switch につながり、DAC を内蔵",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/headsets-audio/headsets/usb-headsets/rog-delta-s-model/",
+  "sources": [
+   "https://rog.asus.com/jp/headsets-audio/headsets/usb-headsets/rog-delta-s-model/spec/",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=27"
+  ]
+ },
+ {
+  "id": "asus-rog-delta-s-core",
+  "name": "ROG Delta S Core",
+  "brand": "ASUS",
+  "q": "ASUS ROG Delta S Core",
+  "type": "over",
+  "back": null,
+  "weight": 270,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": "Windows Sonic(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": "合成皮革と、布との組み合わせ",
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月。公式サイト(日本)にも掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 12700,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "270g の有線。3.5mm でどの機械にもつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/headsets-audio/headsets/3-5mm-headsets/rog-delta-s-core-model/",
+  "sources": [
+   "https://rog.asus.com/jp/headsets-audio/headsets/3-5mm-headsets/rog-delta-s-core-model/",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=27"
+  ]
+ },
+ {
+  "id": "asus-rog-fusion-ii-500",
+  "name": "ROG Fusion II 500",
+  "brand": "ASUS",
+  "q": "ASUS ROG Fusion II 500",
+  "type": "over",
+  "back": null,
+  "weight": 310,
+  "weight_ja": null,
+  "connect": [
+   "usb",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "usb",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "usb",
+    "35"
+   ],
+   "mobile": [
+    "usb",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "3.5mm でつなぐ(USB だけの Fusion II 300 は Xbox に対応しない)",
+   "pc": "ゲームとチャットの音量バランス調整は PC の USB だけ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "アームのない内蔵マイク。AI で周りの音を減らす",
+  "anc": null,
+  "surround_ja": "バーチャル 7.1(USB でつないだとき)",
+  "soft_ja": "Armoury Crate(PC)",
+  "dac_ja": "本体に ESS 9280 の DAC を内蔵",
+  "cable_ja": "USB-C、USB-A 変換アダプター付属。3.5mm も使える",
+  "pads_ja": "合成皮革と、布との組み合わせの2組が付属",
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "公式サイト(日本)に掲載",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "USB と 3.5mm の両方に対応し、マイクのアームがない",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/headsets-audio/headsets/usb-headsets/rog-fusion-ii-500-model/",
+  "sources": [
+   "https://rog.asus.com/jp/headsets-audio/headsets/usb-headsets/rog-fusion-ii-500-model/"
+  ]
+ },
+ {
+  "id": "asus-rog-fusion-ii-300",
+  "name": "ROG Fusion II 300",
+  "brand": "ASUS",
+  "q": "ASUS ROG Fusion II 300",
+  "type": "over",
+  "back": null,
+  "weight": 310,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [
+    "usb"
+   ],
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "対応機種に Xbox の記載がない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "アームのない内蔵マイク。AI で周りの音を減らす",
+  "anc": null,
+  "surround_ja": "バーチャル 7.1",
+  "soft_ja": "Armoury Crate(PC)",
+  "dac_ja": "本体に ESS 9280 の DAC を内蔵",
+  "cable_ja": "USB-C、USB-A 変換アダプター付属",
+  "pads_ja": "合成皮革と、布との組み合わせの2組が付属",
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "公式サイト(日本)に掲載",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "USB だけでつなぐ、マイクのアームがない有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/headsets-audio/headsets/usb-headsets/rog-fusion-ii-300-model/",
+  "sources": [
+   "https://rog.asus.com/us/headsets-audio/headsets/usb-headsets/rog-fusion-ii-300-model/"
+  ]
+ },
+ {
+  "id": "asus-rog-strix-go-bt",
+  "name": "ROG Strix Go BT",
+  "brand": "ASUS",
+  "q": "ASUS ROG Strix Go BT",
+  "type": "over",
+  "back": null,
+  "weight": 300,
+  "weight_ja": null,
+  "connect": [
+   "bt",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "付属の 3.5mm ケーブルでつなぐ",
+   "xbox": "付属の 3.5mm ケーブルでつなぐ",
+   "switch": "付属の 3.5mm ケーブルでつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 45,
+  "battery_note": "Bluetooth",
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "builtin",
+  "mic_ja": "無指向性。AI で周りの音を減らす",
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm 1.2m と、充電用 USB-C 1m が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "ノイズキャンセリング付きで、折りたためる Bluetooth モデル",
+  "note_ja": "2.4GHz の無線はない",
+  "basis": "official",
+  "url": "https://rog.asus.com/headsets-audio/headsets/wireless-headsets/rog-strix-go-bt-model/",
+  "sources": [
+   "https://rog.asus.com/uk/headsets-audio/headsets/wireless-headsets/rog-strix-go-bt-model/spec/"
+  ]
+ },
+ {
+  "id": "asus-rog-strix-go-2-4",
+  "name": "ROG Strix Go 2.4",
+  "brand": "ASUS",
+  "q": "ASUS ROG Strix Go 2.4",
+  "type": "over",
+  "back": null,
+  "weight": 290,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "レシーバーは付属の USB-A アダプターを使う",
+   "xbox": "3.5mm でつなぐ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 25,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "外せるブームマイク(単一指向性)と内蔵マイク(双指向性)。AI で周りの音を減らす",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "Armoury II(PC)",
+  "dac_ja": null,
+  "cable_ja": "3.5mm 1.2m と、充電用 USB-C 1m が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "折りたためる 290g の 2.4GHz 無線。3.5mm でも使える",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/headsets-audio/headsets/3-5mm-headsets/rog-strix-go-2-4-model/",
+  "sources": [
+   "https://rog.asus.com/us/headsets-audio/headsets/wireless-headsets/rog-strix-go-2-4-model/spec/"
+  ]
+ },
+ {
+  "id": "asus-rog-cetra-true-wireless-speednova",
+  "name": "ROG Cetra True Wireless SpeedNova",
+  "brand": "ASUS",
+  "q": "ASUS ROG Cetra SpeedNova",
+  "type": "ear",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "対応機種に Xbox の記載がない",
+   "mobile": "iPhone・iPad は Bluetooth だけ。Android はどちらも使える"
+  },
+  "simul": null,
+  "simul_ja": "2.4GHz と Bluetooth の2台に同時につながり、切り替えて使う。同時に鳴るかは書いていない",
+  "battery_h": 9,
+  "battery_note": "2.4GHz、ANC と LED オフの本体だけ。ケース込みで36時間。ANC と LED オンでは5時間。Bluetooth は11.5時間",
+  "charge_ja": "5分の充電で1時間。ケースはワイヤレス充電に対応",
+  "driver_mm": 10,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "builtin",
+  "mic_ja": "無指向性",
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": "Armoury Crate",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月。公式サイト(日本)にも掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 35820,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "2.4GHz で PS5 や Switch でも使える完全ワイヤレス",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/headsets-audio/earbuds/rog-cetra-true-wireless-speednova/",
+  "sources": [
+   "https://rog.asus.com/jp/headsets-audio/earbuds/rog-cetra-true-wireless-speednova/spec/",
+   "https://rog.asus.com/jp/headsets-audio/earbuds/rog-cetra-true-wireless-speednova/",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=27",
+   "https://www.gdm.or.jp/pressrelease/2024/0829/552660"
+  ]
+ },
+ {
+  "id": "asus-rog-cetra-open-wireless",
+  "name": "ROG Cetra Open Wireless",
+  "brand": "ASUS",
+  "q": "ASUS ROG Cetra Open Wireless",
+  "type": "ear",
+  "back": "open",
+  "weight": 11,
+  "weight_ja": "公式表記は11g(別に116gも併記)。片耳かどうかの説明はない",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。差したまま機械を充電できる",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g",
+    "bt"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "対応機種に Xbox の記載がない"
+  },
+  "simul": null,
+  "simul_ja": "2.4GHz と Bluetooth の2台に同時につながり、通話・音楽・通知の順に優先して鳴る",
+  "battery_h": 16,
+  "battery_note": "Bluetooth、LED オフ、マイクミュートの本体だけ。ケース込みで64時間",
+  "charge_ja": "15分の充電で3時間",
+  "driver_mm": 14.2,
+  "driver": "dynamic",
+  "ohm": 16,
+  "mic": "builtin",
+  "mic_ja": "4つの内蔵マイク。AI で周りの音を減らす",
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "Gear Link(ブラウザーとスマホ)",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C to A 0.6m が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式サイト(日本)に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "耳をふさがないイヤホン型で、2.4GHz のレシーバーが付く",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/headsets-audio/earbuds/rog-cetra-open-wireless/",
+  "sources": [
+   "https://rog.asus.com/jp/headsets-audio/earbuds/rog-cetra-open-wireless/",
+   "https://rog.asus.com/headsets-audio/earbuds/rog-cetra-open-wireless/spec/",
+   "https://press.asus.com/news/press-releases/rog-cetra-open-wireless-earbuds/"
+  ]
+ },
+ {
+  "id": "asus-rog-cetra-ii",
+  "name": "ROG Cetra II",
+  "brand": "ASUS",
+  "q": "ASUS ROG Cetra II",
+  "type": "ear",
+  "back": null,
+  "weight": 30,
+  "weight_ja": "両耳とケーブルを合わせた全体",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [],
+   "xbox": [],
+   "switch": [
+    "usb"
+   ],
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "対応機種に PS5 の記載がない",
+   "xbox": "対応機種に Xbox の記載がない",
+   "mobile": "USB-C 端子のあるスマホ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 9.4,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "builtin",
+  "mic_ja": "ケーブルのマイク。無指向性",
+  "anc": true,
+  "surround_ja": "バーチャル 7.1",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.25m、USB-C",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "ノイズキャンセリング付きの USB-C 有線イヤホン",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/headsets-audio/in-ear-headphone/rog-cetra-ii-model/",
+  "sources": [
+   "https://rog.asus.com/jp/headsets-audio/in-ear-headphone/rog-cetra-ii-model/spec/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=111506/"
+  ]
+ },
+ {
+  "id": "asus-rog-cetra-ii-core",
+  "name": "ROG Cetra II Core",
+  "brand": "ASUS",
+  "q": "ASUS ROG Cetra II Core",
+  "type": "ear",
+  "back": null,
+  "weight": 18,
+  "weight_ja": "両耳の合計。ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 9.4,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "builtin",
+  "mic_ja": "ケーブルのマイク。無指向性",
+  "anc": false,
+  "surround_ja": "Windows Sonic(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.25m、3.5mm。PC 用の2分岐付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月。公式サイト(日本)にも掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 9073,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "3.5mm の有線イヤホン。ゲーム機のコントローラーに差せる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/headsets-audio/in-ear-headphone/rog-cetra-ii-core-model/",
+  "sources": [
+   "https://rog.asus.com/jp/headsets-audio/in-ear-headphone/rog-cetra-ii-core-model/spec/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=106356/",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=27"
+  ]
+ },
+ {
+  "id": "asus-tuf-gaming-h1-gen-ii",
+  "name": "TUF Gaming H1 Gen II",
+  "brand": "ASUS",
+  "q": "ASUS TUF Gaming H1 Gen II",
+  "type": "over",
+  "back": null,
+  "weight": 297,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": {
+   "xbox": "対応機種に記載がない",
+   "switch": "対応機種に記載がない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": "バーチャル 7.1(本体の機能。手元のリモコンで入り切り)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "2m、USB-A。音量・ミュートのリモコン付き",
+  "pads_ja": "合成皮革。ひねって外し、交換できる",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月。公式サイト(日本)にも掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 10164,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "USB だけでつなぐ、PC と PS5 向けの有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.asus.com/jp/accessories/headsets-and-audio/tuf-gaming/tuf-gaming-h1-gen-ii/",
+  "sources": [
+   "https://www.asus.com/jp/accessories/headsets-and-audio/tuf-gaming/tuf-gaming-h1-gen-ii/",
+   "https://www.asus.com/jp/accessories/headsets-and-audio/tuf-gaming/filter?Series=TUF-Gaming",
+   "https://www.gdm.or.jp/pressrelease/2025/0221/576275",
+   "https://asus.com/jp/accessories/headsets-and-audio/tuf-gaming/tuf-gaming-h1-gen-ii/techspec",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_se=28"
+  ]
+ },
+ {
+  "id": "asus-tuf-gaming-h1",
+  "name": "TUF Gaming H1",
+  "brand": "ASUS",
+  "q": "ASUS TUF Gaming H1 3.5mm",
+  "type": "over",
+  "back": null,
+  "weight": 287,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": null,
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": "Windows Sonic(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm",
+  "pads_ja": "合成皮革",
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月。公式サイト(日本)にも掲載",
+  "successor": "asus-tuf-gaming-h1-gen-ii",
+  "jp": "official",
+  "price": {
+   "yen": 5550,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "3.5mm でどの機械にもつながる 287g の有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.asus.com/jp/accessories/headsets-and-audio/tuf-gaming/tuf-gaming-h1/",
+  "sources": [
+   "https://www.asus.com/jp/Accessories/Headsets-and-Audio/TUF-Gaming/TUF-Gaming-H1/",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_se=28"
+  ]
+ },
+ {
+  "id": "asus-tuf-gaming-h1-wireless",
+  "name": "TUF Gaming H1 Wireless",
+  "brand": "ASUS",
+  "q": "ASUS TUF Gaming H1 Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 295,
+  "weight_ja": null,
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "USB-C のレシーバー",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "対応機種に Xbox の記載がない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 15,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": null,
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": "バーチャル 7.1(PC。Armoury Crate か Windows Sonic)",
+  "soft_ja": "Armoury Crate(PC)",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": "合成皮革",
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "世界向け公式サイトに掲載。日本の一覧にはない、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "295g の 2.4GHz 無線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.asus.com/accessories/headsets-and-audio/tuf-gaming/tuf-gaming-h1-wireless/",
+  "sources": [
+   "https://www.asus.com/accessories/headsets-and-audio/tuf-gaming/tuf-gaming-h1-wireless/"
+  ]
+ },
+ {
+  "id": "asus-tuf-gaming-h3-wireless",
+  "name": "TUF Gaming H3 Wireless",
+  "brand": "ASUS",
+  "q": "ASUS TUF Gaming H3 Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 307,
+  "weight_ja": null,
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g"
+   ]
+  },
+  "plat_ja": {
+   "pc": "日本の公式は Mac に非対応と案内",
+   "xbox": "対応機種に Xbox の記載がない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 15,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "fixed",
+  "mic_ja": "単一指向性",
+  "anc": false,
+  "surround_ja": "バーチャル 7.1(Armoury Crate を使う PC)",
+  "soft_ja": "Armoury Crate(PC)",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": "合成皮革、冷感の形状記憶フォーム",
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月。公式サイト(日本)にも掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 9480,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "2.4GHz のレシーバー1つで PC・PS5・Switch・スマホにつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.asus.com/jp/accessories/headsets-and-audio/tuf-gaming/tuf-gaming-h3-wireless/",
+  "sources": [
+   "https://www.asus.com/jp/Accessories/Headsets-and-Audio/TUF-Gaming/TUF-Gaming-H3-Wireless/",
+   "https://www.asus.com/accessories/headsets-and-audio/tuf-gaming/tuf-gaming-h3-wireless/techspec/",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_se=28"
+  ]
+ },
+ {
+  "id": "asus-tuf-gaming-h3",
+  "name": "TUF Gaming H3",
+  "brand": "ASUS",
+  "q": "ASUS TUF Gaming H3 有線",
+  "type": "over",
+  "back": null,
+  "weight": 294,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "fixed",
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.3m、3.5mm。PC 用の2分岐 1.3m 付き",
+  "pads_ja": "冷感のイヤーパッド",
+  "glasses_ja": null,
+  "release": 2019,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月。公式サイト(日本)にも掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 6980,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "3.5mm の有線で、PC とゲーム機につながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.asus.com/jp/accessories/headsets-and-audio/tuf-gaming/tuf-gaming-h3-headset/",
+  "sources": [
+   "https://www.asus.com/accessories/headsets-and-audio/tuf-gaming/tuf-gaming-h3-headset/techspec/",
+   "https://www.asus.com/jp/accessories/headsets-and-audio/tuf-gaming/filter?Series=TUF-Gaming",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_se=28"
+  ]
+ },
+ {
+  "id": "msi-maestro-300",
+  "name": "MAESTRO 300",
+  "brand": "MSI",
+  "q": "MSI MAESTRO 300 ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 247,
+  "weight_ja": "マイクを除く。マイク込みは258g",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [
+    "usb"
+   ],
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "対応機種に Xbox の記載がない",
+   "mobile": "USB-C 端子のある機種"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": "Nahimic の 3D サラウンド(Windows だけ)",
+  "soft_ja": "Nahimic(PC)",
+  "dac_ja": null,
+  "cable_ja": "1.5m、USB-C。USB-A 変換アダプター付属",
+  "pads_ja": "メッシュと合成皮革。交換できる",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "世界向け公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "247g と軽く、USB-C ケーブル1本でつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.msi.com/Gaming-Gear/MAESTRO-300",
+  "sources": [
+   "https://www.msi.com/Gaming-Gear/MAESTRO-300/Specification",
+   "https://www.msi.com/Gaming-Gear/MAESTRO-300"
+  ]
+ },
+ {
+  "id": "msi-immerse-gh50-wireless",
+  "name": "IMMERSE GH50 WIRELESS",
+  "brand": "MSI",
+  "q": "MSI IMMERSE GH50 WIRELESS",
+  "type": "over",
+  "back": null,
+  "weight": 326,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "USB-A。USB-C 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "xbox": "3.5mm の有線でだけ使える"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 22,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "無指向性。本体のボタンでミュート",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "Nahimic(PC)",
+  "dac_ja": null,
+  "cable_ja": "3.5mm ケーブル付属。折りたためる",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "世界向け公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 15800,
+   "src": "発売時(PC Watch、2024年1月)"
+  },
+  "point_ja": "2.4GHz と 3.5mm の2通り。折りたためる 326g",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.msi.com/Gaming-Gear/IMMERSE-GH50-WIRELESS",
+  "sources": [
+   "https://www.msi.com/Gaming-Gear/IMMERSE-GH50-WIRELESS/Specification",
+   "https://pc.watch.impress.co.jp/docs/news/1560390.html"
+  ]
+ },
+ {
+  "id": "msi-immerse-gh50",
+  "name": "IMMERSE GH50",
+  "brand": "MSI",
+  "q": "MSI IMMERSE GH50",
+  "type": "over",
+  "back": null,
+  "weight": 300,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [],
+   "xbox": [],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": {
+   "pc": "対応は Windows だけ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": "バーチャル 7.1(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "USB-A",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2019,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 9900,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "USB でつなぐ PC 向けの有線。振動の機能がある",
+  "note_ja": "公式の対応は Windows だけ",
+  "basis": "official",
+  "url": "https://www.msi.com/Gaming-Gear/IMMERSE-GH50",
+  "sources": [
+   "https://www.msi.com/Gaming-Gear/IMMERSE-GH50/Specification",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=53"
+  ]
+ },
+ {
+  "id": "nzxt-relay",
+  "name": "Relay Headset",
+  "brand": "NZXT",
+  "q": "NZXT Relay ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 263,
+  "weight_ja": "マイクを除く。マイク込みは269.5g",
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "付属の USB アダプターは Windows 用",
+   "mobile": "3.5mm 端子のある機種だけ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": "DTS Headphone:X(NZXT CAM を入れた PC だけ)",
+  "soft_ja": "NZXT CAM(PC)。EQ",
+  "dac_ja": "USB アダプター付属",
+  "cable_ja": "着脱式 2m、3.5mm。音量・ミュート付き。PC 用の2分岐付き",
+  "pads_ja": "合成皮革",
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 15682,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "3.5mm と USB アダプターの両方が付く 263g の有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://nzxt.com/product/relay-headset",
+  "sources": [
+   "https://nzxt.com/product/relay-headset",
+   "https://pc.watch.impress.co.jp/docs/news/1511092.html",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_ma=2087"
+  ]
+ },
+ {
+  "id": "alienware-pro-wireless",
+  "name": "Pro Wireless Gaming Headset",
+  "brand": "Alienware",
+  "q": "Alienware Pro ワイヤレス ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 315,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "bt"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "国内発表の対応機種に Xbox はない。米国の仕様表には名前だけある",
+   "ps5": "レシーバーを本体に差す",
+   "switch": "Bluetooth でつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 70,
+  "battery_note": "2.4GHz、ANC オフ。ANC オンでは35時間。Bluetooth は75時間",
+  "charge_ja": "15分の充電で8時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性。AI で周りの音を減らす",
+  "anc": true,
+  "surround_ja": "Dolby Atmos(PC。Alienware Command Center)",
+  "soft_ja": "Alienware Command Center(PC)",
+  "dac_ja": null,
+  "cable_ja": "着脱式 2m、USB-A to C(充電と有線接続)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "米国公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 19800,
+   "src": "発売時(PC Watch、2024年10月)"
+  },
+  "point_ja": "ノイズキャンセリング付きで、2.4GHz・Bluetooth・USB につながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.dell.com/en-us/shop/gaming/apd/alienware-pro-wireless-gaming-headset/n6yjd/-",
+  "sources": [
+   "https://www.dell.com/en-us/shop/gaming/apd/alienware-pro-wireless-gaming-headset/n6yjd/-",
+   "https://pc.watch.impress.co.jp/docs/news/1630434.html"
+  ]
+ },
+ {
+  "id": "coolermaster-ch331",
+  "name": "CH331",
+  "brand": "Cooler Master",
+  "q": "Cooler Master CH331",
+  "type": "over",
+  "back": null,
+  "weight": 294,
+  "weight_ja": "ケーブルを除く。ケーブル込みは371g",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 16,
+  "mic": "removable",
+  "mic_ja": "無指向性",
+  "anc": null,
+  "surround_ja": "バーチャル 7.1",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "2.2m、USB-A。手元のリモコン付き",
+  "pads_ja": "合成皮革",
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "公式サイト(日本)に掲載",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "USB でつなぐ有線。ソフトなしで 7.1 が使える",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.coolermaster.com/ja-jp/products/ch331.html",
+  "sources": [
+   "https://www.coolermaster.com/ja-jp/products/ch331.html"
+  ]
+ },
+ {
+  "id": "acer-predator-galea-365",
+  "name": "Predator Galea 365",
+  "brand": "Acer",
+  "q": "Acer Predator Galea 365",
+  "type": "over",
+  "back": null,
+  "weight": 320,
+  "weight_ja": "ケーブルを除く。コントロールボックスは約35g",
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "USB のコントロールボックスを使うと 7.1ch になる",
+   "ps5": "対応機種の表は、つなぎかたを分けて書いていない。3.5mm だけ載せた",
+   "xbox": "対応機種の表は、つなぎかたを分けて書いていない。3.5mm だけ載せた"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "無指向性",
+  "anc": null,
+  "surround_ja": "7.1ch(付属の USB コントロールボックスを使うとき)",
+  "soft_ja": null,
+  "dac_ja": "着脱式の USB コントロールボックス付属",
+  "cable_ja": "1.8m、3.5mm と USB",
+  "pads_ja": "メッシュの布",
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "公式ストア(日本)で在庫あり、2026年",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 6980,
+   "src": "エイサー公式ストアの特別価格、2026年(通常13,980円)"
+  },
+  "point_ja": "3.5mm と、USB のコントロールボックスの2通りでつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.acer.com/jp-ja/predator/accessories/gaming-headsets/galea-365",
+  "sources": [
+   "https://www.acer.com/jp-ja/predator/accessories/gaming-headsets/galea-365",
+   "https://www.gdm.or.jp/pressrelease/2023/1026/511431",
+   "https://store.acer.com/ja-jp/acer-phw210",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=301"
+  ]
+ },
+ {
+  "id": "acer-predator-galea-315",
+  "name": "Predator Galea 315",
+  "brand": "Acer",
+  "q": "Acer Predator Galea 315",
+  "type": "over",
+  "back": null,
+  "weight": 320,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "無指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.8m、3.5mm",
+  "pads_ja": "メッシュの布",
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 8400,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "3.5mm だけの有線モデル",
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://www.gdm.or.jp/pressrelease/2023/1026/511431",
+  "sources": [
+   "https://www.gdm.or.jp/pressrelease/2023/1026/511431",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=301"
+  ]
+ },
+ {
+  "id": "gigabyte-aorus-h5",
+  "name": "AORUS H5",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE AORUS H5 ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 285,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "端子は 3.5mm が2本(音とマイク)と USB。USB の役割は公式に説明がない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3m。3.5mm(音とマイクの2本)と USB",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2017,
+  "status": "unknown",
+  "status_ja": "公式サイト(日本)に掲載。価格.com に販売店はない、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "3m の長いケーブルで PC につなぐ有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.aorus.com/jp/headset/Gaming-Headset/specification",
+  "sources": [
+   "https://www.aorus.com/jp/headset/Gaming-Headset/specification",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_ma=32",
+   "https://www.gigabyte.com/Headset/Gaming-Headset"
+  ]
+ },
+ {
+  "id": "gigabyte-aorus-h1",
+  "name": "AORUS H1",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE AORUS H1 ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 290,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": "バーチャル 7.1",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "2.2m、USB-A",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "USB だけでつなぐ PC 向けの有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.gigabyte.com/Headset/GP-AORUS-H1",
+  "sources": [
+   "https://www.gigabyte.com/Headset/GP-AORUS-H1/sp"
+  ]
+ },
+ {
+  "id": "thermaltake-argent-h5-rgb-wireless",
+  "name": "ARGENT H5 RGB Wireless",
+  "brand": "Thermaltake",
+  "q": "Thermaltake ARGENT H5 RGB Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 412,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "USB オーディオのレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "公式は PS4 を挙げ、3.5mm の有線だけと案内",
+   "xbox": "公式は Xbox One を挙げる。つなぎかたの説明がないので 3.5mm だけ載せた"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 19,
+  "battery_note": "LED オフ、音量50%。点灯では10時間",
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "双指向性",
+  "anc": null,
+  "surround_ja": "DTS Headphone:X v2.0(Windows だけ)",
+  "soft_ja": "iTAKE(PC)",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "公式サイト(日本)で売り切れ表示",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "2.4GHz と 3.5mm の2通り",
+  "note_ja": "412g と重い",
+  "basis": "official",
+  "url": "https://jp.thermaltake.com/argent-h5-rgb-wireless-gaming-headset.html",
+  "sources": [
+   "https://jp.thermaltake.com/argent-h5-rgb-wireless-gaming-headset.html"
+  ]
+ },
+ {
+  "id": "thermaltake-argent-h5-stereo",
+  "name": "ARGENT H5 Stereo",
+  "brand": "Thermaltake",
+  "q": "Thermaltake ARGENT H5 Stereo",
+  "type": "over",
+  "back": null,
+  "weight": 370,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "コントローラーの 3.5mm 端子に差す。端子がない古い型は別売りアダプターが必要",
+   "ps5": "公式の記載は PS4"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "双指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm。音量・ミュート付き。PC 用の2分岐付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "公式サイト(日本)で売り切れ表示",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "3.5mm の有線。マイクを外せる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.thermaltake.com/argent-h5-stereo-gaming-headset.html",
+  "sources": [
+   "https://jp.thermaltake.com/argent-h5-stereo-gaming-headset.html"
+  ]
+ },
+ {
+  "id": "lenovo-legion-h600",
+  "name": "Legion H600",
+  "brand": "Lenovo",
+  "q": "Lenovo Legion H600",
+  "type": "over",
+  "back": null,
+  "weight": 320,
+  "weight_ja": "価格.com の仕様欄の値",
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "USB-A のレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": null,
+   "xbox": [
+    "35"
+   ],
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "公式は PS4 を挙げるだけで、つなぎかたの説明がない",
+   "switch": "公式は Switch を挙げるが、つなぎかたの説明がない",
+   "xbox": "公式は Xbox One を挙げる。レシーバーが使えるとは書いていないので 3.5mm だけ載せた"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 20,
+  "battery_note": null,
+  "charge_ja": "USB-C、または別売りの Legion S600 スタンドに掛けて充電。約2.5時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "単一指向性。跳ね上げるとミュート",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm 1.2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "current",
+  "status_ja": "公式ストア(日本)で販売中(受注生産)、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 10670,
+   "src": "レノボ公式ストア、2026年12月"
+  },
+  "point_ja": "別売りのスタンドに掛けるだけで充電できる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lenovo.com/jp/ja/accessories-and-monitors/audio/headsets/AUDIO-BO-H600-Wireless-Gaming-Headset/p/GXD1A03963",
+  "sources": [
+   "https://legion.lenovo.com/product/details/legion-h600",
+   "https://www.lenovo.com/jp/ja/accessories-and-monitors/audio/headsets/AUDIO-BO-H600-Wireless-Gaming-Headset/p/GXD1A03963",
+   "https://kakaku.com/item/K0001646909/"
+  ]
+ },
+ {
+  "id": "asus-rog-delta-s-animate",
+  "name": "ROG Delta S Animate",
+  "brand": "ASUS",
+  "q": "ASUS ROG Delta S Animate",
+  "type": "over",
+  "back": null,
+  "weight": 310,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": [],
+   "switch": [
+    "usb"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "USB-C、または付属の USB-A アダプター",
+   "ps5": "付属の USB-A アダプターを使う",
+   "xbox": "対応機種に Xbox の記載がない",
+   "mobile": "iPad Pro は USB-C で音だけ出る"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性。AI で周りの音を減らす",
+  "anc": null,
+  "surround_ja": "バーチャル 7.1",
+  "soft_ja": "Armoury Crate(PC)。側面の絵文字表示も変えられる",
+  "dac_ja": "本体に ESS 9281 の DAC を内蔵",
+  "cable_ja": "USB-C 1.5m、USB-A 変換 1m",
+  "pads_ja": "合成皮革と、布との組み合わせの2組が付属",
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "公式サイト(日本)に掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 34800,
+   "src": "発売時の市場想定価格(エルミタージュ秋葉原、2022年4月)"
+  },
+  "point_ja": "側面のミニ LED に好きな絵や文字を映せる USB-C の有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/headsets-audio/headsets/usb-headsets/rog-delta-s-animate-model/",
+  "sources": [
+   "https://rog.asus.com/me-en/headsets-audio/headsets/usb-headsets/rog-delta-s-animate-model/spec/",
+   "https://www.gdm.or.jp/pressrelease/2022/0415/435537"
+  ]
+ },
+ {
+  "id": "asus-rog-theta-7-1",
+  "name": "ROG Theta 7.1",
+  "brand": "ASUS",
+  "q": "ASUS ROG Theta 7.1",
+  "type": "over",
+  "back": null,
+  "weight": 590,
+  "weight_ja": "公式の値。価格.com の仕様欄は650g",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": null,
+   "switch": [
+    "usb"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "USB-C、または付属の USB-A アダプター",
+   "xbox": "英国の仕様表に Xbox One とあるが、つなぎかたの説明がない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性。AI で周りの音を減らす",
+  "anc": null,
+  "surround_ja": "左右4個ずつのドライバー(40mm と 30mm×3)で鳴らす 7.1",
+  "soft_ja": "Armoury II(PC)",
+  "dac_ja": null,
+  "cable_ja": "USB-C 1.2m、USB-A 変換 1m",
+  "pads_ja": "2組が付属",
+  "glasses_ja": null,
+  "release": 2020,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月。公式サイト(日本)にも掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 32979,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "片側に4つのドライバーを積んだ本物の 7.1ch",
+  "note_ja": "590g と、とても重い",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/headsets-audio/headsets/usb-headsets/rog-theta-7-1-model/spec/",
+  "sources": [
+   "https://rog.asus.com/uk/headsets-audio/headsets/usb-headsets/rog-theta-7-1-model/wtb/",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=27"
+  ]
+ },
+ {
+  "id": "asus-rog-strix-go-core",
+  "name": "ROG Strix Go Core",
+  "brand": "ASUS",
+  "q": "ASUS ROG Strix Go Core",
+  "type": "over",
+  "back": null,
+  "weight": 252,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": "Windows Sonic(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 9980,
+   "src": "価格.com の最安価格(白)、2026年12月"
+  },
+  "point_ja": "252g で折りたためる 3.5mm の有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/headsets-audio/headsets/3-5mm-headsets/rog-strix-go-core-model/",
+  "sources": [
+   "https://rog.asus.com/headsets-audio/headsets/3-5mm-headsets/rog-strix-go-core-model/",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=27"
+  ]
+ },
+ {
+  "id": "msi-maestro-500-wireless",
+  "name": "MAESTRO 500 WIRELESS",
+  "brand": "MSI",
+  "q": "MSI MAESTRO 500 WIRELESS",
+  "type": "over",
+  "back": null,
+  "weight": 280,
+  "weight_ja": "レシーバー込み",
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-C のレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "mobile": [
+    "24g",
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "コントローラーの 3.5mm 端子に差す。マイクは使えない",
+   "ps5": "3.5mm ではマイクが使えない",
+   "switch": "3.5mm ではマイクが使えない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 60,
+  "battery_note": "2.4GHz、ANC オフ、音量50%。Bluetooth は90時間",
+  "charge_ja": "5分の充電で4時間(Bluetooth は6時間)。充電中は無線の音が止まる",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 36,
+  "mic": "flip",
+  "mic_ja": "無指向性。下げるとオン、上げるとミュート。3.5mm のときは使えない",
+  "anc": true,
+  "surround_ja": "Nahimic(Windows だけ)",
+  "soft_ja": "Nahimic(Windows)",
+  "dac_ja": null,
+  "cable_ja": "3.5mm(音だけ)と充電用 USB が付属。USB では音が出ない",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "国内で2026年7月24日発売、9月に新色。公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 9780,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "1万円を切る価格で、ノイズキャンセリングと 2.4GHz が付く",
+  "note_ja": "3.5mm でつなぐと音だけで、マイクは使えない。充電しながら無線では使えない",
+  "basis": "official",
+  "url": "https://www.msi.com/Gaming-Gear/MAESTRO-500-WIRELESS",
+  "sources": [
+   "https://us.msi.com/Gaming-Gear/MAESTRO-500-WIRELESS/Specification",
+   "https://www.msi.com/Gaming-Gear/MAESTRO-500-WIRELESS",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=157631/",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=53"
+  ]
+ },
+ {
+  "id": "msi-immerse-gh40-enc",
+  "name": "IMMERSE GH40 ENC",
+  "brand": "MSI",
+  "q": "MSI IMMERSE GH40 ENC",
+  "type": "over",
+  "back": null,
+  "weight": 268,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [],
+   "xbox": [],
+   "switch": [],
+   "mobile": []
+  },
+  "plat_ja": {
+   "pc": "対応は Windows と Mac"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": "単一指向性。周りの音を減らす ENC 付き",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "2.2m、USB-A。USB-C 変換アダプター付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月。公式サイト(日本)にも掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 6440,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "USB でつなぐ 268g の PC 用。マイクが周りの音を減らす",
+  "note_ja": "公式の対応は PC と Mac だけ",
+  "basis": "official",
+  "url": "https://jp.msi.com/Gaming-Gear/IMMERSE-GH40-ENC",
+  "sources": [
+   "https://jp.msi.com/Gaming-Gear/IMMERSE-GH40-ENC/Specification",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=53"
+  ]
+ },
+ {
+  "id": "msi-immerse-gh30-v2",
+  "name": "IMMERSE GH30 V2",
+  "brand": "MSI",
+  "q": "MSI IMMERSE GH30 V2",
+  "type": "over",
+  "back": null,
+  "weight": 222,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.5m、3.5mm。PC 用の2分岐 30cm 付き。折りたためる",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2020,
+  "status": "unknown",
+  "status_ja": "公式サイト(日本)に掲載",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "222g と軽い 3.5mm の有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Gaming-Gear/IMMERSE-GH30-V2",
+  "sources": [
+   "https://jp.msi.com/Gaming-Gear/IMMERSE-GH30-V2/Specification"
+  ]
+ },
+ {
+  "id": "msi-immerse-gh20",
+  "name": "IMMERSE GH20",
+  "brand": "MSI",
+  "q": "MSI IMMERSE GH20",
+  "type": "over",
+  "back": null,
+  "weight": 245,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.5m、3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "公式サイト(日本)に掲載",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "245g の 3.5mm の有線。PC とゲーム機につながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Gaming-Gear/IMMERSE-GH20",
+  "sources": [
+   "https://jp.msi.com/Gaming-Gear/IMMERSE-GH20/Specification"
+  ]
+ },
+ {
+  "id": "alienware-aw725h",
+  "name": "Tri Mode AW725H",
+  "brand": "Alienware",
+  "q": "Alienware AW725H",
+  "type": "over",
+  "back": null,
+  "weight": 348,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "bt",
+    "35"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "3.5mm でだけ使える",
+   "switch": "Bluetooth か 3.5mm。レシーバーは対応表にない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 58,
+  "battery_note": "2.4GHz、LED オフ。Bluetooth は75時間。国内の発表記事は 2.4GHz で70時間",
+  "charge_ja": "15分の充電で6時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "retract",
+  "mic_ja": "AI で周りの音を減らす",
+  "anc": null,
+  "surround_ja": "Dolby Atmos(PC。Alienware Command Center)",
+  "soft_ja": "Alienware Command Center(PC)",
+  "dac_ja": null,
+  "cable_ja": "3.5mm と、充電用 USB-A to C 1.5m が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "英国公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 17800,
+   "src": "発売時(PC Watch、2024年10月)"
+  },
+  "point_ja": "2.4GHz・Bluetooth・3.5mm の3通りにつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.dell.com/en-gb/shop/gaming/apd/alienware-tri-mode-wireless-gaming-headset-aw725h/hpvk0/-",
+  "sources": [
+   "https://www.dell.com/en-gb/shop/gaming/apd/alienware-tri-mode-wireless-gaming-headset-aw725h/hpvk0/-",
+   "https://pc.watch.impress.co.jp/docs/news/1630434.html"
+  ]
+ },
+ {
+  "id": "alienware-aw720h",
+  "name": "Dual Mode AW720H",
+  "brand": "Alienware",
+  "q": "Alienware AW720H",
+  "type": "over",
+  "back": null,
+  "weight": 348,
+  "weight_ja": "発表記事の値。価格.com の仕様欄は350g",
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "USB-C。USB-A 変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "国内発表は「対応するゲーム機に 3.5mm でつなぐ」とだけ書き、機種名はない",
+   "xbox": "国内発表は「対応するゲーム機に 3.5mm でつなぐ」とだけ書き、機種名はない",
+   "switch": "国内発表は「対応するゲーム機に 3.5mm でつなぐ」とだけ書き、機種名はない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 30,
+  "battery_note": "LED オフ、音量50%",
+  "charge_ja": "15分の充電で6時間",
+  "driver_mm": null,
+  "driver": null,
+  "ohm": null,
+  "mic": null,
+  "mic_ja": null,
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "ended",
+  "status_ja": "デルの製品ページがなくなり、後継の AW725H がある、2026年12月",
+  "successor": "alienware-aw725h",
+  "jp": "official",
+  "price": {
+   "yen": 19800,
+   "src": "発売時(エルミタージュ秋葉原、2023年4月)"
+  },
+  "point_ja": "2.4GHz と 3.5mm の2通り",
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://www.gdm.or.jp/pressrelease/2023/0406/483444",
+  "sources": [
+   "https://www.gdm.or.jp/pressrelease/2023/0406/483444",
+   "https://www.gamer.ne.jp/news/202304060037/",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=22"
+  ]
+ },
+ {
+  "id": "alienware-aw520h",
+  "name": "有線ゲーミングヘッドセット AW520H",
+  "brand": "Alienware",
+  "q": "Alienware AW520H",
+  "type": "over",
+  "back": null,
+  "weight": 297,
+  "weight_ja": "ケーブルを除く。ケーブル込みは337g",
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "対応は Windows と Mac",
+   "ps5": "公式の対応表は PC だけ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": "3.5mm を USB に変えるアダプター付属",
+  "cable_ja": "着脱式 2m、3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": "米国公式ストアに掲載、2026年11月。日本の製品ページは開けない",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 15890,
+   "src": "発売時(GAME Watch、2023年5月)"
+  },
+  "point_ja": "3.5mm と USB アダプターの2通りでつながる有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.dell.com/en-us/shop/gaming/apd/alienware-wired-gaming-headset-aw520h/6305k/-",
+  "sources": [
+   "https://www.dell.com/en-us/shop/gaming/apd/alienware-wired-gaming-headset-aw520h/6305k/-",
+   "https://game.watch.impress.co.jp/docs/news/1502706.html",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=22"
+  ]
+ },
+ {
+  "id": "coolermaster-mh670",
+  "name": "MH670",
+  "brand": "Cooler Master",
+  "q": "Cooler Master MH670",
+  "type": "over",
+  "back": null,
+  "weight": 346.5,
+  "weight_ja": "3.5mm ケーブル込みは373g",
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "専用の USB レシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "国内発表は「ゲーム機は 3.5mm の有線で」とだけ書き、機種名はない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": "無指向性のブームマイク",
+  "anc": null,
+  "surround_ja": "バーチャル 7.1(PC だけ)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": "合成皮革",
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 15980,
+   "src": "発売時の市場想定価格(価格.com ニュース、2021年4月)"
+  },
+  "point_ja": "2.4GHz の無線と 3.5mm の有線の2通り",
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://www.coolermaster.com/ja-jp/products/mh670/",
+  "sources": [
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=105064/",
+   "https://www.gdm.or.jp/pressrelease/2021/0406/387468"
+  ]
+ },
+ {
+  "id": "coolermaster-mh752",
+  "name": "MH752",
+  "brand": "Cooler Master",
+  "q": "Cooler Master MH752",
+  "type": "over",
+  "back": null,
+  "weight": 340,
+  "weight_ja": null,
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": null,
+  "ohm": 26,
+  "mic": "removable",
+  "mic_ja": "曲げられるブームマイク",
+  "anc": null,
+  "surround_ja": "バーチャル 7.1(USB でつないだとき)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2019,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "3.5mm と USB の両方でつながる有線",
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=82936/",
+  "sources": [
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=82936/"
+  ]
+ },
+ {
+  "id": "coolermaster-ch351",
+  "name": "CH351 Wireless",
+  "brand": "Cooler Master",
+  "q": "Cooler Master CH351",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "mobile": "Bluetooth は3台まで覚え、ボタンで切り替え"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 30,
+  "battery_note": "音量50%",
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": null,
+  "mic_ja": "単一指向性。無線のときだけ使える",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "公式の旧サイトに掲載",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "2.4GHz・Bluetooth・3.5mm の3通りにつながる",
+  "note_ja": "3.5mm でつなぐとマイクは使えない",
+  "basis": "official",
+  "url": "https://legacy.coolermaster.com/en-gb/products/ch351/",
+  "sources": [
+   "https://legacy.coolermaster.com/en-gb/products/ch351/"
+  ]
+ },
+ {
+  "id": "acer-predator-galea-570",
+  "name": "Predator Galea 570",
+  "brand": "Acer",
+  "q": "Acer Predator Galea 570",
+  "type": "over",
+  "back": null,
+  "weight": 308,
+  "weight_ja": "米国公式の約0.68ポンドを換算",
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "USB-A と USB-C の両方に差せるレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "対応機種に Xbox の記載がない",
+   "switch": "対応機種に Switch はあるが、つなぎかたの説明がない",
+   "ps5": "対応機種の表は、つなぎかたを分けて書いていない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 23,
+  "battery_note": "2.4GHz。Bluetooth は30時間",
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "外せるブームマイクと本体のマイク。無指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "QuarterMaster(PC)",
+  "dac_ja": null,
+  "cable_ja": "USB-C to A",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "米国公式ストアで在庫あり、2026年",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "2.4GHz・Bluetooth・有線の3通りにつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://store.acer.com/en-us/predator-galea-570-gaming-headset-phr550",
+  "sources": [
+   "https://store.acer.com/en-us/predator-galea-570-gaming-headset-phr550",
+   "https://www.acer.com/ae-en/predator/accessories/gaming-headsets/predator-galea-570"
+  ]
+ },
+ {
+  "id": "xpg-precog-studio",
+  "name": "PRECOG STUDIO",
+  "brand": "XPG",
+  "q": "XPG PRECOG STUDIO",
+  "type": "over",
+  "back": null,
+  "weight": 300,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "公式は「ゲーム機」とだけ書き、機種名はない",
+   "mobile": "USB-C の DAC を使う"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 50,
+  "mic": null,
+  "mic_ja": "無指向性。本体のスイッチでミュート",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": "ESS 製チップの USB-C DAC 付属(4.4mm 出力、最大32bit/96kHz)",
+  "cable_ja": "4.4mm バランス。付属の DAC を通して USB-C につなぐ",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "4.4mm バランスの USB-C DAC が付く",
+  "note_ja": "3.5mm の端子には、そのままではつながらない",
+  "basis": "official",
+  "url": "https://www.xpg.com/en/xpg/precog-studio-gaming-headset",
+  "sources": [
+   "https://www.xpg.com/us/xpg/precog-studio-gaming-headset?tab=desc",
+   "https://www.xpg.com/en/xpg/precog-studio-gaming-headset",
+   "https://weekly.ascii.jp/elem/000/004/219/4219995/"
+  ]
+ },
+ {
+  "id": "fractal-scape",
+  "name": "Scape",
+  "brand": "Fractal Design",
+  "q": "Fractal Design Scape ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 338,
+  "weight_ja": "マイク込み",
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "USB-A のレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "bt"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "対応機種に Xbox の記載がない",
+   "switch": "Bluetooth でつなぐ。Switch 2 も対応機種にある",
+   "pc": "Mac は Bluetooth でつなぐ"
+  },
+  "simul": [],
+  "simul_ja": "スイッチで切り替え。2台の音を混ぜることはできない",
+  "battery_h": 40,
+  "battery_note": "LED オフ。点灯では24時間以上",
+  "charge_ja": "付属のスタンドに掛けるとワイヤレス充電。15分で4時間",
+  "driver_mm": null,
+  "driver": null,
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性。跳ね上げるとミュート。本体にもマイクがある",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "Adjust Pro(ブラウザー)。EQ、LED",
+  "dac_ja": null,
+  "cable_ja": "USB-A to C 付属",
+  "pads_ja": "低反発。交換用を別売り",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式サイト(日本)に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 36190,
+   "src": "発売時の市場想定価格(エルミタージュ秋葉原、2025年6月)"
+  },
+  "point_ja": "スタンドに掛けるだけで充電される",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.fractal-design.com/ja/products/headsets/scape/scape/dark/",
+  "sources": [
+   "https://www.fractal-design.com/ja/products/headsets/scape/scape/dark/",
+   "https://www.fractal-design.com/ja/products/headsets/scape-series/scape/",
+   "https://www.gdm.or.jp/pressrelease/2025/0619/592369"
+  ]
+ },
+ {
+  "id": "sharkoon-skiller-sgh50",
+  "name": "SKILLER SGH50",
+  "brand": "Sharkoon",
+  "q": "Sharkoon SKILLER SGH50",
+  "type": "over",
+  "back": null,
+  "weight": 342,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": null,
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 55,
+  "mic": "removable",
+  "mic_ja": "無指向性。手元のリモコンでミュート",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式 110cm+延長150cm、3.5mm。PC 用の2分岐付き",
+  "pads_ja": "合成皮革と、布との組み合わせの2組が付属。交換できる",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "メーカー公式サイトの一覧に掲載、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "ケーブルもマイクも外せる 3.5mm の有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://en.sharkoon.com/product/32105",
+  "sources": [
+   "https://en.sharkoon.com/product/32105",
+   "https://en.sharkoon.com/category/gaming/audio.aspx"
+  ]
+ },
+ {
+  "id": "sharkoon-skiller-sgh40w",
+  "name": "SKILLER SGH40W",
+  "brand": "Sharkoon",
+  "q": "Sharkoon SKILLER SGH40W",
+  "type": "over",
+  "back": null,
+  "weight": 319,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "小さな USB レシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": null,
+   "xbox": [
+    "35"
+   ],
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "対応機種に PS5 はあるが、つなぎかたの説明がない",
+   "xbox": "3.5mm の有線でだけ使える"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": 35,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 53,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "無指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式 120cm。ヘッドセット側は USB-C、相手側は 3.5mm。PC 用の2分岐付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "メーカー公式サイトの一覧に新製品として掲載、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "2.4GHz で35時間。3.5mm でも使える",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://en.sharkoon.com/product/43415",
+  "sources": [
+   "https://en.sharkoon.com/product/43415",
+   "https://en.sharkoon.com/category/gaming/audio.aspx"
+  ]
+ },
+ {
+  "id": "sharkoon-skiller-sgh30",
+  "name": "SKILLER SGH30",
+  "brand": "Sharkoon",
+  "q": "Sharkoon SKILLER SGH30",
+  "type": "over",
+  "back": null,
+  "weight": 300,
+  "weight_ja": "ケーブルを除く",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": [],
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "xbox": "対応機種に Xbox の記載がない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "fixed",
+  "mic_ja": "無指向性",
+  "anc": null,
+  "surround_ja": "バーチャル 7.1(Windows のソフトを入れたときだけ)",
+  "soft_ja": null,
+  "dac_ja": "サウンドカードを内蔵",
+  "cable_ja": "2.4m、USB-A",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "メーカー公式サイトの一覧に掲載、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "USB だけで PC と PS5 につながる有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://en.sharkoon.com/product/30231",
+  "sources": [
+   "https://en.sharkoon.com/product/30231",
+   "https://en.sharkoon.com/category/gaming/audio.aspx"
+  ]
+ },
+ {
+  "id": "alienware-aw920h",
+  "name": "Tri-Mode AW920H",
+  "brand": "Alienware",
+  "q": "Alienware AW920H",
+  "type": "over",
+  "back": null,
+  "weight": 300,
+  "weight_ja": "価格.com の仕様欄の値",
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "USB-C のレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "発表記事は「ゲーム機は 3.5mm で」とだけ書き、機種名はない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 55,
+  "battery_note": "発表時の値。30時間と書く記事もある(条件の説明なし)",
+  "charge_ja": "15分の充電で6時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "単一指向性。AI で周りの音を減らす",
+  "anc": true,
+  "surround_ja": "Dolby Atmos",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "ended",
+  "status_ja": "デルの製品ページがなくなっている、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "ノイズキャンセリング付きで 2.4GHz・Bluetooth・3.5mm に対応",
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=22",
+  "sources": [
+   "https://www.tomshardware.com/news/alienware-tri-mode-wireless-gaming-aw920h-headset-aw720m-mouse",
+   "https://ascii.jp/elem/000/004/079/4079651/",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=22"
+  ]
+ },
+ {
+  "id": "asus-rog-cetra-true-wireless",
+  "name": "ROG Cetra True Wireless",
+  "brand": "ASUS",
+  "q": "ASUS ROG Cetra True Wireless",
+  "type": "ear",
+  "back": null,
+  "weight": 5,
+  "weight_ja": "片耳",
+  "connect": [
+   "bt"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "bt"
+   ],
+   "ps5": [],
+   "xbox": [],
+   "switch": [
+    "bt"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "Bluetooth だけなので対応機種にない",
+   "xbox": "Bluetooth だけなので対応機種にない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 5.5,
+  "battery_note": "Bluetooth、ANC オフの本体だけ。ケース込みで21.5時間(日本の発表は27時間)。ANC オンでは4.5時間",
+  "charge_ja": "ケースはワイヤレス充電に対応",
+  "driver_mm": 10,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "builtin",
+  "mic_ja": "無指向性",
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": "Armoury Crate",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 12140,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "片耳5g。ノイズキャンセリング付きの完全ワイヤレス",
+  "note_ja": "Bluetooth だけなので PS5 と Xbox では使えない",
+  "basis": "official",
+  "url": "https://rog.asus.com/us/headsets-audio/earbuds/rog-cetra-true-wireless-model/",
+  "sources": [
+   "https://rog.asus.com/us/headsets-audio/earbuds/rog-cetra-true-wireless-model/spec/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=117849/",
+   "https://kakaku.com/pc/gaming-headset/itemlist.aspx?pdf_se=27"
+  ]
+ },
+ {
+  "id": "msi-immerse-gh61",
+  "name": "IMMERSE GH61",
+  "brand": "MSI",
+  "q": "MSI IMMERSE GH61",
+  "type": "over",
+  "back": null,
+  "weight": 300,
+  "weight_ja": null,
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": [
+    "35",
+    "usb"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "xbox": "USB では使えない。3.5mm でつなぐ",
+   "switch": "USB では使えない。3.5mm でつなぐ"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm 1.0m、USB 1.2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2020,
+  "status": "current",
+  "status_ja": "価格.com に国内の販売店が載っている、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 13042,
+   "src": "価格.com の最安価格、2026年12月"
+  },
+  "point_ja": "USB で PC と PS5、3.5mm で Xbox や Switch も使える",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Gaming-Gear/IMMERSE-GH61",
+  "sources": [
+   "https://jp.msi.com/Gaming-Gear/IMMERSE-GH61/Specification",
+   "https://kakaku.com/pc/headset/itemlist.aspx?pdf_ma=53"
+  ]
+ },
+ {
+  "id": "xpg-precog-s",
+  "name": "PRECOG S",
+  "brand": "XPG",
+  "q": "XPG PRECOG S",
+  "type": "over",
+  "back": null,
+  "weight": 300,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "公式は「多くの機器につながる」とだけ書き、機種名はない"
+  },
+  "simul": [],
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": null,
+  "mic_ja": "無指向性",
+  "anc": null,
+  "surround_ja": "Windows Sonic(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm。PC 用の2分岐付き",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "公式サイトに掲載。価格.com に販売店はない、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "3.5mm の有線。PC 用の2分岐ケーブルが付く",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.xpg.com/us/xpg/precog-s-gaming-headset",
+  "sources": [
+   "https://www.xpg.com/us/xpg/precog-s-gaming-headset",
+   "https://kakaku.com/item/K0001516567/"
+  ]
+ }
+]

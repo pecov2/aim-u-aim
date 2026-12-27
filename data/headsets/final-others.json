@@ -1,0 +1,3292 @@
+[
+ {
+  "id": "final-vr3000-for-gaming",
+  "name": "VR3000 for Gaming",
+  "brand": "final",
+  "q": "final VR3000 for Gaming",
+  "type": "ear",
+  "back": null,
+  "weight": 20,
+  "weight_ja": "ケーブル込みの全体(リケーブル版の公表値)",
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": null,
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "3.5mm 版をコントローラーの端子につなぐ",
+   "xbox": "3.5mm 版をコントローラーの端子につなぐ",
+   "pc": "3.5mm 版と USB-C 版は別売り",
+   "mobile": "USB-C 端子のある機器は USB-C 版"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 6,
+  "driver": "dynamic",
+  "ohm": 18,
+  "mic": "builtin",
+  "mic_ja": "ケーブルのリモコンに内蔵。コンデンサーマイク付きの版も別にある",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.2m。固定ケーブル版と、2ピンで外せる Recable 版(3.5mm / USB-C)がある",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2020,
+  "status": "current",
+  "status_ja": "公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 10800,
+   "src": "final公式ストア、2026年12月"
+  },
+  "point_ja": "3.5mm と USB-C、ケーブルを外せる版から選べる有線イヤホン",
+  "note_ja": "版によって端子が違う。買う前に 3.5mm か USB-C かを確かめる",
+  "basis": "official",
+  "url": "https://final-inc.com/products/vr3000-jp",
+  "sources": [
+   "https://final-inc.com/products/vr3000-jp",
+   "https://www.phileweb.com/news/d-av/202508/29/63347.html",
+   "https://www.phileweb.com/sp/news/d-av/202610/26/66244.html",
+   "https://www.phileweb.com/news/d-av/202010/20/51343.html"
+  ]
+ },
+ {
+  "id": "final-vr2000-for-gaming",
+  "name": "VR2000 for Gaming",
+  "brand": "final",
+  "q": "final VR2000 for Gaming",
+  "type": "ear",
+  "back": null,
+  "weight": 20,
+  "weight_ja": "ケーブル込みの全体",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 6,
+  "driver": "dynamic",
+  "ohm": 18,
+  "mic": "builtin",
+  "mic_ja": "ケーブルの1ボタンリモコンに内蔵",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "国内専門店に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 8980,
+   "src": "eイヤホン、2026年12月"
+  },
+  "point_ja": "耳から外れにくいロック式イヤーフックが付属する有線イヤホン",
+  "note_ja": "端子の種類と対応機種は公式ページに書かれていない",
+  "basis": "official",
+  "url": "https://final-inc.com/en/products/vr2000-jp",
+  "sources": [
+   "https://final-inc.com/en/products/vr2000-jp",
+   "https://www.e-earphone.jp/products/378196",
+   "https://av.watch.impress.co.jp/docs/news/1525353.html"
+  ]
+ },
+ {
+  "id": "final-vr500-for-gaming",
+  "name": "VR500 for Gaming",
+  "brand": "final",
+  "q": "final VR500 for Gaming",
+  "type": "ear",
+  "back": null,
+  "weight": 15,
+  "weight_ja": "ケーブル込みの全体",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": 18,
+  "mic": "builtin",
+  "mic_ja": "ケーブルの1ボタンリモコンに内蔵",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": null,
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 2980,
+   "src": "発売時、2023年11月"
+  },
+  "point_ja": "final のゲーム用で最も手頃な有線イヤホン",
+  "note_ja": "端子の種類と対応機種は公式ページに書かれていない",
+  "basis": "news",
+  "url": "https://final-inc.com/en/products/vr500-fs-r-is-private-g",
+  "sources": [
+   "https://final-inc.com/en/products/vr500-fs-r-is-private-g",
+   "https://www.phileweb.com/news/d-av/202311/27/59364.html"
+  ]
+ },
+ {
+  "id": "final-vr3000-wireless-plus",
+  "name": "VR3000 Wireless for Gaming+",
+  "brand": "final",
+  "q": "final VR3000 Wireless for Gaming+",
+  "type": "ear",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "付属の USB トランシーバー(USB-C)",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "USB-C ポートが必要",
+   "ps5": "USB-C ポートにつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 11,
+  "battery_note": "ANC オフで最大11時間、オンで8時間。ケース込みで最大38時間",
+  "charge_ja": "本体・ケースとも約2時間",
+  "driver_mm": 10,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "MEMS マイク2基",
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": "final CONNECT(スマホ)。ANC の切り替えと10バンド EQ",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "2025年11月発売の改良版",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 15800,
+   "src": "発売時、2025年11月"
+  },
+  "point_ja": "レシーバー付きで PS5・Switch・PC につながる ANC イヤホン",
+  "note_ja": "Xbox で使えるかは公式に書かれていない",
+  "basis": "official",
+  "url": "https://final-inc.com/en/blogs/value-ws-1/news-277",
+  "sources": [
+   "https://final-inc.com/en/blogs/value-ws-1/news-277",
+   "https://www.phileweb.com/news/d-av/202511/28/63936.html"
+  ]
+ },
+ {
+  "id": "final-vr3000-ex",
+  "name": "VR3000 EX for Gaming",
+  "brand": "final",
+  "q": "final VR3000 EX for Gaming",
+  "type": "over",
+  "back": null,
+  "weight": 389,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "付属の USB トランシーバー(USB-A)",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "mobile": "USB の変換と、機種によっては OTG の設定が必要"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 55,
+  "battery_note": null,
+  "charge_ja": "約2時間で満充電",
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": "使わないときは本体に収納。ミュート可",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "専用アプリ(スマホ)。足音モードと10バンド EQ",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 15800,
+   "src": "final公式ストア、2026年12月"
+  },
+  "point_ja": "最大55時間使えて、マイクを本体にしまえる",
+  "note_ja": "PS5・Switch・Xbox で使えるかは公式に書かれていない",
+  "basis": "official",
+  "url": "https://final-inc.com/products/vr3000-ex",
+  "sources": [
+   "https://final-inc.com/products/vr3000-ex",
+   "https://final-inc.com/en/blogs/value-ws-1/news-231",
+   "https://www.e-earphone.jp/products/709780",
+   "https://www.biccamera.com/bc/item/14988451/"
+  ]
+ },
+ {
+  "id": "jvc-gg-01w",
+  "name": "GG-01W",
+  "brand": "JVC",
+  "q": "JVC GG-01W",
+  "type": "over",
+  "back": null,
+  "weight": 209,
+  "weight_ja": "マイクを除く",
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "付属の USB トランスミッター",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": null,
+   "switch": [
+    "24g",
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "無線では使えない",
+   "pc": "マイクと音声の端子が分かれた PC 用の分岐ケーブルが付属"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 15,
+  "battery_note": null,
+  "charge_ja": "充電しながら使える",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "左側にミュートボタン",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式 2m、3.5mm。PC 用の分岐ケーブル付き",
+  "pads_ja": "スポーツメッシュ",
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "ended",
+  "status_ja": "公式ページで生産完了、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 17600,
+   "src": "発売時の店頭予想、2021年11月"
+  },
+  "point_ja": "約209g と軽く、無線と 3.5mm の両方で使える",
+  "note_ja": "生産は終わっている。Xbox では無線が使えない",
+  "basis": "official",
+  "url": "https://www.jvc.com/jp/headphone/lineup/gg-01w/",
+  "sources": [
+   "https://www.jvc.com/jp/headphone/lineup/gg-01w/",
+   "https://www.jvc.com/jp/press/2021/press-211111-01/",
+   "https://av.watch.impress.co.jp/docs/news/1365511.html"
+  ]
+ },
+ {
+  "id": "jvc-gg-01",
+  "name": "GG-01",
+  "brand": "JVC",
+  "q": "JVC GG-01",
+  "type": "over",
+  "back": null,
+  "weight": 199,
+  "weight_ja": "マイク・ケーブルを除く",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": null,
+   "switch": [
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "マイクと音声の端子が分かれた PC 用の分岐ケーブルが付属"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "左側にミュートボタンと音量ダイヤル",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式、3.5mm。PC 用の分岐ケーブル付き",
+  "pads_ja": "スポーツメッシュ",
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 9900,
+   "src": "発売時の店頭予想、2021年11月"
+  },
+  "point_ja": "199g と軽い有線。マイクもケーブルも外せる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.jvc.com/jp/press/2021/press-211111-01/",
+  "sources": [
+   "https://www.jvc.com/jp/press/2021/press-211111-01/",
+   "https://av.watch.impress.co.jp/docs/news/1365511.html"
+  ]
+ },
+ {
+  "id": "yamaha-yh-g01",
+  "name": "YH-G01",
+  "brand": "ヤマハ",
+  "q": "ヤマハ YH-G01",
+  "type": "over",
+  "back": null,
+  "weight": 240,
+  "weight_ja": "ケーブルを除く。公式の別ページには260gとある",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "端子が分かれた PC 用の分岐ケーブルが付属"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": null,
+  "ohm": 35,
+  "mic": "removable",
+  "mic_ja": "コンデンサー型",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "2m、3.5mm 4極。PC 用の分岐ケーブル付き",
+  "pads_ja": "メッシュ素材、厚さ27mm",
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "ended",
+  "status_ja": "公式の仕様ページで生産完了、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 18700,
+   "src": "発売時、2022年6月"
+  },
+  "point_ja": "配信用ミキサー ZG・AG シリーズと組み合わせやすい有線",
+  "note_ja": "生産は終わっている",
+  "basis": "official",
+  "url": "https://jp.yamaha.com/products/proaudio/live_streaming_gaming/zg/yh-g01/specs.html",
+  "sources": [
+   "https://jp.yamaha.com/products/proaudio/live_streaming_gaming/zg/yh-g01/specs.html",
+   "https://jp.yamaha.com/audio/headphones/products/headphones/yh-g01/",
+   "https://av.watch.impress.co.jp/docs/news/1404229.html"
+  ]
+ },
+ {
+  "id": "fnatic-react-plus",
+  "name": "REACT+",
+  "brand": "Fnatic",
+  "q": "Fnatic REACT+",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "付属の USB サウンドカードは Windows 専用",
+   "ps5": "USB サウンドカードは使えない",
+   "xbox": "USB サウンドカードは使えない",
+   "switch": "USB サウンドカードは使えない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": null,
+  "ohm": 23,
+  "mic": null,
+  "mic_ja": null,
+  "anc": null,
+  "surround_ja": "7.1ch(付属の USB サウンドカード、Windows だけ)",
+  "soft_ja": null,
+  "dac_ja": "XP USB 7.1 サウンドカード付属。音量とマイクのボタン付き",
+  "cable_ja": "3.5mm。2m の延長ケーブル付き",
+  "pads_ja": "ベロアと合成皮革の2組が付属",
+  "glasses_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "公式ストアで販売終了、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "パッド2種と USB サウンドカードが最初から付いている",
+  "note_ja": "公式の販売は終わっている。Fnatic は今、ソニー INZONE と組んでいる",
+  "basis": "official",
+  "url": "https://fnatic.com/products/react-esports-performance-gaming-headset",
+  "sources": [
+   "https://fnatic.com/products/react-esports-performance-gaming-headset",
+   "https://fnatic.com/gear/en/react-plus"
+  ]
+ },
+ {
+  "id": "anker-soundcore-vr-p10",
+  "name": "Soundcore VR P10",
+  "brand": "Anker",
+  "q": "Anker Soundcore VR P10",
+  "type": "ear",
+  "back": null,
+  "weight": 5,
+  "weight_ja": "片耳",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C のドングルが付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "非対応"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲームの音を聞きながら、スマホの通話に出られる",
+  "battery_h": 6,
+  "battery_note": "ケース込みで最大24時間",
+  "charge_ja": "10分で1時間。イヤホン約1.5時間",
+  "driver_mm": 11,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": null,
+  "anc": false,
+  "surround_ja": null,
+  "soft_ja": "Soundcore アプリ(スマホ)。ゲーム用 EQ",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "ended",
+  "status_ja": "公式ストアで販売終了、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 14990,
+   "src": "Anker Japan 公式ストア(販売終了)、2026年12月"
+  },
+  "point_ja": "2.4GHz と Bluetooth を同時につなげるイヤホン",
+  "note_ja": "公式の販売は終わっている。Xbox と Meta Quest 1 には非対応",
+  "basis": "official",
+  "url": "https://www.ankerjapan.com/products/a3850",
+  "sources": [
+   "https://www.ankerjapan.com/products/a3850"
+  ]
+ },
+ {
+  "id": "edifier-hecate-g5-max",
+  "name": "HECATE G5 Max",
+  "brand": "Edifier",
+  "q": "Edifier HECATE G5 Max",
+  "type": "over",
+  "back": null,
+  "weight": 305,
+  "weight_ja": "レシーバーを除く。±5g",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-A と USB-C の両方で使えるレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "レシーバーを挿す(Bluetooth では鳴らない)",
+   "xbox": "公式の対応一覧にない",
+   "pc": "公式は有線も使えるとするが、端子の種類は書いていない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 227,
+  "battery_note": "ライト消灯時。Bluetooth は305時間",
+  "charge_ja": "約6時間、USB-C",
+  "driver_mm": 53,
+  "driver": "dynamic",
+  "ohm": 64,
+  "mic": "removable",
+  "mic_ja": "内蔵マイク2基と、外せるブームマイク",
+  "anc": null,
+  "surround_ja": "THX Spatial Audio",
+  "soft_ja": "EDIFIER ConneX(スマホ)と PC 用ソフト。音のモード、ライト、接続の切り替え",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": "記憶フォームと合成皮革",
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年10月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "2.4GHz でも最大227時間。充電の回数を減らせる",
+  "note_ja": "電池が最大になるのはライトを消したとき",
+  "basis": "official",
+  "url": "https://www.edifier.com/int/global/p/gaming-headphones/g5-max",
+  "sources": [
+   "https://www.edifier.com/int/global/p/gaming-headphones/g5-max"
+  ]
+ },
+ {
+  "id": "edifier-hecate-g2-s",
+  "name": "HECATE G2 S",
+  "brand": "Edifier",
+  "q": "Edifier HECATE G2 S",
+  "type": "over",
+  "back": null,
+  "weight": 252,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 146,
+  "battery_note": "ライト消灯時。点灯で83時間。Bluetooth は247時間",
+  "charge_ja": "約6時間。充電しながら使える",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": null,
+  "anc": null,
+  "surround_ja": "7.1ch(PC のソフト、2.4GHz のときだけ)",
+  "soft_ja": "HECATE Connect Center(Windows 10 以降)と Edifier ConneX(スマホ)。EQ",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": "合成皮革",
+  "glasses_ja": "メガネをかけたままでも使いやすい形",
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "2.4GHz・Bluetooth・USB の3通りでつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.edifier.com/int/global/p/gaming-headphones/g2-s",
+  "sources": [
+   "https://www.edifier.com/int/global/p/gaming-headphones/g2-s"
+  ]
+ },
+ {
+  "id": "edifier-hecate-g30-s",
+  "name": "HECATE G30 S",
+  "brand": "Edifier",
+  "q": "Edifier HECATE G30 S",
+  "type": "over",
+  "back": null,
+  "weight": 255,
+  "weight_ja": "公式ページ内に236gの記載もある",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "専用の USB アダプター",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 28.5,
+  "battery_note": "ライト消灯時。点灯で約12.5時間",
+  "charge_ja": "約2時間、USB-C",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "内蔵マイクと外せるマイク",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "2.4GHz と Bluetooth の両方が使える軽めの無線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.edifier.com/int/global/p/gaming-headphones/g30-s",
+  "sources": [
+   "https://www.edifier.com/int/global/p/gaming-headphones/g30-s"
+  ]
+ },
+ {
+  "id": "edifier-hecate-g4-s",
+  "name": "HECATE G4 S",
+  "brand": "Edifier",
+  "q": "Edifier HECATE G4 S",
+  "type": "over",
+  "back": null,
+  "weight": 270,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-A と USB-C の両方で使えるレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": null,
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "24g",
+    "bt"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 46,
+  "battery_note": "ライト消灯時。点灯で17時間",
+  "charge_ja": "約2時間、USB-C",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "全指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "レシーバーが USB-A にも USB-C にも挿せる",
+  "note_ja": "PS5 と Xbox は公式の対応一覧に書かれていない(PS4 はある)",
+  "basis": "official",
+  "url": "https://www.edifier.com/int/global/p/gaming-headphones/g4-s",
+  "sources": [
+   "https://www.edifier.com/int/global/p/gaming-headphones/g4-s"
+  ]
+ },
+ {
+  "id": "edifier-hecate-g2-ii",
+  "name": "HECATE G2 II",
+  "brand": "Edifier",
+  "q": "Edifier HECATE G2 II",
+  "type": "over",
+  "back": null,
+  "weight": 266,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": [],
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "xbox": "非対応",
+   "pc": "Mac でも使えるが 7.1ch は Windows だけ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "手元のコントローラーでオン・オフ",
+  "anc": null,
+  "surround_ja": "7.1ch(Windows のソフトだけ)",
+  "soft_ja": "HECATE の PC ソフト(Windows)",
+  "dac_ja": null,
+  "cable_ja": "USB。音量とマイクのコントローラー付き",
+  "pads_ja": "合成皮革、外せる",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本語の公式サポートページに掲載、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "USB だけでつながる 50mm ドライバーの有線",
+  "note_ja": "Xbox では使えない",
+  "basis": "official",
+  "url": "https://www.edifier.com/jp/s/gaming-headphones/g2-ii",
+  "sources": [
+   "https://www.edifier.com/jp/s/gaming-headphones/g2-ii",
+   "https://www.edifier.com/int/global/p/gaming-headphones/g2-ii"
+  ]
+ },
+ {
+  "id": "edifier-hecate-g5bt",
+  "name": "HECATE G5BT",
+  "brand": "Edifier",
+  "q": "Edifier HECATE G5BT",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "bt",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "3.5mm ケーブルでつなぐ(Bluetooth は使えない)"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 40,
+  "battery_note": "ライト消灯時。点灯で17時間",
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "retract",
+  "mic_ja": null,
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "3.5mm。電源なしでも使える",
+  "pads_ja": "記憶フォーム",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "スマホは Bluetooth、ゲーム機は 3.5mm でつなげる",
+  "note_ja": "2.4GHz のレシーバーはない",
+  "basis": "official",
+  "url": "https://www.edifier.com/int/global/p/gaming-headphones/g5bt",
+  "sources": [
+   "https://www.edifier.com/int/global/p/gaming-headphones/g5bt"
+  ]
+ },
+ {
+  "id": "edifier-hecate-gx05",
+  "name": "HECATE GX05",
+  "brand": "Edifier",
+  "q": "Edifier HECATE GX05",
+  "type": "ear",
+  "back": null,
+  "weight": 4.9,
+  "weight_ja": "片耳",
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "USB-C。USB の変換アダプター付属",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": null,
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "ゲーム機とスマホの2台に同時につなげる",
+  "battery_h": 4,
+  "battery_note": "Bluetooth は約4.5時間。ケース込みで約16時間",
+  "charge_ja": null,
+  "driver_mm": 10,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": "マイク2基",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 13980,
+   "src": "発売時、2023年11月"
+  },
+  "point_ja": "レシーバー付きで2台同時につながるイヤホン",
+  "note_ja": "1回の充電で使えるのは約4時間",
+  "basis": "official",
+  "url": "https://www.edifier.com/int/global/p/gaming-headphones/gx05",
+  "sources": [
+   "https://www.edifier.com/int/global/p/gaming-headphones/gx05",
+   "https://av.watch.impress.co.jp/docs/news/1546824.html"
+  ]
+ },
+ {
+  "id": "pulsar-es-fps-iem",
+  "name": "eS FPS-IEM",
+  "brand": "Pulsar",
+  "q": "Pulsar eS FPS-IEM",
+  "type": "ear",
+  "back": null,
+  "weight": 11.5,
+  "weight_ja": "アダプターボックスを除く全体",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": {
+   "pc": "端子は 3.5mm。公式は対応機種の名前を挙げていない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "ba",
+  "ohm": null,
+  "mic": null,
+  "mic_ja": null,
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": "ケーブルのアダプターボックスで2つの音のモードを切り替える",
+  "cable_ja": "約1.2m、3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年12月9日に国内発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 14800,
+   "src": "公式ストア(発表資料)、2026年12月"
+  },
+  "point_ja": "足音を聞き取りやすくするモードをスイッチで選べる",
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://www.gdm.or.jp/pressrelease/2026/1209/664116",
+  "sources": [
+   "https://www.gdm.or.jp/pressrelease/2026/1209/664116",
+   "https://www.maxgaming.com/en/in-ear/pulsar-es-fps-iem-es-blue"
+  ]
+ },
+ {
+  "id": "moondrop-gm-01-pro",
+  "name": "GM-01 Pro",
+  "brand": "MOONDROP",
+  "q": "水月雨 GM-01 Pro",
+  "type": "over",
+  "back": "closed",
+  "weight": 270,
+  "weight_ja": "公式は「270g以下」",
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "USB-C と USB-A の両方で挿せるレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb",
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "pc": "PC 向けゲームの設定を用意。ゲーム機の名前は公式に挙がっていない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 100,
+  "battery_note": "Bluetooth は最大150時間",
+  "charge_ja": "約2.5時間。10分で約2時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "外しても本体のマイクで通話できる",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "ブラウザーとスマホアプリ。10バンド EQ を本体に保存",
+  "dac_ja": null,
+  "cable_ja": "3.5mm と USB-C でも使える",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "unknown",
+  "status_ja": "2026年9月に国内価格を発表。国内の発売日は未確認、海外では販売中",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 10800,
+   "src": "国内の発表価格(AV Watch)、2026年9月"
+  },
+  "point_ja": "4通りのつなぎかたができて、2.4GHz で最大100時間",
+  "note_ja": "PS5・Switch・Xbox で使えるかは公式に書かれていない",
+  "basis": "news",
+  "url": "https://www.linsoul.com/products/moondrop-gm-01-pro",
+  "sources": [
+   "https://av.watch.impress.co.jp/docs/news/2138548.html",
+   "https://www.linsoul.com/products/moondrop-gm-01-pro"
+  ]
+ },
+ {
+  "id": "moondrop-position",
+  "name": "準星 Position",
+  "brand": "MOONDROP",
+  "q": "水月雨 準星 Position",
+  "type": "ear",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "pc": "付属の USB サウンドカードは USB-C",
+   "ps5": "ゲーム機でも 3.5mm で使えるとあるが、機種の名前は書かれていない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 10,
+  "driver": "dynamic",
+  "ohm": 18,
+  "mic": "builtin",
+  "mic_ja": "ケーブルに内蔵。付属サウンドカードの AI が雑音を減らす",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "ブラウザーと Android アプリ。EQ はサウンドカードに保存(iOS は設定不可)",
+  "dac_ja": "USB-C サウンドカード(3.5mm 変換)付属",
+  "cable_ja": "2ピンで外せる。3.5mm 4極",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年10月発売。国内専門店で販売中",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 5940,
+   "src": "eイヤホン、2026年12月"
+  },
+  "point_ja": "ゲーム別の EQ が使える USB サウンドカード付き",
+  "note_ja": null,
+  "basis": "dealer",
+  "url": "https://www.e-earphone.jp/products/791179",
+  "sources": [
+   "https://www.e-earphone.jp/products/791179",
+   "https://av.watch.impress.co.jp/docs/news/2150708.html",
+   "https://www.phileweb.com/sp/news/d-av/202610/23/66236.html"
+  ]
+ },
+ {
+  "id": "moondrop-rays",
+  "name": "Rays 光束",
+  "brand": "MOONDROP",
+  "q": "水月雨 MOONDROP Rays",
+  "type": "ear",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "pc": "USB-A の PC 用に 1.5m の延長ケーブルが付属"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 10,
+  "driver": "hybrid",
+  "ohm": 30,
+  "mic": "builtin",
+  "mic_ja": "ケーブルに内蔵。AI が雑音を減らす",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "ブラウザーと MOONDROP アプリ(スマホ)。EQ を本体に保存",
+  "dac_ja": null,
+  "cable_ja": "2ピンで外せる USB-C",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": null,
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 14300,
+   "src": "発売時の店頭予想、2025年8月"
+  },
+  "point_ja": "EQ をイヤホン側に覚えさせられる USB-C の有線",
+  "note_ja": "3.5mm の端子はない",
+  "basis": "news",
+  "url": "https://av.watch.impress.co.jp/docs/news/2036008.html",
+  "sources": [
+   "https://av.watch.impress.co.jp/docs/news/2036008.html"
+  ]
+ },
+ {
+  "id": "twistura-delta",
+  "name": "Delta",
+  "brand": "TWISTURA",
+  "q": "TWISTURA Delta イヤホン",
+  "type": "ear",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "pc": "3.5mm 版と USB-C 版は別売り"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 10,
+  "driver": "dynamic",
+  "ohm": 42,
+  "mic": "builtin",
+  "mic_ja": "ケーブルに内蔵",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "2ピンで外せる。3.5mm 版と USB-C 版がある",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年5月発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 4950,
+   "src": "発売時の店頭予想(3.5mm 版)、2026年5月"
+  },
+  "point_ja": "5千円前後で 3.5mm か USB-C を選べる",
+  "note_ja": "公式は対応機種の名前を挙げていない",
+  "basis": "news",
+  "url": "https://av.watch.impress.co.jp/docs/news/2108942.html",
+  "sources": [
+   "https://av.watch.impress.co.jp/docs/news/2108942.html"
+  ]
+ },
+ {
+  "id": "earacoustic-cipher-gaming",
+  "name": "Cipher Gaming",
+  "brand": "EarAcoustic Audio",
+  "q": "EarAcoustic Audio Cipher Gaming",
+  "type": "ear",
+  "back": null,
+  "weight": 4,
+  "weight_ja": "片耳(ケーブルを除く)",
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "pc": "3.5mm 版と USB-C 版は別売り"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 10,
+  "driver": "dynamic",
+  "ohm": 22,
+  "mic": null,
+  "mic_ja": null,
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "2ピンで外せる。3.5mm 版は約1.5m、USB-C 版は約1.3m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年2月発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 6980,
+   "src": "発売時(3.5mm 版)、2026年2月"
+  },
+  "point_ja": "片耳約4g の軽い有線。3.5mm か USB-C を選べる",
+  "note_ja": "マイクの有無と対応機種は発表資料に書かれていない",
+  "basis": "news",
+  "url": "https://www.phileweb.com/news/d-av/202602/20/64610.html",
+  "sources": [
+   "https://www.phileweb.com/news/d-av/202602/20/64610.html"
+  ]
+ },
+ {
+  "id": "azla-aim-c",
+  "name": "AIM C",
+  "brand": "AZLA",
+  "q": "AZLA AIM C イヤホン",
+  "type": "ear",
+  "back": null,
+  "weight": 17,
+  "weight_ja": "ケーブル込みの全体",
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": [
+    "usb"
+   ],
+   "xbox": null,
+   "switch": [
+    "usb"
+   ],
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "pc": "USB-C ポートにつなぐ",
+   "ps5": "USB-C ポートにつなぐ",
+   "switch": "USB-C ポートにつなぐ",
+   "mobile": "USB-C ポートにつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 8,
+  "driver": "dynamic",
+  "ohm": 16,
+  "mic": "builtin",
+  "mic_ja": "右側のリモコンに内蔵",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "1.5m、USB-C(DAC 内蔵)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": null,
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 4400,
+   "src": "発売時、2024年10月"
+  },
+  "point_ja": "USB-C に挿すだけで PS5・Switch・PC・スマホで使える",
+  "note_ja": "3.5mm の端子はない",
+  "basis": "news",
+  "url": "https://av.watch.impress.co.jp/docs/news/1630687.html",
+  "sources": [
+   "https://av.watch.impress.co.jp/docs/news/1630687.html"
+  ]
+ },
+ {
+  "id": "skullcandy-crusher-plyr-720",
+  "name": "Crusher PLYR 720(PS・PC版)",
+  "brand": "Skullcandy",
+  "q": "Skullcandy Crusher PLYR 720",
+  "type": "over",
+  "back": null,
+  "weight": 354.2,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "付属の USB レシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "無線は別の Xbox 版が必要。この版は 3.5mm でつなぐ"
+  },
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHz のゲーム音と Bluetooth の音を同時に聞ける",
+  "battery_h": 48,
+  "battery_note": "Bluetooth も同時に使うと38時間",
+  "charge_ja": "10分で約4時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 36,
+  "mic": "removable",
+  "mic_ja": "外すと通話できない(内蔵マイクなし)",
+  "anc": null,
+  "surround_ja": "THX Spatial Audio(アプリで設定。頭の動きに追従)",
+  "soft_ja": "Skull-HQ(PC・スマホ)。EQ、振動、ゲームと通話の音量比",
+  "dac_ja": null,
+  "cable_ja": "着脱式。3.5mm 1.2m、USB-A→C 1.2m",
+  "pads_ja": "記憶フォーム",
+  "glasses_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "国内専門店と海外公式に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 49800,
+   "src": "eイヤホン、2026年12月"
+  },
+  "point_ja": "低音に合わせて振動し、強さをホイールで変えられる",
+  "note_ja": "Xbox を無線で使いたい人は Xbox 版を選ぶ",
+  "basis": "official",
+  "url": "https://www.skullcandy.com/products/crusher-plyr-720-gaming-headphones",
+  "sources": [
+   "https://www.skullcandy.com/products/crusher-plyr-720-gaming-headphones",
+   "https://www.e-earphone.jp/products/703930",
+   "https://av.watch.impress.co.jp/docs/news/2061148.html"
+  ]
+ },
+ {
+  "id": "skullcandy-crusher-plyr-720-xbox",
+  "name": "Crusher PLYR 720(Xbox版)",
+  "brand": "Skullcandy",
+  "q": "Skullcandy Crusher PLYR 720 Xbox",
+  "type": "over",
+  "back": null,
+  "weight": 354.2,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "付属の USB レシーバー(Xbox 版)",
+  "plat": {
+   "pc": null,
+   "ps5": null,
+   "xbox": [
+    "24g",
+    "35"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": null,
+  "simul": [
+   "24g+bt"
+  ],
+  "simul_ja": "2.4GHz のゲーム音と Bluetooth の音を同時に聞ける",
+  "battery_h": 48,
+  "battery_note": "Bluetooth も同時に使うと38時間",
+  "charge_ja": "10分で約4時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 36,
+  "mic": "removable",
+  "mic_ja": "単一指向性。ミュート表示のライト付き",
+  "anc": null,
+  "surround_ja": "THX Spatial Audio(アプリで設定。頭の動きに追従)",
+  "soft_ja": "Skull-HQ(PC・スマホ)",
+  "dac_ja": null,
+  "cable_ja": "着脱式。3.5mm と USB-A→C",
+  "pads_ja": "記憶フォーム",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "Xbox で無線が使える、振動つきのヘッドセット",
+  "note_ja": "国内での販売は確かめられなかった",
+  "basis": "official",
+  "url": "https://www.skullcandy.com/products/crusher-plyr-720-gaming-headphones",
+  "sources": [
+   "https://www.skullcandy.com/products/crusher-plyr-720-gaming-headphones"
+  ]
+ },
+ {
+  "id": "skullcandy-slyr-pro-wireless",
+  "name": "SLYR Pro Wireless",
+  "brand": "Skullcandy",
+  "q": "Skullcandy SLYR Pro Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 274,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "USB-A。PS 用と Xbox 用の2つの版がある",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "24g",
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "無線は Xbox 版を選ぶ",
+   "ps5": "無線は PlayStation 版を選ぶ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 24,
+  "battery_note": null,
+  "charge_ja": "10分で4時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "双指向性。ミュート表示のライト付き",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "Skullcandy のソフト(PC・スマホ)。EQ、ゲームと通話の音量比",
+  "dac_ja": null,
+  "cable_ja": "着脱式。3.5mm 約1.5m、USB-A→C 約1.8m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "海外の公式ストアで両方の版が在庫切れ、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "2.4GHz・Bluetooth・USB・3.5mm の4通りでつながる",
+  "note_ja": "PS 版と Xbox 版がある。買う前に版を確かめる",
+  "basis": "official",
+  "url": "https://www.skullcandy.com/products/slyr-pro-multi-platform-wireless-gaming-headset",
+  "sources": [
+   "https://www.skullcandy.com/products/slyr-pro-multi-platform-wireless-gaming-headset"
+  ]
+ },
+ {
+  "id": "bang-olufsen-beoplay-portal-xbox",
+  "name": "Beoplay Portal(Xbox版)",
+  "brand": "Bang & Olufsen",
+  "q": "Beoplay Portal Xbox",
+  "type": "over",
+  "back": null,
+  "weight": 282,
+  "weight_ja": null,
+  "connect": [
+   "xbw",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "xbw",
+    "bt",
+    "35"
+   ],
+   "ps5": null,
+   "xbox": [
+    "xbw",
+    "35"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "無線は別売りの Xbox ワイヤレスアダプターが必要"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 12,
+  "battery_note": "Xbox 無線・Bluetooth・ANC を全部使ったとき。Bluetooth と ANC だけなら24時間",
+  "charge_ja": null,
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": 24,
+  "mic": "builtin",
+  "mic_ja": "本体のマイク4基。アームはない",
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": "Bang & Olufsen アプリ(スマホ)",
+  "dac_ja": null,
+  "cable_ja": "着脱式。3.5mm 1.25m、USB-A→C 1.8m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "unknown",
+  "status_ja": "公式サイト(海外)に掲載、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 59900,
+   "src": "発売時、2021年4月"
+  },
+  "point_ja": "レシーバーなしで Xbox につながる ANC ヘッドホン",
+  "note_ja": "PS・PC 版とは無線の方式が違う",
+  "basis": "news",
+  "url": "https://www.bang-olufsen.com/en/ae/headphones/beoplay-portal",
+  "sources": [
+   "https://www.phileweb.com/news/d-av/202104/09/52458.html",
+   "https://www.bang-olufsen.com/en/ae/headphones/beoplay-portal"
+  ]
+ },
+ {
+  "id": "bang-olufsen-beoplay-portal-pc-ps",
+  "name": "Beoplay Portal(PC・PS版)",
+  "brand": "Bang & Olufsen",
+  "q": "Beoplay Portal PC PS",
+  "type": "over",
+  "back": null,
+  "weight": 279,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "付属の USB-C ドングル(USB-A 変換付き)。中身は低遅延の Bluetooth",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": null,
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 19,
+  "battery_note": "発表記事の値",
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": null,
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": null,
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": "Bang & Olufsen アプリ(スマホ)",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "公式サイト(海外)に掲載、2026年10月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "付属ドングルで PC・PS5・Switch につながる ANC 機",
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://www.bang-olufsen.com/en/ae/headphones/beoplay-portal",
+  "sources": [
+   "https://www.bang-olufsen.com/en/ae/headphones/beoplay-portal",
+   "https://support.bang-olufsen.com/hc/en-us/articles/4419252090897-Beoplay-Portal-PC-PS-with-included-dongle",
+   "https://www.gamereactor.eu/bang-olufsen-portal-for-pc-ps5-switch/"
+  ]
+ },
+ {
+  "id": "master-dynamic-mg20",
+  "name": "MG20",
+  "brand": "Master & Dynamic",
+  "q": "Master & Dynamic MG20",
+  "type": "over",
+  "back": null,
+  "weight": 312,
+  "weight_ja": "ブームマイク付きで322g",
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "付属の USB アダプター。PC と PlayStation を切り替えられる",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "ほかのゲーム機は 3.5mm の有線で、とだけ書かれている"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 22,
+  "battery_note": null,
+  "charge_ja": "30分で50%",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "外しても本体のマイクが使える",
+  "anc": null,
+  "surround_ja": "7.1ch",
+  "soft_ja": "M&D Connect(スマホ)。EQ と設定",
+  "dac_ja": null,
+  "cable_ja": "着脱式。USB-C→3.5mm 2m、USB-A→C 2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2021,
+  "status": "current",
+  "status_ja": "海外の公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "1つのアダプターを PC と PlayStation で使い分けられる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://masterdynamic.com/products/mg20-wireless-gaming-headphones",
+  "sources": [
+   "https://masterdynamic.com/products/mg20-wireless-gaming-headphones"
+  ]
+ },
+ {
+  "id": "creative-sound-blaster-gh7",
+  "name": "Sound Blaster GH7",
+  "brand": "Creative",
+  "q": "Creative Sound Blaster GH7",
+  "type": "over",
+  "back": null,
+  "weight": 282,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "付属の USB-C トランスミッター BT-L4(中身は Bluetooth LE Audio)",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 100,
+  "battery_note": "ANC オフ。オンで約80時間",
+  "charge_ja": "約2時間。5分で5時間",
+  "driver_mm": 40,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "内蔵マイク5基と、外せるブームマイク",
+  "anc": true,
+  "surround_ja": "Super X-Fi / 最大7.1ch(付属トランスミッター使用時)",
+  "soft_ja": "Creative アプリ(Windows・スマホ)。EQ と立体音響",
+  "dac_ja": null,
+  "cable_ja": "充電用 USB-C→A",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 22800,
+   "src": "発売時の直販、2024年1月"
+  },
+  "point_ja": "付属トランスミッターで7.1ch を無線で送れる",
+  "note_ja": "PS5・Switch で使えるかは公式に書かれていない",
+  "basis": "news",
+  "url": "https://sg.creative.com/p/headphones-headsets/sound-blaster-gh7",
+  "sources": [
+   "https://sg.creative.com/p/headphones-headsets/sound-blaster-gh7",
+   "https://av.watch.impress.co.jp/docs/news/1559072.html",
+   "https://www.pc-koubou.jp/products/detail.php?product_id=1067133"
+  ]
+ },
+ {
+  "id": "creative-sound-blasterx-h6",
+  "name": "Sound BlasterX H6",
+  "brand": "Creative",
+  "q": "Creative Sound BlasterX H6",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "usb",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb",
+    "35"
+   ],
+   "ps5": null,
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "usb",
+    "35"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "switch": "USB はテレビモード、3.5mm は携帯モード",
+   "ps5": "公式の案内は PS4 まで"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": "7.1ch(Windows のソフトを入れて USB でつなぐとき)",
+  "soft_ja": "Sound Blaster Connect(Windows)。EQ の型3つは本体で切り替え",
+  "dac_ja": null,
+  "cable_ja": "着脱式。USB(microUSB)約2m と 3.5mm 4極 約1.5m",
+  "pads_ja": "記憶フォームと通気性のあるメッシュ",
+  "glasses_ja": null,
+  "release": 2018,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "point_ja": "USB と 3.5mm の両方でつなげる有線",
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=78494/",
+  "sources": [
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0162/id=78494/",
+   "https://www.gdm.or.jp/pressrelease/2018/1010/279234"
+  ]
+ },
+ {
+  "id": "roccat-syn-pro-air",
+  "name": "Syn Pro Air",
+  "brand": "ROCCAT",
+  "q": "ROCCAT Syn Pro Air",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": "USB-A のトランスミッター",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 24,
+  "battery_note": null,
+  "charge_ja": "15分で5時間、USB-C",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "跳ね上げるとミュート",
+  "anc": null,
+  "surround_ja": "3D オーディオ / 7.1ch(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": "記憶フォームと布",
+  "glasses_ja": "メガネに当たる部分をやわらかくしたパッド",
+  "release": 2021,
+  "status": "ended",
+  "status_ja": "公式の製品ページがなくなり Turtle Beach のトップに転送、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "point_ja": "メガネに配慮したパッドの PC 用無線",
+  "note_ja": "ブランドは Turtle Beach に統合され、今は公式に載っていない",
+  "basis": "news",
+  "url": "https://prnewswire.com/news-releases/roccat-expands-pc-gaming-headset-lineup-with-the-all-new-premium-wireless-syn-pro-air-featuring-immersive-3d-audio-301300704.html",
+  "sources": [
+   "https://prnewswire.com/news-releases/roccat-expands-pc-gaming-headset-lineup-with-the-all-new-premium-wireless-syn-pro-air-featuring-immersive-3d-audio-301300704.html"
+  ]
+ },
+ {
+  "id": "roccat-elo-7-1-air",
+  "name": "ELO 7.1 AIR",
+  "brand": "ROCCAT",
+  "q": "ROCCAT ELO 7.1 AIR",
+  "type": "over",
+  "back": null,
+  "weight": 345,
+  "weight_ja": null,
+  "connect": [
+   "24g"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 24,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": null,
+  "mic_ja": null,
+  "anc": null,
+  "surround_ja": "7.1ch(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "充電用 約2m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2020,
+  "status": "ended",
+  "status_ja": "公式の製品ページがなくなり Turtle Beach のトップに転送、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 10680,
+   "src": "発売時の店頭予想、2020年10月"
+  },
+  "point_ja": "24時間使える PC 用の無線",
+  "note_ja": "ブランドは Turtle Beach に統合され、今は公式に載っていない",
+  "basis": "news",
+  "url": "https://www.gdm.or.jp/pressrelease/2020/1008/365717",
+  "sources": [
+   "https://www.gdm.or.jp/pressrelease/2020/1008/365717"
+  ]
+ },
+ {
+  "id": "roccat-elo-7-1-usb",
+  "name": "ELO 7.1 USB",
+  "brand": "ROCCAT",
+  "q": "ROCCAT ELO 7.1 USB",
+  "type": "over",
+  "back": null,
+  "weight": 374,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": null
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": null,
+  "mic_ja": null,
+  "anc": null,
+  "surround_ja": "7.1ch(PC)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約2.5m、USB",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2020,
+  "status": "ended",
+  "status_ja": "公式の製品ページがなくなり Turtle Beach のトップに転送、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 7480,
+   "src": "発売時の店頭予想、2020年10月"
+  },
+  "point_ja": "USB だけで7.1ch が使える PC 用の有線",
+  "note_ja": "ブランドは Turtle Beach に統合され、今は公式に載っていない",
+  "basis": "news",
+  "url": "https://www.gdm.or.jp/pressrelease/2020/1008/365717",
+  "sources": [
+   "https://www.gdm.or.jp/pressrelease/2020/1008/365717"
+  ]
+ },
+ {
+  "id": "roccat-elo-x-stereo",
+  "name": "ELO X STEREO",
+  "brand": "ROCCAT",
+  "q": "ROCCAT ELO X STEREO",
+  "type": "over",
+  "back": null,
+  "weight": 314,
+  "weight_ja": null,
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": null,
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "公式の案内は「PC・ゲーム機・モバイル」。3.5mm はコントローラーの端子につなぐ",
+   "xbox": "公式の案内は「PC・ゲーム機・モバイル」。3.5mm はコントローラーの端子につなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": null,
+  "mic_ja": null,
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "約1.65m、3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2020,
+  "status": "ended",
+  "status_ja": "公式の製品ページがなくなり Turtle Beach のトップに転送、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 5380,
+   "src": "発売時の店頭予想、2020年10月"
+  },
+  "point_ja": "3.5mm で PC・ゲーム機・スマホに使える有線",
+  "note_ja": "ブランドは Turtle Beach に統合され、今は公式に載っていない",
+  "basis": "news",
+  "url": "https://www.gdm.or.jp/pressrelease/2020/1008/365717",
+  "sources": [
+   "https://www.gdm.or.jp/pressrelease/2020/1008/365717"
+  ]
+ },
+ {
+  "id": "lucidsound-ls500x",
+  "name": "LS500X(Xbox版)",
+  "brand": "LucidSound",
+  "q": "LucidSound LS500X",
+  "type": "over",
+  "back": null,
+  "weight": 265,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "付属の USB アダプター。Xbox と PC をスイッチで切り替え",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": null,
+   "xbox": [
+    "24g"
+   ],
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 50,
+  "battery_note": "Bluetooth は最大70時間",
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": null,
+  "ohm": null,
+  "mic": "flip",
+  "mic_ja": "跳ね上げるとミュート",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載(在庫切れ・近日販売の表示)、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "Xbox と PC を1つのアダプターで切り替えられる",
+  "note_ja": "国内での販売は確かめられなかった",
+  "basis": "official",
+  "url": "https://www.powera.com/p/lucidsound/gaming-headsets/xbox-headsets/wireless/lucidsound-ls500x-wireless-gaming-headset-for-xbox-black-xbhs0504-01/",
+  "sources": [
+   "https://www.powera.com/p/lucidsound/gaming-headsets/xbox-headsets/wireless/lucidsound-ls500x-wireless-gaming-headset-for-xbox-black-xbhs0504-01/"
+  ]
+ },
+ {
+  "id": "drop-pc38x",
+  "name": "PC38X(EPOS PC38X)",
+  "brand": "Drop",
+  "q": "PC38X ゲーミングヘッドセット",
+  "type": "over",
+  "back": "open",
+  "weight": 253,
+  "weight_ja": "ケーブルを除く。込みで290.5g",
+  "connect": [
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "pc": "端子が2つに分かれた PC 用ケーブルを使う",
+   "ps5": "コントローラーの端子につなぐ",
+   "xbox": "コントローラーの端子につなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": null,
+  "driver": "dynamic",
+  "ohm": 28,
+  "mic": "flip",
+  "mic_ja": "跳ね上げるとミュート。双指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式。PC 用2.5m(3.5mm×2)とゲーム機・スマホ用(3.5mm 4極)。後者の長さは公式資料で1.5mと2mに分かれる",
+  "pads_ja": "ニットとベロアの2組が付属、交換できる",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式ストアに掲載",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "開放型の有線で、パッド2組とケーブル2本が付く",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://drop.com/buy/drop-epos-pc38x-gaming-headset",
+  "sources": [
+   "https://drop.com/buy/drop-epos-pc38x-gaming-headset",
+   "https://epi.eposaudio.com/globalassets/__pim/products/drop-series/drop--epos-pc38x/d1b912f0-7a3a-4d07-bc30-6cba602556cc_40548_fact-sheet-drop--epos-pc38x_en_original.pdf"
+  ]
+ },
+ {
+  "id": "mchose-v9",
+  "name": "V9",
+  "brand": "MCHOSE",
+  "q": "MCHOSE V9 ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 265,
+  "weight_ja": "マイクとレシーバーを除く",
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "付属の 2.4GHz レシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "公式の対応一覧にない",
+   "xbox": "公式の対応一覧にない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 125,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 53,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": "AI が雑音を減らす",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "MCHOSE のソフト。EQ とマイクの調整",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "約265g で、公式の最大は125時間",
+  "note_ja": "PS5 と Xbox は公式の対応一覧に書かれていない",
+  "basis": "official",
+  "url": "https://www.mchose.store/products/mchose-v9-series-wireless-gaming-headset",
+  "sources": [
+   "https://www.mchose.store/products/mchose-v9-series-wireless-gaming-headset"
+  ]
+ },
+ {
+  "id": "mchose-v9-pro",
+  "name": "V9 Pro",
+  "brand": "MCHOSE",
+  "q": "MCHOSE V9 Pro ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 275,
+  "weight_ja": "マイクとレシーバーを除く",
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "付属の 2.4GHz レシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "公式の対応一覧にない",
+   "xbox": "公式の対応一覧にない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 250,
+  "battery_note": null,
+  "charge_ja": "充電しながら使える",
+  "driver_mm": 53,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": null,
+  "mic_ja": "AI が雑音を減らす",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": "MCHOSE のソフト。EQ とマイクの調整",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "約275g で、公式の最大は250時間",
+  "note_ja": "PS5 と Xbox は公式の対応一覧に書かれていない",
+  "basis": "official",
+  "url": "https://www.mchose.store/products/mchose-v9-series-wireless-gaming-headset",
+  "sources": [
+   "https://www.mchose.store/products/mchose-v9-series-wireless-gaming-headset"
+  ]
+ },
+ {
+  "id": "jlab-nightfall",
+  "name": "Nightfall Wireless",
+  "brand": "JLab",
+  "q": "JLab Nightfall Wireless",
+  "type": "over",
+  "back": null,
+  "weight": 279,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "付属の USB ドングル。USB-A 変換付き",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": null,
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 60,
+  "battery_note": "Bluetooth は70時間以上",
+  "charge_ja": "10分で10時間。充電しながら使える",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "flip",
+  "mic_ja": "跳ね上げるとミュート。指向性",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "USB-C(充電用)",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "PlayStation・Switch・PC に使え、10分の充電で10時間",
+  "note_ja": "Xbox は公式の対応一覧に書かれていない",
+  "basis": "official",
+  "url": "https://www.jlab.com/en-se/pages/nightfall-wireless-headset",
+  "sources": [
+   "https://www.jlab.com/en-se/pages/nightfall-wireless-headset"
+  ]
+ },
+ {
+  "id": "redmagic-cyberbuds-dao",
+  "name": "Cyberbuds DAO TWS",
+  "brand": "REDMAGIC",
+  "q": "REDMAGIC Cyberbuds DAO TWS",
+  "type": "ear",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt"
+  ],
+  "dongle_ja": "付属のドングル。ケースに挿して保管できる",
+  "plat": {
+   "pc": [
+    "24g"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "ゲーム機に対応とあるが、機種の名前は書かれていない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 7.5,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 11,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "builtin",
+  "mic_ja": null,
+  "anc": true,
+  "surround_ja": null,
+  "soft_ja": "GoPer アプリ(スマホ)",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "ドングルをケースごと持ち歩ける ANC イヤホン",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://ca.redmagic.gg/blogs/product-information/transform-your-sound-and-gaming-experience-with-redmagic-cyberbuds-dao-tws",
+  "sources": [
+   "https://ca.redmagic.gg/blogs/product-information/transform-your-sound-and-gaming-experience-with-redmagic-cyberbuds-dao-tws"
+  ]
+ },
+ {
+  "id": "philips-tag5106",
+  "name": "TAG5106",
+  "brand": "Philips",
+  "q": "Philips TAG5106 ゲーミングヘッドセット",
+  "type": "over",
+  "back": "closed",
+  "weight": 375,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": "付属の USB レシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "35"
+   ],
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式は Xbox 対応とするが、つなぎかたは書いていない。3.5mm でつなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 45,
+  "battery_note": "LED 消灯時",
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "全指向性",
+  "anc": null,
+  "surround_ja": "DTS Headphone:X 2.0(PC のソフト)",
+  "soft_ja": "Philips Precision Center(PC)",
+  "dac_ja": null,
+  "cable_ja": "着脱式 3.5mm 1.5m、充電用 0.6m",
+  "pads_ja": "合成皮革と記憶フォーム",
+  "glasses_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "PC・PS・Switch・Xbox・スマホに対応と公式が書いている",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.documents.philips.com/assets/20231205/61d4a145a9454184b16bb0cf0079a949.pdf",
+  "sources": [
+   "https://www.documents.philips.com/assets/20231205/61d4a145a9454184b16bb0cf0079a949.pdf"
+  ]
+ },
+ {
+  "id": "eksa-e900-pro",
+  "name": "E900 Pro",
+  "brand": "EKSA",
+  "q": "EKSA E900 Pro",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": [
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "古い Xbox One は別売りのアダプターが必要",
+   "ps5": "コントローラーの端子につなぐ"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "単一指向性",
+  "anc": null,
+  "surround_ja": "7.1ch(EKSA 7.1 SoundBase、USB のとき)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "端子の違うケーブル2本が付属",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "端子の違うケーブル2本で多くの機械につながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.eksa.net/products/eksa-e900-pro-7-1-virtual-surround-sound-gaming-headset",
+  "sources": [
+   "https://www.eksa.net/products/eksa-e900-pro-7-1-virtual-surround-sound-gaming-headset"
+  ]
+ },
+ {
+  "id": "eksa-e1000-wt",
+  "name": "E1000 WT",
+  "brand": "EKSA",
+  "q": "EKSA E1000 WT",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "35"
+  ],
+  "dongle_ja": "USB-A",
+  "plat": {
+   "pc": [
+    "24g",
+    "35"
+   ],
+   "ps5": [
+    "24g",
+    "35"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "24g",
+    "35"
+   ],
+   "mobile": [
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式は Xbox One S/X を挙げる。3.5mm でつなぐ",
+   "mobile": "3.5mm。ミュートボタンは効かない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 36,
+  "battery_note": "ライト消灯時",
+  "charge_ja": "2.5時間。10分で約3時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "全指向性",
+  "anc": null,
+  "surround_ja": "7.1ch(2.4GHz のときだけ)",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式 3.5mm",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "2.4GHz と 3.5mm でゲーム機にもスマホにもつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.eksa.net/products/eksa-e1000-wt-true-2-4-ghz-wireless-gaming-headset-with-enc",
+  "sources": [
+   "https://www.eksa.net/products/eksa-e1000-wt-true-2-4-ghz-wireless-gaming-headset-with-enc"
+  ]
+ },
+ {
+  "id": "eksa-mako-bt",
+  "name": "Mako BT",
+  "brand": "EKSA",
+  "q": "EKSA Mako BT",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "35"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "35"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "bt",
+    "35"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "ゲーム機に対応とあるが、機種の名前は書かれていない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 25,
+  "battery_note": "Bluetooth は45時間。同じページに60時間の記載もある",
+  "charge_ja": "2.5時間",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": 20,
+  "mic": "removable",
+  "mic_ja": null,
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式 3.5mm 1.8m",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "2.4GHz・Bluetooth・3.5mm の3通りでつながる",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.eksa.net/products/eksa-mako-bt-wireless-gaming-headset",
+  "sources": [
+   "https://www.eksa.net/products/eksa-mako-bt-wireless-gaming-headset"
+  ]
+ },
+ {
+  "id": "redragon-h510-zeus-x-wireless",
+  "name": "H510 ZEUS-X Wireless",
+  "brand": "Redragon",
+  "q": "Redragon H510 ZEUS X ワイヤレス",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "付属の USB ナノレシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "ps5": "公式の案内は PS4 まで"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 53,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": null,
+  "anc": null,
+  "surround_ja": "7.1ch",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式 USB-C",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "海外の公式ストアに掲載。在庫は不明",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "2.4GHz・Bluetooth・USB の3通りでつながる",
+  "note_ja": "電池の時間は公式ページに書かれていない",
+  "basis": "official",
+  "url": "https://redragonshop.com/ja/products/h510-zeus-wireless-gaming-headset",
+  "sources": [
+   "https://redragonshop.com/ja/products/h510-zeus-wireless-gaming-headset"
+  ]
+ },
+ {
+  "id": "mchose-v9-turbo-plus",
+  "name": "V9 Turbo+",
+  "brand": "MCHOSE",
+  "q": "MCHOSE V9 Turbo+ ヘッドセット",
+  "type": "over",
+  "back": null,
+  "weight": 320,
+  "weight_ja": "マイクを除く。±5g",
+  "connect": [
+   "24g",
+   "bt",
+   "usb"
+  ],
+  "dongle_ja": "付属の 2.4GHz レシーバー",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "公式の対応一覧にない",
+   "ps5": "レシーバーを挿す。音量の不具合はファームウェア更新で直ると案内がある"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 160,
+  "battery_note": "Bluetooth は約200時間",
+  "charge_ja": "磁石でくっつく充電台が付属",
+  "driver_mm": 60,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "ミュートボタンと表示ライト付き",
+  "anc": null,
+  "surround_ja": "7.1ch(M HUB、Windows 10 以降)",
+  "soft_ja": "MCHOSE M HUB(Windows)。EQ、マイクの雑音除去",
+  "dac_ja": null,
+  "cable_ja": null,
+  "pads_ja": "合成皮革。交換用が1組付属",
+  "glasses_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "海外の公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "置くだけの充電台が付き、PS5 と Switch にも使える",
+  "note_ja": "Xbox は公式の対応一覧にない",
+  "basis": "official",
+  "url": "https://mchose.store/products/mchose-v9-turbo-magnetic-wireless-gaming-headset",
+  "sources": [
+   "https://mchose.store/products/mchose-v9-turbo-magnetic-wireless-gaming-headset"
+  ]
+ },
+ {
+  "id": "epomaker-gx1",
+  "name": "GX1",
+  "brand": "Epomaker",
+  "q": "EPOMAKER GX1 ヘッドセット",
+  "type": "over",
+  "back": "open",
+  "weight": 320,
+  "weight_ja": null,
+  "connect": [
+   "24g",
+   "bt",
+   "usb",
+   "35"
+  ],
+  "dongle_ja": "付属の 2.4GHz ドングル",
+  "plat": {
+   "pc": [
+    "24g",
+    "bt",
+    "usb",
+    "35"
+   ],
+   "ps5": [
+    "24g"
+   ],
+   "xbox": [
+    "35"
+   ],
+   "switch": [
+    "24g"
+   ],
+   "mobile": [
+    "bt"
+   ]
+  },
+  "plat_ja": {
+   "xbox": "有線だけ(USB-C→3.5mm ケーブル)",
+   "ps5": "Bluetooth は使えない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": 70,
+  "battery_note": "ライト消灯時。点灯で約30時間",
+  "charge_ja": "約3時間20分",
+  "driver_mm": 50,
+  "driver": "dynamic",
+  "ohm": null,
+  "mic": "removable",
+  "mic_ja": "内蔵マイクと、外せるブームマイク",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "着脱式。USB-C→3.5mm と USB-A→C の2本",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "海外の公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "開放型で無線。PC・PS5・Switch はドングル1つでつながる",
+  "note_ja": "Xbox では有線だけ",
+  "basis": "official",
+  "url": "https://epomaker.com/es/products/epomaker-gx1",
+  "sources": [
+   "https://epomaker.com/es/products/epomaker-gx1",
+   "https://epomaker.com/it/products/epomaker-gx1"
+  ]
+ },
+ {
+  "id": "redragon-h510-zeus-x",
+  "name": "H510 ZEUS-X(有線)",
+  "brand": "Redragon",
+  "q": "Redragon H510 ZEUS X",
+  "type": "over",
+  "back": null,
+  "weight": null,
+  "weight_ja": null,
+  "connect": [
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": [],
+   "switch": [
+    "usb"
+   ],
+   "mobile": null
+  },
+  "plat_ja": {
+   "ps5": "公式の案内は PS4 まで",
+   "xbox": "公式の対応一覧にない"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 53,
+  "driver": "dynamic",
+  "ohm": 64,
+  "mic": null,
+  "mic_ja": "全指向性。手元のボタンでミュート",
+  "anc": null,
+  "surround_ja": "7.1ch",
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "USB。音量・ミュートのコントローラー付き",
+  "pads_ja": "合成皮革と布、記憶フォーム",
+  "glasses_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "海外の公式ストアに掲載。在庫は不明",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "point_ja": "手元のコントローラーで音量とミュートを操作できる USB 有線",
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://redragonshop.com/ja/products/rgb-gaming-headset",
+  "sources": [
+   "https://redragonshop.com/ja/products/rgb-gaming-headset"
+  ]
+ },
+ {
+  "id": "kinera-celest-wyvern-boom-mic",
+  "name": "Celest Wyvern with Boom MIC",
+  "brand": "Kinera",
+  "q": "Kinera Celest Wyvern Boom MIC",
+  "type": "ear",
+  "back": null,
+  "weight": 32,
+  "weight_ja": "条件の記載なし",
+  "connect": [
+   "35",
+   "usb"
+  ],
+  "dongle_ja": null,
+  "plat": {
+   "pc": [
+    "35",
+    "usb"
+   ],
+   "ps5": null,
+   "xbox": null,
+   "switch": null,
+   "mobile": [
+    "usb"
+   ]
+  },
+  "plat_ja": {
+   "pc": "3.5mm の Black Pro と USB-C の Qing TypeC は別売り"
+  },
+  "simul": null,
+  "simul_ja": null,
+  "battery_h": null,
+  "battery_note": null,
+  "charge_ja": null,
+  "driver_mm": 10,
+  "driver": "dynamic",
+  "ohm": 32,
+  "mic": "removable",
+  "mic_ja": "ブームマイクを外せる",
+  "anc": null,
+  "surround_ja": null,
+  "soft_ja": null,
+  "dac_ja": null,
+  "cable_ja": "2ピンで外せる。3.5mm 版と USB-C 版がある",
+  "pads_ja": null,
+  "glasses_ja": null,
+  "release": 2024,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 5600,
+   "src": "発売時(3.5mm 版)、2024年10月"
+  },
+  "point_ja": "口元に伸びるブームマイクを外せる有線イヤホン",
+  "note_ja": "対応機種の名前は発表資料に書かれていない",
+  "basis": "news",
+  "url": "https://av.watch.impress.co.jp/docs/news/1629275.html",
+  "sources": [
+   "https://av.watch.impress.co.jp/docs/news/1629275.html"
+  ]
+ }
+]

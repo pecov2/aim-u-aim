@@ -1,0 +1,134 @@
+<link rel="stylesheet" href="hs.css?v=@V@">
+<nav class="hs-jump" aria-label="このページの中"><a href="#find">棚からしぼる</a><a href="#picks">候補</a><a href="#have">手持ちを調べる</a><a href="#vs">3台を比べる</a><a href="#rule">機械ごとの決まり</a><a href="#listSec">一覧</a></nav>
+
+<section class="app-sec" id="find">
+  <h2>使う機械を選ぶと、棚に残る</h2>
+  <div class="hs-two google-anno-skip">
+    <form class="hs-form" id="hsForm" onsubmit="return false">
+      <div class="hs-pre"><span>よくある使い方</span><button type="button" data-pre="fps">PCでFPS</button><button type="button" data-pre="two">PCとPS5を無線</button><button type="button" data-pre="xb">Xboxを無線</button><button type="button" data-pre="sw">Switchと通話</button></div>
+      <fieldset><legend>使う機械<small>全部につながるものだけ残します</small></legend>
+        <div class="hs-mac">
+          <label><input type="checkbox" name="p" value="pc"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M9 20h6M12 16v4"/></svg>PC</span></label>
+          <label><input type="checkbox" name="p" value="ps5"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10c3 0 4 9 3.4 11-.6 1.8-2.8 1-4.4-3H8c-1.6 4-3.8 4.8-4.4 3C3 16 4 7 7 7z"/><path d="M8 9.500v3M6.500 11h3"/></svg>PS5</span></label>
+          <label><input type="checkbox" name="p" value="xbox"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.500 7h9c3 0 4.500 8 4 10.500-.5 2-2.700 1.300-4.500-2.500H8c-1.800 3.800-4 4.500-4.500 2.500C3 15 4.500 7 7.500 7z"/><circle cx="8.500" cy="11" r="1.4"/><circle cx="15.500" cy="11" r="1.4"/></svg>Xbox</span></label>
+          <label><input type="checkbox" name="p" value="switch"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="6.500" width="19" height="11" rx="3"/><path d="M7 6.500v11M17 6.500v11"/></svg>Switch・2</span></label>
+          <label><input type="checkbox" name="p" value="mobile"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.500" width="10" height="19" rx="2"/><path d="M11 18.500h2"/></svg>スマホ</span></label>
+        </div>
+      </fieldset>
+      <p class="hs-live" aria-hidden="true">残り <b id="hsNm">0</b>台</p>
+      <fieldset><legend>つなぎかた</legend>
+        <div class="hs-seg"><label><input type="radio" name="con" value="any"><span>どちらでも</span></label><label><input type="radio" name="con" value="wl"><span>無線<small>2.4GHzのレシーバー</small></span></label><label><input type="radio" name="con" value="wr"><span>有線<small>3.5mm・USB</small></span></label></div>
+        <label class="hs-chk"><input type="checkbox" id="f_sim"><span>ゲームの音と、スマホの通話や音楽を<b>同時に</b>聞きたい</span></label>
+      </fieldset>
+      <fieldset><legend>重さ<small>真ん中は<span data-med></span>g</small></legend>
+        <div class="hs-seg"><label><input type="radio" name="w" value="any"><span>気にしない</span></label><label><input type="radio" name="w" value="320"><span>320g以下</span></label><label><input type="radio" name="w" value="280"><span>280g以下</span></label><label><input type="radio" name="w" value="250"><span>250g以下</span></label></div>
+      </fieldset>
+      <fieldset><legend>1日に使う時間 <output id="hsHt">3時間</output></legend>
+        <input type="range" id="hsH" min="1" max="12" step="1" aria-label="1日に使う時間">
+        <label class="hs-chk"><input type="checkbox" id="f_wk"><span>充電は<b>週に1回まで</b>にしたい(有線は充電なし)</span></label>
+      </fieldset>
+      <details class="hs-more"><summary>形・マイク・予算でしぼる<small id="hsMoreN"></small></summary><div>
+        <div class="hs-seg wide"><label><input type="radio" name="type" value="any"><span>形はどれでも</span></label><label><input type="radio" name="type" value="over"><span>ヘッドホン型</span></label><label><input type="radio" name="type" value="ear"><span>イヤホン型</span></label></div>
+        <label class="hs-fs">予算<select id="f_yen"><option value="any">気にしない</option><option value="5000">5千円以下</option><option value="10000">1万円以下</option><option value="20000">2万円以下</option><option value="30000">3万円以下</option></select></label>
+        <label class="hs-fs">密閉・開放<select id="f_open"><option value="any">気にしない</option><option value="closed">密閉型と書いてあるもの</option><option value="open">開放型と書いてあるもの</option></select></label>
+        <label class="hs-chk"><input type="checkbox" id="f_fold"><span>マイクを外せる・しまえる</span></label>
+        <label class="hs-chk"><input type="checkbox" id="f_anc"><span>ノイズキャンセリング付き</span></label>
+        <label class="hs-chk wide"><input type="checkbox" id="f_jp"><span>日本の公式・代理店・量販店で扱いのあるものだけ</span></label>
+      </div></details>
+    </form>
+    <div class="hs-wall">
+      <div class="hs-wh"><p aria-live="polite"><span>残り</span><b id="hsN">0</b><span id="hsBase"></span></p><button type="button" id="hsReset">条件を戻す</button></div>
+      <div id="hsCutW"><ul class="hs-cut" id="hsCut" aria-label="条件を外したときに増える台数"></ul></div>
+      <div class="hs-shelf" id="hsShelf"></div>
+      <ul class="hs-key"><li><i class="cw"></i>2.4GHz・Xbox無線</li><li><i class="cb"></i>Bluetoothだけ</li><li><i class="cl"></i>有線だけ</li><li><i class="pk"></i>下の候補</li></ul>
+      <p class="hs-un" id="hsUn"></p>
+      <div class="hs-tip" id="hsTip" hidden></div>
+    </div>
+  </div>
+  <p class="small">棚の絵は、形・マイク・つなぎかた・開放型かどうか・重さから描いた<b>印</b>で、製品の見た目ではありません。重いほど大きく、太く描いています。押すと仕様が開きます。</p>
+</section>
+
+<section class="app-sec" id="picks">
+  <div class="hs-hd"><h2>残ったなかの候補 <small id="hsPn"></small></h2><button type="button" class="hs-b" id="hsShare">この条件のリンクをコピー</button></div>
+  <ol class="hs-pick google-anno-skip" id="hsPick"></ol>
+  <button type="button" class="hs-all" id="hsAll"></button>
+  <details class="hs-how"><summary>候補の選び方(計算のしかた)</summary>
+    <p>「いちばん軽い」「電池がいちばん長い」「いちばん安い」は、公表されている数字だけで決まります。同じ製品のPS版・Xbox版などは1つにまとめています。</p>
+    <p>「総合」は、このサイトが決めた配点です。選んだ機械に公式に対応していること、軽さ、電池のもち、いまの価格、プロの使用人数、発売の新しさを足し、価格や重さが分からないもの、Bluetoothだけでつながるもの、販売を確かめられないものを引きます。広告かどうかは順番に使っていません。</p>
+    <p><b>音の良し悪しは点数に入れていません。</b>実物を聴き比べたページではないためです。</p>
+  </details>
+</section>
+
+<section class="app-sec" id="have">
+  <h2>手持ちのヘッドセットは、何につながる?</h2>
+  <p class="hs-lead">いま持っているもの、気になっているものを選ぶと、5つの機械それぞれへのつなぎかたが出ます。</p>
+  <div class="hs-hs google-anno-skip"><select id="hsHaveS" aria-label="調べるヘッドセット"></select><div id="hsHave" aria-live="polite"></div></div>
+</section>
+
+<section class="app-sec" id="vs">
+  <div class="hs-hd"><h2>3台を並べて比べる</h2><button type="button" class="hs-b" id="cmpShare">この比較のリンクをコピー</button></div>
+  <div class="hs-sel google-anno-skip"><label class="s0"><i></i><select id="c0" aria-label="1台目"></select></label><label class="s1"><i></i><select id="c1" aria-label="2台目"></select></label><label class="s2"><i></i><select id="c2" aria-label="3台目"></select></label></div>
+  <div class="hs-opt google-anno-skip"><label class="hs-chk"><input type="checkbox" id="cOnly"><span>同じ内容の行をかくす</span></label><label class="hs-hh">1日に使う時間 <input type="range" id="hsH2" min="1" max="12" step="1"><output id="hsH2t">3時間</output></label></div>
+  <div class="google-anno-skip" id="hsCmp"></div>
+  <p class="small">オレンジの丸は、違いのある行です。イヤホン型の重さは両耳ぶんで描いています。電池はメーカーが公表している最大の時間で、音量や設定で短くなります。お店へのリンクは広告(アフィリエイト)です。</p>
+</section>
+
+<section class="app-sec" id="rule">
+  <h2>機械ごとの決まり</h2>
+  <p class="hs-lead">ヘッドセットの性能とは別に、機械の側で「受け付けるつなぎかた」が決まっています。台数は、日本で買える機種のうち、公式に対応と書かれているものの数です。</p>
+  <div class="hs-tw google-anno-skip" id="hsRule"></div>
+  <p class="small">○ ふつうに使える △ 条件がある × 使えない。PCの Bluetooth は音の遅れがあるので△にしています。</p>
+</section>
+
+<section class="app-sec" id="listSec">
+  <h2>一覧から探す</h2>
+  <div class="hs-f"><input type="search" id="lQ" placeholder="名前で探す(例: BlackShark、INZONE、Nova)" aria-label="名前で探す"><select id="lB" aria-label="メーカー"></select><select id="lM" aria-label="出す範囲"><option value="jp">日本で買えるもの</option><option value="sel">上でしぼった結果だけ</option><option value="all">終了・海外も含めて全部</option></select><select id="lS" aria-label="並び順"><option value="pop">プロの使用が多い順・新しい順</option><option value="w">軽い順</option><option value="b">電池が長い順</option><option value="y">安い順</option><option value="n">新しい順</option></select></div>
+  <p class="hs-ln-n" id="lN" aria-live="polite"></p>
+  <ul class="hs-dk"><li><span class="hs-dots"><i class="ky"><svg class="hs-pi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M9 20h6M12 16v4"/></svg></i></span>公式に対応</li><li><span class="hs-dots"><i class="km"><svg class="hs-pi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M9 20h6M12 16v4"/></svg></i></span>3.5mmなので使える見込み</li><li><span class="hs-dots"><i class="ku"><svg class="hs-pi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M9 20h6M12 16v4"/></svg></i></span>記載が見つからない</li><li><span class="hs-dots"><i class="kn"><svg class="hs-pi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M9 20h6M12 16v4"/></svg></i></span>対応していない</li></ul>
+  <ul class="hs-list google-anno-skip" id="hsList"></ul>
+  <button type="button" class="hs-all" id="lMore" hidden></button>
+</section>
+
+<section class="about prose">
+  <h2>まず「つながるか」、次に「重さ」、最後に「電池」</h2>
+  <p>ヘッドセットの失敗でいちばん取り返しがつかないのは、<b>自分の機械につながらない</b>ことです。無線だからどれでも、とはなりません。同じ名前でも、PC版・PlayStation版・Xbox版で中身が分かれている製品が多くあります。</p>
+  <p>つながるものがそろったら、次は重さです。このページで重さを確かめられた、日本で買えるヘッドホン型の真ん中は<b><span data-med></span>g</b>でした。長く遊ぶ人ほど、軽いものから見ていくのが確実です。電池は、1日に使う時間で割ると、充電の回数に直せます。</p>
+
+  <h2>Xbox だけは、別に考える</h2>
+  <p>Xbox は Bluetooth の音声機器を受け付けず、PC・PS5用のUSBレシーバーも、ほとんどは挿しても音が出ません。無線で使うなら<b>「Xbox用」と書かれた版</b>か、レシーバーのいらない Xbox無線の機種を選びます。有線なら、3.5mmのヘッドセットをコントローラーに挿せば使えます。</p>
+  <p>Xbox版は PC や PS5 でも使えるものが多いので、全部の機械で使いたい人は Xbox版から探すと早く決まります。ただし逆に、Xbox版だと PS5 で使えない製品もあります。詳細の「つながる機械」で確かめてください。</p>
+
+  <h2>「2.4GHzとBluetooth対応」でも、同時に鳴るとは限らない</h2>
+  <p>箱に両方書いてあっても、<b>切り替え式</b>の製品と、<b>2つの音を重ねられる</b>製品があります。Switch で遊びながらスマホの Discord で話す、といった使い方には、重ねられるものが必要です。上の「同時に聞きたい」にチェックを入れると、公式にそう書かれている機種だけが残ります。</p>
+  <p>いまのヘッドセットが3.5mmなら、買い替えずに、ゲームと通話の音を混ぜる機械を足す方法もあります。つなぎかたは<a href="/app/mixamp-compare/">ミックスアンプ比較</a>で配線図にしています。</p>
+
+  <h2>よくある質問</h2>
+  <h3 class="faq-q">Bluetoothのヘッドホンは PS5 で使えますか?</h3>
+  <div class="faq-a"><p>そのままではつながりません。PS5 の本体は Bluetooth の音声に対応していないためです。PS5 では、付属のUSBレシーバーでつなぐ2.4GHzの機種か、コントローラーに挿す3.5mmの機種を選びます。手持ちのヘッドホンに3.5mmケーブルが付いていれば、それをコントローラーに挿す方法があります。</p></div>
+  <h3 class="faq-q">Switch 2 で、マイクつきの無線ヘッドセットを使うには?</h3>
+  <div class="faq-a"><p>Switch と Switch 2 は Bluetooth の音声を聞けますが、<b>マイクには対応していない</b>と任天堂が案内しています。声も使うなら、「Switch対応」と書かれた2.4GHzレシーバーの機種か、本体に挿す3.5mmの機種を選びます。レシーバーには、初代 Switch だけで Switch 2 では使えないものもあるので、詳細の注意を見てください。</p></div>
+  <h3 class="faq-q">無線は、有線より遅れますか?</h3>
+  <div class="faq-a"><p>Bluetooth は遅れが分かりやすく、FPS には向きません。2.4GHzの専用レシーバーは、ゲームでの遅れを小さくするための方式で、プロの使用人数が多い BlackShark V3 Pro や PRO X 2 LIGHTSPEED もこれを使っています。遅れの数字は測り方がメーカーでそろっていないため、このページには載せていません。</p></div>
+  <h3 class="faq-q">USB と 3.5mm、有線ならどちらがいいですか?</h3>
+  <div class="faq-a"><p>機械を替えて使うなら3.5mmです。PC、PS5、Xbox、Switch のどれにも挿せて、ミックスアンプや外付けの DAC も使えます。USB は、PC で EQ や立体音響の設定アプリを使いたい人向けです。両方つなげる機種なら、あとで迷いません。</p></div>
+  <h3 class="faq-q">開放型と密閉型、FPSにはどちらですか?</h3>
+  <div class="faq-a"><p>家族や外の音が入る部屋なら密閉型です。静かな部屋で、蒸れや耳のこもりが気になる人には開放型という選び方があります。開放型は音が外にもれるので、近くに人がいる場所には向きません。足音の聞こえやすさは製品ごとの音づくりで変わり、型だけでは決まりません。</p></div>
+  <h3 class="faq-q">7.1chサラウンドは使ったほうがいいですか?</h3>
+  <div class="faq-a"><p>ゲームの中に立体音響の設定がある場合は、<b>どちらか片方だけ</b>にします。両方をオンにすると、方向の処理が二重にかかります。ヘッドセット側の立体音響は、PCの設定アプリを入れたときだけ働くものが多く、ゲーム機では使えないことがあります。働く場所は、詳細の「立体音響」にまとめました。</p></div>
+  <h3 class="faq-q">いま、プロに多いヘッドセットは何ですか?</h3>
+  <div class="faq-a"><p>ProSettings の集計(2026年12月に確認)では、Razer BlackShark V3 Pro が427人でいちばん多く、BlackShark V2 Pro が296人、HyperX Cloud II が268人、PRO X 2 LIGHTSPEED が179人と続きます。大会では運営が用意した機材を使うこともあるので、「買うべき順」とは限りません。</p></div>
+
+  <h2>データについて</h2>
+  <ul>
+    <li>2026年12月27日に@N@機種を調べました。つながる機械、重さ、電池などは、メーカーの製品ページ、説明書、サポートの記事からです。公式で読めないものは、販売店の仕様欄か発表記事に載った値を使い、詳細に書いています。ほかのサイトが測った値や感想は使っていません。</li>
+    <li>「記載なし」は、公式に書かれているのを見つけられなかった項目で、使えないという意味ではありません。「使える見込み」は、3.5mm端子の一般的なつながりかたから、このサイトが判断したものです。</li>
+    <li>実物をつないだり、聴いたりして確かめたものではありません。本体やファームウェアの更新で変わることがあるので、買う前に詳細にあるメーカーのページを見てください。</li>
+    <li>価格は、確かめた時期と出どころを付けています。セール中の値や、発売時の値もあります。いまの価格はお店で確かめてください。</li>
+    <li>機械ごとの決まりは、<a href="https://support.nintendo.com/jp/switch2/mastery/bluetooth-audio/index.html" rel="noopener" target="_blank">任天堂サポート</a>、<a href="https://support.xbox.com/en-US/help/hardware-network/accessories/connect-compatible-headset" rel="noopener" target="_blank">Xbox サポート(英語)</a>、PS5については<a href="https://www.engadget.com/2230993/how-to-connect-bluetooth-headphones-to-ps5/" rel="noopener" target="_blank">Engadget の解説(英語)</a>を確かめました。プロの使用人数は<a href="https://prosettings.net/gear/stats" rel="noopener" target="_blank">ProSettings</a>です。</li>
+  </ul>
+  <p>音の設定まで詰めるなら、<a href="/archives/1815/">FPS向けゲーミングヘッドセットの選び方</a>と、<a href="/archives/910/">PCでゲーム音とボイスチャットを分ける使い方</a>もどうぞ。</p>
+</section>
+
+<script src="js/data.js?v=@V@"></script>
+<script src="js/draw.js?v=@V@"></script>
+<script src="js/hs.js?v=@V@"></script>

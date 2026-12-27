@@ -519,6 +519,11 @@ TOOLS = [
          lead="いま使っているパッドや振り向き、机の大きさから、合う滑りとサイズの候補を出します。約120種類を公式の説明で並べ、3枚まで重ねて比べられます。",
          desc="約120種類のマウスパッドを、滑り・硬さ・素材・大きさで比較。いまのパッドより「もう少し滑る・止まる」1枚や、机に置いたときの大きさと180°振り向きの余裕もわかる無料の診断です。",
          words=["マウスパッド", "パッド", "滑り", "止め", "布", "ガラス", "Artisan", "コントロール", "スピード"]),
+    dict(key="hs", name="ヘッドセット比較(つながる機械・重さ・電池)", h1='ヘッドセット比較<small class="hs-h1">つながる機械・重さ・電池でしぼる</small>', en="HEADSET COMPARE", url="/app/headset-compare/", page="headset-compare", obj="headset", color="",
+         title="ゲーミングヘッドセット比較｜PS5・Switch 2・Xbox・PC、どれにつながるかで選ぶ",
+         lead="使う機械を選ぶと、つながるヘッドセットだけが棚に残ります。重さ、電池、スマホの通話を一緒に聞けるかでしぼり、3台まで並べて比べられます。ゲーム用イヤホンも入れて@N@機種。",
+         desc="ゲーミングヘッドセット・ゲーム用イヤホン@N@機種を比較。PC・PS5・Xbox・Switch・スマホのどれに、2.4GHz・Bluetooth・USB・3.5mmのどれでつながるかを公式情報で確かめ、重さ・電池・マイク・価格でしぼれる無料の比較表です。",
+         words=["ヘッドセット", "ヘッドホン", "イヤホン", "サウンド", "マイク", "足音", "ボイスチャット", "密閉型", "開放型", "Bluetooth", "サラウンド"]),
     dict(key="mix", name="ミックスアンプ比較(配線図・対応機種)", h1='ミックスアンプ比較<small class="ma-h1">配線図つき・PS5 / Switch / Xbox / PC 対応表</small>', en="MIXAMP", url="/app/mixamp-compare/", page="mixamp-compare", obj="mixamp", color="",
          title="ミックスアンプ比較｜PS5・PS4・Switch・Xbox・PCのつなぎ方を配線図で(要らない場合も)",
          lead="遊ぶ機種とヘッドセット、話す相手を選ぶと、そもそも要るか、どれを、どのケーブルでつなぐかを配線図で出します。ミックスアンプとゲーム用DAC、ミキサー@N@機種の対応表つき。",
@@ -596,7 +601,7 @@ def partners_box(title="ラグ・Ping が気になるなら、経路を変える
 
 
 # データを確かめ終える(data/<dir>/READY ができる)まで、そのツールは出さない
-_GATED = {"mc": "mice", "mix": "mixamp", "pad": "pads"}
+_GATED = {"hs": "headsets", "mc": "mice", "mix": "mixamp", "pad": "pads"}
 TOOLS = [t for t in TOOLS if t["key"] not in _GATED or os.environ.get("PREVIEW_TOOLS")
          or os.path.exists(os.path.join(ROOT, "data", _GATED[t["key"]], "READY"))]
 
@@ -612,7 +617,7 @@ def tool_card(t, big=False):
             f'<span class="tool-d">{esc(t["desc"])}</span><span class="tool-go">無料で使う →</span></span></a>')
 
 
-TOOL_ONE = {"mix": "つなぎ方を配線図で。要らない場合も分かる", "turn": "ゲームが変わっても同じ振り向きにする", "mouse": "二重クリック・ホイール・Hz・DPI の故障を診断",
+TOOL_ONE = {"hs": "使う機械につながるヘッドセットだけを残す", "mix": "つなぎ方を配線図で。要らない場合も分かる", "turn": "ゲームが変わっても同じ振り向きにする", "mouse": "二重クリック・ホイール・Hz・DPI の故障を診断",
             "hz": "60Hz と 240Hz の違いを目で見る", "pc": "CPU と GPU の相性・ボトルネックを確認", "mc": "手の大きさに合うマウスを約220機種から探す",
             "at": "ゲームと同じ感度で、エイムを6種目測定", "mon": "Hz・フレーム落ち・残像をチェック", "kb": "同時押し・チャタリング・入力をテスト",
             "pad": "自分に合う滑りと止めのパッドを診断"}
@@ -1197,6 +1202,37 @@ def build_mixamp():
     return len(out)
 
 
+HS_N = {}
+# ProSettings の全タイトル集計(2026年12月。上位15機種の人数だけ読めた)。機種 id: 人数
+HS_PRO = {"razer-blackshark-v3-pro": 427, "razer-blackshark-v2-pro-2023": 296, "hyperx-cloud-ii": 268, "logitech-g-pro-x-2-lightspeed": 179, "logitech-g-pro-x": 128, "hyperx-cloud-iii": 72, "hyperx-cloud-iii-wireless": 50, "logitech-g-pro-x-wireless": 47, "asus-rog-delta-ii": 43, "hyperx-cloud-alpha": 41, "hyperx-cloud-ii-wireless": 37, "razer-blackshark-v2": 29, "logitech-g-pro-x3-lightspeed": 25}
+
+
+def build_headsets():
+    """data/headsets/*.json(公式仕様)をまとめて、ヘッドセット比較が読む JS にする。決まりは data/headsets/SCHEMA.md。"""
+    base = os.path.join(ROOT, "data", "headsets")
+    if not os.path.exists(os.path.join(base, "READY")):
+        return 0
+    out = [m for f in sorted(glob.glob(os.path.join(base, "*.json"))) for m in json.load(open(f, encoding="utf-8"))]
+    if len({m["id"] for m in out}) != len(out):
+        raise SystemExit("data/headsets: id が重なっています")
+    rows = []
+    for m in out:
+        r = {k: v for k, v in m.items() if v not in (None, "", {}) and k not in ("sources", "simul", "plat")}
+        r["simul"], r["plat"], r["src"] = m["simul"], m["plat"], (m["sources"] or [])[:4]
+        if m["id"] in HS_PRO:
+            r["pro"] = HS_PRO[m["id"]]
+        rows.append(r)
+    HS_N["n"] = len(rows)
+    for t in TOOLS:
+        if t["key"] == "hs":
+            for k in ("lead", "desc"):
+                t[k] = t[k].replace("@N@", str(len(rows)))
+    os.makedirs(os.path.join(ROOT, "app", "headset-compare", "js"), exist_ok=True)
+    open(os.path.join(ROOT, "app", "headset-compare", "js", "data.js"), "w", encoding="utf-8").write(
+        "window.HeadsetData=" + json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + ";\n")
+    return len(rows)
+
+
 def app_page(t, posts):
     """ツールのページ(/app/<name>/)。中身は content/apps/<name>.html、動きは app/<name>/js/ の JavaScript。"""
     inner = open(os.path.join(ROOT, "content", "apps", t["page"] + ".html"), encoding="utf-8").read()
@@ -1211,6 +1247,10 @@ def app_page(t, posts):
         base = os.path.join(ROOT, "app", "mouse-compare")
         ver = hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("mc.css", "js/mice.js", "js/shape.js", "js/mc.js"))).hexdigest()[:8]
         inner = inner.replace("@V@", ver).replace("@N@", str(MICE_N["n"]))
+    if t["key"] == "hs":
+        base = os.path.join(ROOT, "app", "headset-compare")
+        ver = hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("hs.css", "js/data.js", "js/draw.js", "js/hs.js"))).hexdigest()[:8]
+        inner = inner.replace("@V@", ver).replace("@N@", str(HS_N["n"]))
     if t["key"] == "mix":
         base = os.path.join(ROOT, "app", "mixamp-compare")
         ver = hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("ma.css", "js/data.js", "js/wire.js", "js/ma.js", "js/knob.js"))).hexdigest()[:8]
@@ -1433,6 +1473,7 @@ GENERATED = ["index.html", "archives", "pc", "fps", "network", "device", "journa
 
 def build():
     posts = load_posts()
+    build_headsets()
     build_mixamp()   # 台数をツールの紹介文に入れるので、最初に呼ぶ
     by_id = {p["id"]: p for p in posts}
     ACTIVE.clear()

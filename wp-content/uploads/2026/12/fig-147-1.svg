@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 690" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="690" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — どの版を使うか</text>
+  <text x="48" y="92" font-size="36" font-weight="900" fill="#17181C" text-anchor="start">入れる前に、BusSpeed を見る</text>
+  <rect x="48" y="130" width="500" height="96" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+  <text x="76" y="170" font-size="26" font-weight="700" fill="#17181C" text-anchor="start">メーカーのソフトや本体で</text>
+  <text x="76" y="206" font-size="26" font-weight="700" fill="#17181C" text-anchor="start">1000Hz を選べる?</text>
+  <path d="M548 178 L620 178 M607 169 L620 178 L607 187" stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <text x="584" y="162" font-size="22" font-weight="700" fill="#6F717A" text-anchor="middle">はい</text>
+  <rect x="628" y="130" width="284" height="96" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="770" y="188" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">hidusbf は不要</text>
+  <path d="M298 226 L298 290 M289 277 L298 290 L307 277" stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <text x="318" y="266" font-size="22" font-weight="700" fill="#6F717A" text-anchor="start">いいえ</text>
+  <rect x="48" y="296" width="864" height="70" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+  <text x="76" y="341" font-size="26" font-weight="700" fill="#17181C" text-anchor="start">Setup.exe の「Copy IDs」で BusSpeed を見る</text>
+  <path d="M180 366 L180 430 M171 417 L180 430 L189 417" stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <text x="196" y="406" font-size="24" font-weight="900" fill="#FF5A1F" text-anchor="start">Full</text>
+  <path d="M480 366 L480 430 M471 417 L480 430 L489 417" stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <text x="496" y="406" font-size="24" font-weight="900" fill="#6F717A" text-anchor="start">High</text>
+  <path d="M780 366 L780 430 M771 417 L780 430 L789 417" stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <text x="764" y="406" font-size="24" font-weight="900" fill="#6F717A" text-anchor="end">Low</text>
+  <rect x="48" y="436" width="276" height="170" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="4"/>
+  <text x="186" y="482" font-size="30" font-weight="900" fill="#FF5A1F" text-anchor="middle">NOPATCH 版</text>
+  <text x="186" y="524" font-size="30" font-weight="900" fill="#FF5A1F" text-anchor="middle">で試す</text>
+  <text x="186" y="578" font-size="24" font-weight="400" fill="#17181C" text-anchor="middle">整合性はオンのまま</text>
+  <rect x="342" y="436" width="276" height="170" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+  <text x="480" y="482" font-size="28" font-weight="900" fill="#17181C" text-anchor="middle">NOPATCH 版で</text>
+  <text x="480" y="524" font-size="28" font-weight="900" fill="#17181C" text-anchor="middle">試せる</text>
+  <text x="480" y="578" font-size="24" font-weight="400" fill="#17181C" text-anchor="middle">上がる保証はない</text>
+  <rect x="636" y="436" width="276" height="170" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+  <text x="774" y="482" font-size="28" font-weight="900" fill="#17181C" text-anchor="middle">買い替えが</text>
+  <text x="774" y="524" font-size="28" font-weight="900" fill="#17181C" text-anchor="middle">おすすめ</text>
+  <text x="774" y="578" font-size="24" font-weight="400" fill="#17181C" text-anchor="middle">2000Hz 以上も同じ</text>
+  <text x="48" y="656" font-size="22" font-weight="400" fill="#6F717A" text-anchor="start">メモリ整合性は、Windows の中心部分を守る機能。切らずに済む使い方だけにする</text>
+</svg>

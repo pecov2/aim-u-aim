@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <rect width="960" height="500" fill="#FFFFFF"/>
+
+  <text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — hidusbf を外す順番</text>
+  <text x="48" y="92" font-size="36" font-weight="900" fill="#17181C" text-anchor="start">機器から外してから、消す</text>
+  <rect x="48" y="130" width="400" height="180" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="4"/>
+  <text x="76" y="178" font-size="30" font-weight="900" fill="#FF5A1F" text-anchor="start">1 フィルターを外す</text>
+  <text x="76" y="224" font-size="24" font-weight="400" fill="#17181C" text-anchor="start">Filter On Device の</text>
+  <text x="76" y="258" font-size="24" font-weight="400" fill="#17181C" text-anchor="start">チェックを外す</text>
+  <text x="76" y="292" font-size="24" font-weight="700" fill="#17181C" text-anchor="start">→ Restart を押す</text>
+  <path d="M448 220 L504 220 M491 211 L504 220 L491 229" stroke="#FF5A1F" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <rect x="512" y="130" width="400" height="180" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="4"/>
+  <text x="540" y="178" font-size="30" font-weight="900" fill="#FF5A1F" text-anchor="start">2 ドライバーを消す</text>
+  <text x="540" y="224" font-size="24" font-weight="400" fill="#17181C" text-anchor="start">Install Service を右クリック</text>
+  <text x="540" y="258" font-size="24" font-weight="700" fill="#17181C" text-anchor="start">→ UnInstall Service</text>
+  <rect x="48" y="346" width="864" height="106" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+  <text x="76" y="390" font-size="26" font-weight="900" fill="#17181C" text-anchor="start">逆の順番にすると…</text>
+  <text x="76" y="428" font-size="26" font-weight="400" fill="#17181C" text-anchor="start">フィルターだけが機器に残り、マウスが動かなくなる</text>
+</svg>

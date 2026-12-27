@@ -1,90 +1,183 @@
-  <section class="app-sec" id="diag">
-    <h2>合うタイプを診断する</h2>
-    <form class="pd-q" id="padForm" onsubmit="return false">
-      <fieldset><legend>1. 振り向き(360°回るのにマウスを動かす距離)</legend>
-        <label><input type="radio" name="sens" value="high">25cm 未満(手首中心)</label>
-        <label><input type="radio" name="sens" value="mid" checked>25〜45cm</label>
-        <label><input type="radio" name="sens" value="low">45cm 以上(腕全体)</label>
-        <a class="pd-link" href="/app/aim-turn/">自分の振り向きを計算する →</a>
+<link rel="stylesheet" href="pad.css?v=@V@">
+<nav class="pm-jump" aria-label="このページの中"><a href="#diag">診断する</a><a href="#deskSec">机に置いてみる</a><a href="#mapSec">滑りの並び</a><a href="#listSec">一覧から探す</a><a href="#padCompareSec">3枚を比べる</a></nav>
+
+<section class="app-sec pm-bench" id="diag">
+  <h2>合うパッドを診断する</h2>
+  <div class="pm-two">
+    <form class="pm-form" id="padForm" onsubmit="return false">
+      <fieldset class="wide"><legend>いま使っているパッド<small>選ぶと、それを基準に「もう少し滑る・止まる」で探せます</small></legend>
+        <select id="fCur" aria-label="いま使っているパッド"></select>
+        <div class="pm-seg" id="wantBox" hidden>
+          <label><input type="radio" name="want" value="stop"><span>もう少し止めたい</span></label>
+          <label><input type="radio" name="want" value="same" checked><span>同じ滑りで替えたい</span></label>
+          <label><input type="radio" name="want" value="glide"><span>もう少し滑らせたい</span></label>
+        </div>
       </fieldset>
-      <fieldset><legend>2. よく遊ぶゲーム</legend>
-        <label><input type="radio" name="game" value="tac" checked>VALORANT・CS2 など(止めて撃つ)</label>
-        <label><input type="radio" name="game" value="trk">Apex・オーバーウォッチ・フォートナイトなど(追いかけて撃つ)</label>
-        <label><input type="radio" name="game" value="mix">いろいろ</label>
+      <fieldset class="wide"><legend>振り向き<small>360°回るのにマウスを動かす長さ</small></legend>
+        <div class="pm-rng"><input type="range" id="cmR" min="10" max="120" step="1" aria-label="振り向き cm(つまみ)"><span class="pm-num"><input type="number" id="cm" min="10" max="120" step="0.1" inputmode="decimal" aria-label="振り向き cm"><em>cm</em></span></div>
+        <p class="pm-note" id="cmNote"></p>
+        <details id="cBox"><summary>cm が分からない → DPI と感度から出す</summary>
+          <div class="pm-calc"><label>タイトル<select id="cG"></select></label><label>DPI<input id="cD" type="number" inputmode="numeric" min="1" placeholder="800"></label><label>感度<input id="cS" type="number" inputmode="decimal" min="0" step="any" placeholder="0.35"></label></div>
+          <p class="pm-note" id="cOut" aria-live="polite"></p>
+        </details>
       </fieldset>
-      <fieldset><legend>3. 好きな操作感</legend>
-        <label><input type="radio" name="feel" value="stop">ピタッと止めたい</label>
-        <label><input type="radio" name="feel" value="any" checked>どちらでもない・わからない</label>
-        <label><input type="radio" name="feel" value="glide">軽く速く動かしたい</label>
+      <fieldset id="gameBox"><legend>撃ち方</legend>
+        <div class="pm-seg v">
+          <label><input type="radio" name="game" value="tac"><span>止めて撃つ<small>VALORANT・CS2・R6S など</small></span></label>
+          <label><input type="radio" name="game" value="trk"><span>追いかけて撃つ<small>Apex・オーバーウォッチなど</small></span></label>
+          <label><input type="radio" name="game" value="mix"><span>いろいろ</span></label>
+        </div>
       </fieldset>
-      <fieldset><legend>4. 手汗・部屋の湿気</legend>
-        <label><input type="radio" name="hum" value="yes">気になる</label>
-        <label><input type="radio" name="hum" value="no" checked>あまり気にならない</label>
+      <fieldset id="feelBox"><legend>好きな操作感</legend>
+        <div class="pm-seg v">
+          <label><input type="radio" name="feel" value="-1"><span>ピタッと止めたい</span></label>
+          <label><input type="radio" name="feel" value="0"><span>どちらでもない・わからない</span></label>
+          <label><input type="radio" name="feel" value="1"><span>軽く速く動かしたい</span></label>
+        </div>
       </fieldset>
-      <fieldset><legend>5. 机の奥行き(パッドを置ける幅)</legend>
-        <label><input type="radio" name="desk" value="350">40cm 未満</label>
-        <label><input type="radio" name="desk" value="500" checked>40〜60cm</label>
-        <label><input type="radio" name="desk" value="9999">60cm 以上</label>
+      <fieldset><legend>手汗・湿気</legend>
+        <div class="pm-seg">
+          <label><input type="radio" name="hum" value="0"><span>気にならない</span></label>
+          <label><input type="radio" name="hum" value="1"><span>気になる</span></label>
+        </div>
       </fieldset>
-      <fieldset><legend>6. パッドの硬さ</legend>
-        <label><input type="radio" name="hard" value="soft">やわらかめ</label>
-        <label><input type="radio" name="hard" value="mid">ふつう</label>
-        <label><input type="radio" name="hard" value="hard">かため</label>
-        <label><input type="radio" name="hard" value="any" checked>こだわらない</label>
+      <fieldset><legend>硬さ</legend>
+        <div class="pm-seg">
+          <label><input type="radio" name="hard" value="any"><span>どれでも</span></label>
+          <label><input type="radio" name="hard" value="soft"><span>やわらかい</span></label>
+          <label><input type="radio" name="hard" value="hard"><span>かたい</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="wide"><legend>素材</legend>
+        <div class="pm-seg">
+          <label><input type="radio" name="surf" value="any"><span>どれでも</span></label>
+          <label><input type="radio" name="surf" value="cloth"><span>布だけ</span></label>
+          <label><input type="radio" name="surf" value="glass"><span>ガラスだけ</span></label>
+        </div>
+        <label class="pm-chk"><input type="checkbox" id="fJp"><span>日本の公式ストア・代理店・量販店で扱いのあるものだけ</span></label>
+      </fieldset>
+      <fieldset class="wide"><legend>机の大きさとキーボード<small>置けるサイズだけを出します</small></legend>
+        <div class="pm-dk"><label for="dw">横幅</label><input type="range" id="dwR" min="60" max="200" step="5" aria-label="机の横幅(つまみ)"><span class="pm-num"><input type="number" id="dw" min="60" max="200" inputmode="numeric"><em>cm</em></span>
+        <label for="dd">奥行き</label><input type="range" id="ddR" min="35" max="100" step="5" aria-label="机の奥行き(つまみ)"><span class="pm-num"><input type="number" id="dd" min="35" max="100" inputmode="numeric"><em>cm</em></span></div>
+        <div class="pm-seg">
+          <label><input type="radio" name="kb" value="full"><span>フルサイズ</span></label>
+          <label><input type="radio" name="kb" value="tkl"><span>テンキーレス</span></label>
+          <label><input type="radio" name="kb" value="s60"><span>60%前後</span></label>
+          <label><input type="radio" name="kb" value="none"><span>置かない</span></label>
+        </div>
       </fieldset>
     </form>
-    <div class="result pd-result" id="padResult" aria-live="polite"></div>
-    <ol class="pd-rank" id="padRank"></ol>
-    <p class="small">診断は、感度・ゲーム・好みから「止め寄り / 中間 / 滑り寄り」のどれが合いやすいかを出す目安です。同じタイプでも感触は製品ごとに違うので、最後は実際に触ってみるのがいちばん確かです。</p>
-  </section>
+    <div class="pm-res" id="pmRes" aria-live="polite"></div>
+  </div>
+</section>
 
-  <section class="app-sec">
-    <h2>滑りと止めの位置</h2>
-    <div class="pd-spec" id="padSpectrum"></div>
-    <p class="small">● はメーカーが滑りと止めの両方を段階で公表している製品で、その値から位置を出しています。○ はメーカーの分類(スピード / バランス / コントロール)だけが分かる製品で、その帯の中に並べています。メーカーをまたいだ厳密な比較ではありません。</p>
-  </section>
+<section class="app-sec pm-picks" id="picks">
+  <div class="pm-hd"><h2>あなたの候補</h2><button type="button" class="pm-b" id="shareD">この条件のリンクをコピー</button></div>
+  <ol class="pm-rank" id="pmMain"></ol>
+  <div id="pmAltW"><h3>使ってみて、合わなかったら</h3><ol class="pm-rank two" id="pmAlt"></ol></div>
+  <details class="pm-how"><summary>候補の選び方(計算のしかた)</summary>
+    <p>条件から滑りの位置を1〜5で決め、その位置に近い順に並べています。いまのパッドを選んだときは、その位置から1段動かします。選ばないときは中間の3から始め、振り向き45cm以上で+0.6、25cm未満で−0.6、止めて撃つなら−0.6、追いかけて撃つなら+0.6、好みで±0.9です。</p>
+    <p>同じ近さのときは、硬さの希望、汗や湿気への公式の説明、180°を1回で振り向けるサイズがあるか、日本での買いやすさで順番を決めます。最後の同点は、プロの使用が多いもの(ProSettings の VALORANT プロ708人の集計、2026年12月)を少しだけ上にしています。メーカーが重ならないように3枚を選びます。点数の重みはこのサイトが決めた目安で、広告かどうかは順番に使っていません。</p>
+  </details>
+</section>
 
-  <section class="app-sec">
-    <h2>一覧から探す</h2>
-    <div class="pd-filters" id="padFilters">
-      <div class="chips" data-k="type"><button data-v="" aria-pressed="true">すべて</button><button data-v="speed">スピード系</button><button data-v="balance">バランス系</button><button data-v="control">コントロール系</button></div>
-      <div class="chips" data-k="surface"><button data-v="" aria-pressed="true">素材すべて</button><button data-v="cloth">布</button><button data-v="hybrid">ハイブリッド</button><button data-v="glass">ガラス</button><button data-v="plastic">樹脂</button></div>
-      <div class="chips" data-k="hardness"><button data-v="" aria-pressed="true">硬さすべて</button><button data-v="soft">やわらかめ</button><button data-v="mid">ふつう</button><button data-v="hard">かため</button></div>
-    </div>
-    <div class="pd-cards" id="padCards"></div>
-  </section>
+<section class="app-sec" id="deskSec">
+  <h2>机に置いてみる</h2>
+  <p class="pm-lead">机・キーボード・パッドを同じ縮尺で描いています。オレンジの線が、あなたの180°振り向きの長さです。</p>
+  <div class="pm-desk">
+    <div class="pm-desk-c"><select id="dkPad" aria-label="机に置くパッド"></select><div class="pm-sizes" id="dkSizes"></div></div>
+    <div class="pm-desk-v" id="dkView"></div>
+    <ul class="pm-desk-m" id="dkMsg" aria-live="polite"></ul>
+  </div>
+  <p class="small">キーボードはおよその大きさ(フル44cm・テンキーレス36cm・60% 30cm、奥行き14cm)、マウスの幅は6.5cmで計算しています。横80cm以上のパッドは、キーボードを上に載せる置き方です。机の大きさは<a href="#diag">上の条件</a>で変えられます。</p>
+</section>
 
-  <section class="app-sec" id="padCompareSec">
-    <h2>くらべる</h2>
-    <div class="mc-pick">
-      <label><span class="dot" style="background:#17181C"></span><select id="p0" aria-label="パッド1"></select></label>
-      <label><span class="dot" style="background:#FF5A1F"></span><select id="p1" aria-label="パッド2"></select></label>
-      <label><span class="dot" style="background:#1F6FEB"></span><select id="p2" aria-label="パッド3"></select></label>
-    </div>
-    <div class="mc-view pd-size" id="padSize"></div>
-    <div class="tablewrap mc-specs" id="padTable"></div>
-    <p class="small">大きさの図は、各製品のいちばん大きいサイズを、左上をそろえて重ねたものです(1マス 10cm)。「価格を見る」は広告(アフィリエイトリンク)です。</p>
-  </section>
+<section class="app-sec" id="mapSec">
+  <h2>メーカー別・止めから滑りまでの並び</h2>
+  <p class="pm-lead">左(スマホでは上)ほど止めやすく、右(下)ほどよく滑ります。色の付いた列があなたの診断の位置、オレンジの枠が候補です。押すと仕様が開きます。</p>
+  <ul class="pm-key"><li><i class="s-cloth"></i>布</li><li><i class="s-hybrid"></i>コーティング布</li><li><i class="s-glass"></i>ガラス</li><li><i class="s-plastic"></i>樹脂</li><li><label class="pm-chk"><input type="checkbox" id="mapEnd"><span>販売終了も出す</span></label></li></ul>
+  <div class="pm-mapw" id="mapView" tabindex="0" role="region" aria-label="メーカー別の並び"></div>
+  <button type="button" class="pm-b pm-mapb" id="mapMore"></button>
+  <p class="small">位置は、メーカー自身の説明・区分・段階表示を5段に並べたものです。測定値ではありません。<b>同じメーカーの中の順番は参考になりますが、違うメーカーどうしの同じ段が同じ滑りとは限りません。</b>ガラスの「止め寄り」は、ガラスの中での位置です。</p>
+</section>
 
-  <section class="about prose">
-    <h2>スピード系・コントロール系・バランス系の違い</h2>
-    <p><b>コントロール系</b>は表面の抵抗が大きく、マウスを止めたい場所で止めやすいパッドです。細かい照準合わせがしやすい反面、大きく動かすときは少し力が要ります。<b>スピード系</b>は抵抗が小さく、軽い力で速く動かせるので、敵を追い続けるゲームや、大きく振り向く低感度の人に向きます。止めるのは自分の手の役目になります。<b>バランス系</b>はその中間です。</p>
-    <h2>素材と硬さ</h2>
-    <p>布のパッドは種類が多く、湿気や汗で滑りが少し変わります。ハイブリッド(布に樹脂コーティングなど)やガラスは、湿気の影響を受けにくく、滑りが速めのものが多いです。硬さは、やわらかいほどマウスが沈んで止まりやすく、かたいほど軽く滑ります。</p>
-    <p>マウスそのものを選ぶなら<a href="/app/mouse-compare/">マウス比較</a>、感度を決めるなら<a href="/app/aim-turn/">振り向き計算</a>もどうぞ。</p>
-    <h2>よくある質問</h2>
-    <h3 class="faq-q">スピード系とコントロール系、FPSならどっちがいいですか?</h3>
-    <div class="faq-a"><p>止めて撃つ場面が多いゲーム(VALORANT・CS2など)や、手首で細かく狙う人はコントロール系かバランス系、敵を追い続けるゲーム(Apex・オーバーウォッチなど)や腕で大きく振る人はスピード系かバランス系が合いやすい傾向です。迷ったらバランス系から始め、上の診断で自分の条件に近いタイプを確かめてください。</p></div>
-    <h3 class="faq-q">マウスパッドの大きさはどう選べばいいですか?</h3>
-    <div class="faq-a"><p>自分の振り向きを基準にします。180°振り向くのに必要な距離がパッドの横幅に収まると、持ち上げ直しが少なくて済みます。振り向きは<a href="/app/aim-turn/">振り向き計算</a>で出せるので、その半分とパッドの横幅を比べてください。机の奥行きにも収まるかを確かめておくと安心です。</p></div>
-    <h3 class="faq-q">布・ハイブリッド・ガラスはどう違いますか?</h3>
-    <div class="faq-a"><p>布は種類が多く、湿気や汗で滑りが少し変わります。ハイブリッドやガラスは湿気の影響を受けにくく、滑りが速めのものが多い一方、腕がこすれる感触が気になる人もいます。手汗が気になるなら、診断の「手汗・部屋の湿気」で「気になる」を選ぶと、影響を受けにくいものを優先して出します。</p></div>
-    <h2>データについて</h2>
-    <ul>
-      <li>仕様は各メーカーの公式製品ページ・仕様表で確かめた値です。公式に記載がない項目は「—」にしています。</li>
-      <li>滑り・止めの数値は、メーカーが公表している場合だけ載せています。このサイトで測った値ではありません。</li>
-    </ul>
-  </section>
+<section class="app-sec" id="listSec">
+  <h2>一覧から探す</h2>
+  <div class="pm-filters" id="padFilters">
+    <div class="pm-f1"><input type="search" id="lQ" placeholder="名前で探す(例: 零、G640、ガラス)" aria-label="名前で探す"><select id="lBrand" aria-label="メーカー"></select><select id="lHard" aria-label="硬さ"><option value="">硬さすべて</option><option value="soft">やわらかい</option><option value="mid">ふつう</option><option value="hard">かたい</option></select><select id="lWide" aria-label="横幅"><option value="">横幅すべて</option><option value="s">40cm 未満がある</option><option value="m">40〜60cm がある</option><option value="l">60cm 以上がある</option></select><select id="lBuy" aria-label="販売"><option value="1">日本で扱いがある</option><option value="2">海外通販も含める</option><option value="">販売終了も含める</option></select></div>
+    <div class="chips" data-k="step"><button type="button" data-v="" aria-pressed="true">滑りすべて</button><button type="button" data-v="1" aria-pressed="false">止め重視</button><button type="button" data-v="2" aria-pressed="false">止め寄り</button><button type="button" data-v="3" aria-pressed="false">中間</button><button type="button" data-v="4" aria-pressed="false">滑り寄り</button><button type="button" data-v="5" aria-pressed="false">滑り重視</button></div>
+    <div class="chips" data-k="surface"><button type="button" data-v="" aria-pressed="true">素材すべて</button><button type="button" data-v="cloth" aria-pressed="false">布</button><button type="button" data-v="hybrid" aria-pressed="false">コーティング布</button><button type="button" data-v="glass" aria-pressed="false">ガラス</button><button type="button" data-v="plastic" aria-pressed="false">樹脂</button></div>
+    <div class="pm-cnt"><p id="padCount" aria-live="polite"></p><label>並び順<select id="lSort"><option value="pop">プロの使用が多い順・メーカー順</option><option value="stop">止まる順</option><option value="glide">滑る順</option><option value="price">価格が安い順</option><option value="new">新しい順</option></select></label></div>
+  </div>
+  <p class="small pm-cap">カードの図は、売られているサイズを全部同じ縮尺で重ねたものです。お店へのリンクは広告(アフィリエイト)です。</p>
+  <div class="pm-cards" id="padCards"></div>
+  <button type="button" class="pm-more" id="padMore" hidden></button>
+</section>
 
-<script src="js/pads.js"></script>
-<script src="js/pad.js"></script>
+<section class="app-sec" id="padCompareSec">
+  <div class="pm-hd"><h2>3枚を比べる</h2><button type="button" class="pm-b" id="shareC">この比較のリンクをコピー</button></div>
+  <div class="pm-pick">
+    <div><i style="background:#17181C"></i><select id="p0" aria-label="パッド1"></select><select id="z0" aria-label="パッド1のサイズ"></select></div>
+    <div><i style="background:#FF5A1F"></i><select id="p1" aria-label="パッド2"></select><select id="z1" aria-label="パッド2のサイズ"></select></div>
+    <div><i style="background:#1F6FEB"></i><select id="p2" aria-label="パッド3"></select><select id="z2" aria-label="パッド3のサイズ"></select></div>
+  </div>
+  <div class="pm-ovw" id="padSize"></div>
+  <div class="pm-cmpw" id="padTable"></div>
+  <p class="small">最初に出ているのは、VALORANT のプロの使用が多い3枚の例です。図は左上をそろえて重ねたもので、1マス10cm。オレンジの印が付いた行は、3枚で違いがある項目です。お店へのリンクは広告(アフィリエイト)です。</p>
+</section>
+
+<section class="about prose">
+  <h2>スピード系・コントロール系・バランス系の違い</h2>
+  <p><b>コントロール系</b>は表面の抵抗が大きく、マウスを止めたい場所で止めやすいパッドです。細かい照準合わせがしやすい反面、大きく動かすときは少し力が要ります。<b>スピード系</b>は抵抗が小さく、軽い力で速く動かせます。止めるのは自分の手の役目になります。<b>バランス系</b>はその中間です。</p>
+  <p>同じ「コントロール系」でも、メーカーによって基準が違います。たとえば ARTISAN の零は、製品ページでは「バランス型」、同じ ARTISAN の選び方ガイドでは「ロースピード」に入っています。名前の区分だけで決めず、<a href="#mapSec">同じメーカーの中での並び</a>と、いま使っているパッドからの差で考えると外しにくくなります。</p>
+
+  <h2>硬さで変わること</h2>
+  <p>同じ表面でも、硬さで止まり方が変わります。ARTISAN の零では、公式の表で MID がスピード◎・止めやすさ△、XSOFT がスピード△・止めやすさ◎です。Pulsar の eS シリーズも、XSOFT が「制動が最大・最も遅い」、FIRM が「制動が最小・最も速い」と説明しています。</p>
+  <ul>
+    <li><b>やわらかい:</b> マウスを押し付けると沈み、止めやすい。強く押す癖があると重く感じることがあります。</li>
+    <li><b>かたい:</b> 沈みが少なく、軽く動く。押し付けても感触が変わりにくい。</li>
+  </ul>
+  <p>零の硬さとサイズの選び方は<a href="/archives/2720/">ARTISAN 零の選び方</a>で詳しく書いています。</p>
+
+  <h2>ガラスパッドを買う前に</h2>
+  <ul>
+    <li><b>ガラス製のソールは避ける。</b>WALLHACK・Pulsar(Superglide3)・ASUS(ROG Moonstone Ace)は、公式にガラス製ソールとの組み合わせを勧めていません。傷や摩耗の原因になるためです。</li>
+    <li><b>ソールは消耗品と考える。</b>硬い面なので、布より減りが気になりやすくなります。替え方と素材は<a href="/archives/483/">マウスソールの選び方</a>へ。</li>
+    <li><b>腕の貼り付き:</b> 素肌が貼り付くのが気になるなら<a href="/archives/2512/">アームカバー</a>で減らせます。</li>
+  </ul>
+
+  <h2>手入れのしかた</h2>
+  <p>洗い方はメーカーで正反対のことがあります。洗う前に、それぞれの仕様の「手入れ」を見てください。</p>
+  <ul>
+    <li><b>ZOWIE:</b> 純水かアルコール不使用のウェットシートで拭き、日陰で自然乾燥。洗濯機と洗剤は非推奨。</li>
+    <li><b>Pulsar:</b> 乾いた布で拭く。</li>
+    <li><b>Corsair MM PRO Control:</b> 水か中性洗剤で手洗いし、平らに干す。</li>
+    <li><b>ガラス(WALLHACK):</b> 布で拭き、必要なら水かガラス用クリーナー。すぐ乾拭きする。</li>
+  </ul>
+
+  <h2>よくある質問</h2>
+  <h3 class="faq-q">スピード系とコントロール系、FPSならどっちがいいですか?</h3>
+  <div class="faq-a"><p>止めて撃つ場面が多いVALORANTやCS2、手首で細かく狙う人は止め寄りから中間、敵を追い続けるApexやオーバーウォッチ、腕で大きく振る人は中間から滑り寄りが合いやすい傾向です。迷ったら中間から始め、使ってみて「行き過ぎる」なら止め側へ、「重い」なら滑り側へ1段ずつ動かしてください。</p></div>
+  <h3 class="faq-q">マウスパッドの大きさはどう選べばいいですか?</h3>
+  <div class="faq-a"><p>180°振り向くのに必要な長さ(振り向きcmの半分)にマウスの幅を足した分が、パッドの横幅に収まると、持ち上げ直しが少なくて済みます。たとえば振り向き40cmなら、20cm+6.5cmで27cm以上です。実際は真ん中からずれて使うので、横45〜50cmあると余裕があります。このページの「机に置いてみる」で、机とキーボードを入れて確かめられます。</p></div>
+  <h3 class="faq-q">VALORANTのプロはどのマウスパッドを使っていますか?</h3>
+  <div class="faq-a"><p>ProSettings が708人を集計した2026年12月の表では、ARTISAN 零が124人(17.5%)、Pulsar eS Saturn Pro が65人、Razer Gigantus V2 が34人、ARTISAN 99式が32人、VAXEE PA が29人です。5枚とも布で、メーカーの説明では止め重視から中間に入ります。いちばん多い零でも2割弱なので、同じものが全員に合うわけではありません。</p></div>
+  <h3 class="faq-q">布・コーティング布・ガラスはどう違いますか?</h3>
+  <div class="faq-a"><p>布は種類が多く、止める側から滑る側まで選べます。コーティング布は水や汚れをはじくものが多く、滑りは速めです。ガラスと樹脂は硬く、湿気を吸わず、よく滑るものが中心です。ガラスは使えるソールに制限があるので、買う前に公式の説明を確かめてください。</p></div>
+  <h3 class="faq-q">マウスパッドはいつ買い替えればいいですか?</h3>
+  <div class="faq-a"><p>年数より、同じパッドの中で滑りが違うかどうかで見ます。よく使う真ん中と、使わない端でマウスを動かし比べて、手入れをしても差が残るなら替えどきです。今の感触が気に入っているなら、上の診断で今のパッドを選び「同じ滑りで替えたい」にすると、近いものを探せます。</p></div>
+
+  <h2>データについて</h2>
+  <ul>
+    <li>2026年12月27日に、@FAM@種類・硬さ違いを入れて@N@枚を確かめました。仕様は各メーカーの公式ページ・公式ストア・国内代理店・公式発表からです。確かめられない項目は空けています。</li>
+    <li>VAXEE は公式サイトをこちらから開けなかったため、公式発表を伝えるニュースと公式 X の文面で確かめた値です。</li>
+    <li>このサイトで滑りや摩擦を測ったものではありません。滑りの位置は、メーカーの言葉を5段に並べたこのサイトの整理です。</li>
+    <li>価格は、公式ストアの表示か発表時の価格です。日付のないものは2026年12月に見た値で、いまの価格はお店で確かめてください。</li>
+    <li>プロの使用人数は <a href="https://prosettings.net/guides/valorant-mousepad/" rel="noopener" target="_blank">ProSettings の集計</a>(2026年12月)です。硬さの区別はありません。</li>
+  </ul>
+  <p>マウスそのものを選ぶなら<a href="/app/mouse-compare/">マウス比較</a>、感度を決めるなら<a href="/app/aim-turn/">振り向き計算</a>、滑りの速い布の例は<a href="/archives/830/">Fnatic JET の解説</a>もどうぞ。</p>
+</section>
+
+<script src="/app/aim-turn/js/calc.js?v=20261219b"></script>
+<script src="js/pads.js?v=@V@"></script>
+<script src="js/pad.js?v=@V@"></script>

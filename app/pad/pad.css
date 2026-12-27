@@ -19,7 +19,7 @@
 .pm-form{display:grid;grid-template-columns:1fr 1fr;gap:22px 28px;margin:0}
 .pm-form fieldset{border:0;margin:0;padding:0;min-width:0;transition:opacity .2s}
 .pm-form .wide{grid-column:1/-1}
-.pm-form fieldset.off{opacity:.38}
+.pm-form fieldset[hidden]{display:none}
 .pm-form legend{padding:0;margin:0 0 8px;font-weight:900;font-size:1rem;color:var(--ink);line-height:1.5}
 .pm-form legend small{margin-left:10px;font-weight:400;font-size:.8rem;color:var(--mute)}
 .app .pm-seg{display:flex;flex-wrap:wrap;gap:6px}
@@ -199,7 +199,7 @@
   .pm-form{grid-template-columns:1fr;gap:20px}.pm-form legend small{display:block;margin:0}
   .pm-rng,.pm-dk{gap:8px 12px}.pm-rng{grid-template-columns:1fr 100px}.pm-dk{grid-template-columns:3.4em 1fr 96px}
   .pm-rank.two{grid-template-columns:1fr}
-  .pm-calc{grid-template-columns:1fr 1fr}.pm-calc label:first-child{grid-column:1/-1}
+  .app #wantBox label{flex-basis:100%}.pm-calc{grid-template-columns:1fr 1fr}.pm-calc label:first-child{grid-column:1/-1}
   .pm-desk-c{grid-template-columns:1fr}.pm-desk-v{padding:4px 8px 0}.pm-desk-v .tx{font-size:34px}.pm-desk-v .tl{font-size:38px;paint-order:stroke;stroke:#17181C;stroke-width:6px}.pm-desk-v .tl.dk2{stroke:#fff}
   .pm-mapw{border:0;overflow:visible}.app .pm-map{min-width:0;display:block}.pm-map thead{display:none}.pm-map tbody,.pm-map tr{display:block}.app .pm-map tr{border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:12px}
   .app .pm-map tbody th{display:block;width:auto;position:static;border:0;padding:0 0 6px;font-size:1rem}.app .pm-map td{display:flex;flex-wrap:wrap;gap:6px;position:relative;min-width:0;padding:8px 8px 8px 5.6em;border:0;border-top:1px solid #F1EEE7}.pm-map td:empty{display:none!important}

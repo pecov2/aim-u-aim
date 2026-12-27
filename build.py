@@ -513,9 +513,9 @@ TOOLS = [
          desc="キーボードの入力テスト。全キーの反応、同時押しの最大数(Nキーロールオーバー)、チャタリング、押していた時間、連打の速さをブラウザで確かめられます。",
          words=["キーボード", "同時押し", "ロールオーバー", "チャタリング", "ラピッドトリガー", "キー", "入力"]),
     dict(key="pad", name="マウスパッド比較・診断", en="MOUSEPAD", url="/app/pad/", page="pad", obj="pad", color="",
-         title="マウスパッド診断・比較｜スピード系・コントロール系から自分に合うパッドを探す",
-         lead="感度・ゲーム・好みに答えると、合いそうなマウスパッドのタイプと製品を出します。素材・硬さ・サイズでの絞り込みと、最大3枚の比較もできます。",
-         desc="スピード系・コントロール系・バランス系のマウスパッドを、素材・硬さ・サイズで比較。感度やゲームに答えて、自分に合うタイプと製品を探せます。",
+         title="マウスパッド比較・診断｜約120種類のスピード系・コントロール系から自分に合う1枚を探す",
+         lead="いま使っているパッドや振り向き、机の大きさから、合う滑りとサイズの候補を出します。約120種類を公式の説明で並べ、3枚まで重ねて比べられます。",
+         desc="約120種類のマウスパッドを、滑り・硬さ・素材・大きさで比較。いまのパッドより「もう少し滑る・止まる」1枚や、机に置いたときの大きさと180°振り向きの余裕もわかる無料の診断です。",
          words=["マウスパッド", "パッド", "滑り", "止め", "布", "ガラス", "Artisan", "コントロール", "スピード"]),
 ]
 
@@ -1137,6 +1137,9 @@ def build_mice():
     return len(out)
 
 
+PAD_N = {}
+
+
 def build_pads():
     """data/pads/*.json(公式仕様)をまとめて、マウスパッド比較ツールが読む JS にする。"""
     src = os.environ.get("PREVIEW_PADS") or os.path.join(ROOT, "data", "pads")  # 確認用: 別の場所のデータで試せる
@@ -1149,9 +1152,11 @@ def build_pads():
                 if p["name"].lower().startswith(p["brand"].lower() + " "):
                     p["name"] = p["name"][len(p["brand"]) + 1:]
                 seen.add(p["id"]); out.append(p)
-    keep = ["id", "name", "brand", "type", "type_basis", "surface", "surface_note", "base", "hardness", "hardness_note", "sizes",
-            "speed_rating", "stop_rating", "rating_note", "humidity", "edge", "release", "url"]
-    js = "window.PadData=" + json.dumps([{k: p.get(k) for k in keep} for p in out], ensure_ascii=False, separators=(",", ":")) + ";\n"
+    keep = ["id", "family", "name", "brand", "q", "step", "basis_ja", "surface", "surface_ja", "base_ja", "hardness", "hardness_note", "sizes",
+            "speed_rating", "rating_note", "humidity_ja", "care_ja", "edge_ja", "sole_ja", "release", "status", "status_ja", "successor", "jp", "jp_ja",
+            "price", "pro", "unsure_ja", "url"]
+    js = "window.PadData=" + json.dumps([{k: p[k] for k in keep if p.get(k) is not None} for p in out], ensure_ascii=False, separators=(",", ":")) + ";\n"
+    PAD_N.update(n=len(out), fam=len({p["family"] for p in out}))
     os.makedirs(os.path.join(ROOT, "app", "pad", "js"), exist_ok=True)
     open(os.path.join(ROOT, "app", "pad", "js", "pads.js"), "w", encoding="utf-8").write(js)
     return len(out)
@@ -1160,6 +1165,10 @@ def build_pads():
 def app_page(t, posts):
     """ツールのページ(/app/<name>/)。中身は content/apps/<name>.html、動きは app/<name>/js/ の JavaScript。"""
     inner = open(os.path.join(ROOT, "content", "apps", t["page"] + ".html"), encoding="utf-8").read()
+    if t["key"] == "pad":  # 枚数と、JS・CSS の版(中身が変わったときだけ変わる)を入れる
+        base = os.path.join(ROOT, "app", "pad")
+        ver = hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("pad.css", "js/pads.js", "js/pad.js"))).hexdigest()[:8]
+        inner = inner.replace("@V@", ver).replace("@N@", str(PAD_N["n"])).replace("@FAM@", str(PAD_N["fam"]))
     rel = sorted(posts, key=lambda p: -tool_scores(p["_md"])[t["key"]])[:4]
     other = [o for o in TOOLS if o is not t]
     body = f"""<section class="app-head"><div class="in app-head-in">

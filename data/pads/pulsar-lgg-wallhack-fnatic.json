@@ -1,0 +1,2366 @@
+[
+ {
+  "id": "pulsar-es-saturn-pro-xsoft",
+  "family": "pulsar-es-saturn-pro",
+  "name": "eS Saturn Pro (XSOFT)",
+  "brand": "Pulsar",
+  "q": "Pulsar eS Saturn Pro XSOFT",
+  "type": "control",
+  "step": 1,
+  "basis": "Type: Slow / BRAKING POWER : MOST / GLIDE SPEED : SLOWEST",
+  "basis_ja": "区分は「遅い」。硬さ3種で制動が最大・最も遅い",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし。硬さの相対比較のみ: XSOFT=制動最大・最も遅い / SOFT=中間 / FIRM=制動最小・最も速い",
+  "surface": "cloth",
+  "surface_ja": "ポリエステルの丸編み生地(サーキュラーニット)",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "xsoft",
+  "hardness_note": "XSOFT",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 1000,
+    "d": 500,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載・販売(2026-11〜12の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 6490,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-saturn-pro-gaming-mousepad-xsoft",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-saturn-pro-gaming-mousepad-xsoft",
+   "https://us.pulsar.gg/products/es-saturn-pro-gaming-mousepad-soft",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq",
+   "https://www.pulsar.gg/blogs/news/pulsar-es-mousepad"
+  ],
+  "note": "公式の区分は硬さによらず「Type: Slow」で、step の硬さ違いの差は公式の相対表記に合わせた。サイズごとの価格は L 5,390 / XL 6,490 / XL SQ 6,980 / XXL 12,980円。実寸は少しずれることがあると公式に記載。LGG の Saturn Pro を引き継ぐ製品(公式発表 2025-11-13、日本・韓国で先行)。",
+  "pro": [
+   2,
+   65
+  ],
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-es-saturn-pro-soft",
+  "family": "pulsar-es-saturn-pro",
+  "name": "eS Saturn Pro (SOFT)",
+  "brand": "Pulsar",
+  "q": "Pulsar eS Saturn Pro SOFT",
+  "type": "control",
+  "step": 2,
+  "basis": "Type: Slow / BRAKING POWER : BALANCED / GLIDE SPEED : BALANCED",
+  "basis_ja": "区分は「遅い」。硬さ3種の中で制動も速さも中間",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし。硬さの相対比較のみ: XSOFT=制動最大・最も遅い / SOFT=中間 / FIRM=制動最小・最も速い",
+  "surface": "cloth",
+  "surface_ja": "ポリエステルの丸編み生地(サーキュラーニット)",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "soft",
+  "hardness_note": "SOFT",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 1000,
+    "d": 500,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載・販売(2026-11〜12の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 6490,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-saturn-pro-gaming-mousepad-soft",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-saturn-pro-gaming-mousepad-soft",
+   "https://us.pulsar.gg/products/es-saturn-pro-gaming-mousepad-soft",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq",
+   "https://www.pulsar.gg/blogs/news/pulsar-es-mousepad"
+  ],
+  "note": "公式の区分は硬さによらず「Type: Slow」で、step の硬さ違いの差は公式の相対表記に合わせた。サイズごとの価格は L 5,390 / XL 6,490 / XL SQ 6,980 / XXL 12,980円。実寸は少しずれることがあると公式に記載。日本語ページの SOFT には「制動 MOST・速さ SLOWEST」とあり XSOFT と入れ替わっている。日本語の XSOFT・FIRM ページと米国ページは SOFT=BALANCED のため、そちらを採用。LGG の Saturn Pro を引き継ぐ製品(公式発表 2025-11-13、日本・韓国で先行)。",
+  "pro": [
+   2,
+   65
+  ],
+  "unsure_ja": "日本公式ページの1つで SOFT と XSOFT の表記が入れ替わっています。米国公式とほかのページに合わせました。"
+ },
+ {
+  "id": "pulsar-es-saturn-pro-firm",
+  "family": "pulsar-es-saturn-pro",
+  "name": "eS Saturn Pro (FIRM)",
+  "brand": "Pulsar",
+  "q": "Pulsar eS Saturn Pro FIRM",
+  "type": "control",
+  "step": 2,
+  "basis": "Type: Slow / BRAKING POWER : LEAST / GLIDE SPEED : FASTEST",
+  "basis_ja": "区分は「遅い」。硬さ3種で制動が最小・最も速い",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし。硬さの相対比較のみ: XSOFT=制動最大・最も遅い / SOFT=中間 / FIRM=制動最小・最も速い",
+  "surface": "cloth",
+  "surface_ja": "ポリエステルの丸編み生地(サーキュラーニット)",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "hard",
+  "hardness_note": "FIRM",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 3
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 3
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 3
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載・販売(2026-11〜12の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 6490,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-saturn-pro-gaming-mousepad-firm",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-saturn-pro-gaming-mousepad-firm",
+   "https://us.pulsar.gg/products/es-saturn-pro-gaming-mousepad-soft",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq",
+   "https://www.pulsar.gg/blogs/news/pulsar-es-mousepad"
+  ],
+  "note": "公式の区分は硬さによらず「Type: Slow」で、step の硬さ違いの差は公式の相対表記に合わせた。サイズごとの価格は L 5,390 / XL 6,490 / XL SQ 6,980円。実寸は少しずれることがあると公式に記載。米国の SOFT ページは FIRM を4mmと書くが、FIRM 自身の日本語ページは3mm。LGG の Saturn Pro を引き継ぐ製品(公式発表 2025-11-13、日本・韓国で先行)。",
+  "pro": [
+   2,
+   65
+  ],
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-es-jupiter-pro-xsoft",
+  "family": "pulsar-es-jupiter-pro",
+  "name": "eS Jupiter Pro (XSOFT)",
+  "brand": "Pulsar",
+  "q": "Pulsar eS Jupiter Pro XSOFT",
+  "type": "control",
+  "step": 1,
+  "basis": "Type: Slow / BRAKING POWER : MOST / GLIDE SPEED : SLOWEST",
+  "basis_ja": "区分は「遅い」。硬さ3種で制動が最大・最も遅い",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし。硬さの相対比較のみ: XSOFT=制動最大・最も遅い / SOFT=中間 / FIRM=制動最小・最も速い",
+  "surface": "cloth",
+  "surface_ja": "凹凸のあるダブルピケ生地(ポリエステル)",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "xsoft",
+  "hardness_note": "XSOFT",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 1000,
+    "d": 500,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載・販売(2026-11〜12の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 6490,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-jupiter-pro-gaming-mousepad-xsoft",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-jupiter-pro-gaming-mousepad-xsoft",
+   "https://us.pulsar.gg/products/es-jupiter-pro-gaming-mousepad-soft",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq"
+  ],
+  "note": "公式の区分は硬さによらず「Type: Slow」で、step の硬さ違いの差は公式の相対表記に合わせた。サイズごとの価格は L 5,390 / XL 6,490 / XL SQ 6,980 / XXL 12,980円。実寸は少しずれることがあると公式に記載。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-es-jupiter-pro-soft",
+  "family": "pulsar-es-jupiter-pro",
+  "name": "eS Jupiter Pro (SOFT)",
+  "brand": "Pulsar",
+  "q": "Pulsar eS Jupiter Pro SOFT",
+  "type": "control",
+  "step": 1,
+  "basis": "engineered for heavy stopping power and a controlled glide (Type: Slow)",
+  "basis_ja": "強い制動力と抑えた滑りのための設計(区分は「遅い」)",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし。硬さの相対比較のみ: XSOFT=制動最大・最も遅い / SOFT=中間 / FIRM=制動最小・最も速い",
+  "surface": "cloth",
+  "surface_ja": "凹凸のあるダブルピケ生地(ポリエステル)",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "soft",
+  "hardness_note": "SOFT",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 1000,
+    "d": 500,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載・販売(2026-11〜12の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 5390,
+   "size": "L",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-jupiter-pro-gaming-mousepad-soft",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-jupiter-pro-gaming-mousepad-soft",
+   "https://us.pulsar.gg/products/es-jupiter-pro-gaming-mousepad-soft",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq"
+  ],
+  "note": "公式の区分は硬さによらず「Type: Slow」で、step の硬さ違いの差は公式の相対表記に合わせた。実寸は少しずれることがあると公式に記載。日本語の商品ページは価格・在庫が読めず、価格は公式一覧の表示(L)。2026-11の一覧では売り切れ表示、米国公式では販売中。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-es-jupiter-pro-firm",
+  "family": "pulsar-es-jupiter-pro",
+  "name": "eS Jupiter Pro (FIRM)",
+  "brand": "Pulsar",
+  "q": "Pulsar eS Jupiter Pro FIRM",
+  "type": "control",
+  "step": 2,
+  "basis": "Type: Slow / BRAKING POWER : LEAST / GLIDE SPEED : FASTEST",
+  "basis_ja": "区分は「遅い」。硬さ3種で制動が最小・最も速い",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし。硬さの相対比較のみ: XSOFT=制動最大・最も遅い / SOFT=中間 / FIRM=制動最小・最も速い",
+  "surface": "cloth",
+  "surface_ja": "凹凸のあるダブルピケ生地(ポリエステル)",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "hard",
+  "hardness_note": "FIRM",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 3
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 3
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 3
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載・販売(2026-11〜12の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 6490,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-jupiter-pro-gaming-mousepad-firm",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-jupiter-pro-gaming-mousepad-firm",
+   "https://us.pulsar.gg/products/es-jupiter-pro-gaming-mousepad-soft",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq"
+  ],
+  "note": "公式の区分は硬さによらず「Type: Slow」で、step の硬さ違いの差は公式の相対表記に合わせた。サイズごとの価格は L 5,390 / XL 6,490 / XL SQ 6,980円。実寸は少しずれることがあると公式に記載。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-es-hyperion-pro-xsoft",
+  "family": "pulsar-es-hyperion-pro",
+  "name": "eS Hyperion Pro (XSOFT)",
+  "brand": "Pulsar",
+  "q": "Pulsar eS Hyperion Pro XSOFT",
+  "type": "balance",
+  "step": 2,
+  "basis": "Type: Balance / BRAKING POWER : MOST / GLIDE SPEED : SLOWEST",
+  "basis_ja": "区分は「バランス」。硬さ3種で制動が最大・最も遅い",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし。硬さの相対比較のみ: XSOFT=制動最大・最も遅い / SOFT=中間 / FIRM=制動最小・最も速い",
+  "surface": "cloth",
+  "surface_ja": "ほぼ滑らかで少し凹凸のあるインターロックニット生地",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "xsoft",
+  "hardness_note": "XSOFT",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 1000,
+    "d": 500,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載・販売(2026-11〜12の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 6490,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-hyperion-pro-gaming-mousepad-xsoft",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-hyperion-pro-gaming-mousepad-xsoft",
+   "https://us.pulsar.gg/products/es-hyperion-pro-gaming-mousepad-soft",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq"
+  ],
+  "note": "公式の区分は硬さによらず「Type: Balance」で、step の硬さ違いの差は公式の相対表記に合わせた。サイズごとの価格は L 5,390 / XL 6,490 / XL SQ 6,980 / XXL 12,980円。実寸は少しずれることがあると公式に記載。Pulsar x LGG 版 Hyperion とは別の製品。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-es-hyperion-pro-soft",
+  "family": "pulsar-es-hyperion-pro",
+  "name": "eS Hyperion Pro (SOFT)",
+  "brand": "Pulsar",
+  "q": "Pulsar eS Hyperion Pro SOFT",
+  "type": "balance",
+  "step": 3,
+  "basis": "Type: Balance / BRAKING POWER : BALANCED / GLIDE SPEED : BALANCED",
+  "basis_ja": "区分は「バランス」。硬さ3種の中で制動も速さも中間",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし。硬さの相対比較のみ: XSOFT=制動最大・最も遅い / SOFT=中間 / FIRM=制動最小・最も速い",
+  "surface": "cloth",
+  "surface_ja": "ほぼ滑らかで少し凹凸のあるインターロックニット生地",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "soft",
+  "hardness_note": "SOFT",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 1000,
+    "d": 500,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載・販売(2026-11〜12の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 6490,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-hyperion-pro-gaming-mousepad-soft",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-hyperion-pro-gaming-mousepad-soft",
+   "https://us.pulsar.gg/products/es-hyperion-pro-gaming-mousepad-soft",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq"
+  ],
+  "note": "公式の区分は硬さによらず「Type: Balance」で、step の硬さ違いの差は公式の相対表記に合わせた。サイズごとの価格は L 5,390 / XL 6,490 / XL SQ 6,980 / XXL 12,980円。実寸は少しずれることがあると公式に記載。黒の XL・XL SQ は日本公式で売り切れ表示、緑は販売中。Pulsar x LGG 版 Hyperion とは別の製品。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-es-hyperion-pro-firm",
+  "family": "pulsar-es-hyperion-pro",
+  "name": "eS Hyperion Pro (FIRM)",
+  "brand": "Pulsar",
+  "q": "Pulsar eS Hyperion Pro FIRM",
+  "type": "balance",
+  "step": 4,
+  "basis": "Type: Balance / BRAKING POWER : LEAST / GLIDE SPEED : FASTEST",
+  "basis_ja": "区分は「バランス」。硬さ3種で制動が最小・最も速い",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし。硬さの相対比較のみ: XSOFT=制動最大・最も遅い / SOFT=中間 / FIRM=制動最小・最も速い",
+  "surface": "cloth",
+  "surface_ja": "ほぼ滑らかで少し凹凸のあるインターロックニット生地",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "hard",
+  "hardness_note": "FIRM",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 3
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 3
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 3
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載・販売(2026-11〜12の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 6490,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-hyperion-pro-gaming-mousepad-firm",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-hyperion-pro-gaming-mousepad-firm",
+   "https://us.pulsar.gg/products/es-hyperion-pro-gaming-mousepad-soft",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq"
+  ],
+  "note": "公式の区分は硬さによらず「Type: Balance」で、step の硬さ違いの差は公式の相対表記に合わせた。サイズごとの価格は L 5,390 / XL 6,490 / XL SQ 6,980円。実寸は少しずれることがあると公式に記載。Pulsar x LGG 版 Hyperion とは別の製品。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-es-mercury-pro-xsoft",
+  "family": "pulsar-es-mercury-pro",
+  "name": "eS Mercury Pro (XSOFT)",
+  "brand": "Pulsar",
+  "q": "Pulsar eS Mercury Pro XSOFT",
+  "type": "speed",
+  "step": 4,
+  "basis": "Type: Fast / BRAKING POWER : MOST / GLIDE SPEED : SLOWEST",
+  "basis_ja": "区分は「速い」。硬さ3種で制動が最大・最も遅い",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし。硬さの相対比較のみ: XSOFT=制動最大・最も遅い / SOFT=中間 / FIRM=制動最小・最も速い",
+  "surface": "cloth",
+  "surface_ja": "独特の凹凸があるジャカード織り生地(ポリエステル)",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "xsoft",
+  "hardness_note": "XSOFT",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 1000,
+    "d": 500,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載・販売(2026-11〜12の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 6490,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-mercury-pro-gaming-mousepad-xsoft-1",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-mercury-pro-gaming-mousepad-xsoft-1",
+   "https://us.pulsar.gg/products/es-mercury-pro-gaming-mousepad-soft",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq",
+   "https://www.pulsar.gg/blogs/news/pulsar-es-mousepad"
+  ],
+  "note": "公式の区分は硬さによらず「Type: Fast」で、step の硬さ違いの差は公式の相対表記に合わせた。サイズごとの価格は L 5,390 / XL 6,490 / XL SQ 6,980 / XXL 12,980円。実寸は少しずれることがあると公式に記載。黒は全サイズ売り切れ表示、紫は販売中。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-es-mercury-pro-soft",
+  "family": "pulsar-es-mercury-pro",
+  "name": "eS Mercury Pro (SOFT)",
+  "brand": "Pulsar",
+  "q": "Pulsar eS Mercury Pro SOFT",
+  "type": "speed",
+  "step": 4,
+  "basis": "Type: Fast / 独特のテクスチャ表面が滑走速度と制動力を両立",
+  "basis_ja": "区分は「速い」。滑走速度と制動力を両立",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし。硬さの相対比較のみ: XSOFT=制動最大・最も遅い / SOFT=中間 / FIRM=制動最小・最も速い",
+  "surface": "cloth",
+  "surface_ja": "独特の凹凸があるジャカード織り生地(ポリエステル)",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "soft",
+  "hardness_note": "SOFT",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 1000,
+    "d": 500,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載・販売(2026-11〜12の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 5390,
+   "size": "L",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-mercury-pro-gaming-mousepad-soft",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-mercury-pro-gaming-mousepad-soft",
+   "https://us.pulsar.gg/products/es-mercury-pro-gaming-mousepad-soft",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq",
+   "https://www.pulsar.gg/blogs/news/pulsar-es-mousepad"
+  ],
+  "note": "公式の区分は硬さによらず「Type: Fast」で、step の硬さ違いの差は公式の相対表記に合わせた。実寸は少しずれることがあると公式に記載。日本語の商品ページは価格・在庫が読めず、価格は公式一覧の表示(L)。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-es-mercury-pro-firm",
+  "family": "pulsar-es-mercury-pro",
+  "name": "eS Mercury Pro (FIRM)",
+  "brand": "Pulsar",
+  "q": "Pulsar eS Mercury Pro FIRM",
+  "type": "speed",
+  "step": 5,
+  "basis": "Type: Fast / BRAKING POWER : LEAST / GLIDE SPEED : FASTEST",
+  "basis_ja": "区分は「速い」。硬さ3種で制動が最小・最も速い",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし。硬さの相対比較のみ: XSOFT=制動最大・最も遅い / SOFT=中間 / FIRM=制動最小・最も速い",
+  "surface": "cloth",
+  "surface_ja": "独特の凹凸があるジャカード織り生地(ポリエステル)",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "hard",
+  "hardness_note": "FIRM",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 3
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 3
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 3
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載・販売(2026-11〜12の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 6490,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-mercury-pro-gaming-mousepad-xsoft",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-mercury-pro-gaming-mousepad-xsoft",
+   "https://us.pulsar.gg/products/es-mercury-pro-gaming-mousepad-soft",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq",
+   "https://www.pulsar.gg/blogs/news/pulsar-es-mousepad"
+  ],
+  "note": "公式の区分は硬さによらず「Type: Fast」で、step の硬さ違いの差は公式の相対表記に合わせた。サイズごとの価格は L 5,390 / XL 6,490 / XL SQ 6,980円。実寸は少しずれることがあると公式に記載。黒は全サイズ売り切れ表示、紫は販売中。URL の末尾は xsoft だが中身は FIRM。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-es-neptune-pro-xsoft",
+  "family": "pulsar-es-neptune-pro",
+  "name": "eS Neptune Pro (XSOFT)",
+  "brand": "Pulsar",
+  "q": "Pulsar eS Neptune Pro XSOFT",
+  "type": "speed",
+  "step": 4,
+  "basis": "Type: Fast / BRAKING POWER : MOST / GLIDE SPEED : SLOWEST",
+  "basis_ja": "区分は「速い」。硬さ3種で制動が最大・最も遅い",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし。硬さの相対比較のみ: XSOFT=制動最大・最も遅い / SOFT=中間 / FIRM=制動最小・最も速い",
+  "surface": "cloth",
+  "surface_ja": "滑らかでウェットスーツのような感触のアムゼン織り",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "xsoft",
+  "hardness_note": "XSOFT",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 1000,
+    "d": 500,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載・販売(2026-11〜12の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 6490,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-neptune-pro-gaming-mousepad-xsoft",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-neptune-pro-gaming-mousepad-xsoft",
+   "https://us.pulsar.gg/products/es-neptune-pro-gaming-mousepad-soft",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq",
+   "https://www.pulsar.gg/blogs/news/pulsar-es-mousepad"
+  ],
+  "note": "公式の区分は硬さによらず「Type: Fast」で、step の硬さ違いの差は公式の相対表記に合わせた。サイズごとの価格は L 5,390 / XL 6,490 / XL SQ 6,980 / XXL 12,980円。実寸は少しずれることがあると公式に記載。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-es-neptune-pro-soft",
+  "family": "pulsar-es-neptune-pro",
+  "name": "eS Neptune Pro (SOFT)",
+  "brand": "Pulsar",
+  "q": "Pulsar eS Neptune Pro SOFT",
+  "type": "speed",
+  "step": 5,
+  "basis": "delivers our highest speed surface with minimal friction (Type: Fast)",
+  "basis_ja": "Pulsar で最も速い表面・摩擦は最小限",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし。硬さの相対比較のみ: XSOFT=制動最大・最も遅い / SOFT=中間 / FIRM=制動最小・最も速い",
+  "surface": "cloth",
+  "surface_ja": "滑らかでウェットスーツのような感触のアムゼン織り",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "soft",
+  "hardness_note": "SOFT",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 1000,
+    "d": 500,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載・販売(2026-11〜12の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 5390,
+   "size": "L",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-neptune-pro-gaming-mousepad-soft",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-neptune-pro-gaming-mousepad-soft",
+   "https://us.pulsar.gg/products/es-neptune-pro-gaming-mousepad-soft",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq",
+   "https://www.pulsar.gg/blogs/news/pulsar-es-mousepad"
+  ],
+  "note": "公式の区分は硬さによらず「Type: Fast」で、step の硬さ違いの差は公式の相対表記に合わせた。実寸は少しずれることがあると公式に記載。日本語の商品ページは価格・在庫が読めず、価格は公式一覧の表示(L)。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-es-neptune-pro-firm",
+  "family": "pulsar-es-neptune-pro",
+  "name": "eS Neptune Pro (FIRM)",
+  "brand": "Pulsar",
+  "q": "Pulsar eS Neptune Pro FIRM",
+  "type": "speed",
+  "step": 5,
+  "basis": "Type: Fast / BRAKING POWER : LEAST / GLIDE SPEED : FASTEST",
+  "basis_ja": "区分は「速い」。硬さ3種で制動が最小・最も速い",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし。硬さの相対比較のみ: XSOFT=制動最大・最も遅い / SOFT=中間 / FIRM=制動最小・最も速い",
+  "surface": "cloth",
+  "surface_ja": "滑らかでウェットスーツのような感触のアムゼン織り",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "hard",
+  "hardness_note": "FIRM",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 3
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 3
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 3
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載・販売(2026-11〜12の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 6490,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-neptune-pro-gaming-mousepad-firm",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-neptune-pro-gaming-mousepad-firm",
+   "https://us.pulsar.gg/products/es-neptune-pro-gaming-mousepad-soft",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq",
+   "https://www.pulsar.gg/blogs/news/pulsar-es-mousepad"
+  ],
+  "note": "公式の区分は硬さによらず「Type: Fast」で、step の硬さ違いの差は公式の相対表記に合わせた。サイズごとの価格は L 5,390 / XL 6,490 / XL SQ 6,980円。実寸は少しずれることがあると公式に記載。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-parabrake-v2",
+  "family": "pulsar-parabrake-v2",
+  "name": "ParaBrake V2",
+  "brand": "Pulsar",
+  "q": "Pulsar ParaBrake V2",
+  "type": "control",
+  "step": 1,
+  "basis": "Slow Speed / Speed ▶▶▷▷▷▷ Slow・Stopping ▶▶▶▶▶▷ Superior",
+  "basis_ja": "滑りは遅い(2/6)・制動はとても高い(5/6)",
+  "speed_rating": 3.3,
+  "stop_rating": 8.3,
+  "rating_note": "公式の6段階: 速さ 2/6(Slow)・制動 5/6(Superior)",
+  "surface": "cloth",
+  "surface_ja": "超微細マイクロファイバー(撥水性)",
+  "base_ja": "天然ラバー",
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 900,
+    "d": 400,
+    "t": 4
+   }
+  ],
+  "humidity_ja": "撥水性。湿度や水滴からある程度保護",
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "360度ほつれ止めの縫製",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアで販売中(2026-12)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 2490,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/para-brake-v2-mouse-pad-xl-slow-speed",
+  "sources": [
+   "https://jp.pulsar.gg/products/para-brake-v2-mouse-pad-xl-slow-speed",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://jp.pulsar.gg/collections/all",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq"
+  ],
+  "note": "XXL は 3,490円。2026-12-03 の公式一覧では 1,992円(値下げ中とみられる)の表示。硬さの表記なし。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-paracontrol-v2",
+  "family": "pulsar-paracontrol-v2",
+  "name": "ParaControl V2",
+  "brand": "Pulsar",
+  "q": "Pulsar ParaControl V2",
+  "type": "balance",
+  "step": 3,
+  "basis": "Medium Speed / Speed ▶▶▶▷▷▷ Medium・Stopping ▶▶▶▷▷▷ Good",
+  "basis_ja": "滑りは中くらい(3/6)・制動は良好(3/6)",
+  "speed_rating": 5.0,
+  "stop_rating": 5.0,
+  "rating_note": "公式の6段階: 速さ 3/6(Medium)・制動 3/6(Good)。日本語ページの別の欄は制動 4/6",
+  "surface": "hybrid",
+  "surface_ja": "凹凸のある織り目のハイブリッド生地(Woven Poly Fabric)",
+  "base_ja": "天然ラバー",
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "S",
+    "w": 260,
+    "d": 210,
+    "t": 2
+   },
+   {
+    "label": "M",
+    "w": 330,
+    "d": 260,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XLS",
+    "w": 500,
+    "d": 500,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 900,
+    "d": 400,
+    "t": 4
+   }
+  ],
+  "humidity_ja": "湿度や摩耗に強い(韓国語公式ページ)",
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "360度ほつれ止めの縫製",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアで販売中(2026-12時点)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 2152,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/paracontrol-v2-mouse-pad-xl-medium-speed",
+  "sources": [
+   "https://jp.pulsar.gg/products/paracontrol-v2-mouse-pad-xl-medium-speed",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq",
+   "https://kr.pulsar.gg/products/paracontrol-v2-mouse-pad-xl-medium-speed"
+  ],
+  "note": "日本公式では S(黒・赤)、XLS(黒)、XXL(青)が売り切れ表示(2026-12-07の保存ページ)。価格は値下げ中の可能性あり(M 1,192 / L 1,752 / XXL 2,792円)。日本語ページは表面を「不織布ハイブリッドタイプ」、英語は Woven Poly Fabric と表記。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-paraspeed-v2",
+  "family": "pulsar-paraspeed-v2",
+  "name": "ParaSpeed V2",
+  "brand": "Pulsar",
+  "q": "Pulsar ParaSpeed V2",
+  "type": "speed",
+  "step": 5,
+  "basis": "High Speed / Speed ▶▶▶▶▶▷ High・Stopping ▶▶▶▷▷▷ Good",
+  "basis_ja": "滑りは速い(5/6)・制動は良好(3/6)",
+  "speed_rating": 8.3,
+  "stop_rating": 5.0,
+  "rating_note": "公式の6段階: 速さ 5/6(High)・制動 3/6(Good)",
+  "surface": "cloth",
+  "surface_ja": "高耐久で水滴に強いコーデュラ生地",
+  "base_ja": "天然ラバー",
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 3
+   },
+   {
+    "label": "XXL",
+    "w": 900,
+    "d": 400,
+    "t": 3
+   }
+  ],
+  "humidity_ja": "湿度・ほこり・水滴から守る(公式)",
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "360度ほつれ止めの縫製",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式ストアに掲載。日本は売り切れ、米国は XXL のみ販売(2026-12)",
+  "successor": null,
+  "jp": "import",
+  "jp_ja": "日本公式ストアに掲載(XL・XXL とも売り切れ表示)",
+  "price": null,
+  "url": "https://jp.pulsar.gg/products/paraspeed-xl",
+  "sources": [
+   "https://jp.pulsar.gg/products/paraspeed-xl",
+   "https://us.pulsar.gg/products/paraspeed-xl",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://jp.pulsar.gg/collections/all",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq"
+  ],
+  "note": "商品ページの名前は「ParaSpeed Mouse Pad」で V2 の表記なし。公式FAQの型番一覧で V2 と確認。日本公式は売り切れ(2026-12-03の保存ページ)で、一覧の表示価格は 2,792〜2,890円、サイズとの対応が不明なため価格は空欄。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-paraglide",
+  "family": "pulsar-paraglide",
+  "name": "ParaGlide",
+  "brand": "Pulsar",
+  "q": "Pulsar ParaGlide",
+  "type": "balance",
+  "step": 3,
+  "basis": "Medium Speed / Speed ▶▶▶▷▷▷ Medium・Stopping ▶▶▶▶▷▷ Good",
+  "basis_ja": "滑りは中くらい(3/6)・制動は良好(4/6)",
+  "speed_rating": 5.0,
+  "stop_rating": 6.7,
+  "rating_note": "公式の6段階: 速さ 3/6(Medium)・制動 4/6(Good)",
+  "surface": "cloth",
+  "surface_ja": "編み生地(Knitted fabric)",
+  "base_ja": "天然ラバー",
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "360度ほつれ止めの縫製",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアで販売(2026-11の保存ページ)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 3480,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/paraglide-mouse-pad-xl-medium-speed",
+  "sources": [
+   "https://jp.pulsar.gg/products/paraglide-mouse-pad-xl-medium-speed",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://jp.pulsar.gg/collections/all",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq"
+  ],
+  "note": "2026-12-03 の公式一覧には売り切れらしき表示があり、日本の在庫は未確定。米国公式では販売中。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-es1-4mm",
+  "family": "pulsar-es1-4mm",
+  "name": "ES1 eSports Mousepad 4mm",
+  "brand": "Pulsar",
+  "q": "Pulsar ES1 マウスパッド",
+  "type": "balance",
+  "step": 3,
+  "basis": "ES1 eSports Mousepad 4mm L~XL (Medium Speed)",
+  "basis_ja": "滑りは中くらい(Medium Speed)",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の6段階だが地域で不一致: 速さは日本 4/6・米国 3/6(どちらも Medium)、制動は 3/6",
+  "surface": "hybrid",
+  "surface_ja": "均一に織り込まれたポリハイブリッド表面",
+  "base_ja": "超高密度メモリーセルポリウレタン",
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "360度ほつれ止めの縫製",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアで販売中(2026-11の一覧)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 4980,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es1-4mm-mousepad",
+  "sources": [
+   "https://jp.pulsar.gg/products/es1-4mm-mousepad",
+   "https://us.pulsar.gg/products/es1-4mm-mousepad",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://jp.pulsar.gg/collections/all",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://eu.pulsar.gg/pages/faq"
+  ],
+  "note": "商品ページは2026-10-01の保存ページ。L は 4,380円、2026-12-03 の一覧では 3,486円から。クッションは 3/6。3mm 版は米国公式の一覧にあり、日本の一覧にはなし(3mm の詳細は未確認)。",
+  "pro": null,
+  "unsure_ja": "速度の目盛りが日本と米国の公式ページで違います(4/6 と 3/6)。区分の Medium に合わせました。"
+ },
+ {
+  "id": "pulsar-es2-4mm",
+  "family": "pulsar-es2-4mm",
+  "name": "ES2 eSports Mousepad 4mm",
+  "brand": "Pulsar",
+  "q": "Pulsar ES2 マウスパッド",
+  "type": "balance",
+  "step": 4,
+  "basis": "Speed ▶▶▶▶▷▷ Medium to high / Stopping ▶▶▶▶▷▷ Medium",
+  "basis_ja": "滑りは中〜速め(4/6)・制動は中くらい(4/6)",
+  "speed_rating": 6.7,
+  "stop_rating": 6.7,
+  "rating_note": "公式の6段階: 速さ 4/6(Medium to high)・制動 4/6(Medium)",
+  "surface": "cloth",
+  "surface_ja": "熱処理したポリエステル系の編み生地",
+  "base_ja": "高密度ポリウレタン",
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "360度ほつれ止めの縫製",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "米国公式ストアで販売中(2026-12-26の一覧)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式は限定の Dep Edition(XL・4,980円)のみ掲載",
+  "price": null,
+  "url": "https://us.pulsar.gg/products/es2-4mm",
+  "sources": [
+   "https://us.pulsar.gg/products/es2-4mm",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://jp.pulsar.gg/collections/all",
+   "https://eu.pulsar.gg/pages/faq"
+  ],
+  "note": "商品名は Medium Speed だが、速さの欄は Medium to high。通常版は日本公式の一覧になく、Dep Edition は2026-12-03の一覧で売り切れらしき表示。商品ページは2026-10-03の保存ページ。3mm 版も米国公式にあり(詳細は未確認)。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-es-pd170",
+  "family": "pulsar-es-pd170",
+  "name": "eS PD170",
+  "brand": "Pulsar",
+  "q": "Pulsar eS PD170",
+  "type": "speed",
+  "step": 5,
+  "basis": "Speed ▶▶▶▶▶▷ Fast / Stopping ▶▶▶▷▷▷ Control",
+  "basis_ja": "滑りは速い(5/6)・制動は中くらい(3/6)",
+  "speed_rating": 8.3,
+  "stop_rating": 5.0,
+  "rating_note": "公式の6段階: 速さ 5/6(Fast)・制動 3/6(Control)・クッション 5/6(High)",
+  "surface": "cloth",
+  "surface_ja": "速乾性があり肌にやさしい素材",
+  "base_ja": "滑り止めエラストマー",
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "XL",
+    "w": 480,
+    "d": 400,
+    "t": 5.5
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 5.5
+   }
+  ],
+  "humidity_ja": "耐湿性が高く、湿気や汗による性能低下を防ぐ",
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "引っかかりのないラウンドエッジ",
+  "sole_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアで販売中(2026-11〜12の一覧)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストア(jp.pulsar.gg)あり",
+  "price": {
+   "yen": 6980,
+   "size": "XL",
+   "src": "公式ストア"
+  },
+  "url": "https://jp.pulsar.gg/products/es-pd170-gaming-mousepad",
+  "sources": [
+   "https://jp.pulsar.gg/products/es-pd170-gaming-mousepad",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://us.pulsar.gg/collections/mouse-pad",
+   "https://www.pulsar.gg/blogs/news/pulsar-es-launch",
+   "https://eu.pulsar.gg/pages/faq"
+  ],
+  "note": "XL SQ は 7,980円。硬さの区分名はなくクッションの段階のみ。表面が布であることは公式に明記されていない。商品ページは2026-10-19の保存ページ。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "pulsar-superglide3",
+  "family": "pulsar-superglide3",
+  "name": "Superglide3 Glass Mousepad (Type S)",
+  "brand": "Pulsar",
+  "q": "Pulsar Superglide3 ガラス マウスパッド",
+  "type": "speed",
+  "step": 5,
+  "basis": "タイプ： スピードタイプ",
+  "basis_ja": "スピードタイプ",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": null,
+  "surface": "glass",
+  "surface_ja": "化学強化したアルミノシリケートガラス(コーティングなし)",
+  "base_ja": "高密度成型シリコン(裏全面)",
+  "hardness": "hard",
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "M",
+    "w": 330,
+    "d": 260,
+    "t": 2.5
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 2.5
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 2.5
+   },
+   {
+    "label": "XLE",
+    "w": 500,
+    "d": 450,
+    "t": 2.5
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "乾いた布で拭いて汚れを取る(公式FAQ、マウスパッド共通)",
+  "edge_ja": "角を丸めたソフトRエッジ加工",
+  "sole_ja": "ガラス製ソールとの併用は不可。UHMW-PE のドットソールが付属(通常版)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアは限定柄のみ販売。無地の通常版は米国公式でも売り切れ(2026-12)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本公式ストアで限定柄を販売",
+  "price": {
+   "yen": 16940,
+   "size": "XL",
+   "src": "公式ストア(THE FINALS 限定柄)"
+  },
+  "url": "https://jp.pulsar.gg/products/the-finals-ospuze-superglide3-glass-mousepad-1",
+  "sources": [
+   "https://jp.pulsar.gg/products/the-finals-ospuze-superglide3-glass-mousepad-1",
+   "https://jp.pulsar.gg/products/bruce-lee-85th-edition-superglide-glass-mousepad-xl-navy",
+   "https://jp.pulsar.gg/products/6th-anniversary-superglide3-glass-mousepad-type-s",
+   "https://jp.pulsar.gg/products/superglide3-glass-mouse-pad-t1-edition-under-the-stars",
+   "https://jp.pulsar.gg/products/superglide3-glass-mouse-pad-t1-edition-forest-of-dreams",
+   "https://us.pulsar.gg/products/superglide3-glass-mousepad-type-s?variant=52632151228783",
+   "https://support.pulsar.gg/hc/en-us/articles/58537249603353-Superglide-v3-Glass-Mousepad-Frequently-Asked-Questions",
+   "https://jp.pulsar.gg/collections/mouse-pad",
+   "https://jp.pulsar.gg/collections/all",
+   "https://eu.pulsar.gg/pages/faq"
+  ],
+  "note": "厚さは公式の総厚 2.5mm(±0.5、ガラス1.5+シリコン1)。通常の色(黒・白・赤・緑)と XLE は米国公式のみで確認し、全て売り切れ表示。日本で買えるのは限定柄の XL が中心で、T1 柄(M・L・XL、8,470円から)はほぼ売り切れ。Type S の意味は公式に説明なし。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "lgg-saturn-pro-soft",
+  "family": "lgg-saturn-pro",
+  "name": "Saturn Pro (SOFT)",
+  "brand": "Lethal Gaming Gear",
+  "q": "LGG Saturn Pro Soft",
+  "type": "control",
+  "step": 2,
+  "basis": "Type: Control / Medium",
+  "basis_ja": "コントロール系・滑りは中くらい",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値の公表なし",
+  "surface": "cloth",
+  "surface_ja": "ほぼ滑らかで軽い凹凸のあるポリエステル生地",
+  "base_ja": "SlimFlex(旧PORON)",
+  "hardness": "soft",
+  "hardness_note": "Soft",
+  "sizes": [
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 1000,
+    "d": 500,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "公式で売り切れ。LGG は小売専業になり、Pulsar eS へ引き継ぎと公式発表",
+  "successor": "pulsar-es-saturn-pro-soft",
+  "jp": "import",
+  "jp_ja": "海外通販のみ。後継の Pulsar eS 版は日本公式ストアあり",
+  "price": null,
+  "url": "https://lethal.gg/products/saturn-pro",
+  "sources": [
+   "https://lethal.gg/products/saturn-pro",
+   "https://lethal.gg/products/saturn-pro?variant=42416005185708",
+   "https://lethal.gg/collections/mousepads-1",
+   "https://www.pulsar.gg/blogs/news/pulsar-es-mousepad"
+  ],
+  "note": "「生産終了」という言葉は公式になく、購入ボタンが Sold out であることと、公式発表の「LGG のパッドは Pulsar eS として作り直す」から判断。sizes は販売時のもの。以前の L(420x330)は Pulsar eS 版だけのサイズ。実寸は約1cmずれることがあると公式に記載。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "lgg-venus-pro",
+  "family": "lgg-venus-pro",
+  "name": "Venus Pro",
+  "brand": "Lethal Gaming Gear",
+  "q": "LGG Venus Pro",
+  "type": "balance",
+  "step": 4,
+  "basis": "Type: Hybrid / Speed / Balanced",
+  "basis_ja": "ハイブリッド/スピード/バランス",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "文字で読める段階・数値なし",
+  "surface": "cloth",
+  "surface_ja": "滑らかで軽くざらついたポリエステル生地",
+  "base_ja": "XSoft PORON",
+  "hardness": "xsoft",
+  "hardness_note": "Xsoft",
+  "sizes": [
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 410,
+    "t": 3.5
+   },
+   {
+    "label": "XL SQ",
+    "w": 500,
+    "d": 500,
+    "t": 3.5
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製あり(低い縫い目)",
+  "sole_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "公式ページは残るが売り切れ表示(2026-12)。Pulsar eS の発表に後継の記載なし",
+  "successor": null,
+  "jp": "import",
+  "jp_ja": "海外通販のみ",
+  "price": null,
+  "url": "https://lethal.gg/products/venus-pro-xl",
+  "sources": [
+   "https://lethal.gg/products/venus-pro-xl",
+   "https://www.pulsar.gg/blogs/news/pulsar-es-mousepad"
+  ],
+  "note": "再入荷するかは不明。LGG は小売専業になると公式発表済み。sizes は販売時のもの。実寸は約1cmずれることがあると公式に記載。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "wallhack-sp-005",
+  "family": "wallhack-sp-005",
+  "name": "SP-005",
+  "brand": "WALLHACK",
+  "q": "WALLHACK SP-005",
+  "type": "speed",
+  "step": 4,
+  "basis": "Fast, speed-focused glass pad with subtle feedback.",
+  "basis_ja": "速さ重視で、わずかな手応えのあるガラス",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値なし。公式の順は VA-005(最速)> SP-005 > CR-005(最も遅い)",
+  "surface": "glass",
+  "surface_ja": "強化ガラス。わずかに凹凸のある表面(SP-004 の改良)",
+  "base_ja": "シリコン(裏全面)",
+  "hardness": "hard",
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "",
+    "w": 510,
+    "d": 440,
+    "t": 3.3
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "布で拭き、必要なら水かガラス用クリーナー。すぐ乾拭き",
+  "edge_ja": "CNC 加工の段階的な傾斜",
+  "sole_ja": "ガラス・セラミックのソールは非推奨(傷・摩耗の原因)",
+  "release": null,
+  "status": "current",
+  "status_ja": "公式に第5世代の現行品として掲載(2026-12)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本語公式サイトの直販(デンマークのメーカー)",
+  "price": null,
+  "url": "https://wallhack.com/pages/campaigns/5th-generation",
+  "sources": [
+   "https://wallhack.com/pages/campaigns/5th-generation",
+   "https://wallhack.com/en-int/products/sp-005-white",
+   "https://wallhack.com/en-fr/products/sp-005-black",
+   "https://wallhack.com/ko-kr/products/sp-005-shishiro-botan",
+   "https://prtimes.jp/main/html/rd/p/000000006.000166362.html",
+   "https://www.gdm.or.jp/pressrelease/2026/0907/651330",
+   "https://wallhack.gorgias.help/en-US/what-are-the-differences-between-va-005-sp-005-and-cr-005-6215827",
+   "https://wallhack.gorgias.help/en-US/can-i-use-glass-or-ceramic-skates-with-my-wallhack-glasspad-424976",
+   "https://wallhack.gorgias.help/en-US/how-do-i-clean-my-glass-mousepad-6298083"
+  ],
+  "note": "厚さは仕様表の総厚 3.3mm(ガラスは2.5mm)。縦44x横51cm の向きは公式リリースで確認。在庫は公式ページから確定できず(入荷通知の案内が出る)。通常版の円価格は確認できず、限定柄(コジマプロダクション)は約21,100円(2026-09発表)。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "wallhack-cr-005",
+  "family": "wallhack-cr-005",
+  "name": "CR-005",
+  "brand": "WALLHACK",
+  "q": "WALLHACK CR-005",
+  "type": "control",
+  "step": 2,
+  "basis": "Control-focused glass pad. Crater microstructures add friction for a deliberate glide.",
+  "basis_ja": "摩擦を加えたコントロール重視のガラス",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値なし。公式の順は VA-005(最速)> SP-005 > CR-005(最も遅い)",
+  "surface": "glass",
+  "surface_ja": "強化ガラス。クレーター状の微細構造で摩擦を加えた表面",
+  "base_ja": "シリコン(裏全面)",
+  "hardness": "hard",
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "",
+    "w": 510,
+    "d": 440,
+    "t": 3.3
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "布で拭き、必要なら水かガラス用クリーナー。すぐ乾拭き",
+  "edge_ja": "CNC 加工の段階的な傾斜",
+  "sole_ja": "ガラス・セラミックのソールは非推奨(傷・摩耗の原因)",
+  "release": null,
+  "status": "current",
+  "status_ja": "公式に第5世代の現行品として掲載(2026-12)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本語公式サイトの直販(デンマークのメーカー)",
+  "price": null,
+  "url": "https://wallhack.com/products/cr-005-black",
+  "sources": [
+   "https://wallhack.com/products/cr-005-black",
+   "https://wallhack.com/pages/campaigns/5th-generation",
+   "https://wallhack.gorgias.help/en-US/what-are-the-differences-between-va-005-sp-005-and-cr-005-6215827",
+   "https://wallhack.gorgias.help/en-US/can-i-use-glass-or-ceramic-skates-with-my-wallhack-glasspad-424976",
+   "https://wallhack.gorgias.help/en-US/how-do-i-clean-my-glass-mousepad-6298083"
+  ],
+  "note": "同じ会社のガラスの中では最も遅いという位置づけ。厚さは仕様表の総厚 3.3mm(ガラスは2.5mm)。円価格は確認できず。在庫は公式ページから確定できず(入荷通知の案内が出る)。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "wallhack-va-005",
+  "family": "wallhack-va-005",
+  "name": "VA-005",
+  "brand": "WALLHACK",
+  "q": "WALLHACK VA-005",
+  "type": "speed",
+  "step": 5,
+  "basis": "the smoothest and fastest glide (5th generation)",
+  "basis_ja": "第5世代で最も滑らかで速い滑り",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値なし。公式の順は VA-005(最速)> SP-005 > CR-005(最も遅い)",
+  "surface": "glass",
+  "surface_ja": "強化ガラス。微細なピラミッド状の加工で低抵抗",
+  "base_ja": "シリコン(凹型の格子模様)",
+  "hardness": "hard",
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "",
+    "w": 510,
+    "d": 440,
+    "t": 3
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "布で拭き、必要なら水かガラス用クリーナー。すぐ乾拭き",
+  "edge_ja": "3段階の CNC 加工による傾斜",
+  "sole_ja": "ガラス・セラミックのソールは非推奨(傷・摩耗の原因)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式ヘルプに第5世代の現行品として掲載(2026-12)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本語公式サイトの直販(デンマークのメーカー)",
+  "price": {
+   "yen": 19500,
+   "size": "510x440",
+   "src": "公式発表(2025-08、直販)"
+  },
+  "url": "https://wallhack.com/products/va-005-black",
+  "sources": [
+   "https://wallhack.com/products/va-005-black",
+   "https://www.gdm.or.jp/pressrelease/2025/0812/600133",
+   "https://wallhack.gorgias.help/en-US/what-are-the-differences-between-va-005-sp-005-and-cr-005-6215827",
+   "https://wallhack.gorgias.help/en-US/can-i-use-glass-or-ceramic-skates-with-my-wallhack-glasspad-424976",
+   "https://wallhack.gorgias.help/en-US/how-do-i-clean-my-glass-mousepad-6298083"
+  ],
+  "note": "総厚は 3mm。ガラスの厚さは商品ページが2.2mm、国内発表とヘルプが2.5mmで不一致。商品ページは日付不明の古い保存ページ。在庫は公式ページから確定できず(入荷通知の案内が出る)。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "wallhack-sp-004a",
+  "family": "wallhack-sp-004a",
+  "name": "SP-004A",
+  "brand": "WALLHACK",
+  "q": "WALLHACK SP-004A",
+  "type": "speed",
+  "step": 4,
+  "basis": "Same surface and same glide as the SP-004 / Glide: Speed",
+  "basis_ja": "SP-004 と同じ表面・滑り。区分は「スピード」",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値なし",
+  "surface": "glass",
+  "surface_ja": "微細な凹凸のある強化ガラス",
+  "base_ja": "シリコン(裏全面)",
+  "hardness": "hard",
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "",
+    "w": 450,
+    "d": 390,
+    "t": 3.9
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "布で拭き、必要なら水かガラス用クリーナー。すぐ乾拭き",
+  "edge_ja": null,
+  "sole_ja": "ガラス・セラミックのソールは非推奨(傷・摩耗の原因)",
+  "release": null,
+  "status": "current",
+  "status_ja": "公式に商品ページと紹介ページあり(在庫は未確定)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本語公式サイトの直販(デンマークのメーカー)",
+  "price": null,
+  "url": "https://wallhack.com/pages/campaigns/sp-004-a",
+  "sources": [
+   "https://wallhack.com/pages/campaigns/sp-004-a",
+   "https://wallhack.com/en-ca/products/sp-004a-white",
+   "https://wallhack.gorgias.help/en-US/can-i-use-glass-or-ceramic-skates-with-my-wallhack-glasspad-424976",
+   "https://wallhack.gorgias.help/en-US/how-do-i-clean-my-glass-mousepad-6298083"
+  ],
+  "note": "SP-004 を小さい机向けに縮めた版。公式表記は 39 x 45cm で、横450・奥390と判断。商品ページには「control, speed and durability」ともある。円価格は確認できず。在庫は公式ページから確定できず(入荷通知の案内が出る)。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "wallhack-sp-004",
+  "family": "wallhack-sp-004",
+  "name": "SP-004",
+  "brand": "WALLHACK",
+  "q": "WALLHACK SP-004",
+  "type": "speed",
+  "step": 4,
+  "basis": "よりスムーズで高速な操作感を実現し",
+  "basis_ja": "SP-003 より滑らかで高速な操作感",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値なし",
+  "surface": "glass",
+  "surface_ja": "強化ガラス",
+  "base_ja": "シリコン(裏全面)",
+  "hardness": "hard",
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "",
+    "w": 490,
+    "d": 430,
+    "t": 3.9
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "布で拭き、必要なら水かガラス用クリーナー。すぐ乾拭き",
+  "edge_ja": null,
+  "sole_ja": "ガラス・セラミックのソールは非推奨(傷・摩耗の原因)",
+  "release": null,
+  "status": "unknown",
+  "status_ja": "紹介ページは残るが、現行の販売は確認できず",
+  "successor": "wallhack-sp-005",
+  "jp": "official",
+  "jp_ja": "日本語公式サイトの直販(デンマークのメーカー)",
+  "price": null,
+  "url": "https://wallhack.com/ja/pages/sp-004-landing-page",
+  "sources": [
+   "https://wallhack.com/ja/pages/sp-004-landing-page",
+   "https://wallhack.com/pages/campaigns/sp-004-a",
+   "https://wallhack.com/pages/campaigns/5th-generation",
+   "https://wallhack.gorgias.help/en-US/what-are-the-differences-between-va-005-sp-005-and-cr-005-6215827",
+   "https://wallhack.gorgias.help/en-US/can-i-use-glass-or-ceramic-skates-with-my-wallhack-glasspad-424976",
+   "https://wallhack.gorgias.help/en-US/how-do-i-clean-my-glass-mousepad-6298083"
+  ],
+  "note": "SP-005 は SP-004 の表面を改良したものと公式ヘルプに記載。インチ表記は 0.14(約3.6mm)で 3.9mm と合わない。公式表記は 43 x 49cm で、横490・奥430と判断。step は SP-005 と同じ系統として置いた。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "wallhack-mo-001",
+  "family": "wallhack-mo-001",
+  "name": "MO-001 (Speed)",
+  "brand": "WALLHACK",
+  "q": "WALLHACK MO-001",
+  "type": "speed",
+  "step": 5,
+  "basis": "Ultra-fast soft mousepad designed for speed and precision.",
+  "basis_ja": "速さと精密さのためのとても速い布パッド",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値なし。公式の説明では SY-001 より少し速い",
+  "surface": "cloth",
+  "surface_ja": "凹凸のあるクレープ編み。ソールとの接触面を減らす",
+  "base_ja": "日本製 PORON",
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "",
+    "w": 490,
+    "d": 430,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "軽い汚れは布で拭く。頑固な汚れはぬるま湯と中性洗剤で手洗い(自己責任)",
+  "edge_ja": null,
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式に商品ページあり(在庫は未確定)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本語公式サイトの直販(デンマークのメーカー)",
+  "price": null,
+  "url": "https://wallhack.com/products/mo-001-black-softpad",
+  "sources": [
+   "https://wallhack.com/products/mo-001-black-softpad",
+   "https://wallhack.com/blogs/posts/crepe-knit-mousepad-what",
+   "https://wallhack.com/products/mo-001-sy-001-bundle-1",
+   "https://wallhack.com/blogs/posts/wallhack-mo-001-vs-sy-001-cloth-pads-differences",
+   "https://wallhack.gorgias.help/en-US/how-do-i-clean-my-cloth-mousepad-6298084"
+  ],
+  "note": "寸法はセット商品のページの「49 x 43 x 0.4cm」(日付不明の保存ページ)で、単品ページには記載なし。セットのページでは「slightly faster(少し速い)」という控えめな表現。「soft mousepad」は布パッドの意味とみて硬さは空欄。在庫は公式ページから確定できず(入荷通知の案内が出る)。",
+  "pro": null,
+  "unsure_ja": "サイズは公式のセット商品ページの値で、いつの情報かは分かりませんでした。"
+ },
+ {
+  "id": "wallhack-sy-001",
+  "family": "wallhack-sy-001",
+  "name": "SY-001 (Control)",
+  "brand": "WALLHACK",
+  "q": "WALLHACK SY-001",
+  "type": "control",
+  "step": 2,
+  "basis": "Control-focused cloth pad. ... for more friction and more control.",
+  "basis_ja": "摩擦とコントロールを高めた布パッド",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値なし。公式の説明では MO-001 より遅い",
+  "surface": "cloth",
+  "surface_ja": "目の詰まったピケ編み。ソールとの接触面が広い",
+  "base_ja": null,
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "",
+    "w": 490,
+    "d": 430,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": "軽い汚れは布で拭く。頑固な汚れはぬるま湯と中性洗剤で手洗い(自己責任)",
+  "edge_ja": null,
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式に商品ページあり(在庫は未確定)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本語公式サイトの直販(デンマークのメーカー)",
+  "price": null,
+  "url": "https://wallhack.com/products/sy-001-black-softpad",
+  "sources": [
+   "https://wallhack.com/products/sy-001-black-softpad",
+   "https://wallhack.com/en-kr/products/sy-001-black-softpad",
+   "https://wallhack.com/products/mo-001-sy-001-bundle-1",
+   "https://wallhack.com/blogs/posts/wallhack-mo-001-vs-sy-001-cloth-pads-differences",
+   "https://wallhack.gorgias.help/en-US/how-do-i-clean-my-cloth-mousepad-6298084"
+  ],
+  "note": "寸法はセット商品のページの「49 x 43 x 0.4cm」(日付不明の保存ページ)で、単品ページには記載なし。土台の素材と硬さは確認できず。円価格も確認できず。在庫は公式ページから確定できず(入荷通知の案内が出る)。",
+  "pro": null,
+  "unsure_ja": "サイズは公式のセット商品ページの値で、いつの情報かは分かりませんでした。"
+ },
+ {
+  "id": "skypad-glass-3-0",
+  "family": "skypad-glass-3-0",
+  "name": "Glass 3.0",
+  "brand": "SkyPAD",
+  "q": "SkyPAD Glass 3.0",
+  "type": "speed",
+  "step": 5,
+  "basis": "HYPERSPEED",
+  "basis_ja": "抵抗がほぼない超高速の滑り",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式に段階・数値の評価なし",
+  "surface": "glass",
+  "surface_ja": "模様を焼き付けた強化ガラス(表面コーティングなし)",
+  "base_ja": null,
+  "hardness": "hard",
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "3.0",
+    "w": 350,
+    "d": 300,
+    "t": 3.6
+   },
+   {
+    "label": "3.0 XL",
+    "w": 500,
+    "d": 400,
+    "t": 3.6
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": null,
+  "sole_ja": "ガラス用ソールは非推奨、PTFE ソールを推奨",
+  "release": null,
+  "status": "ended",
+  "status_ja": "skypad.gg は WALLHACK へ転送され、3.0 の公式販売ページは消えた(2026-12)",
+  "successor": "wallhack-sp-005",
+  "jp": "import",
+  "jp_ja": "公式販売なし。並行輸入や中古のみ",
+  "price": null,
+  "url": "https://wallhack.com/",
+  "sources": [
+   "https://skypad.gg/collections/all",
+   "https://wallhack.com/"
+  ],
+  "note": "公式の旧ページ(skypad.gg/collections/glass-mousepad/products/mousepad-glass-3-0 など)は今は読めず、寸法・文言は以前の調査(検索結果に出た公式ページの抜粋)のまま。厚さは 3.6/3.7mm で公式内でも不一致、横奥の向きは推定。「生産終了」の文言は未確認で、販売ページの消滅から判断。間に SP-004 などの世代がある。",
+  "pro": null,
+  "unsure_ja": "公式の販売ページが消えたため、仕様は以前に確かめた値です。"
+ },
+ {
+  "id": "fnatic-jet",
+  "family": "fnatic-jet",
+  "name": "JET",
+  "brand": "Fnatic",
+  "q": "Fnatic JET マウスパッド",
+  "type": "speed",
+  "step": 5,
+  "basis": "低摩擦の表面で最高のスピードを実現",
+  "basis_ja": "低摩擦の表面で最高のスピード",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値なし。公式FAQ でもスピード系と分類",
+  "surface": "cloth",
+  "surface_ja": "低摩擦で、見る角度で色が変わるホログラフィック表面",
+  "base_ja": "天然ゴム",
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "XL",
+    "w": 465,
+    "d": 465,
+    "t": 3
+   },
+   {
+    "label": "XD",
+    "w": 950,
+    "d": 500,
+    "t": 3
+   }
+  ],
+  "humidity_ja": "撥水仕様で汚れに強い(湿度の記述はなし)",
+  "care_ja": "付属の布で拭く。頑固な汚れは水と消毒用アルコールを半々。洗濯機不可",
+  "edge_ja": "縫製あり(マイクロニットステッチ)",
+  "sole_ja": null,
+  "release": 2023,
+  "status": "current",
+  "status_ja": "国内代理店アスクが XL・XD を現行掲載(M・L は販売終了)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "国内代理店: アスク",
+  "price": null,
+  "url": "https://www.ask-corp.jp/products/fnatic-gear/mousepad/jet.html",
+  "sources": [
+   "https://www.ask-corp.jp/products/fnatic-gear/mousepad/jet.html",
+   "https://www.ask-corp.jp/products/fnatic-gear/mousepad/",
+   "https://fnatic.com/products/jet-pad-l",
+   "https://fnatic.com/collections/mousepads"
+  ],
+  "note": "fnatic.com は「販売終了」表示だが国内代理店アスクは掲載を継続。販売終了のサイズは M 360x280x3、L 465x372x3mm。表面の素材名は明記なく、cloth は「コーティングなし」の表記などからの判断。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "fnatic-dash2-max",
+  "family": "fnatic-dash2-max",
+  "name": "DASH2 MAX",
+  "brand": "Fnatic",
+  "q": "Fnatic DASH2 MAX",
+  "type": "speed",
+  "step": 4,
+  "basis": "DASH2 MAX is a speed pad while FOCUS3 MAX is a control pad.",
+  "basis_ja": "FOCUS3 MAX に対してスピード系と公式が説明",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値なし",
+  "surface": "hybrid",
+  "surface_ja": "粗さを残した布のハイブリッド表面。DASH より滑らか",
+  "base_ja": "PORON",
+  "hardness": "soft",
+  "hardness_note": "soft(区分名ではなく説明文)",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 480,
+    "d": 400,
+    "t": 6
+   },
+   {
+    "label": "XL",
+    "w": 480,
+    "d": 480,
+    "t": 6
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製あり(表面より低いマイクロニットステッチ)",
+  "sole_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "国内代理店アスクが現行品として掲載(2026-12)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "国内代理店: アスク",
+  "price": {
+   "yen": 9900,
+   "size": "L",
+   "src": "アスク発表の予想価格(2024-05)"
+  },
+  "url": "https://www.ask-corp.jp/products/fnatic-gear/mousepad/dash-2-max.html",
+  "sources": [
+   "https://www.ask-corp.jp/products/fnatic-gear/mousepad/dash-2-max.html",
+   "https://www.ask-corp.jp/products/fnatic-gear/mousepad/",
+   "https://fnatic.com/products/dash-2-max-l",
+   "https://fnatic.com/products/dash-2-max-xl",
+   "https://www.gdm.or.jp/pressrelease/2024/0509/537811",
+   "https://help.fnatic.com/support/solutions/articles/77000564657-what-s-the-difference-between-max-mousepads-and-the-original-focus3-and-dash-"
+  ],
+  "note": "fnatic.com は「販売終了」表示だが国内代理店アスクは掲載を継続。fnatic.com には「In stock」の文字も混在。アスクは「スピードとコントロールを両立」と説明しており、5 ではなく 4 とした。XL は約10,900円(発表時)。実売価格・在庫は未確認。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "fnatic-focus3-max",
+  "family": "fnatic-focus3-max",
+  "name": "FOCUS3 MAX",
+  "brand": "Fnatic",
+  "q": "Fnatic FOCUS3 MAX",
+  "type": "control",
+  "step": 2,
+  "basis": "DASH2 MAX is a speed pad while FOCUS3 MAX is a control pad.",
+  "basis_ja": "コントロール系と公式が説明",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値なし",
+  "surface": "cloth",
+  "surface_ja": "とても滑らかでシルキーな布(FOCUS 3 と同じ表面素材)",
+  "base_ja": "PORON",
+  "hardness": "soft",
+  "hardness_note": "soft(区分名ではなく説明文)",
+  "sizes": [
+   {
+    "label": "L",
+    "w": 480,
+    "d": 400,
+    "t": 6
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製あり(マイクロニットステッチ)",
+  "sole_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "国内代理店アスクが L を現行掲載(XL は販売終了)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "国内代理店: アスク",
+  "price": {
+   "yen": 9900,
+   "size": "L",
+   "src": "アスク発表の予想価格(2024-05)"
+  },
+  "url": "https://www.ask-corp.jp/products/fnatic-gear/mousepad/focus-3-max.html",
+  "sources": [
+   "https://www.ask-corp.jp/products/fnatic-gear/mousepad/focus-3-max.html",
+   "https://www.ask-corp.jp/products/fnatic-gear/mousepad/",
+   "https://fnatic.com/products/focus-3-max-l",
+   "https://fnatic.com/products/dash-2-max-xl",
+   "https://www.gdm.or.jp/pressrelease/2024/0509/537811",
+   "https://help.fnatic.com/support/solutions/articles/77000564657-what-s-the-difference-between-max-mousepads-and-the-original-focus3-and-dash-"
+  ],
+  "note": "fnatic.com は「販売終了」表示だが国内代理店アスクは掲載を継続。販売終了の XL は 480x480x6mm。止める力の強さは書かれておらず、滑らかさも売りのため 2 とした。実売価格・在庫は未確認。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "fnatic-dash",
+  "family": "fnatic-dash",
+  "name": "DASH",
+  "brand": "Fnatic",
+  "q": "Fnatic DASH マウスパッド",
+  "type": "balance",
+  "step": 4,
+  "basis": "fast mouse glide whilst maintaining excellent control",
+  "basis_ja": "速い滑りと優れたコントロールの両立",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値なし。公式ヘルプは「ハイブリッド」、FOCUS 3 より滑らかと説明",
+  "surface": "hybrid",
+  "surface_ja": "ポリエステル混の低摩擦ハイブリッド表面(F15)",
+  "base_ja": "天然ゴム",
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "M",
+    "w": 360,
+    "d": 280,
+    "t": 3
+   },
+   {
+    "label": "L",
+    "w": 487,
+    "d": 372,
+    "t": 3
+   },
+   {
+    "label": "XL",
+    "w": 475,
+    "d": 475,
+    "t": 3
+   },
+   {
+    "label": "XD",
+    "w": 950,
+    "d": 500,
+    "t": 3
+   }
+  ],
+  "humidity_ja": "水分を吸いにくく液体や汗に強い(完全防水ではない)",
+  "care_ja": "石けん水と柔らかい布で手洗いし、12時間以上陰干し",
+  "edge_ja": "縫製あり(マイクロニットステッチ)",
+  "sole_ja": null,
+  "release": 2020,
+  "status": "ended",
+  "status_ja": "アスクの製品ページに「販売を終了いたしました」",
+  "successor": "fnatic-dash2-max",
+  "jp": "official",
+  "jp_ja": "国内代理店アスク(販売終了)",
+  "price": null,
+  "url": "https://www.ask-corp.jp/products/fnatic-gear/mousepad/dash.html",
+  "sources": [
+   "https://www.ask-corp.jp/products/fnatic-gear/mousepad/dash.html",
+   "https://www.ask-corp.jp/products/fnatic-gear/mousepad/",
+   "https://fnatic.com/products/dash-l",
+   "https://help.fnatic.com/support/solutions/articles/77000511480-what-is-the-difference-between-focus-3-and-dash-mousepads-"
+  ],
+  "note": "sizes は販売時のもの。発売年は国内(L・XD は2020年8月、M・XL は2021年7月)。後継は、アスクが DASH2 MAX を「前モデルの DASH より滑らか」と説明していることから。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "fnatic-focus-3",
+  "family": "fnatic-focus-3",
+  "name": "FOCUS 3",
+  "brand": "Fnatic",
+  "q": "Fnatic FOCUS 3",
+  "type": "control",
+  "step": 2,
+  "basis": "The FOCUS 3 is a control pad, while the DASH is a hybrid pad.",
+  "basis_ja": "コントロール系。DASH より止まりやすい",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "数値なし。仕様表の滑りの速さは「Fast」",
+  "surface": "cloth",
+  "surface_ja": "熱処理した滑らかで柔らかい布",
+  "base_ja": "天然ゴム",
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "M",
+    "w": 360,
+    "d": 280,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 487,
+    "d": 372,
+    "t": 4
+   },
+   {
+    "label": "D",
+    "w": 950,
+    "d": 450,
+    "t": 4
+   }
+  ],
+  "humidity_ja": "熱処理により液体・湿気をはじく力がとても高い",
+  "care_ja": "石けん水と柔らかい布で手洗いし、12時間以上陰干し。洗濯機不可",
+  "edge_ja": "縫製あり(マイクロニットステッチ)",
+  "sole_ja": null,
+  "release": 2021,
+  "status": "ended",
+  "status_ja": "アスクの製品ページに「販売を終了いたしました」",
+  "successor": "fnatic-focus3-max",
+  "jp": "official",
+  "jp_ja": "国内代理店アスク(販売終了)",
+  "price": null,
+  "url": "https://www.ask-corp.jp/products/fnatic-gear/mousepad/focus-3.html",
+  "sources": [
+   "https://www.ask-corp.jp/products/fnatic-gear/mousepad/focus-3.html",
+   "https://www.ask-corp.jp/products/fnatic-gear/mousepad/",
+   "https://fnatic.com/products/focus-l",
+   "https://help.fnatic.com/support/solutions/articles/77000520202-focus-3-tech-specifications",
+   "https://help.fnatic.com/support/solutions/articles/77000511480-what-is-the-difference-between-focus-3-and-dash-mousepads-"
+  ],
+  "note": "sizes は販売時のもの。公式の仕様表は滑りを Fast とする一方、区分はコントロール系のため 2 とした。後継は同じ表面素材を使う FOCUS3 MAX(公式ヘルプ)とみなした。",
+  "pro": null,
+  "unsure_ja": null
+ }
+]

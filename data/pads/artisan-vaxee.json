@@ -1,0 +1,2698 @@
+[
+ {
+  "id": "artisan-type99-fx-xsoft",
+  "family": "artisan-type99",
+  "name": "NINJA FX 99式 TYPE-99 (XSOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 99式 XSOFT",
+  "type": "control",
+  "step": 1,
+  "basis": "滑りを抑えて止まり性能を最大化した、低感度向けのロースピード型ゲーミングマウスパッド。",
+  "basis_ja": "滑りを抑え、止まる力を最大にした低速型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。XSOFT=非常にやわらかい、止めやすさが強み",
+  "surface": "cloth",
+  "surface_ja": "止め性能最優先のサラサラ質感の編地(ポリエステル100%、吸湿速乾繊維)",
+  "base_ja": null,
+  "hardness": "xsoft",
+  "hardness_note": "XSOFT(公式: 非常にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": "吸湿速乾の繊維で、湿度や手汗の影響を抑える",
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-type99",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-type99",
+   "https://artisan-jp.com/global/fx-type99",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。グレーは全種、在庫限りで生産・販売終了と公式に記載(他の色は継続)。公式ストアの表示は「¥4,620より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": [
+   4,
+   32
+  ],
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-type99-fx-soft",
+  "family": "artisan-type99",
+  "name": "NINJA FX 99式 TYPE-99 (SOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 99式 SOFT",
+  "type": "control",
+  "step": 1,
+  "basis": "滑りを抑えて止まり性能を最大化した、低感度向けのロースピード型ゲーミングマウスパッド。",
+  "basis_ja": "滑りを抑え、止まる力を最大にした低速型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。SOFT=適度にやわらかい、汎用性が強み(公式おすすめ)",
+  "surface": "cloth",
+  "surface_ja": "止め性能最優先のサラサラ質感の編地(ポリエステル100%、吸湿速乾繊維)",
+  "base_ja": null,
+  "hardness": "soft",
+  "hardness_note": "SOFT(公式: 適度にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": "吸湿速乾の繊維で、湿度や手汗の影響を抑える",
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-type99",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-type99",
+   "https://artisan-jp.com/global/fx-type99",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。グレーは全種、在庫限りで生産・販売終了と公式に記載(他の色は継続)。公式ストアの表示は「¥4,620より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": [
+   4,
+   32
+  ],
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-type99-fx-mid",
+  "family": "artisan-type99",
+  "name": "NINJA FX 99式 TYPE-99 (MID)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 99式 MID",
+  "type": "control",
+  "step": 1,
+  "basis": "滑りを抑えて止まり性能を最大化した、低感度向けのロースピード型ゲーミングマウスパッド。",
+  "basis_ja": "滑りを抑え、止まる力を最大にした低速型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。MID=硬い、滑りの軽さと一貫性が強み",
+  "surface": "cloth",
+  "surface_ja": "止め性能最優先のサラサラ質感の編地(ポリエステル100%、吸湿速乾繊維)",
+  "base_ja": null,
+  "hardness": "hard",
+  "hardness_note": "MID(公式: 硬い)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 3
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 3
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 3
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 3
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 3
+   }
+  ],
+  "humidity_ja": "吸湿速乾の繊維で、湿度や手汗の影響を抑える",
+  "care_ja": null,
+  "edge_ja": "縫製あり(MIDは縫い目がやや高い)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-type99",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-type99",
+   "https://artisan-jp.com/global/fx-type99",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。グレーは全種、在庫限りで生産・販売終了と公式に記載(他の色は継続)。公式ストアの表示は「¥4,620より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": [
+   4,
+   32
+  ],
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-zero-fx-xsoft",
+  "family": "artisan-zero",
+  "name": "NINJA FX 零 ZERO (XSOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 零 XSOFT",
+  "type": "balance",
+  "step": 2,
+  "basis": "軽快な滑り出しと止めやすさで、トッププロゲーマーにも愛されるバランス型",
+  "basis_ja": "軽い滑り出しと止めやすさのバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の硬さ比較(零の中での相対評価): スピード△・止めやすさ◎・移動安定性△",
+  "surface": "cloth",
+  "surface_ja": "止め重視で軽いざらつきのある編地(ポリエステル100%)",
+  "base_ja": "特殊単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+  "hardness": "xsoft",
+  "hardness_note": "XSOFT(公式: 非常にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": "滑りは手汗・湿度に左右されない",
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-zero",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-zero",
+   "https://www.artisan-jp.com/fx-zero.html",
+   "https://artisan-jp.com/jp/ninja-fx-zero-tenz-red",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。製品ページの言葉は「バランス型」だが、公式の選択ガイドでは8製品中2番目に挙がる「ロースピード」(止め性能を強化)区分のため step は2。TenZ レッドは同じサイズ・硬さの別エディションで、現在在庫切れ(1〜2か月ごとに入荷予定)。公式ストアの表示は「¥4,840より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": [
+   1,
+   124
+  ],
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-zero-fx-soft",
+  "family": "artisan-zero",
+  "name": "NINJA FX 零 ZERO (SOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 零 SOFT",
+  "type": "balance",
+  "step": 2,
+  "basis": "軽快な滑り出しと止めやすさで、トッププロゲーマーにも愛されるバランス型",
+  "basis_ja": "軽い滑り出しと止めやすさのバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の硬さ比較(零の中での相対評価): スピード〇・止めやすさ〇・移動安定性〇",
+  "surface": "cloth",
+  "surface_ja": "止め重視で軽いざらつきのある編地(ポリエステル100%)",
+  "base_ja": "特殊単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+  "hardness": "soft",
+  "hardness_note": "SOFT(公式: 適度にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": "滑りは手汗・湿度に左右されない",
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-zero",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-zero",
+   "https://www.artisan-jp.com/fx-zero.html",
+   "https://artisan-jp.com/jp/ninja-fx-zero-tenz-red",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。製品ページの言葉は「バランス型」だが、公式の選択ガイドでは8製品中2番目に挙がる「ロースピード」(止め性能を強化)区分のため step は2。TenZ レッドは同じサイズ・硬さの別エディションで、現在在庫切れ(1〜2か月ごとに入荷予定)。公式ストアの表示は「¥4,840より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": [
+   1,
+   124
+  ],
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-zero-fx-mid",
+  "family": "artisan-zero",
+  "name": "NINJA FX 零 ZERO (MID)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 零 MID",
+  "type": "balance",
+  "step": 2,
+  "basis": "軽快な滑り出しと止めやすさで、トッププロゲーマーにも愛されるバランス型",
+  "basis_ja": "軽い滑り出しと止めやすさのバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の硬さ比較(零の中での相対評価): スピード◎・止めやすさ△・移動安定性◎",
+  "surface": "cloth",
+  "surface_ja": "止め重視で軽いざらつきのある編地(ポリエステル100%)",
+  "base_ja": "特殊単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+  "hardness": "hard",
+  "hardness_note": "MID(公式: 硬い)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 3
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 3
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 3
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 3
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 3
+   }
+  ],
+  "humidity_ja": "滑りは手汗・湿度に左右されない",
+  "care_ja": null,
+  "edge_ja": "縫製あり(MIDは縫い目がやや高い)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-zero",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-zero",
+   "https://www.artisan-jp.com/fx-zero.html",
+   "https://artisan-jp.com/jp/ninja-fx-zero-tenz-red",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。製品ページの言葉は「バランス型」だが、公式の選択ガイドでは8製品中2番目に挙がる「ロースピード」(止め性能を強化)区分のため step は2。TenZ レッドは同じサイズ・硬さの別エディションで、現在在庫切れ(1〜2か月ごとに入荷予定)。公式ストアの表示は「¥4,840より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": [
+   1,
+   124
+  ],
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-hayate-otsu-v2-fx-xsoft",
+  "family": "artisan-hayate-otsu-v2",
+  "name": "NINJA FX 疾風乙 HAYATE-OTSU V2 (XSOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 疾風乙 V2 XSOFT",
+  "type": "balance",
+  "step": 4,
+  "basis": "軽快な滑りと緻密な滑走感を特徴にもつ、ややスピード寄りバランス型ゲーミングマウスパッド。",
+  "basis_ja": "軽快に滑る、ややスピード寄りのバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。XSOFT=非常にやわらかい、止めやすさが強み",
+  "surface": "cloth",
+  "surface_ja": "緻密なテクスチャーの織地(ポリエステル100%、導電糸入り)",
+  "base_ja": "特殊単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+  "hardness": "xsoft",
+  "hardness_note": "XSOFT(公式: 非常にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": "導電糸で静電気を抑え、特に低湿度でも滑りが安定",
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-hayate-otsu-v2",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-hayate-otsu-v2",
+   "https://artisan-jp.com/global/fx-hayate-otsu-v2",
+   "https://www.artisan-jp.com/fx-hayate-otsu.html",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。旧版の疾風乙(V1)は生産終了、後継がこの V2。V2 の変更点として公式が挙げるのは導電糸の追加のみ。中間層・ソールは V1 の公式ページの記載で、V2 のページには記載なし。選択ガイドの区分は「ミディアムスピード」。公式ストアの表示は「¥6,820より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-hayate-otsu-v2-fx-soft",
+  "family": "artisan-hayate-otsu-v2",
+  "name": "NINJA FX 疾風乙 HAYATE-OTSU V2 (SOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 疾風乙 V2 SOFT",
+  "type": "balance",
+  "step": 4,
+  "basis": "軽快な滑りと緻密な滑走感を特徴にもつ、ややスピード寄りバランス型ゲーミングマウスパッド。",
+  "basis_ja": "軽快に滑る、ややスピード寄りのバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。SOFT=適度にやわらかい、汎用性が強み(公式おすすめ)",
+  "surface": "cloth",
+  "surface_ja": "緻密なテクスチャーの織地(ポリエステル100%、導電糸入り)",
+  "base_ja": "特殊単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+  "hardness": "soft",
+  "hardness_note": "SOFT(公式: 適度にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": "導電糸で静電気を抑え、特に低湿度でも滑りが安定",
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-hayate-otsu-v2",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-hayate-otsu-v2",
+   "https://artisan-jp.com/global/fx-hayate-otsu-v2",
+   "https://www.artisan-jp.com/fx-hayate-otsu.html",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。旧版の疾風乙(V1)は生産終了、後継がこの V2。V2 の変更点として公式が挙げるのは導電糸の追加のみ。中間層・ソールは V1 の公式ページの記載で、V2 のページには記載なし。選択ガイドの区分は「ミディアムスピード」。公式ストアの表示は「¥6,820より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-hayate-otsu-v2-fx-mid",
+  "family": "artisan-hayate-otsu-v2",
+  "name": "NINJA FX 疾風乙 HAYATE-OTSU V2 (MID)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 疾風乙 V2 MID",
+  "type": "balance",
+  "step": 4,
+  "basis": "軽快な滑りと緻密な滑走感を特徴にもつ、ややスピード寄りバランス型ゲーミングマウスパッド。",
+  "basis_ja": "軽快に滑る、ややスピード寄りのバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。MID=硬い、滑りの軽さと一貫性が強み",
+  "surface": "cloth",
+  "surface_ja": "緻密なテクスチャーの織地(ポリエステル100%、導電糸入り)",
+  "base_ja": "特殊単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+  "hardness": "hard",
+  "hardness_note": "MID(公式: 硬い)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 3
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 3
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 3
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 3
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 3
+   }
+  ],
+  "humidity_ja": "導電糸で静電気を抑え、特に低湿度でも滑りが安定",
+  "care_ja": null,
+  "edge_ja": "縫製あり(MIDは縫い目がやや高い)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-hayate-otsu-v2",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-hayate-otsu-v2",
+   "https://artisan-jp.com/global/fx-hayate-otsu-v2",
+   "https://www.artisan-jp.com/fx-hayate-otsu.html",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。旧版の疾風乙(V1)は生産終了、後継がこの V2。V2 の変更点として公式が挙げるのは導電糸の追加のみ。中間層・ソールは V1 の公式ページの記載で、V2 のページには記載なし。選択ガイドの区分は「ミディアムスピード」。公式ストアの表示は「¥6,820より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-key83-fx-xsoft",
+  "family": "artisan-key83",
+  "name": "NINJA FX キ83 KEY-83 (XSOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN キ83 XSOFT",
+  "type": "balance",
+  "step": 3,
+  "basis": "KEY-83 is a speed-balance type gaming mousepad that has smoother glide for all directions",
+  "basis_ja": "全方向になめらかに滑るバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。XSOFT=非常にやわらかい、止めやすさが強み",
+  "surface": "cloth",
+  "surface_ja": "六角形パターンの織地で軽いざらつき(ポリエステル100%、導電糸入り)",
+  "base_ja": null,
+  "hardness": "xsoft",
+  "hardness_note": "XSOFT(公式: 非常にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": "導電糸で、低湿度時の静電気によるモタつきを軽減",
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-key83",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-key83",
+   "https://artisan-jp.com/global/fx-key83",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。英語ページは speed-balance、キーワードは「バランス」、速さは moderate との説明。選択ガイドの区分は「ミディアムスピード」のため step は3。導電糸は本文の記載。公式ストアの表示は「¥7,260より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-key83-fx-soft",
+  "family": "artisan-key83",
+  "name": "NINJA FX キ83 KEY-83 (SOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN キ83 SOFT",
+  "type": "balance",
+  "step": 3,
+  "basis": "KEY-83 is a speed-balance type gaming mousepad that has smoother glide for all directions",
+  "basis_ja": "全方向になめらかに滑るバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。SOFT=適度にやわらかい、汎用性が強み(公式おすすめ)",
+  "surface": "cloth",
+  "surface_ja": "六角形パターンの織地で軽いざらつき(ポリエステル100%、導電糸入り)",
+  "base_ja": null,
+  "hardness": "soft",
+  "hardness_note": "SOFT(公式: 適度にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": "導電糸で、低湿度時の静電気によるモタつきを軽減",
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-key83",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-key83",
+   "https://artisan-jp.com/global/fx-key83",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。英語ページは speed-balance、キーワードは「バランス」、速さは moderate との説明。選択ガイドの区分は「ミディアムスピード」のため step は3。導電糸は本文の記載。公式ストアの表示は「¥7,260より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-key83-fx-mid",
+  "family": "artisan-key83",
+  "name": "NINJA FX キ83 KEY-83 (MID)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN キ83 MID",
+  "type": "balance",
+  "step": 3,
+  "basis": "KEY-83 is a speed-balance type gaming mousepad that has smoother glide for all directions",
+  "basis_ja": "全方向になめらかに滑るバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。MID=硬い、滑りの軽さと一貫性が強み",
+  "surface": "cloth",
+  "surface_ja": "六角形パターンの織地で軽いざらつき(ポリエステル100%、導電糸入り)",
+  "base_ja": null,
+  "hardness": "hard",
+  "hardness_note": "MID(公式: 硬い)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 3
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 3
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 3
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 3
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 3
+   }
+  ],
+  "humidity_ja": "導電糸で、低湿度時の静電気によるモタつきを軽減",
+  "care_ja": null,
+  "edge_ja": "縫製あり(MIDは縫い目がやや高い)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-key83",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-key83",
+   "https://artisan-jp.com/global/fx-key83",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。英語ページは speed-balance、キーワードは「バランス」、速さは moderate との説明。選択ガイドの区分は「ミディアムスピード」のため step は3。導電糸は本文の記載。公式ストアの表示は「¥7,260より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-hien-fx-xsoft",
+  "family": "artisan-hien",
+  "name": "NINJA FX 飛燕 HIEN (XSOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 飛燕 XSOFT",
+  "type": "balance",
+  "step": 4,
+  "basis": "シャープな滑り出しと強いザラつきをもつ、スピード寄りのバランス型ゲーミングマウスパッド。",
+  "basis_ja": "鋭い滑り出しのスピード寄りバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。XSOFT=非常にやわらかい、止めやすさが強み",
+  "surface": "cloth",
+  "surface_ja": "強いザラつきのある硬質な織地(アムンゼン織、ポリエステル100%)",
+  "base_ja": "特殊単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+  "hardness": "xsoft",
+  "hardness_note": "XSOFT(公式: 非常にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": "滑りは湿度・手汗に左右されない",
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-hien",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-hien",
+   "https://artisan-jp.com/global/fx-hien",
+   "https://www.artisan-jp.com/fx-hien.html",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。選択ガイドの区分は「ミディアムスピード」。公式ストアの表示は「¥3,190より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-hien-fx-soft",
+  "family": "artisan-hien",
+  "name": "NINJA FX 飛燕 HIEN (SOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 飛燕 SOFT",
+  "type": "balance",
+  "step": 4,
+  "basis": "シャープな滑り出しと強いザラつきをもつ、スピード寄りのバランス型ゲーミングマウスパッド。",
+  "basis_ja": "鋭い滑り出しのスピード寄りバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。SOFT=適度にやわらかい、汎用性が強み(公式おすすめ)",
+  "surface": "cloth",
+  "surface_ja": "強いザラつきのある硬質な織地(アムンゼン織、ポリエステル100%)",
+  "base_ja": "特殊単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+  "hardness": "soft",
+  "hardness_note": "SOFT(公式: 適度にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": "滑りは湿度・手汗に左右されない",
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-hien",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-hien",
+   "https://artisan-jp.com/global/fx-hien",
+   "https://www.artisan-jp.com/fx-hien.html",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。選択ガイドの区分は「ミディアムスピード」。公式ストアの表示は「¥3,190より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-hien-fx-mid",
+  "family": "artisan-hien",
+  "name": "NINJA FX 飛燕 HIEN (MID)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 飛燕 MID",
+  "type": "balance",
+  "step": 4,
+  "basis": "シャープな滑り出しと強いザラつきをもつ、スピード寄りのバランス型ゲーミングマウスパッド。",
+  "basis_ja": "鋭い滑り出しのスピード寄りバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。MID=硬い、滑りの軽さと一貫性が強み",
+  "surface": "cloth",
+  "surface_ja": "強いザラつきのある硬質な織地(アムンゼン織、ポリエステル100%)",
+  "base_ja": "特殊単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+  "hardness": "hard",
+  "hardness_note": "MID(公式: 硬い)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 3
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 3
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 3
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 3
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 3
+   }
+  ],
+  "humidity_ja": "滑りは湿度・手汗に左右されない",
+  "care_ja": null,
+  "edge_ja": "縫製あり(MIDは縫い目がやや高い)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-hien",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-hien",
+   "https://artisan-jp.com/global/fx-hien",
+   "https://www.artisan-jp.com/fx-hien.html",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。選択ガイドの区分は「ミディアムスピード」。公式ストアの表示は「¥3,190より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-hayate-kou-fx-xsoft",
+  "family": "artisan-hayate-kou",
+  "name": "NINJA FX 疾風甲 HAYATE-KOU (XSOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 疾風甲 XSOFT",
+  "type": "balance",
+  "step": 3,
+  "basis": "絶妙なテクスチャーで「滑って止まる」を追求したバランス・スピード型ゲーミングマウスパッドです。",
+  "basis_ja": "「滑って止まる」を追求したバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。XSOFT=非常にやわらかい、止めやすさが強み",
+  "surface": "cloth",
+  "surface_ja": "若干の梨地感があるジャガード織り生地(ポリエステル)",
+  "base_ja": "特殊単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+  "hardness": "xsoft",
+  "hardness_note": "XSOFT(公式: 非常にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "公式一覧で在庫切れ・販売終了、再入荷なし(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。販売終了",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-hayate-kou",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-hayate-kou",
+   "https://artisan-jp.com/global/fx-hayate-kou",
+   "https://www.artisan-jp.com/fx-hayate-kou.html",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。選択ガイドでは疾風乙の止め性能を強化した版(ミディアムスピード)のため、疾風乙より1つ止め寄りの step 3 とした。個別ページの保存版には在庫限りの割引価格が残るが、一覧・英語版は在庫切れ。後継の案内はなし。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-hayate-kou-fx-soft",
+  "family": "artisan-hayate-kou",
+  "name": "NINJA FX 疾風甲 HAYATE-KOU (SOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 疾風甲 SOFT",
+  "type": "balance",
+  "step": 3,
+  "basis": "絶妙なテクスチャーで「滑って止まる」を追求したバランス・スピード型ゲーミングマウスパッドです。",
+  "basis_ja": "「滑って止まる」を追求したバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。SOFT=適度にやわらかい、汎用性が強み(公式おすすめ)",
+  "surface": "cloth",
+  "surface_ja": "若干の梨地感があるジャガード織り生地(ポリエステル)",
+  "base_ja": "特殊単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+  "hardness": "soft",
+  "hardness_note": "SOFT(公式: 適度にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "公式一覧で在庫切れ・販売終了、再入荷なし(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。販売終了",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-hayate-kou",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-hayate-kou",
+   "https://artisan-jp.com/global/fx-hayate-kou",
+   "https://www.artisan-jp.com/fx-hayate-kou.html",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。選択ガイドでは疾風乙の止め性能を強化した版(ミディアムスピード)のため、疾風乙より1つ止め寄りの step 3 とした。個別ページの保存版には在庫限りの割引価格が残るが、一覧・英語版は在庫切れ。後継の案内はなし。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-hayate-kou-fx-mid",
+  "family": "artisan-hayate-kou",
+  "name": "NINJA FX 疾風甲 HAYATE-KOU (MID)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 疾風甲 MID",
+  "type": "balance",
+  "step": 3,
+  "basis": "絶妙なテクスチャーで「滑って止まる」を追求したバランス・スピード型ゲーミングマウスパッドです。",
+  "basis_ja": "「滑って止まる」を追求したバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。MID=硬い、滑りの軽さと一貫性が強み",
+  "surface": "cloth",
+  "surface_ja": "若干の梨地感があるジャガード織り生地(ポリエステル)",
+  "base_ja": "特殊単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+  "hardness": "hard",
+  "hardness_note": "MID(公式: 硬い)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 3
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 3
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 3
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 3
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 3
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製あり(MIDは縫い目がやや高い)",
+  "sole_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "公式一覧で在庫切れ・販売終了、再入荷なし(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。販売終了",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-hayate-kou",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-hayate-kou",
+   "https://artisan-jp.com/global/fx-hayate-kou",
+   "https://www.artisan-jp.com/fx-hayate-kou.html",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。選択ガイドでは疾風乙の止め性能を強化した版(ミディアムスピード)のため、疾風乙より1つ止め寄りの step 3 とした。個別ページの保存版には在庫限りの割引価格が残るが、一覧・英語版は在庫切れ。後継の案内はなし。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-raiden-fx-xsoft",
+  "family": "artisan-raiden",
+  "name": "NINJA FX 雷電 RAIDEN (XSOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 雷電 XSOFT",
+  "type": "speed",
+  "step": 5,
+  "basis": "布最高峰の高速な滑りを誇る、シルキーなタッチのスピード・ゲーミングマウスパッドです。",
+  "basis_ja": "布で最高峰の高速な滑りのスピード型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。XSOFT=非常にやわらかい、止めやすさが強み",
+  "surface": "cloth",
+  "surface_ja": "布とは思えない高速な滑りの、サラサラな編地(ポリエステル78%・ポリウレタン22%)",
+  "base_ja": "特殊単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+  "hardness": "xsoft",
+  "hardness_note": "XSOFT(公式: 非常にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-raiden",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-raiden",
+   "https://artisan-jp.com/global/fx-raiden",
+   "https://www.artisan-jp.com/fx-raiden.html",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。選択ガイドの区分は「ハイスピード」。公式ストアの表示は「¥4,840より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-raiden-fx-soft",
+  "family": "artisan-raiden",
+  "name": "NINJA FX 雷電 RAIDEN (SOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 雷電 SOFT",
+  "type": "speed",
+  "step": 5,
+  "basis": "布最高峰の高速な滑りを誇る、シルキーなタッチのスピード・ゲーミングマウスパッドです。",
+  "basis_ja": "布で最高峰の高速な滑りのスピード型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。SOFT=適度にやわらかい、汎用性が強み(公式おすすめ)",
+  "surface": "cloth",
+  "surface_ja": "布とは思えない高速な滑りの、サラサラな編地(ポリエステル78%・ポリウレタン22%)",
+  "base_ja": "特殊単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+  "hardness": "soft",
+  "hardness_note": "SOFT(公式: 適度にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-raiden",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-raiden",
+   "https://artisan-jp.com/global/fx-raiden",
+   "https://www.artisan-jp.com/fx-raiden.html",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。選択ガイドの区分は「ハイスピード」。公式ストアの表示は「¥4,840より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-raiden-fx-mid",
+  "family": "artisan-raiden",
+  "name": "NINJA FX 雷電 RAIDEN (MID)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 雷電 MID",
+  "type": "speed",
+  "step": 5,
+  "basis": "布最高峰の高速な滑りを誇る、シルキーなタッチのスピード・ゲーミングマウスパッドです。",
+  "basis_ja": "布で最高峰の高速な滑りのスピード型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。MID=硬い、滑りの軽さと一貫性が強み",
+  "surface": "cloth",
+  "surface_ja": "布とは思えない高速な滑りの、サラサラな編地(ポリエステル78%・ポリウレタン22%)",
+  "base_ja": "特殊単泡フォーム(天然ゴム不使用)+吸盤構造ソール",
+  "hardness": "hard",
+  "hardness_note": "MID(公式: 硬い)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 3
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 3
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 3
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 3
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 3
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製あり(MIDは縫い目がやや高い)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-raiden",
+  "sources": [
+   "https://artisan-jp.com/jp/fx-raiden",
+   "https://artisan-jp.com/global/fx-raiden",
+   "https://www.artisan-jp.com/fx-raiden.html",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。選択ガイドの区分は「ハイスピード」。公式ストアの表示は「¥4,840より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-shidenkai-v2-fx-xsoft",
+  "family": "artisan-shidenkai-v2",
+  "name": "NINJA FX 紫電改 SHIDENKAI V2 (XSOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 紫電改 V2 XSOFT",
+  "type": "speed",
+  "step": 5,
+  "basis": "Glass beads coated extreme speed surface",
+  "basis_ja": "ガラスビーズ加工の超高速な滑走面",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。XSOFT=非常にやわらかい、止めやすさが強み",
+  "surface": "hybrid",
+  "surface_ja": "ガラスビーズをコーティングした、硬質で鋭い滑りの特殊布",
+  "base_ja": null,
+  "hardness": "xsoft",
+  "hardness_note": "XSOFT(公式: 非常にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "公式の商品一覧から消え、2025年5月に最終在庫の販売告知",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。販売終了",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-shidenkai-v2",
+  "sources": [
+   "https://artisan-jp.com/jp/products/ninja-fx/high-speed/shidenkai-v2",
+   "https://artisan-jp.com/global/products/ninja-fx/high-speed-surface",
+   "https://www.negitaku.org/news/n-26939",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。製品ページは日英とも今回は読めず(取得エラー)。サイズと硬さの種類は既存データ(公式ページの検索抜粋)を引き継ぎ、XLの有無は未確認。厚さは選択ガイドの共通表記。基本情報は選択ガイドによる(ガイドには今も掲載)。最終在庫の告知はニュースサイトが伝えたARTISANスタッフのSNS投稿で、新しいスピードパッドを開発中とも述べている。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": "公式の販売ページが消えたため、仕様は以前に確かめた値です。"
+ },
+ {
+  "id": "artisan-shidenkai-v2-fx-soft",
+  "family": "artisan-shidenkai-v2",
+  "name": "NINJA FX 紫電改 SHIDENKAI V2 (SOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 紫電改 V2 SOFT",
+  "type": "speed",
+  "step": 5,
+  "basis": "Glass beads coated extreme speed surface",
+  "basis_ja": "ガラスビーズ加工の超高速な滑走面",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。SOFT=適度にやわらかい、汎用性が強み(公式おすすめ)",
+  "surface": "hybrid",
+  "surface_ja": "ガラスビーズをコーティングした、硬質で鋭い滑りの特殊布",
+  "base_ja": null,
+  "hardness": "soft",
+  "hardness_note": "SOFT(公式: 適度にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製あり",
+  "sole_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "公式の商品一覧から消え、2025年5月に最終在庫の販売告知",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。販売終了",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-shidenkai-v2",
+  "sources": [
+   "https://artisan-jp.com/jp/products/ninja-fx/high-speed/shidenkai-v2",
+   "https://artisan-jp.com/global/products/ninja-fx/high-speed-surface",
+   "https://www.negitaku.org/news/n-26939",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。製品ページは日英とも今回は読めず(取得エラー)。サイズと硬さの種類は既存データ(公式ページの検索抜粋)を引き継ぎ、XLの有無は未確認。厚さは選択ガイドの共通表記。基本情報は選択ガイドによる(ガイドには今も掲載)。最終在庫の告知はニュースサイトが伝えたARTISANスタッフのSNS投稿で、新しいスピードパッドを開発中とも述べている。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": "公式の販売ページが消えたため、仕様は以前に確かめた値です。"
+ },
+ {
+  "id": "artisan-shidenkai-v2-fx-mid",
+  "family": "artisan-shidenkai-v2",
+  "name": "NINJA FX 紫電改 SHIDENKAI V2 (MID)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 紫電改 V2 MID",
+  "type": "speed",
+  "step": 5,
+  "basis": "Glass beads coated extreme speed surface",
+  "basis_ja": "ガラスビーズ加工の超高速な滑走面",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。MID=硬い、滑りの軽さと一貫性が強み",
+  "surface": "hybrid",
+  "surface_ja": "ガラスビーズをコーティングした、硬質で鋭い滑りの特殊布",
+  "base_ja": null,
+  "hardness": "hard",
+  "hardness_note": "MID(公式: 硬い)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 3
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 3
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 3
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 3
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製あり(MIDは縫い目がやや高い)",
+  "sole_ja": null,
+  "release": null,
+  "status": "ended",
+  "status_ja": "公式の商品一覧から消え、2025年5月に最終在庫の販売告知",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。販売終了",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/fx-shidenkai-v2",
+  "sources": [
+   "https://artisan-jp.com/jp/products/ninja-fx/high-speed/shidenkai-v2",
+   "https://artisan-jp.com/global/products/ninja-fx/high-speed-surface",
+   "https://www.negitaku.org/news/n-26939",
+   "https://artisan-jp.com/jp/products/ninja-fx",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。製品ページは日英とも今回は読めず(取得エラー)。サイズと硬さの種類は既存データ(公式ページの検索抜粋)を引き継ぎ、XLの有無は未確認。厚さは選択ガイドの共通表記。基本情報は選択ガイドによる(ガイドには今も掲載)。最終在庫の告知はニュースサイトが伝えたARTISANスタッフのSNS投稿で、新しいスピードパッドを開発中とも述べている。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": "公式の販売ページが消えたため、仕様は以前に確かめた値です。"
+ },
+ {
+  "id": "artisan-classic-zero-xsoft",
+  "family": "artisan-classic-zero",
+  "name": "CLASSIC 零 ZERO (XSOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 零 CLASSIC XSOFT",
+  "type": "balance",
+  "step": 2,
+  "basis": "軽快な滑り出しと止めやすさで、トッププロゲーマーにも愛されるバランスモデル。",
+  "basis_ja": "軽い滑り出しと止めやすさのバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。XSOFT=非常にやわらかい、止めやすさが強み",
+  "surface": "cloth",
+  "surface_ja": "止め重視で軽いざらつきのある編地(ポリエステル100%)",
+  "base_ja": null,
+  "hardness": "xsoft",
+  "hardness_note": "XSOFT(公式: 非常にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製なし(ほつれ止めのエッジステッチなし)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/products/classic/classic-zero",
+  "sources": [
+   "https://artisan-jp.com/jp/products/classic/classic-zero",
+   "https://artisan-jp.com/global/classic-zero",
+   "https://artisan-jp.com/jp/products/classic",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。NINJA FX 版との違いとして公式が挙げるのは、エッジステッチ(ほつれ止め縫製)がない点のみ。素材・サイズ・厚さ・硬さの種類は同じ。選択ガイドで零は「ロースピード」区分のため step は2。中間層・ソール・湿度の記載は CLASSIC のページになし。公式ストアの表示は「¥2,860より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-classic-zero-soft",
+  "family": "artisan-classic-zero",
+  "name": "CLASSIC 零 ZERO (SOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 零 CLASSIC SOFT",
+  "type": "balance",
+  "step": 2,
+  "basis": "軽快な滑り出しと止めやすさで、トッププロゲーマーにも愛されるバランスモデル。",
+  "basis_ja": "軽い滑り出しと止めやすさのバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。SOFT=適度にやわらかい、汎用性が強み(公式おすすめ)",
+  "surface": "cloth",
+  "surface_ja": "止め重視で軽いざらつきのある編地(ポリエステル100%)",
+  "base_ja": null,
+  "hardness": "soft",
+  "hardness_note": "SOFT(公式: 適度にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製なし(ほつれ止めのエッジステッチなし)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/products/classic/classic-zero",
+  "sources": [
+   "https://artisan-jp.com/jp/products/classic/classic-zero",
+   "https://artisan-jp.com/global/classic-zero",
+   "https://artisan-jp.com/jp/products/classic",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。NINJA FX 版との違いとして公式が挙げるのは、エッジステッチ(ほつれ止め縫製)がない点のみ。素材・サイズ・厚さ・硬さの種類は同じ。選択ガイドで零は「ロースピード」区分のため step は2。中間層・ソール・湿度の記載は CLASSIC のページになし。公式ストアの表示は「¥2,860より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-classic-zero-mid",
+  "family": "artisan-classic-zero",
+  "name": "CLASSIC 零 ZERO (MID)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 零 CLASSIC MID",
+  "type": "balance",
+  "step": 2,
+  "basis": "軽快な滑り出しと止めやすさで、トッププロゲーマーにも愛されるバランスモデル。",
+  "basis_ja": "軽い滑り出しと止めやすさのバランス型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。MID=硬い、滑りの軽さと一貫性が強み",
+  "surface": "cloth",
+  "surface_ja": "止め重視で軽いざらつきのある編地(ポリエステル100%)",
+  "base_ja": null,
+  "hardness": "hard",
+  "hardness_note": "MID(公式: 硬い)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 3
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 3
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 3
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 3
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 3
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製なし(ほつれ止めのエッジステッチなし)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/products/classic/classic-zero",
+  "sources": [
+   "https://artisan-jp.com/jp/products/classic/classic-zero",
+   "https://artisan-jp.com/global/classic-zero",
+   "https://artisan-jp.com/jp/products/classic",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。NINJA FX 版との違いとして公式が挙げるのは、エッジステッチ(ほつれ止め縫製)がない点のみ。素材・サイズ・厚さ・硬さの種類は同じ。選択ガイドで零は「ロースピード」区分のため step は2。中間層・ソール・湿度の記載は CLASSIC のページになし。公式ストアの表示は「¥2,860より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-classic-raiden-xsoft",
+  "family": "artisan-classic-raiden",
+  "name": "CLASSIC 雷電 RAIDEN (XSOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 雷電 CLASSIC XSOFT",
+  "type": "speed",
+  "step": 5,
+  "basis": "布最高峰の高速な滑りを誇る、シルキーなタッチのスピード・ゲーミングマウスパッドです。",
+  "basis_ja": "布で最高峰の高速な滑りのスピード型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。XSOFT=非常にやわらかい、止めやすさが強み",
+  "surface": "cloth",
+  "surface_ja": "布とは思えない高速な滑りの、サラサラな編地(ポリエステル78%・ポリウレタン22%)",
+  "base_ja": null,
+  "hardness": "xsoft",
+  "hardness_note": "XSOFT(公式: 非常にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製なし(ほつれ止めのエッジステッチなし)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/products/classic/classic-raiden",
+  "sources": [
+   "https://artisan-jp.com/jp/products/classic/classic-raiden",
+   "https://artisan-jp.com/jp/products/classic",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。NINJA FX 版との違いとして公式が挙げるのは、エッジステッチ(ほつれ止め縫製)がない点のみ。素材・サイズ・厚さ・硬さの種類は同じ。中間層・ソールの記載は CLASSIC のページになし。公式ストアの表示は「¥4,290より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-classic-raiden-soft",
+  "family": "artisan-classic-raiden",
+  "name": "CLASSIC 雷電 RAIDEN (SOFT)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 雷電 CLASSIC SOFT",
+  "type": "speed",
+  "step": 5,
+  "basis": "布最高峰の高速な滑りを誇る、シルキーなタッチのスピード・ゲーミングマウスパッドです。",
+  "basis_ja": "布で最高峰の高速な滑りのスピード型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。SOFT=適度にやわらかい、汎用性が強み(公式おすすめ)",
+  "surface": "cloth",
+  "surface_ja": "布とは思えない高速な滑りの、サラサラな編地(ポリエステル78%・ポリウレタン22%)",
+  "base_ja": null,
+  "hardness": "soft",
+  "hardness_note": "SOFT(公式: 適度にやわらかい)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 4
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 4
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 4
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 4
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 4
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製なし(ほつれ止めのエッジステッチなし)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/products/classic/classic-raiden",
+  "sources": [
+   "https://artisan-jp.com/jp/products/classic/classic-raiden",
+   "https://artisan-jp.com/jp/products/classic",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。NINJA FX 版との違いとして公式が挙げるのは、エッジステッチ(ほつれ止め縫製)がない点のみ。素材・サイズ・厚さ・硬さの種類は同じ。中間層・ソールの記載は CLASSIC のページになし。公式ストアの表示は「¥4,290より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "artisan-classic-raiden-mid",
+  "family": "artisan-classic-raiden",
+  "name": "CLASSIC 雷電 RAIDEN (MID)",
+  "brand": "ARTISAN",
+  "q": "ARTISAN 雷電 CLASSIC MID",
+  "type": "speed",
+  "step": 5,
+  "basis": "布最高峰の高速な滑りを誇る、シルキーなタッチのスピード・ゲーミングマウスパッドです。",
+  "basis_ja": "布で最高峰の高速な滑りのスピード型",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。MID=硬い、滑りの軽さと一貫性が強み",
+  "surface": "cloth",
+  "surface_ja": "布とは思えない高速な滑りの、サラサラな編地(ポリエステル78%・ポリウレタン22%)",
+  "base_ja": null,
+  "hardness": "hard",
+  "hardness_note": "MID(公式: 硬い)",
+  "sizes": [
+   {
+    "label": "S",
+    "w": 240,
+    "d": 210,
+    "t": 3
+   },
+   {
+    "label": "M",
+    "w": 310,
+    "d": 240,
+    "t": 3
+   },
+   {
+    "label": "L",
+    "w": 420,
+    "d": 330,
+    "t": 3
+   },
+   {
+    "label": "XL",
+    "w": 490,
+    "d": 420,
+    "t": 3
+   },
+   {
+    "label": "XXL",
+    "w": 500,
+    "d": 490,
+    "t": 3
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製なし(ほつれ止めのエッジステッチなし)",
+  "sole_ja": null,
+  "release": null,
+  "status": "current",
+  "status_ja": "公式の商品一覧でカート追加可(2026-12確認)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本メーカー。公式ストアで販売",
+  "price": null,
+  "url": "https://artisan-jp.com/jp/products/classic/classic-raiden",
+  "sources": [
+   "https://artisan-jp.com/jp/products/classic/classic-raiden",
+   "https://artisan-jp.com/jp/products/classic",
+   "https://artisan-jp.com/jp/selection-guide",
+   "https://artisan-jp.com/global/selection-guide/",
+   "https://artisan-jp.com/global/faq/"
+  ],
+  "note": "step は滑走面に対する値で、硬さ3種とも同じ。公式では硬いほど滑りが軽く、やわらかいほど止めやすい。NINJA FX 版との違いとして公式が挙げるのは、エッジステッチ(ほつれ止め縫製)がない点のみ。素材・サイズ・厚さ・硬さの種類は同じ。中間層・ソールの記載は CLASSIC のページになし。公式ストアの表示は「¥4,290より」(最低価格。対象サイズ・税込かどうかの明記なし)のため price は null。色により滑りと手触りが変わる場合があると公式に記載。発売年・手入れ方法は公式で確認できず。",
+  "pro": null,
+  "unsure_ja": null
+ },
+ {
+  "id": "vaxee-pa",
+  "family": "vaxee-pa",
+  "name": "PA",
+  "brand": "VAXEE",
+  "q": "VAXEE PA マウスパッド",
+  "type": null,
+  "step": 3,
+  "basis": "PD 151 & PD 155는 기존 PD 150, PA Black, PE Black, PB Black 등의 마우스패드에 익숙하지만, 조금 더 빠른 움직임",
+  "basis_ja": "PD151/155はこれより少し速い、と公式が説明",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": null,
+  "surface": "cloth",
+  "surface_ja": "布",
+  "base_ja": null,
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "",
+    "w": 470,
+    "d": 390,
+    "t": 3.5
+   },
+   {
+    "label": "M",
+    "w": 380,
+    "d": 262,
+    "t": null
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": null,
+  "sole_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "公式サイトを読めず。日本公式Xの入荷告知は2025-12-16が最後に確認できた分",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本語公式サイトと日本オフィスから販売(公式Xの入荷告知)",
+  "price": null,
+  "url": "https://www.vaxee.co/jp/product.php?act=view&id=148",
+  "sources": [
+   "https://valorantnews.jp/archives/100419",
+   "https://www.negitaku.org/news/n-26168",
+   "https://dpqp.jp/mousepad/vaxee-pa"
+  ],
+  "note": "VAXEE公式サイト(日・英・EU)は機械での読み取りを拒否しており、本文を確認できていない。サイズは公式発表を伝えた国内ニュース(2025年5月)、標準サイズの厚さ3.5mm(±0.2)は PB 2023 の発表記事にある比較値(DPQPの表では3.4mm)。Mの厚さは未確認。step はメーカーの順序からの当てはめ:公式X(韓国語、2025-10-14、検索結果の表題で確認)が、PD150・PA Black・PE Black・PB Black に慣れ、もう少し速い動きと滑りを求める人に PD151/155 が向くと説明。最も遅い PE-K と最速の PC の間なので3とした。メーカーは「バランス」とは言っていない。柄違いが多く、Black は無地。当時の税込価格は3,920円(ニュース記事)で、公式ページでは未確認。縁の縫製・硬さは公式で確認できず。",
+  "pro": [
+   5,
+   29
+  ],
+  "unsure_ja": "VAXEE の公式サイトをこちらから開けず、公式発表を伝えるニュースと公式 X の文面で確かめました。厚みなど出どころで値が割れる項目は空けています。"
+ },
+ {
+  "id": "vaxee-pb-2023",
+  "family": "vaxee-pb-2023",
+  "name": "PB 2023",
+  "brand": "VAXEE",
+  "q": "VAXEE PB 2023",
+  "type": null,
+  "step": 3,
+  "basis": "PD 151 & PD 155는 기존 PD 150, PA Black, PE Black, PB Black 등의 마우스패드에 익숙하지만, 조금 더 빠른 움직임",
+  "basis_ja": "PD151/155はこれより少し速い、と公式が説明",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": null,
+  "surface": "cloth",
+  "surface_ja": "PA Black と同じ布(クロスファイバー)",
+  "base_ja": "高密度の中間層+シリコン",
+  "hardness": "hard",
+  "hardness_note": "硬さがある",
+  "sizes": [
+   {
+    "label": "",
+    "w": 470,
+    "d": 390,
+    "t": 4.8
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": null,
+  "sole_ja": null,
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": "公式サイトを読めず、現在の販売状況は未確認",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本語公式サイトと日本オフィスから販売(公式Xの入荷告知)",
+  "price": null,
+  "url": "https://www.vaxee.co/JP/product.php?act=view&id=287",
+  "sources": [
+   "https://www.negitaku.org/news/n-26168",
+   "https://prosettings.net/reviews/vaxee-pb"
+  ],
+  "note": "VAXEE公式サイト(日・英・EU)は機械での読み取りを拒否しており、本文を確認できていない。数値は公式発表を伝えた国内ニュース(2023年12月)による。サイズ±10mm、厚さ±0.3mm。hardness は発表記事の「PAよりも厚く、硬さがある」から。step はメーカーの順序からの当てはめ:公式X(韓国語、2025-10-14、検索結果の表題で確認)が、PD150・PA Black・PE Black・PB Black に慣れ、もう少し速い動きと滑りを求める人に PD151/155 が向くと説明。最も遅い PE-K と最速の PC の間なので3とした。メーカーは「バランス」とは言っていない。巻かずに平らな状態で出荷。発売時の税込価格は6,690円(ニュース記事)。生産終了とする動画の表題があるが、公式では確認できず。2022年の初代PBは別物。",
+  "pro": null,
+  "unsure_ja": "VAXEE の公式サイトをこちらから開けず、公式発表を伝えるニュースと公式 X の文面で確かめました。厚みなど出どころで値が割れる項目は空けています。"
+ },
+ {
+  "id": "vaxee-pc",
+  "family": "vaxee-pc",
+  "name": "PC",
+  "brand": "VAXEE",
+  "q": "VAXEE PC マウスパッド",
+  "type": "speed",
+  "step": 5,
+  "basis": "既存ラインナップに比べると最も滑りが良く、初動も速くなっているとのこと。",
+  "basis_ja": "既存製品の中で最も滑り、初動も速い",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": null,
+  "surface": "cloth",
+  "surface_ja": "細かいテクスチャーの表面生地",
+  "base_ja": null,
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "",
+    "w": 460,
+    "d": 380,
+    "t": 3.5
+   }
+  ],
+  "humidity_ja": "耐湿性に優れる",
+  "care_ja": null,
+  "edge_ja": "縫製なし(角を丸めた加工)",
+  "sole_ja": null,
+  "release": 2024,
+  "status": "unknown",
+  "status_ja": "公式サイトを読めず、現在の販売状況は未確認",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本語公式サイトと日本オフィスから販売(公式Xの入荷告知)",
+  "price": null,
+  "url": "https://www.vaxee.co/en/news.php?act=view&id=173",
+  "sources": [
+   "https://valorantnews.jp/archives/90194",
+   "https://dpqp.jp/mousepad/vaxee-pc"
+  ],
+  "note": "VAXEE公式サイト(日・英・EU)は機械での読み取りを拒否しており、本文を確認できていない。basis は公式発表を伝えた国内ニュース(2024-08-16)の文。最速という説明は当時の PA・PB・PE との比較で、後から出た PD155 との公式な比較は見つからない。サイズ±5mm、厚さ±0.2mm。発売時の税込価格は3,820円(ニュース記事)。",
+  "pro": null,
+  "unsure_ja": "VAXEE の公式サイトをこちらから開けず、公式発表を伝えるニュースと公式 X の文面で確かめました。厚みなど出どころで値が割れる項目は空けています。"
+ },
+ {
+  "id": "vaxee-pe",
+  "family": "vaxee-pe",
+  "name": "PE",
+  "brand": "VAXEE",
+  "q": "VAXEE PE マウスパッド",
+  "type": null,
+  "step": 3,
+  "basis": "基材は「PA」よりも固く、滑りが若干よくなっている",
+  "basis_ja": "PAより基材が固く、滑りが少し良い",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": null,
+  "surface": "cloth",
+  "surface_ja": "PA と同じ表面素材の布",
+  "base_ja": null,
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "L",
+    "w": 510,
+    "d": 500,
+    "t": null
+   },
+   {
+    "label": "XL",
+    "w": 560,
+    "d": 520,
+    "t": null
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": null,
+  "sole_ja": null,
+  "release": 2024,
+  "status": "unknown",
+  "status_ja": "公式サイトを読めず。日本公式Xの入荷告知は2025-06-19が最後に確認できた分",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本語公式サイトと日本オフィスから販売(公式Xの入荷告知)",
+  "price": null,
+  "url": "https://www.vaxee.co/jp/news.php?act=view&id=214",
+  "sources": [
+   "https://www.negitaku.org/news/n-26533",
+   "https://www.negitaku.org/news/n-26521",
+   "https://valorantnews.jp/archives/100419"
+  ],
+  "note": "VAXEE公式サイト(日・英・EU)は機械での読み取りを拒否しており、本文を確認できていない。basis とサイズは公式発表を伝えた国内ニュース(2024-07-24)。公式の表記は「500×510mm」「520×560mm」で、どちらが横かは確認できず、長い方を横とした。厚さは未確認。硬さは「PAより固い」という相対表現だけなので null。PAより少し速いが、公式Xが PD150・PA Black・PB Black と並べて「151/155はより速い」とするため3。公式X(英語)によると、色柄の3種は Black より滑らか。L の税込価格は5,490円(2025年5月のニュース記事)。",
+  "pro": null,
+  "unsure_ja": "VAXEE の公式サイトをこちらから開けず、公式発表を伝えるニュースと公式 X の文面で確かめました。厚みなど出どころで値が割れる項目は空けています。"
+ },
+ {
+  "id": "vaxee-pe-k",
+  "family": "vaxee-pe-k",
+  "name": "PE-K / PE-K GEh",
+  "brand": "VAXEE",
+  "q": "VAXEE PE-K",
+  "type": "control",
+  "step": 1,
+  "basis": "The PE-K is a control-oriented slow pad",
+  "basis_ja": "コントロール重視の遅いパッド",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": "公式の数値評価なし。横は遅め、縦は少し速めと公式に説明",
+  "surface": "cloth",
+  "surface_ja": "横は遅く縦は少し速い布。繊維層に防湿機能",
+  "base_ja": null,
+  "hardness": null,
+  "hardness_note": null,
+  "sizes": [
+   {
+    "label": "",
+    "w": 510,
+    "d": 500,
+    "t": null
+   }
+  ],
+  "humidity_ja": "防湿機能で、湿気の多い環境でも同じ使用感を保つ",
+  "care_ja": null,
+  "edge_ja": null,
+  "sole_ja": null,
+  "release": 2025,
+  "status": "unknown",
+  "status_ja": "公式サイトを読めず、現在の販売状況は未確認",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本語公式サイトと日本オフィスから販売(公式Xの入荷告知)",
+  "price": null,
+  "url": "https://x.com/vaxee_corp/status/1935638689872527646",
+  "sources": [
+   "https://valorantnews.jp/archives/98678",
+   "https://prosettings.net/reviews/vaxee-pe-k/"
+  ],
+  "note": "VAXEE公式サイト(日・英・EU)は機械での読み取りを拒否しており、本文を確認できていない。basis は公式X(2025-06-19、検索結果の表題で確認。ページ本体は開けない)。サイズと湿度は公式発表を伝えた国内ニュース(2025年3月)。GEh は滑り止めを強めた版で、表面とサイズは同じ。厚さは公式で未確認(レビューサイトは3.5mm)。製品ページのURLは見つからず、公式Xの投稿を記載。",
+  "pro": null,
+  "unsure_ja": "VAXEE の公式サイトをこちらから開けず、公式発表を伝えるニュースと公式 X の文面で確かめました。厚みなど出どころで値が割れる項目は空けています。"
+ },
+ {
+  "id": "vaxee-pd140",
+  "family": "vaxee-pd140",
+  "name": "PD 140 / PD+ 140",
+  "brand": "VAXEE",
+  "q": "VAXEE PD140",
+  "type": null,
+  "step": null,
+  "basis": null,
+  "basis_ja": null,
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": null,
+  "surface": "cloth",
+  "surface_ja": "布",
+  "base_ja": "硬いベース素材(密着性の高い滑り止め)",
+  "hardness": "hard",
+  "hardness_note": "硬いベース素材",
+  "sizes": [
+   {
+    "label": "PD",
+    "w": 480,
+    "d": 400,
+    "t": null
+   },
+   {
+    "label": "PD+",
+    "w": 500,
+    "d": 500,
+    "t": null
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製なし(丸みのあるエッジ加工)",
+  "sole_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式Xが2026-11-26に「PDシリーズはどれも終売の予定なし」と告知(納期は不安定)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本語公式サイトと日本オフィスから販売(公式Xの入荷告知)",
+  "price": null,
+  "url": "https://www.vaxee.co/jp/news.php?act=view&id=345",
+  "sources": [
+   "https://www.negitaku.org/news/n-26641",
+   "https://www.negitaku.org/news/n-27326",
+   "https://ggjpn.com/vaxee-pd/",
+   "https://prosettings.net/reviews/vaxee-pd140/"
+  ],
+  "note": "VAXEE公式サイト(日・英・EU)は機械での読み取りを拒否しており、本文を確認できていない。速さについての公式の文は確認できず step は null。体験会の記事(2025年12月、情報元は日本公式X)は「コントロール寄りの操作感」と書くが、誰の説明かは明記なし。レビューサイトは「数字は速さを表し140が最も遅い」とする。PDとPD+のサイズは国内レビューと海外の商品情報サイトの記載で、PDの480×400mmは2024年の公式発表記事とも一致。厚さは、2024年発表の初代PDが5.0mm、PD140のレビューが5.5mm、別レビューの実測が5.1〜5.2mmと食い違うため null。hardness は2024年のPD発表記事の「硬いベース素材」から(わずかな弾力ありとも記載)。",
+  "pro": null,
+  "unsure_ja": "VAXEE の公式サイトをこちらから開けず、公式発表を伝えるニュースと公式 X の文面で確かめました。厚みなど出どころで値が割れる項目は空けています。"
+ },
+ {
+  "id": "vaxee-pd150",
+  "family": "vaxee-pd150",
+  "name": "PD 150 / PD+ 150",
+  "brand": "VAXEE",
+  "q": "VAXEE PD150",
+  "type": null,
+  "step": 3,
+  "basis": "PD 151 & PD 155는 기존 PD 150, PA Black, PE Black, PB Black 등의 마우스패드에 익숙하지만, 조금 더 빠른 움직임",
+  "basis_ja": "PD151/155はこれより少し速い、と公式が説明",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": null,
+  "surface": "cloth",
+  "surface_ja": "布",
+  "base_ja": "硬いベース素材(密着性の高い滑り止め)",
+  "hardness": "hard",
+  "hardness_note": "硬いベース素材",
+  "sizes": [
+   {
+    "label": "PD",
+    "w": 480,
+    "d": 400,
+    "t": null
+   },
+   {
+    "label": "PD+",
+    "w": 500,
+    "d": 500,
+    "t": null
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製なし(丸みのあるエッジ加工)",
+  "sole_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式Xが2026-11-26に「PDシリーズはどれも終売の予定なし」と告知(納期は不安定)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本語公式サイトと日本オフィスから販売(公式Xの入荷告知)",
+  "price": null,
+  "url": "https://www.vaxee.co/jp/news.php?act=view&id=345",
+  "sources": [
+   "https://www.negitaku.org/news/n-26641",
+   "https://www.negitaku.org/news/n-27326",
+   "https://ggjpn.com/vaxee-pd/"
+  ],
+  "note": "VAXEE公式サイト(日・英・EU)は機械での読み取りを拒否しており、本文を確認できていない。step はメーカーの順序からの当てはめ:公式X(韓国語、2025-10-14、検索結果の表題で確認)が、PD150・PA Black・PE Black・PB Black に慣れ、もう少し速い動きと滑りを求める人に PD151/155 が向くと説明。最も遅い PE-K と最速の PC の間なので3とした。メーカーは「バランス」とは言っていない。初代PD(2024年)は PA・PB と同じ表面で、硬い基材のため滑走性は向上と発表された。初代PDと150が同一かは未確認。PDとPD+のサイズは国内レビューと海外の商品情報サイトの記載で、PDの480×400mmは2024年の公式発表記事とも一致。厚さは、2024年発表の初代PDが5.0mm、PD140のレビューが5.5mm、別レビューの実測が5.1〜5.2mmと食い違うため null。hardness は2024年のPD発表記事の「硬いベース素材」から(わずかな弾力ありとも記載)。",
+  "pro": null,
+  "unsure_ja": "VAXEE の公式サイトをこちらから開けず、公式発表を伝えるニュースと公式 X の文面で確かめました。厚みなど出どころで値が割れる項目は空けています。"
+ },
+ {
+  "id": "vaxee-pd151",
+  "family": "vaxee-pd151",
+  "name": "PD 151 / PD+ 151",
+  "brand": "VAXEE",
+  "q": "VAXEE PD151",
+  "type": null,
+  "step": 4,
+  "basis": "기존 PD 150, PA Black … 익숙하지만, 조금 더 빠른 움직임과 미끄러움을 원하는 사용자에게 적합합니다",
+  "basis_ja": "PD150やPA Blackより少し速い滑りを求める人向け",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": null,
+  "surface": "cloth",
+  "surface_ja": "布",
+  "base_ja": "硬いベース素材(密着性の高い滑り止め)",
+  "hardness": "hard",
+  "hardness_note": "硬いベース素材",
+  "sizes": [
+   {
+    "label": "PD",
+    "w": 480,
+    "d": 400,
+    "t": null
+   },
+   {
+    "label": "PD+",
+    "w": 500,
+    "d": 500,
+    "t": null
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製なし(丸みのあるエッジ加工)",
+  "sole_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式Xが2026-11-26に「PDシリーズはどれも終売の予定なし」と告知(納期は不安定)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本語公式サイトと日本オフィスから販売(公式Xの入荷告知)",
+  "price": null,
+  "url": "https://www.vaxee.co/jp/news.php?act=view&id=361",
+  "sources": [
+   "https://www.negitaku.org/news/n-26641",
+   "https://www.negitaku.org/news/n-27326",
+   "https://ggjpn.com/vaxee-pd/",
+   "https://gaming.supply/products/vaxee-pd151"
+  ],
+  "note": "VAXEE公式サイト(日・英・EU)は機械での読み取りを拒否しており、本文を確認できていない。basis は公式X(韓国語、2025-10-14)の検索結果の表題で確認。投稿本体は開けず、151と155の差の公式説明は途中で切れて読めない。PDとPD+のサイズは国内レビューと海外の商品情報サイトの記載で、PDの480×400mmは2024年の公式発表記事とも一致。厚さは、2024年発表の初代PDが5.0mm、PD140のレビューが5.5mm、別レビューの実測が5.1〜5.2mmと食い違うため null。hardness は2024年のPD発表記事の「硬いベース素材」から(わずかな弾力ありとも記載)。",
+  "pro": null,
+  "unsure_ja": "VAXEE の公式サイトをこちらから開けず、公式発表を伝えるニュースと公式 X の文面で確かめました。厚みなど出どころで値が割れる項目は空けています。"
+ },
+ {
+  "id": "vaxee-pd155",
+  "family": "vaxee-pd155",
+  "name": "PD 155 / PD+ 155",
+  "brand": "VAXEE",
+  "q": "VAXEE PD155",
+  "type": null,
+  "step": 4,
+  "basis": "기존 PD 150, PA Black … 익숙하지만, 조금 더 빠른 움직임과 미끄러움을 원하는 사용자에게 적합합니다",
+  "basis_ja": "PD150やPA Blackより少し速い滑りを求める人向け",
+  "speed_rating": null,
+  "stop_rating": null,
+  "rating_note": null,
+  "surface": "cloth",
+  "surface_ja": "布",
+  "base_ja": "硬いベース素材(密着性の高い滑り止め)",
+  "hardness": "hard",
+  "hardness_note": "硬いベース素材",
+  "sizes": [
+   {
+    "label": "PD",
+    "w": 480,
+    "d": 400,
+    "t": null
+   },
+   {
+    "label": "PD+",
+    "w": 500,
+    "d": 500,
+    "t": null
+   }
+  ],
+  "humidity_ja": null,
+  "care_ja": null,
+  "edge_ja": "縫製なし(丸みのあるエッジ加工)",
+  "sole_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式Xが2026-11-26に「PDシリーズはどれも終売の予定なし」と告知(納期は不安定)",
+  "successor": null,
+  "jp": "official",
+  "jp_ja": "日本語公式サイトと日本オフィスから販売(公式Xの入荷告知)",
+  "price": null,
+  "url": "https://www.vaxee.co/jp/news.php?act=view&id=361",
+  "sources": [
+   "https://www.negitaku.org/news/n-26641",
+   "https://www.negitaku.org/news/n-27326",
+   "https://ggjpn.com/vaxee-pd/"
+  ],
+  "note": "VAXEE公式サイト(日・英・EU)は機械での読み取りを拒否しており、本文を確認できていない。basis は公式X(韓国語、2025-10-14)の検索結果の表題で確認。投稿本体は開けず、151と155の差の公式説明は途中で切れて読めない。体験会の記事は155だけを「初動が速い」と紹介。レビューサイトではPDシリーズ最速。PDとPD+のサイズは国内レビューと海外の商品情報サイトの記載で、PDの480×400mmは2024年の公式発表記事とも一致。厚さは、2024年発表の初代PDが5.0mm、PD140のレビューが5.5mm、別レビューの実測が5.1〜5.2mmと食い違うため null。hardness は2024年のPD発表記事の「硬いベース素材」から(わずかな弾力ありとも記載)。",
+  "pro": null,
+  "unsure_ja": "VAXEE の公式サイトをこちらから開けず、公式発表を伝えるニュースと公式 X の文面で確かめました。厚みなど出どころで値が割れる項目は空けています。"
+ }
+]

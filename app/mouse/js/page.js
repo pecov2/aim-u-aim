@@ -127,6 +127,9 @@
     if (cur === 'btn') { log.push({ b: e.button, d: 0, t: e.timeStamp }); btnSave(); }
     if (cur === 'hold' && e.button === O.hold) holdUp(e.timeStamp);
   });
+  /* 右ボタンを押したまま枠の外へ出て離したときも、メニューを出さない */
+  var rT = 0; addEventListener('mouseup', function (e) { if (e.button === 2 && zoneR) { rT = performance.now(); zoneR = false; } }, true); var zoneR = false; zone.addEventListener('mousedown', function (e) { if (e.button === 2) zoneR = true; });
+  addEventListener('contextmenu', function (e) { if (zoneR || performance.now() - rT < 300) e.preventDefault(); });
   addEventListener('blur', function () { Object.keys(held).forEach(function (b) { if (held[b]) { held[b] = 0; part(+b, false); } }); if (H && H.on) { H.on = false; clearInterval(H.tm); H.sec = 0; holdUI(); say($('hV'), 'ウィンドウが切り替わったため、止めました。もう一度押してください'); } });
   var px = null, arT;
   zone.addEventListener('mousemove', function (e) {
@@ -135,7 +138,8 @@
   });
 
   function bars(s) {
-    $('bB').innerHTML = BO.map(function (b) { var p = s.per[b] || { n: 0, dup: 0 }, need = b === 0 || b === 2 ? 20 : 1; return '<li><span>' + BN[b] + '</span><div class="mm-pg' + (p.dup ? ' bad' : p.n >= need ? ' ok' : '') + '"><i style="width:' + Math.min(100, p.n / need * 100) + '%"></i></div>' + (p.dup ? '<small class="bad">二重 <b>' + p.dup + '</b>/ ' + p.n + '</small>' : '<small><b>' + p.n + '</b>' + (need > 1 ? '/ 20 回' : p.n ? '反応あり' : '押せば確認') + '</small>') + '</li>'; }).join('');
+    $('bX').innerHTML = [1, 3, 4].map(function (b) { var p = s.per[b]; return '<li class="' + (p ? p.dup ? 'bad' : 'ok' : '') + '">' + BN[b] + '<b>' + (p ? p.dup ? '二重 ' + p.dup : '反応あり' : '—') + '</b></li>'; }).join('');
+    $('bB').innerHTML = [0, 2].map(function (b) { var p = s.per[b] || { n: 0, dup: 0 }, need = 20; return '<li><span>' + BN[b] + '</span><div class="mm-pg' + (p.dup ? ' bad' : p.n >= need ? ' ok' : '') + '"><i style="width:' + Math.min(100, p.n / need * 100) + '%"></i></div>' + (p.dup ? '<small class="bad">二重 <b>' + p.dup + '</b>/ ' + p.n + '</small>' : '<small><b>' + p.n + '</b>/ 20 回</small>') + '</li>'; }).join('');
   }
   function btnUI(b) {
     var s = C.clicks(log), v = J.btn(s), h = s.hits[s.hits.length - 1], L = (s.per[0] || {}).n || 0, R = (s.per[2] || {}).n || 0; bars(s);
@@ -182,7 +186,8 @@
   /* ホイール */
   zone.addEventListener('wheel', function (e) {
     if (cur !== 'wheel') { if (cur === 'btn') { roll += e.deltaY > 0 ? 1 : -1; wheelArt(); } return; }
-    if (e.ctrlKey) return; e.preventDefault(); if (W.st > 3) return;
+    if (e.ctrlKey) return; if (W.st > 3 && e.timeStamp - W.last > 1200) return;   // 終わって少したったら、ふつうのスクロールに戻す
+    e.preventDefault(); if (W.st > 3) { W.last = e.timeStamp; return; }
     if (e.deltaX && !e.deltaY && !e.shiftKey) { W.tilt[e.deltaX > 0 ? 1 : 0]++; flash('横スクロール: ' + (e.deltaX > 0 ? '右' : '左')); $('wN').textContent = '横に倒す(または横スクロールの)信号も届いています。'; return; }
     /* 目盛りの数: wheelDeltaY は 1 目盛り = 120。ない場合は行・px から見積もる */
     var v = e.wheelDeltaY ? -e.wheelDeltaY / 120 : e.deltaMode === 1 ? e.deltaY / 3 : e.deltaMode === 2 ? e.deltaY : e.deltaY / 100; if (!v) return;

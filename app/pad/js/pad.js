@@ -132,7 +132,7 @@
     var z = bestSize(p); if (!z) return null;
     var c = Math.abs(p.step - t) * 30, ok = [], ng = [], hd = p.surface === 'glass' || p.surface === 'plastic';
     ok.push(p.basis_ja ? '公式の説明: ' + p.basis_ja : STEP[p.step]);
-    if (p.surface_ja) ok.push('表面: ' + p.surface_ja);
+    if (p.surface_ja && p.surface_ja.length > 3) ok.push('表面: ' + p.surface_ja);
     if (S.hum === '1') {
       if (hd) { c -= 6; ok.push('布ではないので汗を吸わない'); }
       else if (p.humidity_ja && !/記載なし|記述なし|記載はなし|記述はなし/.test(p.humidity_ja)) { c -= 6; ok.push('汗・湿気の公式説明: ' + p.humidity_ja); }
@@ -145,6 +145,8 @@
     if (hd && S.surf === 'any') { c += t < 2.6 ? 22 : 9; }
     if (p.surface === 'glass') ng.push(p.sole_ja ? 'ソール: ' + p.sole_ja : 'ガラスに使えるソールか確かめる');
     if (z.turn) ok.push(lab(z.z) + ' なら180°を1回で振り向ける'); else { c += 8; ng.push('置けるサイズでは180°に ' + nf(z.need - z.area) + 'cm 足りず、持ち上げ直しが要る'); }
+    if (p.brand === 'VAXEE') { c += 1; ng.push('仕様は発表の報道から(公式サイトは開けず)'); }
+    if (/在庫切れ|売り切れ|未確定/.test(p.status_ja || '')) { c += 1.5; ng.push('確認したときは在庫切れか、在庫が分からない表示'); }
     if (p.status === 'unknown') { c += 4; ng.push('いま売られているかは確認できていない'); }
     if (p.jp === 'import') { c += 3; ng.push('国内では買いにくい(' + (p.jp_ja || '海外通販') + ')'); }
     if (z.w < 40) c += 2;

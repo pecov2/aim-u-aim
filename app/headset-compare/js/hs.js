@@ -27,7 +27,7 @@
     m.fam = m.id.replace(/-(playstation|xbox|ps|pc|hs|hx)$/, '').replace('cloudx', 'cloud').replace(/(nova-\d|quantum-\d{3})[px](?=-|$)/, '$1');
     m.key = (m.brand + ' ' + m.name + ' ' + (m.q || '')).toLowerCase();
   });
-  function full(m) { return m.brand === 'Logicool G' && /^G ?\d/.test(m.name) ? 'Logicool ' + m.name : m.brand + ' ' + m.name; }
+  function full(m) { return m.name.toLowerCase().indexOf(m.brand.toLowerCase() + ' ') === 0 ? m.name : m.brand === 'Logicool G' && /^G ?\d/.test(m.name) ? 'Logicool ' + m.name : m.brand + ' ' + m.name; }
   function buy(m) { return m.status !== 'ended' && (m.jp === 'official' || m.jp === 'retail'); }
   function launch(m) { return !!m.price && /発売時|発表/.test(m.price.src); }
   function yen(m) { return m.price && m.status !== 'ended' && !launch(m) ? m.price.yen : null; }

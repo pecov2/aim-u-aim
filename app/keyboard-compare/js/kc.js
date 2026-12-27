@@ -162,7 +162,7 @@
   var LAB = null;
   function lab() {
     var q = lims(), nar = innerWidth < 640; L.act = clamp(L.act, q.a0, q.a1); L.rt = clamp(L.rt, q.r0, 2);
-    var Tm = q.T, sc = L.live ? { f: L.live.f, end: L.live.end, mark: [] } : T.scene(L.sc, Tm, L.sp), ln = lanes(Tm), W = nar ? 430 : 720, x0 = nar ? 34 : 44, x1 = W - 10, yT = 16, k = nar ? 40 : 44, yB = yT + Tm * k, X = function (t) { return x0 + (x1 - x0) * t / sc.end; }, Y = function (d) { return yT + d * k; }, h = '', i, t, p = '';
+    var Tm = q.T, sc = L.live ? { f: L.live.f, end: L.live.end, mark: [] } : T.scene(L.sc, Tm, L.sp), ln = lanes(Tm), W = nar ? 430 : 720, x0 = nar ? 46 : 44, x1 = W - 10, yT = 16, k = nar ? 40 : 44, yB = yT + Tm * k, X = function (t) { return x0 + (x1 - x0) * t / sc.end; }, Y = function (d) { return yT + d * k; }, h = '', i, t, p = '';
     for (i = 0; i <= Tm + .01; i += 1) h += '<path class="g" d="M' + x0 + ' ' + Y(i) + 'H' + x1 + '"/><text class="gt" x="' + (x0 - 7) + '" y="' + (Y(i) + 4) + '" text-anchor="end">' + i + (i ? '' : 'mm') + '</text>';
     for (t = 0; t <= sc.end; t += Math.max(1, sc.end / 260)) p += (p ? 'L' : 'M') + X(t).toFixed(1) + ' ' + Y(sc.f(t)).toFixed(1);
     h += (Tm > 3.8 ? '<path class="ln" d="M' + x0 + ' ' + Y(2) + 'H' + x1 + '" stroke="' + ln[0].c + '"/>' : '') + '<path class="ln" d="M' + x0 + ' ' + Y(L.act) + 'H' + x1 + '" stroke="#FFB089"/>';

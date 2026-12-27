@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="640" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — MLO をオンにするかの決め方</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">まず PC、次に Ping で決める</text>
+<g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+<rect x="230" y="120" width="500" height="96" rx="14" fill="#F4F2EE"/>
+<rect x="48" y="300" width="400" height="140" rx="14" fill="#F4F2EE"/>
+<rect x="512" y="300" width="400" height="140" rx="14" fill="#F4F2EE"/>
+<rect x="512" y="500" width="400" height="110" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="4"/>
+</g>
+<g text-anchor="middle" fill="#17181C">
+<text x="480" y="160" font-size="26" font-weight="700">PC のアダプターに</text>
+<text x="480" y="196" font-size="26" font-weight="700">802.11be がある?</text>
+<text x="248" y="344" font-size="26" font-weight="700">MLO の恩恵はない</text>
+<text x="248" y="384" font-size="22">古い機器が不安定なら</text>
+<text x="248" y="418" font-size="22">オフ / 別ネットワーク</text>
+<text x="712" y="344" font-size="26" font-weight="700">MLO あり・なしで</text>
+<text x="712" y="384" font-size="22">同じ宛先に ping を</text>
+<text x="712" y="418" font-size="22">100回ずつ打って比べる</text>
+<text x="712" y="548" font-size="26" font-weight="700" fill="#FF5A1F">最大値と損失が</text>
+<text x="712" y="586" font-size="26" font-weight="700" fill="#FF5A1F">小さいほうを選ぶ</text>
+</g>
+<g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round">
+<path d="M380 216 L248 290"/><path d="M252 276 L246 292 L263 292"/>
+<path d="M580 216 L712 290"/><path d="M697 292 L714 292 L708 276"/>
+<path d="M712 440 L712 490"/><path d="M703 480 L712 492 L721 480"/>
+</g>
+<g font-size="24" font-weight="700" fill="#17181C">
+<text x="230" y="262">ない</text>
+<text x="690" y="262">ある</text>
+</g>
+<text x="48" y="520" font-size="20" fill="#6F717A">差がなければ、機器の多い家は</text>
+<text x="48" y="550" font-size="20" fill="#6F717A">トラブルの少ない MLO なしでよい</text>
+</svg>

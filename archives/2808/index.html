@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wi-Fi 7のMLOはゲームに効く?オンとオフの決め方とPingの比べ方｜AIM UNIVERSITY</title>
+<meta name="description" content="Wi-Fi 7のMLO(マルチリンク)は、ルーターとPCの両方が対応して初めて働きます。仕組みとSTR・eMLSRの違い、Windowsで効いているかの確かめ方、ASUSでの設定場所、ゲーム用にオンとオフを決める比べ方をまとめます。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2808/">
+<meta property="og:title" content="Wi-Fi 7のMLOはゲームに効く?オンとオフの決め方とPingの比べ方｜AIM UNIVERSITY">
+<meta property="og:description" content="Wi-Fi 7のMLO(マルチリンク)は、ルーターとPCの両方が対応して初めて働きます。仕組みとSTR・eMLSRの違い、Windowsで効いているかの確かめ方、ASUSでの設定場所、ゲーム用にオンとオフを決める比べ方をまとめます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2808/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=838b165f">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Wi-Fi 7のMLOはゲームに効く?オンとオフの決め方とPingの比べ方", "description": "Wi-Fi 7のMLO(マルチリンク)は、ルーターとPCの両方が対応して初めて働きます。仕組みとSTR・eMLSRの違い、Windowsで効いているかの確かめ方、ASUSでの設定場所、ゲーム用にオンとオフを決める比べ方をまとめます。", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2808/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "回線", "item": "https://aim.u-aim.com/network/"}, {"@type": "ListItem", "position": 3, "name": "Wi-Fi 7のMLOはゲームに効く?オンとオフの決め方とPingの比べ方", "item": "https://aim.u-aim.com/archives/2808/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  <nav id="gnav" aria-label="メイン"><a href="/pc/">PC設定</a><a href="/fps/">FPS</a><a href="/network/" aria-current="page">回線</a><a href="/device/">デバイス</a><a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/games/" class="nav-games">ゲーム図鑑</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<script>(function(){var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}b.addEventListener("click",function(){t(!h.classList.contains("open"))});h.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){t(false)})});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){t(false);b.focus()}});matchMedia("(min-width:981px)").addEventListener("change",function(m){if(m.matches)t(false)});var a=document.querySelector(".prose");if(a){var f=0,u=function(){f=0;var r=a.getBoundingClientRect(),v=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/Math.max(1,r.height-innerHeight*.5)));h.style.setProperty("--p",v.toFixed(4))};addEventListener("scroll",function(){if(!f){f=1;requestAnimationFrame(u)}},{passive:true});u()}})();</script>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/network/">回線</a></nav>
+  <h1>Wi-Fi 7のMLOはゲームに効く?オンとオフの決め方とPingの比べ方</h1>
+  <div class="p-meta"><a class="lbl-a" href="/network/"><span class="lbl" data-sec="network">回線</span></a><span>公開 <time datetime="2026-12-27">2026.12.27</time></span><span class="rt">約9分で読めます</span></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<figure class="p-eye cov cv0 cp1" data-sec="network" style="--fs:11;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 22L50 50L84 26M50 50L28 82M50 50L80 74M18 22L28 82"/><circle cx="18" cy="22" r="7"/><circle cx="84" cy="26" r="7"/><circle cx="28" cy="82" r="7"/><circle cx="80" cy="74" r="7"/><circle class="f" cx="50" cy="50" r="9"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2808</span><span class="cov-t" lang="ja">MLOの使いどころ</span></span></figure><p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p>
+<div class="prose">
+<p>結論から言うと、Wi-Fi 7 の <strong>MLO(マルチリンクオペレーション)は、ルーターと PC の両方が Wi-Fi 7 に対応しているときだけ意味がある機能</strong>です。PC 側が Wi-Fi 6 以前なら、オンにしてもゲームの通信は良くなりません。古い機器がつながりにくくなるなら、オフにするか別のネットワークに分けるほうが無難です。</p>
+<p>両方が対応していても、効果は環境しだいです。ゲームでは平均の Ping より「跳ねないこと」が大事なので、MLO ありとなしで Ping のばらつきを比べて決めるのが確実です。この記事では、MLO の仕組み、Windows で効いているかの確かめ方、ASUS ルーターでの設定場所、比べ方の手順をまとめます。</p>
+<details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-b7c98a">MLO とは何か</a></li><li class="toc-3"><a href="#h-eb7719">ゲームで期待できるのは「速さ」より「跳ねにくさ」</a></li><li class="toc-2"><a href="#h-f4a039">MLO を使うための条件</a></li><li class="toc-2"><a href="#h-d36466">Windows で MLO が効いているか確かめる</a></li><li class="toc-3"><a href="#h-320812">1. PC が Wi-Fi 7 に対応しているか</a></li><li class="toc-3"><a href="#h-5c5249">2. いま MLO でつながっているか</a></li><li class="toc-2"><a href="#h-556503">ASUS ルーターでの設定場所</a></li><li class="toc-2"><a href="#h-600121">オンとオフ、どちらにするか比べる</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-b7c98a">MLO とは何か</h2>
+<p>Microsoft の説明では、MLO は「2.4GHz・5GHz・6GHz のうち複数の帯域を同時に使い、混雑を避けて接続を保つ」仕組みです。これまでの Wi-Fi は、1台の機器が1つの帯域だけでつながっていました。MLO では、1つのネットワーク(SSID)のまま、複数の帯域を束ねたり使い分けたりできます。</p>
+<p>ASUS は、MLO の動き方として次の2つを挙げています。</p>
+<ul>
+<li><strong>STR(Simultaneous Transmit and Receive)</strong>: 複数の帯域で同時に送受信する。</li>
+<li><strong>eMLSR(Enhanced Multi-Link Single Radio)</strong>: 無線は1つのまま、空いている帯域へすばやく切り替えて使う。</li>
+</ul>
+<p>どちらで動くかは、ルーターではなく<strong>つなぐ側の機器が対応しているモードで決まります</strong>。TP-Link は、いまの家庭向けの機器の多くは eMLSR で、STR はまだ広く使える状態ではないと説明しています。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2808-1.svg"><svg role="img" aria-label="Wi-Fi の3つのつながり方を比べた図。ふつうの接続は1つの帯域だけを使う。eMLSR は1つの無線が空いている帯域へ切り替える。STR は複数の帯域で同時に送受信する。どれで動くかはPC側のモードで決まる" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — Wi-Fi のつながり方(イメージ)</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">MLO は帯域の使い方が変わる</text>
+<g font-size="28" font-weight="700" fill="#17181C">
+<text x="48" y="168">ふつう</text>
+<text x="48" y="328">eMLSR</text>
+<text x="48" y="488">STR</text>
+</g>
+<g font-size="20" fill="#6F717A">
+<text x="48" y="200">1つの帯域だけ</text>
+<text x="48" y="360">空いた帯域へ切替</text>
+<text x="48" y="520">複数で同時に送受信</text>
+</g>
+<line x1="48" y1="240" x2="912" y2="240" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+<line x1="48" y1="400" x2="912" y2="400" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+<g stroke="#17181C" stroke-width="2" stroke-linejoin="round" fill="#F4F2EE">
+<rect x="270" y="140" width="120" height="64" rx="12"/>
+<rect x="770" y="140" width="142" height="64" rx="12"/>
+<rect x="270" y="300" width="120" height="64" rx="12"/>
+<rect x="770" y="300" width="142" height="64" rx="12"/>
+<rect x="270" y="460" width="120" height="64" rx="12"/>
+<rect x="770" y="460" width="142" height="64" rx="12"/>
+</g>
+<g font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">
+<text x="330" y="181">PC</text><text x="841" y="181">ルーター</text>
+<text x="330" y="341">PC</text><text x="841" y="341">ルーター</text>
+<text x="330" y="501">PC</text><text x="841" y="501">ルーター</text>
+</g>
+
+<line x1="394" y1="172" x2="766" y2="172" stroke="#17181C" stroke-width="3"/>
+<text x="580" y="160" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">5GHz</text>
+
+<line x1="394" y1="318" x2="766" y2="318" stroke="#CFCBC2" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="394" y1="348" x2="766" y2="348" stroke="#FF5A1F" stroke-width="4"/>
+<text x="580" y="306" font-size="20" fill="#6F717A" text-anchor="middle">5GHz(混雑)</text>
+<text x="580" y="380" font-size="22" font-weight="700" fill="#FF5A1F" text-anchor="middle">6GHz に切り替えて使う</text>
+
+<line x1="394" y1="478" x2="766" y2="478" stroke="#17181C" stroke-width="3"/>
+<line x1="394" y1="508" x2="766" y2="508" stroke="#17181C" stroke-width="3"/>
+<text x="580" y="466" font-size="20" fill="#17181C" text-anchor="middle">5GHz</text>
+<text x="580" y="538" font-size="20" fill="#17181C" text-anchor="middle">6GHz</text>
+<text x="48" y="580" font-size="20" fill="#6F717A">帯域の組み合わせは例。どのモードで動くかは PC 側の対応で決まる</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<h3 id="h-eb7719">ゲームで期待できるのは「速さ」より「跳ねにくさ」</h3>
+<p>オンラインゲームの通信量は小さいので、帯域を束ねて最大速度が上がっても、撃ち合いの体感はほとんど変わりません。ゲームで効くとすれば、ある帯域が混んだり電波が弱くなったりしたときに、別の帯域へ逃げて<strong>送り直しによる Ping の跳ねを減らせる</strong>という点です。</p>
+<p>ただし、これは仕組みの上での話です。Engadget は、いまの機器では MLO の利点を十分には受けられていない可能性が高いとし、Wi-Fi 7 で環境をそろえられる人はオンとオフの両方で試すよう勧めています。効くかどうかは、自分の家で測って決めるものだと考えてください。</p>
+<a class="lc" href="/archives/1869/"><div class="lc-thumb cov cv0 cp0" data-sec="network" style="--fs:9;--fl:3.4" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.1869</span><span class="cov-t" lang="ja"><span class="nw">Wi-Fi</span>の<span class="nw">2.4GHz</span>・5GHz・6GHz</span></span></div><span class="lc-b"><span class="lc-label">こちらもCHECK</span><span class="lc-t">Wi-Fiの2.4GHz・5GHz・6GHzの違いとゲームに向く帯域の選び方</span><span class="lc-d">Wi-Fiの2.4GHz・5GHz・6GHz帯の違いと、オンラインゲームで選ぶべき帯域を解説。5GHz帯のDFSによる切断や、Windows…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-f4a039">MLO を使うための条件</h2>
+<p>MLO は、どれか1つでも欠けると働きません。次の3つを確かめます。</p>
+<ol>
+<li><strong>ルーターが Wi-Fi 7 で、MLO に対応している</strong>: 対応機種や必要なファームウェアはメーカーごとに違います。ASUS は、対応機種と、それ以降のファームウェアが必要な版をサポートページに載せています。</li>
+<li><strong>PC のアダプターが Wi-Fi 7(802.11be)に対応している</strong>: Microsoft は、ルーターとアダプターの両方が Wi-Fi 7 と WPA3 に対応していることを条件に挙げています。</li>
+<li><strong>Windows 11 のバージョンが 24H2 以降</strong>: Microsoft によると、Wi-Fi 7 は Windows 11 バージョン 24H2 から使えます。</li>
+</ol>
+<p>TP-Link によると、Wi-Fi 7 に対応していない機器は、MLO のネットワークでもふつうに1つの帯域でつながります。ただし ASUS は、MLO のネットワークの暗号化方式(AES+GCMP256)に対応していない古い機器があるため、そうした機器は別のネットワークにつなぐよう案内しています。</p>
+<h2 id="h-d36466">Windows で MLO が効いているか確かめる</h2>
+<h3 id="h-320812">1. PC が Wi-Fi 7 に対応しているか</h3>
+<ol>
+<li>スタートボタンを右クリックして「ターミナル」を開く</li>
+<li><code>netsh wlan show drivers</code> と入力して Enter を押す</li>
+<li>「サポートされている無線の種類」に <code>802.11be</code> があれば、アダプターは Wi-Fi 7 に対応しています</li>
+</ol>
+<p><code>802.11be</code> がなければ、その PC では MLO は使えません。ここで手順は終わりで、ルーター側の MLO は PC のためにオンにする理由がありません。</p>
+<h3 id="h-5c5249">2. いま MLO でつながっているか</h3>
+<ol>
+<li>「設定」→「ネットワークとインターネット」→「Wi-Fi」を開く</li>
+<li>接続中のネットワークの「プロパティ」を開く</li>
+<li>「ネットワーク帯域(チャンネル)」の値を見る</li>
+</ol>
+<p>Microsoft の説明では、ここに「5GHz と 6GHz」「2.4GHz と 5GHz」のように<strong>複数の帯域が並んでいれば MLO でつながっています</strong>。1つの帯域しか出ていなければ、MLO は使われていません。ルーター側の設定と、Windows のバージョンを見直してください。</p>
+<h2 id="h-556503">ASUS ルーターでの設定場所</h2>
+<p>ルーターの画面はメーカーごとに違います。ここでは、手順を公開している ASUS の例を紹介します。ほかのメーカーは説明書やサポートページで「MLO」や「マルチリンク」の項目を探してください。</p>
+<ol>
+<li>ルーターの管理画面(Web の設定画面)にログインする</li>
+<li>「ネットワーク」→「メインネットワークのプロファイル」→「詳細設定」を開く</li>
+<li>「マルチリンクオペレーション(MLO)」を有効にして適用する</li>
+</ol>
+<p>ASUS では、メインのネットワークではなく、ゲストネットワークなどに「MLO 用のネットワーク」を別に作ることもできます。ただし、MLO のネットワークは同時に1組しか使えず、メインで有効にすると別の MLO ネットワークは使えません。プロファイルごとのオンとオフは「ワイヤレス」→「MLO」タブの「MLOの有効化」で切り替えます。</p>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>ルーターの設定を変えると、Wi-Fi が一度切れて、つながっている機器が再接続します。変える前に、今の設定(どの項目がオンか)をメモするか、ルーターの設定のバックアップ機能で保存しておいてください。元に戻すときは、同じ場所で MLO を無効にして適用します。</p>
+</div>
+<h2 id="h-600121">オンとオフ、どちらにするか比べる</h2>
+<p>MLO ありとなしを、同じ場所・同じ時間帯で比べます。メインのネットワークを MLO にして、別に MLO なしのネットワーク(または帯域を固定した SSID)を用意しておくと、つなぎ替えるだけで比べられます。</p>
+<ol>
+<li>MLO ありのネットワークに PC をつなぎ、コマンドプロンプトで <code>ping -n 100 &lt;ふだん遊ぶサーバーに近い宛先&gt;</code> を実行する</li>
+<li>結果の「最大」と「損失」を記録する。平均より、最大値と損失のほうが撃ち合いの体感に関わります</li>
+<li>MLO なしのネットワークにつなぎ替えて、同じ宛先で同じことをする</li>
+<li>家族が動画を見ている時間帯など、混む時間でもう一度比べる</li>
+<li>実際のゲームでも、ゲーム内の Ping やパケットロスの表示を見ながら数試合遊ぶ</li>
+</ol>
+<p>最大値が小さく、損失が出にくいほうを選びます。差がなければ、つなぐ機器が多い家ほど、トラブルの少ない MLO なしを選ぶほうが扱いやすいです。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2808-2.svg"><svg role="img" aria-label="MLOをオンにするかを決める流れの図。PCのアダプターが802.11beでなければMLOの恩恵はないので、ほかの機器に問題が出るならオフにする。802.11beならMLOありとなしでPingの最大値と損失を比べ、跳ねにくいほうを選ぶ" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="640" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — MLO をオンにするかの決め方</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">まず PC、次に Ping で決める</text>
+<g stroke="#17181C" stroke-width="2" stroke-linejoin="round">
+<rect x="230" y="120" width="500" height="96" rx="14" fill="#F4F2EE"/>
+<rect x="48" y="300" width="400" height="140" rx="14" fill="#F4F2EE"/>
+<rect x="512" y="300" width="400" height="140" rx="14" fill="#F4F2EE"/>
+<rect x="512" y="500" width="400" height="110" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="4"/>
+</g>
+<g text-anchor="middle" fill="#17181C">
+<text x="480" y="160" font-size="26" font-weight="700">PC のアダプターに</text>
+<text x="480" y="196" font-size="26" font-weight="700">802.11be がある?</text>
+<text x="248" y="344" font-size="26" font-weight="700">MLO の恩恵はない</text>
+<text x="248" y="384" font-size="22">古い機器が不安定なら</text>
+<text x="248" y="418" font-size="22">オフ / 別ネットワーク</text>
+<text x="712" y="344" font-size="26" font-weight="700">MLO あり・なしで</text>
+<text x="712" y="384" font-size="22">同じ宛先に ping を</text>
+<text x="712" y="418" font-size="22">100回ずつ打って比べる</text>
+<text x="712" y="548" font-size="26" font-weight="700" fill="#FF5A1F">最大値と損失が</text>
+<text x="712" y="586" font-size="26" font-weight="700" fill="#FF5A1F">小さいほうを選ぶ</text>
+</g>
+<g stroke="#17181C" stroke-width="3" fill="none" stroke-linejoin="round">
+<path d="M380 216 L248 290"/><path d="M252 276 L246 292 L263 292"/>
+<path d="M580 216 L712 290"/><path d="M697 292 L714 292 L708 276"/>
+<path d="M712 440 L712 490"/><path d="M703 480 L712 492 L721 480"/>
+</g>
+<g font-size="24" font-weight="700" fill="#17181C">
+<text x="230" y="262">ない</text>
+<text x="690" y="262">ある</text>
+</g>
+<text x="48" y="520" font-size="20" fill="#6F717A">差がなければ、機器の多い家は</text>
+<text x="48" y="550" font-size="20" fill="#6F717A">トラブルの少ない MLO なしでよい</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<div class="prod"><span class="prod-pr">PR</span><div class="prod-img prod-noimg"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="5"/><path d="M12 2.5v6M7 9h10"/></svg></div><div class="prod-body"><p class="prod-name">Wi-Fi 7対応の無線LANカード(PCIe)</p><p class="prod-note">PCのアダプターが802.11beに対応していないと、ルーターがWi-Fi 7でもMLOは使えません。</p><div class="prod-btns"><a class="pb pb-amazon" href="https://www.amazon.co.jp/s?k=Wi-Fi%207%20%E7%84%A1%E7%B7%9ALAN%E3%82%AB%E3%83%BC%E3%83%89%20PCIe%20BE200&amp;tag=aim01-22" rel="sponsored nofollow noopener" target="_blank">Amazon</a><a class="pb pb-rakuten" href="https://hb.afl.rakuten.co.jp/hgc/1d37b754.97b26f56.1d37b755.887edd0a/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%25207%2520%25E7%2584%25A1%25E7%25B7%259ALAN%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2520PCIe%2520BE200%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%25207%2520%25E7%2584%25A1%25E7%25B7%259ALAN%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2520PCIe%2520BE200%2F" rel="sponsored nofollow noopener" target="_blank">楽天市場</a><a class="pb pb-yahoo" href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3574134&amp;pid=887147799&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DWi-Fi%25207%2520%25E7%2584%25A1%25E7%25B7%259ALAN%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2520PCIe%2520BE200" rel="sponsored nofollow noopener" target="_blank">Yahoo!ショッピング</a></div></div></div>
+<h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
+<ul>
+<li><strong>古い機器がつながらない・切れる</strong>: MLO の暗号化方式に対応していない可能性があります。MLO をオフにするか、古い機器だけ別のネットワークにつなぎます。</li>
+<li><strong>プロパティに帯域が1つしか出ない</strong>: Windows 11 が 24H2 以降か、アダプターのドライバーが新しいかを確かめます。ドライバーは PC メーカーかアダプターのメーカーの公式サイトから入れてください。</li>
+<li><strong>MLO にしてから Ping が跳ねる</strong>: MLO をオフに戻し、5GHz か 6GHz の帯域を固定したネットワークにつなぎます。ゲーム用の PC は、帯域が切り替わらないほうが安定することがあります。</li>
+<li><strong>家族が回線を使うときだけ跳ねる</strong>: Wi-Fi ではなく、回線の混雑(バッファブロート)が原因のことがあります。</li>
+</ul>
+<a class="lc" href="/archives/2786/"><div class="lc-thumb cov cv1 cp0" data-sec="network" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2786</span><span class="cov-t" lang="ja">混むと遅れる</span></span></div><span class="lc-b"><span class="lc-t">バッファブロートとは?家族の動画やDLでPingが跳ねる原因と調べ方</span><span class="lc-d">速度テストは速いのに、家族が動画を見たりダウンロードしたりするとPingが跳ねるならバッファブロートを疑います。負荷時の遅延を測るテストの使…</span><span class="lc-more">READ MORE →</span></span></a>
+<p>家の中の接続を見直しても Ping が高いままなら、サーバーまでの経路が原因かもしれません。その場合は <a href="/archives/1474/">GearUP Booster</a> や <a href="/archives/155/">ExitLag</a> を無料体験で比べる方法もあります。効果は環境しだいなので、使う前と後の Ping を比べて決めてください。比べ方は<a href="/lag/">ラグ対策ツールの比較</a>にまとめています。</p>
+<div class="prod"><span class="prod-pr">PR</span><div class="prod-img prod-noimg"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="5"/><path d="M12 2.5v6M7 9h10"/></svg></div><div class="prod-body"><p class="prod-name">LANケーブル(CAT6A)</p><p class="prod-note">有線にできる場所なら、MLOを詰めるより先にケーブルでつなぐほうが確実です。</p><div class="prod-btns"><a class="pb pb-amazon" href="https://www.amazon.co.jp/s?k=LAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%20CAT6A&amp;tag=aim01-22" rel="sponsored nofollow noopener" target="_blank">Amazon</a><a class="pb pb-rakuten" href="https://hb.afl.rakuten.co.jp/hgc/1d37b754.97b26f56.1d37b755.887edd0a/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLAN%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2520CAT6A%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLAN%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2520CAT6A%2F" rel="sponsored nofollow noopener" target="_blank">楽天市場</a><a class="pb pb-yahoo" href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3574134&amp;pid=887147799&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DLAN%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2520CAT6A" rel="sponsored nofollow noopener" target="_blank">Yahoo!ショッピング</a></div></div></div>
+<aside class="partners-box"><p class="partners-h">ラグ・Ping が気になるなら、経路を変えるツールを試す</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside><div class="tool-inline"><a class="tool" href="/app/hz/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · REFRESH RATE</span><span class="tool-t">Hz 比較(リフレッシュレート)</span><span class="tool-d">60Hz・144Hz・240Hz・360Hz の動きの違いを並べて見比べ。お使いのモニターの Hz を自動で測り、1コマの時間や2つの Hz の差も計算します。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>MLO は、ルーター・PC のアダプター(802.11be)・Windows 11 24H2 以降がそろって初めて働く。PC が対応していなければオンにする理由はない</li>
+<li>効くかどうかは環境しだい。MLO ありとなしで、Ping の最大値と損失を同じ条件で比べて決める</li>
+<li>古い機器が不安定になるならオフか別のネットワークに。有線にできるなら、それがいちばん確実</li>
+</ul>
+</div>
+
+<aside class="lag-series"><p class="ls-k">SERIES · ラグ・Ping 対策</p><p class="ls-h">ラグ・Ping の悩みを、順番に解決する</p><a class="ls-lead" href="/lag/"><b>GearUP Booster と ExitLag の違いと選び方</b><span>2つを比べて、自分に合う方を無料体験で確かめる →</span></a><ul class="ls-list"><li><a href="/archives/1474/"><div class="ls-thumb cov cv0 cp1" data-sec="network" style="--fs:11;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 22L50 50L84 26M50 50L28 82M50 50L80 74M18 22L28 82"/><circle cx="18" cy="22" r="7"/><circle cx="84" cy="26" r="7"/><circle cx="28" cy="82" r="7"/><circle cx="80" cy="74" r="7"/><circle class="f" cx="50" cy="50" r="9"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.1474</span><span class="cov-t" lang="ja">GearUP Booster</span></span></div><span>GearUP Boosterとは?AIRの仕組みと効果が出る環境・出ない環境</span></a></li><li><a href="/archives/155/"><div class="ls-thumb cov cv1 cp0" data-sec="network" style="--fs:17;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.155</span><span class="cov-t" lang="ja">ExitLag</span></span></div><span>ExitLagの使い方と効果｜Pingが下がる仕組みと3日間無料体験の始め方</span></a></li><li><a href="/archives/2763/"><div class="ls-thumb cov cv2 cp0" data-sec="network" style="--fs:9;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 22L50 50L84 26M50 50L28 82M50 50L80 74M18 22L28 82"/><circle cx="18" cy="22" r="7"/><circle cx="84" cy="26" r="7"/><circle cx="28" cy="82" r="7"/><circle cx="80" cy="74" r="7"/><circle class="f" cx="50" cy="50" r="9"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2763</span><span class="cov-t" lang="ja">GearUP Boosterは危険</span></span></div><span>GearUP Boosterは危険？BANされる？運営会社と安全に使う確認ポイント</span></a></li><li><a href="/archives/2777/"><div class="ls-thumb cov cv2 cp0" data-sec="network" style="--fs:9;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M2 60h14l6-30 8 52 8-40 6 18h12l5-26 7 44 6-18h24"/><circle class="f" cx="64" cy="34" r="4"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2777</span><span class="cov-t" lang="ja">Apex LegendsのラグとPing</span></span></div><span>Apex LegendsのラグとPingを下げる方法｜データセンター選びと原因の見分け方</span></a></li><li><a href="/archives/2778/"><div class="ls-thumb cov cv1 cp0" data-sec="network" style="--fs:11;--fl:6.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2778</span><span class="cov-t" lang="ja">ネットワーク問題あり</span></span></div><span>VALORANTのPingが高い・パケットロスの直し方｜「ネットワーク問題あり」の意味も</span></a></li><li><a href="/archives/2779/"><div class="ls-thumb cov cv0 cp0" data-sec="network" style="--fs:9;--fl:6.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2779</span><span class="cov-t" lang="ja">パケットロスの原因と調べ方</span></span></div><span>パケットロスの原因と調べ方｜pingとpathpingで場所を切り分けて直す方法</span></a></li></ul></aside>
+
+
+<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/monitor/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>モニター診断</b><span>Hz・フレーム落ち・残像をチェック</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/mouse/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>マウス診断</b><span>二重クリック・ホイール・Hz・DPI の故障を診断</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/keyboard/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-110" y="-44" width="220" height="90" rx="6" fill="#FFFFFF"/><rect x="-94" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-70" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-46" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-22" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="2" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="26" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="50" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="74" y="-26" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-94" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-70" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-46" y="-4" width="16" height="13" rx="2" fill="#FF5A1F"/><rect x="-22" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="2" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="26" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="50" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="74" y="-4" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-94" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-70" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="50" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="74" y="18" width="16" height="13" rx="2" fill="#FFFFFF"/><rect x="-46" y="18" width="88" height="13" rx="2" fill="#FFFFFF"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>キーボード診断</b><span>同時押し・チャタリング・入力をテスト</span></span><span class="tt-go">OPEN</span></a></div></aside>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://support.microsoft.com/windows/faster-and-more-secure-wi-fi-in-windows-26177a28-38ed-1a8e-7eca-66f24dc63f09" rel="noopener" target="_blank">Windows での Wi-Fi の高速化とセキュリティ強化(Microsoft サポート)</a></li><li><a href="https://www.asus.com/jp/support/faq/1053342/" rel="noopener" target="_blank">[WiFiルーター] Wi-Fi 7 MLO(マルチリンクオペレーション)とは(ASUS)</a></li><li><a href="https://www.tp-link.com/us/blog/2523/" rel="noopener" target="_blank">What Is Multi-Link Operation (MLO)?(TP-Link)</a></li><li><a href="https://www.engadget.com/2288038/mlo-router-meaning-should-you-enable/" rel="noopener" target="_blank">What does MLO mean on your router and should you enable it?(Engadget)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/category/回線/">回線</a><a href="/archives/tag/回線/">#回線</a><a href="/archives/tag/os/">#OS</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-b7c98a">MLO とは何か</a></li><li class="toc-3"><a href="#h-eb7719">ゲームで期待できるのは「速さ」より「跳ねにくさ」</a></li><li class="toc-2"><a href="#h-f4a039">MLO を使うための条件</a></li><li class="toc-2"><a href="#h-d36466">Windows で MLO が効いているか確かめる</a></li><li class="toc-3"><a href="#h-320812">1. PC が Wi-Fi 7 に対応しているか</a></li><li class="toc-3"><a href="#h-5c5249">2. いま MLO でつながっているか</a></li><li class="toc-2"><a href="#h-556503">ASUS ルーターでの設定場所</a></li><li class="toc-2"><a href="#h-600121">オンとオフ、どちらにするか比べる</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+<section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい</span></span></h2></div></div><div class="grid grid-3"><article class="card" data-sec="network"><a class="card-a" href="/archives/1869/"><div class="thumb cov cv0 cp0" data-sec="network" style="--fs:9;--fl:3.4" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.1869</span><span class="cov-t" lang="ja"><span class="nw">Wi-Fi</span>の<span class="nw">2.4GHz</span>・5GHz・6GHz</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2024-04-04">2024.04.04</time></div><h3 class="card-t">Wi-Fiの2.4GHz・5GHz・6GHzの違いとゲームに向く帯域の選び方</h3></div></a></article><article class="card" data-sec="network"><a class="card-a" href="/archives/2132/"><div class="thumb cov cv0 cp0" data-sec="network" style="--fs:11;--fl:4.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M2 60h14l6-30 8 52 8-40 6 18h12l5-26 7 44 6-18h24"/><circle class="f" cx="64" cy="34" r="4"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2132</span><span class="cov-t" lang="ja">予約可能な帯域幅</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2024-05-04">2024.05.04</time></div><h3 class="card-t">Windowsの「予約可能な帯域幅」は変えなくていい｜20%予約の誤解と本当に効く対策</h3></div></a></article><article class="card" data-sec="network"><a class="card-a" href="/archives/2627/"><div class="thumb cov cv0 cp1" data-sec="network" style="--fs:17;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2627</span><span class="cov-t" lang="ja">DSCP値</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2025-01-18">2025.01.18</time></div><h3 class="card-t">DSCP値とは？ポリシーベースQoSでゲーム通信を優先する方法と限界</h3></div></a></article><article class="card" data-sec="network"><a class="card-a" href="/archives/2682/"><div class="thumb cov cv2 cp1" data-sec="network" style="--fs:17;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2682</span><span class="cov-t" lang="ja">MTU</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2025-01-31">2025.01.31</time></div><h3 class="card-t">MTUとは？ゲームのラグとの関係と、Windowsで値を確かめる・変える手順</h3></div></a></article><article class="card" data-sec="network"><a class="card-a" href="/archives/2708/"><div class="thumb cov cv0 cp0" data-sec="network" style="--fs:7.6;--fl:4.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 22L50 50L84 26M50 50L28 82M50 50L80 74M18 22L28 82"/><circle cx="18" cy="22" r="7"/><circle cx="84" cy="26" r="7"/><circle cx="28" cy="82" r="7"/><circle cx="80" cy="74" r="7"/><circle class="f" cx="50" cy="50" r="9"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2708</span><span class="cov-t" lang="ja">DHCPリース時間のおすすめと変更手順</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2025-02-03">2025.02.03</time></div><h3 class="card-t">DHCPリース時間のおすすめと変更手順｜ネットが定期的に切れる原因の見分け方</h3></div></a></article><article class="card" data-sec="network"><a class="card-a" href="/archives/2739/"><div class="thumb cov cv2 cp0" data-sec="network" style="--fs:17;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 22L50 50L84 26M50 50L28 82M50 50L80 74M18 22L28 82"/><circle cx="18" cy="22" r="7"/><circle cx="84" cy="26" r="7"/><circle cx="28" cy="82" r="7"/><circle cx="80" cy="74" r="7"/><circle class="f" cx="50" cy="50" r="9"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2739</span><span class="cov-t" lang="ja">ECN</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2025-02-20">2025.02.20</time></div><h3 class="card-t">ECNとは?ゲームのPingへの影響とnetshでの確認・変更方法</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>TOOLS</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/hz/">Hz 比較(リフレッシュレート)</a></li><li><a href="/app/pc/">CPU・GPU 性能表と相性チェック</a></li><li><a href="/app/mouse-compare/">マウス比較(手の大きさ・形・似たマウス)</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/pad/">マウスパッド比較・診断</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2026 AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>
+<script>
+/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
+  document.body.appendChild(c);
+  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
+  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
+  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
+  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
+    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
+    var t=e.target.closest?e.target:null;
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
+    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
+  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
+  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
+})();
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+})();
+</script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
+</body>
+</html>

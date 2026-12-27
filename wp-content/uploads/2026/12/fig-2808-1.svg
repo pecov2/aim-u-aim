@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — Wi-Fi のつながり方(イメージ)</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">MLO は帯域の使い方が変わる</text>
+<g font-size="28" font-weight="700" fill="#17181C">
+<text x="48" y="168">ふつう</text>
+<text x="48" y="328">eMLSR</text>
+<text x="48" y="488">STR</text>
+</g>
+<g font-size="20" fill="#6F717A">
+<text x="48" y="200">1つの帯域だけ</text>
+<text x="48" y="360">空いた帯域へ切替</text>
+<text x="48" y="520">複数で同時に送受信</text>
+</g>
+<line x1="48" y1="240" x2="912" y2="240" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+<line x1="48" y1="400" x2="912" y2="400" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+<g stroke="#17181C" stroke-width="2" stroke-linejoin="round" fill="#F4F2EE">
+<rect x="270" y="140" width="120" height="64" rx="12"/>
+<rect x="770" y="140" width="142" height="64" rx="12"/>
+<rect x="270" y="300" width="120" height="64" rx="12"/>
+<rect x="770" y="300" width="142" height="64" rx="12"/>
+<rect x="270" y="460" width="120" height="64" rx="12"/>
+<rect x="770" y="460" width="142" height="64" rx="12"/>
+</g>
+<g font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">
+<text x="330" y="181">PC</text><text x="841" y="181">ルーター</text>
+<text x="330" y="341">PC</text><text x="841" y="341">ルーター</text>
+<text x="330" y="501">PC</text><text x="841" y="501">ルーター</text>
+</g>
+<!-- normal: one line -->
+<line x1="394" y1="172" x2="766" y2="172" stroke="#17181C" stroke-width="3"/>
+<text x="580" y="160" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">5GHz</text>
+<!-- eMLSR: two lines, one active -->
+<line x1="394" y1="318" x2="766" y2="318" stroke="#CFCBC2" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="394" y1="348" x2="766" y2="348" stroke="#FF5A1F" stroke-width="4"/>
+<text x="580" y="306" font-size="20" fill="#6F717A" text-anchor="middle">5GHz(混雑)</text>
+<text x="580" y="380" font-size="22" font-weight="700" fill="#FF5A1F" text-anchor="middle">6GHz に切り替えて使う</text>
+<!-- STR: two lines both active -->
+<line x1="394" y1="478" x2="766" y2="478" stroke="#17181C" stroke-width="3"/>
+<line x1="394" y1="508" x2="766" y2="508" stroke="#17181C" stroke-width="3"/>
+<text x="580" y="466" font-size="20" fill="#17181C" text-anchor="middle">5GHz</text>
+<text x="580" y="538" font-size="20" fill="#17181C" text-anchor="middle">6GHz</text>
+<text x="48" y="580" font-size="20" fill="#6F717A">帯域の組み合わせは例。どのモードで動くかは PC 側の対応で決まる</text>
+</svg>

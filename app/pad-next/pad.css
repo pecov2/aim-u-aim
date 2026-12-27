@@ -1,4 +1,6 @@
 /* マウスパッド比較・診断(/app/pad/)。このページだけで読む。色と書体は assets/style.css の変数 */
+.app:has(>.pm-bench){max-width:var(--w)}
+.app:has(>.pm-bench)>.about{max-width:800px;margin-left:auto;margin-right:auto}
 .pm-jump{display:flex;gap:8px;flex-wrap:wrap;margin:-8px 0 22px}
 .pm-jump a{font-weight:800;font-size:.86rem;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:7px 16px;background:#fff;transition:border-color .2s,color .2s}
 .pm-jump a:hover{border-color:var(--ac);color:var(--ac)}
@@ -13,7 +15,7 @@
 .pm-none{padding:28px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:12px;list-style:none}
 
 /* 診断 */
-.pm-two{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}
+.pm-two{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:44px;align-items:start}
 .pm-form{display:grid;grid-template-columns:1fr 1fr;gap:22px 28px;margin:0}
 .pm-form fieldset{border:0;margin:0;padding:0;min-width:0;transition:opacity .2s}
 .pm-form .wide{grid-column:1/-1}
@@ -138,7 +140,7 @@
 .pm-f1{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:8px}
 .pm-cnt{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.app .pm-cnt p{margin:0;font-size:.9rem}.pm-cnt b{font-family:var(--en);font-size:1.3rem}
 .app .pm-cnt label{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:.82rem}.app .pm-cnt select{width:auto;font-size:.84rem;padding:7px 10px}
-.pm-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));gap:16px}
+.pm-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(256px,1fr));gap:16px}
 .pm-card{display:flex;flex-direction:column;gap:9px;border:1px solid var(--line);border-radius:14px;padding:0 16px 16px;background:#fff;overflow:hidden;transition:border-color .2s}
 .pm-card:hover{border-color:var(--ink)}
 .app .pm-c-top{display:block;margin:0 -16px 4px;padding:16px 16px 12px;border:0;background:var(--paper);cursor:pointer}

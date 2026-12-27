@@ -6,7 +6,7 @@
 .app-head .app-lead{max-width:46em;margin-bottom:0}
 @media (min-width:1000px){.app-head-in>div:first-child{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:48px;align-items:end}.app-head .crumb,.app-head .kick{grid-column:1/-1}.app-head .app-lead{margin-bottom:14px;max-width:38em}}
 .app{max-width:var(--w)}
-.app-lead,.mm-stage .vd,.mm-stage .nt,.mm-ov .h,.mm-paper,.mm-touch p{word-break:auto-phrase;text-wrap:pretty}
+.app-lead,.mm-stage .nt,.mm-ov .h,.mm-paper,.mm-touch p{word-break:auto-phrase;text-wrap:pretty}
 .app [hidden]{display:none!important}
 .mm-bench button,.mm-sec button{font:inherit;cursor:pointer}
 
@@ -80,6 +80,7 @@
 .mm-seg button{padding:5px 15px;border:0;border-radius:999px;background:none;color:rgba(255,255,255,.78);font-size:.84rem;font-weight:800}.mm-seg button small{margin-left:6px;font-weight:700;opacity:.7}.mm-seg button:hover{color:#fff}.mm-seg button[aria-pressed="true"]{background:#fff;color:var(--ink)}
 .app .mm-seg label{display:inline-flex;align-items:center;gap:6px;padding:0 14px 0 12px;color:rgba(255,255,255,.78);font-size:.84rem}.app .mm-seg label input{width:4em;height:28px;padding:0 6px;font-size:.88rem;text-align:right;border-radius:6px}
 .mm-act{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:20px}
+.mm-act .go{order:-1}
 .mm-bench .go,.mm-bench .sub{padding:11px 22px;border-radius:999px;font-weight:800;font-size:.9rem;line-height:1.5}.mm-bench .go{border:0;background:var(--ac);color:#fff;transition:background .2s}.mm-bench .go:hover{background:#ff6d38}.mm-bench .sub{border:1px solid rgba(255,255,255,.3);background:none;color:#fff}.mm-bench .sub:hover{background:#fff;color:var(--ink)}
 .mm-scope{grid-column:1/-1;height:118px;border-top:1px solid rgba(255,255,255,.13);background:#0E0F13}.mm-scope canvas{display:block;width:100%;height:100%}
 

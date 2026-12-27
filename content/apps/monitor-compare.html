@@ -1,0 +1,189 @@
+<link rel="stylesheet" href="mn.css?v=@V@">
+<section class="app-sec mn-bench google-anno-skip" id="see">
+  <div class="mn-bh"><h2>同じ敵を、3台の画面で見る</h2><p>窓は、画面の横15mmぶんを拡大したものです。画素の細かさと、動いたときのぼけを計算して描いています。</p></div>
+  <div class="mn-ctl">
+    <label class="mn-c1"><span>PC で出ている fps <b data-o="fps"></b></span><input type="range" data-r="fps" min="60" max="720" step="10" aria-label="PCで出ているfps"></label>
+    <label class="mn-c1"><span>敵までの距離 <b data-o="dist"></b>m</span><input type="range" data-r="dist" min="5" max="50" step="1" aria-label="敵までの距離"></label>
+    <div class="mn-c2"><span>動き</span><div class="mn-sg" id="mnSp"><button type="button" data-v="0" aria-pressed="false">止まっている</button><button type="button" data-v="400" aria-pressed="false">走る敵を追う</button><button type="button" data-v="1200" aria-pressed="true">視点を振る</button><button type="button" data-v="2400" aria-pressed="false">素早く振る</button></div></div>
+  </div>
+  <div class="mn-lens">
+    <div class="mn-pick">
+      <label style="--c:#F4F1EA"><select id="m0" aria-label="モニター1"></select></label>
+      <label style="--c:#FF5A1F"><select id="m1" aria-label="モニター2"></select></label>
+      <label style="--c:#4C9BFF"><select id="m2" aria-label="モニター3"></select></label>
+    </div>
+    <div class="mn-lr" id="mnLens"></div>
+    <p class="mn-say" id="mnSay" aria-live="polite"></p>
+  </div>
+  <div class="mn-sp">
+    <div class="mn-spf">
+      <div class="mn-spb"><div class="mn-sg" id="mnTab"><button type="button" data-v="size" aria-pressed="true">大きさを重ねる</button><button type="button" data-v="desk" aria-pressed="false">机に置いて真上から</button></div>
+        <div class="mn-db" id="deskBox" hidden><label>机の奥行き <b data-o="desk"></b>cm<input type="range" data-r="desk" min="45" max="100" step="1" aria-label="机の奥行き"></label><label class="mn-chk"><input type="checkbox" data-c="arm"><span>モニターアームを使う</span></label></div></div>
+      <div class="mn-fig" id="mnFig"></div><p id="mnFigC"></p>
+    </div>
+    <ul class="mn-spl" id="mnFigL" aria-live="polite"></ul>
+  </div>
+  <p class="mn-bn">液晶の「応答の遅れ」、オーバードライブ、DyAc などの残像低減、映り込みは入れていません。液晶の実物は、この絵にさらに尾が付きます。<button type="button" class="mn-b" id="shareC">この比較のリンクをコピー</button></p>
+</section>
+
+<nav class="mn-jump" aria-label="このページの中"><a href="#diag">自分に合う候補を出す</a><a href="#compareTop">仕様を並べる</a><a href="#msSec">「1ms」の読み方</a><a href="#mapSec">価格と Hz の地図</a><a href="#listSec">一覧</a><a href="#burn">焼き付き保証</a></nav>
+
+<section class="app-sec" id="diag">
+  <h2>自分に合うモニターを探す</h2>
+  <div class="mn-two">
+    <form class="mn-form google-anno-skip" id="mnForm" onsubmit="return false">
+      <fieldset class="wide"><legend>おもな使い方</legend>
+        <div class="mn-seg two"><label><input type="radio" name="use" value="comp"><span>撃ち合いに勝ちたい<small>VALORANT・CS2・Apex など</small></span></label><label><input type="radio" name="use" value="mix"><span>FPS も、きれいなゲームも<small>RPG・レース・映画も見る</small></span></label></div>
+      </fieldset>
+      <fieldset class="wide"><legend>つなぐもの<small>いくつでも</small></legend>
+        <div class="mn-seg"><label><input type="checkbox" name="dev" value="pc"><span>PC</span></label><label><input type="checkbox" name="dev" value="ps5"><span>PS5</span></label><label><input type="checkbox" name="dev" value="xbox"><span>Xbox</span></label><label><input type="checkbox" name="dev" value="sw2"><span>Switch 2</span></label></div>
+      </fieldset>
+      <fieldset class="wide" id="fpsBox"><legend>いま出ている fps<small>よく遊ぶ FPS で、撃ち合い中の数字</small></legend>
+        <div class="mn-rng"><input type="range" data-r="fps" min="60" max="720" step="10" aria-label="fps(つまみ)"><span class="mn-num"><input type="number" data-r="fps" min="60" max="720" step="1" inputmode="numeric" aria-label="fps"><em>fps</em></span></div>
+        <p class="mn-note">分からないときは、ゲーム内の fps 表示を見るか、<a href="/app/pc/">CPU・GPU 性能表</a>で狙える Hz の目安を確かめてください。</p>
+      </fieldset>
+      <fieldset class="wide"><legend>いまのモニター<small>選ぶと、どれだけ変わるかも出します</small></legend><select id="fNow" aria-label="いまのモニター"></select></fieldset>
+      <fieldset class="wide"><legend>机の奥行き<small>壁から手前の端まで</small></legend>
+        <div class="mn-rng"><input type="range" data-r="desk" min="45" max="100" step="1" aria-label="机の奥行き(つまみ)"><span class="mn-num"><input type="number" data-r="desk" min="45" max="100" step="1" inputmode="numeric" aria-label="机の奥行き"><em>cm</em></span></div>
+        <label class="mn-chk"><input type="checkbox" data-c="arm"><span>モニターアームを使う(使う予定)</span></label>
+      </fieldset>
+      <fieldset class="wide"><legend>大きさ</legend>
+        <div class="mn-seg"><label><input type="radio" name="size" value="any"><span>おまかせ</span></label><label><input type="radio" name="size" value="s"><span>24〜25型</span></label><label><input type="radio" name="size" value="m"><span>27型前後</span></label><label><input type="radio" name="size" value="l"><span>32型</span></label><label><input type="radio" name="size" value="uw"><span>横長</span></label></div>
+      </fieldset>
+      <fieldset><legend>パネル</legend>
+        <div class="mn-seg"><label><input type="radio" name="pan" value="any"><span>どちらでも</span></label><label><input type="radio" name="pan" value="oled"><span>有機EL</span></label><label><input type="radio" name="pan" value="lcd"><span>液晶</span></label></div>
+      </fieldset>
+      <fieldset><legend>予算</legend><select id="f_yen" aria-label="予算"><option value="any">決めていない</option><option value="25000">2万5千円まで</option><option value="40000">4万円まで</option><option value="60000">6万円まで</option><option value="80000">8万円まで</option><option value="120000">12万円まで</option><option value="200000">20万円まで</option></select></fieldset>
+      <div class="wide mn-chks"><label class="mn-chk"><input type="checkbox" id="fFix"><span>仕事や配信で、同じ画面を長く出しっぱなしにする</span></label><label class="mn-chk"><input type="checkbox" id="fJp"><span>日本の公式・量販店で扱いのあるものだけ</span></label></div>
+    </form>
+    <div class="mn-res" aria-live="polite">
+      <p id="mnTgt"></p>
+      <ol id="mnQ"></ol>
+      <button type="button" id="mnCmp3">この3台の見え方を比べる ↑</button>
+      <a href="#picks">理由とお店を見る ↓</a>
+    </div>
+  </div>
+</section>
+
+<section class="app-sec" id="picks">
+  <div class="mn-hd"><h2>あなたの候補 <small id="mnN"></small></h2><button type="button" class="mn-b" id="shareD">この条件のリンクをコピー</button></div>
+  <ol class="mn-rank" id="mnMain"></ol>
+  <div id="mnAltW"><h3>ここを変えるなら</h3><ul class="mn-alt" id="mnAlt"></ul></div>
+  <details class="mn-how"><summary>候補の選び方(計算のしかた)</summary>
+    <p>いちばん重く見ているのは「1コマの時間」です。PC の fps とモニターの Hz の低いほうで決まるので、fps より高すぎる Hz には点を付けません。次に、価格、解像度(撃ち合い中心ならフルHD・WQHD、きれいさも求めるなら WQHD・4K)、机に置いたときの見える広さ、パネルの性質、ゲーム機で出る Hz、焼き付き保証、スタンドの高さ調整、プロの使用人数を足し引きします。</p>
+    <p>足し引きの重さは、このサイトが決めたものです。画質や遅延を測った結果ではありません。メーカーが重ならないように3台を選び、広告かどうかは順番に使っていません。</p>
+  </details>
+</section>
+
+<section class="app-sec" id="compareTop">
+  <div class="mn-hd"><h2>仕様を並べる</h2><label class="mn-chk"><input type="checkbox" id="mnOnly"><span>同じ行をかくす</span></label></div>
+  <p class="mn-lead">いちばん上の「3台の画面で見る」で選んだモニターです。</p>
+  <div class="mn-cmpw" id="mnTable"></div>
+  <p class="small">「見込み」は、公式が機種ごとに書いていないため、HDMI の規格とその端子の最大 Hz から判断したものです。「—」は公式に確認できなかった項目です。帯域は 10bit・圧縮なしで計算した目安です。お店へのリンクは広告(アフィリエイト)です。</p>
+</section>
+
+<section class="app-sec" id="msSec">
+  <h2>カタログの「1ms」は、どの 1ms?</h2>
+  <p class="mn-lead">応答速度の数字は、測っているものが2種類あります。別の種類どうしは、比べられません。載せている @N@機種の書き方を数えました。</p>
+  <div class="mn-msn" id="msN"></div>
+  <div class="mn-msb google-anno-skip">
+    <div class="mn-msc"><label>モニターの Hz <b id="msHzV"></b><input type="range" id="msHz" min="60" max="600" step="20" value="240"></label><div class="mn-tabs" id="msP"><button type="button" data-v="lcd" aria-pressed="true">液晶</button><button type="button" data-v="oled" aria-pressed="false">有機EL</button></div></div>
+    <div class="mn-msf" id="msFig"></div>
+    <p id="msSay"></p>
+  </div>
+  <ul class="mn-msl">
+    <li><b>GtG(0.03ms など)</b>色がある灰色から別の灰色に変わる時間。多くは変化の10%から90%までを測るので、始まりと終わりの遅い部分は入りません。「最小」とあれば、いちばん速い組み合わせの値です。</li>
+    <li><b>MPRT(0.5ms など)</b>1コマの絵が目に見えている時間。小さくするには Hz を上げるか、光を点滅させます。点滅なしの 240Hz では約4.2ms より短くならないので、1ms 以下の MPRT は点滅(残像低減)をオンにしたときの値です。</li>
+    <li><b>1ms(種類の記載なし)</b>どちらか分からない数字です。ほかの機種と比べる材料には使えません。</li>
+  </ul>
+</section>
+
+<section class="app-sec" id="mapSec">
+  <h2>価格と Hz の地図</h2>
+  <p class="mn-lead">1つの点が1機種です。オレンジの帯は、あなたの fps をちょうど映せる Hz、番号つきが候補です。点を押すと仕様が開きます。</p>
+  <div class="mn-mapb"><div class="mn-tabs s" id="mapA"><button type="button" data-v="price" aria-pressed="true">価格 × Hz</button><button type="button" data-v="ppi" aria-pressed="false">細かさ × Hz</button></div><ul class="mn-key"><li><i style="background:#FF5A1F"></i>有機EL</li><li><i style="background:#1F6FEB"></i>IPS</li><li><i style="background:#17181C"></i>TN</li><li><i style="background:#0E9F7A"></i>VA</li></ul><label class="mn-chk"><input type="checkbox" id="mapEnd"><span>終了・海外の機種も出す</span></label></div>
+  <div class="mn-mapv" id="mapV"></div>
+  <ul class="mn-mapg" id="mapG"></ul>
+  <p class="small" id="mapO"></p>
+</section>
+
+<section class="app-sec" id="listSec">
+  <h2>一覧から探す</h2>
+  <div class="mn-filters google-anno-skip">
+    <div class="mn-f1"><input type="search" id="lQ" placeholder="名前・型番で探す(例: XL2566、有機EL 27)" aria-label="名前で探す"><select id="lBrand" aria-label="メーカー"></select><select id="lSize" aria-label="大きさ"><option value="">大きさすべて</option><option value="s">24〜25型</option><option value="m">27型前後</option><option value="l">32型</option><option value="uw">横長</option></select><select id="lRes" aria-label="解像度"><option value="">解像度すべて</option><option value="1080">フルHD</option><option value="1440">WQHD</option><option value="2160">4K</option></select><select id="lBuy" aria-label="販売"><option value="1">日本で扱いがある</option><option value="2">海外通販も含める</option><option value="">終了した機種も含める</option></select></div>
+    <div class="chips" id="lSet"><button type="button" data-v="" aria-pressed="true">すべて</button><button type="button" data-v="pro" aria-pressed="false">プロが使っている</button><button type="button" data-v="oled" aria-pressed="false">有機EL</button><button type="button" data-v="oc" aria-pressed="false">8万円以下の有機EL</button><button type="button" data-v="hz" aria-pressed="false">360Hz 以上</button><button type="button" data-v="cheap" aria-pressed="false">3万円以下</button><button type="button" data-v="con" aria-pressed="false">HDMI 2.1</button><button type="button" data-v="dual" aria-pressed="false">Hz を切り替えられる</button><button type="button" data-v="tn" aria-pressed="false">TN</button><button type="button" data-v="mini" aria-pressed="false">ミニLED</button><button type="button" data-v="burn" aria-pressed="false">焼き付き保証あり</button><button type="button" data-v="neo" aria-pressed="false">2026年の新作</button></div>
+    <div class="mn-cnt"><p id="mnCount" aria-live="polite"></p><label>並び順<select id="lSort"><option value="pop">プロの使用が多い順・新しい順</option><option value="price">安い順</option><option value="hz">Hz が高い順</option><option value="small">小さい順</option><option value="large">大きい順</option><option value="neo">新しい順</option></select></label></div>
+  </div>
+  <p class="small mn-rf">図の点線は、24.5型の大きさです。画面の大きさは、どれも同じ縮尺で描いています。棒は1コマの時間で、短いほど動きがぼけにくくなります。</p>
+  <div class="mn-cards" id="mnCards"></div>
+  <button type="button" class="mn-more" id="mnMore" hidden></button>
+</section>
+
+<section class="about prose" id="about">
+  <h2 id="burn">有機EL の焼き付きは、保証に入る?</h2>
+  <p>メーカーで扱いが分かれます。買う前に、いちばん確かめておきたい所です。日本での案内を2026年12月に確かめました。機種や時期で変わることがあるので、買う機種の保証書も見てください。</p>
+  <div class="tablewrap mn-bt"><table>
+    <thead><tr><th>メーカー</th><th>焼き付き</th><th>期間と条件</th></tr></thead>
+    <tbody>
+      <tr><td>ASUS</td><td><b>入る</b></td><td>3年(PG34WCDM は2年)</td></tr>
+      <tr><td>Alienware(デル)</td><td><b>入る</b></td><td>3年</td></tr>
+      <tr><td>GIGABYTE・AORUS</td><td><b>入る</b></td><td>3年(FO27Q28G は、焼き付きだけさらに1年)</td></tr>
+      <tr><td>LG</td><td><b>入る</b></td><td>2年。製品登録で延ばせる条件がある</td></tr>
+      <tr><td>ソニー INZONE</td><td><b>入る</b></td><td>3年。M10S II は、焼き付きを抑える機能を使うことが条件</td></tr>
+      <tr><td>I-O DATA(GDQ271UEL)</td><td><b>入る</b></td><td>3年</td></tr>
+      <tr><td>Corsair(27QHD240)</td><td><b>入る</b></td><td>3年</td></tr>
+      <tr><td>HP(OLED 34)</td><td><b>入る</b></td><td>3年。保護機能をオンにした通常の使い方が条件</td></tr>
+      <tr><td>AOC(AG326UZD2)</td><td><b>入る</b></td><td>3年。決められた手入れを守ることが条件。ほかの AOC 機は記載なし</td></tr>
+      <tr><td>MSI・BenQ・Acer・Lenovo・KTC</td><td>書かれていない</td><td>本体はおもに3年。BenQ と Acer はパネルが1年</td></tr>
+      <tr><td>JAPANNEXT・ASRock・INNOCN・Philips</td><td>書かれていない</td><td>本体は1〜5年。Philips は「パネルも対象」とだけある</td></tr>
+      <tr><td>Pixio・GRAPHT</td><td>対象外</td><td>公式に対象外と明記</td></tr>
+      <tr><td>Samsung</td><td>日本では確認できず</td><td>海外の公式では入る。日本は並行輸入が中心</td></tr>
+    </tbody></table></div>
+
+  <h2>モニターを選ぶ順番</h2>
+  <p>見た目の派手な数字より、次の順に決めると外しにくくなります。</p>
+  <ol>
+    <li><b>いまの fps を測る。</b>240fps しか出ない PC で 540Hz を買っても、1コマの時間は 240Hz と同じです。上の窓で fps を下げると、差が消えるのが見えます。</li>
+    <li><b>机に合う大きさを決める。</b>視線を動かさずに画面の端のマップや残弾を見たいなら、小さめが有利です。厚生労働省のガイドラインは、目から画面までおおむね40cm以上を求めています。台座の奥行きのぶん、目は机の奥行きより近くなります。</li>
+    <li><b>解像度を決める。</b>フルHD は軽く、WQHD は遠くの敵を多くの画素で描けます。敵の頭の「大きさ」は画面の大きさで、「細かさ」は画素で決まります。</li>
+    <li><b>端子を見る。</b>「最大◯Hz」は DisplayPort だけ、という機種が多くあります。HDMI では 144Hz や 240Hz までに下がることがあります。</li>
+    <li><b>パネルと残像低減を選ぶ。</b>有機EL は切り替わりが速く黒が沈みます。液晶は長く出しっぱなしにしても焼き付きの心配が小さく、DyAc のような点滅で残像を減らせる機種があります。</li>
+  </ol>
+
+  <h2>ゲーム機で出る Hz</h2>
+  <ul>
+    <li><b>PS5・PS5 Pro:</b> 最大 120Hz。解像度は 4K のほか、WQHD(1440p)も選べます。VRR は、HDMI 2.1 の VRR に対応したモニターが要ります。</li>
+    <li><b>Xbox Series X|S:</b> 最大 120Hz。4K の 120Hz には HDMI 2.1 が要ります。HDMI 2.0 のモニターで VRR が使えるかは、確かめられていません。</li>
+    <li><b>Switch 2(TVモード):</b> 4K は 60fps まで。フルHD か WQHD を選んだときに 120fps になります。HDR10 と、最大 120Hz の VRR に対応します。</li>
+  </ul>
+  <p>どのゲーム機も 120Hz が上限なので、ゲーム機だけなら 240Hz 以上を選ぶ理由はありません。ゲーム側が 120Hz に対応しているかも確かめてください。</p>
+
+  <h2>よくある質問</h2>
+  <h3 class="faq-q">FPS は24インチと27インチ、どちらがいいですか?</h3>
+  <div class="faq-a"><p>視線をあまり動かさずに全体を見たいなら24〜25型、敵を大きく映したいなら27型です。目から50cmの位置だと、24.5型は約57度、27型は約62度の広さに見えます。同じゲームなら、27型は敵が1割ほど大きく映ります。プロの使用が多いのは24〜25型です。</p></div>
+  <h3 class="faq-q">240Hz と 360Hz、違いは分かりますか?</h3>
+  <div class="faq-a"><p>1コマの時間は4.2msから2.8msになり、動く敵を目で追ったときのぼけは計算上3分の2になります。ただし 360fps 近く出ていることが前提です。240fps 前後なら、360Hz にしてもぼけは変わりません。</p></div>
+  <h3 class="faq-q">有機EL と TN、FPS に向くのはどちらですか?</h3>
+  <div class="faq-a"><p>同じ Hz なら、切り替わりが速い有機EL のほうが動きの輪郭ははっきりします。TN の競技用モデルは、DyAc 2 のように光を点滅させてぼけを減らす機能と、手元での設定の切り替えやすさが強みです。長時間同じ画面を出す使い方なら、焼き付きの心配が小さい液晶が安心です。</p></div>
+  <h3 class="faq-q">プロは何のモニターを使っていますか?</h3>
+  <div class="faq-a"><p>ProSettings の2026年12月の集計では、全タイトルのプロ2,453人のうち、ZOWIE XL2566K が438人、XL2546K が378人、XL2566X+ が259人、XL2586X+ が132人です。どれも24型台・フルHD の TN で、大会で使われる機材に合わせている面もあります。</p></div>
+  <h3 class="faq-q">WQHD や 4K にすると、fps はどれくらい下がりますか?</h3>
+  <div class="faq-a"><p>このサイトの<a href="/app/pc/">性能表</a>にある GPU 48種の平均では、重いゲームを最高設定で動かしたとき、フルHD にくらべて WQHD は約7割、4K は約4割の fps になります。VALORANT や CS2 のような軽いゲームは CPU で頭打ちになりやすく、下がり方はこれより小さくなります。</p></div>
+  <h3 class="faq-q">「デュアルモード」とは何ですか?</h3>
+  <div class="faq-a"><p>解像度を下げるかわりに、Hz を上げる切り替え機能です。たとえば「4K 240Hz / フルHD 480Hz」なら、ふだんは 4K、撃ち合いのときはフルHD で使えます。フルHD に落とすと、画素が粗くなって文字や遠くの敵はぼやけます。</p></div>
+
+  <h2>データと計算について</h2>
+  <ul>
+    <li>2026年12月27日に@N@機種を確かめました。数字は、メーカーの公式ページ・仕様書・公式ストアからです。公式で読めないものは、販売店の仕様欄か発表記事の値を使い、詳細に書いています。ほかのサイトの実測値は使っていません。</li>
+    <li>このサイトで、実物の画質・残像・遅延は測っていません。応答速度は、メーカーの数字をそのまま載せています。</li>
+    <li>敵の大きさは、縦横比 16:9 で横103度の視野角(VALORANT の値)、頭の幅25cm として計算しています。ゲームや視野角の設定で変わります。</li>
+    <li>ぼけは「動く速さ × 1コマの時間」です。1ms 出たままだと、1秒に1000px 動くものは1px ぼける、という関係(<a href="https://www.blurbusters.com/gtg-vs-mprt" rel="noopener" target="_blank">Blur Busters の解説</a>)を使いました。「視点を振る」は1秒に90度、「素早く振る」は180度、「走る敵を追う」は10m先を秒速5.4mで横切る敵にあたります。</li>
+    <li>価格は、確かめた時期と出どころを付けています。いまの価格はお店で確かめてください。</li>
+    <li>ゲーム機の出力は<a href="https://www.playstation.com/ja-jp/support/hardware/ps5-4k-resolution-guide/" rel="noopener" target="_blank">PlayStation のサポート</a>と<a href="https://www.nintendo.com/jp/hardware/switch2/specs/" rel="noopener" target="_blank">任天堂の仕様</a>、目との距離は<a href="https://www.mhlw.go.jp/content/000539604.pdf" rel="noopener" target="_blank">厚生労働省のガイドライン</a>、プロの使用人数は<a href="https://prosettings.net/gear/lists/monitors/" rel="noopener" target="_blank">ProSettings の集計</a>からです。</li>
+  </ul>
+  <p>届いたら、<a href="/app/monitor/">モニター診断</a>で本当にその Hz で動いているかと、ドット抜けを確かめてください。Hz の違いを動きで見たいときは<a href="/app/hz/">Hz 比較</a>、fps の上限の決め方は<a href="/archives/73/">240Hz で 237fps に制限する理由</a>、G-SYNC と FreeSync は<a href="/archives/1741/">違いと設定</a>をどうぞ。ほかの道具は、<a href="/app/mouse-compare/">マウス比較</a>、<a href="/app/headset-compare/">ヘッドセット比較</a>、<a href="/app/mixamp-compare/">ミックスアンプ比較</a>で探せます。</p>
+</section>
+
+<script src="js/monitors.js?v=@V@"></script>
+<script src="js/see.js?v=@V@"></script>
+<script src="js/mn.js?v=@V@"></script>

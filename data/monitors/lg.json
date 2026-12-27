@@ -1,0 +1,2163 @@
+[
+ {
+  "id": "lg-25g590b",
+  "name": "UltraGear 25G590B-B",
+  "brand": "LG",
+  "q": "LG 25G590B",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 1100,
+  "hz_note": "OC 時、DP のみ(標準は 1000Hz)",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "MBR Pro",
+   "ja": "使用中は VRR が無効"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR20",
+    "n": 1,
+    "hz": 1100,
+    "res": null,
+    "ja": "OC 時。標準は 1000Hz"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 1000,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 90%",
+  "coat": "matte",
+  "body": {
+   "w": 572,
+   "h": [
+    376,
+    511
+   ],
+   "d": 207
+  },
+  "base_d_ja": null,
+  "kg": 5.2,
+  "adj": {
+   "h": 135,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB-C は更新とマイク用(映像入力ではない)",
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード",
+   "AI シーン最適化"
+  ],
+  "power_w": 28,
+  "warr_ja": "3年(液晶パネル・バックライトを含む)、無輝点保証3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 179000,
+   "src": "発売時の市場想定、価格.com 2026年10月"
+  },
+  "note_ja": "1100Hz では FreeSync Premium が使えず、G-SYNC の認証も 1000Hz まで。",
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/25g590b-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/25g590b-b/",
+   "https://www.lg.com/us/press-release/lg-electronics-announces-us-pricing-and-availability-for-worlds-first-native-1000hz-full-hd-gaming-monitor",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=159243/"
+  ]
+ },
+ {
+  "id": "lg-27gx790b",
+  "name": "UltraGear OLED 27GX790B-B",
+  "brand": "LG",
+  "q": "LG 27GX790B",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 540,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1280,
+    720
+   ],
+   "hz": 720,
+   "ja": "デュアルモード(DP と USB-C のみ)"
+  },
+  "panel": "OLED",
+  "panel_ja": "第4世代 タンデム OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.02,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR13.5",
+    "n": 1,
+    "hz": 540,
+    "res": null,
+    "ja": "デュアルモードは 720Hz"
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 540,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 540,
+    "res": null,
+    "ja": "デュアルモードは 720Hz"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 335,
+   "hdr": 1500,
+   "ja": "ピークは APL 1.5% 時"
+  },
+  "gamut": "DCI-P3 99.5%",
+  "coat": "matte",
+  "body": {
+   "w": 605,
+   "h": [
+    398,
+    528
+   ],
+   "d": 220
+  },
+  "base_d_ja": null,
+  "kg": 6.8,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.0 ×2",
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード"
+  ],
+  "power_w": 46.32,
+  "warr_ja": "2年(有機ELパネル・焼き付きを含む)、無輝点保証2年。製品登録で4〜5年に延長の条件あり",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 99800,
+   "src": "価格.com 最安、2026年11月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/27gx790b-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/27gx790b-b/",
+   "https://kakaku.com/item/K0001725618/",
+   "https://www.lg.com/jp/support/monitor-warranty/"
+  ]
+ },
+ {
+  "id": "lg-27gx704a",
+  "name": "UltraGear OLED 27GX704A-B",
+  "brand": "LG",
+  "q": "LG 27GX704A",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "有機EL(MLA+)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 275,
+   "hdr": 1300,
+   "ja": "ピークは APL 1.5% 時"
+  },
+  "gamut": "DCI-P3 98.5%",
+  "coat": "glossy",
+  "body": {
+   "w": 605,
+   "h": [
+    403,
+    533
+   ],
+   "d": 220
+  },
+  "base_d_ja": null,
+  "kg": 7.2,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.2 Gen1 ×2",
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード"
+  ],
+  "power_w": 31.52,
+  "warr_ja": "2年(有機ELパネル・焼き付きを含む)、無輝点保証2年。製品登録で4〜5年に延長の条件あり",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 52800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/27gx704a-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/27gx704a-b/",
+   "https://kakaku.com/item/K0001712537/",
+   "https://www.lg.com/jp/support/monitor-warranty/"
+  ]
+ },
+ {
+  "id": "lg-27gx700a",
+  "name": "UltraGear OLED 27GX700A-B",
+  "brand": "LG",
+  "q": "LG 27GX700A",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "第4世代 タンデム OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": "高速モード時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 280,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 335,
+   "hdr": 1500,
+   "ja": "ピークは APL 1.5% 時"
+  },
+  "gamut": "DCI-P3 99.5%",
+  "coat": "matte",
+  "body": {
+   "w": 605,
+   "h": [
+    469,
+    579
+   ],
+   "d": 249
+  },
+  "base_d_ja": null,
+  "kg": 9,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.0 ×2",
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード",
+   "24インチ相当の小さい表示に切り替え"
+  ],
+  "power_w": 29.15,
+  "warr_ja": "2年(有機ELパネル・焼き付きを含む)、無輝点保証2年。製品登録で4〜5年に延長の条件あり",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 69800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/27gx700a-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/27gx700a-b/",
+   "https://kakaku.com/item/K0001708105/",
+   "https://www.lg.com/jp/support/monitor-warranty/"
+  ]
+ },
+ {
+  "id": "lg-32gx870b",
+  "name": "UltraGear OLED 32GX870B-B",
+  "brand": "LG",
+  "q": "LG 32GX870B",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 480,
+   "ja": "デュアルモード"
+  },
+  "panel": "OLED",
+  "panel_ja": "第4世代 タンデム OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR20",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "給電 90W"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 335,
+   "hdr": 1500,
+   "ja": "ピークは APL 1.5% 時"
+  },
+  "gamut": "DCI-P3 99.5%",
+  "coat": "matte",
+  "body": {
+   "w": 714,
+   "h": [
+    511,
+    621
+   ],
+   "d": 250
+  },
+  "base_d_ja": null,
+  "kg": 9.8,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.0 ×2、USB-C 給電 90W",
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード",
+   "24.5/27インチ相当の小さい表示に切り替え",
+   "AI アップスケーリング"
+  ],
+  "power_w": 47.63,
+  "warr_ja": "2年(有機ELパネル・焼き付きを含む)、無輝点保証2年。製品登録で4〜5年に延長の条件あり",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 178000,
+   "src": "価格.com 最安、2026年後半"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/32gx870b-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/32gx870b-b/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=28",
+   "https://www.lg.com/jp/support/monitor-warranty/"
+  ]
+ },
+ {
+  "id": "lg-27gm950b",
+  "name": "UltraGear evo 27GM950B-B",
+  "brand": "LG",
+  "q": "LG 27GM950B",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   5120,
+   2880
+  ],
+  "curve": 0,
+  "hz": 165,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    2560,
+    1440
+   ],
+   "hz": 330,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": "Hyper Mini LED IPS",
+  "miniled": 2304,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "Faster 設定時"
+   }
+  ],
+  "blur": {
+   "name": "1ms Motion Blur Reduction",
+   "ja": "120/144/165Hz で使用可"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR20",
+    "n": 1,
+    "hz": 165,
+    "res": null,
+    "ja": "デュアルモードは 330Hz"
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 165,
+    "res": null,
+    "ja": "デュアルモードは 330Hz"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 144,
+    "res": null,
+    "ja": "デュアルモードは 288Hz、給電 90W"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 1000",
+  "nit": {
+   "sdr": 750,
+   "hdr": 1250,
+   "ja": null
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 615,
+   "h": [
+    405,
+    535
+   ],
+   "d": 249
+  },
+  "base_d_ja": null,
+  "kg": 8.5,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2 Gen1 ×2、USB-C 給電 90W",
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード",
+   "AI アップスケーリング"
+  ],
+  "power_w": 49.05,
+  "warr_ja": "3年(液晶パネル・バックライトを含む)、無輝点保証3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 159000,
+   "src": "価格.com 最安、2026年後半"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/27gm950b-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/27gm950b-b/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=28"
+  ]
+ },
+ {
+  "id": "lg-27g850a",
+  "name": "UltraGear 27G850A-B",
+  "brand": "LG",
+  "q": "LG 27G850A",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 480,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": "Nano IPS Black",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "Faster 設定時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR13.5",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "デュアルモードは 480Hz"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "デュアルモードは 480Hz"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 600",
+  "nit": {
+   "sdr": 450,
+   "hdr": 750,
+   "ja": null
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 615,
+   "h": [
+    472,
+    582
+   ],
+   "d": 249
+  },
+  "base_d_ja": null,
+  "kg": 9.4,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.2 Gen1 ×2",
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード"
+  ],
+  "power_w": 40.69,
+  "warr_ja": "3年(液晶パネル・バックライトを含む)、無輝点保証3年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 64800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/27g850a-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/27g850a-b/",
+   "https://kakaku.com/item/K0001680316/"
+  ]
+ },
+ {
+  "id": "lg-27g810a",
+  "name": "UltraGear 27G810A-B",
+  "brand": "LG",
+  "q": "LG 27G810A",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 360,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "高速モード時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": "デュアルモードは 360Hz"
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 180,
+    "res": null,
+    "ja": "デュアルモードは 360Hz"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": 460,
+   "ja": null
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    405,
+    535
+   ],
+   "d": 220
+  },
+  "base_d_ja": null,
+  "kg": 7.4,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.0 ×2",
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード"
+  ],
+  "power_w": 32.83,
+  "warr_ja": "3年(液晶パネル・バックライトを含む)、無輝点保証3年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 54800,
+   "src": "価格.com 最安、2026年後半"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/27g810a-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/27g810a-b/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=28"
+  ]
+ },
+ {
+  "id": "lg-25g550b",
+  "name": "UltraGear 25G550B-B",
+  "brand": "LG",
+  "q": "LG 25G550B",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 300,
+  "hz_note": "300Hz は DP のみ、HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "Faster 設定時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 300,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 558,
+   "h": [
+    371,
+    501
+   ],
+   "d": 220
+  },
+  "base_d_ja": null,
+  "kg": 4.8,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード"
+  ],
+  "power_w": 19.87,
+  "warr_ja": "3年(液晶パネル・バックライトを含む)、無輝点保証3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 27471,
+   "src": "価格.com 最安、2026年11月"
+  },
+  "note_ja": "公式表では VRR が効くのは 100〜240Hz で、300Hz では使えない。",
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/25g550b-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/25g550b-b/",
+   "https://www.lg.com/content/dam/channel/wcms/jp/press-release/pdf/20260514-lg-ultragear-release_v2.pdf",
+   "https://kakaku.com/item/K0001785288/"
+  ]
+ },
+ {
+  "id": "lg-27g64na",
+  "name": "UltraGear 27G64NA-B",
+  "brand": "LG",
+  "q": "LG 27G64NA",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 300,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "Faster 設定時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 300,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 300,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 93%",
+  "coat": "matte",
+  "body": {
+   "w": 613,
+   "h": [
+    395,
+    525
+   ],
+   "d": 214
+  },
+  "base_d_ja": null,
+  "kg": 4.6,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード"
+  ],
+  "power_w": 48,
+  "warr_ja": "3年(液晶パネル・バックライトを含む)、無輝点保証3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 42800,
+   "src": "価格.com 最安、2026年11月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/27g64na-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/27g64na-b/",
+   "https://www.lg.com/content/dam/channel/wcms/jp/press-release/pdf/20260514-lg-ultragear-release_v2.pdf",
+   "https://kakaku.com/item/K0001785287/"
+  ]
+ },
+ {
+  "id": "lg-27g610a",
+  "name": "UltraGear 27G610A-B",
+  "brand": "LG",
+  "q": "LG 27G610A",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 200,
+  "hz_note": "200Hz は DP のみ、HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "Faster 設定時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 200,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 613,
+   "h": [
+    434,
+    544
+   ],
+   "d": 225
+  },
+  "base_d_ja": null,
+  "kg": 5.3,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "遅延を減らす DAS モード"
+  ],
+  "power_w": 22,
+  "warr_ja": "3年(液晶パネル・バックライトを含む)、無輝点保証3年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 27800,
+   "src": "価格.com 最安、2026年後半"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/27g610a-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/27g610a-b/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=28"
+  ]
+ },
+ {
+  "id": "lg-24gs65f",
+  "name": "UltraGear 24GS65F-B",
+  "brand": "LG",
+  "q": "LG 24GS65F",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "Faster 設定時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 541,
+   "h": [
+    441,
+    551
+   ],
+   "d": 291
+  },
+  "base_d_ja": null,
+  "kg": 5.4,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード"
+  ],
+  "power_w": 17,
+  "warr_ja": "3年(液晶パネル・バックライトを含む)、無輝点保証3年",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/24gs65f-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/24gs65f-b/",
+   "https://www.lg.com/jp/monitors/featured-page/gaming_special/"
+  ]
+ },
+ {
+  "id": "lg-39gx950b",
+  "name": "UltraGear evo 39GX950B-B",
+  "brand": "LG",
+  "q": "LG 39GX950B",
+  "size": 39,
+  "ratio": "21:9",
+  "res": [
+   5120,
+   2160
+  ],
+  "curve": 1500,
+  "hz": 165,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    2560,
+    1080
+   ],
+   "hz": 330,
+   "ja": "デュアルモード"
+  },
+  "panel": "OLED",
+  "panel_ja": "第4世代 タンデム OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR20",
+    "n": 1,
+    "hz": 165,
+    "res": null,
+    "ja": "デュアルモードは 330Hz"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 165,
+    "res": null,
+    "ja": "デュアルモードは 330Hz"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 165,
+    "res": null,
+    "ja": "給電 90W"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 335,
+   "hdr": 1500,
+   "ja": "ピークは APL 1.5% 時"
+  },
+  "gamut": "DCI-P3 99.5%",
+  "coat": "matte",
+  "body": {
+   "w": 921,
+   "h": [
+    495,
+    605
+   ],
+   "d": 323
+  },
+  "base_d_ja": null,
+  "kg": 10.7,
+  "adj": {
+   "h": 110,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2 Gen2 ×2、USB-C 給電 90W",
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード",
+   "AI アップスケーリング"
+  ],
+  "power_w": 54,
+  "warr_ja": "2年(有機ELパネル・焼き付きを含む)、無輝点保証2年。製品登録で4〜5年に延長の条件あり",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 229000,
+   "src": "価格.com 最安、2026年後半"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/39gx950b-bajp/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/39gx950b-bajp/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=28",
+   "https://www.lg.com/jp/support/monitor-warranty/"
+  ]
+ },
+ {
+  "id": "lg-32gx850a",
+  "name": "UltraGear OLED 32GX850A-B",
+  "brand": "LG",
+  "q": "LG 32GX850A",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 165,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 330,
+   "ja": "デュアルモード"
+  },
+  "panel": "OLED",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 275,
+   "hdr": 1300,
+   "ja": "ピークは APL 1.5% 時"
+  },
+  "gamut": "DCI-P3 98.5%",
+  "coat": "glossy",
+  "body": {
+   "w": 714,
+   "h": [
+    511,
+    621
+   ],
+   "d": 250
+  },
+  "base_d_ja": null,
+  "kg": 9.1,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.0 ×2",
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード"
+  ],
+  "power_w": 42.63,
+  "warr_ja": "2年(有機ELパネル・焼き付きを含む)、無輝点保証2年。製品登録で4〜5年に延長の条件あり",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 108000,
+   "src": "価格.com 最安、2026年後半"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/32gx850a-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/32gx850a-b/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=28",
+   "https://www.lg.com/jp/support/monitor-warranty/"
+  ]
+ },
+ {
+  "id": "lg-32gs95uv",
+  "name": "UltraGear OLED 32GS95UV-B",
+  "brand": "LG",
+  "q": "LG 32GS95UV",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 480,
+   "ja": "デュアルモード"
+  },
+  "panel": "OLED",
+  "panel_ja": "有機EL(MLA)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 275,
+   "hdr": 1300,
+   "ja": "ピークは APL 1.5% 時"
+  },
+  "gamut": "DCI-P3 98.5%",
+  "coat": "matte",
+  "body": {
+   "w": 714,
+   "h": [
+    511,
+    621
+   ],
+   "d": 250
+  },
+  "base_d_ja": null,
+  "kg": 9.8,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.0 ×2",
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード"
+  ],
+  "power_w": 55,
+  "warr_ja": "2年(有機ELパネル・焼き付きを含む)、無輝点保証2年。製品登録で4〜5年に延長の条件あり",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "白の 32GS95UV-W もある。",
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/32gs95uv-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/32gs95uv-b/",
+   "https://www.lg.com/jp/support/monitor-warranty/"
+  ]
+ },
+ {
+  "id": "lg-27gs95qe",
+  "name": "UltraGear OLED 27GS95QE-B",
+  "brand": "LG",
+  "q": "LG 27GS95QE",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 275,
+   "hdr": 1300,
+   "ja": "ピークは APL 1.5% 時"
+  },
+  "gamut": "DCI-P3 98.5%",
+  "coat": "matte",
+  "body": {
+   "w": 604,
+   "h": [
+    464,
+    574
+   ],
+   "d": 258
+  },
+  "base_d_ja": null,
+  "kg": 7.35,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.0 ×2",
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード"
+  ],
+  "power_w": 37.7,
+  "warr_ja": "2年(有機ELパネル・焼き付きを含む)、無輝点保証2年。製品登録で4〜5年に延長の条件あり",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 68500,
+   "src": "価格.com 最安、2026年後半"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/27gs95qe-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/27gs95qe-b/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=28",
+   "https://www.lg.com/jp/support/monitor-warranty/"
+  ]
+ },
+ {
+  "id": "lg-24g411a",
+  "name": "UltraGear 24G411A-B",
+  "brand": "LG",
+  "q": "LG 24G411A",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 144,
+  "hz_note": "OC 時(標準は 120Hz)",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 5,
+    "t": "GtG",
+    "ja": "Faster 設定時"
+   },
+   {
+    "ms": 1,
+    "t": "MPRT",
+    "ja": "1ms MBR 使用時"
+   }
+  ],
+  "blur": {
+   "name": "1ms Motion Blur Reduction",
+   "ja": "120/144Hz で使用可、VRR と同時に使えない"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 144,
+    "res": null,
+    "ja": "OC 時"
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 1,
+    "hz": 144,
+    "res": null,
+    "ja": "OC 時"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 539,
+   "h": [
+    412,
+    412
+   ],
+   "d": 220
+  },
+  "base_d_ja": null,
+  "kg": 3.3,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード"
+  ],
+  "power_w": 16,
+  "warr_ja": "3年(液晶パネル・バックライトを含む)、無輝点保証3年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 19000,
+   "src": "発売時の予想価格、LG 発表 2025年9月"
+  },
+  "note_ja": "製品名は 1ms(GTG)だが、仕様表の GTG は 5ms。高さ調整はない。27型の 27G411A-B もある。",
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/24g411a-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/24g411a-b/",
+   "https://www.lg.com/jp/about-lg/press-and-media/20250911-new-lg-ultragear-smartmonitor/"
+  ]
+ },
+ {
+  "id": "lg-32gs60qc",
+  "name": "UltraGear 32GS60QC-B",
+  "brand": "LG",
+  "q": "LG 32GS60QC",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 1000,
+  "hz": 180,
+  "hz_note": "180Hz は DP のみ、HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "Faster 設定時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 700,
+   "h": [
+    508,
+    508
+   ],
+   "d": 227
+  },
+  "base_d_ja": null,
+  "kg": 5.9,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード"
+  ],
+  "power_w": 24,
+  "warr_ja": "3年(液晶パネル・バックライトを含む)、無輝点保証3年",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "高さ調整はない。27型の 27GS60QC-B もある。",
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/32gs60qc-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/32gs60qc-b/"
+  ]
+ },
+ {
+  "id": "lg-45gx950b",
+  "name": "UltraGear evo 45GX950B-B",
+  "brand": "LG",
+  "q": "LG 45GX950B",
+  "size": 44.5,
+  "ratio": "21:9",
+  "res": [
+   5120,
+   2160
+  ],
+  "curve": 800,
+  "hz": 165,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    2560,
+    1080
+   ],
+   "hz": 330,
+   "ja": "デュアルモード"
+  },
+  "panel": "OLED",
+  "panel_ja": "有機EL(MLA)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR13.5",
+    "n": 1,
+    "hz": 165,
+    "res": null,
+    "ja": "デュアルモードは 330Hz"
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 165,
+    "res": null,
+    "ja": "デュアルモードは 330Hz"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 165,
+    "res": null,
+    "ja": "給電 90W"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 275,
+   "hdr": 1300,
+   "ja": "ピークは APL 1.5% 時"
+  },
+  "gamut": "DCI-P3 98.5%",
+  "coat": "matte",
+  "body": {
+   "w": 992,
+   "h": [
+    546,
+    666
+   ],
+   "d": 342
+  },
+  "base_d_ja": null,
+  "kg": 14,
+  "adj": {
+   "h": 120,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.0 ×2、USB-C 給電 90W",
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "遅延を減らす DAS モード",
+   "AI アップスケーリング"
+  ],
+  "power_w": 68.33,
+  "warr_ja": "2年(有機ELパネル・焼き付きを含む)、無輝点保証2年。製品登録で4〜5年に延長の条件あり",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 255000,
+   "src": "価格.com 最安、2026年後半"
+  },
+  "note_ja": "ほぼ同じパネル仕様の旧型 45GX950A-B(2025年)もある。",
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/45gx950b-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/45gx950b-b/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=28",
+   "https://www.lg.com/jp/support/monitor-warranty/"
+  ]
+ },
+ {
+  "id": "lg-34g630a",
+  "name": "UltraGear 34G630A-B",
+  "brand": "LG",
+  "q": "LG 34G630A",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1500,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "高速モード時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "給電 15W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 808,
+   "h": [
+    392,
+    512
+   ],
+   "d": 235
+  },
+  "base_d_ja": null,
+  "kg": 7.3,
+  "adj": {
+   "h": 120,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2 Gen1 ×2、USB-C 給電 15W",
+  "extra": [
+   "暗い所を明るくする機能(ブラックスタビライザー)",
+   "クロスヘア表示",
+   "FPSカウンター",
+   "遅延を減らす DAS モード"
+  ],
+  "power_w": 37.5,
+  "warr_ja": "3年(液晶パネル・バックライトを含む)、無輝点保証3年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 76000,
+   "src": "発売時の予想価格、LG 発表 2025年10月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lg.com/jp/monitors/gaming-monitors/34g630a-b/",
+  "sources": [
+   "https://www.lg.com/jp/monitors/gaming-monitors/34g630a-b/",
+   "https://www.lg.com/content/dam/channel/wcms/jp/press-release/pdf/20251015-lg-ultragear-new-models.pdf"
+  ]
+ }
+]

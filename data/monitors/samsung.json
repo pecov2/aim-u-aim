@@ -1,0 +1,1908 @@
+[
+ {
+  "id": "samsung-g60sf",
+  "name": "Odyssey OLED G6 G60SF",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G60SF",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 500,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1000,
+   "ja": "HDR は APL 3% 時"
+  },
+  "gamut": "DCI 99%",
+  "coat": "matte",
+  "body": {
+   "w": 611.7,
+   "h": [
+    554.2,
+    554.2
+   ],
+   "d": 263.5
+  },
+  "base_d_ja": null,
+  "kg": 6.9,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen1 ×2",
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 47,
+  "warr_ja": "日本での公式保証は確認できず。海外公式では通常使用の焼き付きも保証の対象",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": {
+   "yen": 195900,
+   "src": "楽天の並行輸入店(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": "日本での公式販売は確認できず、買えるのは韓国などからの並行輸入品。",
+  "basis": "official",
+  "url": "https://www.samsung.com/au/monitors/gaming/odyssey-oled-g6-g60sf-27-inch-500hz-oled-qhd-ls27fg602sexxy/",
+  "sources": [
+   "https://www.samsung.com/au/monitors/gaming/odyssey-oled-g6-g60sf-27-inch-500hz-oled-qhd-ls27fg602sexxy/",
+   "https://search.kakaku.com/odyssey%20samsung/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g60sd",
+  "name": "Odyssey OLED G6 G60SD",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G60SD",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 360,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "HDR10+ Gaming",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI 99%",
+  "coat": "matte",
+  "body": {
+   "w": 611.7,
+   "h": [
+    554.2,
+    554.2
+   ],
+   "d": 263.5
+  },
+  "base_d_ja": null,
+  "kg": 6.9,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.0 ×2",
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 35,
+  "warr_ja": "日本での公式保証は確認できず。海外公式では通常使用の焼き付きも保証の対象",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "note_ja": "日本での公式販売は確認できず、Amazon に海外向けの型番の出品がある。",
+  "basis": "official",
+  "url": "https://www.samsung.com/au/monitors/gaming/odyssey-oled-g6-g60sd-27-inch-360hz-oled-qhd-ls27dg602sexxy/",
+  "sources": [
+   "https://www.samsung.com/au/monitors/gaming/odyssey-oled-g6-g60sd-27-inch-360hz-oled-qhd-ls27dg602sexxy/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g61sh",
+  "name": "Odyssey OLED G6 G61SH",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G61SH",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10+ Gaming",
+  "nit": {
+   "sdr": 200,
+   "hdr": 400,
+   "ja": null
+  },
+  "gamut": "DCI 99%",
+  "coat": "matte",
+  "body": {
+   "w": 609.9,
+   "h": [
+    512.7,
+    512.7
+   ],
+   "d": 250.2
+  },
+  "base_d_ja": null,
+  "kg": 3.7,
+  "adj": {
+   "h": 105,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 78,
+  "warr_ja": "日本での公式保証は確認できず。海外公式では通常使用の焼き付きも保証の対象",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": {
+   "yen": 142900,
+   "src": "楽天の並行輸入店(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": "日本での公式販売は確認できず、買えるのは韓国などからの並行輸入品。",
+  "basis": "official",
+  "url": "https://www.samsung.com/au/monitors/gaming/odyssey-oled-g6-g61sh-27-inch-240hz-oled-qhd-ls27hg612sexxy/",
+  "sources": [
+   "https://www.samsung.com/au/monitors/gaming/odyssey-oled-g6-g61sh-27-inch-240hz-oled-qhd-ls27hg612sexxy/",
+   "https://search.kakaku.com/odyssey%20samsung/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g50sf",
+  "name": "Odyssey OLED G5 G50SF",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G50SF",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": "180Hz は DP のみ、HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.2",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 200,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI 99%",
+  "coat": "matte",
+  "body": {
+   "w": 609.9,
+   "h": [
+    463.8,
+    463.8
+   ],
+   "d": 234.5
+  },
+  "base_d_ja": null,
+  "kg": 3.3,
+  "adj": {
+   "h": 105,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 28,
+  "warr_ja": "日本での公式保証は確認できず。海外公式では通常使用の焼き付きも保証の対象",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "note_ja": "日本での公式販売は確認できず、Amazon に海外向けの型番の出品がある。",
+  "basis": "official",
+  "url": "https://www.samsung.com/au/monitors/gaming/odyssey-oled-g5-g50sf-27-inch-180hz-oled-qhd-ls27fg502sexxy/",
+  "sources": [
+   "https://www.samsung.com/au/monitors/gaming/odyssey-oled-g5-g50sf-27-inch-180hz-oled-qhd-ls27fg502sexxy/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g81sf-27",
+  "name": "Odyssey OLED G8 G81SF 27インチ",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G81SF 27",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI 99%",
+  "coat": "matte",
+  "body": {
+   "w": 611.7,
+   "h": [
+    554.2,
+    554.2
+   ],
+   "d": 263.5
+  },
+  "base_d_ja": null,
+  "kg": 6.9,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen1 ×2",
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 45,
+  "warr_ja": "日本での公式保証は確認できず。海外公式では通常使用の焼き付きも保証の対象",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": {
+   "yen": 208900,
+   "src": "楽天の並行輸入店(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": "日本での公式販売は確認できず、買えるのは韓国などからの並行輸入品。",
+  "basis": "official",
+  "url": "https://www.samsung.com/ie/monitors/gaming/odyssey-oled-g8-g81sf-27-inch-240hz-oled-uhd-ls27fg810suxxu/",
+  "sources": [
+   "https://www.samsung.com/ie/monitors/gaming/odyssey-oled-g8-g81sf-27-inch-240hz-oled-uhd-ls27fg810suxxu/",
+   "https://search.kakaku.com/odyssey%20samsung/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g81sf-32",
+  "name": "Odyssey OLED G8 G81SF 32インチ",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G81SF 32",
+  "size": 32,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 260,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI 99%",
+  "coat": "matte",
+  "body": {
+   "w": 719.7,
+   "h": [
+    584.6,
+    584.6
+   ],
+   "d": 263.5
+  },
+  "base_d_ja": null,
+  "kg": 8.4,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen1 ×2",
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 180,
+  "warr_ja": "日本での公式保証は確認できず。海外公式では通常使用の焼き付きも保証の対象",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": {
+   "yen": 236900,
+   "src": "楽天の並行輸入店(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": "日本での公式販売は確認できず、買えるのは韓国などからの並行輸入品。",
+  "basis": "official",
+  "url": "https://www.samsung.com/ph/monitors/gaming/odyssey-oled-g8-g81sf-32-inch-240hz-oled-uhd-ls32fg812sexxp/",
+  "sources": [
+   "https://www.samsung.com/ph/monitors/gaming/odyssey-oled-g8-g81sf-32-inch-240hz-oled-uhd-ls32fg812sexxp/",
+   "https://search.kakaku.com/odyssey%20samsung/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g60h",
+  "name": "Odyssey G6 G60H",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G60H",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 600,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1280,
+    720
+   ],
+   "hz": 1100,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "Extreme モード時"
+   }
+  ],
+  "blur": {
+   "name": "Odyssey Clear Motion",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10+ Gaming",
+  "nit": {
+   "sdr": 400,
+   "hdr": 450,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": null,
+  "body": {
+   "w": 614.1,
+   "h": [
+    517,
+    517
+   ],
+   "d": 250.2
+  },
+  "base_d_ja": null,
+  "kg": 5,
+  "adj": {
+   "h": 105,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen1 ×2",
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 78,
+  "warr_ja": "日本での公式保証は確認できず",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "note_ja": "海外では発売済みだが、日本での販売は確認できない。1100Hz は HD(1280×720)のときだけ。",
+  "basis": "official",
+  "url": "https://www.samsung.com/nz/monitors/gaming/odyssey-g6-g60h-27-inch-dual-mode-qhd-600hz-hd-1100hz-ls27hg602eexxy/",
+  "sources": [
+   "https://www.samsung.com/nz/monitors/gaming/odyssey-g6-g60h-27-inch-dual-mode-qhd-600hz-hd-1100hz-ls27hg602eexxy/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g60f",
+  "name": "Odyssey G6 G60F",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G60F",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 350,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "Extreme モード時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": null,
+  "body": {
+   "w": 613,
+   "h": [
+    552,
+    552
+   ],
+   "d": 263.5
+  },
+  "base_d_ja": null,
+  "kg": 6.4,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 43,
+  "warr_ja": "日本での公式保証は確認できず",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": {
+   "yen": 85676,
+   "src": "Amazon.co.jp(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": "日本の公式サイトにモニターの扱いがなく、国内の通販で買えるのは並行輸入品が中心。",
+  "basis": "official",
+  "url": "https://www.samsung.com/au/monitors/gaming/odyssey-g6-g60f-27-inch-350hz-qhd-ls27fg602eexxy/",
+  "sources": [
+   "https://www.samsung.com/au/monitors/gaming/odyssey-g6-g60f-27-inch-350hz-qhd-ls27fg602eexxy/",
+   "https://search.kakaku.com/odyssey%20samsung/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g70f",
+  "name": "Odyssey G7 G70F",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G70F",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 360,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10+ Gaming",
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": null,
+  "body": {
+   "w": 613,
+   "h": [
+    553.2,
+    553.2
+   ],
+   "d": 263.5
+  },
+  "base_d_ja": null,
+  "kg": 7.1,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen1 ×2",
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 48,
+  "warr_ja": "日本での公式保証は確認できず",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "note_ja": "日本での公式販売は確認できず、Amazon に海外向けの型番の出品がある。",
+  "basis": "official",
+  "url": "https://www.samsung.com/au/monitors/gaming/odyssey-g7-g70f-27-inch-dual-mode-4k-180hz-fhd-360hz-ls27fg702eexxy/",
+  "sources": [
+   "https://www.samsung.com/au/monitors/gaming/odyssey-g7-g70f-27-inch-dual-mode-4k-180hz-fhd-360hz-ls27fg702eexxy/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g40b",
+  "name": "Odyssey G4 G40B 25インチ",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G4 25",
+  "size": 25,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.2",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": null,
+  "body": {
+   "w": 558.5,
+   "h": [
+    552.9,
+    552.9
+   ],
+   "d": 244.8
+  },
+  "base_d_ja": null,
+  "kg": 4.5,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 18,
+  "warr_ja": "日本での公式保証は確認できず",
+  "release": 2022,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": "samsung-g40h",
+  "jp": "import",
+  "price": null,
+  "note_ja": "日本での公式販売は確認できず、Amazon に海外向けの型番の出品がある。",
+  "basis": "official",
+  "url": "https://www.samsung.com/uk/monitors/gaming/odyssey-g4-g40b-25-inch-ls25bg400euxxu/",
+  "sources": [
+   "https://www.samsung.com/uk/monitors/gaming/odyssey-g4-g40b-25-inch-ls25bg400euxxu/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g93sd",
+  "name": "Odyssey OLED G9 G93SD",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey OLED G9 G93SD",
+  "size": 49,
+  "ratio": "32:9",
+  "res": [
+   5120,
+   1440
+  ],
+  "curve": 1800,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "Micro HDMI 端子"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "HDR10+ Gaming",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI 99%",
+  "coat": "matte",
+  "body": {
+   "w": 1194.7,
+   "h": [
+    529.3,
+    529.3
+   ],
+   "d": 284.1
+  },
+  "base_d_ja": null,
+  "kg": 12.9,
+  "adj": {
+   "h": 120,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C(データのみ)",
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 61,
+  "warr_ja": "日本での公式保証は確認できず。海外公式では通常使用の焼き付きも保証の対象",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": {
+   "yen": 264990,
+   "src": "楽天の並行輸入店(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": "日本での公式販売は確認できず、買えるのは韓国などからの並行輸入品。",
+  "basis": "official",
+  "url": "https://www.samsung.com/uk/monitors/gaming/odyssey-oled-g9-g93sd-49-inch-dual-qhd-ls49dg934suxxu/",
+  "sources": [
+   "https://www.samsung.com/uk/monitors/gaming/odyssey-oled-g9-g93sd-49-inch-dual-qhd-ls49dg934suxxu/",
+   "https://search.kakaku.com/odyssey%20samsung/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g80sh-27",
+  "name": "Odyssey OLED G8 G80SH 27インチ",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G80SH 27",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR20",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "80Gbps"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "給電 98W"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "ピークは APL 3% 時"
+  },
+  "gamut": "DCI 99%",
+  "coat": "matte",
+  "body": {
+   "w": 611.7,
+   "h": [
+    563.6,
+    563.6
+   ],
+   "d": 263.9
+  },
+  "base_d_ja": null,
+  "kg": 6.5,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen1 ×2、USB-C 給電 98W",
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 220,
+  "warr_ja": "日本での公式保証は確認できず。海外公式では通常使用の焼き付きも保証の対象",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": {
+   "yen": 224900,
+   "src": "楽天の並行輸入店(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": "日本での公式販売は確認できず、買えるのは韓国などからの並行輸入品。",
+  "basis": "official",
+  "url": "https://www.samsung.com/au/monitors/gaming/odyssey-oled-g8-g80sh-27-inch-4k-uhd-240hz-ls27hg802sexxy/",
+  "sources": [
+   "https://www.samsung.com/au/monitors/gaming/odyssey-oled-g8-g80sh-27-inch-4k-uhd-240hz-ls27hg802sexxy/",
+   "https://search.kakaku.com/odyssey%20samsung/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g80sh-32",
+  "name": "Odyssey OLED G8 G80SH 32インチ",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G80SH 32",
+  "size": 32,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR20",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "給電 98W"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1000,
+   "ja": "ピークは APL 3% 時"
+  },
+  "gamut": "DCI 99%",
+  "coat": "matte",
+  "body": {
+   "w": 719.7,
+   "h": [
+    594.5,
+    594.5
+   ],
+   "d": 263.9
+  },
+  "base_d_ja": null,
+  "kg": 7.8,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen1 ×2、USB-C 給電 98W",
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 240,
+  "warr_ja": "日本での公式保証は確認できず。海外公式では通常使用の焼き付きも保証の対象",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": {
+   "yen": 276900,
+   "src": "楽天の並行輸入店(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": "日本での公式販売は確認できず、買えるのは韓国などからの並行輸入品。",
+  "basis": "official",
+  "url": "https://www.samsung.com/au/monitors/gaming/odyssey-oled-g8-g80sh-32-inch-4k-uhd-240hz-ls32hg802sexxy/",
+  "sources": [
+   "https://www.samsung.com/au/monitors/gaming/odyssey-oled-g8-g80sh-32-inch-4k-uhd-240hz-ls32hg802sexxy/",
+   "https://search.kakaku.com/odyssey%20samsung/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g85sd",
+  "name": "Odyssey OLED G8 G85SD 34インチ",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G85SD",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1800,
+  "hz": 175,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "HDR10+ Gaming",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI 99%",
+  "coat": "matte",
+  "body": {
+   "w": 813.6,
+   "h": [
+    522.3,
+    522.3
+   ],
+   "d": 192.8
+  },
+  "base_d_ja": null,
+  "kg": 7.5,
+  "adj": {
+   "h": 120,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.0 ×2",
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 45,
+  "warr_ja": "日本での公式保証は確認できず。海外公式では通常使用の焼き付きも保証の対象",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": {
+   "yen": 229990,
+   "src": "楽天の並行輸入店(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": "日本での公式販売は確認できず、買えるのは韓国などからの並行輸入品。",
+  "basis": "official",
+  "url": "https://www.samsung.com/au/monitors/gaming/odyssey-oled-g8-34-inch-oled-ultra-wqhd-ls34dg850sexxy/",
+  "sources": [
+   "https://www.samsung.com/au/monitors/gaming/odyssey-oled-g8-34-inch-oled-ultra-wqhd-ls34dg850sexxy/",
+   "https://search.kakaku.com/odyssey%20samsung/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g95nc",
+  "name": "Odyssey Neo G9 G95NC",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey Neo G9 57",
+  "size": 57,
+  "ratio": "32:9",
+  "res": [
+   7680,
+   2160
+  ],
+  "curve": 1000,
+  "hz": 240,
+  "hz_note": "PC 側に DP 2.1(UHBR13.5 以上)か HDMI 2.1(FRL 12Gbps)が必要",
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": null,
+  "miniled": 2392,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 3,
+    "hz": 240,
+    "res": null,
+    "ja": "PC 側が FRL 12Gbps 対応のとき"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 1000",
+  "nit": {
+   "sdr": 420,
+   "hdr": 1000,
+   "ja": null
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 1327.5,
+   "h": [
+    601,
+    601
+   ],
+   "d": 499.6
+  },
+  "base_d_ja": null,
+  "kg": 19,
+  "adj": {
+   "h": 120,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.0 ×2、KVM",
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 104,
+  "warr_ja": "日本での公式保証は確認できず",
+  "release": 2023,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": {
+   "yen": 399900,
+   "src": "楽天の並行輸入店(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": "日本での公式販売は確認できず、買えるのは韓国などからの並行輸入品。奥行きが約50cmあり、深い机が必要。",
+  "basis": "official",
+  "url": "https://www.samsung.com/au/monitors/gaming/odyssey-neo-g9-g95nc-57-inch-240hz-curved-dual-uhd-ls57cg952nexxy/",
+  "sources": [
+   "https://www.samsung.com/au/monitors/gaming/odyssey-neo-g9-g95nc-57-inch-240hz-curved-dual-uhd-ls57cg952nexxy/",
+   "https://search.kakaku.com/odyssey%20samsung/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g95c",
+  "name": "Odyssey G9 G95C",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G9 G95C",
+  "size": 49,
+  "ratio": "32:9",
+  "res": [
+   5120,
+   1440
+  ],
+  "curve": 1000,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "Extreme モード時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 1000",
+  "nit": {
+   "sdr": 450,
+   "hdr": 1000,
+   "ja": null
+  },
+  "gamut": "DCI 92%",
+  "coat": null,
+  "body": {
+   "w": 1148,
+   "h": [
+    569,
+    569
+   ],
+   "d": 422
+  },
+  "base_d_ja": null,
+  "kg": 15.6,
+  "adj": {
+   "h": 120,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.0 ×2",
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 180,
+  "warr_ja": "日本での公式保証は確認できず",
+  "release": 2023,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": {
+   "yen": 249900,
+   "src": "楽天の並行輸入店(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": "日本での公式販売は確認できず、買えるのは韓国などからの並行輸入品。",
+  "basis": "official",
+  "url": "https://www.samsung.com/us/monitors/gaming/odyssey-g9-g95c-49-inch-240hz-curved-dual-qhd-ls49cg954enxza/",
+  "sources": [
+   "https://www.samsung.com/us/monitors/gaming/odyssey-g9-g95c-49-inch-240hz-curved-dual-qhd-ls49cg954enxza/",
+   "https://search.kakaku.com/odyssey%20samsung/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g90xf",
+  "name": "Odyssey 3D G90XF",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey 3D G90XF",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 165,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10+ Gaming",
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": null,
+  "body": {
+   "w": 614.1,
+   "h": [
+    541.5,
+    541.5
+   ],
+   "d": 203.3
+  },
+  "base_d_ja": null,
+  "kg": 7.5,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.1 Gen1 ×2",
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)",
+   "裸眼3D(視線追跡)"
+  ],
+  "power_w": 49,
+  "warr_ja": "日本での公式保証は確認できず",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "note_ja": "海外では発売済みだが、日本での販売は確認できない。",
+  "basis": "official",
+  "url": "https://www.samsung.com/nz/monitors/gaming/odyssey-3d-g90xf-27-inch-165hz-uhd-ls27fg900xexxy/",
+  "sources": [
+   "https://www.samsung.com/nz/monitors/gaming/odyssey-3d-g90xf-27-inch-165hz-uhd-ls27fg900xexxy/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g40h",
+  "name": "Odyssey G4 G40H 25インチ",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G40H",
+  "size": 25,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 300,
+  "hz_note": "300Hz は DP のみ、HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "Extreme モード時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.2",
+    "n": 1,
+    "hz": 300,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": null,
+  "body": {
+   "w": 557.7,
+   "h": [
+    483.1,
+    483.1
+   ],
+   "d": 250.2
+  },
+  "base_d_ja": null,
+  "kg": 3.8,
+  "adj": {
+   "h": 105,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 30,
+  "warr_ja": "日本での公式保証は確認できず",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "note_ja": "海外では発売済みだが、日本での販売は確認できない。",
+  "basis": "official",
+  "url": "https://www.samsung.com/nz/monitors/gaming/odyssey-g4-g40h-25-inch-300hz-fhd-ls25hg400eexxy/",
+  "sources": [
+   "https://www.samsung.com/nz/monitors/gaming/odyssey-g4-g40h-25-inch-300hz-fhd-ls25hg400eexxy/",
+   "https://www.samsung.com/jp/"
+  ]
+ },
+ {
+  "id": "samsung-g30d",
+  "name": "Odyssey G3 G30D 24インチ",
+  "brand": "Samsung",
+  "q": "Samsung Odyssey G3 24",
+  "size": 24,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "MPRT",
+    "ja": "Extreme モード時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 95%",
+  "coat": null,
+  "body": {
+   "w": 544,
+   "h": [
+    498.7,
+    498.7
+   ],
+   "d": 234.2
+  },
+  "base_d_ja": null,
+  "kg": 3.9,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "照準の表示(Virtual AIM Point)"
+  ],
+  "power_w": 21,
+  "warr_ja": "日本での公式保証は確認できず",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "海外の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "import",
+  "price": null,
+  "note_ja": "日本での公式販売は確認できず、Amazon に海外向けの型番の出品がある。",
+  "basis": "official",
+  "url": "https://www.samsung.com/au/monitors/gaming/odyssey-g3-g30d-24-inch-180hz-freesync-ls24dg302eexxy/",
+  "sources": [
+   "https://www.samsung.com/au/monitors/gaming/odyssey-g3-g30d-24-inch-180hz-freesync-ls24dg302eexxy/",
+   "https://www.samsung.com/jp/"
+  ]
+ }
+]

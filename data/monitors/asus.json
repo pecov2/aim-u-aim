@@ -1,0 +1,4695 @@
+[
+ {
+  "id": "asus-pg248qp",
+  "name": "ROG Swift Pro PG248QP",
+  "brand": "ASUS",
+  "q": "ASUS PG248QP",
+  "size": 24.1,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 540,
+  "hz_note": "OC 時",
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": "Esports TN(E-TN)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.2,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "ULMB 2",
+   "ja": "最大リフレッシュレートのままでも使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 540,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": 400,
+   "ja": null
+  },
+  "gamut": "sRGB 125%",
+  "coat": "matte",
+  "body": {
+   "w": 557,
+   "h": [
+    502,
+    502
+   ],
+   "d": 255
+  },
+  "base_d_ja": "ツメを内側に閉じて設置面積を小さくできる",
+  "kg": 7.5,
+  "adj": {
+   "h": 110,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen 1 Type-A×2",
+  "extra": [
+   "Reflex Analyzer",
+   "暗い所を明るくする機能(Dark Boost)"
+  ],
+  "power_w": 21,
+  "warr_ja": "3年(本体・パネル。購入後12か月は輝点0個が基準)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 140220,
+   "src": "発売時の想定価格、2024年1月(エルミタージュ秋葉原)"
+  },
+  "note_ja": "540Hz は OC 設定で、公式は RTX 20 シリーズ以降と最新の Windows を求めている。",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/23-to-24-5-inches/rog-swift-pro-pg248qp/",
+  "sources": [
+   "https://rog.asus.com/jp/monitors/23-to-24-5-inches/rog-swift-pro-pg248qp/spec/",
+   "https://rog.asus.com/jp/monitors/23-to-24-5-inches/rog-swift-pro-pg248qp/",
+   "https://www.gdm.or.jp/pressrelease/2024/0119/522843",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/"
+  ]
+ },
+ {
+  "id": "asus-xg248qsg-ace",
+  "name": "ROG Strix XG248QSG Ace",
+  "brand": "ASUS",
+  "q": "ASUS XG248QSG",
+  "size": 24.1,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 610,
+  "hz_note": "OC 時",
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": "Super TN",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.7,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.1,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "ELMB 2 / ELMB Sync",
+   "ja": "強さは5段階"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 610,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 610,
+    "res": null,
+    "ja": "FRL"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 350,
+   "hdr": 400,
+   "ja": null
+  },
+  "gamut": "DCI-P3 90%",
+  "coat": "matte",
+  "body": {
+   "w": 557,
+   "h": [
+    514,
+    514
+   ],
+   "d": 188
+  },
+  "base_d_ja": null,
+  "kg": 5.6,
+  "adj": {
+   "h": 160,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 24,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 90727,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "610Hz には Windows 11 の2023年11月以降の版が必要で、古い版では 500Hz まで。",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/23-to-24-5-inches/rog-strix-xg248qsg-ace/",
+  "sources": [
+   "https://rog.asus.com/jp/monitors/23-to-24-5-inches/rog-strix-xg248qsg-ace/spec/",
+   "https://rog.asus.com/me-en/monitors/23-to-24-5-inches/rog-strix-xg248qsg-ace/spec/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=151558/",
+   "https://shop.tsukumo.co.jp/goods/4711636073066/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2",
+   "https://rog.asus.com/jp/monitors/23-to-24-5-inches/rog-strix-xg248qsg-ace/"
+  ]
+ },
+ {
+  "id": "asus-pg259qws-ace",
+  "name": "ROG Swift OLED PG259QWS Ace",
+  "brand": "ASUS",
+  "q": "ASUS PG259QWS",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 720,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "タンデム WOLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.02,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1a UHBR20",
+    "n": 1,
+    "hz": 720,
+    "res": null,
+    "ja": "80Gbps"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": "48Gbps"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "Dolby Vision 対応",
+  "nit": {
+   "sdr": 390,
+   "hdr": 1700,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99.5%",
+  "coat": "glossy",
+  "body": {
+   "w": 566,
+   "h": [
+    530,
+    530
+   ],
+   "d": 193
+  },
+  "base_d_ja": null,
+  "kg": 5.8,
+  "adj": {
+   "h": 155,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.2 Gen 1 Type-A×3",
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)",
+   "人が離れると黒画面にするセンサー"
+  ],
+  "power_w": 36,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年11月27日に国内発売(国内発表)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 194800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/us/monitors/23-to-24-5-inches/rog-swift-oled-pg259qws-ace/",
+  "sources": [
+   "https://rog.asus.com/us/monitors/23-to-24-5-inches/rog-swift-oled-pg259qws-ace/spec/",
+   "https://game.watch.impress.co.jp/docs/news/2158310.html",
+   "https://rog.asus.com/us/monitors/23-to-24-5-inches/rog-swift-oled-pg259qws-ace/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=160504/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2",
+   "https://www.gdm.or.jp/pressrelease/2026/0917/652698"
+  ]
+ },
+ {
+  "id": "asus-xg259qwpg-ace",
+  "name": "ROG Strix OLED XG259QWPG Ace",
+  "brand": "ASUS",
+  "q": "ASUS XG259QWPG",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 540,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "タンデム WOLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.02,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 540,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 540,
+    "res": null,
+    "ja": "48Gbps"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 390,
+   "hdr": 1700,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99.5%",
+  "coat": "glossy",
+  "body": {
+   "w": 565,
+   "h": [
+    521,
+    521
+   ],
+   "d": 188
+  },
+  "base_d_ja": null,
+  "kg": 5.1,
+  "adj": {
+   "h": 155,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen 1 Type-A×2",
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)",
+   "背景に合わせて色が変わる照準",
+   "人が離れると黒画面にするセンサー",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 25,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年11月27日に国内発売(国内発表)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 134820,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/monitors/23-to-24-5-inches/rog-strix-oled-xg259qwpg-ace/",
+  "sources": [
+   "https://rog.asus.com/monitors/23-to-24-5-inches/rog-strix-oled-xg259qwpg-ace/spec/",
+   "https://game.watch.impress.co.jp/docs/news/2158310.html",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=160504/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-xg259cs",
+  "name": "ROG Strix XG259CS",
+  "brand": "ASUS",
+  "q": "ASUS XG259CS",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "ELMB / ELMB Sync",
+   "ja": "ELMB Sync は VRR と同時に使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": "HBR2"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": "DP Alt、給電7.5W"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 110%",
+  "coat": "matte",
+  "body": {
+   "w": 558,
+   "h": [
+    492,
+    492
+   ],
+   "d": 218
+  },
+  "base_d_ja": null,
+  "kg": 5.9,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C は映像と7.5W給電",
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 20,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 30800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "販売店向けに末尾が -J、-P、-R の型番もある。",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/23-to-24-5-inches/rog-strix-xg259cs/",
+  "sources": [
+   "https://rog.asus.com/jp/monitors/23-to-24-5-inches/rog-strix-xg259cs/spec/",
+   "https://rog.asus.com/jp/monitors/23-to-24-5-inches-series/?items=12298",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-pg27aqdp",
+  "name": "ROG Swift OLED PG27AQDP",
+  "brand": "ASUS",
+  "q": "ASUS PG27AQDP",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 480,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "WOLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 480,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 480,
+    "res": null,
+    "ja": "FRL"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": null,
+   "hdr": 1300,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 605,
+   "h": [
+    548,
+    548
+   ],
+   "d": 274
+  },
+  "base_d_ja": null,
+  "kg": 6.2,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen 1 Type-A×2",
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)",
+   "背景に合わせて色が変わる照準",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 27,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "国内の販売店に在庫あり(価格.com、2026年12月)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 157320,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/monitors/27-to-31-5-inches/rog-swift-oled-pg27aqdp/",
+  "sources": [
+   "https://rog.asus.com/monitors/27-to-31-5-inches/rog-swift-oled-pg27aqdp/spec/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=144764/",
+   "https://kakaku.com/item/K0001655228/spec/"
+  ]
+ },
+ {
+  "id": "asus-pg27aqwp-w",
+  "name": "ROG Swift OLED PG27AQWP-W",
+  "brand": "ASUS",
+  "q": "ASUS PG27AQWP-W",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 540,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1280,
+    720
+   ],
+   "hz": 720,
+   "ja": "ホットキーで切り替え"
+  },
+  "panel": "OLED",
+  "panel_ja": "タンデム WOLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.02,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1a UHBR20",
+    "n": 1,
+    "hz": 540,
+    "res": null,
+    "ja": "80Gbps"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 540,
+    "res": null,
+    "ja": "48Gbps"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": null,
+   "hdr": 1500,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99.5%",
+  "coat": "glossy",
+  "body": {
+   "w": 606,
+   "h": [
+    548,
+    548
+   ],
+   "d": 274
+  },
+  "base_d_ja": null,
+  "kg": 7.04,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen 1 Type-A×3",
+  "extra": [
+   "24.5型相当の表示",
+   "暗い所を明るくする機能(Shadow Boost)",
+   "人が離れると黒画面にするセンサー",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 55,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 169920,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "720Hz は解像度を 1280×720 に落としたときだけ。",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-swift-oled-pg27aqwp-w/",
+  "sources": [
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-swift-oled-pg27aqwp-w/",
+   "https://rog.asus.com/monitors/27-to-31-5-inches/rog-swift-oled-pg27aqwp-w/spec/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=153168/"
+  ]
+ },
+ {
+  "id": "asus-xg27aqwmg",
+  "name": "ROG Strix OLED XG27AQWMG",
+  "brand": "ASUS",
+  "q": "ASUS XG27AQWMG",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "タンデム WOLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": "FRL"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": null,
+   "hdr": 1500,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99.5%",
+  "coat": "glossy",
+  "body": {
+   "w": 605,
+   "h": [
+    500,
+    500
+   ],
+   "d": 188
+  },
+  "base_d_ja": null,
+  "kg": 6.7,
+  "adj": {
+   "h": true,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen 1 Type-A×2",
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)",
+   "背景に合わせて色が変わる照準",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 26.8,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "国内の販売店に在庫あり(価格.com、2026年12月)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 116820,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqwmg/",
+  "sources": [
+   "https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqwmg/spec/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-xg27aqdmg",
+  "name": "ROG Strix OLED XG27AQDMG",
+  "brand": "ASUS",
+  "q": "ASUS XG27AQDMG",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "WOLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": null,
+   "hdr": 1300,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "glossy",
+  "body": {
+   "w": 605,
+   "h": [
+    508,
+    508
+   ],
+   "d": 219
+  },
+  "base_d_ja": null,
+  "kg": 6.7,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen 1 Type-A×2",
+  "extra": [
+   "24.5型相当の表示",
+   "暗い所を明るくする機能(Shadow Boost)",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 25,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": "asus-xg27aqdmgr",
+  "jp": "official",
+  "price": {
+   "yen": 99800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "HDMI が 2.1 になった改良型 XG27AQDMGR(Gen2)が 2026年10月に出ている。",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqdmg/",
+  "sources": [
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqdmg",
+   "https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqdmg/spec/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-xg27acdms",
+  "name": "ROG Strix OLED XG27ACDMS",
+  "brand": "ASUS",
+  "q": "ASUS XG27ACDMS",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": "FRL"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": "DP Alt、給電15W"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 609,
+   "h": [
+    449,
+    449
+   ],
+   "d": 188
+  },
+  "base_d_ja": null,
+  "kg": 6.1,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB-C は映像と15W給電",
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)",
+   "背景に合わせて色が変わる照準",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 28,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-oled-xg27acdms/",
+  "sources": [
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-oled-xg27acdms/spec/"
+  ]
+ },
+ {
+  "id": "asus-pg27ucwm",
+  "name": "ROG Swift OLED PG27UCWM",
+  "brand": "ASUS",
+  "q": "ASUS PG27UCWM",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 480,
+   "ja": "ホットキーで切り替え"
+  },
+  "panel": "OLED",
+  "panel_ja": "タンデム RGB OLED(RGB ストライプ配列)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1a UHBR20",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "80Gbps"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "48Gbps"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DP Alt、給電90W"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 / Dolby Vision 対応",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "glossy",
+  "body": {
+   "w": 606,
+   "h": [
+    548,
+    548
+   ],
+   "d": 256
+  },
+  "base_d_ja": null,
+  "kg": 8.1,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C 給電90W、USB 3.2 Gen 1 Type-A×3、KVM",
+  "extra": [
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 50,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年10月23日に国内発売(国内発表)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 205920,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/monitors/27-to-31-5-inches/rog-swift-oled-pg27ucwm/",
+  "sources": [
+   "https://rog.asus.com/eg-en/monitors/27-to-31-5-inches/rog-swift-oled-pg27ucwm/spec/",
+   "https://www.gamespark.jp/release/prtimes/20261021/322636.html",
+   "https://pc.watch.impress.co.jp/docs/news/2150175.html",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-xg27ucg",
+  "name": "ROG Strix XG27UCG",
+  "brand": "ASUS",
+  "q": "ASUS XG27UCG",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 320,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "ELMB / ELMB Sync",
+   "ja": "ELMB Sync は VRR と同時に使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 160,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt、給電15W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 350,
+   "hdr": 400,
+   "ja": null
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    510,
+    510
+   ],
+   "d": 219
+  },
+  "base_d_ja": null,
+  "kg": 6.6,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C は映像と15W給電",
+  "extra": [
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 30,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "国内の販売店に在庫あり(価格.com、2026年12月)",
+  "successor": null,
+  "jp": "retail",
+  "price": {
+   "yen": 79979,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "白い XG27UCG-W もある。",
+  "basis": "official",
+  "url": "https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-xg27ucg/",
+  "sources": [
+   "https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-xg27ucg/spec/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-xg27acmes",
+  "name": "ROG Strix XG27ACMES",
+  "brand": "ASUS",
+  "q": "ASUS XG27ACMES",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 255,
+  "hz_note": "OC 時",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "ELMB / ELMB Sync",
+   "ja": "ELMB Sync は VRR と同時に使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 255,
+    "res": null,
+    "ja": "HBR3"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 1,
+    "hz": 255,
+    "res": null,
+    "ja": "FRL"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 255,
+    "res": null,
+    "ja": "DP Alt、給電15W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 350,
+   "hdr": 400,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 97%",
+  "coat": "matte",
+  "body": {
+   "w": 614.8,
+   "h": [
+    503.4,
+    503.4
+   ],
+   "d": 188.7
+  },
+  "base_d_ja": null,
+  "kg": 5.96,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C は映像と15W給電",
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 21,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "日本公式サイトに載っているのは白の XG27ACMES-W。",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-xg27acmes-w/",
+  "sources": [
+   "https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-xg27acmes/spec/",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-xg27acmes-w/"
+  ]
+ },
+ {
+  "id": "asus-xg34wcdms",
+  "name": "ROG Strix OLED XG34WCDMS",
+  "brand": "ASUS",
+  "q": "ASUS XG34WCDMS",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1800,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "タンデム RGB QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 280,
+    "res": null,
+    "ja": "FRL"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": "DP Alt、給電15W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": null,
+   "hdr": 1300,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 812.8,
+   "h": [
+    545.3,
+    545.3
+   ],
+   "d": 180.4
+  },
+  "base_d_ja": null,
+  "kg": 7.4,
+  "adj": {
+   "h": 110,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C 給電15W、USB 3.2 Gen 1 Type-A×3",
+  "extra": null,
+  "power_w": 34,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年7月24日から国内販売(国内発表)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 152820,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "日本公式サイトでは XG34WCDMS-J の型番でも載っている。",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/32-to-34-inches/rog-strix-oled-xg34wcdms-j/",
+  "sources": [
+   "https://rog.asus.com/monitors/32-to-34-inches/rog-strix-oled-xg34wcdms/spec/",
+   "https://www.gamespark.jp/release/prtimes/20260722/301948.html",
+   "https://rog.asus.com/jp/monitors-group/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-pg34wcdn",
+  "name": "ROG Swift OLED PG34WCDN",
+  "brand": "ASUS",
+  "q": "ASUS PG34WCDN",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1800,
+  "hz": 360,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "タンデム RGB QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR20",
+    "n": 1,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 360,
+    "res": null,
+    "ja": "FRL"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 360,
+    "res": null,
+    "ja": "DP Alt、給電90W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": null,
+   "hdr": 1300,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 812.8,
+   "h": [
+    562.7,
+    562.7
+   ],
+   "d": 276.1
+  },
+  "base_d_ja": null,
+  "kg": 8.3,
+  "adj": {
+   "h": 110,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C 給電90W、USB 3.2 Gen 1 Type-A×3、KVM",
+  "extra": [
+   "人が離れると黒画面にするセンサー"
+  ],
+  "power_w": 85,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年8月14日に国内発売(国内発表)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 232920,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/nz/monitors/32-to-34-inches/rog-swift-oled-pg34wcdn/",
+  "sources": [
+   "https://rog.asus.com/nz/monitors/32-to-34-inches/rog-swift-oled-pg34wcdn/spec/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=158106/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-vg259qmrl5a",
+  "name": "TUF Gaming VG259QMRL5A",
+  "brand": "ASUS",
+  "q": "ASUS VG259QMRL5A",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 310,
+  "hz_note": "DP での OC 時。HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "ELMB / ELMB Sync",
+   "ja": "ELMB Sync は VRR と同時に使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 310,
+    "res": null,
+    "ja": "HBR2"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 559,
+   "h": [
+    528,
+    528
+   ],
+   "d": 208
+  },
+  "base_d_ja": null,
+  "kg": 4.9,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 16,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 39820,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "VG259QMRL5A-P は公式の数値が同じ別型番。",
+  "basis": "official",
+  "url": "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg259qmrl5a/",
+  "sources": [
+   "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg259qmrl5a-p/techspec/",
+   "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/filter?Series=TUF-Gaming",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=27",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-vg259q5a",
+  "name": "TUF Gaming VG259Q5A",
+  "brand": "ASUS",
+  "q": "ASUS VG259Q5A",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 200,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "ELMB",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 200,
+    "res": null,
+    "ja": "HBR2"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 559,
+   "h": [
+    401,
+    401
+   ],
+   "d": 174
+  },
+  "base_d_ja": null,
+  "kg": 3.4,
+  "adj": {
+   "h": false,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 15,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 16980,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "台は高さ調整なし。高さを変えたいなら調整できる VG259QL5A がある。",
+  "basis": "official",
+  "url": "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg259q5a/",
+  "sources": [
+   "https://www.asus.com/us/product-compare?ProductID=31129,32195&LevelId=Displays-Desktops-Monitors",
+   "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/filter?Series=TUF-Gaming",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=27",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-vg249qml5a",
+  "name": "TUF Gaming VG249QML5A",
+  "brand": "ASUS",
+  "q": "ASUS VG249QML5A",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "ELMB / ELMB Sync",
+   "ja": "ELMB Sync は VRR と同時に使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "HBR2"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 541,
+   "h": [
+    525,
+    525
+   ],
+   "d": 205
+  },
+  "base_d_ja": null,
+  "kg": 4.9,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 15,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 24120,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "高さ調整のない VG249QM5A、27型の VG279QML5A もある。",
+  "basis": "official",
+  "url": "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg249qml5a/",
+  "sources": [
+   "https://www.asus.com/us/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg249qml5a/techspec/",
+   "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/filter?Series=TUF-Gaming",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=27",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-vg27aql5a",
+  "name": "TUF Gaming VG27AQL5A",
+  "brand": "ASUS",
+  "q": "ASUS VG27AQL5A",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 210,
+  "hz_note": "DP での OC 時。HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "ELMB / ELMB Sync",
+   "ja": "ELMB Sync は VRR と同時に使える。公式は 85Hz 以上をすすめる"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 210,
+    "res": null,
+    "ja": "HBR2"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 350,
+   "hdr": 400,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 615,
+   "h": [
+    534,
+    534
+   ],
+   "d": 215
+  },
+  "base_d_ja": null,
+  "kg": 6.4,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-C はサービス用で映像は入らない",
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 20.8,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 39420,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "白い VG27AQL5A-W もある。",
+  "basis": "official",
+  "url": "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg27aql5a/",
+  "sources": [
+   "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg27aql5a/",
+   "https://www.asus.com/us/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg27aql5a/techspec/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=27",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-vg27aq5a",
+  "name": "TUF Gaming VG27AQ5A",
+  "brand": "ASUS",
+  "q": "ASUS VG27AQ5A",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 210,
+  "hz_note": "OC 時",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "ELMB / ELMB Sync",
+   "ja": "ELMB Sync は VRR と同時に使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 210,
+    "res": null,
+    "ja": "HBR2"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 130%",
+  "coat": "matte",
+  "body": {
+   "w": 615,
+   "h": [
+    455,
+    455
+   ],
+   "d": 214
+  },
+  "base_d_ja": null,
+  "kg": 5.0,
+  "adj": {
+   "h": false,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-C はサービス用で映像は入らない",
+  "extra": null,
+  "power_w": 20.8,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "台は傾きだけで高さを変えられない。",
+  "basis": "official",
+  "url": "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg27aq5a/",
+  "sources": [
+   "https://www.asus.com/us/product-compare?ProductID=31129,32195&LevelId=Displays-Desktops-Monitors",
+   "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/filter?Series=TUF-Gaming",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/"
+  ]
+ },
+ {
+  "id": "asus-vg34wql5a",
+  "name": "TUF Gaming VG34WQL5A",
+  "brand": "ASUS",
+  "q": "ASUS VG34WQL5A",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1500,
+  "hz": 200,
+  "hz_note": "HDMI は 120Hz まで",
+  "dual": {
+   "res": [
+    1720,
+    720
+   ],
+   "hz": 400,
+   "ja": "デュアルモード。HDMI では 360Hz まで"
+  },
+  "panel": "VA",
+  "panel_ja": "Fast VA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "ELMB / ELMB Sync",
+   "ja": "ELMB Sync は VRR と同時に使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 200,
+    "res": null,
+    "ja": "HBR3"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 120,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": 400,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 810,
+   "h": [
+    554,
+    554
+   ],
+   "d": 253
+  },
+  "base_d_ja": null,
+  "kg": 8.7,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2 Gen 1 Type-A×4",
+  "extra": [
+   "暗い所を明るくする機能",
+   "背景に合わせて色が変わる照準"
+  ],
+  "power_w": 25,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "400Hz は 1720×720 に落としたときだけ。販売店向けの VG34WQL5A-P もある。",
+  "basis": "official",
+  "url": "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg34wql5a/",
+  "sources": [
+   "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg34wql5a/",
+   "https://www.asus.com/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg34wql5a/techspec/",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/"
+  ]
+ },
+ {
+  "id": "asus-xg259cms",
+  "name": "ROG Strix XG259CMS",
+  "brand": "ASUS",
+  "q": "ASUS XG259CMS",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 310,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "ELMB / ELMB Sync",
+   "ja": "ELMB Sync は VRR と同時に使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 310,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 310,
+    "res": null,
+    "ja": "DP Alt、給電7.5W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 110%",
+  "coat": "matte",
+  "body": {
+   "w": 558,
+   "h": [
+    492,
+    492
+   ],
+   "d": 218
+  },
+  "base_d_ja": null,
+  "kg": 5.58,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C は映像と7.5W給電",
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 18.7,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 47800,
+   "src": "発売時の想定価格、2024年7月(エルミタージュ秋葉原)"
+  },
+  "note_ja": "国内では Amazon 専売として発売された。",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/23-to-24-5-inches/rog-strix-xg259cms/",
+  "sources": [
+   "https://rog.asus.com/jp/monitors/23-to-24-5-inches/rog-strix-xg259cms/spec/",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://gdm.or.jp/pressrelease/2024/0705/545961"
+  ]
+ },
+ {
+  "id": "asus-xg259qn",
+  "name": "ROG Strix XG259QN",
+  "brand": "ASUS",
+  "q": "ASUS XG259QN",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 380,
+  "hz_note": "DP での OC 時。HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "ELMB / ELMB Sync",
+   "ja": "ELMB Sync は VRR と同時に使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 380,
+    "res": null,
+    "ja": "HBR3"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": 400,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "sRGB 110%",
+  "coat": "matte",
+  "body": {
+   "w": 558,
+   "h": [
+    491,
+    491
+   ],
+   "d": 234
+  },
+  "base_d_ja": null,
+  "kg": 5.9,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen 1 Type-A×2",
+  "extra": null,
+  "power_w": 14.36,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "海外にはスタンドが違う後期型 XG259QNS もある。",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/23-to-24-5-inches/rog-strix-xg259qn/",
+  "sources": [
+   "https://rog.asus.com/jp/monitors/23-to-24-5-inches/rog-strix-xg259qn/",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://rog.asus.com/monitors/23-to-24-5-inches/rog-strix-xg259qn/spec/"
+  ]
+ },
+ {
+  "id": "asus-pg259qn",
+  "name": "ROG Swift 360Hz PG259QN",
+  "brand": "ASUS",
+  "q": "ASUS PG259QN",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 360,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 360,
+    "res": null,
+    "ja": "HBR3"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC",
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式FAQ"
+  },
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 400,
+   "hdr": 400,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": "matte",
+  "body": {
+   "w": 557,
+   "h": [
+    499,
+    499
+   ],
+   "d": 247
+  },
+  "base_d_ja": null,
+  "kg": 7.1,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen 1 Type-A×2",
+  "extra": [
+   "暗い所を明るくする機能(Dark Boost)"
+  ],
+  "power_w": 27,
+  "warr_ja": "3年(本体・パネル。購入後12か月は輝点0個が基準)",
+  "release": 2020,
+  "status": "unknown",
+  "status_ja": "現在も販売中かは確認できず",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/monitors/23-to-24-5-inches/rog-swift-360hz-pg259qn-model/",
+  "sources": [
+   "https://rog.asus.com/monitors/23-to-24-5-inches/rog-swift-360hz-pg259qn-model/spec/",
+   "https://www.asus.com/support/faq/1045097/",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://www.gdm.or.jp/pressrelease/2020/1204/372734"
+  ]
+ },
+ {
+  "id": "asus-xg27aqdpg",
+  "name": "ROG Strix OLED XG27AQDPG",
+  "brand": "ASUS",
+  "q": "ASUS XG27AQDPG",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 500,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED(第3世代)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 500,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 500,
+    "res": null,
+    "ja": "FRL"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1000,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 610.3,
+   "h": [
+    502.1,
+    502.1
+   ],
+   "d": 169.4
+  },
+  "base_d_ja": null,
+  "kg": 6.6,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.2 Gen 1 Type-A×2",
+  "extra": [
+   "24.5型相当の表示",
+   "人が離れると黒画面にするセンサー",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 65,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqdpg/",
+  "sources": [
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqdpg/",
+   "https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqdpg/spec/"
+  ]
+ },
+ {
+  "id": "asus-xg27aqdmgr",
+  "name": "ROG Strix OLED XG27AQDMG Gen2(XG27AQDMGR)",
+  "brand": "ASUS",
+  "q": "ASUS XG27AQDMGR",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "WOLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "FRL"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": null,
+   "hdr": 1300,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "glossy",
+  "body": {
+   "w": 605,
+   "h": [
+    500,
+    500
+   ],
+   "d": 188
+  },
+  "base_d_ja": null,
+  "kg": 6.6,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen 1 Type-A×2",
+  "extra": [
+   "人が離れると黒画面にするセンサー",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 26.8,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 80820,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqdmg-gen2-xg27aqdmgr/",
+  "sources": [
+   "https://store.asus.com/jp/90lm0cc0-b01111-rog-strix-oled-xg27aqdmg-gen2-xg27aqdmgr.html",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2",
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqdmg-gen2-xg27aqdmgr/spec/"
+  ]
+ },
+ {
+  "id": "asus-xg27aqdmes",
+  "name": "ROG Strix OLED XG27AQDMES",
+  "brand": "ASUS",
+  "q": "ASUS XG27AQDMES",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "FRL"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 200,
+   "hdr": 400,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 611,
+   "h": [
+    503,
+    503
+   ],
+   "d": 188
+  },
+  "base_d_ja": null,
+  "kg": 6.8,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "24.5型相当の表示",
+   "人が離れると黒画面にするセンサー",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 25,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 71820,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "OLED の中では公式の明るさが控えめ(通常200、HDR ピーク400 cd/m2)。",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqdmes/",
+  "sources": [
+   "https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqdmes/spec/",
+   "https://www.gamespark.jp/release/prtimes/20260722/301948.html",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2",
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqdmes/"
+  ]
+ },
+ {
+  "id": "asus-pg27ucdm",
+  "name": "ROG Swift OLED PG27UCDM",
+  "brand": "ASUS",
+  "q": "ASUS PG27UCDM",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "タンデム QD-OLED(第4世代)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1a UHBR20",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "80Gbps"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "48Gbps"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DP Alt、給電90W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400 / Dolby Vision",
+  "nit": {
+   "sdr": null,
+   "hdr": 1000,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 610.3,
+   "h": [
+    549.5,
+    549.5
+   ],
+   "d": 218.8
+  },
+  "base_d_ja": null,
+  "kg": 7.62,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C 給電90W、USB 3.2 Gen 1 Type-A×3、KVM",
+  "extra": [
+   "人が離れると黒画面にするセンサー",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 80,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 152820,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-swift-oled-pg27ucdm/",
+  "sources": [
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-swift-oled-pg27ucdm/",
+   "https://rog.asus.com/us/monitors/27-to-31-5-inches/rog-swift-oled-pg27ucdm/spec/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2",
+   "https://rog.asus.com/in/monitors/27-to-31-5-inches/rog-swift-oled-pg27ucdm/spec/"
+  ]
+ },
+ {
+  "id": "asus-xg27uqdms",
+  "name": "ROG Strix OLED XG27UQDMS",
+  "brand": "ASUS",
+  "q": "ASUS XG27UQDMS",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "タンデム QD-OLED(第4世代)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "FRL"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": null,
+   "hdr": 1000,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 611,
+   "h": [
+    503,
+    503
+   ],
+   "d": 169
+  },
+  "base_d_ja": null,
+  "kg": 6.1,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen 1 Type-A×2",
+  "extra": [
+   "24.5型相当の表示",
+   "人が離れると黒画面にするセンサー",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 42,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 159120,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "日本公式サイトでは XG27UQDMS-J の型番でも載っている。",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-oled-xg27uqdms-j/",
+  "sources": [
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-oled-xg27uqdms-j/",
+   "https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-oled-xg27uqdms/spec/",
+   "https://pc.watch.impress.co.jp/docs/news/2150175.html",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-xg27aqngv",
+  "name": "ROG Strix Pulsar XG27AQNGV",
+  "brand": "ASUS",
+  "q": "ASUS XG27AQNGV",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 360,
+  "hz_note": "HDMI は 120Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Ultrafast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "G-SYNC Pulsar",
+   "ja": "VRR と同時に使えるバックライト点滅"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 360,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 120,
+    "res": null,
+    "ja": "FRL"
+   }
+  ],
+  "vrr": [
+   "G-SYNC",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 400,
+   "hdr": 500,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 90%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    503,
+    503
+   ],
+   "d": 188
+  },
+  "base_d_ja": null,
+  "kg": 6.5,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen 1 Type-A×3",
+  "extra": [
+   "25型相当(2368×1332)に縮める表示",
+   "周りの明るさで画面を自動調整"
+  ],
+  "power_w": 38,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 111420,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "360Hz は DisplayPort のみ。HDMI は公式仕様で 120Hz まで。",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-pulsar-xg27aqngv/",
+  "sources": [
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-pulsar-xg27aqngv/spec/",
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-pulsar-xg27aqngv/",
+   "https://www.gdm.or.jp/pressrelease/2026/0227/624671",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-pg27aqn",
+  "name": "ROG Swift 360Hz PG27AQN",
+  "brand": "ASUS",
+  "q": "ASUS PG27AQN",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 360,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "ULMB 2",
+   "ja": "最大リフレッシュレートのままでも使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 360,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 3,
+    "hz": null,
+    "res": null,
+    "ja": "公式表は最大240Hz(解像度の記載なし)"
+   }
+  ],
+  "vrr": [
+   "G-SYNC",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 600",
+  "nit": {
+   "sdr": 400,
+   "hdr": 600,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 98%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    508,
+    508
+   ],
+   "d": 255
+  },
+  "base_d_ja": null,
+  "kg": 8.4,
+  "adj": {
+   "h": 100,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB 3.2 Gen 1 Type-A×2",
+  "extra": [
+   "Reflex Analyzer",
+   "暗い所を明るくする機能(Dark Boost)"
+  ],
+  "power_w": 42,
+  "warr_ja": "3年(本体・パネル。購入後12か月は輝点0個が基準)",
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": "現在も販売中かは確認できず",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 178920,
+   "src": "発売時の想定価格、2023年2月(エルミタージュ秋葉原)"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-swift-360hz-pg27aqn-model/",
+  "sources": [
+   "https://rog.asus.com/latin/monitors/27-to-31-5-inches/rog-swift-360hz-pg27aqn-model/spec/",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-swift-360hz-pg27aqn-model/",
+   "https://www.gdm.or.jp/pressrelease/2023/0203/475544"
+  ]
+ },
+ {
+  "id": "asus-xg27acsr",
+  "name": "ROG Strix XG27ACS Gen2(XG27ACSR)",
+  "brand": "ASUS",
+  "q": "ASUS XG27ACS",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 220,
+  "hz_note": "OC 時",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "ELMB / ELMB Sync",
+   "ja": "ELMB Sync は VRR と同時に使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "FRL"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt、給電15W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 350,
+   "hdr": 500,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 97%",
+  "coat": "matte",
+  "body": {
+   "w": 614.8,
+   "h": [
+    503.4,
+    503.4
+   ],
+   "d": 188.7
+  },
+  "base_d_ja": null,
+  "kg": 5.94,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C は映像と15W給電",
+  "extra": [
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 19,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "旧型の XG27ACS も店に残っているので、型番の末尾 R を確かめる。",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-xg27acs-gen2-xg27acsr/",
+  "sources": [
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-xg27acs-gen2-xg27acsr/spec/",
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-xg27acs-gen2-xg27acsr/",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/"
+  ]
+ },
+ {
+  "id": "asus-xg27ucs",
+  "name": "ROG Strix XG27UCS",
+  "brand": "ASUS",
+  "q": "ASUS XG27UCS",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "ELMB Sync",
+   "ja": "VRR と同時に使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 160,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 1,
+    "hz": 160,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 160,
+    "res": null,
+    "ja": "DP Alt、給電15W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 400,
+   "hdr": 450,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 615,
+   "h": [
+    513,
+    513
+   ],
+   "d": 219
+  },
+  "base_d_ja": null,
+  "kg": 6.57,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C は映像と15W給電",
+  "extra": null,
+  "power_w": 26,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "国内の販売店に在庫あり(価格.com、2026年12月)",
+  "successor": null,
+  "jp": "retail",
+  "price": {
+   "yen": 75078,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-xg27ucs/",
+  "sources": [
+   "https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-xg27ucs/spec/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-pg32ucdm",
+  "name": "ROG Swift OLED PG32UCDM",
+  "brand": "ASUS",
+  "q": "ASUS PG32UCDM",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED(第3世代)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "FRL"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DP Alt、給電90W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": null,
+   "2160": 120,
+   "vrr": true,
+   "ja": "公式ページに「ゲーム機で 4K/120Hz・VRR」とある(PS5 の名指しではない)"
+  },
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": null,
+   "hdr": 1000,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 718,
+   "h": [
+    579,
+    579
+   ],
+   "d": 274
+  },
+  "base_d_ja": null,
+  "kg": 8.8,
+  "adj": {
+   "h": true,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB-C 給電90W、USB 3.2 Gen 1 Type-A×3、KVM",
+  "extra": null,
+  "power_w": 42,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": "asus-pg32ucdm3",
+  "jp": "official",
+  "price": {
+   "yen": 196920,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "DP 2.1 の新型 PG32UCDM3(Gen3)が2026年に出た。高さ調整は公式ページで110mm、公式仕様表で80mm と分かれる。",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucdm/",
+  "sources": [
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucdm",
+   "https://rog.asus.com/us/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucdm/spec/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-pg32ucdm3",
+  "name": "ROG Swift OLED PG32UCDM Gen3(PG32UCDM3)",
+  "brand": "ASUS",
+  "q": "ASUS PG32UCDM3",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "タンデム QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "FRL"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DP Alt、給電90W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": null,
+   "hdr": 1000,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 718,
+   "h": [
+    531,
+    531
+   ],
+   "d": 276
+  },
+  "base_d_ja": null,
+  "kg": 8.7,
+  "adj": {
+   "h": 80,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C 給電90W、USB 3.2 Gen 1 Type-A×3",
+  "extra": null,
+  "power_w": 42,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "国内の販売店に在庫あり(価格.com、2026年12月)",
+  "successor": null,
+  "jp": "retail",
+  "price": {
+   "yen": 214920,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucdm-gen3-pg32ucdm3/",
+  "sources": [
+   "https://rog.asus.com/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucdm-gen3-pg32ucdm3/spec/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-pg32ucwm",
+  "name": "ROG Swift OLED PG32UCWM",
+  "brand": "ASUS",
+  "q": "ASUS PG32UCWM",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 480,
+   "ja": "ホットキーで切り替え"
+  },
+  "panel": "OLED",
+  "panel_ja": "タンデム RGB OLED(RGB ストライプ配列)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1a UHBR20",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "80Gbps"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "48Gbps"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DP Alt、給電90W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": null,
+   "hdr": 1000,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "glossy",
+  "body": {
+   "w": 714.5,
+   "h": [
+    594.3,
+    594.3
+   ],
+   "d": 276
+  },
+  "base_d_ja": null,
+  "kg": 9.0,
+  "adj": {
+   "h": 80,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C 給電90W、USB 3.2 Gen 1 Type-A×3、KVM",
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)",
+   "背景に合わせて色が変わる照準",
+   "人が離れると黒画面にするセンサー",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 55,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年10月23日に国内発売(国内発表)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 232920,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucwm/",
+  "sources": [
+   "https://rog.asus.com/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucwm/spec/",
+   "https://www.gamespark.jp/release/prtimes/20261021/322636.html",
+   "https://pc.watch.impress.co.jp/docs/news/2150175.html",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-pg32ucdp",
+  "name": "ROG Swift OLED PG32UCDP",
+  "brand": "ASUS",
+  "q": "ASUS PG32UCDP",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 480,
+   "ja": "デュアルモード"
+  },
+  "panel": "OLED",
+  "panel_ja": "WOLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "FRL"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DP Alt、給電90W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible",
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": null,
+   "2160": 120,
+   "vrr": true,
+   "ja": "公式ページ"
+  },
+  "hdr": "DisplayHDR True Black 400",
+  "nit": null,
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 714,
+   "h": [
+    579,
+    579
+   ],
+   "d": 274
+  },
+  "base_d_ja": null,
+  "kg": 7.3,
+  "adj": {
+   "h": 80,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB-C 給電90W、USB 3.2 Gen 1 Type-A×3",
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)"
+  ],
+  "power_w": 44,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "国内の販売店に在庫あり(価格.com、2026年12月)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 184645,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucdp/",
+  "sources": [
+   "https://rog.asus.com/us/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucdp/spec/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2",
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucdp/"
+  ]
+ },
+ {
+  "id": "asus-xg32ucwg",
+  "name": "ROG Strix OLED XG32UCWG",
+  "brand": "ASUS",
+  "q": "ASUS XG32UCWG",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 165,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 330,
+   "ja": "ホットキーで切り替え"
+  },
+  "panel": "OLED",
+  "panel_ja": "WOLED(第3世代)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 165,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 165,
+    "res": null,
+    "ja": "FRL"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 165,
+    "res": null,
+    "ja": "DP Alt、給電15W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": null,
+   "hdr": 1300,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "glossy",
+  "body": {
+   "w": 714,
+   "h": [
+    561,
+    561
+   ],
+   "d": 188
+  },
+  "base_d_ja": null,
+  "kg": 6.6,
+  "adj": {
+   "h": true,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C 給電15W、USB 3.2 Gen 1 Type-A×3",
+  "extra": [
+   "人が離れると黒画面にするセンサー",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 44,
+  "warr_ja": "3年(パネル焼き付き含む)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 151910,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "スタンドの高さ調整は公式仕様表で110mm、日本の製品ページで80mm と分かれる。",
+  "basis": "official",
+  "url": "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-oled-xg32ucwg/",
+  "sources": [
+   "https://rog.asus.com/jp/monitors/27-to-31-5-inches/rog-strix-oled-xg32ucwg/",
+   "https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-oled-xg32ucwg/spec/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=17",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-pg34wcdm",
+  "name": "ROG Swift OLED PG34WCDM",
+  "brand": "ASUS",
+  "q": "ASUS PG34WCDM",
+  "size": 33.94,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 800,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "WOLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "FRL"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DP Alt、給電90W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": null,
+   "hdr": 1300,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 786,
+   "h": [
+    551,
+    551
+   ],
+   "d": 293
+  },
+  "base_d_ja": null,
+  "kg": 8.4,
+  "adj": {
+   "h": 110,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C 給電90W、USB 3.2 Gen 1×2、USB 2.0×1、KVM",
+  "extra": [
+   "人が離れると黒画面にするセンサー",
+   "1/4インチ三脚穴"
+  ],
+  "power_w": 31,
+  "warr_ja": "2年(本体・パネル。公式グローバル仕様では焼き付き含む)",
+  "release": 2024,
+  "status": "unknown",
+  "status_ja": "現在も販売中かは確認できず",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 197820,
+   "src": "発売時の想定価格、2024年7月(エルミタージュ秋葉原)"
+  },
+  "note_ja": "800R の強い曲面。保証は2年で、ほかの ASUS OLED の3年より短い。",
+  "basis": "official",
+  "url": "https://rog.asus.com/monitors/32-to-34-inches/rog-swift-oled-pg34wcdm/",
+  "sources": [
+   "https://rog.asus.com/monitors/32-to-34-inches/rog-swift-oled-pg34wcdm/spec/",
+   "https://www.asus.com/support/faq/1051914/",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://www.gdm.or.jp/pressrelease/2024/0724/548136"
+  ]
+ },
+ {
+  "id": "asus-pg39wcdm",
+  "name": "ROG Swift OLED PG39WCDM",
+  "brand": "ASUS",
+  "q": "ASUS PG39WCDM",
+  "size": 39,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 800,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "WOLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Extreme Low Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "FRL"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DP Alt、給電90W"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": null,
+   "hdr": 1300,
+   "ja": "HDR はピーク時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 890,
+   "h": [
+    575,
+    575
+   ],
+   "d": 318
+  },
+  "base_d_ja": null,
+  "kg": 9.61,
+  "adj": {
+   "h": 80,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C 給電90W、USB 3.2 Gen 1×2、USB 2.0×2",
+  "extra": null,
+  "power_w": 35,
+  "warr_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": null,
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "note_ja": "日本の公式ページと国内発売の発表は見つからなかった。",
+  "basis": "official",
+  "url": "https://rog.asus.com/monitors/above-34-inches/rog-swift-oled-pg39wcdm/",
+  "sources": [
+   "https://rog.asus.com/monitors/above-34-inches/rog-swift-oled-pg39wcdm/spec/"
+  ]
+ },
+ {
+  "id": "asus-vg259qm",
+  "name": "TUF Gaming VG259QM",
+  "brand": "ASUS",
+  "q": "ASUS VG259QM",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": "DP での OC 時。HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "ELMB / ELMB Sync",
+   "ja": "ELMB Sync は VRR と同時に使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.2",
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": 400,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 563,
+   "h": [
+    486,
+    486
+   ],
+   "d": 212
+  },
+  "base_d_ja": null,
+  "kg": 5.1,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)"
+  ],
+  "power_w": 20,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": null,
+  "status": "current",
+  "status_ja": "国内の販売店に在庫あり(価格.com、2026年12月)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 43920,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.asus.com/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg259qm/",
+  "sources": [
+   "https://www.asus.com/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg259qm/techspec/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=27",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-vg249q3a",
+  "name": "TUF Gaming VG249Q3A",
+  "brand": "ASUS",
+  "q": "ASUS VG249Q3A",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "ELMB",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.2",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 541,
+   "h": [
+    394,
+    394
+   ],
+   "d": 174
+  },
+  "base_d_ja": null,
+  "kg": 3.5,
+  "adj": {
+   "h": false,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)"
+  ],
+  "power_w": 18,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": 2023,
+  "status": "current",
+  "status_ja": "国内の販売店に在庫あり(価格.com、2026年12月)",
+  "successor": null,
+  "jp": "retail",
+  "price": {
+   "yen": 27800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "台は傾きだけで高さを変えられない。高さ調整つきは VG249QL3A。",
+  "basis": "official",
+  "url": "https://www.asus.com/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg249q3a/",
+  "sources": [
+   "https://www.asus.com/us/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg249q3a/techspec/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=27",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2"
+  ]
+ },
+ {
+  "id": "asus-vg27aqe5a",
+  "name": "TUF Gaming VG27AQE5A",
+  "brand": "ASUS",
+  "q": "ASUS VG27AQE5A",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 165,
+  "hz_note": "DP での OC 時。HDMI は 150Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.3,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "ELMB",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 165,
+    "res": null,
+    "ja": "HBR2"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 150,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 120%",
+  "coat": "matte",
+  "body": null,
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Shadow Boost)",
+   "背景に合わせて色が変わる照準"
+  ],
+  "power_w": null,
+  "warr_ja": "3年(本体・パネル・バックライト)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 23800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "日本公式ページは高さ調整130mm つき。海外の同じ型番は傾きだけの台で仕様が違う。",
+  "basis": "official",
+  "url": "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg27aqe5a/",
+  "sources": [
+   "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg27aqe5a/",
+   "https://www.asus.com/jp/displays-desktops/monitors/tuf-gaming/filter?Series=TUF-Gaming",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_se=27",
+   "https://www.asus.com/jp/supportonly/pg49wcd/helpdesk_warranty/",
+   "https://support.kakaku.com/%E8%A1%A8%E7%A4%BA%E4%BE%A1%E6%A0%BC%E3%81%AF%E7%A8%8E%E8%BE%BC%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F-684157a13963aa4da02f8fe2",
+   "https://www.asus.com/us/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg27aqe5a/techspec/"
+  ]
+ }
+]

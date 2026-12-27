@@ -1,0 +1,1819 @@
+[
+ {
+  "id": "alienware-aw2525hm",
+  "name": "Alienware 25 AW2525HM",
+  "brand": "Alienware",
+  "q": "Alienware AW2525HM",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 320,
+  "hz_note": "HDMI は 255Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 255,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 入力対応(規格名の記載なし)",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 555.59,
+   "h": [
+    390.73,
+    500.73
+   ],
+   "d": 206
+  },
+  "base_d_ja": null,
+  "kg": 6.07,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USBハブ(5Gbps の Type-A ×2)",
+  "extra": [
+   "引き出し式ヘッドセットハンガー"
+  ],
+  "power_w": 18.1,
+  "warr_ja": "3年(先出し交換)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "デル日本の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 33980,
+   "src": "デル公式、2026年11月"
+  },
+  "note_ja": "320Hz は DisplayPort でつないだときだけ。HDMI では 255Hz までになる。",
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-25-320hz%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0-%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-aw2525hm/aw2525hm_monitor/-",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-25-320hz%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0-%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-aw2525hm/aw2525hm_monitor/-"
+  ]
+ },
+ {
+  "id": "alienware-aw2726dl",
+  "name": "Alienware 27 AW2726DL",
+  "brand": "Alienware",
+  "q": "Alienware AW2726DL",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "エクストリーム設定"
+   },
+   {
+    "ms": 2,
+    "t": "GtG",
+    "ja": "超高速設定"
+   },
+   {
+    "ms": 4,
+    "t": "GtG",
+    "ja": "高速設定"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": "FRL"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 93%",
+  "coat": "matte",
+  "body": {
+   "w": 613.5,
+   "h": [
+    381.06,
+    511.06
+   ],
+   "d": 214.7
+  },
+  "base_d_ja": null,
+  "kg": 5.01,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "なし",
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "3年(先出し交換)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "デル日本の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 32980,
+   "src": "デル公式、2026年11月"
+  },
+  "note_ja": "USB ハブはなく、映像端子も DisplayPort と HDMI が1つずつ。",
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-27-280hz%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0-%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-aw2726dl/aw2726dl/-",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-27-280hz%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0-%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-aw2726dl/aw2726dl/-"
+  ]
+ },
+ {
+  "id": "alienware-aw2726dm",
+  "name": "Alienware 27 AW2726DM",
+  "brand": "Alienware",
+  "q": "Alienware AW2726DM",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": "HDMI は 120Hz まで",
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 120,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応(規格名の記載なし)",
+  "nit": {
+   "sdr": 200,
+   "hdr": 400,
+   "ja": "公式表記は標準 / ピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 609.31,
+   "h": [
+    393.32,
+    523.32
+   ],
+   "d": 233.4
+  },
+  "base_d_ja": null,
+  "kg": 5.9,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "なし",
+  "extra": null,
+  "power_w": 21,
+  "warr_ja": "3年(先出し交換・焼き付き含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "デル日本の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 64980,
+   "src": "デル公式、2026年12月"
+  },
+  "note_ja": "240Hz は DisplayPort だけで、HDMI は WQHD で 120Hz まで。USB ハブもない。",
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-27-240hz-qd-oled-gaming-monitor-aw2726dm/aw2726dm/-",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-27-240hz-qd-oled-gaming-monitor-aw2726dm/aw2726dm/-",
+   "https://www.gdm.or.jp/pressrelease/2026/0323/627747"
+  ]
+ },
+ {
+  "id": "alienware-aw2725d",
+  "name": "Alienware 27 AW2725D",
+  "brand": "Alienware",
+  "q": "Alienware AW2725D",
+  "size": 26.7,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 280,
+    "res": null,
+    "ja": "FRL"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": null,
+   "hdr": 1000,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99.3%",
+  "coat": null,
+  "body": {
+   "w": 609.51,
+   "h": [
+    406.41,
+    516.41
+   ],
+   "d": 206
+  },
+  "base_d_ja": null,
+  "kg": 6.35,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USBハブ(Type-A ×1、USB-C ×1 は 15W 給電・データのみ)",
+  "extra": null,
+  "power_w": 25.3,
+  "warr_ja": "3年(先出し交換・焼き付き含む)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "デル日本の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 79799,
+   "src": "デル公式のセール価格、2026年12月"
+  },
+  "note_ja": "USB-C は周辺機器用で、映像の入力はできない。",
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-27-280hz-qdoled-gaming-monitor-aw2725d/aw2725d_monitor/-",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-27-280hz-qdoled-gaming-monitor-aw2725d/aw2725d_monitor/-"
+  ]
+ },
+ {
+  "id": "alienware-aw2725df",
+  "name": "Alienware 27 AW2725DF",
+  "brand": "Alienware",
+  "q": "Alienware AW2725DF",
+  "size": 26.7,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 360,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 1,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR はピーク。True Black 400 モードは 400"
+  },
+  "gamut": "DCI-P3 99.3%",
+  "coat": null,
+  "body": {
+   "w": 609.11,
+   "h": [
+    406.2,
+    516.2
+   ],
+   "d": 243.69
+  },
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USBハブ(Type-A ×3、USB-C ×1 は充電対応)",
+  "extra": null,
+  "power_w": 27.6,
+  "warr_ja": "3年(先出し交換・焼き付き含む)",
+  "release": 2024,
+  "status": "ended",
+  "status_ja": "デル日本の公式ページに販売終了の表示、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 69979,
+   "src": "デル公式、販売終了前の最終表示"
+  },
+  "note_ja": "デル公式では販売終了。360Hz は DisplayPort だけで、HDMI は 144Hz まで。",
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/alienware-27-360hz-qd-oled-%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-aw2725df/apd/210-blqj/",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/alienware-27-360hz-qd-oled-%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-aw2725df/apd/210-blqj/"
+  ]
+ },
+ {
+  "id": "alienware-aw2725q",
+  "name": "Alienware 27 4K AW2725Q",
+  "brand": "Alienware",
+  "q": "Alienware AW2725Q",
+  "size": 26.7,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "FRL。1つは eARC 対応"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400 / Dolby Vision",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "公式は 250 と 1000 を併記"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 609.51,
+   "h": [
+    406.01,
+    516.01
+   ],
+   "d": 210
+  },
+  "base_d_ja": null,
+  "kg": 6.79,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USBハブ(Type-A ×3、USB-C ×1 は 15W 給電)",
+  "extra": null,
+  "power_w": 39.4,
+  "warr_ja": "3年(先出し交換・焼き付き含む)",
+  "release": 2025,
+  "status": "ended",
+  "status_ja": "デル日本の公式ページに販売終了の表示、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 104979,
+   "src": "デル公式、販売終了前の最終表示"
+  },
+  "note_ja": "デル日本の公式ストアでは販売終了。",
+  "basis": "official",
+  "url": "https://dell.com/ja-jp/shop/accessories/apd/210-bqfk",
+  "sources": [
+   "https://dell.com/ja-jp/shop/accessories/apd/210-bqfk",
+   "https://www.dell.com/ja-jp/blog/alienware-monitor-backpack/"
+  ]
+ },
+ {
+  "id": "alienware-aw3225qf",
+  "name": "Alienware 32 4K AW3225QF",
+  "brand": "Alienware",
+  "q": "Alienware AW3225QF",
+  "size": 31.6,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 1700,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "FRL。1つは eARC 対応"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400 / Dolby Vision",
+  "nit": {
+   "sdr": null,
+   "hdr": 1000,
+   "ja": "公式は 1000 のみ記載"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 715.56,
+   "h": [
+    472.77,
+    582.77
+   ],
+   "d": 305.72
+  },
+  "base_d_ja": null,
+  "kg": 9.35,
+  "adj": {
+   "h": 110,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USBハブ(Type-A と USB-C、充電対応)",
+  "extra": null,
+  "power_w": 42.5,
+  "warr_ja": "3年(先出し交換・焼き付き含む)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "デル日本の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 143700,
+   "src": "デル公式、2026年12月"
+  },
+  "note_ja": "4K の 16:9 だが画面は 1700R の曲面。スタンドの奥行きが約31cmある。",
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/computer-monitors/apd/alienware-32-4k-qd-oled-gaming-monitor/aw3225qf_monitor/-",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/computer-monitors/apd/alienware-32-4k-qd-oled-gaming-monitor/aw3225qf_monitor/-"
+  ]
+ },
+ {
+  "id": "alienware-aw3226dm",
+  "name": "Alienware 32 AW3226DM",
+  "brand": "Alienware",
+  "q": "Alienware AW3226DM",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 1500,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "VA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "エクストリーム設定"
+   },
+   {
+    "ms": 2,
+    "t": "GtG",
+    "ja": "超高速設定"
+   },
+   {
+    "ms": 4,
+    "t": "GtG",
+    "ja": "高速設定"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "FRL・DSC"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400 / Dolby Vision",
+  "nit": {
+   "sdr": 400,
+   "hdr": 450,
+   "ja": "公式表記は標準 / ピーク"
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 707.42,
+   "h": [
+    473.75,
+    583.33
+   ],
+   "d": 232
+  },
+  "base_d_ja": null,
+  "kg": 9.63,
+  "adj": {
+   "h": 110,
+   "pivot": false,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "Type-A ×1、USB-C ×1(15W 給電)",
+  "extra": null,
+  "power_w": 33,
+  "warr_ja": "3年(先出し交換)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "デル日本の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 49979,
+   "src": "デル公式、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-32-240hz-gaming-monitor-aw3226dm/aw3226dm/-",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-32-240hz-gaming-monitor-aw3226dm/aw3226dm/-",
+   "https://pc.watch.impress.co.jp/docs/news/2123932.html"
+  ]
+ },
+ {
+  "id": "alienware-aw3426dwm",
+  "name": "Alienware 34 AW3426DWM",
+  "brand": "Alienware",
+  "q": "Alienware AW3426DWM",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1500,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "VA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "エクストリーム設定"
+   },
+   {
+    "ms": 2,
+    "t": "GtG",
+    "ja": "超高速設定"
+   },
+   {
+    "ms": 4,
+    "t": "GtG",
+    "ja": "高速設定"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400 / Dolby Vision",
+  "nit": {
+   "sdr": 400,
+   "hdr": 450,
+   "ja": "公式表記は標準 / ピーク"
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 805.45,
+   "h": [
+    444.69,
+    554.69
+   ],
+   "d": 232
+  },
+  "base_d_ja": null,
+  "kg": 9.76,
+  "adj": {
+   "h": 110,
+   "pivot": false,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "Type-A ×1、USB-C ×1(15W 給電)",
+  "extra": null,
+  "power_w": 32,
+  "warr_ja": "3年(先出し交換)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "デル日本の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 53980,
+   "src": "デル公式の割引価格、2026年10月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-34-240hz-gaming-monitor-aw3426dwm/aw3426dwm/-",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-34-240hz-gaming-monitor-aw3426dwm/aw3426dwm/-",
+   "https://pc.watch.impress.co.jp/docs/news/2123932.html"
+  ]
+ },
+ {
+  "id": "alienware-aw3426dw",
+  "name": "Alienware 34 AW3426DW",
+  "brand": "Alienware",
+  "q": "Alienware AW3426DW",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1800,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED(ペンタタンデム)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": "エクストリーム設定"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 280,
+    "res": null,
+    "ja": "FRL"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500 / Dolby Vision",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1300,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 814.15,
+   "h": [
+    445.08,
+    555.08
+   ],
+   "d": 232
+  },
+  "base_d_ja": null,
+  "kg": 7.91,
+  "adj": {
+   "h": 110,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USBハブ(Type-A ×1、USB-C ×1 は 15W 給電)",
+  "extra": [
+   "24.5型相当に絞る eスポーツ表示"
+  ],
+  "power_w": 31,
+  "warr_ja": "3年(先出し交換・焼き付き含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "デル日本の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 134979,
+   "src": "デル公式、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-34-280hz-qd-oled-gaming-monitor-aw3426dw/aw3426dw/-",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-34-280hz-qd-oled-gaming-monitor-aw3426dw/aw3426dw/-",
+   "https://pc.watch.impress.co.jp/docs/news/2123932.html"
+  ]
+ },
+ {
+  "id": "alienware-aw3926qw",
+  "name": "Alienware 39 5K AW3926QW",
+  "brand": "Alienware",
+  "q": "Alienware AW3926QW",
+  "size": 38.9,
+  "ratio": "21:9",
+  "res": [
+   5120,
+   2160
+  ],
+  "curve": 1500,
+  "hz": 165,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    2560,
+    1080
+   ],
+   "hz": 330,
+   "ja": "eスポーツモード"
+  },
+  "panel": "OLED",
+  "panel_ja": "RGBストライプ タンデムOLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": "エクストリーム設定"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 165,
+    "res": null,
+    "ja": "FRL"
+   },
+   {
+    "t": "USB-C",
+    "v": "DP Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "最大90W 給電"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500 / Dolby Vision",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1300,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 920.49,
+   "h": [
+    470.1,
+    580.1
+   ],
+   "d": 242.5
+  },
+  "base_d_ja": null,
+  "kg": 11.22,
+  "adj": {
+   "h": 110,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "KVM、USB-C 90W 給電、USBハブ",
+  "extra": [
+   "2560×1080 で 330Hz の eスポーツモード"
+  ],
+  "power_w": null,
+  "warr_ja": "3年(先出し交換・焼き付き含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "デル日本の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 199980,
+   "src": "デル公式、2026年11月"
+  },
+  "note_ja": "330Hz で使うと解像度は 2560×1080 に下がる。",
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-39-5k-oled-gaming-monitor-aw3926qw/aw3926qw/-",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/monitors/apd/alienware-39-5k-oled-gaming-monitor-aw3926qw/aw3926qw/-"
+  ]
+ },
+ {
+  "id": "alienware-aw2523hf",
+  "name": "Alienware 25 AW2523HF",
+  "brand": "Alienware",
+  "q": "Alienware AW2523HF",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 360,
+  "hz_note": "HDMI は 255Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "最速モード"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 255,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": null,
+  "body": {
+   "w": 555.19,
+   "h": [
+    390.25,
+    500.25
+   ],
+   "d": 243.7
+  },
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USBハブ(Type-A ×4)",
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "3年",
+  "release": 2022,
+  "status": "ended",
+  "status_ja": "デル日本の公式ページに販売終了の表示、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "デル公式では販売終了。360Hz は DisplayPort だけで、HDMI は 255Hz まで。",
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/alienware-25-%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-aw2523hf/apd/210-bfng/%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E7%94%A8%E5%91%A8%E8%BE%BA%E6%A9%9F%E5%99%A8",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/alienware-25-%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-aw2523hf/apd/210-bfng/%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E7%94%A8%E5%91%A8%E8%BE%BA%E6%A9%9F%E5%99%A8"
+  ]
+ },
+ {
+  "id": "alienware-aw3425dw",
+  "name": "Alienware 34 AW3425DW",
+  "brand": "Alienware",
+  "q": "Alienware AW3425DW",
+  "size": 34.2,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1800,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "公式は 250 と 1000 を併記"
+  },
+  "gamut": "DCI-P3 99.3%",
+  "coat": null,
+  "body": {
+   "w": 814.15,
+   "h": [
+    445.08,
+    555.08
+   ],
+   "d": 232
+  },
+  "base_d_ja": null,
+  "kg": 8.14,
+  "adj": {
+   "h": 110,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "Type-A ×1、USB-C ×1(15W 給電)",
+  "extra": null,
+  "power_w": 36.7,
+  "warr_ja": "3年(先出し交換・焼き付き含む)",
+  "release": 2025,
+  "status": "ended",
+  "status_ja": "デル日本の公式ページに販売終了の表示、2026年11月",
+  "successor": "alienware-aw3426dw",
+  "jp": "official",
+  "price": {
+   "yen": 129800,
+   "src": "デル公式、販売終了前の最終表示"
+  },
+  "note_ja": "デル日本の公式ストアでは販売終了。",
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/alienware-34-240hz-qd-oled%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0-%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-aw3425dw/apd/210-brpn/%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E7%94%A8%E5%91%A8%E8%BE%BA%E6%A9%9F%E5%99%A8",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/alienware-34-240hz-qd-oled%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0-%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-aw3425dw/apd/210-brpn/%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E7%94%A8%E5%91%A8%E8%BE%BA%E6%A9%9F%E5%99%A8",
+   "https://www.dell.com/ja-jp/blog/alienware-monitor-backpack/"
+  ]
+ },
+ {
+  "id": "alienware-aw3423dwf",
+  "name": "Alienware 34 AW3423DWF",
+  "brand": "Alienware",
+  "q": "Alienware AW3423DWF",
+  "size": 34.18,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1800,
+  "hz": 165,
+  "hz_note": "HDMI は 100Hz まで",
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 165,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 1,
+    "hz": 100,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": null,
+   "hdr": 1000,
+   "ja": "公式は 1000 のみ記載"
+  },
+  "gamut": "DCI-P3 99.3%",
+  "coat": null,
+  "body": {
+   "w": 815.25,
+   "h": [
+    415.57,
+    525.57
+   ],
+   "d": 305.71
+  },
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": 110,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USBハブ(Type-A ×4)",
+  "extra": null,
+  "power_w": 34,
+  "warr_ja": "3年(プレミアムパネル交換・焼き付き含む)",
+  "release": 2022,
+  "status": "ended",
+  "status_ja": "デル日本の公式ページに販売終了の表示、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 89800,
+   "src": "デル公式、販売終了前の最終表示"
+  },
+  "note_ja": "デル日本の公式ストアでは販売終了。HDMI では 100Hz までになる。",
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/alienware-aw3423dwf/apd/210-bfsd/",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/alienware-aw3423dwf/apd/210-bfsd/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=125599/"
+  ]
+ },
+ {
+  "id": "alienware-aw2524hf",
+  "name": "Alienware 25 AW2524HF",
+  "brand": "Alienware",
+  "q": "Alienware AW2524HF",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 500,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": null,
+  "body": {
+   "w": 555.14,
+   "h": [
+    390.51,
+    500.51
+   ],
+   "d": 243.71
+  },
+  "base_d_ja": null,
+  "kg": null,
+  "adj": null,
+  "vesa": null,
+  "sp": null,
+  "usb_ja": "USBハブ(4ポート)",
+  "extra": [
+   "引き出し式ヘッドセットハンガー"
+  ],
+  "power_w": null,
+  "warr_ja": null,
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": "デル日本の一覧に見当たらず(2026年12月)。販売終了の表示は未確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 96800,
+   "src": "発売時、PC Watch 2023年9月"
+  },
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://pc.watch.impress.co.jp/docs/news/1530565.html",
+  "sources": [
+   "https://pc.watch.impress.co.jp/docs/news/1530565.html"
+  ]
+ },
+ {
+  "id": "alienware-aw2725qf",
+  "name": "Alienware 27 4K AW2725QF",
+  "brand": "Alienware",
+  "q": "Alienware AW2725QF",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": "180Hz は OC 時、通常 165Hz",
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 360,
+   "ja": "フルHDモード(360Hz は OC 時、通常 330Hz)"
+  },
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "エクストリーム設定"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "公式の端子欄は 165Hz"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": "公式の端子欄は 165Hz"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 600",
+  "nit": {
+   "sdr": 400,
+   "hdr": 600,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 611.44,
+   "h": [
+    408.68,
+    518.68
+   ],
+   "d": 243.7
+  },
+  "base_d_ja": null,
+  "kg": 7.15,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USBハブ(Type-A ×3、USB-C ×1 は 15W 給電)",
+  "extra": [
+   "フルHD 360Hz への切り替え"
+  ],
+  "power_w": 26.1,
+  "warr_ja": "3年(先出し交換)",
+  "release": 2024,
+  "status": "ended",
+  "status_ja": "デル日本の公式ページに販売終了の表示、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 49879,
+   "src": "デル公式、販売終了前の最終表示"
+  },
+  "note_ja": "デル日本の公式ストアでは販売終了。",
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/cty/apd/210-bnql",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/cty/apd/210-bnql"
+  ]
+ },
+ {
+  "id": "dell-g2524h",
+  "name": "G2524H",
+  "brand": "Dell",
+  "q": "Dell G2524H",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": "280Hz は OC 時、通常 240Hz",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "最速モード"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 555.4,
+   "h": [
+    375.75,
+    505.75
+   ],
+   "d": 200.3
+  },
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USBハブ(Type-A ×2)",
+  "extra": null,
+  "power_w": 18.5,
+  "warr_ja": "3年",
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": "デル日本の公式ページで在庫切れ・購入不可の表示、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "HDMI は 1.4 なので、高いHzで使うなら DisplayPort でつなぐ。",
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/dell-25-%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-g2524h/apd/210-bhxm/%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E7%94%A8%E5%91%A8%E8%BE%BA%E6%A9%9F%E5%99%A8",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/dell-25-%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-g2524h/apd/210-bhxm/%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E7%94%A8%E5%91%A8%E8%BE%BA%E6%A9%9F%E5%99%A8"
+  ]
+ },
+ {
+  "id": "dell-se2726hgs",
+  "name": "27 SE2726HGS",
+  "brand": "Dell",
+  "q": "Dell SE2726HGS",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "エクストリーム設定"
+   },
+   {
+    "ms": 3,
+    "t": "GtG",
+    "ja": "超高速設定"
+   },
+   {
+    "ms": 5,
+    "t": "GtG",
+    "ja": "高速設定"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": "HDR 入力対応(規格名の記載なし)",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 610.88,
+   "h": [
+    441.27,
+    551.27
+   ],
+   "d": 212.83
+  },
+  "base_d_ja": null,
+  "kg": 4.61,
+  "adj": {
+   "h": 110,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "なし",
+  "extra": null,
+  "power_w": 19.7,
+  "warr_ja": "3年(先出し交換)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "デル日本の公式サイトに掲載、2026年9月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 23980,
+   "src": "デル公式、2026年9月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.dell.com/ja-jp/shop/monitors/apd/dell-27-240hz-adjustable-stand-monitor-se2726hgs/se2726hgs/-",
+  "sources": [
+   "https://www.dell.com/ja-jp/shop/monitors/apd/dell-27-240hz-adjustable-stand-monitor-se2726hgs/se2726hgs/-"
+  ]
+ }
+]

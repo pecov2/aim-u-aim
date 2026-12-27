@@ -1,0 +1,1036 @@
+[
+ {
+  "id": "acer-xv250qf3",
+  "name": "Nitro XV250QF3bmiiprx",
+  "brand": "Acer",
+  "q": "Acer XV250QF3bmiiprx",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 320,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "VRB",
+   "ja": "FreeSync・HDR・オーバードライブと同時に使えない。75Hz以上で使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 558,
+   "h": [
+    405,
+    529
+   ],
+   "d": 247
+  },
+  "base_d_ja": null,
+  "kg": 4.2,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "なし",
+  "extra": [
+   "暗い所を明るくする機能(ブラックブースト)"
+  ],
+  "power_w": 15,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "Acer 公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 26480,
+   "src": "Acer公式ストアの特別価格、2026年12月"
+  },
+  "note_ja": "同じ 320Hz で高さ調整のない VG250QF3bmiipx もある。パネルの保証は1年。",
+  "basis": "official",
+  "url": "https://store.acer.com/ja-jp/acer-xv250qf3bmiiprx",
+  "sources": [
+   "https://store.acer.com/ja-jp/acer-xv250qf3bmiiprx",
+   "https://store.acer.com/ja-jp/acer-vg250qf3bmiipx",
+   "https://www.gdm.or.jp/pressrelease/2025/1112/611560"
+  ]
+ },
+ {
+  "id": "acer-xf240yw5",
+  "name": "Nitro XF240YW5bmiiphx",
+  "brand": "Acer",
+  "q": "Acer XF240YW5bmiiphx",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 260,
+  "hz_note": "260Hz は OC 時。HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小、OD 使用時"
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "VRB",
+   "ja": "FreeSync・HDR・オーバードライブと同時に使えない。75Hz以上で使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 260,
+    "res": null,
+    "ja": "OC 時"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 539,
+   "h": [
+    391,
+    491
+   ],
+   "d": 234
+  },
+  "base_d_ja": null,
+  "kg": 3.5,
+  "adj": {
+   "h": 100,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "なし",
+  "extra": null,
+  "power_w": 14,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "Acer 公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 19880,
+   "src": "Acer公式ストアの特別価格、2026年12月"
+  },
+  "note_ja": "高さ調整のない VG240YW5bmiipx もある。パネルの保証は1年。",
+  "basis": "official",
+  "url": "https://store.acer.com/ja-jp/acer-xf240yw5bmiiphx",
+  "sources": [
+   "https://store.acer.com/ja-jp/acer-xf240yw5bmiiphx",
+   "https://store.acer.com/ja-jp/monitors/gaming-monitor/nitro",
+   "https://www.acer.com/jp-ja/about/news/20260731"
+  ]
+ },
+ {
+  "id": "acer-kg251qz1",
+  "name": "Nitro KG251QZ1bmiipx",
+  "brand": "Acer",
+  "q": "Acer KG251QZ1bmiipx",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "VA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "?",
+    "ja": "VRB 使用時"
+   }
+  ],
+  "blur": {
+   "name": "VRB",
+   "ja": "FreeSync・HDR・オーバードライブと同時に使えない。75Hz以上で使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 557,
+   "h": [
+    429,
+    429
+   ],
+   "d": 210
+  },
+  "base_d_ja": null,
+  "kg": 3.3,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "なし",
+  "extra": [
+   "暗い所を明るくする機能(ブラックブースト)"
+  ],
+  "power_w": 19,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": null,
+  "status": "current",
+  "status_ja": "Acer 公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 21980,
+   "src": "Acer公式ストアの特別価格、2026年12月"
+  },
+  "note_ja": "高さ調整はできない。パネルの保証は1年。",
+  "basis": "official",
+  "url": "https://store.acer.com/ja-jp/acer-24-5-kg251qz1bmiipx",
+  "sources": [
+   "https://store.acer.com/ja-jp/acer-24-5-kg251qz1bmiipx"
+  ]
+ },
+ {
+  "id": "acer-xf273ux",
+  "name": "Nitro XF273UXbmiiprx",
+  "brand": "Acer",
+  "q": "Acer XF273UXbmiiprx",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "VA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "VRB",
+   "ja": "FreeSync・HDR・オーバードライブと同時に使えない。75Hz以上で使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "Acer HDR350",
+  "nit": {
+   "sdr": 350,
+   "hdr": 350,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 90%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    401,
+    521
+   ],
+   "d": 234
+  },
+  "base_d_ja": null,
+  "kg": 5.8,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "なし",
+  "extra": [
+   "暗い所を明るくする機能(ブラックブースト)"
+  ],
+  "power_w": 26,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": null,
+  "status": "current",
+  "status_ja": "Acer 公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 34880,
+   "src": "Acer公式ストアの特別価格、2026年12月"
+  },
+  "note_ja": "HDMI は WQHD で 144Hz まで。パネルの保証は1年。",
+  "basis": "official",
+  "url": "https://store.acer.com/ja-jp/acer-27-xf273uxbmiiprx",
+  "sources": [
+   "https://store.acer.com/ja-jp/acer-27-xf273uxbmiiprx"
+  ]
+ },
+ {
+  "id": "acer-xv270uz1",
+  "name": "Nitro XV270UZ1bmiiprx",
+  "brand": "Acer",
+  "q": "Acer XV270UZ1bmiiprx",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 270,
+  "hz_note": "270Hz は OC 時。HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小、OD 使用時"
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "VRB",
+   "ja": "FreeSync・HDR・オーバードライブと同時に使えない。75Hz以上で使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 270,
+    "res": null,
+    "ja": "OC 時"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    404,
+    550
+   ],
+   "d": 247
+  },
+  "base_d_ja": null,
+  "kg": 5.9,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "なし",
+  "extra": [
+   "暗い所を明るくする機能(ブラックブースト)"
+  ],
+  "power_w": 26,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": null,
+  "status": "current",
+  "status_ja": "Acer 公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 32980,
+   "src": "Acer公式ストアの特別価格、2026年12月"
+  },
+  "note_ja": "HDMI は WQHD で 144Hz まで。パネルの保証は1年。",
+  "basis": "official",
+  "url": "https://store.acer.com/ja-jp/acxv270uz1bmiiprx",
+  "sources": [
+   "https://store.acer.com/ja-jp/acxv270uz1bmiiprx"
+  ]
+ },
+ {
+  "id": "acer-xv270kv4",
+  "name": "Nitro XV270KV4bmiiprx",
+  "brand": "Acer",
+  "q": "Acer XV270KV4bmiiprx",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 320,
+   "ja": "DFR(ボタンで切り替え)"
+  },
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "VRB",
+   "ja": "FreeSync・HDR・オーバードライブと同時に使えない。75Hz以上で使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 160,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 160,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 90%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    400,
+    550
+   ],
+   "d": 247
+  },
+  "base_d_ja": null,
+  "kg": 6.0,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "なし",
+  "extra": [
+   "フルHD 320Hz への切り替え"
+  ],
+  "power_w": 26,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "Acer 公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 40980,
+   "src": "Acer公式ストアの特別価格、2026年12月"
+  },
+  "note_ja": "4K 160Hz とフルHD 320Hz を切り替えて使う。パネルの保証は1年。",
+  "basis": "official",
+  "url": "https://store.acer.com/ja-jp/acer-27-xv270kv4bmiiprx",
+  "sources": [
+   "https://store.acer.com/ja-jp/acer-27-xv270kv4bmiiprx",
+   "https://www.acer.com/jp-ja/about/news/20250515"
+  ]
+ },
+ {
+  "id": "acer-predator-x27u",
+  "name": "Predator X27Ubmiipruzx",
+  "brand": "Acer",
+  "q": "Acer Predator X27U",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.01,
+    "t": "?",
+    "ja": "PRT 表記"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": "USB 3.2",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "最大90W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 150,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時。SDR のピークは450"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 604,
+   "h": [
+    419,
+    569
+   ],
+   "d": 267
+  },
+  "base_d_ja": null,
+  "kg": 6.1,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "KVM、USB-C 90W 給電、USBハブ(Type-A ×2)",
+  "extra": null,
+  "power_w": 35,
+  "warr_ja": "3年(パネルは1年。焼き付きの扱いは記載なし)",
+  "release": 2023,
+  "status": "current",
+  "status_ja": "Acer 公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 59800,
+   "src": "Acer公式ストアの特別価格、2026年12月"
+  },
+  "note_ja": "パネルの保証は1年で、焼き付きの扱いは書かれていない。HDMI は 144Hz まで。",
+  "basis": "official",
+  "url": "https://store.acer.com/ja-jp/acer-26-5-x27ubmiipruzx",
+  "sources": [
+   "https://store.acer.com/ja-jp/acer-26-5-x27ubmiipruzx",
+   "https://www.gdm.or.jp/pressrelease/2023/0822/502416"
+  ]
+ },
+ {
+  "id": "acer-predator-x34v",
+  "name": "Predator X34Vbmiiphuzx",
+  "brand": "Acer",
+  "q": "Acer Predator X34V",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1800,
+  "hz": 175,
+  "hz_note": "HDMI は 100Hz まで",
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 175,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 100,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": "USB 3.2",
+    "n": 1,
+    "hz": 175,
+    "res": null,
+    "ja": "最大65W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 813,
+   "h": [
+    453,
+    573
+   ],
+   "d": 346
+  },
+  "base_d_ja": null,
+  "kg": 9.0,
+  "adj": {
+   "h": 120,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "KVM、USB-C 65W 給電、USBハブ(Type-A ×2)",
+  "extra": null,
+  "power_w": 72,
+  "warr_ja": "3年(パネルは1年。焼き付きの扱いは記載なし)",
+  "release": 2023,
+  "status": "current",
+  "status_ja": "Acer 公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 99800,
+   "src": "Acer公式ストアの特別価格、2026年12月"
+  },
+  "note_ja": "パネルの保証は1年で、焼き付きの扱いは書かれていない。台座の奥行きは約35cm。",
+  "basis": "official",
+  "url": "https://store.acer.com/ja-jp/acer-x34vbmiiphuzx",
+  "sources": [
+   "https://store.acer.com/ja-jp/acer-x34vbmiiphuzx",
+   "https://store.acer.com/ja-jp/monitors/gaming-monitor/predator",
+   "https://www.acer.com/jp-ja/about/news/20231219"
+  ]
+ },
+ {
+  "id": "acer-xv270uf3",
+  "name": "Nitro XV270UF3bmiiprx",
+  "brand": "Acer",
+  "q": "Acer XV270UF3bmiiprx",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 320,
+  "hz_note": "320Hz は OC 時",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 320,
+    "res": null,
+    "ja": "OC 時"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 320,
+    "res": null,
+    "ja": "OC 時"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 90%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    405,
+    550
+   ],
+   "d": 247
+  },
+  "base_d_ja": null,
+  "kg": 5.8,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "なし",
+  "extra": null,
+  "power_w": 26,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": null,
+  "status": "current",
+  "status_ja": "Acer 公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 35280,
+   "src": "Acer公式ストアの特別価格、2026年12月"
+  },
+  "note_ja": "パネルの保証は1年。",
+  "basis": "official",
+  "url": "https://store.acer.com/ja-jp/acer-xv270uf3bmiiprx",
+  "sources": [
+   "https://store.acer.com/ja-jp/acer-xv270uf3bmiiprx"
+  ]
+ },
+ {
+  "id": "acer-xv275up3",
+  "name": "Nitro XV275UP3biiprx",
+  "brand": "Acer",
+  "q": "Acer XV275UP3biiprx",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 170,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "VA(ミニLED)",
+  "miniled": 576,
+  "resp": [
+   {
+    "ms": 2,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": 170,
+    "res": null,
+    "ja": "版は公式ページ内で 1.4 と 1.2 が混在"
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": "版は公式ページ内で 2.1 と 2.0 が混在"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 1000",
+  "nit": {
+   "sdr": 600,
+   "hdr": 1000,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "Adobe RGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 613,
+   "h": [
+    437,
+    587
+   ],
+   "d": 267
+  },
+  "base_d_ja": null,
+  "kg": 6.3,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": false,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 22,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": null,
+  "status": "current",
+  "status_ja": "Acer 公式ストアで販売中、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 49980,
+   "src": "Acer公式ストアの表示価格、2026年10月"
+  },
+  "note_ja": "公式ページの中で端子の版の記載が食い違っている。パネルの保証は1年。",
+  "basis": "official",
+  "url": "https://store.acer.com/ja-jp/acer-27-xv275up3biiprx",
+  "sources": [
+   "https://store.acer.com/ja-jp/acer-27-xv275up3biiprx"
+  ]
+ }
+]

@@ -1,0 +1,1605 @@
+[
+ {
+  "id": "ktc-g27p6s",
+  "name": "G27P6S",
+  "brand": "KTC",
+  "q": "KTC G27P6S",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": "公式の中で版(2.0/2.1)と最大Hzの記載が分かれている"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "65W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 450,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 97%",
+  "coat": null,
+  "body": {
+   "w": 604.4,
+   "h": [
+    428.4,
+    538.4
+   ],
+   "d": 206.5
+  },
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": true,
+   "pivot": true,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": null,
+  "sp": null,
+  "usb_ja": "USB-C 65W 給電、KVM、USB-A×2",
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "3年(焼き付きの扱いは公式ページに記載なし)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、一覧では売り切れ表示、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "HDMI の版と最大Hz は公式ページの中で記載が分かれているので、PC は DisplayPort でつなぐのが確実。",
+  "basis": "official",
+  "url": "https://jp.ktcplay.com/products/27-inch-240hz-oled-gaming-monitor",
+  "sources": [
+   "https://jp.ktcplay.com/products/27-inch-240hz-oled-gaming-monitor",
+   "https://us.ktcplay.com/products/oled-27-2k-240hz-gaming-monitor-g27p6s",
+   "https://prtimes.jp/main/html/rd/p/000000058.000148306.html"
+  ]
+ },
+ {
+  "id": "ktc-m27p6s",
+  "name": "M27P6S",
+  "brand": "KTC",
+  "q": "KTC M27P6S",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 320,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": "Fast IPS(量子ドット)",
+  "miniled": 2304,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "?",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 160,
+    "res": null,
+    "ja": "フルHD は 320Hz"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 160,
+    "res": null,
+    "ja": "48Gbps。フルHD は 320Hz"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 160,
+    "res": null,
+    "ja": "65W 給電。フルHD は 320Hz"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR1400",
+  "nit": {
+   "sdr": 550,
+   "hdr": 1400,
+   "ja": "1400 は HDR のピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "glossy",
+  "body": {
+   "w": 617,
+   "h": [
+    548,
+    548
+   ],
+   "d": 211
+  },
+  "base_d_ja": null,
+  "kg": 7.0,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB-C 65W 給電、USB-A×3",
+  "extra": null,
+  "power_w": 180,
+  "warr_ja": "3年(本体・付属品)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、売り切れ表示、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 81000,
+   "src": "発売時の通常価格、メーカー発表 2026年11月"
+  },
+  "note_ja": "画面は光沢仕上げ(反射を抑えるコーティング付き)。公式ストアでは売り切れの表示。",
+  "basis": "official",
+  "url": "https://jp.ktcplay.com/products/27-inch-4k-hdr1400-2304-miniled-monitor",
+  "sources": [
+   "https://jp.ktcplay.com/products/27-inch-4k-hdr1400-2304-miniled-monitor",
+   "https://prtimes.jp/main/html/rd/p/000000080.000148306.html"
+  ]
+ },
+ {
+  "id": "ktc-h27e6s",
+  "name": "H27E6S",
+  "brand": "KTC",
+  "q": "KTC H27E6S",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 275,
+  "hz_note": "275Hz は OC 時(通常 240Hz)。HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "?",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 275,
+    "res": null,
+    "ja": "240Hz を超えるのは OC 時"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 616,
+   "h": [
+    536,
+    536
+   ],
+   "d": 213
+  },
+  "base_d_ja": null,
+  "kg": 5.95,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "3年(本体・付属品)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "VESA の穴の間隔は公式ページの中で 100mm と 75mm の両方の記載がある(仕様表は 100mm)。",
+  "basis": "official",
+  "url": "https://jp.ktcplay.com/products/ktc-h27e6s-240hz-gaming-monitor",
+  "sources": [
+   "https://jp.ktcplay.com/products/ktc-h27e6s-240hz-gaming-monitor"
+  ]
+ },
+ {
+  "id": "ktc-h25x7",
+  "name": "H25X7",
+  "brand": "KTC",
+  "q": "KTC H25X7",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 400,
+  "hz_note": "400Hz は OC 時(通常 360Hz)。HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "?",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 400,
+    "res": null,
+    "ja": "360Hz を超えるのは OC 時"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 93%",
+  "coat": "matte",
+  "body": {
+   "w": 620,
+   "h": [
+    475,
+    475
+   ],
+   "d": 115
+  },
+  "base_d_ja": null,
+  "kg": 3.13,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "3年(本体・付属品)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "スタンドは前後の傾きだけ。高さを合わせるならアームが要る。",
+  "basis": "official",
+  "url": "https://jp.ktcplay.com/products/25inch-360hz-hdr400-gaming-monitor",
+  "sources": [
+   "https://jp.ktcplay.com/products/25inch-360hz-hdr400-gaming-monitor"
+  ]
+ },
+ {
+  "id": "ktc-27m1-max",
+  "name": "27M1 Max(H27P8)",
+  "brand": "KTC",
+  "q": "KTC 27M1 Max",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 320,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "?",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 160,
+    "res": null,
+    "ja": "フルHD は 320Hz"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 160,
+    "res": null,
+    "ja": "フルHD は 320Hz"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 160,
+    "res": null,
+    "ja": "90W 給電。フルHD は 320Hz"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 97%",
+  "coat": "matte",
+  "body": {
+   "w": 613,
+   "h": [
+    539,
+    539
+   ],
+   "d": 205
+  },
+  "base_d_ja": null,
+  "kg": 6,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB-C 90W 給電、KVM、USB-A×3",
+  "extra": [
+   "遮光フード"
+  ],
+  "power_w": null,
+  "warr_ja": "3年(本体・付属品)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 49980,
+   "src": "発売時、エルミタージュ秋葉原 2026年5月"
+  },
+  "note_ja": "遮光フードが最初から付く。",
+  "basis": "official",
+  "url": "https://jp.ktcplay.com/products/27-4k-160hz-320hz-gaming-monitor-shielding-hood",
+  "sources": [
+   "https://jp.ktcplay.com/products/27-4k-160hz-320hz-gaming-monitor-shielding-hood",
+   "https://www.gdm.or.jp/pressrelease/2026/0527/636430"
+  ]
+ },
+ {
+  "id": "ktc-27m1-pro",
+  "name": "27M1 Pro(H27E8)",
+  "brand": "KTC",
+  "q": "KTC 27M1 Pro",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 275,
+  "hz_note": "275Hz は OC 時(通常 240Hz)。HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "?",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 275,
+    "res": null,
+    "ja": "240Hz を超えるのは OC 時"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 612.7,
+   "h": [
+    538.5,
+    538.5
+   ],
+   "d": 204.5
+  },
+  "base_d_ja": null,
+  "kg": 5.6,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "遮光フード"
+  ],
+  "power_w": null,
+  "warr_ja": "3年(本体・付属品)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "遮光フードが最初から付く。240Hz 以上は DisplayPort だけ。",
+  "basis": "official",
+  "url": "https://jp.ktcplay.com/products/27in-240hz-gaming-monitor-shielding-hood",
+  "sources": [
+   "https://jp.ktcplay.com/products/27in-240hz-gaming-monitor-shielding-hood"
+  ]
+ },
+ {
+  "id": "ktc-24m1",
+  "name": "24M1(H24E8)",
+  "brand": "KTC",
+  "q": "KTC 24M1",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 260,
+  "hz_note": "260Hz は OC 時(通常 240Hz)。HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "?",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 260,
+    "res": null,
+    "ja": "240Hz を超えるのは OC 時"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 450,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 546,
+   "h": [
+    367,
+    367
+   ],
+   "d": 243
+  },
+  "base_d_ja": null,
+  "kg": 4.6,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "遮光フード"
+  ],
+  "power_w": null,
+  "warr_ja": "3年(本体・付属品)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "小さめの画面に WQHD。遮光フードが最初から付く。",
+  "basis": "official",
+  "url": "https://jp.ktcplay.com/products/24-2k-240hz-gaming-monitor-shielding-hood",
+  "sources": [
+   "https://jp.ktcplay.com/products/24-2k-240hz-gaming-monitor-shielding-hood"
+  ]
+ },
+ {
+  "id": "ktc-25m1",
+  "name": "25M1(H25N7)",
+  "brand": "KTC",
+  "q": "KTC 25M1",
+  "size": 24.1,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 400,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": "Fast TN",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 400,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 85%",
+  "coat": "matte",
+  "body": {
+   "w": 582,
+   "h": [
+    518,
+    518
+   ],
+   "d": 245
+  },
+  "base_d_ja": null,
+  "kg": 5.2,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "遮光フード"
+  ],
+  "power_w": null,
+  "warr_ja": "3年(本体・付属品)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "TN の 24.1インチで OC なしの 400Hz。遮光フードが最初から付く。",
+  "basis": "official",
+  "url": "https://jp.ktcplay.com/products/24-fhd-400hz-gaming-monitor-shielding-hood",
+  "sources": [
+   "https://jp.ktcplay.com/products/24-fhd-400hz-gaming-monitor-shielding-hood",
+   "https://www.gamespark.jp/release/prtimes/20260806/305983.html"
+  ]
+ },
+ {
+  "id": "ktc-25m2-pro",
+  "name": "25M2 Pro(H25X8)",
+  "brand": "KTC",
+  "q": "KTC 25M2 Pro",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 400,
+  "hz_note": "400Hz は OC 時(通常 360Hz)。HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 400,
+    "res": null,
+    "ja": "360Hz を超えるのは OC 時。端子の数は公式の仕様表では1つ、商品説明では2つ"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 96%",
+  "coat": "matte",
+  "body": {
+   "w": 582,
+   "h": [
+    518,
+    518
+   ],
+   "d": 245
+  },
+  "base_d_ja": null,
+  "kg": 5.1,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "遮光フード",
+   "手元リモコン",
+   "暗い所を明るくする機能"
+  ],
+  "power_w": null,
+  "warr_ja": "3年(本体・付属品)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 44980,
+   "src": "発売時、エルミタージュ秋葉原 2026年8月"
+  },
+  "note_ja": "遮光フードと手元リモコンが付く。本体色は紫。",
+  "basis": "official",
+  "url": "https://jp.ktcplay.com/products/25-360hz-fhd-gaming-monitor-shielding-hood",
+  "sources": [
+   "https://jp.ktcplay.com/products/25-360hz-fhd-gaming-monitor-shielding-hood",
+   "https://www.gdm.or.jp/pressrelease/2026/0804/646839"
+  ]
+ },
+ {
+  "id": "ktc-27m1-plus",
+  "name": "27M1 Plus(H27X8)",
+  "brand": "KTC",
+  "q": "KTC 27M1 Plus",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 400,
+  "hz_note": "400Hz は OC 時(通常 360Hz)",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 400,
+    "res": null,
+    "ja": "360Hz を超えるのは OC 時"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 400,
+    "res": null,
+    "ja": "360Hz を超えるのは OC 時"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 96%",
+  "coat": "matte",
+  "body": {
+   "w": 613,
+   "h": [
+    539,
+    539
+   ],
+   "d": 205
+  },
+  "base_d_ja": null,
+  "kg": 5.7,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "遮光フード"
+  ],
+  "power_w": null,
+  "warr_ja": "3年(本体・付属品)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "DisplayPort の数・スピーカー・遮光フードは米国の公式ページで確認。日本のページには書かれていない。",
+  "basis": "official",
+  "url": "https://jp.ktcplay.com/products/27-2k-360hz-gaming-monitor",
+  "sources": [
+   "https://jp.ktcplay.com/products/27-2k-360hz-gaming-monitor",
+   "https://us.ktcplay.com/products/27-2k-360hz-gaming-monitor"
+  ]
+ },
+ {
+  "id": "ktc-h27t22c-3",
+  "name": "H27T22C-3",
+  "brand": "KTC",
+  "q": "KTC H27T22C-3",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 220,
+  "hz_note": "220Hz は OC 時(通常 200Hz)。HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 220,
+    "res": null,
+    "ja": "200Hz を超えるのは OC 時"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 94%",
+  "coat": "matte",
+  "body": {
+   "w": 616,
+   "h": [
+    465,
+    465
+   ],
+   "d": 185
+  },
+  "base_d_ja": null,
+  "kg": 5.1,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "3年(本体・付属品)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "WQHD の定番の安いモデル。スタンドは前後の傾きだけ。",
+  "basis": "official",
+  "url": "https://jp.ktcplay.com/products/2k-200hz-hdr400-gaming-monitor",
+  "sources": [
+   "https://jp.ktcplay.com/products/2k-200hz-hdr400-gaming-monitor"
+  ]
+ },
+ {
+  "id": "titanarmy-kg257h-plus",
+  "name": "KG257H PLUS",
+  "brand": "TITAN ARMY",
+  "q": "TITAN ARMY KG257H PLUS",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 300,
+  "hz_note": "300Hz は OC 設定時(初期は 280Hz)。HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 5.9,
+    "t": "GtG",
+    "ja": "通常時"
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "OD 時"
+   }
+  ],
+  "blur": {
+   "name": "DyDs",
+   "ja": "黒挿入"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 300,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 350,
+   "hdr": 500,
+   "ja": "500 はピーク値"
+  },
+  "gamut": "DCI-P3 92%",
+  "coat": "matte",
+  "body": {
+   "w": 563,
+   "h": [
+    493,
+    493
+   ],
+   "d": 203.5
+  },
+  "base_d_ja": null,
+  "kg": 4.2,
+  "adj": {
+   "h": 100,
+   "pivot": true,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(ナイトビジョン)"
+  ],
+  "power_w": null,
+  "warr_ja": "1年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "国内正規代理店(リンクス)に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 24036,
+   "src": "ツクモ通販、2026年12月に閲覧"
+  },
+  "note_ja": "300Hz を出すには本体メニューで OC を入れる。左右の首振りはない。",
+  "basis": "dealer",
+  "url": "https://www.links.co.jp/item/titan-army-kg257h-plus/",
+  "sources": [
+   "https://www.links.co.jp/item/titan-army-kg257h-plus/",
+   "https://shop.tsukumo.co.jp/goods/4529327933120/"
+  ]
+ },
+ {
+  "id": "titanarmy-u255l",
+  "name": "U255L",
+  "brand": "TITAN ARMY",
+  "q": "TITAN ARMY U255L",
+  "size": 24,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 620,
+  "hz_note": "620Hz は OC 設定時(初期は 600Hz)",
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": "Ultra Fast TN",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 2.5,
+    "t": "GtG",
+    "ja": "通常時"
+   },
+   {
+    "ms": 0.3,
+    "t": "GtG",
+    "ja": "OD 時"
+   },
+   {
+    "ms": 0.1,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "DyDs TECH 2.0",
+   "ja": "黒挿入。強さを選べる"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 620,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 620,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 400,
+   "hdr": 600,
+   "ja": "600 はピーク値"
+  },
+  "gamut": "DCI-P3 93%",
+  "coat": "matte",
+  "body": {
+   "w": 563,
+   "h": [
+    522,
+    522
+   ],
+   "d": 231
+  },
+  "base_d_ja": null,
+  "kg": 4.8,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "KVM、USB-A×2",
+  "extra": [
+   "暗い所を明るくする機能(ナイトビジョン)",
+   "2画面表示(PBP/PIP)"
+  ],
+  "power_w": null,
+  "warr_ja": "1年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "国内正規代理店(リンクス)に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 99800,
+   "src": "ツクモ通販、2026年12月に閲覧"
+  },
+  "note_ja": "620Hz は OC を入れたとき。保証は 1年と短め。",
+  "basis": "dealer",
+  "url": "https://www.links.co.jp/item/titan-army-u255l/",
+  "sources": [
+   "https://www.links.co.jp/item/titan-army-u255l/",
+   "https://shop.tsukumo.co.jp/goods/4529327933106/"
+  ]
+ },
+ {
+  "id": "titanarmy-p275ms-pro",
+  "name": "P275MS PRO",
+  "brand": "TITAN ARMY",
+  "q": "TITAN ARMY P275MS PRO",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 345,
+  "hz_note": "345Hz は OC 設定時(初期は 320Hz)",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS(量子ドット)",
+  "miniled": 1152,
+  "resp": [
+   {
+    "ms": 5,
+    "t": "GtG",
+    "ja": "通常時"
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "OD 時"
+   }
+  ],
+  "blur": {
+   "name": "DyDs TECH 2.0",
+   "ja": "黒挿入。Adaptive-Sync と一緒に使える。HDR 中は設定を変えられない"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 345,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 345,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応(1000nit)",
+  "nit": {
+   "sdr": 450,
+   "hdr": 1000,
+   "ja": "ピーク 1200"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    399,
+    519
+   ],
+   "d": 242
+  },
+  "base_d_ja": null,
+  "kg": 6.7,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "25インチ表示モード",
+   "暗い所を明るくする機能(ナイトビジョン)"
+  ],
+  "power_w": null,
+  "warr_ja": "1年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "国内正規代理店(リンクス)に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 53328,
+   "src": "ツクモ通販、2026年12月に閲覧(在庫なしの表示)"
+  },
+  "note_ja": "HDR を入れると明るさや暗部補正などの設定が固定される。25インチ表示では最大Hzが下がる。",
+  "basis": "dealer",
+  "url": "https://www.links.co.jp/item/titan-army-p275ms-pro/",
+  "sources": [
+   "https://www.links.co.jp/item/titan-army-p275ms-pro/",
+   "https://shop.tsukumo.co.jp/goods/4529327933113/"
+  ]
+ },
+ {
+  "id": "titanarmy-p245ms-plus",
+  "name": "P245MS+",
+  "brand": "TITAN ARMY",
+  "q": "TITAN ARMY P245MS+",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 320,
+  "hz_note": "320Hz は OC 設定時(初期は 300Hz)",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS(量子ドット)",
+  "miniled": 1152,
+  "resp": [
+   {
+    "ms": 5.8,
+    "t": "GtG",
+    "ja": "通常時"
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "OD 時"
+   }
+  ],
+  "blur": {
+   "name": "DyDs",
+   "ja": "黒挿入"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応(1000nit)",
+  "nit": {
+   "sdr": 450,
+   "hdr": 1000,
+   "ja": "ピーク 1200"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 558,
+   "h": [
+    381,
+    501
+   ],
+   "d": 228
+  },
+  "base_d_ja": null,
+  "kg": 5.3,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(ナイトビジョン)"
+  ],
+  "power_w": null,
+  "warr_ja": "1年",
+  "release": 2025,
+  "status": "ended",
+  "status_ja": "国内正規代理店のページに終息の表示、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "国内の正規販売は終了。店の在庫か中古で探す機種。",
+  "basis": "dealer",
+  "url": "https://www.links.co.jp/item/titan-army-p245ms-plus/",
+  "sources": [
+   "https://www.links.co.jp/item/titan-army-p245ms-plus/"
+  ]
+ },
+ {
+  "id": "titanarmy-p245ms-pro",
+  "name": "P245MS PRO",
+  "brand": "TITAN ARMY",
+  "q": "TITAN ARMY P245MS PRO",
+  "size": 24,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 380,
+  "hz_note": "380Hz は OC 設定時(初期は 360Hz)",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS(量子ドット)",
+  "miniled": 1152,
+  "resp": [
+   {
+    "ms": 5,
+    "t": "GtG",
+    "ja": "通常時"
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "OD 時"
+   }
+  ],
+  "blur": {
+   "name": "DyDs",
+   "ja": "黒挿入"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 380,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 380,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応(1000nit)",
+  "nit": {
+   "sdr": 450,
+   "hdr": 1000,
+   "ja": "ピーク 1200"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 559,
+   "h": [
+    382,
+    502
+   ],
+   "d": 242
+  },
+  "base_d_ja": null,
+  "kg": 5.98,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(ナイトビジョン)",
+   "2画面表示(PBP/PIP)"
+  ],
+  "power_w": null,
+  "warr_ja": "1年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "国内正規代理店(リンクス)に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 52800,
+   "src": "発売時の想定価格、エルミタージュ秋葉原 2026年3月"
+  },
+  "note_ja": "小さめの画面に WQHD と 380Hz。380Hz を出すには OC を入れる。保証は 1年。",
+  "basis": "dealer",
+  "url": "https://www.links.co.jp/item/titan-army-p245ms-pro/",
+  "sources": [
+   "https://www.links.co.jp/item/titan-army-p245ms-pro/",
+   "https://www.gdm.or.jp/pressrelease/2026/0316/626717"
+  ]
+ }
+]

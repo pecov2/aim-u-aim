@@ -504,6 +504,11 @@ TOOLS = [
          lead="反応速度・フリック・クリック精度・トラッキング・切り返し・切り替えの6種目を、ブラウザだけで測れます。VALORANTやCS2などと同じ感度でも狙えて、どこで時間を使っているかまで分かります。",
          desc="反応速度・フリック・クリック精度・トラッキング・切り返し・切り替えの6種目をブラウザで測定。VALORANT・CS2・Apexなどと同じ感度で狙え、弱点の内訳、伸びのグラフ、感度やマウスの比較まで無料で使えます。",
          words=["エイム", "反応速度", "トラッキング", "フリック", "練習", "上達", "Aim Lab", "KovaaK"]),
+    dict(key="mcmp", name="モニター比較(見え方・Hz・つなぐ機器)", h1='モニター比較<small class="mn-h1">見え方・Hz・つなぐ機器で選ぶ</small>', en="MONITOR COMPARE", url="/app/monitor-compare/", page="monitor-compare", obj="monitor", color="",
+         title="ゲーミングモニター比較｜敵の大きさとぼけを並べて見る・fpsと机から選ぶ",
+         lead="同じ敵が、どの画面でどう見えるか。約@N@機種の大きさ・画素・Hzから見え方を計算して並べ、PCのfps、机の奥行き、PS5やSwitch 2との相性から候補を出します。",
+         desc="ゲーミングモニター約@N@機種を比較。敵の頭が何mmに見えるか、動くとどれだけぼけるかを並べて表示し、PCのfps・机の奥行き・予算から候補を診断。PS5・Xbox・Switch 2 で出るHz、応答速度の表記の違い、有機ELの焼き付き保証もわかります。",
+         words=["モニター", "Hz", "有機EL", "OLED", "応答速度", "WQHD", "インチ", "ゲーミングモニター", "残像"]),
     dict(key="mon", name="モニター診断", en="MONITOR CHECK", url="/app/monitor/", page="monitor", obj="monitor", color="",
          title="モニターテスト｜リフレッシュレート確認・フレームスキップ・残像・ドット抜けをブラウザで",
          lead="いまの画面が何 Hz で動いているか、フレーム落ちがないかをブラウザで測り、残像・オーバードライブ・フレームスキップ・ドット抜けを目で確かめられます。",
@@ -601,7 +606,7 @@ def partners_box(title="ラグ・Ping が気になるなら、経路を変える
 
 
 # データを確かめ終える(data/<dir>/READY ができる)まで、そのツールは出さない
-_GATED = {"hs": "headsets", "mc": "mice", "mix": "mixamp", "pad": "pads"}
+_GATED = {"hs": "headsets", "mc": "mice", "mix": "mixamp", "pad": "pads", "mcmp": "monitors"}
 TOOLS = [t for t in TOOLS if t["key"] not in _GATED or os.environ.get("PREVIEW_TOOLS")
          or os.path.exists(os.path.join(ROOT, "data", _GATED[t["key"]], "READY"))]
 
@@ -619,7 +624,7 @@ def tool_card(t, big=False):
 
 TOOL_ONE = {"hs": "使う機械につながるヘッドセットだけを残す", "mix": "つなぎ方を配線図で。要らない場合も分かる", "turn": "ゲームが変わっても同じ振り向きにする", "mouse": "二重クリック・ホイール・Hz・DPI の故障を診断",
             "hz": "60Hz と 240Hz の違いを目で見る", "pc": "CPU と GPU の相性・ボトルネックを確認", "mc": "手の大きさに合うマウスを約220機種から探す",
-            "at": "ゲームと同じ感度で、エイムを6種目測定", "mon": "Hz・フレーム落ち・残像をチェック", "kb": "同時押し・チャタリング・入力をテスト",
+            "at": "ゲームと同じ感度で、エイムを6種目測定", "mon": "Hz・フレーム落ち・残像をチェック", "mcmp": "敵の見え方と Hz で、約300機種から選ぶ", "kb": "同時押し・チャタリング・入力をテスト",
             "pad": "自分に合う滑りと止めのパッドを診断"}
 TOOL_FEATURED = ["mouse", "at"]
 
@@ -1233,6 +1238,30 @@ def build_headsets():
     return len(rows)
 
 
+MON_N = {}
+
+
+def build_monitors():
+    """data/monitors/*.json(公式仕様)をまとめて、モニター比較が読む JS にする。決まりは data/monitors/SCHEMA.md。"""
+    base = os.path.join(ROOT, "data", "monitors")
+    if not os.path.exists(os.path.join(base, "READY")):
+        return 0
+    out = [m for f in sorted(glob.glob(os.path.join(base, "[a-z]*.json"))) for m in json.load(open(f, encoding="utf-8"))]
+    if len({m["id"] for m in out}) != len(out):
+        raise SystemExit("data/monitors: id が重なっています")
+    pro = json.load(open(os.path.join(base, "_pro.json"), encoding="utf-8"))
+    keep = [{k: v for k, v in {**m, "pro": pro["use"].get(m["id"])}.items() if v not in (None, "", [], {}) and k not in ("sources", "ratio")} for m in out]
+    os.makedirs(os.path.join(ROOT, "app", "monitor-compare", "js"), exist_ok=True)
+    open(os.path.join(ROOT, "app", "monitor-compare", "js", "monitors.js"), "w", encoding="utf-8").write(
+        "window.MonData=" + json.dumps(keep, ensure_ascii=False, separators=(",", ":")) + ";\n")
+    MON_N["n"] = len(out)
+    for t in TOOLS:
+        if t["key"] == "mcmp":
+            for k in ("lead", "desc"):
+                t[k] = t[k].replace("@N@", str(len(out) // 10 * 10))
+    return len(out)
+
+
 def app_page(t, posts):
     """ツールのページ(/app/<name>/)。中身は content/apps/<name>.html、動きは app/<name>/js/ の JavaScript。"""
     inner = open(os.path.join(ROOT, "content", "apps", t["page"] + ".html"), encoding="utf-8").read()
@@ -1255,6 +1284,10 @@ def app_page(t, posts):
         base = os.path.join(ROOT, "app", "mixamp-compare")
         ver = hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("ma.css", "js/data.js", "js/wire.js", "js/ma.js", "js/knob.js"))).hexdigest()[:8]
         inner = inner.replace("@V@", ver).replace("@N@", str(MIX_N["n"]))
+    if t["key"] == "mcmp":
+        base = os.path.join(ROOT, "app", "monitor-compare")
+        ver = hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("mn.css", "js/monitors.js", "js/see.js", "js/mn.js"))).hexdigest()[:8]
+        inner = inner.replace("@V@", ver).replace("@N@", str(MON_N["n"]))
     rel = sorted(posts, key=lambda p: -tool_scores(p["_md"])[t["key"]])[:4]
     other = [o for o in TOOLS if o is not t]
     body = f"""<section class="app-head"><div class="in app-head-in">
@@ -1474,6 +1507,7 @@ GENERATED = ["index.html", "archives", "pc", "fps", "network", "device", "journa
 def build():
     posts = load_posts()
     build_headsets()
+    build_monitors()   # 同じく、機種数をツールの紹介文に入れる
     build_mixamp()   # 台数をツールの紹介文に入れるので、最初に呼ぶ
     by_id = {p["id"]: p for p in posts}
     ACTIVE.clear()

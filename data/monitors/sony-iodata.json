@@ -1,0 +1,1443 @@
+[
+ {
+  "id": "sony-inzone-m10s-ii",
+  "name": "INZONE M10S II",
+  "brand": "SONY",
+  "q": "ソニー INZONE M10S II",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 540,
+  "hz_note": "HDMI は 480Hz まで",
+  "dual": {
+   "res": [
+    1280,
+    720
+   ],
+   "hz": 720,
+   "ja": "Dual Mode(720p)"
+  },
+  "panel": "OLED",
+  "panel_ja": "タンデム OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.02,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "モーションブラーリダクション",
+   "ja": "使うと最大 270Hz になる。VRR と同時に使えるかは公式ページに記載なし"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR13.5",
+    "n": 1,
+    "hz": 540,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 480,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": null,
+   "hdr": 1500,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99.5%",
+  "coat": "matte",
+  "body": {
+   "w": 604,
+   "h": [
+    504,
+    504
+   ],
+   "d": 197
+  },
+  "base_d_ja": null,
+  "kg": 6.2,
+  "adj": {
+   "h": 120,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-A×2 のハブ",
+  "extra": [
+   "ブラックイコライザー(暗い所を明るくする)",
+   "24.5インチモード",
+   "クロスヘア",
+   "タイマー",
+   "フレームレートカウンター",
+   "アンチVRRフリッカー"
+  ],
+  "power_w": 120,
+  "warr_ja": "有機ELの焼き付きは3年保証(焼き付きを抑える機能を使っていることが条件)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "ソニー公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 147800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "720Hz は 720p に下げたとき。残像を減らす機能を使うと最大 270Hz になる。",
+  "basis": "official",
+  "url": "https://www.sony.jp/inzone/products/INZONE_M10SII/",
+  "sources": [
+   "https://www.sony.jp/inzone/products/INZONE_M10SII/spec",
+   "https://www.sony.jp/inzone/special/M10series/",
+   "https://www.sony.jp/inzone/products/INZONE_M10SII/feature_2.html",
+   "https://av.watch.impress.co.jp/docs/news/2101553.html",
+   "https://www.sony.jp/inzone/products/INZONE_M10SII/feature_3",
+   "https://search.kakaku.com/INZONE%20M10S/"
+  ]
+ },
+ {
+  "id": "sony-inzone-m10s",
+  "name": "INZONE M10S",
+  "brand": "SONY",
+  "q": "ソニー INZONE M10S",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 480,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR10",
+    "n": 1,
+    "hz": 480,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 480,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": null,
+   "hdr": 1300,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 98.5%",
+  "coat": "matte",
+  "body": {
+   "w": 604,
+   "h": [
+    504,
+    504
+   ],
+   "d": 197
+  },
+  "base_d_ja": null,
+  "kg": 6.2,
+  "adj": {
+   "h": 120,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-A×2 のハブ",
+  "extra": [
+   "ブラックイコライザー(暗い所を明るくする)",
+   "24.5インチモード",
+   "クロスヘア",
+   "タイマー",
+   "フレームレートカウンター"
+  ],
+  "power_w": 120,
+  "warr_ja": "有機ELの焼き付きは3年保証",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "ソニー公式サイトに掲載、2026年12月",
+  "successor": "sony-inzone-m10s-ii",
+  "jp": "official",
+  "price": {
+   "yen": 113850,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.sony.jp/inzone/products/INZONE_M10S/",
+  "sources": [
+   "https://www.sony.jp/inzone/products/INZONE_M10S/spec",
+   "https://www.sony.jp/inzone/special/M10series/",
+   "https://www.sony.jp/CorporateCruise/Press/202409/24-0925/",
+   "https://search.kakaku.com/INZONE%20M10S/"
+  ]
+ },
+ {
+  "id": "sony-inzone-m9-ii",
+  "name": "INZONE M9 II",
+  "brand": "SONY",
+  "q": "ソニー INZONE M9 II",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "高速モード時"
+   }
+  ],
+  "blur": {
+   "name": "モーションブラーリダクション",
+   "ja": "120Hz 以上で使える。VRR とローカルディミングとは同時に使えない"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR10",
+    "n": 1,
+    "hz": 160,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": null,
+   "2160": 120,
+   "vrr": true,
+   "ja": "公式製品ページ"
+  },
+  "hdr": "DisplayHDR 600",
+  "nit": {
+   "sdr": null,
+   "hdr": 750,
+   "ja": "ピーク値"
+  },
+  "gamut": "DCI-P3 95%以上",
+  "coat": "matte",
+  "body": {
+   "w": 615,
+   "h": [
+    528,
+    528
+   ],
+   "d": 211
+  },
+  "base_d_ja": null,
+  "kg": 6.4,
+  "adj": {
+   "h": 130,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-A×2 のハブ",
+  "extra": [
+   "ブラックイコライザー(暗い所を明るくする)",
+   "24.5インチモード",
+   "クロスヘア",
+   "タイマー",
+   "フレームレートカウンター"
+  ],
+  "power_w": 100,
+  "warr_ja": null,
+  "release": 2024,
+  "status": "current",
+  "status_ja": "ソニー公式の INZONE トップに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 104214,
+   "src": "ソニーストア、2026年11月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.sony.jp/inzone/products/archive/INZONE_M9II/spec.html",
+  "sources": [
+   "https://www.sony.jp/inzone/products/archive/INZONE_M9II/spec.html",
+   "https://www.sony.jp/inzone/products/archive/INZONE_M9II/feature_1.html",
+   "https://www.sony.jp/CorporateCruise/Press/202409/24-0925/",
+   "https://www.sony.jp/inzone/"
+  ]
+ },
+ {
+  "id": "sony-inzone-m9",
+  "name": "INZONE M9",
+  "brand": "SONY",
+  "q": "ソニー INZONE M9",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 144,
+  "hz_note": "HDMI は 120Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "高速モード時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 120,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": "DP Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": null,
+   "2160": 120,
+   "vrr": true,
+   "ja": "公式製品ページ"
+  },
+  "hdr": "DisplayHDR 600",
+  "nit": {
+   "sdr": null,
+   "hdr": 600,
+   "ja": "ピーク値(標準値)"
+  },
+  "gamut": "DCI-P3 95%以上",
+  "coat": "matte",
+  "body": {
+   "w": 615,
+   "h": [
+    479,
+    479
+   ],
+   "d": 248
+  },
+  "base_d_ja": null,
+  "kg": 6.8,
+  "adj": {
+   "h": 70,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "オートKVM、USB-A×3 のハブ",
+  "extra": null,
+  "power_w": 139,
+  "warr_ja": null,
+  "release": 2022,
+  "status": "ended",
+  "status_ja": "公式ページに「ソニーストアでの取り扱いなし」、2026年12月",
+  "successor": "sony-inzone-m9-ii",
+  "jp": "official",
+  "price": {
+   "yen": 154000,
+   "src": "発売時の想定価格(約)、2022年7月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.sony.jp/inzone/products/INZONE_M9/",
+  "sources": [
+   "https://www.sony.jp/inzone/products/INZONE_M9/spec.html",
+   "https://www.sony.jp/inzone/products/INZONE_M9/feature_5.html",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=120571/"
+  ]
+ },
+ {
+  "id": "sony-inzone-m3",
+  "name": "INZONE M3",
+  "brand": "SONY",
+  "q": "ソニー INZONE M3",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "高速モード時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": "DP Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": null,
+   "hdr": 400,
+   "ja": "ピーク値(標準値)"
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 615,
+   "h": [
+    479,
+    479
+   ],
+   "d": 248
+  },
+  "base_d_ja": null,
+  "kg": 6.2,
+  "adj": {
+   "h": 70,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "オートKVM、USB-A×3 のハブ",
+  "extra": null,
+  "power_w": 103,
+  "warr_ja": null,
+  "release": 2022,
+  "status": "unknown",
+  "status_ja": "製品ページは残るが、INZONE トップの商品欄にはない、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 85800,
+   "src": "ソニーストア、2026年12月"
+  },
+  "note_ja": "27 型でも解像度はフルHD。",
+  "basis": "official",
+  "url": "https://www.sony.jp/inzone/products/INZONE_M3/",
+  "sources": [
+   "https://www.sony.jp/inzone/products/INZONE_M3/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=120571/",
+   "https://www.sony.jp/products/catalog/INZONE.pdf",
+   "https://www.sony.jp/inzone/"
+  ]
+ },
+ {
+  "id": "iodata-lcd-gdq271uel",
+  "name": "GigaCrysta LCD-GDQ271UEL",
+  "brand": "I-O DATA",
+  "q": "LCD-GDQ271UEL",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": "280Hz 時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": null,
+   "2160": null,
+   "vrr": true,
+   "ja": "国内発表記事"
+  },
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR はピーク値"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "glossy",
+  "body": {
+   "w": 611,
+   "h": [
+    434,
+    584
+   ],
+   "d": 230
+  },
+  "base_d_ja": null,
+  "kg": 5.8,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "3年(焼き付き保証3年、無輝点保証つき)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式サイトは未確認(読み込めず)。国内の発表・価格.com に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 78157,
+   "src": "価格.com 最安、2026年11月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.iodata.jp/file/25-pr011.pdf",
+  "sources": [
+   "https://www.iodata.jp/file/25-pr011.pdf",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=150914/",
+   "https://pc.watch.impress.co.jp/docs/news/2040112.html",
+   "https://www.phileweb.com/sp/news/mobile_pc/202508/20/3676.html"
+  ]
+ },
+ {
+  "id": "iodata-lcd-gdq271ulaq",
+  "name": "GigaCrysta LCD-GDQ271ULAQ",
+  "brand": "I-O DATA",
+  "q": "LCD-GDQ271ULAQ",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 320,
+  "hz_note": "320Hz は DisplayPort 接続時",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "AHVA + 量子ドット",
+  "miniled": 2304,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "オーバードライブと Clear AIM2 を最大にしたとき"
+   }
+  ],
+  "blur": {
+   "name": "Clear AIM2",
+   "ja": "使える Hz や VRR との同時使用の条件は確かめられず"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 1400",
+  "nit": {
+   "sdr": 450,
+   "hdr": 1400,
+   "ja": "HDR はピーク値"
+  },
+  "gamut": "DCI-P3 98%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    398,
+    518
+   ],
+   "d": 239
+  },
+  "base_d_ja": null,
+  "kg": 6.8,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": null,
+  "warr_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式サイトは未確認(読み込めず)。国内の発表・価格.com に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 78979,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "黒と白がある。320Hz は DisplayPort 接続のとき。HDMI の最大 Hz は発表記事に書かれていない。",
+  "basis": "dealer",
+  "url": "https://pc.watch.impress.co.jp/docs/news/2148457.html",
+  "sources": [
+   "https://pc.watch.impress.co.jp/docs/news/2148457.html",
+   "https://www.gdm.or.jp/pressrelease/2026/1014/656153",
+   "https://www.4gamer.net/games/278/G027801/20260919026/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=159534/",
+   "https://www.phileweb.com/sp/news/d-av/202610/14/66163.html"
+  ]
+ },
+ {
+  "id": "iodata-lcd-gdq271ra",
+  "name": "GigaCrysta LCD-GDQ271RA",
+  "brand": "I-O DATA",
+  "q": "LCD-GDQ271RA",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 320,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "AHVA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.2,
+    "t": "GtG",
+    "ja": "オーバードライブと Clear AIM を最大にしたとき"
+   }
+  ],
+  "blur": {
+   "name": "Clear AIM",
+   "ja": "使える Hz や VRR との同時使用の条件は確かめられず"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 500,
+   "hdr": null,
+   "ja": "最大輝度"
+  },
+  "gamut": null,
+  "coat": "matte",
+  "body": {
+   "w": 615,
+   "h": [
+    402,
+    532
+   ],
+   "d": 211
+  },
+  "base_d_ja": null,
+  "kg": 7,
+  "adj": {
+   "h": true,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": null,
+  "warr_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式サイトは未確認(読み込めず)。国内の発表・価格.com に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 47850,
+   "src": "公式直販、2026年3月の発売時"
+  },
+  "note_ja": "黒と白がある。",
+  "basis": "dealer",
+  "url": "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=154496/",
+  "sources": [
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=154496/",
+   "https://www.gdm.or.jp/pressrelease/2026/0204/621685"
+  ]
+ },
+ {
+  "id": "iodata-lcd-gd254u",
+  "name": "GigaCrysta LCD-GD254U",
+  "brand": "I-O DATA",
+  "q": "LCD-GD254U",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 320,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "AHVA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.4,
+    "t": "GtG",
+    "ja": "オーバードライブと Clear AIM を最大にしたとき"
+   }
+  ],
+  "blur": {
+   "name": "Clear AIM",
+   "ja": "使える Hz や VRR との同時使用の条件は確かめられず"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": "matte",
+  "body": {
+   "w": 557,
+   "h": [
+    376,
+    506
+   ],
+   "d": 210
+  },
+  "base_d_ja": null,
+  "kg": 5.9,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": null,
+  "warr_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式サイトは未確認(読み込めず)。国内の発表・価格.com に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 34793,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "320Hz は DisplayPort 接続だけ。HDMI は 240Hz まで。",
+  "basis": "dealer",
+  "url": "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=152379/",
+  "sources": [
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=152379/",
+   "https://www.gdm.or.jp/pressrelease/2025/1022/608946"
+  ]
+ },
+ {
+  "id": "iodata-lcd-gd243ud",
+  "name": "GigaCrysta LCD-GD243UD",
+  "brand": "I-O DATA",
+  "q": "LCD-GD243UD",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "ADS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.2,
+    "t": "GtG",
+    "ja": "オーバードライブと Clear AIM を最大にしたとき"
+   }
+  ],
+  "blur": {
+   "name": "Clear AIM",
+   "ja": "使える Hz や VRR との同時使用の条件は確かめられず"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": "matte",
+  "body": {
+   "w": 539,
+   "h": [
+    411,
+    531
+   ],
+   "d": 215
+  },
+  "base_d_ja": null,
+  "kg": 5.0,
+  "adj": {
+   "h": true,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "ナイトクリアビジョン2(暗い所を明るくする)"
+  ],
+  "power_w": null,
+  "warr_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式サイトは未確認(読み込めず)。国内の発表・価格.com に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 30483,
+   "src": "価格.com 最安(昇降スタンド版)、2026年10月"
+  },
+  "note_ja": "寸法と価格は昇降スタンド付きの LCD-GD243UDB-F のもの。安い UDB と UDW はスタンドの高さを変えられない。",
+  "basis": "dealer",
+  "url": "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=156917/",
+  "sources": [
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=156917/",
+   "https://www.gdm.or.jp/pressrelease/2026/0610/638548",
+   "https://www.phileweb.com/sp/news/d-av/202606/11/65312.html"
+  ]
+ },
+ {
+  "id": "iodata-lcd-gdq271jlaq",
+  "name": "GigaCrysta LCD-GDQ271JLAQ",
+  "brand": "I-O DATA",
+  "q": "LCD-GDQ271JLAQ",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 200,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "AHVA + 量子ドット",
+  "miniled": 576,
+  "resp": [
+   {
+    "ms": 0.9,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": 200,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 1000",
+  "nit": {
+   "sdr": 450,
+   "hdr": 1000,
+   "ja": "HDR はピーク値"
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 614,
+   "h": [
+    409,
+    529
+   ],
+   "d": 194
+  },
+  "base_d_ja": null,
+  "kg": 6.2,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": null,
+  "warr_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "公式サイトは未確認(読み込めず)。国内の発表・価格.com に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 55942,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "200Hz は DisplayPort 接続だけ。HDMI は 144Hz まで。",
+  "basis": "dealer",
+  "url": "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=148867/",
+  "sources": [
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=148867/",
+   "https://pc.watch.impress.co.jp/docs/news/2014056.html",
+   "https://www.phileweb.com/sp/news/mobile_pc/202505/14/3646.html"
+  ]
+ },
+ {
+  "id": "iodata-lcd-gdu271jlaqd",
+  "name": "GigaCrysta S LCD-GDU271JLAQD",
+  "brand": "I-O DATA",
+  "q": "LCD-GDU271JLAQD",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 360,
+   "ja": "DFR(フルHD に切り替え)"
+  },
+  "panel": "IPS",
+  "panel_ja": "IPS + 量子ドット",
+  "miniled": 2304,
+  "resp": [],
+  "blur": {
+   "name": "Clear AIM2",
+   "ja": "黒を挟んで残像を減らす。使える Hz や VRR との同時使用の条件は確かめられず"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [],
+  "ps5": null,
+  "hdr": "DisplayHDR 1400",
+  "nit": {
+   "sdr": 450,
+   "hdr": 1400,
+   "ja": "HDR はピーク値"
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 614,
+   "h": [
+    398,
+    518
+   ],
+   "d": 239
+  },
+  "base_d_ja": null,
+  "kg": 7,
+  "adj": {
+   "h": true,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": null,
+  "warr_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式サイトは未確認(読み込めず)。国内の発表・価格.com に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 89980,
+   "src": "発売時の想定売価、2026年3月"
+  },
+  "note_ja": null,
+  "basis": "dealer",
+  "url": "https://weekly.ascii.jp/elem/000/004/374/4374619/",
+  "sources": [
+   "https://weekly.ascii.jp/elem/000/004/374/4374619/",
+   "https://game.watch.impress.co.jp/docs/preview/2086724.html"
+  ]
+ },
+ {
+  "id": "iodata-gcfx-gd251khb",
+  "name": "GCFX EX-GD251KHB",
+  "brand": "I-O DATA",
+  "q": "GD251KHB",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 300,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "HFS(IPS方式)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.4,
+    "t": "GtG",
+    "ja": "300Hz、ダイナミックOD と Clear AIM DS を最大にしたとき"
+   }
+  ],
+  "blur": {
+   "name": "Clear AIM DS",
+   "ja": "左右のバックライトを上から順に光らせて残像を減らす。使える Hz や VRR との同時使用の条件は確かめられず"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": 300,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 350,
+   "hdr": 500,
+   "ja": "HDR はピーク値"
+  },
+  "gamut": null,
+  "coat": "matte",
+  "body": {
+   "w": 563,
+   "h": [
+    412,
+    412
+   ],
+   "d": 175
+  },
+  "base_d_ja": null,
+  "kg": 3.4,
+  "adj": {
+   "h": null,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 38,
+  "warr_ja": "3年(パネル・バックライト含む、1日16時間以内の使用が条件)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式サイトは未確認(読み込めず)。国内の発表・価格.com に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 24800,
+   "src": "ソフマップ(KH-GD251KHB)、2026年12月"
+  },
+  "note_ja": "EX・KH・HT は売る店の違いで中身は同じ。300Hz は DisplayPort 接続だけ。",
+  "basis": "dealer",
+  "url": "https://www.phileweb.com/sp/news/d-av/202611/11/66354.html",
+  "sources": [
+   "https://www.phileweb.com/sp/news/d-av/202611/11/66354.html",
+   "https://www.sofmap.com/product_detail.aspx?sku=102441106",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=160255/",
+   "https://www.gdm.or.jp/pressrelease/2026/1111/659930"
+  ]
+ },
+ {
+  "id": "iodata-gcfx-gd252uh",
+  "name": "GCFX EX-GD252UH",
+  "brand": "I-O DATA",
+  "q": "EX-GD252UHB",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 260,
+  "hz_note": "260Hz は DisplayPort 接続時",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "HFS(IPS方式)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.8,
+    "t": "GtG",
+    "ja": "260Hz、ダイナミックOD を最大にしたとき"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": 260,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": null,
+  "gamut": null,
+  "coat": "matte",
+  "body": null,
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": null,
+  "warr_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "公式サイトは未確認(読み込めず)。国内の発表・価格.com に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 15980,
+   "src": "価格.com 最安(白)、2026年12月"
+  },
+  "note_ja": "黒と白がある。スピーカーなし、スタンドは角度しか変えられない。",
+  "basis": "dealer",
+  "url": "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=158000/",
+  "sources": [
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=158000/"
+  ]
+ }
+]

@@ -1,0 +1,853 @@
+[
+ {
+  "id": "japannext-jn-od27g280q-hspc6",
+  "name": "JN-OD27G280Q-HSPC6",
+  "brand": "JAPANNEXT",
+  "q": "JAPANNEXT JN-OD27G280Q-HSPC6",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "有機EL",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": "OD 時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 280,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": "65W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": 120,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式製品ページ"
+  },
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 112%(面積比)",
+  "coat": null,
+  "body": {
+   "w": 605,
+   "h": [
+    430,
+    560
+   ],
+   "d": 228
+  },
+  "base_d_ja": null,
+  "kg": 5.2,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C 65W 給電、KVM、USB-A×2",
+  "extra": [
+   "焼き付きを防ぐ画面ケア機能"
+  ],
+  "power_w": null,
+  "warr_ja": "2年(焼き付きの扱いは公式ページに記載なし)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 81980,
+   "src": "JAPANNEXT公式ストア、2026年12月"
+  },
+  "note_ja": "ほぼ同じ仕様の価格.com限定モデル JN-EOD27G280Q-HSPC6 があり、公式の販売価格は 69,980円。",
+  "basis": "official",
+  "url": "https://jp.japannext.com/products/jn-od27g280q-hspc6",
+  "sources": [
+   "https://jp.japannext.com/products/jn-od27g280q-hspc6",
+   "https://jp.japannext.com/collections/gaming-monitors",
+   "https://jp.japannext.com/products/jn-eod27g280q-hspc6/",
+   "https://pc.watch.impress.co.jp/docs/news/2119845.html"
+  ]
+ },
+ {
+  "id": "japannext-jn-ipsm27g320q",
+  "name": "JN-IPSM27G320Q",
+  "brand": "JAPANNEXT",
+  "q": "JAPANNEXT JN-IPSM27G320Q",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 320,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": 1,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "MPRT",
+    "ja": "100Hz 以上のとき"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 320,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": 120,
+   "2160": null,
+   "vrr": true,
+   "ja": "公式製品ページ"
+  },
+  "hdr": "HDR1000相当",
+  "nit": {
+   "sdr": 500,
+   "hdr": 1600,
+   "ja": "1600 は HDR のピーク"
+  },
+  "gamut": "DCI-P3 98%",
+  "coat": null,
+  "body": null,
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": 115,
+   "pivot": true,
+   "swivel": true,
+   "tilt": null
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "照準の表示"
+  ],
+  "power_w": null,
+  "warr_ja": "2年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 59980,
+   "src": "JAPANNEXT公式ストア、2026年12月"
+  },
+  "note_ja": "ミニLEDの分割数と GtG の応答速度は公表されていない。",
+  "basis": "official",
+  "url": "https://jp.japannext.com/products/jn-ipsm27g320q",
+  "sources": [
+   "https://jp.japannext.com/products/jn-ipsm27g320q",
+   "https://www.zaikei.co.jp/releases/3784415/"
+  ]
+ },
+ {
+  "id": "japannext-jn-ipsm27g240q-hsp",
+  "name": "JN-IPSM27G240Q-HSP",
+  "brand": "JAPANNEXT",
+  "q": "JAPANNEXT JN-IPSM27G240Q-HSP",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": 1,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "OD 時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": 120,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式製品ページ"
+  },
+  "hdr": "HDR1000相当",
+  "nit": {
+   "sdr": 450,
+   "hdr": 1000,
+   "ja": "画面の15%表示時は最大1500"
+  },
+  "gamut": "DCI-P3 96%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    395,
+    515
+   ],
+   "d": 216
+  },
+  "base_d_ja": null,
+  "kg": 6.1,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": null
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 43,
+  "warr_ja": "2年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 49980,
+   "src": "JAPANNEXT公式ストア、2026年12月"
+  },
+  "note_ja": "HDMI は 2.1 でも 144Hz まで。ミニLEDの分割数は公式ページに書かれていない。",
+  "basis": "official",
+  "url": "https://jp.japannext.com/products/jn-ipsm27g240q-hsp",
+  "sources": [
+   "https://jp.japannext.com/products/jn-ipsm27g240q-hsp",
+   "https://pc.watch.impress.co.jp/docs/news/2081795.html"
+  ]
+ },
+ {
+  "id": "japannext-jn-t245g300f-hsp",
+  "name": "JN-T245G300F-HSP",
+  "brand": "JAPANNEXT",
+  "q": "JAPANNEXT JN-T245G300F-HSP",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 300,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": "TN",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 3,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 1,
+    "t": "MPRT",
+    "ja": "100Hz 以上のとき"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 300,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式製品ページ"
+  },
+  "hdr": "HDR400相当",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 93%",
+  "coat": null,
+  "body": {
+   "w": 557,
+   "h": [
+    397,
+    512
+   ],
+   "d": 190
+  },
+  "base_d_ja": null,
+  "kg": 4,
+  "adj": {
+   "h": 115,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": true,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 18,
+  "warr_ja": "2年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 23980,
+   "src": "JAPANNEXT公式ストア、2026年12月"
+  },
+  "note_ja": "手ごろな値段で 300Hz。高さ調整のない JN-T245G300F もある。TN なので見る角度で色が変わりやすい。",
+  "basis": "official",
+  "url": "https://jp.japannext.com/products/jn-t245g300f-hsp",
+  "sources": [
+   "https://jp.japannext.com/products/jn-t245g300f-hsp",
+   "https://www.gdm.or.jp/pressrelease/2025/1212/615490"
+  ]
+ },
+ {
+  "id": "japannext-jn-ips245g240f",
+  "name": "JN-IPS245G240F",
+  "brand": "JAPANNEXT",
+  "q": "JAPANNEXT JN-IPS245G240F",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "OD 時"
+   },
+   {
+    "ms": 1,
+    "t": "MPRT",
+    "ja": "100Hz 以上のとき"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式製品ページ"
+  },
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 100%",
+  "coat": null,
+  "body": {
+   "w": 558,
+   "h": [
+    419,
+    419
+   ],
+   "d": 210
+  },
+  "base_d_ja": null,
+  "kg": 3,
+  "adj": {
+   "h": null,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 16,
+  "warr_ja": "2年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 20980,
+   "src": "JAPANNEXT公式ストア、2026年12月"
+  },
+  "note_ja": "ECサイト限定の JN-i245G240F がほぼ同じ仕様。公式ページで確認できるスタンド調整は前後の傾きだけ。",
+  "basis": "official",
+  "url": "https://jp.japannext.com/products/jn-ips245g240f",
+  "sources": [
+   "https://jp.japannext.com/products/jn-ips245g240f",
+   "https://www.gdm.or.jp/pressrelease/2026/0305/625431"
+  ]
+ },
+ {
+  "id": "japannext-jn-ips27g200q",
+  "name": "JN-IPS27G200Q",
+  "brand": "JAPANNEXT",
+  "q": "JAPANNEXT JN-IPS27G200Q",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 200,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "MPRT",
+    "ja": "100Hz 以上のとき"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 200,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": 120,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式製品ページ"
+  },
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 100%",
+  "coat": null,
+  "body": {
+   "w": 613,
+   "h": [
+    523,
+    523
+   ],
+   "d": 225
+  },
+  "base_d_ja": null,
+  "kg": 4.3,
+  "adj": {
+   "h": null,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "照準の表示"
+  ],
+  "power_w": 26,
+  "warr_ja": "2年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 27980,
+   "src": "JAPANNEXT公式ストア、2026年12月"
+  },
+  "note_ja": "白の JN-IPS27G200Q-W と、高さ調整が付く JN-IPS27G200Q-HSP もある。",
+  "basis": "official",
+  "url": "https://jp.japannext.com/products/jn-ips27g200q",
+  "sources": [
+   "https://jp.japannext.com/products/jn-ips27g200q",
+   "https://www.zaikei.co.jp/releases/3749025/",
+   "https://pc.watch.impress.co.jp/docs/news/2161747.html",
+   "https://jp.japannext.com/collections/gaming-monitors"
+  ]
+ },
+ {
+  "id": "japannext-jn-qolc315g240u-hsc6",
+  "name": "JN-QOLC315G240U-HSC6",
+  "brand": "JAPANNEXT",
+  "q": "JAPANNEXT JN-QOLC315G240U-HSC6",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 1700,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": "OD 時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "65W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": null,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式製品ページは「120Hz 接続に対応」とだけ書き、解像度の記載なし"
+  },
+  "hdr": "HDR400相当",
+  "nit": {
+   "sdr": 250,
+   "hdr": 450,
+   "ja": "450 は画面の10%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 714,
+   "h": [
+    510,
+    630
+   ],
+   "d": 303
+  },
+  "base_d_ja": null,
+  "kg": 6.7,
+  "adj": {
+   "h": 120,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": true,
+  "usb_ja": "USB-C 65W 給電、KVM、USB-A×2",
+  "extra": [
+   "焼き付きを防ぐ機能(OLED CARE)",
+   "2画面表示(PBP/PIP)"
+  ],
+  "power_w": null,
+  "warr_ja": "2年(焼き付きの扱いは公式ページに記載なし)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 169800,
+   "src": "JAPANNEXT公式ストア、2026年12月"
+  },
+  "note_ja": "4K の有機ELで画面が曲がっている(1700R)。",
+  "basis": "official",
+  "url": "https://jp.japannext.com/products/JN-QOLC315G240U-HSC6",
+  "sources": [
+   "https://jp.japannext.com/products/JN-QOLC315G240U-HSC6",
+   "https://pc.watch.impress.co.jp/docs/news/2062759.html"
+  ]
+ },
+ {
+  "id": "japannext-jn-v245g240f",
+  "name": "JN-V245G240F",
+  "brand": "JAPANNEXT",
+  "q": "JAPANNEXT JN-V245G240F",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "VA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "MPRT",
+    "ja": "100Hz 以上のとき"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式製品ページ"
+  },
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 558,
+   "h": [
+    419,
+    419
+   ],
+   "d": 180
+  },
+  "base_d_ja": null,
+  "kg": 3,
+  "adj": {
+   "h": null,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-A は給電だけ",
+  "extra": null,
+  "power_w": 16,
+  "warr_ja": "2年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 18470,
+   "src": "JAPANNEXT公式ストア、2026年12月"
+  },
+  "note_ja": "VA で 240Hz の安いモデル。GtG の応答速度は公式ページに書かれていない。EC限定の JN-245VG240F がほぼ同じ仕様。",
+  "basis": "official",
+  "url": "https://jp.japannext.com/products/jn-v245g240f",
+  "sources": [
+   "https://jp.japannext.com/products/jn-v245g240f",
+   "https://pc.watch.impress.co.jp/docs/news/2100246.html"
+  ]
+ }
+]

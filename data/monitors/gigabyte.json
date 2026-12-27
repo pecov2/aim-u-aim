@@ -1,0 +1,2309 @@
+[
+ {
+  "id": "gigabyte-fo27q28g",
+  "name": "AORUS ELITE FO27Q28G",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE FO27Q28G",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "WOLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Ultra Clear",
+   "ja": "黒い画面を挟む方式"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": null,
+   "hdr": 1500,
+   "ja": "HDR は1.5%表示時"
+  },
+  "gamut": "DCI-P3 99.5%",
+  "coat": "glossy",
+  "body": {
+   "w": 605.2,
+   "h": [
+    521.6,
+    521.6
+   ],
+   "d": 204.5
+  },
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": null,
+  "sp": false,
+  "usb_ja": "USB-C 給電 15W",
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "暗い所を見やすくする機能(Night Vision・Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": null,
+  "warr_ja": "3年(焼き付きはさらに1年)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載(国内発売は確認できず)、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "note_ja": "日本公式サイトには載っているが、国内の発売や価格は確認できていない。",
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/AORUS-ELITE-FO27Q28G",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/AORUS-ELITE-FO27Q28G/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/AORUS-ELITE-FO27Q28G"
+  ]
+ },
+ {
+  "id": "gigabyte-fo27q54g",
+  "name": "AORUS ELITE FO27Q54G",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE FO27Q54G",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 540,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "WOLED(第4世代)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Ultra Clear",
+   "ja": "黒い画面を挟む方式"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": "1つは eARC 対応"
+   },
+   {
+    "t": "DP",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": null,
+   "hdr": 1500,
+   "ja": "HDR は1.5%表示時"
+  },
+  "gamut": "DCI-P3 99.5%",
+  "coat": "glossy",
+  "body": {
+   "w": 605.2,
+   "h": [
+    522.2,
+    522.2
+   ],
+   "d": 204.5
+  },
+  "base_d_ja": null,
+  "kg": 6.51,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "暗い所を見やすくする機能(Night Vision・Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 36,
+  "warr_ja": "3年(焼き付きを含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載(国内発売は確認できず)、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "note_ja": "日本公式サイトには載っているが、国内の発売や価格は確認できていない。",
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/FO27Q54G",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/FO27Q54G/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/FO27Q54G"
+  ]
+ },
+ {
+  "id": "gigabyte-fo32u24g",
+  "name": "AORUS ELITE FO32U24G",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE FO32U24G",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 480,
+   "ja": "デュアルモード"
+  },
+  "panel": "OLED",
+  "panel_ja": "WOLED(第4世代)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Ultra Clear",
+   "ja": "黒い画面を挟む方式"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": "1つは eARC 対応"
+   },
+   {
+    "t": "DP",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": null,
+   "hdr": 1500,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99.5%",
+  "coat": "glossy",
+  "body": {
+   "w": 714.3,
+   "h": [
+    608.1,
+    608.1
+   ],
+   "d": 251.7
+  },
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": null,
+  "sp": true,
+  "usb_ja": "USB-A×2 のハブ、KVM、USB-C 給電 65W",
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "暗い所を見やすくする機能(Night Vision・Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": null,
+  "warr_ja": "3年(焼き付きを含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載(国内発売は確認できず)、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "note_ja": "日本公式サイトには載っているが、国内の発売や価格は確認できていない。",
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/FO32U24G",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/FO32U24G/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/FO32U24G"
+  ]
+ },
+ {
+  "id": "gigabyte-fo27q5p",
+  "name": "AORUS FO27Q5P",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE FO27Q5P",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 500,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Ultra Clear",
+   "ja": "黒い画面を挟む方式"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "2.1 UHBR20",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "2.1 UHBR20",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "Mini DisplayPort"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 610.3,
+   "h": [
+    532.5,
+    532.5
+   ],
+   "d": 158.6
+  },
+  "base_d_ja": null,
+  "kg": 7.2,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2×2 のハブ、KVM、USB-C 給電 18W",
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "暗い所を見やすくする機能(Night Vision・Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 49,
+  "warr_ja": "3年(焼き付きを含む)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "価格.com で国内販売中、AORUS日本公式に製品ページあり、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 199800,
+   "src": "発売時のメーカー想定、2025年10月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.aorus.com/jp/monitors/AORUS-FO27Q5P/Key-Features",
+  "sources": [
+   "https://www.gigabyte.com/Monitor/AORUS-FO27Q5P/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.aorus.com/jp/monitors/AORUS-FO27Q5P/Key-Features",
+   "https://www.4gamer.net/games/259/G025981/20251020020/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=32&pdf_Spec108=2",
+   "https://kakaku.com/item/K0001715564/"
+  ]
+ },
+ {
+  "id": "gigabyte-fo27q3",
+  "name": "AORUS FO27Q3",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE FO27Q3",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 360,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": 120,
+   "2160": 120,
+   "vrr": null,
+   "ja": "公式発表で PS5 の動作を確認。4K は縮小表示"
+  },
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 610.3,
+   "h": [
+    532.5,
+    532.5
+   ],
+   "d": 158.6
+  },
+  "base_d_ja": null,
+  "kg": 7.2,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2×2 のハブ、KVM、USB-C 給電 18W",
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "暗い所を見やすくする機能(Night Vision・Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 53,
+  "warr_ja": "3年(焼き付きを含む)",
+  "release": 2024,
+  "status": "unknown",
+  "status_ja": "日本公式に製品ページはあるが、現行一覧には見当たらず、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 162000,
+   "src": "発売時、2024年5月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/AORUS-FO27Q3",
+  "sources": [
+   "https://www.gigabyte.com/Monitor/AORUS-FO27Q3/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/AORUS-FO27Q3",
+   "https://www.gigabyte.com/jp/Press/News/-361"
+  ]
+ },
+ {
+  "id": "gigabyte-fo32u2p",
+  "name": "AORUS FO32U2P",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE FO32U2P",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "2.1 UHBR20",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "2.1 UHBR20",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "Mini DisplayPort"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": 120,
+   "2160": 120,
+   "vrr": null,
+   "ja": "公式発表で PS5 の動作を確認"
+  },
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 718.3,
+   "h": [
+    613.6,
+    613.6
+   ],
+   "d": 158.6
+  },
+  "base_d_ja": null,
+  "kg": 8.53,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2×2 のハブ、KVM、USB-C 給電 65W",
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "暗い所を見やすくする機能(Night Vision・Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 78,
+  "warr_ja": "3年(焼き付きを含む)",
+  "release": 2024,
+  "status": "ended",
+  "status_ja": "日本公式サイトで旧製品の表示、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 231500,
+   "src": "発売時、2024年5月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/AORUS-FO32U2P",
+  "sources": [
+   "https://www.gigabyte.com/us/Monitor/AORUS-FO32U2P/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/AORUS-FO32U2P",
+   "https://www.gigabyte.com/jp/Press/News/-361",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=32&pdf_Spec108=2"
+  ]
+ },
+ {
+  "id": "gigabyte-mo27q28gr",
+  "name": "MO27Q28GR",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE MO27Q28GR",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "WOLED(第4世代)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Ultra Clear",
+   "ja": "黒い画面を挟む方式"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 335,
+   "hdr": 1500,
+   "ja": "HDR は1.5%表示時"
+  },
+  "gamut": "DCI-P3 99.5%",
+  "coat": "glossy",
+  "body": {
+   "w": 604.4,
+   "h": [
+    526.5,
+    526.5
+   ],
+   "d": 187.5
+  },
+  "base_d_ja": null,
+  "kg": 6,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2×2 のハブ、KVM、USB-C 給電 18W",
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 35,
+  "warr_ja": "3年(焼き付きを含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "画面は艶あり。同じ速さでつや消しの MO27Q28G もある。",
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/MO27Q28GR",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/MO27Q28GR/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/MO27Q28GR",
+   "https://pc.watch.impress.co.jp/docs/news/2105253.html",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=32&pdf_Spec108=2"
+  ]
+ },
+ {
+  "id": "gigabyte-go27q24g",
+  "name": "GO27Q24G",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE GO27Q24G",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "WOLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Ultra Clear",
+   "ja": "黒い画面を挟む方式"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 275,
+   "hdr": 1300,
+   "ja": "HDR は1.5%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "glossy",
+  "body": {
+   "w": 604.4,
+   "h": [
+    526.5,
+    526.5
+   ],
+   "d": 187.5
+  },
+  "base_d_ja": null,
+  "kg": 5.6,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": "USB-C 給電 15W",
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "暗い所を明るくする機能(Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 36,
+  "warr_ja": "3年(パネルの焼き付きを含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 69800,
+   "src": "ツクモ、2026年12月に確認"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/GO27Q24G",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/GO27Q24G/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/GO27Q24G",
+   "https://shop.tsukumo.co.jp/goods/4719331878634/",
+   "https://pc.watch.impress.co.jp/docs/news/2107543.html"
+  ]
+ },
+ {
+  "id": "gigabyte-mo27q2",
+  "name": "MO27Q2",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE MO27Q2",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 610.3,
+   "h": [
+    499.5,
+    499.5
+   ],
+   "d": 187.5
+  },
+  "base_d_ja": null,
+  "kg": 6.7,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2×2 のハブ、KVM、USB-C 給電 18W",
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "暗い所を見やすくする機能(Night Vision・Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 41,
+  "warr_ja": "3年(焼き付きを含む)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/MO27Q2",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/MO27Q2/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/MO27Q2",
+   "https://pc.watch.impress.co.jp/docs/news/2008494.html"
+  ]
+ },
+ {
+  "id": "gigabyte-mo27u2",
+  "name": "MO27U2",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE MO27U2",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED(5層タンデム)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Ultra Clear",
+   "ja": "黒い画面を挟む方式。ファームウェア更新が要ることがある"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 610.3,
+   "h": [
+    499.5,
+    499.5
+   ],
+   "d": 191
+  },
+  "base_d_ja": null,
+  "kg": 7.11,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2×2 のハブ、KVM、USB-C 給電 18W",
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "暗い所を見やすくする機能(Night Vision・Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 45,
+  "warr_ja": "3年(焼き付きを含む)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/MO27U2",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/MO27U2/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/MO27U2",
+   "https://pc.watch.impress.co.jp/docs/news/2017045.html"
+  ]
+ },
+ {
+  "id": "gigabyte-mo32u24",
+  "name": "MO32U24",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE MO32U24",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Ultra Clear",
+   "ja": "黒い画面を挟む方式。ファームウェア更新が要ることがある"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": "48Gbps"
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 719,
+   "h": [
+    610,
+    610
+   ],
+   "d": 240
+  },
+  "base_d_ja": null,
+  "kg": 7.95,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2×2 のハブ、KVM、USB-C 給電 18W",
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "暗い所を見やすくする機能(Night Vision・Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 50,
+  "warr_ja": "3年(焼き付きを含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/MO32U24",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/MO32U24/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/MO32U24"
+  ]
+ },
+ {
+  "id": "gigabyte-mo34wqc36",
+  "name": "MO34WQC36",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE MO34WQC36",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": null,
+  "hz": 360,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED(RGB ストライプ)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Ultra Clear",
+   "ja": "黒い画面を挟む方式"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": "48Gbps"
+   },
+   {
+    "t": "DP",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1300,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 811.7,
+   "h": [
+    551.9,
+    551.9
+   ],
+   "d": 230.2
+  },
+  "base_d_ja": null,
+  "kg": 8.89,
+  "adj": {
+   "h": 130,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2×2 のハブ、KVM、USB-C 給電 18W",
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "暗い所を見やすくする機能(Night Vision・Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 48,
+  "warr_ja": "3年(焼き付きを含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載(国内発売は確認できず)、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "note_ja": "日本公式サイトには載っているが、国内の発売や価格は確認できていない。",
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/MO34WQC36",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/MO34WQC36/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/MO34WQC36"
+  ]
+ },
+ {
+  "id": "gigabyte-g25f30t",
+  "name": "G25F30T",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE G25F30T",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 300,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "SuperSpeed IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Aim Stabilizer",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 120%",
+  "coat": "matte",
+  "body": {
+   "w": 556.9,
+   "h": [
+    402,
+    402
+   ],
+   "d": 179.4
+  },
+  "base_d_ja": null,
+  "kg": 3.11,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": null,
+  "warr_ja": "3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載(国内発売は確認できず)、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "note_ja": "日本公式サイトには載っているが、国内の発売や価格は確認できていない。スタンドは傾きだけで、高さは変えられない。",
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/G25F30T",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/G25F30T/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/G25F30T"
+  ]
+ },
+ {
+  "id": "gigabyte-g25f2",
+  "name": "G25F2",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE G25F2",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 200,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "SS IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Aim Stabilizer",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 120%",
+  "coat": "matte",
+  "body": {
+   "w": 556.9,
+   "h": [
+    498.3,
+    498.3
+   ],
+   "d": 187.5
+  },
+  "base_d_ja": null,
+  "kg": 4.34,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 18,
+  "warr_ja": "3年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 16914,
+   "src": "ツクモ、2026年12月に確認"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/G25F2",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/G25F2/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/G25F2",
+   "https://pc.watch.impress.co.jp/docs/news/2017045.html",
+   "https://shop.tsukumo.co.jp/goods/4719331867379/"
+  ]
+ },
+ {
+  "id": "gigabyte-gs25f2",
+  "name": "GS25F2",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE GS25F2",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 200,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "SS IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Aim Stabilizer",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 120%",
+  "coat": "matte",
+  "body": {
+   "w": 556.9,
+   "h": [
+    402,
+    402
+   ],
+   "d": 179.4
+  },
+  "base_d_ja": null,
+  "kg": 3.11,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 18,
+  "warr_ja": "3年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 19800,
+   "src": "発売時の想定、2025年4月"
+  },
+  "note_ja": "発売時はドスパラ専売。スタンドは傾きだけで、高さも変えたいなら同じ性能の G25F2 がある。",
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/GS25F2",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/GS25F2/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gdm.or.jp/pressrelease/2025/0407/582212"
+  ]
+ },
+ {
+  "id": "gigabyte-g27q26mt",
+  "name": "G27Q26MT",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE G27Q26MT",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 275,
+  "hz_note": "OC 時。標準は 260Hz",
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 375,
+   "ja": "フルHDで 375Hz、HD(1280×720)で 540Hz"
+  },
+  "panel": "IPS",
+  "panel_ja": "SuperSpeed IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Aim Stabilizer Sync",
+   "ja": "VRR と同時に使える"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 110%",
+  "coat": "matte",
+  "body": {
+   "w": 613.9,
+   "h": [
+    454.5,
+    454.5
+   ],
+   "d": 205.4
+  },
+  "base_d_ja": null,
+  "kg": 4.35,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "暗い所を見やすくする機能(Night Vision・Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 18,
+  "warr_ja": "3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載(国内発売は確認できず)、2026年12月",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "note_ja": "日本公式サイトには載っているが、国内の発売や価格は未発表。スタンドは傾きだけで、高さは変えられない。",
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/G27Q26MT",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/G27Q26MT/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/G27Q26MT",
+   "https://www.gdm.or.jp/pressrelease/2026/1206/663534"
+  ]
+ },
+ {
+  "id": "gigabyte-m27q2-qd",
+  "name": "M27Q2 QD",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE M27Q2",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 210,
+  "hz_note": "OC 時。標準は 200Hz",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "SS IPS(量子ドット)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Aim Stabilizer Sync",
+   "ja": "VRR と同時に使える"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 612,
+   "h": [
+    515,
+    515
+   ],
+   "d": 192
+  },
+  "base_d_ja": null,
+  "kg": 5.91,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.2×2 のハブ、KVM、USB-C 給電 18W",
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "暗い所を見やすくする機能(Night Vision・Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 30,
+  "warr_ja": "3年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "白い M27Q2 QD ICE もある。",
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/M27Q2",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/M27Q2/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/M27Q2"
+  ]
+ },
+ {
+  "id": "gigabyte-m27up",
+  "name": "M27UP",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE M27UP",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 320,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": "SS IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Aim Stabilizer Sync",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 160,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": null,
+   "2160": 120,
+   "vrr": null,
+   "ja": "公式の仕様欄(4K・120Hz は 4:2:0)"
+  },
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 612,
+   "h": [
+    515,
+    515
+   ],
+   "d": 192
+  },
+  "base_d_ja": null,
+  "kg": 6.65,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2×3 のハブ、KVM、USB-C 給電 18W",
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "暗い所を見やすくする機能(Night Vision・Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 27,
+  "warr_ja": "3年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 69800,
+   "src": "ツクモ、2026年12月に確認"
+  },
+  "note_ja": "白い M27UP ICE もある。",
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/M27UP",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/M27UP/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/M27UP",
+   "https://www.4gamer.net/games/259/G025981/20251020020/",
+   "https://shop.tsukumo.co.jp/goods/4719331868703/"
+  ]
+ },
+ {
+  "id": "gigabyte-gs32qca",
+  "name": "GS32QCA",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE GS32QCA",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 1500,
+  "hz": 180,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "VA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Aim Stabilizer",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": "HDR Ready",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 120%",
+  "coat": "matte",
+  "body": {
+   "w": 709,
+   "h": [
+    497,
+    497
+   ],
+   "d": 238
+  },
+  "base_d_ja": null,
+  "kg": 5.86,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Black Equalizer)",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 26,
+  "warr_ja": "3年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "スタンドは傾きだけで、高さは変えられない。",
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/GS32QCA",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/GS32QCA/sp",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor",
+   "https://www.gigabyte.com/jp/Monitor/GS32QCA",
+   "https://ascii.jp/elem/000/004/264/4264598/"
+  ]
+ },
+ {
+  "id": "gigabyte-mo27q28g",
+  "name": "MO27Q28G",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE MO27Q28G",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "WOLED(第4世代)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Ultra Clear",
+   "ja": "黒い画面を挟む方式。ファームウェア更新が要ることがある"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 335,
+   "hdr": 1500,
+   "ja": "HDR は1.5%表示時"
+  },
+  "gamut": "DCI-P3 99.5%",
+  "coat": "matte",
+  "body": {
+   "w": 604.4,
+   "h": [
+    526.5,
+    526.5
+   ],
+   "d": 187.5
+  },
+  "base_d_ja": null,
+  "kg": 6,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2×2 のハブ、KVM、USB-C 給電 18W",
+  "extra": [
+   "ボタン1つで表示サイズや解像度を切り替える Tactical Switch",
+   "画面に照準を出す機能"
+  ],
+  "power_w": 35,
+  "warr_ja": "3年(パネルの焼き付きを含む)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "GIGABYTE日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 115800,
+   "src": "ツクモ、2026年12月に確認"
+  },
+  "note_ja": "画面はつや消し。同じ速さで画面が艶ありの MO27Q28GR もある。",
+  "basis": "official",
+  "url": "https://www.gigabyte.com/jp/Monitor/MO27Q28G",
+  "sources": [
+   "https://www.gigabyte.com/jp/Monitor/MO27Q28G/sp",
+   "https://www.gigabyte.com/jp/Monitor/MO27Q28G",
+   "https://shop.tsukumo.co.jp/goods/4719331872687/",
+   "https://www.4gamer.net/games/259/G025981/20251020020/"
+  ]
+ },
+ {
+  "id": "gigabyte-mo27q3",
+  "name": "MO27Q3",
+  "brand": "GIGABYTE",
+  "q": "GIGABYTE MO27Q3",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 360,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 610,
+   "h": [
+    499,
+    499
+   ],
+   "d": 190
+  },
+  "base_d_ja": null,
+  "kg": 6.55,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2×2 のハブ、USB-C 給電 18W",
+  "extra": null,
+  "power_w": 40,
+  "warr_ja": "3年(焼き付きを含む)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "価格.com に GIGABYTE 直販で掲載(2026年10月発売)、2026年12月に確認",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.gigabyte.com/Monitor/MO27Q3",
+  "sources": [
+   "https://www.gigabyte.com/Monitor/MO27Q3/sp",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=32&pdf_Spec108=2",
+   "https://www.aorus.com/jp/support/consumer/warranty/Monitor"
+  ]
+ }
+]

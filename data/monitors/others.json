@@ -1,0 +1,3278 @@
+[
+ {
+  "id": "iiyama-gb2591hsu",
+  "name": "G-MASTER GB2591HSU-B1JA",
+  "brand": "iiyama",
+  "q": "iiyama GB2591HSU",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 320,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "FAST IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.4,
+    "t": "MPRT",
+    "ja": "OD +6・MBR +7 のとき"
+   }
+  ],
+  "blur": {
+   "name": "MBR",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": "matte",
+  "body": {
+   "w": 557,
+   "h": [
+    382,
+    532
+   ],
+   "d": 213
+  },
+  "base_d_ja": null,
+  "kg": 5.3,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-A 2口・USB-C 2口(5Gbps)",
+  "extra": [
+   "照準表示",
+   "黒レベル調整"
+  ],
+  "power_w": 30,
+  "warr_ja": "3年(パネル・バックライト含む)。ユーザー登録で5年",
+  "release": null,
+  "status": "current",
+  "status_ja": "マウスコンピューター直販に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 28930,
+   "src": "マウスコンピューター直販、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.mouse-jp.co.jp/store/g/giiyama-gb2591hsu-b1ja/",
+  "sources": [
+   "https://www.mouse-jp.co.jp/store/g/giiyama-gb2591hsu-b1ja/"
+  ]
+ },
+ {
+  "id": "iiyama-gb2471hsu",
+  "name": "G-MASTER GB2471HSU",
+  "brand": "iiyama",
+  "q": "iiyama GB2471HSU",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "FAST IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.3,
+    "t": "MPRT",
+    "ja": "OD +6・MBR +7 のとき"
+   }
+  ],
+  "blur": {
+   "name": "MBR",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": "matte",
+  "body": {
+   "w": 540,
+   "h": [
+    378.5,
+    498.5
+   ],
+   "d": 171
+  },
+  "base_d_ja": null,
+  "kg": 4.8,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-A 1口・USB-C 1口(5Gbps)",
+  "extra": null,
+  "power_w": 18,
+  "warr_ja": "3年(パネル・バックライト含む)。ユーザー登録で5年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "マウスコンピューター直販に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 26950,
+   "src": "マウスコンピューター直販、2026年12月"
+  },
+  "note_ja": "黒(B1)と白(W1)がある。",
+  "basis": "official",
+  "url": "https://www.mouse-jp.co.jp/store/g/giiyama-gb2471hsu-b1/",
+  "sources": [
+   "https://www.mouse-jp.co.jp/store/g/giiyama-gb2471hsu-b1/",
+   "https://www.mouse-jp.co.jp/store/r/ra3050100",
+   "https://www.gdm.or.jp/pressrelease/2026/0122/620082"
+  ]
+ },
+ {
+  "id": "iiyama-gb2771hsu",
+  "name": "G-MASTER GB2771HSU",
+  "brand": "iiyama",
+  "q": "iiyama GB2771HSU",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "FAST IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.4,
+    "t": "MPRT",
+    "ja": "OD +6・MBR +7 のとき"
+   }
+  ],
+  "blur": {
+   "name": "MBR",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": "matte",
+  "body": {
+   "w": 612,
+   "h": [
+    408.5,
+    553.5
+   ],
+   "d": 213
+  },
+  "base_d_ja": null,
+  "kg": 5.6,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-A 1口・USB-C 1口(5Gbps)",
+  "extra": null,
+  "power_w": 19,
+  "warr_ja": "3年(パネル・バックライト含む)。ユーザー登録で5年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "マウスコンピューター直販に掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 29920,
+   "src": "マウスコンピューター直販、2026年12月"
+  },
+  "note_ja": "黒(B1)と白(W1)がある。",
+  "basis": "official",
+  "url": "https://www.mouse-jp.co.jp/store/g/giiyama-gb2771hsu-b1/",
+  "sources": [
+   "https://www.mouse-jp.co.jp/store/g/giiyama-gb2771hsu-b1/",
+   "https://www.mouse-jp.co.jp/store/r/ra3050100",
+   "https://www.gdm.or.jp/pressrelease/2025/1223/616965"
+  ]
+ },
+ {
+  "id": "iiyama-gcb2784hsu",
+  "name": "G-MASTER GCB2784HSU-B1A",
+  "brand": "iiyama",
+  "q": "iiyama GCB2784HSU",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 1500,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.7,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": "matte",
+  "body": {
+   "w": 610.5,
+   "h": [
+    409,
+    553
+   ],
+   "d": 213
+  },
+  "base_d_ja": null,
+  "kg": 5.4,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-A 2口(USB 2.0)",
+  "extra": [
+   "黒レベル調整"
+  ],
+  "power_w": null,
+  "warr_ja": "3年(パネル・バックライト含む)。ユーザー登録で5年(30,000時間まで)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年12月24日に発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 27940,
+   "src": "マウスコンピューター直販(発売時)、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://www.mouse-jp.co.jp/store/g/giiyama-gcb2784hsu-b1a/",
+  "sources": [
+   "https://digitalpr.jp/r/151618",
+   "https://www.itmedia.co.jp/pcuser/articles/2612/24/news072.html",
+   "https://www.mouse-jp.co.jp/store/r/ra3050100"
+  ]
+ },
+ {
+  "id": "iiyama-gcb3486wqscp",
+  "name": "G-MASTER GCB3486WQSCP-B1J",
+  "brand": "iiyama",
+  "q": "iiyama GCB3486WQSCP",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1500,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.4,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "95W給電"
+   }
+  ],
+  "vrr": [],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 500,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": "matte",
+  "body": {
+   "w": 808,
+   "h": [
+    414.5,
+    544.5
+   ],
+   "d": 275
+  },
+  "base_d_ja": null,
+  "kg": 7.95,
+  "adj": {
+   "h": 130,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-A 2口・USB-C 1口(5Gbps)、KVM、有線LAN、USB-C 95W給電",
+  "extra": null,
+  "power_w": 52,
+  "warr_ja": "3年(パネル・バックライト含む)。ユーザー登録で5年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "マウスコンピューター直販に掲載(販売は Amazon)、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.mouse-jp.co.jp/store/g/giiyama-gcb3486wqscp-b1j/",
+  "sources": [
+   "https://www.mouse-jp.co.jp/store/g/giiyama-gcb3486wqscp-b1j/",
+   "https://www.mouse-jp.co.jp/contents/other/company/news/2026/pdf/news_20260217_01.pdf"
+  ]
+ },
+ {
+  "id": "viewsonic-vx2758a-2k-pro-3",
+  "name": "VX2758A-2K-PRO-3",
+  "brand": "ViewSonic",
+  "q": "ViewSonic VX2758A-2K-PRO-3",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "MPRT",
+    "ja": "OD 使用時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": "matte",
+  "body": {
+   "w": 614.1,
+   "h": [
+    453.4,
+    453.4
+   ],
+   "d": 180.3
+  },
+  "base_d_ja": null,
+  "kg": 4.9,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 28,
+  "warr_ja": "3年(パネル・バックライト含む)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "ViewSonic日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 39800,
+   "src": "市場想定価格(発売時)、2024年10月"
+  },
+  "note_ja": "スタンドは上下の傾きしか変えられない。",
+  "basis": "official",
+  "url": "https://www.viewsonic.com/jp/products/lcd/VX2758A-2K-PRO-3",
+  "sources": [
+   "https://www.viewsonic.com/jp/products/sheet/VX2758A-2K-PRO-3",
+   "https://pc.watch.impress.co.jp/docs/news/1630843.html"
+  ]
+ },
+ {
+  "id": "viewsonic-vx2728j2-2k",
+  "name": "VX2728J2-2K",
+  "brand": "ViewSonic",
+  "q": "ViewSonic VX2728J2-2K",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": "matte",
+  "body": {
+   "w": 615,
+   "h": [
+    438,
+    568
+   ],
+   "d": 207
+  },
+  "base_d_ja": null,
+  "kg": 4.7,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 23,
+  "warr_ja": "3年(パネル・バックライト含む)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "ViewSonic日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 38940,
+   "src": "ドスパラ(発売時)、2025年8月"
+  },
+  "note_ja": "ドスパラ専売。黒(-7)と白(-W-7)がある。",
+  "basis": "official",
+  "url": "https://www.viewsonic.com/jp/products/lcd/VX2728J2-2K-7",
+  "sources": [
+   "https://www.viewsonic.com/jp/products/lcd/VX2728J2-2K-7",
+   "https://pc.watch.impress.co.jp/docs/news/2038054.html"
+  ]
+ },
+ {
+  "id": "viewsonic-vx2428j2",
+  "name": "VX2428J2",
+  "brand": "ViewSonic",
+  "q": "ViewSonic VX2428J2",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": "OC 時(メニューで設定)",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "MPRT",
+    "ja": "OD 使用時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": null,
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": "240Hz には付属の HDMI 2.0 ケーブルを使う"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": "matte",
+  "body": {
+   "w": 541.9,
+   "h": [
+    417,
+    547
+   ],
+   "d": 207
+  },
+  "base_d_ja": null,
+  "kg": 3.8,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 25,
+  "warr_ja": "3年(パネル・バックライト含む)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "ViewSonic日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 25000,
+   "src": "約25,000円(発売時)、2025年3月"
+  },
+  "note_ja": "ドスパラ専売。型番の末尾が違う色違いが4種ある。",
+  "basis": "official",
+  "url": "https://www.viewsonic.com/jp/products/lcd/VX2428J2-7",
+  "sources": [
+   "https://www.viewsonic.com/jp/products/lcd/VX2428J2-7",
+   "https://www.gdm.or.jp/pressrelease/2025/0305/577961"
+  ]
+ },
+ {
+  "id": "viewsonic-vx3418c-2k",
+  "name": "VX3418C-2K",
+  "brand": "ViewSonic",
+  "q": "ViewSonic VX3418C-2K",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1500,
+  "hz": 180,
+  "hz_note": "HDMI は 100Hz まで",
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 100,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": "matte",
+  "body": {
+   "w": 808,
+   "h": [
+    411.4,
+    531.4
+   ],
+   "d": 289.4
+  },
+  "base_d_ja": null,
+  "kg": 6.6,
+  "adj": {
+   "h": 120,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 51,
+  "warr_ja": "3年(パネル・バックライト含む)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "ViewSonic日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 41800,
+   "src": "市場想定価格(発売時)、2025年10月"
+  },
+  "note_ja": "Amazon とドスパラで販売。HDMI では 100Hz までなので、180Hz で使うには DisplayPort でつなぐ。",
+  "basis": "official",
+  "url": "https://www.viewsonic.com/jp/products/lcd/VX3418C-2K",
+  "sources": [
+   "https://www.viewsonic.com/jp/products/lcd/VX3418C-2K",
+   "https://pc.watch.impress.co.jp/docs/news/2056418.html"
+  ]
+ },
+ {
+  "id": "asrock-pgo27qsa",
+  "name": "Phantom Gaming PGO27QSA",
+  "brand": "ASRock",
+  "q": "ASRock PGO27QSA",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 1,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "TMDS 6G"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 200,
+   "hdr": 400,
+   "ja": "HDR は10%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "glossy",
+  "body": {
+   "w": 611,
+   "h": [
+    582,
+    582
+   ],
+   "d": 239
+  },
+  "base_d_ja": null,
+  "kg": 5.0,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "照準表示",
+   "照準まわりの拡大(1.5/2/4倍)",
+   "24.5型サイズ表示への切り替え",
+   "暗い所を明るくする Dark Boost"
+  ],
+  "power_w": 90,
+  "warr_ja": "3年(輝点の保証つき。焼き付きの扱いは記載なし)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "ASRock日本公式サイトに掲載、2026年10月30日発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 67764,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "白い PGO27QSA-W もある。",
+  "basis": "official",
+  "url": "https://pg.asrock.com/Monitors/PGO27QSA/index.jp.asp",
+  "sources": [
+   "https://pg.asrock.com/Monitors/PGO27QSA/index.jp.asp",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=159331/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=586"
+  ]
+ },
+ {
+  "id": "asrock-tco27qxa",
+  "name": "Taichi TCO27QXA",
+  "brand": "ASRock",
+  "q": "ASRock TCO27QXA",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 500,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED(第3世代)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR20",
+    "n": 2,
+    "hz": 500,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 500,
+    "res": null,
+    "ja": "48Gbps"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "65W給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "glossy",
+  "body": {
+   "w": 611,
+   "h": [
+    582,
+    582
+   ],
+   "d": 239
+  },
+  "base_d_ja": null,
+  "kg": 5.3,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-A 2口(5Gbps)、KVM、USB-C 65W給電",
+  "extra": [
+   "照準表示",
+   "照準まわりの拡大(1.5/2/4倍)",
+   "24.5型サイズ表示への切り替え",
+   "暗い所を明るくする Dark Boost"
+  ],
+  "power_w": 223,
+  "warr_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年10月30日に日本で発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 147800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://asrock.com/Monitors/Taichi/TCO27QXA/index.asp",
+  "sources": [
+   "https://asrock.com/Monitors/Taichi/TCO27QXA/index.asp",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=159331/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=586"
+  ]
+ },
+ {
+  "id": "asrock-tco27usa",
+  "name": "Taichi TCO27USA",
+  "brand": "ASRock",
+  "q": "ASRock TCO27USA",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED(第4世代 Penta Tandem)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR20",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "48Gbps"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "65W給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "glossy",
+  "body": {
+   "w": 611,
+   "h": [
+    582,
+    582
+   ],
+   "d": 239
+  },
+  "base_d_ja": null,
+  "kg": 5.4,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-A 2口(5Gbps)、KVM、USB-C 65W給電",
+  "extra": [
+   "照準表示",
+   "照準まわりの拡大(1.5/2/4倍)",
+   "24.5型サイズ表示への切り替え",
+   "暗い所を明るくする Dark Boost"
+  ],
+  "power_w": 223,
+  "warr_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "2026年10月30日に日本で発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 169800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.asrock.com/Monitors/Taichi/TCO27USA/index.asp",
+  "sources": [
+   "https://www.asrock.com/Monitors/Taichi/TCO27USA/index.asp",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=159331/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=586"
+  ]
+ },
+ {
+  "id": "asrock-pgo32ufs2c",
+  "name": "Phantom Gaming PGO32UFS2C",
+  "brand": "ASRock",
+  "q": "ASRock PGO32UFS2C",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 480,
+   "ja": "デュアルモード(背面のボタンで切り替え)"
+  },
+  "panel": "OLED",
+  "panel_ja": "WOLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 1,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "FRL 方式"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "65W給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 275,
+   "hdr": 1300,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 715,
+   "h": [
+    602,
+    602
+   ],
+   "d": 280
+  },
+  "base_d_ja": null,
+  "kg": 6.3,
+  "adj": {
+   "h": 100,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-A 3口(5Gbps)、KVM、USB-C 65W給電",
+  "extra": [
+   "照準表示",
+   "照準まわりの拡大(1.5/2/4倍)",
+   "暗い所を明るくする Dark Boost",
+   "4:3 などの表示比率"
+  ],
+  "power_w": 235,
+  "warr_ja": "3年(輝点の保証つき。焼き付きの扱いは記載なし)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "ASRock日本公式サイトに掲載、2026年4月3日発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 148519,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://pg.asrock.com/Monitors/PGO32UFS2C/index.jp.asp",
+  "sources": [
+   "https://pg.asrock.com/Monitors/PGO32UFS2C/index.jp.asp",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=155502/",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=586"
+  ]
+ },
+ {
+  "id": "asrock-pg27qft2c",
+  "name": "Phantom Gaming PG27QFT2C",
+  "brand": "ASRock",
+  "q": "ASRock PG27QFT2C",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 5,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 1,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 96%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    542,
+    542
+   ],
+   "d": 258
+  },
+  "base_d_ja": null,
+  "kg": 7.7,
+  "adj": {
+   "h": 100,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "照準表示",
+   "暗い所を明るくする Dark Boost"
+  ],
+  "power_w": 68,
+  "warr_ja": "3年(輝点の保証つき)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "ASRock日本公式サイトに掲載、2026年4月3日発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 29077,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://pg.asrock.com/Monitors/PG27QFT2C/index.jp.asp",
+  "sources": [
+   "https://pg.asrock.com/Monitors/PG27QFT2C/index.jp.asp",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=586"
+  ]
+ },
+ {
+  "id": "asrock-pg25fft",
+  "name": "Phantom Gaming PG25FFT",
+  "brand": "ASRock",
+  "q": "ASRock PG25FFT",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 94%",
+  "coat": "matte",
+  "body": {
+   "w": 557,
+   "h": [
+    432,
+    432
+   ],
+   "d": 205
+  },
+  "base_d_ja": null,
+  "kg": 2.97,
+  "adj": {
+   "h": null,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "照準表示",
+   "暗い所を明るくする Dark Boost"
+  ],
+  "power_w": 36,
+  "warr_ja": "3年(輝点の保証つき)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "ASRock日本公式サイトに掲載、2026年4月3日発売",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 17163,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "公式の仕様表にあるスタンドの調整は上下の傾きだけ。",
+  "basis": "official",
+  "url": "https://pg.asrock.com/Monitors/PG25FFT/index.jp.asp",
+  "sources": [
+   "https://pg.asrock.com/Monitors/PG25FFT/index.jp.asp",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=586"
+  ]
+ },
+ {
+  "id": "grapht-shooter-27",
+  "name": "THE SHOOTER Gaming Monitor 27\"",
+  "brand": "GRAPHT",
+  "q": "GRAPHT THE SHOOTER Gaming Monitor 27",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 320,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS(量子ドット)",
+  "miniled": 1152,
+  "resp": [
+   {
+    "ms": 5,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "OD 時"
+   }
+  ],
+  "blur": {
+   "name": "MPCS TECH",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR1000",
+  "nit": {
+   "sdr": 450,
+   "hdr": 1000,
+   "ja": null
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    514,
+    514
+   ],
+   "d": 239
+  },
+  "base_d_ja": null,
+  "kg": 6.85,
+  "adj": {
+   "h": 100,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "照準表示",
+   "拡大表示",
+   "Hawk Eye Vision"
+  ],
+  "power_w": 135,
+  "warr_ja": "3年(ドット抜けは1年)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "GRAPHT公式ストアで販売中、2026年10月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 59980,
+   "src": "GRAPHT公式ストア、2026年10月"
+  },
+  "note_ja": "2025年発売の GR2732DML-BK もほぼ同じ仕様。スタンドなしのモデルもある。",
+  "basis": "official",
+  "url": "https://store.grapht.tokyo/products/grt090",
+  "sources": [
+   "https://store.grapht.tokyo/products/grt090",
+   "https://store.grapht.tokyo/products/grt070",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=157189/"
+  ]
+ },
+ {
+  "id": "grapht-gr2532dml",
+  "name": "GR2532DML-BK",
+  "brand": "GRAPHT",
+  "q": "GRAPHT GR2532DML-BK",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 320,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": 1152,
+  "resp": [
+   {
+    "ms": 5,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "OD 時"
+   }
+  ],
+  "blur": {
+   "name": "MPCS TECH",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR1000",
+  "nit": {
+   "sdr": 450,
+   "hdr": 1000,
+   "ja": null
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 558.4,
+   "h": [
+    499,
+    499
+   ],
+   "d": 253.5
+  },
+  "base_d_ja": null,
+  "kg": 5.3,
+  "adj": {
+   "h": 100,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "照準表示",
+   "拡大表示",
+   "Hawk Eye Vision"
+  ],
+  "power_w": 135,
+  "warr_ja": "3年(ドット抜けは1年)",
+  "release": 2025,
+  "status": "unknown",
+  "status_ja": "公式ストアでは売り切れ表示、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 54980,
+   "src": "GRAPHT公式ストア(売り切れ表示)、2026年12月"
+  },
+  "note_ja": "24.5型で WQHD。スタンドなしのモデルもある。",
+  "basis": "official",
+  "url": "https://store.grapht.tokyo/products/grt063",
+  "sources": [
+   "https://store.grapht.tokyo/products/grt063"
+  ]
+ },
+ {
+  "id": "grapht-shooter-27-essential",
+  "name": "THE SHOOTER Gaming Monitor 27\" Essential",
+  "brand": "GRAPHT",
+  "q": "GRAPHT THE SHOOTER 27 Essential",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS(量子ドット)",
+  "miniled": 1,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "?",
+    "ja": "OD 時"
+   }
+  ],
+  "blur": {
+   "name": "MPCS TECH",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR1000",
+  "nit": {
+   "sdr": 450,
+   "hdr": 1000,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    518,
+    518
+   ],
+   "d": 238
+  },
+  "base_d_ja": null,
+  "kg": 6.0,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "照準表示",
+   "拡大表示",
+   "Hawk Eye Vision"
+  ],
+  "power_w": 145,
+  "warr_ja": "3年(ドット抜けは1年)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "GRAPHT公式ストアに掲載(売り切れ表示)、2026年12月27日",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 36980,
+   "src": "GRAPHT公式ストア、2026年12月"
+  },
+  "note_ja": "スタンドなしのモデルもある。公式の表では DisplayPort の数が1と2で食い違う。",
+  "basis": "official",
+  "url": "https://store.grapht.tokyo/products/grt101",
+  "sources": [
+   "https://store.grapht.tokyo/products/grt101"
+  ]
+ },
+ {
+  "id": "grapht-gr2728oel",
+  "name": "GR2728OEL-BK",
+  "brand": "GRAPHT",
+  "q": "GRAPHT GR2728OEL-BK",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": "DSC をオン、PIP/PBP をオフにしたとき",
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 280,
+    "res": null,
+    "ja": "DSC"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 280,
+    "res": null,
+    "ja": "DSC"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": 120,
+   "2160": null,
+   "vrr": true,
+   "ja": "公式FAQ"
+  },
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": "全画面表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 610.7,
+   "h": [
+    533,
+    533
+   ],
+   "d": 253.5
+  },
+  "base_d_ja": null,
+  "kg": 5.25,
+  "adj": {
+   "h": 100,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 105,
+  "warr_ja": "2年(ドット抜けは1年、焼き付きは対象外)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "GRAPHT公式ストアに掲載(売り切れ表示)、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 84800,
+   "src": "GRAPHT公式ストア(売り切れ表示)、2026年12月"
+  },
+  "note_ja": "焼き付きは保証の対象外。スタンドなしのモデルもある。",
+  "basis": "official",
+  "url": "https://store.grapht.tokyo/products/grt082",
+  "sources": [
+   "https://store.grapht.tokyo/products/grt082",
+   "https://support.grapht.tokyo/hc/ja/articles/15576355763983-GRAPHT-Gaming-Monitor-GR2728OEL-BK-SL-%E8%A3%BD%E5%93%81%E4%BB%95%E6%A7%98-FAQ",
+   "https://support.grapht.tokyo/hc/ja/articles/12236791281807-%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E8%A3%BD%E5%93%81%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E4%BF%9D%E8%A8%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+   "https://saiganak.com/ja/product/grapht-gr2728oel-bk/"
+  ]
+ },
+ {
+  "id": "corsair-27qhd240",
+  "name": "XENEON 27QHD240 OLED",
+  "brand": "Corsair",
+  "q": "Corsair XENEON 27QHD240",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "65W給電"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 450,
+   "hdr": 1000,
+   "ja": "1000 は3%表示時、10%表示では800"
+  },
+  "gamut": "DCI-P3 98.5%",
+  "coat": "matte",
+  "body": {
+   "w": 604.42,
+   "h": [
+    530.77,
+    530.77
+   ],
+   "d": 224.26
+  },
+  "base_d_ja": null,
+  "kg": 9,
+  "adj": {
+   "h": 100,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB-A 4口、KVM、USB-C 65W給電",
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "3年(焼き付き・ドット抜け含む)",
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": "ツクモで在庫なし(確認日不明)、メーカーの海外サイトには掲載",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 155980,
+   "src": "市場想定価格(発売時)、2023年6月"
+  },
+  "note_ja": "国内の店では在庫切れが見られるので、買う前に在庫を確かめる。",
+  "basis": "official",
+  "url": "https://www.corsair.com/us/en/p/cm-9030002-na",
+  "sources": [
+   "https://www.corsair.com/us/en/p/cm-9030002-na",
+   "https://shop.tsukumo.co.jp/goods/0840006698647/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=131378/",
+   "https://www.corsair.com/pt/ja/explorer/gamer/monitors/corsair-xeneon-27qhd240-oled-faq/"
+  ]
+ },
+ {
+  "id": "coolermaster-gp27q",
+  "name": "Tempest GP27Q",
+  "brand": "Cooler Master",
+  "q": "Cooler Master Tempest GP27Q",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 165,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Ultra-Speed IPS(量子ドット)",
+  "miniled": 576,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "?",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "90W給電"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "FreeSync",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 1000",
+  "nit": {
+   "sdr": 600,
+   "hdr": 1200,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 98%",
+  "coat": null,
+  "body": null,
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-A 2口、KVM、USB-C 90W給電",
+  "extra": [
+   "黒レベルの調整"
+  ],
+  "power_w": 39.5,
+  "warr_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "メーカーの日本語サイトに掲載。国内での販売は確かめられず",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "note_ja": "ローカル調光を使っている間は、ちらつき防止が効かない。",
+  "basis": "official",
+  "url": "https://www.coolermaster.com/ja-jp/products/tempest-gp27q.html",
+  "sources": [
+   "https://www.coolermaster.com/ja-jp/products/tempest-gp27q.html"
+  ]
+ },
+ {
+  "id": "coolermaster-gp27u",
+  "name": "Tempest GP27U",
+  "brand": "Cooler Master",
+  "q": "Cooler Master Tempest GP27U",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Ultra-Speed IPS(量子ドット)",
+  "miniled": 576,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "?",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": "48Gbps"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "90W給電"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "FreeSync",
+   "G-SYNC Compatible"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": null,
+   "2160": 120,
+   "vrr": null,
+   "ja": "公式製品ページ"
+  },
+  "hdr": "DisplayHDR 1000",
+  "nit": {
+   "sdr": 600,
+   "hdr": 1200,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 98%",
+  "coat": null,
+  "body": null,
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-A 2口、KVM、USB-C 90W給電",
+  "extra": null,
+  "power_w": 47.7,
+  "warr_ja": null,
+  "release": null,
+  "status": "unknown",
+  "status_ja": "メーカーの日本語サイトに掲載。国内での販売は確かめられず",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "note_ja": "ローカル調光を使っている間は、ちらつき防止が効かない。",
+  "basis": "official",
+  "url": "https://www.coolermaster.com/ja-jp/products/tempest-gp27u.html",
+  "sources": [
+   "https://www.coolermaster.com/ja-jp/products/tempest-gp27u.html"
+  ]
+ },
+ {
+  "id": "xiaomi-g27qi-2026",
+  "name": "G27Qi 2026",
+  "brand": "Xiaomi",
+  "q": "Xiaomi G27Qi 2026",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 200,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": null,
+  "body": {
+   "w": 612.95,
+   "h": [
+    470.85,
+    470.85
+   ],
+   "d": 173
+  },
+  "base_d_ja": null,
+  "kg": 4.15,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 48,
+  "warr_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 32980,
+   "src": "発売時の想定価格、価格.comニュース 2026年2月"
+  },
+  "note_ja": "スタンドは前後の傾きだけ。メーカーは DisplayPort 接続をすすめている。公式FAQでは G-SYNC に非対応。",
+  "basis": "official",
+  "url": "https://www.mi.com/jp/product/xiaomi-2k-gaming-monitor-g27qi-2026/",
+  "sources": [
+   "https://www.mi.com/jp/product/xiaomi-2k-gaming-monitor-g27qi-2026/",
+   "https://www.mi.com/jp/product/xiaomi-2k-gaming-monitor-g27qi-2026/specs/",
+   "https://www.mi.com/jp/support/faq/details/KA-637041/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=154840/"
+  ]
+ },
+ {
+  "id": "xiaomi-g25i-2026",
+  "name": "G25i 2026",
+  "brand": "Xiaomi",
+  "q": "Xiaomi G25i 2026",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "応答設定が最速のとき"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 93%",
+  "coat": null,
+  "body": {
+   "w": 557,
+   "h": [
+    445.6,
+    445.6
+   ],
+   "d": 173.1
+  },
+  "base_d_ja": null,
+  "kg": 3.2,
+  "adj": {
+   "h": null,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能",
+   "照準の表示"
+  ],
+  "power_w": 36,
+  "warr_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 17980,
+   "src": "発売時の想定価格、価格.comニュース 2026年8月"
+  },
+  "note_ja": "軽くて HDMI でも 240Hz が出る。公式の仕様で確認できるスタンド調整は前後の傾きだけ。",
+  "basis": "official",
+  "url": "https://www.mi.com/jp/product/xiaomi-gaming-monitor-g25i-2026/",
+  "sources": [
+   "https://www.mi.com/jp/product/xiaomi-gaming-monitor-g25i-2026/",
+   "https://www.mi.com/jp/product/xiaomi-gaming-monitor-g25i-2026/specs/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=157929/"
+  ]
+ },
+ {
+  "id": "xiaomi-g-pro-27qi-2026",
+  "name": "G Pro 27Qi 2026",
+  "brand": "Xiaomi",
+  "q": "Xiaomi G Pro 27Qi 2026",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": 1152,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "OD 時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": "HDR1000",
+  "nit": {
+   "sdr": null,
+   "hdr": 2000,
+   "ja": "画面の10〜30%が白いときのピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 613.3,
+   "h": [
+    521.2,
+    521.2
+   ],
+   "d": 227.3
+  },
+  "base_d_ja": null,
+  "kg": 6,
+  "adj": {
+   "h": 120,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能",
+   "照準の表示"
+  ],
+  "power_w": null,
+  "warr_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 59980,
+   "src": "発売時の想定価格、価格.comニュース 2026年2月"
+  },
+  "note_ja": "HDMI は 2.0。端子ごとの最大Hz は公式の日本語ページに書かれていない。",
+  "basis": "official",
+  "url": "https://www.mi.com/jp/product/xiaomi-mini-led-gaming-monitor-g-pro-27qi/",
+  "sources": [
+   "https://www.mi.com/jp/product/xiaomi-mini-led-gaming-monitor-g-pro-27qi/",
+   "https://www.mi.com/jp/product/xiaomi-mini-led-gaming-monitor-g-pro-27qi/specs/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=154840/"
+  ]
+ },
+ {
+  "id": "xiaomi-g34wqi-2026",
+  "name": "G34WQi 2026",
+  "brand": "Xiaomi",
+  "q": "Xiaomi G34WQi 2026",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1500,
+  "hz": 180,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "公式の注記には 2.1ms の記載もある"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": null,
+  "body": {
+   "w": 811.3,
+   "h": [
+    521.5,
+    521.5
+   ],
+   "d": 277.3
+  },
+  "base_d_ja": null,
+  "kg": 6.5,
+  "adj": {
+   "h": null,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 65,
+  "warr_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 44980,
+   "src": "発売時の想定価格、価格.comニュース 2026年2月"
+  },
+  "note_ja": "FreeSync Premium の認証は DisplayPort だけ。端子ごとの最大Hz は公式の日本語ページに書かれていない。",
+  "basis": "official",
+  "url": "https://www.mi.com/jp/product/xiaomi-curved-gaming-monitor-g34wqi-2026/",
+  "sources": [
+   "https://www.mi.com/jp/product/xiaomi-curved-gaming-monitor-g34wqi-2026/",
+   "https://www.mi.com/jp/product/xiaomi-curved-gaming-monitor-g34wqi-2026/specs/",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=154840/"
+  ]
+ },
+ {
+  "id": "innocn-ga27w1q",
+  "name": "GA27W1Q",
+  "brand": "INNOCN",
+  "q": "INNOCN GA27W1Q",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "65W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 400,
+   "ja": "400 は HDR のピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": null,
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-C 65W 給電、USB-A×2",
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "1年(焼き付きの扱いは公式ページに記載なし)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 101300,
+   "src": "INNOCN公式ストア、2026年12月"
+  },
+  "note_ja": "大きさ・重さは公式ページに書かれていない。焼き付きが保証に入るかも書かれていない。",
+  "basis": "news",
+  "url": "https://jp.innocn.com/products/innocn-27-%E3%82%A4%E3%83%B3%E3%83%81-4k-240hz-qd-oled-0-03ms-%E3%83%97%E3%83%AD%E3%83%95%E3%82%A7%E3%83%83%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB-%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0-%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-ga27w1q",
+  "sources": [
+   "https://ascii.jp/elem/000/004/457/4457002/",
+   "https://jp.innocn.com/products/innocn-27-%E3%82%A4%E3%83%B3%E3%83%81-4k-240hz-qd-oled-0-03ms-%E3%83%97%E3%83%AD%E3%83%95%E3%82%A7%E3%83%83%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB-%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0-%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC-ga27w1q"
+  ]
+ },
+ {
+  "id": "innocn-ga27t1m",
+  "name": "GA27T1M",
+  "brand": "INNOCN",
+  "q": "INNOCN GA27T1M",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 330,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": 1152,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "?",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR1000",
+  "nit": {
+   "sdr": 450,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": null,
+  "base_d_ja": null,
+  "kg": null,
+  "adj": null,
+  "vesa": null,
+  "sp": null,
+  "usb_ja": "USB-A×2",
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "1年",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 45590,
+   "src": "INNOCN公式ストア、2026年12月"
+  },
+  "note_ja": "大きさ・重さ・スタンドの仕様は公式ページに書かれていない。",
+  "basis": "official",
+  "url": "https://jp.innocn.com/products/innocn-ga27t1m-27inch-330hz-wqhd-miniled-gaming-monitor",
+  "sources": [
+   "https://jp.innocn.com/products/innocn-ga27t1m-27inch-330hz-wqhd-miniled-gaming-monitor",
+   "https://jp.innocn.com/collections/22-28-inch"
+  ]
+ },
+ {
+  "id": "innocn-2780s",
+  "name": "2780S",
+  "brand": "INNOCN",
+  "q": "INNOCN 2780S",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 200,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": null,
+  "base_d_ja": null,
+  "kg": null,
+  "adj": null,
+  "vesa": null,
+  "sp": true,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "1年(焼き付きの扱いは公式ページに記載なし)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 45990,
+   "src": "INNOCN公式ストア、2026年12月"
+  },
+  "note_ja": "QD-OLED では安い。大きさや焼き付きの保証は公式ページに書かれていない。",
+  "basis": "official",
+  "url": "https://jp.innocn.com/products/innocn-27-qhd-240hz-0-03ms-qd-oled-gaming-monitor-2780s",
+  "sources": [
+   "https://www.gamespark.jp/release/prtimes/20261022/323127.html",
+   "https://ascii.jp/elem/000/004/445/4445099/",
+   "https://jp.innocn.com/products/innocn-27-qhd-240hz-0-03ms-qd-oled-gaming-monitor-2780s"
+  ]
+ },
+ {
+  "id": "innocn-ga27v1m-max",
+  "name": "GA27V1M MAX",
+  "brand": "INNOCN",
+  "q": "INNOCN GA27V1M MAX",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 320,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": 2304,
+  "resp": [],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [],
+  "ps5": null,
+  "hdr": "HDR1000",
+  "nit": {
+   "sdr": 450,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": null,
+  "base_d_ja": null,
+  "kg": null,
+  "adj": null,
+  "vesa": null,
+  "sp": null,
+  "usb_ja": "USB 端子2つ(90W 給電)",
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "1年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 79650,
+   "src": "INNOCN公式ストア、2026年12月"
+  },
+  "note_ja": "応答速度・大きさ・重さは公式ページに書かれていない。",
+  "basis": "official",
+  "url": "https://jp.innocn.com/products/innocn-ga27v1m-max-27-4k-160hz-fhd-320hz-dual-mode-mini-led-gaming-monitor",
+  "sources": [
+   "https://jp.innocn.com/products/innocn-ga27v1m-max-27-4k-160hz-fhd-320hz-dual-mode-mini-led-gaming-monitor",
+   "https://jp.innocn.com/collections/22-28-inch"
+  ]
+ },
+ {
+  "id": "minifire-mfg24x5q",
+  "name": "MFG24X5Q",
+  "brand": "MINIFIRE",
+  "q": "MINIFIRE MFG24X5Q",
+  "size": 24,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 5,
+    "t": "?",
+    "ja": "通常時"
+   },
+   {
+    "ms": 1,
+    "t": "?",
+    "ja": "OD 時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.2",
+    "n": 2,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 96%",
+  "coat": null,
+  "body": {
+   "w": 540,
+   "h": [
+    402.1,
+    402.1
+   ],
+   "d": 169.3
+  },
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": null,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 36,
+  "warr_ja": "3年",
+  "release": null,
+  "status": "current",
+  "status_ja": "公式サイトに掲載、Amazon で販売、2026年12月",
+  "successor": null,
+  "jp": "retail",
+  "price": null,
+  "note_ja": "24インチに WQHD の手ごろなモデル。公式ページで確認できるスタンド調整は前後の傾きだけ。",
+  "basis": "official",
+  "url": "https://minifire.com/en/products/mfg24x5q",
+  "sources": [
+   "https://minifire.com/en/products/mfg24x5q"
+  ]
+ },
+ {
+  "id": "minifire-mfg27f6q-pro",
+  "name": "MFG27F6Q Pro",
+  "brand": "MINIFIRE",
+  "q": "MINIFIRE MFG27F6Q Pro",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 5,
+    "t": "?",
+    "ja": "通常時"
+   },
+   {
+    "ms": 1,
+    "t": "?",
+    "ja": "OD 時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 320,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 98%",
+  "coat": null,
+  "body": null,
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": true,
+  "usb_ja": "USB-A×2",
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "3年",
+  "release": null,
+  "status": "current",
+  "status_ja": "公式サイトに掲載、Amazon で販売、2026年12月",
+  "successor": null,
+  "jp": "retail",
+  "price": null,
+  "note_ja": "HDMI は 2.1 でも 144Hz まで。台座を含む大きさは公式ページの表記が乱れていて読み取れない。",
+  "basis": "official",
+  "url": "https://minifire.com/en/products/mfg7f6q-pro",
+  "sources": [
+   "https://minifire.com/en/products/mfg7f6q-pro"
+  ]
+ },
+ {
+  "id": "redmagic-gm001j",
+  "name": "4K ゲーミングモニター(GM001J)",
+  "brand": "REDMAGIC",
+  "q": "REDMAGIC GM001J",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": 1152,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "?",
+    "ja": "最速設定"
+   },
+   {
+    "ms": 4.5,
+    "t": "?",
+    "ja": "OD 時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "90W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 1000",
+  "nit": {
+   "sdr": 650,
+   "hdr": 1300,
+   "ja": "1300 はピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 613,
+   "h": [
+    500,
+    500
+   ],
+   "d": 237
+  },
+  "base_d_ja": null,
+  "kg": 7.1,
+  "adj": {
+   "h": true,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": null,
+  "usb_ja": "USB-C 90W 給電、USB-A×2",
+  "extra": [
+   "暗い所を明るくする機能",
+   "照準の表示"
+  ],
+  "power_w": 220,
+  "warr_ja": null,
+  "release": 2023,
+  "status": "unknown",
+  "status_ja": "国内で今も売っているかは確かめられず",
+  "successor": null,
+  "jp": null,
+  "price": null,
+  "note_ja": "2023年の機種。いま国内で新品が買えるかは確かめられなかった。",
+  "basis": "official",
+  "url": "https://global.redmagic.gg/pages/redmagic-4k-gaming-monitor-specs",
+  "sources": [
+   "https://global.redmagic.gg/pages/redmagic-4k-gaming-monitor-specs",
+   "https://pc.watch.impress.co.jp/docs/news/1489096.html"
+  ]
+ }
+]

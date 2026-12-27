@@ -1,0 +1,2993 @@
+[
+ {
+  "id": "msi-mpg-271qr-qd-oled-x50",
+  "name": "MPG 271QR QD-OLED X50",
+  "brand": "MSI",
+  "q": "MSI MPG 271QR X50",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 500,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 500,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "2.1a",
+    "n": 1,
+    "hz": 500,
+    "res": null,
+    "ja": "80Gbps の付属ケーブルと RTX 5070 以上なら DSC なしで 500Hz"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": 120,
+   "2160": null,
+   "vrr": true,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1000,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "semi",
+  "body": {
+   "w": 610,
+   "h": [
+    527,
+    527
+   ],
+   "d": 242
+  },
+  "base_d_ja": null,
+  "kg": 8.2,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.2×2 のハブ、KVM、USB-C 給電 98W",
+  "extra": [
+   "24.5型表示モード",
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)",
+   "離席を検知する AI Care センサー"
+  ],
+  "power_w": 25,
+  "warr_ja": "国内3年(液晶と同じ長さ。焼き付きが対象かは公式に明記なし)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 174799,
+   "src": "MSI公式ストア、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MPG-271QR-QD-OLED-X50",
+  "sources": [
+   "https://jp.msi.com/Monitor/MPG-271QR-QD-OLED-X50/Specification",
+   "https://jp.msi.com/Monitor/MPG-271QR-QD-OLED-X50",
+   "https://jpstore.msi.com/shopbrand/QD-OLED/"
+  ]
+ },
+ {
+  "id": "msi-mag-272qp-qd-oled-x50",
+  "name": "MAG 272QP QD-OLED X50",
+  "brand": "MSI",
+  "q": "MSI MAG 272QP X50",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 500,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 500,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 500,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": 120,
+   "2160": null,
+   "vrr": true,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1000,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "semi",
+  "body": {
+   "w": 611,
+   "h": [
+    533,
+    533
+   ],
+   "d": 242
+  },
+  "base_d_ja": null,
+  "kg": 8,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "24.5型表示モード",
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 25,
+  "warr_ja": "国内3年(液晶と同じ長さ。焼き付きが対象かは公式に明記なし)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "24.5型モードは DSC を切って使い、HDMI で 360Hz、DP で 240Hz までに下がる。",
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-272QP-QD-OLED-X50",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-272QP-QD-OLED-X50/Specification",
+   "https://jp.msi.com/Monitor/MAG-272QP-QD-OLED-X50"
+  ]
+ },
+ {
+  "id": "msi-mag-271qp-qd-oled-x28",
+  "name": "MAG 271QP QD-OLED X28",
+  "brand": "MSI",
+  "q": "MSI MAG 271QP X28",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Anti Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 280,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": 120,
+   "2160": null,
+   "vrr": true,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99.1%",
+  "coat": "semi",
+  "body": {
+   "w": 609,
+   "h": [
+    416,
+    416
+   ],
+   "d": 242
+  },
+  "base_d_ja": null,
+  "kg": 8.2,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "24.5型表示モード",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 25,
+  "warr_ja": "国内3年(液晶と同じ長さ。焼き付きが対象かは公式に明記なし)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 77799,
+   "src": "MSI公式ストア、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-271QP-QD-OLED-X28",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-271QP-QD-OLED-X28/Specification",
+   "https://jpstore.msi.com/shopbrand/ct146/",
+   "https://jp.msi.com/Monitor/MAG-271QP-QD-OLED-X28",
+   "https://jpstore.msi.com/shopbrand/QD-OLED/"
+  ]
+ },
+ {
+  "id": "msi-mpg-271qrx-qd-oled",
+  "name": "MPG 271QRX QD-OLED",
+  "brand": "MSI",
+  "q": "MSI MPG 271QRX",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 360,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": 120,
+   "2160": null,
+   "vrr": true,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "semi",
+  "body": {
+   "w": 610,
+   "h": [
+    422,
+    422
+   ],
+   "d": 242
+  },
+  "base_d_ja": null,
+  "kg": 8.3,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 2.0×2 のハブ、KVM、USB-C 給電 90W",
+  "extra": [
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 33,
+  "warr_ja": "国内3年(液晶と同じ長さ。焼き付きが対象かは公式に明記なし)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 79800,
+   "src": "MSI公式ストアのセール、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MPG-271QRX-QD-OLED",
+  "sources": [
+   "https://jp.msi.com/Monitor/MPG-271QRX-QD-OLED/Specification",
+   "https://jp.msi.com/Monitor/MPG-271QRX-QD-OLED",
+   "https://jpstore.msi.com/shopbrand/QD-OLED/"
+  ]
+ },
+ {
+  "id": "msi-mpg-272urx-qd-oled",
+  "name": "MPG 272URX QD-OLED",
+  "brand": "MSI",
+  "q": "MSI MPG 272URX",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED(5層タンデム)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "2.1a",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "最大 80Gbps"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": null,
+   "2160": 120,
+   "vrr": true,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "semi",
+  "body": {
+   "w": 611,
+   "h": [
+    533,
+    533
+   ],
+   "d": 242
+  },
+  "base_d_ja": null,
+  "kg": 8.1,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.2×2 のハブ、KVM、USB-C 給電 98W",
+  "extra": [
+   "24.5型表示モード",
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 33,
+  "warr_ja": "国内3年(液晶と同じ長さ。焼き付きが対象かは公式に明記なし)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MPG-272URX-QD-OLED",
+  "sources": [
+   "https://jp.msi.com/Monitor/MPG-272URX-QD-OLED/Specification",
+   "https://jp.msi.com/Monitor/MPG-272URX-QD-OLED"
+  ]
+ },
+ {
+  "id": "msi-mag-272up-qd-oled-x24",
+  "name": "MAG 272UP QD-OLED X24",
+  "brand": "MSI",
+  "q": "MSI MAG 272UP X24",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": null,
+   "2160": 120,
+   "vrr": true,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "semi",
+  "body": {
+   "w": 611,
+   "h": [
+    533,
+    533
+   ],
+   "d": 242
+  },
+  "base_d_ja": null,
+  "kg": 8,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "24.5型表示モード",
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 27,
+  "warr_ja": "国内3年(液晶と同じ長さ。焼き付きが対象かは公式に明記なし)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "24.5型モードを使うと 120Hz までに下がる。165Hz で安い MAG 272UP QD-OLED E16 もある。",
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-272UP-QD-OLED-X24",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-272UP-QD-OLED-X24/Specification",
+   "https://jp.msi.com/Monitor/MAG-272UP-QD-OLED-X24"
+  ]
+ },
+ {
+  "id": "msi-mpg-322ur-qd-oled-x24",
+  "name": "MPG 322UR QD-OLED X24",
+  "brand": "MSI",
+  "q": "MSI MPG 322UR X24",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED(5層タンデム)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "SLMB",
+   "ja": "180Hz か 240Hz のときだけ。VRR とは同時に使えない"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "2.1a UHBR20",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "80Gbps。DSC なしの 4K・240Hz は GeForce RTX 50 シリーズが必要"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": null,
+   "2160": 120,
+   "vrr": true,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1000,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "semi",
+  "body": {
+   "w": 718,
+   "h": [
+    478,
+    478
+   ],
+   "d": 242
+  },
+  "base_d_ja": null,
+  "kg": 9.4,
+  "adj": {
+   "h": 110,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.2×2 のハブ、KVM、USB-C 給電 98W",
+  "extra": [
+   "24.5型・27型表示モード",
+   "AI Vision(場面に合わせた自動補正)",
+   "離席を検知する AI Care センサー"
+  ],
+  "power_w": 32,
+  "warr_ja": "国内3年(液晶と同じ長さ。焼き付きが対象かは公式に明記なし)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 198000,
+   "src": "MSI公式ストアのセール、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MPG-322UR-QD-OLED-X24",
+  "sources": [
+   "https://jp.msi.com/Monitor/MPG-322UR-QD-OLED-X24/Specification",
+   "https://jp.msi.com/Monitor/MPG-322UR-QD-OLED-X24",
+   "https://jpstore.msi.com/shopbrand/QD-OLED/"
+  ]
+ },
+ {
+  "id": "msi-mag-321up-qd-oled-x24",
+  "name": "MAG 321UP QD-OLED X24",
+  "brand": "MSI",
+  "q": "MSI MAG 321UP X24",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED(5層タンデム)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "MPRT",
+   "ja": "180Hz か 240Hz のときだけ。VRR・HDR とは同時に使えない"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1000,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "semi",
+  "body": {
+   "w": 720,
+   "h": [
+    484,
+    484
+   ],
+   "d": 242
+  },
+  "base_d_ja": null,
+  "kg": 7.7,
+  "adj": {
+   "h": 110,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "24.5型・27型表示モード",
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 33,
+  "warr_ja": "国内3年(液晶と同じ長さ。焼き付きが対象かは公式に明記なし)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 149800,
+   "src": "MSI公式ストア、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-321UP-QD-OLED-X24",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-321UP-QD-OLED-X24",
+   "https://jp.msi.com/Monitor/MAG-321UP-QD-OLED-X24/Specification",
+   "https://jpstore.msi.com/shopbrand/QD-OLED/"
+  ]
+ },
+ {
+  "id": "msi-mag-oled-321upx18",
+  "name": "MAG OLED 321UPX18",
+  "brand": "MSI",
+  "q": "MSI 321UPX18",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED(第4世代・5層タンデム)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "SLMB",
+   "ja": "180Hz のときだけ。VRR とは同時に使えない"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 450,
+   "ja": "仕様表のピーク値。製品ページは最大1000の表記"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "semi",
+  "body": {
+   "w": 720,
+   "h": [
+    471,
+    471
+   ],
+   "d": 234
+  },
+  "base_d_ja": null,
+  "kg": 8.1,
+  "adj": {
+   "h": 130,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": null,
+  "usb_ja": "USB 5Gbps×2 のハブ、KVM、USB-C 給電 15W",
+  "extra": [
+   "24.5型・27型表示モード",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 26,
+  "warr_ja": "国内3年(液晶と同じ長さ。焼き付きが対象かは公式に明記なし)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-OLED-321UPX18",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-OLED-321UPX18",
+   "https://www.msi.com/Monitor/MAG-OLED-321UPX18/Specification",
+   "https://jp.msi.com/Monitor/MAG-OLED-321UPX18/Specification",
+   "https://pc.watch.impress.co.jp/docs/news/2157949.html"
+  ]
+ },
+ {
+  "id": "msi-mpg-341cqr-qd-oled-x36",
+  "name": "MPG 341CQR QD-OLED X36",
+  "brand": "MSI",
+  "q": "MSI MPG 341CQR X36",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1800,
+  "hz": 360,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED(第5世代・RGB ストライプ)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "SLMB(MPRT モード)",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "2.1a",
+    "n": 1,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1300,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99.3%",
+  "coat": "semi",
+  "body": {
+   "w": 813,
+   "h": [
+    544,
+    544
+   ],
+   "d": 229
+  },
+  "base_d_ja": null,
+  "kg": 7.8,
+  "adj": {
+   "h": 110,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.2×2 のハブ、KVM、USB-C 給電 98W",
+  "extra": [
+   "AI Vision(場面に合わせた自動補正)",
+   "離席を検知する AI Care センサー"
+  ],
+  "power_w": 32,
+  "warr_ja": "国内3年(液晶と同じ長さ。焼き付きが対象かは公式に明記なし)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 226800,
+   "src": "MSI公式ストア、2026年12月"
+  },
+  "note_ja": "家庭用ゲーム機では 16:9 表示になり、左右に黒い帯が出る。",
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MPG-341CQR-QD-OLED-X36",
+  "sources": [
+   "https://jp.msi.com/Monitor/MPG-341CQR-QD-OLED-X36/Specification",
+   "https://jpstore.msi.com/shopbrand/QD-OLED/",
+   "https://jp.msi.com/Monitor/MPG-341CQR-QD-OLED-X36"
+  ]
+ },
+ {
+  "id": "msi-meg-x",
+  "name": "MEG X",
+  "brand": "MSI",
+  "q": "MSI MEG X モニター",
+  "size": 33.98,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1800,
+  "hz": 360,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED(第5世代・RGB ストライプ)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "SLMB",
+   "ja": "240Hz か 360Hz のときだけ。VRR とは同時に使えない"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "2.1a UHBR20",
+    "n": 1,
+    "hz": 360,
+    "res": null,
+    "ja": "最大 80Gbps"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "HDMI VRR"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1300,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "semi",
+  "body": {
+   "w": 812,
+   "h": [
+    548,
+    548
+   ],
+   "d": 238
+  },
+  "base_d_ja": null,
+  "kg": 10,
+  "adj": {
+   "h": 110,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.2×2 のハブ、KVM、USB-C 給電 98W",
+  "extra": [
+   "AI による体力ゲージ表示・照準・場面判定",
+   "離席を検知する AI Care センサー"
+  ],
+  "power_w": 90,
+  "warr_ja": "国内3年(液晶と同じ長さ。焼き付きが対象かは公式に明記なし)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 275000,
+   "src": "MSI公式ストア、2026年12月"
+  },
+  "note_ja": "AI で照準や体力を画面に出す機能は、大会やゲームの規約で使えないことがあるので先に確認したい。",
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MEG-X",
+  "sources": [
+   "https://jp.msi.com/Monitor/MEG-X",
+   "https://us-store.msi.com/MEG-X",
+   "https://pc.watch.impress.co.jp/docs/news/2152246.html",
+   "https://jpstore.msi.com/shopbrand/QD-OLED/"
+  ]
+ },
+ {
+  "id": "msi-mag-255pxf",
+  "name": "MAG 255PXF",
+  "brand": "MSI",
+  "q": "MSI MAG 255PXF",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 300,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "RAPID IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "Anti Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.0b",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 300,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": true,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 90%",
+  "coat": "matte",
+  "body": {
+   "w": 558,
+   "h": [
+    512,
+    512
+   ],
+   "d": 228
+  },
+  "base_d_ja": null,
+  "kg": 5.3,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 18,
+  "warr_ja": "国内3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 24800,
+   "src": "MSI公式ストアのセール、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-255PXF",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-255PXF/Specification",
+   "https://jpstore.msi.com/shopbrand/ct146/",
+   "https://jp.msi.com/Monitor/MAG-255PXF"
+  ]
+ },
+ {
+  "id": "msi-mag-255f-x24",
+  "name": "MAG 255F X24",
+  "brand": "MSI",
+  "q": "MSI MAG 255F X24",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "RAPID IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "Anti Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.0b",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.2a",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 90%",
+  "coat": "matte",
+  "body": {
+   "w": 558,
+   "h": [
+    419,
+    419
+   ],
+   "d": 221
+  },
+  "base_d_ja": null,
+  "kg": 3.3,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 18,
+  "warr_ja": "国内3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 27800,
+   "src": "MSI公式ストア、2026年12月"
+  },
+  "note_ja": "スタンドは傾きだけで、高さは変えられない。",
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-255F-X24",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-255F-X24/Specification",
+   "https://jpstore.msi.com/shopbrand/ct146/",
+   "https://jp.msi.com/Monitor/MAG-255F-X24",
+   "https://pc.watch.impress.co.jp/docs/news/2081889.html"
+  ]
+ },
+ {
+  "id": "msi-mag-245f-x24",
+  "name": "MAG 245F X24",
+  "brand": "MSI",
+  "q": "MSI MAG 245F X24",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "RAPID IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "Anti Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.0b",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.2a",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 87%",
+  "coat": "matte",
+  "body": {
+   "w": 539,
+   "h": [
+    412,
+    412
+   ],
+   "d": 221
+  },
+  "base_d_ja": null,
+  "kg": 3.3,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 18,
+  "warr_ja": "国内3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "スタンドは傾きだけ。高さ調整がほしい人には MAG 245PF X24 がある。",
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-245F-X24",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-245F-X24/Specification",
+   "https://jp.msi.com/Monitor/MAG-245F-X24",
+   "https://pc.watch.impress.co.jp/docs/news/2104138.html"
+  ]
+ },
+ {
+  "id": "msi-mag-245pf-x24",
+  "name": "MAG 245PF X24",
+  "brand": "MSI",
+  "q": "MSI MAG 245PF X24",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "RAPID IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "Anti Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.0b",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.2a",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 87%",
+  "coat": "matte",
+  "body": {
+   "w": 539,
+   "h": [
+    508,
+    508
+   ],
+   "d": 228
+  },
+  "base_d_ja": null,
+  "kg": 5.3,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 18,
+  "warr_ja": "国内3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 19800,
+   "src": "MSI公式ストアのセール、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-245PF-X24",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-245PF-X24/Specification",
+   "https://jpstore.msi.com/shopbrand/ct146/",
+   "https://pc.watch.impress.co.jp/docs/news/2081889.html"
+  ]
+ },
+ {
+  "id": "msi-g255pf-e2",
+  "name": "G255PF E2",
+  "brand": "MSI",
+  "q": "MSI G255PF E2",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "RAPID IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "Anti Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.0b",
+    "n": 2,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.2a",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 93%",
+  "coat": "matte",
+  "body": {
+   "w": 558,
+   "h": [
+    382,
+    382
+   ],
+   "d": 228
+  },
+  "base_d_ja": null,
+  "kg": 5.3,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Night Vision)"
+  ],
+  "power_w": 18,
+  "warr_ja": "国内3年",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 21800,
+   "src": "MSI公式ストアのセール、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/G255PF-E2",
+  "sources": [
+   "https://jp.msi.com/Monitor/G255PF-E2/Specification",
+   "https://jpstore.msi.com/shopbrand/ct146/"
+  ]
+ },
+ {
+  "id": "msi-mag-274qpf-x32",
+  "name": "MAG 274QPF X32",
+  "brand": "MSI",
+  "q": "MSI MAG 274QPF X32",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 320,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "RAPID IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "Anti Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": 120,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 300,
+   "hdr": 400,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 97%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    405,
+    405
+   ],
+   "d": 228
+  },
+  "base_d_ja": null,
+  "kg": 6.7,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "24.5型表示モード",
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 26,
+  "warr_ja": "国内3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 42799,
+   "src": "MSI公式ストアのセール、2026年12月"
+  },
+  "note_ja": "24.5型モードでは 240Hz までに下がる。",
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-274QPF-X32",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-274QPF-X32/Specification",
+   "https://jpstore.msi.com/shopbrand/ct146/",
+   "https://jp.msi.com/Monitor/MAG-274QPF-X32"
+  ]
+ },
+ {
+  "id": "msi-mag-274qpf-e20",
+  "name": "MAG 274QPF E20",
+  "brand": "MSI",
+  "q": "MSI MAG 274QPF E20",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 200,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "RAPID IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "Anti Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.0b",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 200,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": 120,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 300,
+   "hdr": 400,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    407,
+    407
+   ],
+   "d": 228
+  },
+  "base_d_ja": null,
+  "kg": 6.8,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 21,
+  "warr_ja": "国内3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 37800,
+   "src": "MSI公式ストア、2026年10月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-274QPF-E20",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-274QPF-E20/Specification",
+   "https://jpstore.msi.com/shopbrand/ct146/",
+   "https://jp.msi.com/Monitor/MAG-274QPF-E20"
+  ]
+ },
+ {
+  "id": "msi-mag-274qpf-x30mv",
+  "name": "MAG 274QPF X30MV",
+  "brand": "MSI",
+  "q": "MSI MAG 274QPF X30MV",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 300,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "RAPID VA(ミニ LED・量子ドット)",
+  "miniled": 1152,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "Anti Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 300,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 300,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": 120,
+   "2160": null,
+   "vrr": true,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "DisplayHDR 1000",
+  "nit": {
+   "sdr": 400,
+   "hdr": 1000,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 97%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    424,
+    424
+   ],
+   "d": 228
+  },
+  "base_d_ja": null,
+  "kg": 7.5,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "24.5型表示モード",
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 26,
+  "warr_ja": "国内3年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "電源は AC アダプター。24.5型モードは最新ファームウェアが要り、240Hz まで。",
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-274QPF-X30MV",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-274QPF-X30MV/Specification",
+   "https://jp.msi.com/Monitor/MAG-274QPF-X30MV"
+  ]
+ },
+ {
+  "id": "msi-mag-274updf-e16m",
+  "name": "MAG 274UPDF E16M",
+  "brand": "MSI",
+  "q": "MSI MAG 274UPDF E16M",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 320,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": "RAPID IPS(ミニ LED)",
+  "miniled": 1152,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "Anti Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 160,
+    "res": null,
+    "ja": "フルHDは 320Hz"
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 160,
+    "res": null,
+    "ja": "フルHDは 320Hz"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": null,
+   "2160": 120,
+   "vrr": true,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "DisplayHDR 1000",
+  "nit": {
+   "sdr": 400,
+   "hdr": 1000,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 98%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    424,
+    424
+   ],
+   "d": 228
+  },
+  "base_d_ja": null,
+  "kg": 7.5,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "24.5型表示モード",
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 26,
+  "warr_ja": "国内3年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 72800,
+   "src": "MSI公式ストアのセール、2026年12月"
+  },
+  "note_ja": "電源は AC アダプター。24.5型モードでは 4K が 60Hz、フルHDが 240Hz までに下がる。",
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-274UPDF-E16M",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-274UPDF-E16M/Specification",
+   "https://jpstore.msi.com/shopbrand/ct146/",
+   "https://jp.msi.com/Monitor/MAG-274UPDF-E16M"
+  ]
+ },
+ {
+  "id": "msi-mag-272urdf-e16",
+  "name": "MAG 272URDF E16",
+  "brand": "MSI",
+  "q": "MSI MAG 272URDF E16",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 320,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": "RAPID IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "Anti Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 160,
+    "res": null,
+    "ja": "フルHDは 320Hz"
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 160,
+    "res": null,
+    "ja": "フルHDは 320Hz"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": null,
+   "2160": 120,
+   "vrr": true,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 93%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    537,
+    537
+   ],
+   "d": 228
+  },
+  "base_d_ja": null,
+  "kg": 7.4,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 2.0×2 のハブ",
+  "extra": [
+   "24.5型表示モード",
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 25,
+  "warr_ja": "国内3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 52800,
+   "src": "MSI公式ストアのセール、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-272URDF-E16",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-272URDF-E16/Specification",
+   "https://jpstore.msi.com/shopbrand/ct146/",
+   "https://jp.msi.com/Monitor/MAG-272URDF-E16"
+  ]
+ },
+ {
+  "id": "msi-mag-275cqrf-qd-e2",
+  "name": "MAG 275CQRF QD E2",
+  "brand": "MSI",
+  "q": "MSI MAG 275CQRF QD E2",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 1500,
+  "hz": 180,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "RAPID VA(量子ドット)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "Anti Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.0b",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 97%",
+  "coat": "matte",
+  "body": {
+   "w": 612,
+   "h": [
+    429,
+    429
+   ],
+   "d": 237
+  },
+  "base_d_ja": null,
+  "kg": 5.7,
+  "adj": {
+   "h": 110,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": null,
+  "usb_ja": "USB 2.0×2 のハブ、KVM",
+  "extra": [
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 26,
+  "warr_ja": "国内3年",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 49800,
+   "src": "MSI公式ストア、2026年12月"
+  },
+  "note_ja": "電源は AC アダプター。モニターアームの穴は 75mm。",
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-275CQRF-QD-E2",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-275CQRF-QD-E2/Specification",
+   "https://jpstore.msi.com/shopbrand/ct146/"
+  ]
+ },
+ {
+  "id": "msi-mag-27cq6pf",
+  "name": "MAG 27CQ6PF",
+  "brand": "MSI",
+  "q": "MSI MAG 27CQ6PF",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 1500,
+  "hz": 180,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "RAPID VA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "Anti Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.0b",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 80%",
+  "coat": "matte",
+  "body": {
+   "w": 611,
+   "h": [
+    548,
+    548
+   ],
+   "d": 279
+  },
+  "base_d_ja": null,
+  "kg": 5.26,
+  "adj": {
+   "h": 130,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 26,
+  "warr_ja": "国内3年",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 27800,
+   "src": "MSI公式ストアのセール、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MAG-27CQ6PF",
+  "sources": [
+   "https://jp.msi.com/Monitor/MAG-27CQ6PF/Specification",
+   "https://jpstore.msi.com/shopbrand/ct146/"
+  ]
+ },
+ {
+  "id": "msi-mpg-346cqrf-x24",
+  "name": "MPG 346CQRF X24",
+  "brand": "MSI",
+  "q": "MSI MPG 346CQRF X24",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1500,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "RAPID VA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "Anti Motion Blur",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 85%",
+  "coat": "matte",
+  "body": {
+   "w": 808,
+   "h": [
+    538,
+    538
+   ],
+   "d": 279
+  },
+  "base_d_ja": null,
+  "kg": 7.9,
+  "adj": {
+   "h": 100,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 2.0×2 のハブ、KVM、USB-C 給電 98W",
+  "extra": [
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 31,
+  "warr_ja": "国内3年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 79800,
+   "src": "MSI公式ストア、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MPG-346CQRF-X24",
+  "sources": [
+   "https://jp.msi.com/Monitor/MPG-346CQRF-X24/Specification",
+   "https://jpstore.msi.com/shopbrand/ct146/"
+  ]
+ },
+ {
+  "id": "msi-mpg-321urx-qd-oled",
+  "name": "MPG 321URX QD-OLED",
+  "brand": "MSI",
+  "q": "MSI MPG 321URX",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": null,
+   "1440": null,
+   "2160": 120,
+   "vrr": true,
+   "ja": "公式の「次世代ゲーム機」向けの説明(PS5 の名指しはなし)"
+  },
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "semi",
+  "body": {
+   "w": 718,
+   "h": [
+    483,
+    483
+   ],
+   "d": 242
+  },
+  "base_d_ja": null,
+  "kg": 9.6,
+  "adj": {
+   "h": 110,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 2.0×2 のハブ、KVM、USB-C 給電 90W",
+  "extra": [
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 44,
+  "warr_ja": "国内3年(液晶と同じ長さ。焼き付きが対象かは公式に明記なし)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 109800,
+   "src": "MSI公式ストアのセール(白の MPG 321URXW)、2026年12月"
+  },
+  "note_ja": "白い MPG 321URXW もある。",
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MPG-321URX-QD-OLED",
+  "sources": [
+   "https://jp.msi.com/Monitor/MPG-321URX-QD-OLED/Specification",
+   "https://jpstore.msi.com/shopbrand/QD-OLED/",
+   "https://jp.msi.com/Monitor/MPG-321URX-QD-OLED"
+  ]
+ },
+ {
+  "id": "msi-mpg-491cqpx-qd-oled",
+  "name": "MPG 491CQPX QD-OLED",
+  "brand": "MSI",
+  "q": "MSI MPG 491CQPX",
+  "size": 49,
+  "ratio": "32:9",
+  "res": [
+   5120,
+   1440
+  ],
+  "curve": 1800,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "DP Alt Mode"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99.26%",
+  "coat": "semi",
+  "body": {
+   "w": 1195,
+   "h": [
+    410,
+    410
+   ],
+   "d": 328
+  },
+  "base_d_ja": null,
+  "kg": 10.6,
+  "adj": {
+   "h": 100,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 2.0×2 のハブ、KVM、USB-C 給電 98W",
+  "extra": [
+   "暗い所を明るくする機能(Night Vision)",
+   "AI Vision(場面に合わせた自動補正)"
+  ],
+  "power_w": 50,
+  "warr_ja": "国内3年(液晶と同じ長さ。焼き付きが対象かは公式に明記なし)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "MSI日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 239800,
+   "src": "MSI公式ストア、2026年12月"
+  },
+  "note_ja": "幅が約120cm、奥行きが約33cm あるので、机の広さを先に測りたい。",
+  "basis": "official",
+  "url": "https://jp.msi.com/Monitor/MPG-491CQPX-QD-OLED",
+  "sources": [
+   "https://jp.msi.com/Monitor/MPG-491CQPX-QD-OLED/Specification",
+   "https://jpstore.msi.com/shopbrand/QD-OLED/"
+  ]
+ },
+ {
+  "id": "msi-mag-275cqdf-x24",
+  "name": "MAG 275CQDF X24",
+  "brand": "MSI",
+  "q": "MSI MAG 275CQDF X24",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 1500,
+  "hz": 240,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": {
+   "res": [
+    1280,
+    720
+   ],
+   "hz": 400,
+   "ja": "デュアルモード(HD)"
+  },
+  "panel": "VA",
+  "panel_ja": "RAPID VA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.0b",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": "HD は 288Hz"
+   },
+   {
+    "t": "DP",
+    "v": "1.4a",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "HD は 400Hz"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "HDMI VRR"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": 120,
+   "2160": null,
+   "vrr": true,
+   "ja": "公式(グローバル)の仕様表"
+  },
+  "hdr": "HDR Ready",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 96%",
+  "coat": "matte",
+  "body": {
+   "w": 612,
+   "h": [
+    440,
+    440
+   ],
+   "d": 250
+  },
+  "base_d_ja": null,
+  "kg": 4.7,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 26,
+  "warr_ja": "国内3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "MSI日本公式ストアで販売中、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 37800,
+   "src": "MSI公式ストア、2026年12月"
+  },
+  "note_ja": "スタンドは傾きだけで、高さは変えられない。",
+  "basis": "official",
+  "url": "https://www.msi.com/Monitor/MAG-275CQDF-X24/Specification",
+  "sources": [
+   "https://storage-asset.msi.com/datasheet/monitor/jp/MAG-275CQDF-X24.pdf",
+   "https://www.msi.com/Monitor/MAG-275CQDF-X24/Specification",
+   "https://jpstore.msi.com/shopbrand/ct146/"
+  ]
+ }
+]

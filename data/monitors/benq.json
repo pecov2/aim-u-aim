@@ -1,0 +1,2638 @@
+[
+ {
+  "id": "zowie-xl2586x-plus",
+  "name": "XL2586X+",
+  "brand": "ZOWIE",
+  "q": "ZOWIE XL2586X+",
+  "size": 24.1,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 600,
+  "hz_note": null,
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": "Fast TN",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "?",
+    "ja": "発売時の発表値。いまの製品ページは応答速度を載せていない"
+   }
+  ],
+  "blur": {
+   "name": "DyAc 2",
+   "ja": "VRR と同時に使えない(VRR をオンにすると自動でオフ)。600Hz でも使える。100Hz 以上の入力で使うのがメーカーの案内"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 600,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 3,
+    "hz": 600,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式製品ページ"
+  },
+  "hdr": null,
+  "nit": {
+   "sdr": 320,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 576.15,
+   "h": [
+    362.3,
+    517.3
+   ],
+   "d": 171.65
+  },
+  "base_d_ja": null,
+  "kg": 5.9,
+  "adj": {
+   "h": 155,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "S.Switch(手元リモコン)",
+   "アイシールド(遮光板)",
+   "Black eQualizer(暗い所を明るくする)",
+   "Color Vibrance",
+   "XL Setting to Share(設定の共有)"
+  ],
+  "power_w": 65,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月(公式ストアは在庫切れ表示)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 177000,
+   "src": "価格.com 最安、2026年10月"
+  },
+  "note_ja": "600Hz は Windows 11(2023年11月以降の更新)が必要。DyAc 2 と可変リフレッシュレートは同時に使えない。",
+  "basis": "official",
+  "url": "https://zowie.benq.com/ja-jp/monitor/xl2586x-plus.html",
+  "sources": [
+   "https://zowie.benq.com/ja-jp/monitor/xl2586x-plus.html",
+   "https://zowie.benq.com/ja-jp/knowledge/monitor/what-is-dyac.html",
+   "https://zowie.benq.com/ja-jp/support/products/monitor/xl2586x-plus/faq.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://pc.watch.impress.co.jp/docs/news/1664909.html",
+   "https://www.phileweb.com/sp/news/mobile_pc/202502/21/3624.html",
+   "https://search.kakaku.com/XL2586X%2B/"
+  ]
+ },
+ {
+  "id": "zowie-xl2566x-plus",
+  "name": "XL2566X+",
+  "brand": "ZOWIE",
+  "q": "ZOWIE XL2566X+",
+  "size": 24.1,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 400,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": "Fast TN",
+  "miniled": null,
+  "resp": [],
+  "blur": {
+   "name": "DyAc 2",
+   "ja": "VRR と同時に使えない(VRR をオンにすると自動でオフ)。100Hz 以上の入力で使うのがメーカーの案内"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 400,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 3,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": false,
+   "ja": "公式製品ページ・公式FAQ(PS5 の VRR は HDMI 2.1 だけ)"
+  },
+  "hdr": null,
+  "nit": {
+   "sdr": 320,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 576.15,
+   "h": [
+    362.3,
+    517.3
+   ],
+   "d": 171.65
+  },
+  "base_d_ja": null,
+  "kg": 5.8,
+  "adj": {
+   "h": 155,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "S.Switch(手元リモコン)",
+   "アイシールド(遮光板)",
+   "Black eQualizer(暗い所を明るくする)",
+   "Color Vibrance",
+   "XL Setting to Share(設定の共有)"
+  ],
+  "power_w": 65,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月(公式ストアは在庫切れ表示)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 117972,
+   "src": "ソフマップ、2026年12月"
+  },
+  "note_ja": "400Hz は DisplayPort 接続だけ。HDMI は 240Hz まで。",
+  "basis": "official",
+  "url": "https://zowie.benq.com/ja-jp/monitor/xl2566x-plus.html",
+  "sources": [
+   "https://zowie.benq.com/ja-jp/monitor/xl2566x-plus.html",
+   "https://zowie.benq.com/ja-jp/knowledge/monitor/what-is-dyac.html",
+   "https://zowie.benq.com/ja-jp/support/products/monitor/xl2586x-plus/faq.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://zowie.benq.com/ja-jp/support/faq/0221006.html",
+   "https://shop.tsukumo.co.jp/goods/0406622186014/",
+   "https://www.sofmap.com/product_detail.aspx?sku=101249747"
+  ]
+ },
+ {
+  "id": "zowie-xl2546x-plus",
+  "name": "XL2546X+",
+  "brand": "ZOWIE",
+  "q": "ZOWIE XL2546X+",
+  "size": 24.1,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": "Fast TN",
+  "miniled": null,
+  "resp": [],
+  "blur": {
+   "name": "DyAc 2",
+   "ja": "VRR と同時に使えない(VRR をオンにすると自動でオフ)。100Hz 以上の入力で使うのがメーカーの案内"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.2",
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 3,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": false,
+   "ja": "公式製品ページ・公式FAQ(PS5 の VRR は HDMI 2.1 だけ)"
+  },
+  "hdr": null,
+  "nit": {
+   "sdr": 320,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 576.15,
+   "h": [
+    362.3,
+    517.3
+   ],
+   "d": 171.65
+  },
+  "base_d_ja": null,
+  "kg": 5.8,
+  "adj": {
+   "h": 155,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "S.Switch(手元リモコン)",
+   "アイシールド(遮光板)",
+   "Black eQualizer(暗い所を明るくする)",
+   "Color Vibrance",
+   "XL Setting to Share(設定の共有)"
+  ],
+  "power_w": 65,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月(公式ストアは在庫切れ表示)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 94800,
+   "src": "NTT-X Store、2026年12月(在庫切れ)"
+  },
+  "note_ja": "280Hz は DisplayPort 接続で使う。DyAc 2 と可変リフレッシュレートは同時に使えない。",
+  "basis": "official",
+  "url": "https://zowie.benq.com/ja-jp/monitor/xl2546x-plus.html",
+  "sources": [
+   "https://zowie.benq.com/ja-jp/monitor/xl2546x-plus.html",
+   "https://zowie.benq.com/ja-jp/knowledge/monitor/what-is-dyac.html",
+   "https://zowie.benq.com/ja-jp/support/products/monitor/xl2586x-plus/faq.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://zowie.benq.com/ja-jp/support/faq/0221006.html",
+   "https://pc.watch.impress.co.jp/docs/news/1647920.html",
+   "https://nttxstore.jp/shop/g/gBQ16740273/"
+  ]
+ },
+ {
+  "id": "zowie-xl2540x-plus",
+  "name": "XL2540X+",
+  "brand": "ZOWIE",
+  "q": "ZOWIE XL2540X+",
+  "size": 24.1,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": "Fast TN",
+  "miniled": null,
+  "resp": [],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.2",
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 3,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": false,
+   "ja": "公式製品ページ・公式FAQ(PS5 の VRR は HDMI 2.1 だけ)"
+  },
+  "hdr": null,
+  "nit": {
+   "sdr": 320,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 576.15,
+   "h": [
+    362.3,
+    517.3
+   ],
+   "d": 171.65
+  },
+  "base_d_ja": null,
+  "kg": 5.8,
+  "adj": {
+   "h": 155,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "S.Switch(手元リモコン)",
+   "アイシールド(遮光板)",
+   "Black eQualizer(暗い所を明るくする)",
+   "Color Vibrance",
+   "XL Setting to Share(設定の共有)"
+  ],
+  "power_w": 65,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月(公式ストアは在庫切れ表示)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 53900,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "XL2546X+ と違い、残像を減らす DyAc 2 は付いていない。",
+  "basis": "official",
+  "url": "https://zowie.benq.com/ja-jp/monitor/xl2540x-plus.html",
+  "sources": [
+   "https://zowie.benq.com/ja-jp/monitor/xl2540x-plus.html",
+   "https://zowie.benq.com/ja-jp/knowledge/monitor/what-is-dyac.html",
+   "https://zowie.benq.com/ja-jp/support/products/monitor/xl2586x-plus/faq.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://zowie.benq.com/ja-jp/support/faq/0221006.html",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=151403/",
+   "https://shop.tsukumo.co.jp/goods/0406622418016/",
+   "https://zowie.benq.com/en-us/support/products/monitor/xl2546x-plus/faq.html"
+  ]
+ },
+ {
+  "id": "zowie-xl2586x",
+  "name": "XL2586X",
+  "brand": "ZOWIE",
+  "q": "ZOWIE XL2586X",
+  "size": 24.1,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 540,
+  "hz_note": null,
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": "Fast TN",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "発売時の発表値。いまの製品ページは応答速度を載せていない"
+   }
+  ],
+  "blur": {
+   "name": "DyAc 2",
+   "ja": "VRR と同時に使えない(VRR をオンにすると自動でオフ)。100Hz 以上の入力で使うのがメーカーの案内"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 540,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 3,
+    "hz": 540,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式製品ページ"
+  },
+  "hdr": null,
+  "nit": {
+   "sdr": 320,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 576.15,
+   "h": [
+    362.3,
+    517.3
+   ],
+   "d": 181.68
+  },
+  "base_d_ja": null,
+  "kg": 5.9,
+  "adj": {
+   "h": 155,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "S.Switch(手元リモコン)",
+   "アイシールド(遮光板)",
+   "Black eQualizer(暗い所を明るくする)",
+   "Color Vibrance",
+   "XL Setting to Share(設定の共有)"
+  ],
+  "power_w": 65,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2024,
+  "status": "ended",
+  "status_ja": "日本公式ページに「生産終了」、2026年11月",
+  "successor": "zowie-xl2586x-plus",
+  "jp": "official",
+  "price": {
+   "yen": 168300,
+   "src": "公式直販、2024年5月の発売時"
+  },
+  "note_ja": "540Hz は Windows 11(2023年11月以降の更新)が必要。後継は 600Hz の XL2586X+。",
+  "basis": "official",
+  "url": "https://zowie.benq.com/ja-jp/monitor/xl2586x.html",
+  "sources": [
+   "https://zowie.benq.com/ja-jp/monitor/xl2586x.html",
+   "https://zowie.benq.com/ja-jp/knowledge/monitor/what-is-dyac.html",
+   "https://zowie.benq.com/ja-jp/support/products/monitor/xl2586x-plus/faq.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=140172/"
+  ]
+ },
+ {
+  "id": "zowie-xl2546x",
+  "name": "XL2546X",
+  "brand": "ZOWIE",
+  "q": "ZOWIE XL2546X",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": "Fast TN",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "発売時の発表値。いまの製品ページは応答速度を載せていない"
+   }
+  ],
+  "blur": {
+   "name": "DyAc 2",
+   "ja": "VRR と同時に使えない(VRR をオンにすると自動でオフ)。100Hz 以上の入力で使うのがメーカーの案内"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.2",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 3,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": false,
+   "ja": "公式製品ページ・公式FAQ(PS5 の VRR は HDMI 2.1 だけ)"
+  },
+  "hdr": null,
+  "nit": {
+   "sdr": 320,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 576.15,
+   "h": [
+    362.3,
+    517.3
+   ],
+   "d": 181.68
+  },
+  "base_d_ja": null,
+  "kg": 6.1,
+  "adj": {
+   "h": 155,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "S.Switch(手元リモコン)",
+   "アイシールド(遮光板)",
+   "Black eQualizer(暗い所を明るくする)",
+   "Color Vibrance",
+   "XL Setting to Share(設定の共有)"
+  ],
+  "power_w": 45,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月(公式ストアは在庫切れ表示)",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 87000,
+   "src": "発売時の予想価格(約)、2024年2月"
+  },
+  "note_ja": "後から出た 280Hz の XL2546X+ は 24.1 型。24.5 型が欲しい人はこちら。",
+  "basis": "official",
+  "url": "https://zowie.benq.com/ja-jp/monitor/xl2546x.html",
+  "sources": [
+   "https://zowie.benq.com/ja-jp/monitor/xl2546x.html",
+   "https://zowie.benq.com/ja-jp/knowledge/monitor/what-is-dyac.html",
+   "https://zowie.benq.com/ja-jp/support/products/monitor/xl2586x-plus/faq.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://zowie.benq.com/ja-jp/support/faq/0221006.html",
+   "https://pc.watch.impress.co.jp/docs/news/1565965.html"
+  ]
+ },
+ {
+  "id": "zowie-xq2566x",
+  "name": "XQ2566X",
+  "brand": "ZOWIE",
+  "q": "ZOWIE XQ2566X",
+  "size": 24.1,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 360,
+  "hz_note": null,
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": "Fast TN",
+  "miniled": null,
+  "resp": [],
+  "blur": {
+   "name": "DyAc 3",
+   "ja": "公式FAQは DyAc と VRR の同時使用は不可と案内(DyAc 3 の名指しはなし)。100Hz 以上の入力で使うのがメーカーの案内"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 3,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": 120,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式製品ページ"
+  },
+  "hdr": null,
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 576.15,
+   "h": [
+    372.39,
+    527.38
+   ],
+   "d": 225.4
+  },
+  "base_d_ja": null,
+  "kg": 6.9,
+  "adj": {
+   "h": 155,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "S.Switch(手元リモコン)",
+   "アイシールド(遮光板)",
+   "Black eQualizer(暗い所を明るくする)",
+   "Color Vibrance",
+   "XL Setting to Share(設定の共有)",
+   "バトルロイヤル向けカラーフィルター",
+   "ZOWIE Sync アプリ"
+  ],
+  "power_w": 80,
+  "warr_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 164800,
+   "src": "価格.com 最安・ツクモ、2026年12月"
+  },
+  "note_ja": "PS5 は 1440p・120Hz まで。360Hz は対応する GPU が必要。",
+  "basis": "official",
+  "url": "https://zowie.benq.com/ja-jp/monitor/xq2566x.html",
+  "sources": [
+   "https://zowie.benq.com/ja-jp/monitor/xq2566x.html",
+   "https://zowie.benq.com/ja-jp/knowledge/monitor/what-is-dyac.html",
+   "https://zowie.benq.com/ja-jp/support/products/monitor/xl2586x-plus/faq.html",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=158114/",
+   "https://www.bcnretail.com/news/detail/20260819_652621.html",
+   "https://zowie.benq.eu/en-eu/support/products/monitor/xq2766x/faq.html",
+   "https://shop.tsukumo.co.jp/goods/0406622986010/",
+   "https://search.kakaku.com/xq2566x/"
+  ]
+ },
+ {
+  "id": "zowie-xq2766x",
+  "name": "XQ2766X",
+  "brand": "ZOWIE",
+  "q": "ZOWIE XQ2766X",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 360,
+  "hz_note": null,
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": "Fast TN",
+  "miniled": null,
+  "resp": [],
+  "blur": {
+   "name": "DyAc 3",
+   "ja": "公式FAQは DyAc と VRR の同時使用は不可と案内(DyAc 3 の名指しはなし)。100Hz 以上の入力で使うのがメーカーの案内"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 3,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": 120,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式製品ページ"
+  },
+  "hdr": null,
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 634,
+   "h": [
+    411.48,
+    566.5
+   ],
+   "d": 225.46
+  },
+  "base_d_ja": null,
+  "kg": 8.0,
+  "adj": {
+   "h": 155,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "S.Switch(手元リモコン)",
+   "アイシールド(遮光板)",
+   "Black eQualizer(暗い所を明るくする)",
+   "Color Vibrance",
+   "XL Setting to Share(設定の共有)",
+   "バトルロイヤル向けカラーフィルター",
+   "ZOWIE Sync アプリ"
+  ],
+  "power_w": 80,
+  "warr_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "PS5 は 1440p・120Hz まで。360Hz は対応する GPU が必要。",
+  "basis": "official",
+  "url": "https://zowie.benq.com/ja-jp/monitor/xq2766x.html",
+  "sources": [
+   "https://zowie.benq.com/ja-jp/monitor/xq2766x.html",
+   "https://zowie.benq.com/ja-jp/knowledge/monitor/what-is-dyac.html",
+   "https://zowie.benq.com/ja-jp/support/products/monitor/xl2586x-plus/faq.html",
+   "https://www.bcnretail.com/news/detail/20260819_652621.html",
+   "https://zowie.benq.eu/en-eu/support/products/monitor/xq2766x/faq.html",
+   "https://game.watch.impress.co.jp/docs/kikaku/2132481.html"
+  ]
+ },
+ {
+  "id": "zowie-xl2566k",
+  "name": "XL2566K",
+  "brand": "ZOWIE",
+  "q": "ZOWIE XL2566K",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 360,
+  "hz_note": null,
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": "Fast TN",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "発売時の発表値。いまの製品ページは応答速度を載せていない"
+   }
+  ],
+  "blur": {
+   "name": "DyAc+",
+   "ja": "VRR と同時に使えない(VRR をオンにすると自動でオフ)。使える下限は 100Hz"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": false,
+   "ja": "公式製品ページ・公式FAQ(PS5 の VRR は HDMI 2.1 だけ)"
+  },
+  "hdr": null,
+  "nit": {
+   "sdr": 320,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 571,
+   "h": [
+    366.17,
+    521.17
+   ],
+   "d": 200.18
+  },
+  "base_d_ja": null,
+  "kg": 6.2,
+  "adj": {
+   "h": 155,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "S.Switch(手元リモコン)",
+   "アイシールド(遮光板)",
+   "Black eQualizer(暗い所を明るくする)",
+   "Color Vibrance",
+   "XL Setting to Share(設定の共有)"
+  ],
+  "power_w": 40,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2022,
+  "status": "ended",
+  "status_ja": "日本公式ページに「生産終了」、2026年11月",
+  "successor": "zowie-xl2566x-plus",
+  "jp": "official",
+  "price": {
+   "yen": 110800,
+   "src": "ツクモ、完売時の表示価格"
+  },
+  "note_ja": "360Hz は DisplayPort 接続で使う。生産終了で、後継は 400Hz の XL2566X+。",
+  "basis": "official",
+  "url": "https://zowie.benq.com/ja-jp/monitor/xl2566k.html",
+  "sources": [
+   "https://zowie.benq.com/ja-jp/monitor/xl2566k.html",
+   "https://zowie.benq.com/ja-jp/knowledge/monitor/what-is-dyac.html",
+   "https://zowie.benq.com/ja-jp/support/products/monitor/xl2586x-plus/faq.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://zowie.benq.com/ja-jp/support/faq/0221006.html",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=124784/",
+   "https://zowie.benq.com/en-us/support/products/monitor/xl2546k/faq.html",
+   "https://shop.tsukumo.co.jp/goods/0406620916019/"
+  ]
+ },
+ {
+  "id": "zowie-xl2546k",
+  "name": "XL2546K",
+  "brand": "ZOWIE",
+  "q": "ZOWIE XL2546K",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "?",
+    "ja": "発売時の発表値。いまの製品ページは応答速度を載せていない"
+   }
+  ],
+  "blur": {
+   "name": "DyAc+",
+   "ja": "VRR と同時に使えない(VRR をオンにすると自動でオフ)。使える下限は 100Hz"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.2",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 3,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": false,
+   "ja": "公式製品ページ・公式FAQ(PS5 の VRR は HDMI 2.1 だけ)"
+  },
+  "hdr": null,
+  "nit": {
+   "sdr": 320,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 571,
+   "h": [
+    366.17,
+    521.17
+   ],
+   "d": 200.18
+  },
+  "base_d_ja": null,
+  "kg": 6.2,
+  "adj": {
+   "h": 155,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "S.Switch(手元リモコン)",
+   "アイシールド(遮光板)",
+   "Black eQualizer(暗い所を明るくする)",
+   "Color Vibrance",
+   "XL Setting to Share(設定の共有)"
+  ],
+  "power_w": 40,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2020,
+  "status": "ended",
+  "status_ja": "日本公式ページに「生産終了」、2026年12月",
+  "successor": "zowie-xl2546x",
+  "jp": "official",
+  "price": {
+   "yen": 65000,
+   "src": "発売時の想定売価(約)、2020年10月"
+  },
+  "note_ja": "長く使われてきた 240Hz の定番。DyAc+ と可変リフレッシュレートは同時に使えない。",
+  "basis": "official",
+  "url": "https://zowie.benq.com/ja-jp/monitor/xl2546k.html",
+  "sources": [
+   "https://zowie.benq.com/ja-jp/monitor/xl2546k.html",
+   "https://zowie.benq.eu/en-eu/monitor/xl2546k.html",
+   "https://zowie.benq.com/en-us/support/faq/product/application/zowiemonitor-faq-kn-00012.html",
+   "https://zowie.benq.com/ja-jp/knowledge/monitor/what-is-dyac.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://zowie.benq.com/ja-jp/support/faq/0221006.html",
+   "https://www.gdm.or.jp/pressrelease/2020/1008/365776",
+   "https://zowie.benq.com/en-us/support/products/monitor/xl2546k/faq.html"
+  ]
+ },
+ {
+  "id": "zowie-xl2540k",
+  "name": "XL2540K",
+  "brand": "ZOWIE",
+  "q": "ZOWIE XL2540K",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.2",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 3,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": false,
+   "ja": "公式製品ページ・公式FAQ(PS5 の VRR は HDMI 2.1 だけ)"
+  },
+  "hdr": null,
+  "nit": {
+   "sdr": 320,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 571,
+   "h": [
+    366.17,
+    521.17
+   ],
+   "d": 200.18
+  },
+  "base_d_ja": null,
+  "kg": 6.1,
+  "adj": {
+   "h": 155,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "Black eQualizer(暗い所を明るくする)",
+   "Color Vibrance",
+   "XL Setting to Share(設定の共有)"
+  ],
+  "power_w": 35,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": null,
+  "status": "ended",
+  "status_ja": "日本公式ページに「販売終了」、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "DyAc は付いていない。S.Switch と遮光板は別売り。",
+  "basis": "official",
+  "url": "https://zowie.benq.com/ja-jp/monitor/xl2540k.html",
+  "sources": [
+   "https://zowie.benq.com/ja-jp/monitor/xl2540k.html",
+   "https://zowie.benq.eu/en-eu/monitor/xl2540k.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://zowie.benq.com/ja-jp/support/faq/0221006.html"
+  ]
+ },
+ {
+  "id": "zowie-xl2746k",
+  "name": "XL2746K",
+  "brand": "ZOWIE",
+  "q": "ZOWIE XL2746K",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": "発売時の発表値。いまの製品ページは応答速度を載せていない"
+   }
+  ],
+  "blur": {
+   "name": "DyAc+",
+   "ja": "VRR と同時に使えない(VRR をオンにすると自動でオフ)。使える下限は 100Hz"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.2",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 3,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": false,
+   "ja": "公式製品ページ・公式FAQ(PS5 の VRR は HDMI 2.1 だけ)"
+  },
+  "hdr": null,
+  "nit": {
+   "sdr": 320,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 628.6,
+   "h": [
+    407.19,
+    562.19
+   ],
+   "d": 217.91
+  },
+  "base_d_ja": null,
+  "kg": 8.8,
+  "adj": {
+   "h": 155,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "S.Switch(手元リモコン)",
+   "アイシールド(遮光板)",
+   "Black eQualizer(暗い所を明るくする)",
+   "Color Vibrance",
+   "XL Setting to Share(設定の共有)"
+  ],
+  "power_w": 40,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2021,
+  "status": "ended",
+  "status_ja": "日本公式ページに「生産終了」、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 89000,
+   "src": "発売時の想定売価、2021年9月"
+  },
+  "note_ja": "27 型でも解像度はフルHD のまま。",
+  "basis": "official",
+  "url": "https://zowie.benq.com/ja-jp/monitor/xl2746k.html",
+  "sources": [
+   "https://zowie.benq.com/ja-jp/monitor/xl2746k.html",
+   "https://zowie.benq.com/ja-jp/knowledge/monitor/what-is-dyac.html",
+   "https://zowie.benq.com/ja-jp/support/products/monitor/xl2586x-plus/faq.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://zowie.benq.com/ja-jp/support/faq/0221006.html",
+   "https://www.gdm.or.jp/pressrelease/2021/0827/406254",
+   "https://zowie.benq.com/en-us/support/products/monitor/xl2546k/faq.html",
+   "https://www.sofmap.com/product_detail.aspx?sku=22524198"
+  ]
+ },
+ {
+  "id": "zowie-xl2411k",
+  "name": "XL2411K",
+  "brand": "ZOWIE",
+  "q": "ZOWIE XL2411K",
+  "size": 24,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 144,
+  "hz_note": null,
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "?",
+    "ja": "発売時の発表値。いまの製品ページは応答速度を載せていない"
+   }
+  ],
+  "blur": {
+   "name": "DyAc",
+   "ja": "オンにすると明るさがおよそ半分に下がる(公式の説明)"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.2",
+    "n": 1,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "1.4",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": false,
+   "ja": "公式製品ページ・公式FAQ(PS5 の VRR は HDMI 2.1 だけ)"
+  },
+  "hdr": null,
+  "nit": {
+   "sdr": 320,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": null,
+  "coat": null,
+  "body": {
+   "w": 571,
+   "h": [
+    370.56,
+    525.56
+   ],
+   "d": 200.18
+  },
+  "base_d_ja": null,
+  "kg": 5.9,
+  "adj": {
+   "h": 155,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "Black eQualizer(暗い所を明るくする)",
+   "Color Vibrance",
+   "XL Setting to Share(設定の共有)"
+  ],
+  "power_w": 45,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2020,
+  "status": "ended",
+  "status_ja": "日本公式ページに「生産終了」、2026年12月",
+  "successor": "zowie-xl2540k",
+  "jp": "official",
+  "price": {
+   "yen": 30000,
+   "src": "発売時の想定売価(約)、2020年10月"
+  },
+  "note_ja": "DyAc をオンにすると画面がかなり暗くなる。S.Switch と遮光板は別売り。",
+  "basis": "official",
+  "url": "https://zowie.benq.com/ja-jp/monitor/xl2411k.html",
+  "sources": [
+   "https://zowie.benq.com/ja-jp/monitor/xl2411k.html",
+   "https://zowie.benq.com/ja-jp/knowledge/monitor/what-is-dyac.html",
+   "https://zowie.benq.com/ja-jp/support/products/monitor/xl2586x-plus/faq.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://zowie.benq.com/ja-jp/support/faq/0221006.html",
+   "https://www.gdm.or.jp/pressrelease/2020/1008/365776"
+  ]
+ },
+ {
+  "id": "benq-ex271qmz",
+  "name": "MOBIUZ EX271QMZ",
+  "brand": "BenQ",
+  "q": "BenQ EX271QMZ",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "モーションブレ削減",
+   "ja": "使える Hz や VRR との同時使用の条件は、仕様ページに記載なし"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": "DP Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "15W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 200,
+   "hdr": 400,
+   "ja": null
+  },
+  "gamut": "P3 99%",
+  "coat": "glossy",
+  "body": {
+   "w": 609.3,
+   "h": [
+    425.4,
+    425.4
+   ],
+   "d": 223.5
+  },
+  "base_d_ja": null,
+  "kg": 6.3,
+  "adj": {
+   "h": 100,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-C 15W 給電",
+  "extra": [
+   "Light Tuner(暗い所の明るさ調整)"
+  ],
+  "power_w": 100,
+  "warr_ja": "3年(パネルとバックライトは1年)。焼き付きの扱いは公式の保証期間ページに記載なし",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 69800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.benq.com/ja-jp/monitor/gaming/ex271qmz.html",
+  "sources": [
+   "https://www.benq.com/ja-jp/monitor/gaming/ex271qmz/spec.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://www.benq.com/ja-jp/news/products/20260806-ex271qmz-ex271qm-ex271qp.html",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=158036/"
+  ]
+ },
+ {
+  "id": "benq-ex271qm",
+  "name": "MOBIUZ EX271QM",
+  "brand": "BenQ",
+  "q": "BenQ EX271QM",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 320,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "モーションブレ削減",
+   "ja": "使える Hz や VRR との同時使用の条件は、仕様ページに記載なし"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": "DP Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    525,
+    525
+   ],
+   "d": 223
+  },
+  "base_d_ja": null,
+  "kg": 6.5,
+  "adj": {
+   "h": 100,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "Light Tuner(暗い所の明るさ調整)"
+  ],
+  "power_w": 85,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 53870,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.benq.com/ja-jp/monitor/gaming/ex271qm.html",
+  "sources": [
+   "https://www.benq.com/ja-jp/monitor/gaming/ex271qm/spec.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://www.benq.com/ja-jp/news/products/20260806-ex271qmz-ex271qm-ex271qp.html",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=158036/"
+  ]
+ },
+ {
+  "id": "benq-ex271qp",
+  "name": "MOBIUZ EX271QP",
+  "brand": "BenQ",
+  "q": "BenQ EX271QP",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 260,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "モーションブレ削減",
+   "ja": "使える Hz や VRR との同時使用の条件は、仕様ページに記載なし"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": "DP Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    464,
+    464
+   ],
+   "d": 212
+  },
+  "base_d_ja": null,
+  "kg": 4.9,
+  "adj": {
+   "h": false,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "Light Tuner(暗い所の明るさ調整)"
+  ],
+  "power_w": 88,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 46400,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "付属スタンドは高さを変えられない。",
+  "basis": "official",
+  "url": "https://www.benq.com/ja-jp/monitor/gaming/ex271qp.html",
+  "sources": [
+   "https://www.benq.com/ja-jp/monitor/gaming/ex271qp/spec.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://www.benq.com/ja-jp/news/products/20260806-ex271qmz-ex271qm-ex271qp.html",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=158036/"
+  ]
+ },
+ {
+  "id": "benq-ex271qz",
+  "name": "MOBIUZ EX271QZ",
+  "brand": "BenQ",
+  "q": "BenQ EX271QZ",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 500,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "モーションブレ削減",
+   "ja": "使える Hz や VRR との同時使用の条件は、仕様ページに記載なし"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": "1つは eARC"
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1000,
+   "ja": "HDR はピーク値"
+  },
+  "gamut": "P3 99%",
+  "coat": "glossy",
+  "body": {
+   "w": 610.91,
+   "h": [
+    437.26,
+    537.26
+   ],
+   "d": 223.48
+  },
+  "base_d_ja": null,
+  "kg": 7.17,
+  "adj": {
+   "h": 100,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB 3.2 Gen 1 ハブ(A×2、C×1)。映像用の USB-C はない",
+  "extra": [
+   "Light Tuner(暗い所の明るさ調整)"
+  ],
+  "power_w": 130,
+  "warr_ja": "3年(パネルとバックライトは1年)。焼き付きの扱いは公式の保証期間ページに記載なし",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 119800,
+   "src": "価格.com 最安、2026年10月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.benq.com/ja-jp/monitor/gaming/ex271qz.html",
+  "sources": [
+   "https://www.benq.com/ja-jp/monitor/gaming/ex271qz/spec.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://av.watch.impress.co.jp/docs/news/2096849.html",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=155457/"
+  ]
+ },
+ {
+  "id": "benq-ex271uz",
+  "name": "MOBIUZ EX271UZ",
+  "brand": "BenQ",
+  "q": "BenQ EX271UZ",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "モーションブレ削減",
+   "ja": "使える Hz や VRR との同時使用の条件は、仕様ページに記載なし"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": "1つは eARC"
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": "DP Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "90W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR はピーク値"
+  },
+  "gamut": "P3 99%",
+  "coat": "glossy",
+  "body": {
+   "w": 610.91,
+   "h": [
+    437.26,
+    537.26
+   ],
+   "d": 223.48
+  },
+  "base_d_ja": null,
+  "kg": 7.43,
+  "adj": {
+   "h": 100,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "KVM、USB-C 90W 給電、USB 3.2 Gen 1 ハブ(A×2、C×1)",
+  "extra": [
+   "Light Tuner(暗い所の明るさ調整)"
+  ],
+  "power_w": 230,
+  "warr_ja": "3年(パネルとバックライトは1年)。焼き付きの扱いは公式の保証期間ページに記載なし",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 198000,
+   "src": "公式直販、2025年10月の発売時"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.benq.com/ja-jp/monitor/gaming/ex271uz.html",
+  "sources": [
+   "https://www.benq.com/ja-jp/monitor/gaming/ex271uz/spec.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=151642/"
+  ]
+ },
+ {
+  "id": "benq-ex321uz",
+  "name": "MOBIUZ EX321UZ",
+  "brand": "BenQ",
+  "q": "BenQ EX321UZ",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "モーションブレ削減",
+   "ja": "使える Hz や VRR との同時使用の条件は、仕様ページに記載なし"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": "1つは eARC"
+   },
+   {
+    "t": "DP",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": "DP Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "90W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1000,
+   "ja": "HDR はピーク値"
+  },
+  "gamut": "P3 99%",
+  "coat": "glossy",
+  "body": {
+   "w": 718.88,
+   "h": [
+    498.14,
+    598.14
+   ],
+   "d": 223.48
+  },
+  "base_d_ja": null,
+  "kg": 8.29,
+  "adj": {
+   "h": 100,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "KVM、USB-C 90W 給電、USB 3.2 Gen 1 ハブ(A×2、C×1)",
+  "extra": [
+   "Light Tuner(暗い所の明るさ調整)"
+  ],
+  "power_w": 300,
+  "warr_ja": "3年(パネルとバックライトは1年)。焼き付きの扱いは公式の保証期間ページに記載なし",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 222011,
+   "src": "ツクモ、2026年"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.benq.com/ja-jp/monitor/gaming/ex321uz.html",
+  "sources": [
+   "https://www.benq.com/ja-jp/monitor/gaming/ex321uz/spec.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://av.watch.impress.co.jp/docs/news/2096849.html",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=155457/",
+   "https://shop.tsukumo.co.jp/goods/0406622764014/"
+  ]
+ },
+ {
+  "id": "benq-ex271u",
+  "name": "MOBIUZ EX271U",
+  "brand": "BenQ",
+  "q": "BenQ EX271U",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 165,
+  "hz_note": "165Hz は DisplayPort 接続時",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "モーションブレ削減",
+   "ja": "使える Hz や VRR との同時使用の条件は、仕様ページに記載なし"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 3,
+    "hz": null,
+    "res": null,
+    "ja": "1つは eARC"
+   },
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 165,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": "DP Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "65W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": 400,
+   "ja": null
+  },
+  "gamut": "P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 613.8,
+   "h": [
+    545.4,
+    545.4
+   ],
+   "d": 276.8
+  },
+  "base_d_ja": null,
+  "kg": 7,
+  "adj": {
+   "h": 100,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "KVM、USB-C 65W 給電、USB 3.2 Gen 1 ハブ(A×3、C×1)",
+  "extra": [
+   "Light Tuner(暗い所の明るさ調整)"
+  ],
+  "power_w": 180,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 99900,
+   "src": "秋葉原の店頭、2025年2月の発売時"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.benq.com/ja-jp/monitor/gaming/ex271u.html",
+  "sources": [
+   "https://www.benq.com/ja-jp/monitor/gaming/ex271u/spec.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://www.benq.com/ja-jp/news/products/20250123-614-ex271u.html",
+   "https://akiba-pc.watch.impress.co.jp/docs/news/news/1659480.html",
+   "https://www.benq.com/ja-jp/monitor/gaming/ex271u.html"
+  ]
+ },
+ {
+  "id": "benq-ex251",
+  "name": "MOBIUZ EX251",
+  "brand": "BenQ",
+  "q": "BenQ EX251",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 220,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "モーションブレ削減",
+   "ja": "使える Hz や VRR との同時使用の条件は、仕様ページに記載なし"
+  },
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 220,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "DP",
+    "v": "1.2",
+    "n": 1,
+    "hz": 220,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync"
+  ],
+  "ps5": {
+   "1080": 120,
+   "1440": null,
+   "2160": null,
+   "vrr": null,
+   "ja": "公式製品ページ"
+  },
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 350,
+   "hdr": 400,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 557.7,
+   "h": [
+    428.78,
+    428.78
+   ],
+   "d": 211.74
+  },
+  "base_d_ja": null,
+  "kg": 4.17,
+  "adj": {
+   "h": false,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2 Gen 1 ハブ(A×2)",
+  "extra": [
+   "Light Tuner(暗い所の明るさ調整)"
+  ],
+  "power_w": 55,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 35820,
+   "src": "秋葉原の店頭、2025年2月の発売時"
+  },
+  "note_ja": "付属スタンドは高さを変えられない。",
+  "basis": "official",
+  "url": "https://www.benq.com/ja-jp/monitor/gaming/ex251.html",
+  "sources": [
+   "https://www.benq.com/ja-jp/monitor/gaming/ex251/spec.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://www.benq.com/ja-jp/news/products/20250123-614-ex271u.html",
+   "https://akiba-pc.watch.impress.co.jp/docs/news/news/1659480.html",
+   "https://www.benq.com/ja-jp/monitor/gaming/ex251.html"
+  ]
+ },
+ {
+  "id": "benq-ex321ux",
+  "name": "MOBIUZ EX321UX",
+  "brand": "BenQ",
+  "q": "BenQ EX321UX",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 144,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": 1152,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "?",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 3,
+    "hz": null,
+    "res": null,
+    "ja": "1つは eARC"
+   },
+   {
+    "t": "DP",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": "DP Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "65W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 1000",
+  "nit": {
+   "sdr": 700,
+   "hdr": 1000,
+   "ja": "HDR はピーク値"
+  },
+  "gamut": "P3 99% / Adobe RGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 714.4,
+   "h": [
+    598.7,
+    598.7
+   ],
+   "d": 306
+  },
+  "base_d_ja": null,
+  "kg": 9.7,
+  "adj": {
+   "h": 100,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "KVM、USB-C 65W 給電、USB 3.2 Gen 1 ハブ(A×3、C×1)",
+  "extra": [
+   "Light Tuner(暗い所の明るさ調整)"
+  ],
+  "power_w": 274,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 265000,
+   "src": "公式直販、2024年5月の発売時"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.benq.com/ja-jp/monitor/gaming/ex321ux.html",
+  "sources": [
+   "https://www.benq.com/ja-jp/monitor/gaming/ex321ux/spec.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=140796/"
+  ]
+ },
+ {
+  "id": "benq-ex271q",
+  "name": "MOBIUZ EX271Q",
+  "brand": "BenQ",
+  "q": "BenQ EX271Q",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "モーションブレ削減",
+   "ja": "使える Hz や VRR との同時使用の条件は、仕様ページに記載なし"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": "DP Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "65W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 350,
+   "hdr": 400,
+   "ja": null
+  },
+  "gamut": "P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 613.8,
+   "h": [
+    545.4,
+    545.4
+   ],
+   "d": 276.8
+  },
+  "base_d_ja": null,
+  "kg": 7.2,
+  "adj": {
+   "h": 100,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "KVM、USB-C 65W 給電、USB 3.2 Gen 1 ハブ(A×2)",
+  "extra": [
+   "Light Tuner(暗い所の明るさ調整)"
+  ],
+  "power_w": 170,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 42800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "180Hz は DisplayPort 接続のとき。HDMI は 144Hz まで。",
+  "basis": "official",
+  "url": "https://www.benq.com/ja-jp/monitor/gaming/ex271q.html",
+  "sources": [
+   "https://www.benq.com/ja-jp/monitor/gaming/ex271q/spec.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://www.phileweb.com/sp/news/mobile_pc/202412/13/3606.html",
+   "https://kakaku.com/item/K0001667249"
+  ]
+ },
+ {
+  "id": "benq-ex271",
+  "name": "MOBIUZ EX271",
+  "brand": "BenQ",
+  "q": "BenQ EX271",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": "HDMI は 165Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": null,
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "最小"
+   }
+  ],
+  "blur": {
+   "name": "モーションブレ削減",
+   "ja": "使える Hz や VRR との同時使用の条件は、仕様ページに記載なし"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.2",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 165,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": 400,
+   "ja": null
+  },
+  "gamut": "P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 613.8,
+   "h": [
+    464.33,
+    464.33
+   ],
+   "d": 211.74
+  },
+  "base_d_ja": null,
+  "kg": 6,
+  "adj": {
+   "h": false,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB 3.2 Gen 1 ハブ(A×2)",
+  "extra": [
+   "Light Tuner(暗い所の明るさ調整)"
+  ],
+  "power_w": 65,
+  "warr_ja": "3年(パネルとバックライトは1年)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "付属スタンドは高さを変えられない。27 型でも解像度はフルHD。",
+  "basis": "official",
+  "url": "https://www.benq.com/ja-jp/monitor/gaming/ex271.html",
+  "sources": [
+   "https://www.benq.com/ja-jp/monitor/gaming/ex271/spec.html",
+   "https://www.benq.com/ja-jp/support/warranty/period.html",
+   "https://www.benq.com/ja-jp/news/products/20250123-614-ex271u.html"
+  ]
+ }
+]

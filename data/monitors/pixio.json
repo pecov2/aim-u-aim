@@ -1,0 +1,1089 @@
+[
+ {
+  "id": "pixio-px248-wave",
+  "name": "PX248 Wave",
+  "brand": "Pixio",
+  "q": "Pixio PX248 Wave",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 200,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 200,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": 200,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 112.44%(面積比)",
+  "coat": null,
+  "body": {
+   "w": 542,
+   "h": [
+    425,
+    425
+   ],
+   "d": 180
+  },
+  "base_d_ja": null,
+  "kg": 3.0,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "100x100 変換アダプター付属"
+  ],
+  "power_w": null,
+  "warr_ja": "2年(画面の焼き付きは対象外)",
+  "release": 2023,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 26980,
+   "src": "Pixio公式ストア、2026年12月"
+  },
+  "note_ja": "スタンドは前後の傾きだけ。高さを合わせるならアームが要る。色は7色。",
+  "basis": "official",
+  "url": "https://pixiogaming.jp/products/px248wave",
+  "sources": [
+   "https://pixiogaming.jp/products/px248wave",
+   "https://pixiogaming.jp/pages/warranty-1"
+  ]
+ },
+ {
+  "id": "pixio-px249-wave",
+  "name": "PX249 Wave",
+  "brand": "Pixio",
+  "q": "Pixio PX249 Wave",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 116.78%(面積比)",
+  "coat": "matte",
+  "body": {
+   "w": 542,
+   "h": [
+    425,
+    425
+   ],
+   "d": 180
+  },
+  "base_d_ja": null,
+  "kg": 3.0,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "100x100 変換アダプター付属"
+  ],
+  "power_w": null,
+  "warr_ja": "2年(画面の焼き付きは対象外)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 29980,
+   "src": "Pixio公式ストア、2026年12月"
+  },
+  "note_ja": "スタンドは前後の傾きだけ。色違いが多く、色によって在庫が違う。",
+  "basis": "official",
+  "url": "https://pixiogaming.jp/products/px249wavew",
+  "sources": [
+   "https://pixiogaming.jp/products/px249wavew",
+   "https://pixiogaming.jp/pages/warranty-1",
+   "https://pc.watch.impress.co.jp/docs/news/2092717.html"
+  ]
+ },
+ {
+  "id": "pixio-pxc248-wave",
+  "name": "PXC248 Wave",
+  "brand": "Pixio",
+  "q": "Pixio PXC248 Wave",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 1500,
+  "hz": 200,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "Fast VA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 200,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": 200,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 108.86%(面積比)",
+  "coat": "matte",
+  "body": {
+   "w": 543,
+   "h": [
+    435,
+    435
+   ],
+   "d": 200
+  },
+  "base_d_ja": null,
+  "kg": 2.85,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "100x100 変換アダプター付属"
+  ],
+  "power_w": null,
+  "warr_ja": "2年(画面の焼き付きは対象外)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 16980,
+   "src": "Pixio公式ストア、2026年12月"
+  },
+  "note_ja": "曲面のVAパネル。スタンドは前後の傾きだけ。色違いあり。",
+  "basis": "official",
+  "url": "https://pixiogaming.jp/products/pxc248wave",
+  "sources": [
+   "https://pixiogaming.jp/products/pxc248wave",
+   "https://pixiogaming.jp/pages/warranty-1"
+  ]
+ },
+ {
+  "id": "pixio-px257h",
+  "name": "PX257 HAYABUSA(PX257H)",
+  "brand": "Pixio",
+  "q": "Pixio PX257H",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 300,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 300,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 121.4%(面積比)",
+  "coat": "matte",
+  "body": {
+   "w": 556,
+   "h": [
+    494,
+    494
+   ],
+   "d": 200
+  },
+  "base_d_ja": null,
+  "kg": 4.5,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "2年(画面の焼き付きは対象外)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 34980,
+   "src": "Pixio公式ストア、2026年12月"
+  },
+  "note_ja": "VESA の穴の間隔は公式ページの中で 100mm と 75mm の両方の記載がある。白(PX257HW)もある。",
+  "basis": "official",
+  "url": "https://pixiogaming.jp/products/px257h",
+  "sources": [
+   "https://pixiogaming.jp/products/px257h",
+   "https://pixiogaming.jp/pages/warranty-1",
+   "https://pc.watch.impress.co.jp/docs/news/2074229.html"
+  ]
+ },
+ {
+  "id": "pixio-px258h",
+  "name": "PX258 HAYABUSA(PX258H)",
+  "brand": "Pixio",
+  "q": "Pixio PX258H",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 400,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 400,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 96.83%",
+  "coat": "matte",
+  "body": {
+   "w": 556,
+   "h": [
+    494,
+    494
+   ],
+   "d": 200
+  },
+  "base_d_ja": null,
+  "kg": 4.55,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "2年(画面の焼き付きは対象外)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 54980,
+   "src": "Pixio公式ストア、2026年12月"
+  },
+  "note_ja": "400Hz は DisplayPort だけ。VESA の穴の間隔は公式ページの中で記載が分かれている。白(PX258HW)もある。",
+  "basis": "official",
+  "url": "https://pixiogaming.jp/products/px258h",
+  "sources": [
+   "https://pixiogaming.jp/products/px258h",
+   "https://pixiogaming.jp/pages/warranty-1",
+   "https://pc.watch.impress.co.jp/docs/news/2074229.html"
+  ]
+ },
+ {
+  "id": "pixio-px259-prime-s",
+  "name": "PX259 Prime S",
+  "brand": "Pixio",
+  "q": "Pixio PX259 Prime S",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 360,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 117.65%(面積比)",
+  "coat": "matte",
+  "body": {
+   "w": 557,
+   "h": [
+    421,
+    421
+   ],
+   "d": 179
+  },
+  "base_d_ja": null,
+  "kg": 3.15,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": true,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "2年(画面の焼き付きは対象外)",
+  "release": null,
+  "status": "unknown",
+  "status_ja": "日本公式ストアに掲載、売り切れ表示、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "公式ストアでは売り切れ。スタンドは前後の傾きだけ。",
+  "basis": "official",
+  "url": "https://pixiogaming.jp/products/px259ps",
+  "sources": [
+   "https://pixiogaming.jp/products/px259ps",
+   "https://pixiogaming.jp/pages/warranty-1"
+  ]
+ },
+ {
+  "id": "pixio-px278-wave",
+  "name": "PX278 Wave",
+  "brand": "Pixio",
+  "q": "Pixio PX278 Wave",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 180,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 96.5%",
+  "coat": "matte",
+  "body": {
+   "w": 614.8,
+   "h": [
+    461.7,
+    461.7
+   ],
+   "d": 210.9
+  },
+  "base_d_ja": null,
+  "kg": 4.4,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "100x100 変換アダプター付属"
+  ],
+  "power_w": null,
+  "warr_ja": "2年(画面の焼き付きは対象外)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 39980,
+   "src": "Pixio公式ストア、2026年12月"
+  },
+  "note_ja": "スタンドは前後の傾きだけ。色違い7色のほか、NieR と初音ミクの限定版がある。",
+  "basis": "official",
+  "url": "https://pixiogaming.jp/products/px278wavew",
+  "sources": [
+   "https://pixiogaming.jp/products/px278wavew",
+   "https://pixiogaming.jp/pages/warranty-1"
+  ]
+ },
+ {
+  "id": "pixio-px27u-wave",
+  "name": "PX27U Wave",
+  "brand": "Pixio",
+  "q": "Pixio PX27U Wave",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 160,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 160,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 121.76%(面積比)",
+  "coat": "matte",
+  "body": {
+   "w": 614.8,
+   "h": [
+    461.7,
+    461.7
+   ],
+   "d": 210.9
+  },
+  "base_d_ja": null,
+  "kg": 4.5,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "100x100 変換アダプター付属"
+  ],
+  "power_w": null,
+  "warr_ja": "2年(画面の焼き付きは対象外)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 52980,
+   "src": "Pixio公式ストア、2026年12月"
+  },
+  "note_ja": "4K 専用で、フルHD 320Hz への切り替えは公式ページに書かれていない。スタンドは傾きだけ。",
+  "basis": "official",
+  "url": "https://pixiogaming.jp/products/px27uwavew",
+  "sources": [
+   "https://pixiogaming.jp/products/px27uwavew",
+   "https://pixiogaming.jp/pages/warranty-1"
+  ]
+ },
+ {
+  "id": "pixio-px32uf-wave",
+  "name": "PX32UF Wave",
+  "brand": "Pixio",
+  "q": "Pixio PX32UF Wave",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 320,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 2,
+    "hz": 160,
+    "res": null,
+    "ja": "フルHD は 320Hz"
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 160,
+    "res": null,
+    "ja": "フルHD は 320Hz"
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 350,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 125.23%(面積比)",
+  "coat": "matte",
+  "body": {
+   "w": 715,
+   "h": [
+    517,
+    517
+   ],
+   "d": 195
+  },
+  "base_d_ja": null,
+  "kg": 6.36,
+  "adj": null,
+  "vesa": "75x75",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "100x100 変換アダプター付属"
+  ],
+  "power_w": null,
+  "warr_ja": "2年(画面の焼き付きは対象外)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 64980,
+   "src": "Pixio公式ストア、2026年12月"
+  },
+  "note_ja": "スタンドの調整は公式ページに書かれていない。高さを合わせるならアームも考える。色は4色。",
+  "basis": "official",
+  "url": "https://pixiogaming.jp/products/px32ufwave",
+  "sources": [
+   "https://pixiogaming.jp/products/px32ufwave",
+   "https://pixiogaming.jp/pages/warranty-1",
+   "https://pixiogaming.jp/blogs/news/px32ufw"
+  ]
+ },
+ {
+  "id": "pixio-px277-oled-max-v2",
+  "name": "PX277 OLED MAX V2 White",
+  "brand": "Pixio",
+  "q": "Pixio PX277 OLED MAX",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "有機EL",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "65W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 104.4%(面積比)",
+  "coat": null,
+  "body": {
+   "w": 604.4,
+   "h": [
+    525.6,
+    525.6
+   ],
+   "d": 200
+  },
+  "base_d_ja": null,
+  "kg": 6.96,
+  "adj": {
+   "h": 110,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-C 65W 給電、KVM、USB-A ハブ",
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "2年(焼き付きは対象外と製品ページに明記)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 85000,
+   "src": "Pixio公式ストア、2026年12月"
+  },
+  "note_ja": "焼き付きは保証の対象外。初代(黒)は HDMI が 2.0 で 144Hz までなので、間違えないように。",
+  "basis": "official",
+  "url": "https://pixiogaming.jp/products/px277oledmaxv2w",
+  "sources": [
+   "https://pixiogaming.jp/products/px277oledmaxv2w",
+   "https://pixiogaming.jp/pages/warranty-1",
+   "https://pixiogaming.jp/blogs/news/px277oledmaxv2w",
+   "https://pixiogaming.jp/products/px277oledmax"
+  ]
+ },
+ {
+  "id": "pixio-pxc348c-neo",
+  "name": "PXC348C Neo",
+  "brand": "Pixio",
+  "q": "Pixio PXC348C Neo",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1000,
+  "hz": 180,
+  "hz_note": "HDMI は 100Hz まで",
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "Fast VA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 100,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": 180,
+    "res": null,
+    "ja": "65W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR 対応",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 115.59%(面積比)",
+  "coat": "matte",
+  "body": {
+   "w": 797,
+   "h": [
+    520,
+    520
+   ],
+   "d": 305
+  },
+  "base_d_ja": null,
+  "kg": 6.8,
+  "adj": {
+   "h": 110,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "75x75",
+  "sp": true,
+  "usb_ja": "USB-C 65W 給電",
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "2年(画面の焼き付きは対象外)",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本公式ストアに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 66980,
+   "src": "Pixio公式ストア、2026年12月"
+  },
+  "note_ja": "HDMI では 100Hz までなので、PC は DisplayPort か USB-C でつなぐ。黒(PXC348CN)もある。",
+  "basis": "official",
+  "url": "https://pixiogaming.jp/products/pxc348cnw",
+  "sources": [
+   "https://pixiogaming.jp/products/pxc348cnw",
+   "https://pixiogaming.jp/pages/warranty-1"
+  ]
+ }
+]

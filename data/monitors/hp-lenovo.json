@@ -1,0 +1,1917 @@
+[
+ {
+  "id": "hp-hyperx-omen-oled-27q",
+  "name": "HyperX OMEN OLED 27q",
+  "brand": "HP",
+  "q": "HyperX OMEN OLED 27q",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": "オーバードライブ時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 200,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 609.3,
+   "h": [
+    514.3,
+    514.3
+   ],
+   "d": 223.3
+  },
+  "base_d_ja": null,
+  "kg": 6.72,
+  "adj": {
+   "h": 100,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "Type-A(USB 2.0)×2",
+  "extra": null,
+  "power_w": 63,
+  "warr_ja": "3年(HP の海外公式資料は焼き付き含むと記載。日本のページは焼き付きの記載なし)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本HP の公式サイトに掲載、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 84800,
+   "src": "HP公式の通常価格、2026年11月"
+  },
+  "note_ja": "キャンペーンで大きく値下がりすることがある(2026年11月は49,800円)。",
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/gaming/personal/hyperx_omen_27q/",
+  "sources": [
+   "https://jp.ext.hp.com/gaming/personal/hyperx_omen_27q/",
+   "https://jp.ext.hp.com/info/newsroom/2026/20260409/",
+   "https://h20195.www2.hp.com/v2/getpdf.aspx/c09236795.pdf"
+  ]
+ },
+ {
+  "id": "hp-hyperx-omen-oled-34",
+  "name": "HyperX OMEN OLED 34",
+  "brand": "HP",
+  "q": "HyperX OMEN OLED 34",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1000,
+  "hz": 360,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED(ペンタタンデム)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": "オーバードライブ時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": "DP Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "最大100W 給電"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "Display P3 99%",
+  "coat": null,
+  "body": {
+   "w": 814.4,
+   "h": [
+    585.2,
+    585.2
+   ],
+   "d": 237.2
+  },
+  "base_d_ja": null,
+  "kg": 9.61,
+  "adj": {
+   "h": true,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": null,
+  "sp": null,
+  "usb_ja": "KVM、USB-C 100W 給電",
+  "extra": [
+   "ヘッドホンフック"
+  ],
+  "power_w": 90,
+  "warr_ja": "3年(焼き付き含む。保護機能を有効にした通常使用が条件)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本HP の公式サイトに掲載、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 159800,
+   "src": "HP公式のキャンペーン価格、2026年11月"
+  },
+  "note_ja": "焼き付きの保証は、画面の保護機能を有効にしていることが条件。",
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/gaming/personal/hyperx_omen_oled_34/",
+  "sources": [
+   "https://jp.ext.hp.com/gaming/personal/hyperx_omen_oled_34/",
+   "https://jp.ext.hp.com/info/newsroom/2026/20260409/",
+   "https://content.etilize.com/Product-Datasheet/1088827196.pdf"
+  ]
+ },
+ {
+  "id": "hp-omen-transcend-32",
+  "name": "OMEN Transcend 32",
+  "brand": "HP",
+  "q": "HP OMEN Transcend 32",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": "DP 1.4 Alt Mode",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": "最大140W 給電"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 719.1,
+   "h": [
+    617.1,
+    617.1
+   ],
+   "d": 243.2
+  },
+  "base_d_ja": null,
+  "kg": 8.8,
+  "adj": {
+   "h": 100,
+   "pivot": true,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "KVM、USB-C 140W 給電、Type-A(10Gbps)×3",
+  "extra": null,
+  "power_w": 126,
+  "warr_ja": "3年(焼き付きの扱いは記載なし)",
+  "release": 2024,
+  "status": "current",
+  "status_ja": "日本HP の公式サイトに掲載、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 139800,
+   "src": "HP公式のキャンペーン価格、2026年11月"
+  },
+  "note_ja": "冷却ファンを内蔵する(公式値で最大22dB)。",
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/gaming/personal/omen_transcend_32/",
+  "sources": [
+   "https://jp.ext.hp.com/gaming/personal/omen_transcend_32/",
+   "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/products/monitors/personal/spec_pdf/omen_transcend_32.pdf"
+  ]
+ },
+ {
+  "id": "hp-hyperx-omen-24-g3",
+  "name": "HyperX OMEN 24 G3",
+  "brand": "HP",
+  "q": "HyperX OMEN 24 G3",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "オーバードライブ時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 541.6,
+   "h": [
+    398.7,
+    398.7
+   ],
+   "d": 203.9
+  },
+  "base_d_ja": null,
+  "kg": 3.31,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "なし",
+  "extra": null,
+  "power_w": 15,
+  "warr_ja": "3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本HP の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 29800,
+   "src": "HP公式、2026年12月"
+  },
+  "note_ja": "仕様書ではスタンドは角度調整だけで、高さ調整はできない。",
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/gaming/personal/hyperx_omen_24_g3/",
+  "sources": [
+   "https://jp.ext.hp.com/gaming/personal/hyperx_omen_24_g3/",
+   "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/products/monitors/personal/spec_pdf/hyperx_omen_24_g3.pdf"
+  ]
+ },
+ {
+  "id": "hp-hyperx-omen-27q-g3",
+  "name": "HyperX OMEN 27q G3",
+  "brand": "HP",
+  "q": "HyperX OMEN 27q G3",
+  "size": 27.48,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "オーバードライブ時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": null,
+  "body": {
+   "w": 613.5,
+   "h": [
+    439,
+    439
+   ],
+   "d": 203.9
+  },
+  "base_d_ja": null,
+  "kg": 3.87,
+  "adj": {
+   "h": false,
+   "pivot": false,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "なし",
+  "extra": null,
+  "power_w": 26,
+  "warr_ja": "3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本HP の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 49800,
+   "src": "HP公式の通常価格、2026年12月"
+  },
+  "note_ja": "スタンドは角度調整だけで、高さ調整はできない。",
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/gaming/personal/hyperx_omen_27q_g3/",
+  "sources": [
+   "https://jp.ext.hp.com/gaming/personal/hyperx_omen_27q_g3/",
+   "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/products/monitors/personal/spec_pdf/hyperx_omen_27q_g3.pdf"
+  ]
+ },
+ {
+  "id": "hp-hyperx-omen-27k-g3",
+  "name": "HyperX OMEN 27k G3",
+  "brand": "HP",
+  "q": "HyperX OMEN 27k G3",
+  "size": 27.48,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 320,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "オーバードライブ時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": null,
+  "body": {
+   "w": 613.5,
+   "h": [
+    523,
+    523
+   ],
+   "d": 186
+  },
+  "base_d_ja": null,
+  "kg": 5.68,
+  "adj": {
+   "h": 100,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USBハブ(5Gbps の Type-A ×2)",
+  "extra": [
+   "フルHD 320Hz への切り替え"
+  ],
+  "power_w": 35,
+  "warr_ja": "3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本HP の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 68800,
+   "src": "HP公式、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/gaming/personal/hyperx_omen_27k_g3/",
+  "sources": [
+   "https://jp.ext.hp.com/gaming/personal/hyperx_omen_27k_g3/",
+   "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/products/monitors/personal/spec_pdf/hyperx_omen_27k_g3.pdf"
+  ]
+ },
+ {
+  "id": "hp-hyperx-omen-34c-g3",
+  "name": "HyperX OMEN 34c G3",
+  "brand": "HP",
+  "q": "HyperX OMEN 34c G3",
+  "size": 34.26,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1500,
+  "hz": 200,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "VA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "オーバードライブ時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": null,
+  "nit": {
+   "sdr": 250,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": null,
+  "body": {
+   "w": 809.7,
+   "h": [
+    526.4,
+    526.4
+   ],
+   "d": 253.9
+  },
+  "base_d_ja": null,
+  "kg": 8.93,
+  "adj": {
+   "h": 100,
+   "pivot": false,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USBハブ(5Gbps の Type-A ×2)",
+  "extra": null,
+  "power_w": 35,
+  "warr_ja": "3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "日本HP の公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 54800,
+   "src": "HP公式のキャンペーン価格、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/gaming/personal/hyperx_omen_34c_g3/",
+  "sources": [
+   "https://jp.ext.hp.com/gaming/personal/hyperx_omen_34c_g3/",
+   "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/products/monitors/personal/spec_pdf/hyperx_omen_34c_g3.pdf"
+  ]
+ },
+ {
+  "id": "hp-omen-27qs-g2",
+  "name": "OMEN 27qs G2",
+  "brand": "HP",
+  "q": "HP OMEN 27qs G2",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS Black",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "オーバードライブ時"
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 613.6,
+   "h": [
+    523.7,
+    523.7
+   ],
+   "d": 223.3
+  },
+  "base_d_ja": null,
+  "kg": 8.35,
+  "adj": {
+   "h": 100,
+   "pivot": true,
+   "swivel": false,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USBハブ(5Gbps の Type-A ×2)",
+  "extra": null,
+  "power_w": 54,
+  "warr_ja": "3年",
+  "release": null,
+  "status": "current",
+  "status_ja": "日本HP の公式サイトに掲載、2026年11月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 34800,
+   "src": "HP公式のキャンペーン価格、2026年11月"
+  },
+  "note_ja": "HDMI は 144Hz まで。スタンドは左右の首振りができない。",
+  "basis": "official",
+  "url": "https://jp.ext.hp.com/gaming/personal/omen_27qs_g2/",
+  "sources": [
+   "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/products/monitors/personal/spec_pdf/27q_27qs_34c_g2.pdf",
+   "https://jp.ext.hp.com/gaming/personal/omen_27qs_g2/"
+  ]
+ },
+ {
+  "id": "lenovo-legion-24-10",
+  "name": "Legion 24-10",
+  "brand": "Lenovo",
+  "q": "Lenovo Legion 24-10",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "OD レベル4"
+   },
+   {
+    "ms": 2,
+    "t": "GtG",
+    "ja": "OD レベル3"
+   },
+   {
+    "ms": 3,
+    "t": "GtG",
+    "ja": "OD レベル2"
+   },
+   {
+    "ms": 4,
+    "t": "GtG",
+    "ja": "OD レベル1"
+   },
+   {
+    "ms": 0.5,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "MPRT モード",
+   "ja": "FreeSync と同時に使えない。わずかなちらつきが出ることがある"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 540.4,
+   "h": [
+    388.3,
+    543.3
+   ],
+   "d": 214
+  },
+  "base_d_ja": null,
+  "kg": 5.0,
+  "adj": {
+   "h": 135,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 20,
+  "warr_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "価格.com にレノボ・ショッピングの取扱あり、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 19580,
+   "src": "レノボ・ショッピング(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://psrefstuff.lenovo.com/syspool/Sys/PDF/datasheet/Legion-24-10-Monitor_Gaming_Datasheet.pdf",
+  "sources": [
+   "https://psrefstuff.lenovo.com/syspool/Sys/PDF/datasheet/Legion-24-10-Monitor_Gaming_Datasheet.pdf",
+   "https://kakaku.com/pc/gaming-monitor/itemlist.aspx?pdf_se=57"
+  ]
+ },
+ {
+  "id": "lenovo-legion-25-10",
+  "name": "Legion 25-10",
+  "brand": "Lenovo",
+  "q": "Lenovo Legion 25-10",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 320,
+  "hz_note": "HDMI は 240Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "OD レベル4"
+   },
+   {
+    "ms": 2,
+    "t": "GtG",
+    "ja": "OD レベル3"
+   },
+   {
+    "ms": 3,
+    "t": "GtG",
+    "ja": "OD レベル2"
+   },
+   {
+    "ms": 4,
+    "t": "GtG",
+    "ja": "OD レベル1"
+   },
+   {
+    "ms": 0.5,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "MPRT モード",
+   "ja": "FreeSync と同時に使えない。わずかなちらつきが出ることがある"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 320,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "TMDS"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "sRGB 99%",
+  "coat": "matte",
+  "body": {
+   "w": 557,
+   "h": [
+    379.3,
+    514.3
+   ],
+   "d": 214
+  },
+  "base_d_ja": null,
+  "kg": 5.2,
+  "adj": {
+   "h": 135,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 24.5,
+  "warr_ja": null,
+  "release": 2026,
+  "status": "current",
+  "status_ja": "価格.com に取扱店13店で掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 20980,
+   "src": "価格.com 掲載の最安、2026年12月"
+  },
+  "note_ja": "320Hz は DisplayPort だけで、HDMI は 240Hz まで。",
+  "basis": "official",
+  "url": "https://psrefstuff.lenovo.com/syspool/Sys/PDF/datasheet/Legion-25-10-Monitor_Gaming_Datasheet_9622R3-201125_AEM.pdf",
+  "sources": [
+   "https://psrefstuff.lenovo.com/syspool/Sys/PDF/datasheet/Legion-25-10-Monitor_Gaming_Datasheet_9622R3-201125_AEM.pdf",
+   "https://kakaku.com/pc/gaming-monitor/itemlist.aspx?pdf_se=57"
+  ]
+ },
+ {
+  "id": "lenovo-legion-27q-10",
+  "name": "Legion 27Q-10(IPS)",
+  "brand": "Lenovo",
+  "q": "Lenovo Legion 27Q-10 68C6GAC4JP",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "OD レベル4"
+   },
+   {
+    "ms": 2,
+    "t": "GtG",
+    "ja": "OD レベル3"
+   },
+   {
+    "ms": 3,
+    "t": "GtG",
+    "ja": "OD レベル2"
+   },
+   {
+    "ms": 4,
+    "t": "GtG",
+    "ja": "OD レベル1"
+   },
+   {
+    "ms": 0.5,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "MPRT モード",
+   "ja": "FreeSync と同時に使えない。わずかなちらつきが出ることがある"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": "TMDS"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 90%",
+  "coat": "matte",
+  "body": {
+   "w": 613.1,
+   "h": [
+    401.5,
+    536.5
+   ],
+   "d": 214
+  },
+  "base_d_ja": null,
+  "kg": 6.0,
+  "adj": {
+   "h": 135,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 25,
+  "warr_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "価格.com にレノボ・ショッピングの取扱あり、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 29480,
+   "src": "レノボ・ショッピング(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": "同じ名前で有機EL版もあるので、型番(68C6 が IPS、67E1 が有機EL)で見分ける。",
+  "basis": "official",
+  "url": "https://psrefstuff.lenovo.com/syspool/Sys/PDF_File/Legion-27Q-10-Monitor_Gaming_Datasheet_9542R7-301026_AEM.pdf",
+  "sources": [
+   "https://psrefstuff.lenovo.com/syspool/Sys/PDF_File/Legion-27Q-10-Monitor_Gaming_Datasheet_9542R7-301026_AEM.pdf",
+   "https://kakaku.com/pc/gaming-monitor/itemlist.aspx?pdf_se=57"
+  ]
+ },
+ {
+  "id": "lenovo-legion-27qd-10",
+  "name": "Legion 27QD-10",
+  "brand": "Lenovo",
+  "q": "Lenovo Legion 27QD-10",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "OD レベル4"
+   },
+   {
+    "ms": 2,
+    "t": "GtG",
+    "ja": "OD レベル3"
+   },
+   {
+    "ms": 3,
+    "t": "GtG",
+    "ja": "OD レベル2"
+   },
+   {
+    "ms": 4,
+    "t": "GtG",
+    "ja": "OD レベル1"
+   },
+   {
+    "ms": 0.5,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": "TMDS"
+   },
+   {
+    "t": "USB-C",
+    "v": "DP 1.4 Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "最大15W 給電"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 90%",
+  "coat": "matte",
+  "body": {
+   "w": 613.7,
+   "h": [
+    394.2,
+    529.2
+   ],
+   "d": 214
+  },
+  "base_d_ja": null,
+  "kg": 5.6,
+  "adj": {
+   "h": 135,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USBハブ(Type-A ×2)、USB-C は 15W 給電",
+  "extra": null,
+  "power_w": 23,
+  "warr_ja": "3年",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "価格.com にレノボ・ショッピングの取扱あり、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 39380,
+   "src": "レノボ・ショッピング(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Monitors/Legion_27QD_10_Monitor/Legion_27QD_10_Monitor_Spec.PDF",
+  "sources": [
+   "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Monitors/Legion_27QD_10_Monitor/Legion_27QD_10_Monitor_Spec.PDF",
+   "https://kakaku.com/pc/gaming-monitor/itemlist.aspx?pdf_se=57"
+  ]
+ },
+ {
+  "id": "lenovo-legion-27u-10",
+  "name": "Legion 27U-10",
+  "brand": "Lenovo",
+  "q": "Lenovo Legion 27U-10",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 320,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": "IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": "OD レベル4"
+   },
+   {
+    "ms": 2,
+    "t": "GtG",
+    "ja": "OD レベル3"
+   },
+   {
+    "ms": 3,
+    "t": "GtG",
+    "ja": "OD レベル2"
+   },
+   {
+    "ms": 4,
+    "t": "GtG",
+    "ja": "OD レベル1"
+   },
+   {
+    "ms": 0.5,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "MPRT モード",
+   "ja": "FreeSync と同時に使えない。わずかなちらつきが出ることがある"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 160,
+    "res": null,
+    "ja": "FRL"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 613.7,
+   "h": [
+    394.2,
+    529.2
+   ],
+   "d": 214
+  },
+  "base_d_ja": null,
+  "kg": 6.2,
+  "adj": {
+   "h": 135,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "フルHD 320Hz への切り替え"
+  ],
+  "power_w": 26,
+  "warr_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "価格.com にレノボ・ショッピングの取扱あり、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 42801,
+   "src": "レノボ・ショッピング(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://psrefstuff.lenovo.com/syspool/Sys/PDF/datasheet/Legion-27U-10-Monitor_Gaming_Datasheet_9675R2-201125_AEM.pdf",
+  "sources": [
+   "https://psrefstuff.lenovo.com/syspool/Sys/PDF/datasheet/Legion-27U-10-Monitor_Gaming_Datasheet_9675R2-201125_AEM.pdf",
+   "https://kakaku.com/pc/gaming-monitor/itemlist.aspx?pdf_se=57"
+  ]
+ },
+ {
+  "id": "lenovo-legion-27q-10-oled",
+  "name": "Legion 27Q-10 OLED",
+  "brand": "Lenovo",
+  "q": "Lenovo Legion 27Q-10 67E1GAC1JP",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.03,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "MPRT モード",
+   "ja": "FreeSync と同時に使えない。わずかなちらつきが出ることがある"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 200,
+   "hdr": 400,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 609.3,
+   "h": [
+    389.2,
+    524.2
+   ],
+   "d": 214
+  },
+  "base_d_ja": null,
+  "kg": 6.0,
+  "adj": {
+   "h": 135,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 41,
+  "warr_ja": "3年(海外公式資料。焼き付きの扱いは記載なし)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "価格.com にレノボ・ショッピングの取扱あり、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 54380,
+   "src": "レノボ・ショッピング(価格.com 限定)、2026年12月"
+  },
+  "note_ja": "国内では価格.com 限定モデル。HDMI は WQHD で 144Hz まで。",
+  "basis": "official",
+  "url": "https://psrefstuff.lenovo.com/syspool/Sys/PDF/datasheet/Legion-27Q-10-OLED-Monitor_Gaming_Datasheet.pdf",
+  "sources": [
+   "https://psrefstuff.lenovo.com/syspool/Sys/PDF/datasheet/Legion-27Q-10-OLED-Monitor_Gaming_Datasheet.pdf",
+   "https://news.kakaku.com/prdnews/cd=pc/ctcd=0085/id=160807/",
+   "https://www.mysoft.hu/docs/LENOVO/lenovo-legion-27q-10-monitor-67e1gac1eu.pdf",
+   "https://kakaku.com/pc/gaming-monitor/itemlist.aspx?pdf_se=57"
+  ]
+ },
+ {
+  "id": "lenovo-legion-pro-27q-10",
+  "name": "Legion Pro 27Q-10",
+  "brand": "Lenovo",
+  "q": "Lenovo Legion Pro 27Q-10",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 280,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 280,
+    "res": null,
+    "ja": "FRL"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400 / Dolby Vision",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 610.3,
+   "h": [
+    388.4,
+    523.4
+   ],
+   "d": 203.4
+  },
+  "base_d_ja": null,
+  "kg": 6.3,
+  "adj": {
+   "h": 135,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USBハブ(Type-A ×3)",
+  "extra": null,
+  "power_w": 75,
+  "warr_ja": null,
+  "release": 2025,
+  "status": "current",
+  "status_ja": "価格.com にレノボ・ショッピングの取扱あり、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 77880,
+   "src": "レノボ・ショッピング(価格.com 掲載)、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://psrefstuff.lenovo.com/syspool/Sys/PDF/datasheet/Legion-Pro-27Q-10-Monitor_Gaming_Datasheet_9666R2-231025_AEM.pdf",
+  "sources": [
+   "https://psrefstuff.lenovo.com/syspool/Sys/PDF/datasheet/Legion-Pro-27Q-10-Monitor_Gaming_Datasheet_9666R2-231025_AEM.pdf",
+   "https://kakaku.com/pc/gaming-monitor/itemlist.aspx?pdf_se=57"
+  ]
+ },
+ {
+  "id": "lenovo-legion-pro-27ud-10",
+  "name": "Legion Pro 27UD-10",
+  "brand": "Lenovo",
+  "q": "Lenovo Legion Pro 27UD-10",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED(ペンタタンデム)",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "FRL"
+   },
+   {
+    "t": "USB-C",
+    "v": "DP 1.4 Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "最大15W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400 / Dolby Vision",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 610.3,
+   "h": [
+    388,
+    523
+   ],
+   "d": 203.4
+  },
+  "base_d_ja": null,
+  "kg": 6.3,
+  "adj": {
+   "h": 135,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USBハブ(Type-A ×3)、USB-C は 15W 給電",
+  "extra": null,
+  "power_w": 55,
+  "warr_ja": "3年(国内保証。焼き付きの扱いは記載なし)",
+  "release": 2025,
+  "status": "unknown",
+  "status_ja": "2025年9月に国内発売。2026年12月の販売状況は未確認",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 153780,
+   "src": "発売時、レノボ公式 2025年9月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.lenovo.com/jp/ja/news/article/0210092025.html",
+  "sources": [
+   "https://psrefstuff.lenovo.com/syspool/Sys/PDF/datasheet/Legion%20Pro%2027UD-10%20Monitor_Gaming_Datasheet_9620R4-120626_AEM.pdf",
+   "https://www.lenovo.com/jp/ja/news/article/0210092025.html"
+  ]
+ },
+ {
+  "id": "lenovo-legion-pro-32ud-10",
+  "name": "Legion Pro 32UD-10",
+  "brand": "Lenovo",
+  "q": "Lenovo Legion Pro 32UD-10",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 240,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "FRL"
+   },
+   {
+    "t": "USB-C",
+    "v": "DP 1.4 Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "最大15W 給電"
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400 / Dolby Vision",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 718.9,
+   "h": [
+    463.1,
+    598.1
+   ],
+   "d": 245.4
+  },
+  "base_d_ja": null,
+  "kg": 8.5,
+  "adj": {
+   "h": 135,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USBハブ(Type-A ×3)、USB-C は 15W 給電",
+  "extra": null,
+  "power_w": 130,
+  "warr_ja": "3年(海外公式資料。焼き付きの扱いは記載なし)",
+  "release": 2025,
+  "status": "unknown",
+  "status_ja": "レノボ日本の公式ページに機種名の掲載あり(2026年12月)。販売価格は未確認",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Monitors/Lenovo_Legion_Pro_32UD_10/Lenovo_Legion_Pro_32UD_10_Spec.pdf",
+  "sources": [
+   "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Monitors/Lenovo_Legion_Pro_32UD_10/Lenovo_Legion_Pro_32UD_10_Spec.pdf",
+   "https://www.lenovo.com/jp/ja/legion-gaming-monitors/"
+  ]
+ },
+ {
+  "id": "lenovo-legion-pro-34wd-10",
+  "name": "Legion Pro 34WD-10",
+  "brand": "Lenovo",
+  "q": "Lenovo Legion Pro 34WD-10",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 800,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "?",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 240,
+    "res": null,
+    "ja": "FRL。1つは eARC 対応"
+   },
+   {
+    "t": "USB-C",
+    "v": "DP 1.4 Alt Mode",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "最大140W 給電"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 275,
+   "hdr": 1300,
+   "ja": "HDR は1.5%表示時"
+  },
+  "gamut": "DCI-P3 98.5%",
+  "coat": "matte",
+  "body": {
+   "w": 789.6,
+   "h": [
+    442.5,
+    577.5
+   ],
+   "d": 262.9
+  },
+  "base_d_ja": null,
+  "kg": 8.7,
+  "adj": {
+   "h": 135,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "KVM、USB-C 140W 給電、USBハブ、2.5G 有線LAN",
+  "extra": null,
+  "power_w": 64,
+  "warr_ja": "3年(海外公式資料。焼き付きの扱いは記載なし)",
+  "release": 2025,
+  "status": "unknown",
+  "status_ja": "レノボ日本の公式ページに機種名の掲載あり(2026年12月)。販売価格は未確認",
+  "successor": null,
+  "jp": "official",
+  "price": null,
+  "note_ja": "曲率 800R と曲がりが強い。",
+  "basis": "official",
+  "url": "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Monitors/Lenovo_Legion_PRO_34WD_10/Lenovo_Legion_PRO_34WD_10_Spec.pdf",
+  "sources": [
+   "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Monitors/Lenovo_Legion_PRO_34WD_10/Lenovo_Legion_PRO_34WD_10_Spec.pdf",
+   "https://www.lenovo.com/jp/ja/legion-gaming-monitors/"
+  ]
+ }
+]

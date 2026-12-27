@@ -1,0 +1,2047 @@
+[
+ {
+  "id": "aoc-agp257ft",
+  "name": "AGON PRO AGP257FT",
+  "brand": "AOC",
+  "q": "AOC AGP257FT",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 1050,
+  "hz_note": "1000Hz、OC時に1050Hz",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.3,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.1,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "MBR+",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 450,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 90%",
+  "coat": "matte",
+  "body": null,
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB-A 3口(5Gbps)、外付けキーパッド用端子",
+  "extra": [
+   "外付けキーパッド対応",
+   "20分割のローカル調光"
+  ],
+  "power_w": null,
+  "warr_ja": "3年(パネルは1年)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 161820,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.aoc.com/jp/gaming/monitors/agp257ft",
+  "sources": [
+   "https://www.aoc.com/jp/gaming/monitors/agp257ft",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338",
+   "https://www.aoc.com/jp/warranty-information"
+  ]
+ },
+ {
+  "id": "aoc-ag276qsg2",
+  "name": "AGON PRO AG276QSG2",
+  "brand": "AOC",
+  "q": "AOC AG276QSG2",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 360,
+  "hz_note": "HDMI は 120Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.69,
+    "t": "MPRT",
+    "ja": "ULMB 2 使用時"
+   }
+  ],
+  "blur": {
+   "name": "G-SYNC Pulsar / ULMB 2",
+   "ja": "Pulsar は VRR と同時に使える"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 360,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": 120,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC",
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 400,
+   "hdr": 500,
+   "ja": "HDR は中央のピーク"
+  },
+  "gamut": "DCI-P3 90%",
+  "coat": "matte",
+  "body": {
+   "w": 613.7,
+   "h": [
+    421.9,
+    551.9
+   ],
+   "d": 240
+  },
+  "base_d_ja": null,
+  "kg": 5.64,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-A 3口(5Gbps)",
+  "extra": [
+   "周囲の明るさに合わせて画面を自動調整"
+  ],
+  "power_w": 59,
+  "warr_ja": "3年",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 130320,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "HDMI では 120Hz までなので、360Hz で使うには DisplayPort でつなぐ。",
+  "basis": "official",
+  "url": "https://www.aoc.com/jp/gaming/monitors/ag276qsg2",
+  "sources": [
+   "https://www.aoc.com/jp/gaming/monitors/ag276qsg2",
+   "https://response.jp/release/kyodonews_kaigai/20260914/308719.html",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338"
+  ]
+ },
+ {
+  "id": "aoc-ag326uzd2",
+  "name": "AGON PRO AG326UZD2",
+  "brand": "AOC",
+  "q": "AOC AG326UZD2",
+  "size": 31.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1 UHBR20",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "65W給電"
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 500",
+  "nit": {
+   "sdr": 300,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時。10%表示では515"
+  },
+  "gamut": "DCI-P3 99.7%",
+  "coat": "glossy",
+  "body": {
+   "w": 717.3,
+   "h": [
+    485.9,
+    635.9
+   ],
+   "d": 316.8
+  },
+  "base_d_ja": null,
+  "kg": 10.56,
+  "adj": {
+   "h": 150,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-A 2口、KVM、USB-C 65W給電",
+  "extra": null,
+  "power_w": 123,
+  "warr_ja": "3年(焼き付き含む。公式の手入れ手順を守ることが条件)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 160920,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "保証は製品ページの記載。AOC の共通の案内では「3年、パネルは1年」なので、買う前に確かめる。",
+  "basis": "official",
+  "url": "https://www.aoc.com/jp/gaming/monitors/ag326uzd2",
+  "sources": [
+   "https://www.aoc.com/jp/gaming/monitors/ag326uzd2",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338",
+   "https://www.aoc.com/jp/warranty-information"
+  ]
+ },
+ {
+  "id": "aoc-q27g4zd",
+  "name": "Q27G4ZD/11",
+  "brand": "AOC",
+  "q": "AOC Q27G4ZD",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 280,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": null,
+   "hdr": 400,
+   "ja": "HDR のピーク"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 609.3,
+   "h": [
+    407.7,
+    537.7
+   ],
+   "d": 240
+  },
+  "base_d_ja": null,
+  "kg": 5.6,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB-A 4口(5Gbps)",
+  "extra": [
+   "照準表示 Dial Point",
+   "照準まわりを拡大する Sniper Scope",
+   "暗い所を明るくする Shadow Control"
+  ],
+  "power_w": 78,
+  "warr_ja": "3年(パネルは1年。焼き付きの扱いは記載なし)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 58320,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://aoc.com/jp/gaming/monitors/q27g4zd_11",
+  "sources": [
+   "https://aoc.com/jp/gaming/monitors/q27g4zd_11",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338",
+   "https://www.aoc.com/jp/warranty-information"
+  ]
+ },
+ {
+  "id": "aoc-q27g40zdf",
+  "name": "Q27G40ZDF/11",
+  "brand": "AOC",
+  "q": "AOC Q27G40ZDF",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 200,
+   "hdr": 400,
+   "ja": "HDR は10%表示時"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 609.3,
+   "h": [
+    454.3,
+    454.3
+   ],
+   "d": 192.2
+  },
+  "base_d_ja": null,
+  "kg": 4.96,
+  "adj": {
+   "h": null,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "照準表示 Dial Point"
+  ],
+  "power_w": 63,
+  "warr_ja": "3年(パネルは1年。焼き付きの扱いは記載なし)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 59800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "公式の仕様表にあるスタンドの調整は上下の傾きだけで、HDMI 端子は1つ。",
+  "basis": "official",
+  "url": "https://www.aoc.com/jp/gaming/monitors/q27g40zdf_11",
+  "sources": [
+   "https://www.aoc.com/jp/gaming/monitors/q27g40zdf_11",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338",
+   "https://www.aoc.com/jp/warranty-information"
+  ]
+ },
+ {
+  "id": "aoc-q27g4zmn",
+  "name": "Q27G4ZMN/11",
+  "brand": "AOC",
+  "q": "AOC Q27G4ZMN",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": null,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "Fast VA(量子ドット)",
+  "miniled": 1152,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 1000",
+  "nit": {
+   "sdr": 450,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 119%",
+  "coat": null,
+  "body": {
+   "w": 614,
+   "h": [
+    386.5,
+    516.5
+   ],
+   "d": 240
+  },
+  "base_d_ja": null,
+  "kg": 7.05,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "照準表示 Dial Point",
+   "暗い所を明るくする Shadow Control"
+  ],
+  "power_w": 38,
+  "warr_ja": "3年(パネルは1年)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 39800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://aoc.com/jp/gaming/monitors/q27g4zmn_11",
+  "sources": [
+   "https://aoc.com/jp/gaming/monitors/q27g4zmn_11",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338",
+   "https://www.aoc.com/jp/warranty-information"
+  ]
+ },
+ {
+  "id": "aoc-q27g40xmn",
+  "name": "Q27G40XMN/11",
+  "brand": "AOC",
+  "q": "AOC Q27G40XMN",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": null,
+  "hz": 180,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "Fast VA(量子ドット)",
+  "miniled": 1152,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync",
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 1000",
+  "nit": {
+   "sdr": 450,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 119%",
+  "coat": null,
+  "body": {
+   "w": 614,
+   "h": [
+    462.9,
+    462.9
+   ],
+   "d": 194.1
+  },
+  "base_d_ja": null,
+  "kg": 6.35,
+  "adj": {
+   "h": null,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする Shadow Control"
+  ],
+  "power_w": 37,
+  "warr_ja": "3年(パネルは1年)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 49315,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "公式の仕様表にあるスタンドの調整は上下の傾きだけで、HDMI 端子は1つ。",
+  "basis": "official",
+  "url": "https://aoc.com/jp/gaming/monitors/q27g40xmn_11",
+  "sources": [
+   "https://aoc.com/jp/gaming/monitors/q27g40xmn_11",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338",
+   "https://www.aoc.com/jp/warranty-information"
+  ]
+ },
+ {
+  "id": "aoc-u27g4xm",
+  "name": "U27G4XM/11",
+  "brand": "AOC",
+  "q": "AOC U27G4XM",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 160,
+  "hz_note": null,
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 320,
+   "ja": "デュアルモード"
+  },
+  "panel": "IPS",
+  "panel_ja": "Fast IPS(量子ドット)",
+  "miniled": 1152,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 1000",
+  "nit": {
+   "sdr": 450,
+   "hdr": 1200,
+   "ja": null
+  },
+  "gamut": "DCI-P3 118%",
+  "coat": null,
+  "body": {
+   "w": 614,
+   "h": [
+    386.6,
+    516.6
+   ],
+   "d": 240
+  },
+  "base_d_ja": null,
+  "kg": 7.1,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB-A 4口(5Gbps)",
+  "extra": null,
+  "power_w": 45,
+  "warr_ja": "3年(パネルは1年)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 68000,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.aoc.com/jp/gaming/monitors/u27g4xm_11",
+  "sources": [
+   "https://www.aoc.com/jp/gaming/monitors/u27g4xm_11",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338",
+   "https://www.aoc.com/jp/warranty-information"
+  ]
+ },
+ {
+  "id": "aoc-q27g4zc",
+  "name": "Q27G4ZC",
+  "brand": "AOC",
+  "q": "AOC Q27G4ZC",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 275,
+  "hz_note": "OC 時",
+  "dual": {
+   "res": [
+    1920,
+    1080
+   ],
+   "hz": 360,
+   "ja": "トリプルモード。HD(1280×720)なら540Hz(OC)"
+  },
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "MBR / MBR Sync",
+   "ja": "公式は VRR(Adaptive-Sync)とあわせて表記"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "TMDS 方式"
+   },
+   {
+    "t": "USB-C",
+    "v": null,
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": "65W給電"
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 91%",
+  "coat": null,
+  "body": {
+   "w": 613.9,
+   "h": [
+    386.6,
+    516.6
+   ],
+   "d": 239.9
+  },
+  "base_d_ja": null,
+  "kg": 5.26,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USBハブ(5Gbps)、USB-C 65W給電",
+  "extra": [
+   "照準表示 Dial Point",
+   "暗い所を明るくする Shadow Control"
+  ],
+  "power_w": 21,
+  "warr_ja": "3年(パネルは1年)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 35750,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "ドスパラ限定。白い筐体の Q27G4ZC/WS もある。",
+  "basis": "official",
+  "url": "https://www.aoc.com/jp/gaming/monitors/q27g4zc",
+  "sources": [
+   "https://www.aoc.com/jp/gaming/monitors/q27g4zc",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338",
+   "https://www.aoc.com/jp/warranty-information"
+  ]
+ },
+ {
+  "id": "aoc-25g4s",
+  "name": "25G4S/11",
+  "brand": "AOC",
+  "q": "AOC 25G4S",
+  "size": 24.5,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 310,
+  "hz_note": "300Hz、最大310Hz",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 91%",
+  "coat": null,
+  "body": {
+   "w": 560.1,
+   "h": [
+    381.1,
+    499
+   ],
+   "d": 240
+  },
+  "base_d_ja": null,
+  "kg": 4.22,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "照準表示 Dial Point"
+  ],
+  "power_w": 30,
+  "warr_ja": "3年(パネルは1年)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 26820,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.aoc.com/jp/gaming/monitors/25g4s_11",
+  "sources": [
+   "https://www.aoc.com/jp/gaming/monitors/25g4s_11",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338",
+   "https://www.aoc.com/jp/warranty-information"
+  ]
+ },
+ {
+  "id": "aoc-24g11ze",
+  "name": "24G11ZE/11",
+  "brand": "AOC",
+  "q": "AOC 24G11ZE",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 94%",
+  "coat": null,
+  "body": {
+   "w": 539.7,
+   "h": [
+    433.3,
+    433.3
+   ],
+   "d": 196.2
+  },
+  "base_d_ja": null,
+  "kg": 3.3,
+  "adj": {
+   "h": null,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": false,
+  "usb_ja": null,
+  "extra": [
+   "照準表示 Dial Point"
+  ],
+  "power_w": 30,
+  "warr_ja": "3年(パネルは1年)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 16445,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "公式の仕様表にあるスタンドの調整は上下の傾きだけで、HDMI 端子は1つ。",
+  "basis": "official",
+  "url": "https://www.aoc.com/jp/gaming/monitors/24g11ze_11",
+  "sources": [
+   "https://www.aoc.com/jp/gaming/monitors/24g11ze_11",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338",
+   "https://www.aoc.com/jp/warranty-information"
+  ]
+ },
+ {
+  "id": "aoc-27g50z",
+  "name": "27G50Z/11",
+  "brand": "AOC",
+  "q": "AOC 27G50Z",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 260,
+  "hz_note": "OC 時",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 93%",
+  "coat": null,
+  "body": {
+   "w": 616,
+   "h": [
+    459.9,
+    459.9
+   ],
+   "d": 190
+  },
+  "base_d_ja": null,
+  "kg": 3.16,
+  "adj": {
+   "h": null,
+   "pivot": null,
+   "swivel": null,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "照準表示 Dial Point"
+  ],
+  "power_w": 23,
+  "warr_ja": "3年(パネルは1年)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 21800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "公式の仕様表にあるスタンドの調整は上下の傾きだけ。23.8型の 24G50Z/11 もある。",
+  "basis": "official",
+  "url": "https://www.aoc.com/jp/gaming/monitors/27g50z_11",
+  "sources": [
+   "https://www.aoc.com/jp/gaming/monitors/27g50z_11",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338",
+   "https://www.aoc.com/jp/warranty-information"
+  ]
+ },
+ {
+  "id": "aoc-cu34g4z",
+  "name": "CU34G4Z/11",
+  "brand": "AOC",
+  "q": "AOC CU34G4Z",
+  "size": 34,
+  "ratio": "21:9",
+  "res": [
+   3440,
+   1440
+  ],
+  "curve": 1500,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "VA",
+  "panel_ja": "Fast VA",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 400,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 103%",
+  "coat": null,
+  "body": {
+   "w": 808.1,
+   "h": [
+    435.7,
+    534.7
+   ],
+   "d": 269.4
+  },
+  "base_d_ja": null,
+  "kg": 8.62,
+  "adj": {
+   "h": 130,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USB-A 2口(5Gbps)",
+  "extra": null,
+  "power_w": 47,
+  "warr_ja": "3年(パネルは1年)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 47800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.aoc.com/jp/gaming/monitors/cu34g4z_11",
+  "sources": [
+   "https://www.aoc.com/jp/gaming/monitors/cu34g4z_11",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338",
+   "https://www.aoc.com/jp/warranty-information"
+  ]
+ },
+ {
+  "id": "aoc-cs24a-p",
+  "name": "AGON CS24A/P(Counter-Strike 2 モデル)",
+  "brand": "AOC",
+  "q": "AOC CS24A/P",
+  "size": 24.1,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 610,
+  "hz_note": null,
+  "dual": null,
+  "panel": "TN",
+  "panel_ja": "Fast TN",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.5,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": {
+   "name": "MBR Sync / MBR+",
+   "ja": null
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR 400",
+  "nit": {
+   "sdr": 350,
+   "hdr": 500,
+   "ja": "HDR はピーク"
+  },
+  "gamut": "DCI-P3 90%",
+  "coat": "matte",
+  "body": {
+   "w": 557,
+   "h": [
+    359.8,
+    489.8
+   ],
+   "d": 240
+  },
+  "base_d_ja": null,
+  "kg": 5.03,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USB-A 3口(5Gbps)",
+  "extra": [
+   "CS2 専用の画質モード",
+   "照準まわりを拡大する Sniper Scope",
+   "暗い所を明るくする Shadow Control",
+   "マウスパッド付属"
+  ],
+  "power_w": 30,
+  "warr_ja": "3年(パネルは1年)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 65800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.aoc.com/jp/gaming/monitors/cs24a_p_11",
+  "sources": [
+   "https://www.aoc.com/jp/gaming/monitors/cs24a_p_11",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338",
+   "https://www.aoc.com/jp/warranty-information"
+  ]
+ },
+ {
+  "id": "aoc-q27g4sd",
+  "name": "Q27G4SD/11",
+  "brand": "AOC",
+  "q": "AOC Q27G4SD",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 360,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時。10%表示では450"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 609.3,
+   "h": [
+    407.7,
+    537.7
+   ],
+   "d": 240
+  },
+  "base_d_ja": null,
+  "kg": 6.48,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": [
+   "照準表示 Dial Point",
+   "照準まわりを拡大する Sniper Scope",
+   "暗い所を明るくする Shadow Control"
+  ],
+  "power_w": 72,
+  "warr_ja": "3年(パネルは1年。焼き付きの扱いは記載なし)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 116820,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.aoc.com/jp/gaming/monitors/q27g4sd",
+  "sources": [
+   "https://www.aoc.com/jp/gaming/monitors/q27g4sd",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338",
+   "https://www.aoc.com/jp/warranty-information"
+  ]
+ },
+ {
+  "id": "aoc-u27g4d",
+  "name": "U27G4D/11",
+  "brand": "AOC",
+  "q": "AOC U27G4D",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 165,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": {
+   "sdr": 250,
+   "hdr": 1000,
+   "ja": "HDR は3%表示時。10%表示では450"
+  },
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 609.3,
+   "h": [
+    537.7,
+    537.7
+   ],
+   "d": 240
+  },
+  "base_d_ja": null,
+  "kg": null,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": null,
+  "warr_ja": "3年(パネルは1年。焼き付きの扱いは記載なし)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "AOC日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 116820,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "official",
+  "url": "https://www.aoc.com/jp/gaming/monitors/u27g4d",
+  "sources": [
+   "https://www.aoc.com/jp/gaming/monitors/u27g4d",
+   "https://kakaku.com/pc/lcd-monitor/itemlist.aspx?pdf_ma=3338",
+   "https://www.aoc.com/jp/warranty-information"
+  ]
+ },
+ {
+  "id": "philips-27m2n6501l",
+  "name": "Evnia 27M2N6501L/11",
+  "brand": "Philips",
+  "q": "Philips 27M2N6501L",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "G-SYNC Compatible",
+   "FreeSync Premium",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": null,
+  "gamut": "DCI-P3 99%",
+  "coat": "matte",
+  "body": {
+   "w": 609,
+   "h": [
+    531,
+    531
+   ],
+   "d": 261
+  },
+  "base_d_ja": null,
+  "kg": 5.98,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": "USBハブ(急速充電つき)",
+  "extra": [
+   "背面照明 Ambiglow"
+  ],
+  "power_w": 101,
+  "warr_ja": "5年(公式サイトの全機種共通の説明では、パネルとバックライトも対象)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "Evnia日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 99800,
+   "src": "価格.com 最安、2026年11月"
+  },
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://www.philips.co.jp/c-p/27M2N6501L_11/qhd-gaming-monitor-qd-oled-gaming-monitor",
+  "sources": [
+   "https://www.philips.co.jp/c-p/27M2N6501L_11/qhd-gaming-monitor-qd-oled-gaming-monitor",
+   "https://kakaku.com/item/K0001789197/",
+   "https://www.zaikei.co.jp/releases/3472796/",
+   "https://evniapromotion.co.jp/"
+  ]
+ },
+ {
+  "id": "philips-27m2n3501pa",
+  "name": "Evnia 27M2N3501PA/11",
+  "brand": "Philips",
+  "q": "Philips 27M2N3501PA",
+  "size": 27,
+  "ratio": "16:9",
+  "res": [
+   2560,
+   1440
+  ],
+  "curve": 0,
+  "hz": 260,
+  "hz_note": "HDMI は 144Hz まで",
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "MPRT",
+    "ja": "Smart MBR 使用時"
+   }
+  ],
+  "blur": {
+   "name": "Smart MBR",
+   "ja": "使用中は明るさを変えられない"
+  },
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": 260,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.0",
+    "n": 2,
+    "hz": 144,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 95%",
+  "coat": "matte",
+  "body": {
+   "w": 614,
+   "h": [
+    519,
+    519
+   ],
+   "d": 261
+  },
+  "base_d_ja": null,
+  "kg": 5.66,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": null,
+  "extra": [
+   "暗い所を明るくする Star Shadow Boost"
+  ],
+  "power_w": 63.3,
+  "warr_ja": "5年(公式サイトの全機種共通の説明では、パネルとバックライトも対象)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "Evnia日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 36800,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": "メーカーの製品ページには 280Hz と書かれているが、日本向けの案内と仕様表は 260Hz。",
+  "basis": "news",
+  "url": "https://www.philips.co.jp/c-p/27M2N3501PA_11/fast-ips-gaming-monitor-quad-hd-gaming-monitor",
+  "sources": [
+   "https://www.philips.co.jp/c-p/27M2N3501PA_11/fast-ips-gaming-monitor-quad-hd-gaming-monitor",
+   "https://kakaku.com/item/K0001789198/",
+   "https://evniapromotion.co.jp/"
+  ]
+ },
+ {
+  "id": "philips-24m2n3201p",
+  "name": "Evnia 24M2N3201P/11",
+  "brand": "Philips",
+  "q": "Philips 24M2N3201P",
+  "size": 23.8,
+  "ratio": "16:9",
+  "res": [
+   1920,
+   1080
+  ],
+  "curve": 0,
+  "hz": 260,
+  "hz_note": null,
+  "dual": null,
+  "panel": "IPS",
+  "panel_ja": "Fast IPS",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 1,
+    "t": "GtG",
+    "ja": null
+   },
+   {
+    "ms": 0.3,
+    "t": "MPRT",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "1.4",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "HDR10 対応",
+  "nit": {
+   "sdr": 300,
+   "hdr": null,
+   "ja": null
+  },
+  "gamut": "DCI-P3 85.9%",
+  "coat": "matte",
+  "body": {
+   "w": 540,
+   "h": [
+    515,
+    515
+   ],
+   "d": 261
+  },
+  "base_d_ja": null,
+  "kg": 4.23,
+  "adj": {
+   "h": 130,
+   "pivot": true,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": null,
+  "usb_ja": null,
+  "extra": null,
+  "power_w": 30.5,
+  "warr_ja": "5年(公式サイトの全機種共通の説明では、パネルとバックライトも対象)",
+  "release": 2026,
+  "status": "current",
+  "status_ja": "Evnia日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 25664,
+   "src": "価格.com 最安、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://www.philips.co.jp/c-p/24M2N3201P_11/fast-ips-gaming-monitor-full-hd-gaming-monitor",
+  "sources": [
+   "https://kakaku.com/item/K0001789288/",
+   "https://evniapromotion.co.jp/"
+  ]
+ },
+ {
+  "id": "philips-27m2n8800",
+  "name": "Evnia 27M2N8800/11",
+  "brand": "Philips",
+  "q": "Philips 27M2N8800",
+  "size": 26.5,
+  "ratio": "16:9",
+  "res": [
+   3840,
+   2160
+  ],
+  "curve": 0,
+  "hz": 240,
+  "hz_note": null,
+  "dual": null,
+  "panel": "OLED",
+  "panel_ja": "QD-OLED",
+  "miniled": null,
+  "resp": [
+   {
+    "ms": 0.03,
+    "t": "GtG",
+    "ja": null
+   }
+  ],
+  "blur": null,
+  "ports": [
+   {
+    "t": "DP",
+    "v": "2.1",
+    "n": 1,
+    "hz": null,
+    "res": null,
+    "ja": null
+   },
+   {
+    "t": "HDMI",
+    "v": "2.1",
+    "n": 2,
+    "hz": null,
+    "res": null,
+    "ja": null
+   }
+  ],
+  "vrr": [
+   "FreeSync Premium Pro",
+   "Adaptive-Sync"
+  ],
+  "ps5": null,
+  "hdr": "DisplayHDR True Black 400",
+  "nit": null,
+  "gamut": "DCI-P3 99%",
+  "coat": null,
+  "body": {
+   "w": 609,
+   "h": [
+    514,
+    514
+   ],
+   "d": 275
+  },
+  "base_d_ja": null,
+  "kg": 7.14,
+  "adj": {
+   "h": 130,
+   "pivot": null,
+   "swivel": true,
+   "tilt": true
+  },
+  "vesa": "100x100",
+  "sp": true,
+  "usb_ja": "USBハブあり",
+  "extra": null,
+  "power_w": 139,
+  "warr_ja": "5年(公式サイトの全機種共通の説明では、パネルとバックライトも対象)",
+  "release": 2025,
+  "status": "current",
+  "status_ja": "Evnia日本公式サイトに掲載、2026年12月",
+  "successor": null,
+  "jp": "official",
+  "price": {
+   "yen": 81636,
+   "src": "価格.com 最安(Amazon)、2026年12月"
+  },
+  "note_ja": null,
+  "basis": "news",
+  "url": "https://www.philips.co.jp/c-p/27M2N8800_11/4k-uhd-gaming-monitor-qd-oled-gaming-monitor",
+  "sources": [
+   "https://kakaku.com/item/K0001688424/",
+   "https://evniapromotion.co.jp/"
+  ]
+ }
+]

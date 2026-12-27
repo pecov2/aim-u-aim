@@ -1,50 +1,151 @@
-  <section class="app-sec at-shared" id="atShared" hidden>
+<link rel="stylesheet" href="/app/aim-test/aimtest.css?v=20261227a">
+  <section class="ax-shared google-anno-skip" id="axShared" hidden>
     <h2>共有された記録</h2>
-    <div class="at-shared-body" id="atSharedBody"></div>
-    <p class="small">同じテストをやって、自分の記録と比べてみましょう。結果はこのページの下の「自分の記録」にたまります。</p>
+    <div class="ax-sharedb" id="axSharedB"></div>
+    <p id="axSharedN"></p>
   </section>
 
-  <section class="app-sec at-bench">
-    <div class="tabs four" id="atTabs" role="tablist" aria-label="テストの種類">
-      <button role="tab" data-t="reaction" aria-selected="true">反応速度</button>
-      <button role="tab" data-t="tracking" aria-selected="false">トラッキング</button>
-      <button role="tab" data-t="flick" aria-selected="false">フリック</button>
-      <button role="tab" data-t="precision" aria-selected="false">クリック精度</button>
+  <section class="ax-bench google-anno-skip" aria-label="エイムテスト">
+    <div class="ax-top">
+      <button type="button" class="ax-all" data-start="all"><span><b>通しで測る</b><small>6 種目・約 3 分。得意と伸びしろが、ひと目でわかります</small></span><i aria-hidden="true">→</i></button>
+      <p>1 つだけ測るなら、下から選んでください。始めると画面いっぱいに広がり、広告やほかのボタンは隠れます。</p>
     </div>
-    <div class="at-wrap" id="atWrap">
-      <canvas id="atStage" class="at-stage" aria-label="エイムテストの画面"></canvas>
-      <button type="button" class="at-full" id="atFull">全画面</button>
+    <div class="ax-cards">
+      <button type="button" class="ax-card" data-start="reaction"><canvas aria-hidden="true"></canvas><span class="no">01</span><span class="t">反応速度</span><span class="d">色が変わったらクリック</span><span class="r"></span></button>
+      <button type="button" class="ax-card" data-start="flick"><canvas aria-hidden="true"></canvas><span class="no">02</span><span class="t">フリック</span><span class="d">離れた的へ、速く正確に</span><span class="r"></span></button>
+      <button type="button" class="ax-card" data-start="precision"><canvas aria-hidden="true"></canvas><span class="no">03</span><span class="t">クリック精度</span><span class="d">小さな的を、一発で</span><span class="r"></span></button>
+      <button type="button" class="ax-card" data-start="tracking"><canvas aria-hidden="true"></canvas><span class="no">04</span><span class="t">トラッキング</span><span class="d">なめらかに動く的を追う</span><span class="r"></span></button>
+      <button type="button" class="ax-card" data-start="strafe"><canvas aria-hidden="true"></canvas><span class="no">05</span><span class="t">切り返し</span><span class="d">左右に振る相手を追う</span><span class="r"></span></button>
+      <button type="button" class="ax-card" data-start="swap"><canvas aria-hidden="true"></canvas><span class="no">06</span><span class="t">切り替え</span><span class="d">3 つの的を次々に倒す</span><span class="r"></span></button>
     </div>
-    <div class="result at-last" id="atLast" aria-live="polite"><span class="lbl">結果</span><span class="sub">テストを選んで、画面をクリックすると始まります。</span></div>
-  </section>
-
-  <section class="app-sec">
-    <h2>自分の記録</h2>
-    <div class="at-recs" id="atRecords"></div>
-    <div class="at-share" id="atShare" hidden>
-      <p class="at-share-h">自己ベストを共有する</p>
-      <div class="at-share-row"><input type="text" id="atShareUrl" readonly aria-label="共有リンク"><button type="button" class="kb-sub" id="atShareCopy">リンクをコピー</button></div>
-      <div class="at-share-row">
-        <a class="at-x" id="atShareX" href="#" target="_blank" rel="noopener">X でポストする</a>
-        <button type="button" class="kb-sub" id="atShareImg">画像を保存</button>
-        <button type="button" class="kb-sub" id="atShareNative" hidden>ほかのアプリで共有</button>
+    <div class="ax-opt">
+      <div class="ax-o" id="axWayBox">
+        <h3>狙いかた</h3>
+        <div class="ax-seg" id="axWay"><button type="button" data-v="c">カーソルで狙う</button><button type="button" data-v="v">ゲームの感度で狙う</button></div>
+        <p id="axWayD"></p>
+        <div class="ax-v" id="axV" hidden>
+          <div class="ax-f"><label>ゲーム<select id="axGame"></select></label><label>感度<input id="axSens" type="text" inputmode="decimal" autocomplete="off"></label><label>DPI<input id="axDpi" type="text" inputmode="numeric" autocomplete="off"></label></div>
+          <p class="ax-cm" id="axCm"></p>
+          <button type="button" class="ax-lnk" id="axCal">10 cm 動かして、合っているか確かめる</button>
+          <p class="ax-calr" id="axCalR" hidden aria-live="polite"></p>
+          <div class="ax-x"><span>照準</span><div class="ax-seg s"><button type="button" data-opt="cross" data-v="cross">十字</button><button type="button" data-opt="cross" data-v="dot">点</button><button type="button" data-opt="cross" data-v="ring">丸</button></div></div>
+        </div>
       </div>
-      <p class="small">リンクを開いた人には、あなたの自己ベストが表示され、自分の記録と比べられます。リンクに入るのはスコアの数字だけです。</p>
+      <div class="ax-o">
+        <h3>いまの条件<small>(なくても測れます)</small></h3>
+        <input id="axTag" type="text" maxlength="24" placeholder="例: 感度 0.35 / 新しいパッド" autocomplete="off" aria-label="いまの条件の名前">
+        <div class="ax-tags" id="axTags"></div>
+        <p>名前を付けて測ると、感度やマウス、パッドを変えたときの成績を下で比べられます。</p>
+      </div>
+      <div class="ax-o">
+        <h3>画面と音</h3>
+        <div class="ax-tg"><button type="button" data-opt="full">全画面で始める</button><button type="button" data-opt="snd">当たったら音を鳴らす</button></div>
+        <div class="ax-x" id="axColBox"><span>照準の色</span><div class="ax-sw"><button type="button" data-opt="color" data-v="#3DF58B" style="--c:#3DF58B" aria-label="緑"></button><button type="button" data-opt="color" data-v="#5CE1FF" style="--c:#5CE1FF" aria-label="水色"></button><button type="button" data-opt="color" data-v="#FFE14B" style="--c:#FFE14B" aria-label="黄色"></button><button type="button" data-opt="color" data-v="#FF6BD6" style="--c:#FF6BD6" aria-label="ピンク"></button><button type="button" data-opt="color" data-v="#FFFFFF" style="--c:#FFFFFF" aria-label="白"></button></div></div>
+      </div>
     </div>
-    <p class="small">記録は、このブラウザの中にだけ保存されます(サーバーには送りません)。ブラウザのデータを消したり、別の端末・ブラウザで開いたりすると表示されません。<button type="button" class="at-reset" id="atReset">記録をすべて消す</button></p>
   </section>
 
-  <section class="about prose">
-    <h2>4つのテストで分かること</h2>
+  <div class="ax-host google-anno-skip" id="axHost" popover="manual">
+    <div class="ax-range" id="axRange" role="application" aria-label="エイムテストの画面">
+      <canvas id="axCv"></canvas>
+      <button type="button" class="ax-close" id="axClose">閉じる<kbd>Esc</kbd></button>
+      <div class="ax-intro" id="axIntro" aria-live="polite"></div>
+      <div class="ax-res" id="axRes" hidden aria-live="polite"></div>
+    </div>
+  </div>
+
+  <section class="ax-last google-anno-skip" id="axLast" hidden><h2>さっきの結果</h2><div class="ax-res in" id="axLastB"></div></section>
+
+  <section class="app-sec ax-sec google-anno-skip" id="axRec">
+    <h2>自分の記録</h2>
+    <p class="ax-empty" id="axRecNo">まだ記録がありません。1 種目でも測ると、ここに六角形と伸びのグラフが出ます。</p>
+    <div id="axRecB" hidden></div>
+    <div class="ax-share" id="axShare" hidden>
+      <h3>自己ベストを共有する</h3>
+      <div class="ax-shr"><input type="text" id="axUrl" readonly aria-label="共有リンク"><button type="button" id="axCopy">リンクをコピー</button><button type="button" id="axImg">画像を保存</button><button type="button" id="axNat" hidden>ほかのアプリで共有</button><a id="axX" href="#" target="_blank" rel="noopener">X でポストする</a></div>
+      <p>リンクを開いた人は、あなたの自己ベストと自分の記録を並べて見られます。リンクに入るのは、点数の数字だけです。</p>
+    </div>
+    <h2>条件をくらべる</h2>
+    <div id="axCmpB"></div>
+    <div class="ax-io">
+      <p>記録はこのブラウザの中にだけ保存されます(サーバーには送りません)。別のパソコンに移すときや、消えたときの備えには、書き出しておいてください。</p>
+      <div><button type="button" id="axOut">記録を書き出す</button><label>記録を読み込む<input type="file" id="axIn" accept="application/json,.json"></label><button type="button" id="axDel">記録をすべて消す</button></div>
+      <p id="axIoM" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="about prose ax-read">
+    <h2>6 つの種目で分かること</h2>
+    <div class="ax-tw"><table class="ax-tests">
+      <thead><tr><th>種目</th><th>点の出しかた</th><th>近い場面</th></tr></thead>
+      <tbody>
+        <tr><th>反応速度</th><td>色が変わってから押すまでの時間。5 回の平均(ms)。小さいほど良い</td><td>角から出てきた敵への最初の 1 発</td></tr>
+        <tr><th>フリック</th><td>命中率 × 60000 ÷ 1 発の平均時間(ms)。600 ms で全部当てると 100 点</td><td>視界の端に出た敵への振り向き撃ち</td></tr>
+        <tr><th>クリック精度</th><td>最初の 1 発で当てた割合 ×(1 − 中心からのずれ ÷ 2)。満点 100</td><td>遠くの敵、ヘッドショット</td></tr>
+        <tr><th>トラッキング</th><td>20 秒のうち、的の上にいた時間の割合(%)</td><td>飛んでいる敵や、走り抜ける敵を撃ち続ける</td></tr>
+        <tr><th>切り返し</th><td>同じく 20 秒の割合(%)。向きが変わってから付いていくまでの時間も出します</td><td>近い距離で、左右に動く相手と撃ち合う</td></tr>
+        <tr><th>切り替え</th><td>24 体を消した速さを、1 分あたりの数に直したもの</td><td>1 人倒して、すぐ次の敵へ</td></tr>
+      </tbody>
+    </table></div>
+    <p>フリックとクリック精度の的は、距離と方向の組み合わせを毎回ちょうど 1 回ずつ使い切ります。追う種目も、平均の速さと切り返しの長さの組がいつも同じです。出てくる順番は毎回変わりますが、難しさの合計はほぼそろうので、前の自分と比べられます。</p>
+
+    <h2>ものさし(0〜100)の決めかた</h2>
+    <p>単位の違う 6 種目を並べるために、このサイトが決めた目安です。<b>ほかの利用者の成績から出した順位や偏差値ではありません</b>(記録を集めていないので、出せません)。</p>
+    <div class="ax-tw"><table class="ax-tests n">
+      <thead><tr><th>種目</th><th>50 点</th><th>100 点</th><th>決めた理由</th></tr></thead>
+      <tbody>
+        <tr><th>反応速度</th><td>270 ms</td><td>150 ms</td><td>海外の測定サイト Human Benchmark の中央値が 273 ms、上位が 150 ms 前後と報じられているため</td></tr>
+        <tr><th>フリック</th><td>85 点</td><td>140 点</td><td>研究で測られた、ふつうのマウス操作の速さ(毎秒 3.7〜4.9 ビット)をこの的に当てはめると、およそ 80〜105 点になるため</td></tr>
+        <tr><th>クリック精度</th><td>55 点</td><td>90 点</td><td>このサイトの判断</td></tr>
+        <tr><th>トラッキング</th><td>55%</td><td>95%</td><td>このサイトの判断</td></tr>
+        <tr><th>切り返し</th><td>50%</td><td>85%</td><td>向きが変わるたびに、反応の遅れの分は必ず外れるため、低めに置いています</td></tr>
+        <tr><th>切り替え</th><td>65 体/分</td><td>105 体/分</td><td>1 体 0.3 秒の「当てる時間」に、フリックと同じ考えかたの移動時間を足して計算</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2>ブラウザで測れること、測れないこと</h2>
     <ul>
-      <li><b>反応速度</b>: 画面の変化を見てからクリックするまでの時間です。5 回の平均を記録します。表示の遅れ(モニターや PC)も含まれるので、同じ環境どうしで比べてください。</li>
-      <li><b>トラッキング</b>: 動き回る的にカーソルを重ねていられた時間の割合です。Apex やオーバーウォッチのように、敵を追い続けて撃つ力に近いテストです。</li>
-      <li><b>フリック</b>: 離れた的へ素早く合わせてクリックする力です。スコアは「命中率 × 60000 ÷ 1 発あたりの平均時間(ms)」で、600ms で全部当てると 100 点です。</li>
-      <li><b>クリック精度</b>: 小さな的の中心をどれだけ正確に撃てるかです。スコアは命中率に、中心からのずれの少なさを掛けたものです(満点 100)。</li>
+      <li><b>測っている時間</b>: 的を描いたコマの時刻から、クリックの信号がブラウザに届いた時刻までです。当たり判定は、押した瞬間のカーソルの位置で行います。</li>
+      <li><b>機器の遅れは引けません</b>: マウス・PC・モニターの遅れは、反応速度やフリックの時間に必ず混ざります。NVIDIA の研究では、クリックしてから画面が変わるまでの時間が、条件により 22〜91 ms でした。ブラウザからは、この長さが分かりません。違う PC やモニターの記録とは、数字だけで比べないでください。</li>
+      <li><b>Hz で数字が変わります</b>: 60 Hz の画面は 1 コマ 16.7 ms、240 Hz は 4.2 ms です。結果の下に、測ったときの Hz を出しています。</li>
+      <li><b>「ゲームの感度」で合うのは、振り向きの距離です</b>: 視野角は横 103° に固定しています(VALORANT と同じ)。FOV を変えているゲームやスコープ中の動き、ゲームごとの描画の遅れまでは再現しません。</li>
+      <li><b>マウス加速</b>: Chrome と Edge では、Windows の「ポインターの精度を高める」の影響を外して測ります(ゲームの感度で狙うとき)。外せないブラウザでは、始める前にお知らせします。カーソルで狙うときは、Windows の設定がそのまま効きます。</li>
     </ul>
-    <h2>測るときのコツ</h2>
-    <p>このテストはブラウザのカーソルで測るので、ゲーム内の感度とは動き方が違います。毎回同じ条件(同じマウス・パッド・ブラウザの拡大率)で続けて、自分の記録の変化を見るのがおすすめです。全画面にすると、的が動く範囲が広くなって本番に近くなります。</p>
-    <p>感度を見直すなら<a href="/app/aim-turn/">振り向き計算</a>、クリックや操作の癖を調べるなら<a href="/app/mouse/">マウス診断</a>、表示の速さが気になるなら<a href="/app/hz/">Hz 比較</a>もどうぞ。</p>
+
+    <h2>点を伸ばす使いかた</h2>
+    <ol>
+      <li><b>同じ条件で、5 回ずつ。</b>1 回の自己ベストは運で動きます。このページでは直近 5 回のまんなかを「いつもの実力」として出しています。伸びたかどうかは、こちらで見てください。</li>
+      <li><b>内訳の、いちばん長いところから。</b>フリックは「動き出すまで・大きな動き・合わせ直し・(的に入ってから)押すまで」に分けて出します。同じ分けかたで 86 人を調べた研究では、20 セットの練習で 1 発が平均 317 ms 縮み、そのうち合わせ直しが 134 ms、押すまでが 72 ms、動き出しが 70 ms でした。大きな動きは 14 ms だけです。先に縮むのは手を振る速さではなく、<b>止めてから撃つまで</b>です。</li>
+      <li><b>設定を変えたら、交互に測る。</b>「いまの条件」に名前を付けて、A・B・A・B の順に 5 回以上ずつ。まとめて測ると、慣れた分だけ後のほうが良く見えます。</li>
+    </ol>
+    <p>感度そのものを決めるなら<a href="/app/aim-turn/">振り向き計算</a>、マウスの Hz やチャタリングを調べるなら<a href="/app/mouse/">マウス診断</a>、画面の Hz が出ているかは<a href="/app/monitor/">モニター診断</a>で確かめられます。</p>
+
+    <h2>よくある質問</h2>
+    <h3 class="faq-q">反応速度は何 ms なら速いですか?</h3>
+    <div class="faq-a"><p>ブラウザの測定では 270 ms 前後がまんなかです(Human Benchmark の中央値 273 ms)。ある研究では、FPS をする e スポーツ選手 6 人の平均が 235 ms、プロ 18 人(いろいろなゲーム)の平均が 249 ms でした。測る機器が違うと数字は変わるので、200 ms 前半なら速いほう、くらいに見てください。</p></div>
+    <h3 class="faq-q">ゲームと同じ感度で練習できますか?</h3>
+    <div class="faq-a"><p>できます。「狙いかた」を「ゲームの感度で狙う」にして、ゲーム・感度・DPI を入れると、1 周するのに必要なマウスの距離がゲームと同じになります。VALORANT・CS2・Apex・オーバーウォッチ 2 など 15 タイトルに対応しています。合っているかは「10 cm 動かして確かめる」で見られます。</p></div>
+    <h3 class="faq-q">前より点が下がりました。下手になったのでしょうか?</h3>
+    <div class="faq-a"><p>1 回だけの上下は、ほとんどがばらつきです。直近 5 回のまんなか(いつもの実力)で見てください。モニターの Hz、ブラウザの拡大率、全画面かどうかが変わっても数字は動きます。</p></div>
+    <h3 class="faq-q">スマホやタブレットでも測れますか?</h3>
+    <div class="faq-a"><p>測れます。指で狙うときは的を大きくし、記録もマウスとは分けて残します。指とマウスの点は比べられません。</p></div>
+    <h3 class="faq-q">エイム練習ソフトの代わりになりますか?</h3>
+    <div class="faq-a"><p>いまの力を測ることと、設定を変えたときの比較に向いています。長い練習には、種目が多く、遅れの小さい専用ソフト(KovaaK's や Aim Lab など)のほうが合っています。</p></div>
+
+    <h2>前の版からの変更(2026 年 12 月)</h2>
+    <p>種目を 4 つから 6 つに増やし、測りかたを直しました。反応速度は続けて使えるので、前の記録をそのまま引き継いでいます。トラッキング・フリック・クリック精度は的の出しかたをそろえたため、前の自己ベストは「前の版の記録」として残し、新しい記録と分けています。</p>
+
+    <h2>参考にした資料</h2>
+    <ul class="ax-src">
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10411933" rel="noopener" target="_blank">Warburton ほか「Kinematic markers of skill in first-person shooter video games」PNAS Nexus, 2023</a>(フリックの分けかた、練習での伸び)</li>
+      <li><a href="https://www.yorku.ca/mack/ijhcs2004.html" rel="noopener" target="_blank">Soukoreff・MacKenzie「Towards a standard for pointing device evaluation」2004</a>(マウス操作の速さ)</li>
+      <li><a href="https://research.nvidia.com/publication/2019-11_Latency-of-30" rel="noopener" target="_blank">Spjut ほか「Latency of 30 ms Benefits First Person Targeting Tasks More Than Refresh Rate Above 60 Hz」NVIDIA, 2019</a>(クリックから画面までの遅れ)</li>
+      <li><a href="https://scispace.com/pdf/comparison-of-reaction-time-between-esports-players-of-578c9mch84.pdf" rel="noopener" target="_blank">Bickmann ほか「Comparison of Reaction Time Between eSports Players of Different Genres and Sportsmen」2021</a>(e スポーツ選手の反応時間)</li>
+      <li><a href="https://insider-gaming.com/what-is-reaction-time-and-does-it-make-you-better-at-cs2-or-valorant/" rel="noopener" target="_blank">Insider Gaming「What is Reaction Time…」2025</a>・<a href="https://www.blurbusters.com/human-reflex-input-lag-and-the-limits-of-human-reaction-time/2/" rel="noopener" target="_blank">Blur Busters「Input Lag and the Limits of Human Reflex」</a>(Human Benchmark の中央値と上位の値)</li>
+    </ul>
   </section>
 
-<script src="js/aimtest.js"></script>
+<script src="/app/aim-turn/js/calc.js"></script>
+<script src="js/core.js?v=20261227a"></script>
+<script src="js/run.js?v=20261227a"></script>
+<script src="js/page.js?v=20261227a"></script>

@@ -186,7 +186,7 @@
       var m = q.m, t = '';
       if (q !== a) {
         var b = a.m, w = [word(m.length - b.length, '長く', '短く'), word(m.width - b.width, '太く', '細く'), word(m.height - b.height, '高い', '低い')].filter(Boolean), g = m.weight != null && b.weight != null ? m.weight - b.weight : null;
-        t = '<p>' + esc(b.name) + ' より ' + (w.length ? w.join('、').replace(/く$/, 'い') + '。' : '寸法の差はほとんどありません。') + (g == null ? '' : Math.abs(g) < 1 ? '重さはほぼ同じ。' : '重さは <b>' + nf(Math.abs(g)) + 'g</b> ' + (g < 0 ? '軽い' : '重い') + '(1円玉 ' + Math.max(1, Math.round(Math.abs(g))) + '枚ぶん)。') + (m.shape !== b.shape ? '形のタイプが違います(' + (m.shape === 'ergo' ? '右手用' : '左右対称') + ')。' : '') + (m.hump && b.hump && m.hump !== b.hump ? 'こぶは' + HUMP[m.hump] + '(' + esc(b.name) + ' は' + HUMP[b.hump] + ')。' : '') + '</p>';
+        t = '<p>' + esc(b.name) + (w.length ? ' より ' + w.join('、').replace(/く$/, 'い') + '。' : ' と寸法の差はほとんどありません。') + (g == null ? '' : Math.abs(g) < 1 ? '重さはほぼ同じ。' : '重さは <b>' + nf(Math.abs(g)) + 'g</b> ' + (g < 0 ? '軽い' : '重い') + '(1円玉 ' + Math.max(1, Math.round(Math.abs(g))) + '枚ぶん)。') + (m.shape !== b.shape ? '形のタイプが違います(' + (m.shape === 'ergo' ? '右手用' : '左右対称') + ')。' : '') + (m.hump && b.hump && m.hump !== b.hump ? 'こぶは' + HUMP[m.hump] + '(' + esc(b.name) + ' は' + HUMP[b.hump] + ')。' : '') + '</p>';
       }
       return '<li><i style="background:' + COL[q.i] + '"></i><b>' + esc(full(m)) + '</b><small>' + dims(m) + 'mm・' + (m.weight != null ? nf(m.weight) + 'g' : '重さは公式に確認できず') + '</small>' + t + '</li>';
     }).join('') + (s.length === 1 ? '<li class="hint">もう1台選ぶと、差を mm と g で書き出します。</li>' : '');

@@ -152,3 +152,4 @@
   .mx-cards{grid-template-columns:minmax(0,1fr)}.app .mx-cnt label{width:100%}.app .mx-cnt select{flex:1}
   .mx-dlg{width:100vw;max-width:100vw;max-height:92dvh;margin:auto 0 0;border-radius:18px 18px 0 0}.mx-dlg>div{padding:18px 18px 28px}.app .mx-sim{grid-template-columns:minmax(0,1fr)}.mx-dlg dl{grid-template-columns:74px 1fr}
 }
+.mx-h1{display:block;margin-top:.5em;font-size:.42em;line-height:1.4;letter-spacing:.02em;font-weight:700}

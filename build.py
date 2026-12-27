@@ -494,7 +494,7 @@ TOOLS = [
          lead="CPU とグラボを選ぶと、どちらが先に上限になるか(ボトルネック)、推定 fps、競技 FPS で狙える Hz、必要な電源の目安がわかります。GPU 48 種・CPU 30 種の性能表つき。",
          desc="CPU とグラボの組み合わせから、ボトルネック・推定 fps・競技 FPS で狙える Hz・電源容量の目安を表示。乗り換え候補と GPU・CPU の性能表も。",
          words=["CPU", "GPU", "グラボ", "グラフィックボード", "ボトルネック", "電源", "RTX", "Ryzen", "Core"]),
-    dict(key="mc", name="マウス比較(手の大きさ・形・似たマウス)", en="MOUSE COMPARE", url="/app/mouse-compare/", page="mouse-compare", obj="mouse", color="",
+    dict(key="mc", name="マウス比較(手の大きさ・形・似たマウス)", h1='マウス比較<small class="mx-h1">手の大きさ・形・似たマウス</small>', en="MOUSE COMPARE", url="/app/mouse-compare/", page="mouse-compare", obj="mouse", color="",
          title="ゲーミングマウス比較｜手の大きさから探す・形を重ねる・似たマウス探し",
          lead="手の長さと持ち方から、合う大きさのマウスを約220機種の中から探せます。形を重ねて差をmmとgで読み、画面に実寸で出して、買う前に大きさを確かめられます。",
          desc="ゲーミングマウス約220機種の大きさ・形・重さを比較。手の長さと持ち方から合う候補を出し、上・横・後ろ・3Dで重ねて差をmmで表示。似た形で軽い・安いマウス探しと、画面への実寸表示もできる無料の診断です。",
@@ -1188,7 +1188,7 @@ def app_page(t, posts):
     other = [o for o in TOOLS if o is not t]
     body = f"""<section class="app-head"><div class="in app-head-in">
   <div><nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/#tools">FREE TOOLS</a></nav>
-  <p class="kick">FREE TOOL · {t["en"]}</p><h1>{esc(t["name"])}</h1><p class="app-lead">{esc(t["lead"])}</p></div>
+  <p class="kick">FREE TOOL · {t["en"]}</p><h1>{t.get("h1") or esc(t["name"])}</h1><p class="app-lead">{esc(t["lead"])}</p></div>
   <div class="app-art">{illus.tool_art(t["obj"])}</div>
 </div></section>
 <div class="in app">

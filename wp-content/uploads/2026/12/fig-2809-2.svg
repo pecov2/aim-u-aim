@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="640" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — ReBAR が働くまでの段</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">上の段が欠けると下は効かない</text>
+<g stroke="#17181C" stroke-width="2" stroke-linejoin="round" fill="#F4F2EE">
+<rect x="48" y="124" width="864" height="100" rx="12"/>
+<rect x="48" y="256" width="864" height="100" rx="12"/>
+<rect x="48" y="388" width="864" height="100" rx="12"/>
+</g>
+<rect x="48" y="520" width="864" height="100" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3" stroke-linejoin="round"/>
+<g font-size="28" font-weight="900" fill="#17181C">
+<text x="80" y="168">1</text><text x="80" y="300">2</text><text x="80" y="432">3</text>
+</g>
+<text x="80" y="564" font-size="28" font-weight="900" fill="#FF5A1F">4</text>
+<g font-size="26" font-weight="700" fill="#17181C">
+<text x="124" y="168">ハードの対応</text>
+<text x="124" y="300">BIOS で有効</text>
+<text x="124" y="432">ドライバーの判断</text>
+<text x="124" y="564">NVIDIA App で上書き</text>
+</g>
+<g font-size="20" fill="#6F717A">
+<text x="124" y="202">GPU・CPU・マザーボード(必要なら BIOS 更新)</text>
+<text x="124" y="334">Above 4G Decoding・Re-Size BAR・CSM オフ</text>
+<text x="124" y="466">試したゲームだけプロファイルで有効</text>
+<text x="124" y="598">ゲームごとに有効・無効を切り替える</text>
+</g>
+<g font-size="20" font-weight="700" fill="#17181C" text-anchor="end">
+<text x="888" y="300">確認: システム情報で Yes</text>
+</g>
+</svg>

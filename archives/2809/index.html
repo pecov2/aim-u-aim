@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resizable BAR(ReBAR)とは?NVIDIA Appのゲームごとの設定と確かめ方｜AIM UNIVERSITY</title>
+<meta name="description" content="NVIDIA App 11.0.9で、Resizable BARをゲームごとに切り替えられるようになりました。ReBARの仕組み、BIOSで有効にする手順、効いているかの確かめ方、ゲーム別に上書きするときの比べ方と戻し方をまとめます。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2809/">
+<meta property="og:title" content="Resizable BAR(ReBAR)とは?NVIDIA Appのゲームごとの設定と確かめ方｜AIM UNIVERSITY">
+<meta property="og:description" content="NVIDIA App 11.0.9で、Resizable BARをゲームごとに切り替えられるようになりました。ReBARの仕組み、BIOSで有効にする手順、効いているかの確かめ方、ゲーム別に上書きするときの比べ方と戻し方をまとめます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2809/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=838b165f">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Resizable BAR(ReBAR)とは?NVIDIA Appのゲームごとの設定と確かめ方", "description": "NVIDIA App 11.0.9で、Resizable BARをゲームごとに切り替えられるようになりました。ReBARの仕組み、BIOSで有効にする手順、効いているかの確かめ方、ゲーム別に上書きするときの比べ方と戻し方をまとめます。", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2809/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "PC設定", "item": "https://aim.u-aim.com/pc/"}, {"@type": "ListItem", "position": 3, "name": "Resizable BAR(ReBAR)とは?NVIDIA Appのゲームごとの設定と確かめ方", "item": "https://aim.u-aim.com/archives/2809/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "システム情報が「No」のまま変わりません", "acceptedAnswer": {"@type": "Answer", "text": "BIOS で Above 4G Decoding と Re-Size BAR の両方が有効か、CSM が無効かを確かめてください。どれか1つでも欠けると働きません。項目そのものが見つからないときは、マザーボードの BIOS が対応していない可能性があります。メーカーのサポートページで、対応している BIOS の版を確かめます。"}}, {"@type": "Question", "name": "CSM を切ったら Windows が起動しなくなりました", "acceptedAnswer": {"@type": "Answer", "text": "BIOS で CSM を元に戻せば起動します。Windows が MBR 形式のディスクに入っているときに起きます。GPT への変換は元に戻せない作業なので、TPM 2.0・セキュアブートの記事の注意を読んでから判断してください。ReBAR のためだけに急いで変換する必要はありません。"}}, {"@type": "Question", "name": "ゲームごとに上書きしたら、fps が下がったり落ちたりします", "acceptedAnswer": {"@type": "Answer", "text": "NVIDIA App の「プログラム設定」で、そのゲームの「Resizable BAR」を既定に戻してください。ドライバーが判断する状態に戻ります。"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  <nav id="gnav" aria-label="メイン"><a href="/pc/" aria-current="page">PC設定</a><a href="/fps/">FPS</a><a href="/network/">回線</a><a href="/device/">デバイス</a><a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/games/" class="nav-games">ゲーム図鑑</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<script>(function(){var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}b.addEventListener("click",function(){t(!h.classList.contains("open"))});h.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){t(false)})});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){t(false);b.focus()}});matchMedia("(min-width:981px)").addEventListener("change",function(m){if(m.matches)t(false)});var a=document.querySelector(".prose");if(a){var f=0,u=function(){f=0;var r=a.getBoundingClientRect(),v=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/Math.max(1,r.height-innerHeight*.5)));h.style.setProperty("--p",v.toFixed(4))};addEventListener("scroll",function(){if(!f){f=1;requestAnimationFrame(u)}},{passive:true});u()}})();</script>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/pc/">PC設定</a></nav>
+  <h1>Resizable BAR(ReBAR)とは?NVIDIA Appのゲームごとの設定と確かめ方</h1>
+  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC設定</span></a><span>公開 <time datetime="2026-12-28">2026.12.28</time></span><span class="rt">約9分で読めます</span></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<figure class="p-eye cov cv2 cp1" data-sec="pc" style="--fs:11;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="24" y="24" width="52" height="52" rx="4"/><rect class="f" x="40" y="40" width="20" height="20" rx="2"/><path d="M30 24V8M30 76v16M24 30H8M76 30h16"/><path d="M40 24V8M40 76v16M24 40H8M76 40h16"/><path d="M50 24V8M50 76v16M24 50H8M76 50h16"/><path d="M60 24V8M60 76v16M24 60H8M76 60h16"/><path d="M70 24V8M70 76v16M24 70H8M76 70h16"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2809</span><span class="cov-t" lang="ja">ReBARの使いどころ</span></span></figure>
+<div class="prose">
+<p>結論から言うと、Resizable BAR(ReBAR)は<strong>まず BIOS で有効にしておき、ゲームごとの判断はドライバーに任せる</strong>のが基本です。NVIDIA はゲームを試したうえで、良くなるものだけで ReBAR を使うようにしています。</p>
+<p>そのうえで、NVIDIA App 11.0.9 から、ReBAR を<strong>ゲームごとに自分で上書きできる</strong>ようになりました。よく遊ぶゲームで「オンとオフのどちらが速いか」を自分の PC で測り、差があるときだけ切り替えます。差がなければ、触らないのがいちばん安全です。</p>
+<p>この記事では、ReBAR の仕組み、BIOS で有効にする手順、効いているかの確かめ方、NVIDIA App での上書きと比べ方、元に戻す方法を順番にまとめます。</p>
+<details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-c33dbf">Resizable BAR とは何か</a></li><li class="toc-3"><a href="#h-712be8">効果は「ゲームしだい」で、下がることもある</a></li><li class="toc-2"><a href="#h-6ba684">使うための条件</a></li><li class="toc-2"><a href="#h-8d1f07">まず効いているかを確かめる</a></li><li class="toc-2"><a href="#h-eb8c76">BIOS で有効にする手順</a></li><li class="toc-2"><a href="#h-c6e858">NVIDIA App でゲームごとに切り替える</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-c33dbf">Resizable BAR とは何か</h2>
+<p>NVIDIA の説明では、Resizable BAR は PCI Express の任意の機能で、<strong>CPU がグラフィックボードのメモリ(VRAM)全体にまとめてアクセスできるようにする</strong>ものです。</p>
+<p>オフのときは、CPU から見える VRAM の範囲が狭く、テクスチャなどのデータを小分けにして何度も送ります。オンにすると見える範囲が広がり、まとめて送れるようになります。送るたびの手間が減るぶん、データのやり取りが多い場面でフレームレートが上がることがあります。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2809-1.svg"><svg role="img" aria-label="Resizable BAR のオフとオンを比べた図。オフでは CPU から見える VRAM の窓が小さく、データを小分けにして何度も送る。オンでは VRAM 全体が窓になり、まとめて直接送れる。窓の大きさは模式図で、効果はゲームしだい" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — CPU から VRAM への見え方(イメージ)</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">ReBAR は「窓」を広げる仕組み</text>
+<line x1="480" y1="120" x2="480" y2="530" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 8"/>
+<text x="64" y="150" font-size="28" font-weight="700" fill="#17181C">オフ</text>
+<text x="528" y="150" font-size="28" font-weight="700" fill="#17181C">オン</text>
+<g stroke="#17181C" stroke-width="2" stroke-linejoin="round" fill="#F4F2EE">
+<rect x="64" y="190" width="120" height="72" rx="12"/>
+<rect x="528" y="190" width="120" height="72" rx="12"/>
+<rect x="254" y="180" width="180" height="320" rx="12"/>
+<rect x="718" y="180" width="180" height="320" rx="12"/>
+</g>
+<g font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">
+<text x="124" y="235">CPU</text><text x="588" y="235">CPU</text>
+<text x="344" y="216">VRAM</text><text x="808" y="216">VRAM</text>
+</g>
+<rect x="274" y="234" width="140" height="44" rx="6" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="344" y="264" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">小さな窓</text>
+<rect x="738" y="234" width="140" height="246" rx="6" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="808" y="364" font-size="22" font-weight="700" fill="#FF5A1F" text-anchor="middle">全体が窓</text>
+<g stroke="#17181C" stroke-width="3" fill="none" stroke-linecap="round">
+<path d="M188 226 H268"/><path d="M258 216 L270 226 L258 236"/>
+<path d="M652 226 H732"/><path d="M722 216 L734 226 L722 236"/>
+</g>
+<g font-size="22" fill="#6F717A">
+<text x="64" y="320">小分けにして</text>
+<text x="64" y="352">何度も送る</text>
+<text x="528" y="320">まとめて</text>
+<text x="528" y="352">直接送れる</text>
+</g>
+<text x="48" y="570" font-size="20" fill="#6F717A">窓の大きさは模式図。効果はゲームしだいで、下がるゲームもある(NVIDIA)</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<h3 id="h-712be8">効果は「ゲームしだい」で、下がることもある</h3>
+<p>NVIDIA は RTX 30 シリーズで ReBAR に対応したとき、「数%良くなるゲームから、最大12%良くなるゲームまである」と説明しました。同時に、<strong>性能が下がるゲームもある</strong>とはっきり書いています。</p>
+<p>そのため NVIDIA は、ゲームを事前に試し、良くなるものだけをゲームごとのプロファイル(設定のセット)で有効にしています。つまり、BIOS で ReBAR をオンにしても、すべてのゲームで使われるわけではありません。OC3D は、これを「ホワイトリスト(許可したゲームの一覧)の仕組み」と説明しています。</p>
+<p>VALORANT や CS2 のような軽い競技タイトルは、CPU の処理で fps が決まることが多いゲームです。こうしたゲームで ReBAR の差が出るかどうかは、公式の情報では確かめられませんでした。期待しすぎず、測って決めてください。</p>
+<h2 id="h-6ba684">使うための条件</h2>
+<p>ReBAR は、次のどれか1つでも欠けると働きません。</p>
+<ol>
+<li><strong>対応したグラフィックボード</strong>: GeForce では RTX 30 シリーズから対応しています。NVIDIA の比較表では、RTX 30 シリーズの全モデルが「Yes」です。それより前の世代(RTX 20・GTX 16)には対応の印がありません。発売当初の RTX 30 の一部は、VBIOS(グラボのファームウェア)の更新が必要でした。</li>
+<li><strong>対応した CPU とマザーボード</strong>: マザーボードの BIOS が ReBAR に対応している必要があります。古いボードでは、BIOS を更新すると対応することがあります。対応表はマザーボードのメーカーのサポートページで確かめます。</li>
+<li><strong>BIOS で有効になっている</strong>: 対応していても、BIOS で有効にしないと使われません。手順は次の節で説明します。</li>
+</ol>
+<p>ノート PC は、BIOS で設定できない機種が多くあります。NVIDIA は、ノート PC はメーカーに確かめるよう案内しています。</p>
+<h2 id="h-8d1f07">まず効いているかを確かめる</h2>
+<p>BIOS を触る前に、すでに有効になっているかを見ておきます。最近の PC では、最初から有効になっていることもあります。</p>
+<ol>
+<li>デスクトップを右クリックして、NVIDIA コントロールパネルを開く</li>
+<li>左下の「システム情報」を押す</li>
+<li>表示の中の「Resizable BAR」を見る</li>
+</ol>
+<p>NVIDIA によると、「Yes(はい)」なら ReBAR は働いています。「No(いいえ)」なら、BIOS で有効にして再起動するよう案内されています。日本語の表示では、項目名が訳されていることがあります。</p>
+<p>「Yes」なら、次の BIOS の節は飛ばして、NVIDIA App の節へ進んでください。</p>
+<h2 id="h-eb8c76">BIOS で有効にする手順</h2>
+<div class="sc sc-attention">
+<p class="sc-title">注意</p>
+<p>BIOS の設定を変える前に、次の3つを用意してください。</p>
+<ul>
+<li>Windows の復元ポイントと、大事なデータのバックアップ</li>
+<li>BitLocker を使っているなら、回復キー(BIOS の設定を変えると求められることがあります)</li>
+<li>今の BIOS 設定の写真(スマホで撮っておけば、同じ値に戻せます)</li>
+</ul>
+<p>CSM(Compatibility Support Module)を無効にすると、古い MBR 形式のディスクに入れた Windows は起動できなくなります。そのときは BIOS で CSM を元に戻せば、もとどおり起動します。ディスクの形式の確かめ方と変換の注意は、<a href="/archives/2775/">VALORANT の TPM 2.0・セキュアブートの記事</a>にまとめています。</p>
+<p>BIOS の更新が必要なときは、必ず自分のマザーボードの型番に合ったファイルを、メーカーの公式サイトから入手してください。GIGABYTE は、更新中に電源を切らないよう注意しています。</p>
+</div>
+<p>項目の名前と場所はメーカーごとに違います。ここでは GIGABYTE の案内を例にします。</p>
+<ol>
+<li>PC を再起動し、起動直後に Del キーなどを押して BIOS を開く(詳細モードに切り替える)</li>
+<li>「Settings」の中の <strong>Above 4G Decoding</strong> を「Enabled」にする</li>
+<li>同じく「Settings」の中の <strong>Re-Size BAR Support</strong> を「Auto」にする</li>
+<li>「Boot」の中の <strong>CSM Support</strong> を「Disabled」にする</li>
+<li>保存して終了し、再起動する</li>
+</ol>
+<p>MSI の案内では、「Settings」→「Advanced」→「PCI Subsystem Settings」の中に「Re-size BAR」と「Above 4G memory」があります。ほかのメーカーでも、名前は似ていることが多いので、マザーボードのマニュアルで探してください。</p>
+<p>再起動したら、もう一度 NVIDIA コントロールパネルの「システム情報」で「Yes」になっているかを確かめます。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2809-2.svg"><svg role="img" aria-label="Resizable BAR が働くまでの4つの段を示した図。1 GPU・CPU・マザーボードの対応、2 BIOS で Above 4G Decoding と Re-Size BAR を有効にし CSM をオフ(確認はシステム情報で Yes)、3 ドライバーが試したゲームだけプロファイルで有効、4 NVIDIA App でゲームごとに上書き。上の段が欠けると下の段は効かない" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="640" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — ReBAR が働くまでの段</text>
+<text x="48" y="88" font-size="36" font-weight="900" fill="#17181C">上の段が欠けると下は効かない</text>
+<g stroke="#17181C" stroke-width="2" stroke-linejoin="round" fill="#F4F2EE">
+<rect x="48" y="124" width="864" height="100" rx="12"/>
+<rect x="48" y="256" width="864" height="100" rx="12"/>
+<rect x="48" y="388" width="864" height="100" rx="12"/>
+</g>
+<rect x="48" y="520" width="864" height="100" rx="12" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3" stroke-linejoin="round"/>
+<g font-size="28" font-weight="900" fill="#17181C">
+<text x="80" y="168">1</text><text x="80" y="300">2</text><text x="80" y="432">3</text>
+</g>
+<text x="80" y="564" font-size="28" font-weight="900" fill="#FF5A1F">4</text>
+<g font-size="26" font-weight="700" fill="#17181C">
+<text x="124" y="168">ハードの対応</text>
+<text x="124" y="300">BIOS で有効</text>
+<text x="124" y="432">ドライバーの判断</text>
+<text x="124" y="564">NVIDIA App で上書き</text>
+</g>
+<g font-size="20" fill="#6F717A">
+<text x="124" y="202">GPU・CPU・マザーボード(必要なら BIOS 更新)</text>
+<text x="124" y="334">Above 4G Decoding・Re-Size BAR・CSM オフ</text>
+<text x="124" y="466">試したゲームだけプロファイルで有効</text>
+<text x="124" y="598">ゲームごとに有効・無効を切り替える</text>
+</g>
+<g font-size="20" font-weight="700" fill="#17181C" text-anchor="end">
+<text x="888" y="300">確認: システム情報で Yes</text>
+</g>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<a class="lc" href="/archives/14/"><div class="lc-thumb cov cv2 cp0" data-sec="pc" style="--fs:7.6;--fl:9.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.14</span><span class="cov-t" lang="ja">NVIDIAコントロールパネルのFPS向け設定</span></span></div><span class="lc-b"><span class="lc-label">こちらもCHECK</span><span class="lc-t">NVIDIAコントロールパネルのFPS向け設定｜消えた後のNVIDIA Appでの場所</span><span class="lc-d">NVIDIAコントロールパネルは2026年5月のドライバーで同梱が終わり、設定はNVIDIA Appへ移りました。見つからないときの入手先、…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-c6e858">NVIDIA App でゲームごとに切り替える</h2>
+<p>NVIDIA App 11.0.9 で、ゲームごとの Resizable BAR の設定が加わりました。NVIDIA は「自分のハードウェアに合わせて、ゲームの性能を最適にするため」と説明しています。</p>
+<ol>
+<li>NVIDIA App を最新版にする</li>
+<li>「グラフィックス」→「プログラム設定」を開き、ゲームを選ぶ</li>
+<li>「ドライバー設定」の中の「Resizable BAR」を開く</li>
+<li>有効にするか無効にするかを選ぶ(選択肢の表示は、アプリの版で変わることがあります)</li>
+</ol>
+<p>これは<strong>ドライバーの既定を上書きする設定</strong>です。OC3D も「既定の値ではなく、上書きである」と説明しています。NVIDIA が有効にしていないゲームで無理にオンにすると、良くなることもあれば、fps が下がったり不安定になったりすることもあります。</p>
+<p>同じ 11.0.9 では、DLSS 4.5 のレイ再構成への対応なども加わっています。DLSS のゲームごとの上書きも同じ「ドライバー設定」の中にあるので、一緒に確かめておくと迷いません。</p>
+<p>NVIDIA コントロールパネルや NVIDIA Profile Inspector との違いは、<a href="/archives/28/">NVIDIA Profile Inspector の記事</a>を参考にしてください。今は、NVIDIA App の項目を使うのがいちばん簡単です。</p>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<p>ReBAR の差は数%ほどのことが多いので、体感ではなく数字で比べます。</p>
+<ol>
+<li>比べるゲームを1つ決め、<strong>同じ場所・同じ動き</strong>を再現できる場面を選ぶ(射撃場、リプレイ、ベンチマーク機能など)</li>
+<li>fps の上限は外すか、届かない値にしておく(上限に張り付くと差が見えません)</li>
+<li>NVIDIA App の統計のオーバーレイや、ゲーム内の fps 表示を出す</li>
+<li>既定のまま 1〜2分遊び、平均の fps と、カクつきの目安になる 1% Low(下位1%の fps)を記録する</li>
+<li>NVIDIA App で ReBAR を切り替え、ゲームを再起動して同じことをする</li>
+<li>2〜3回くり返し、平均を比べる</li>
+</ol>
+<div class="sc sc-box">
+<p class="sc-title">決め方の目安</p>
+<ul>
+<li>平均の fps と 1% Low の両方が、くり返しても同じ向きに良くなる → 切り替えを残す</li>
+<li>差がばらつきの範囲に収まる → 既定に戻す</li>
+<li>どちらかが下がる、落ちる・固まる → すぐ既定に戻す</li>
+</ul>
+</div>
+<p>fps が安定しない原因は ReBAR 以外にもたくさんあります。全体の見直しは、次の記事が参考になります。</p>
+<a class="lc" href="/archives/1372/"><div class="lc-thumb cov cv0 cp1" data-sec="pc" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1372</span><span class="cov-t" lang="ja">XMP・EXPO</span></span></div><span class="lc-b"><span class="lc-t">XMP・EXPOとは?メモリを表示どおりの速度で動かすBIOS設定と注意点</span><span class="lc-d">メモリの XMP(Intel)と EXPO(AMD)の仕組みと、BIOS で有効にする手順を解説。有効になったかの確かめ方、起動しないときの…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
+<div class="sc sc-question">
+<p class="sc-title">Q</p>
+<p>システム情報が「No」のまま変わりません</p>
+</div>
+<div class="sc sc-answer">
+<p class="sc-title">A</p>
+<p>BIOS で Above 4G Decoding と Re-Size BAR の両方が有効か、CSM が無効かを確かめてください。どれか1つでも欠けると働きません。項目そのものが見つからないときは、マザーボードの BIOS が対応していない可能性があります。メーカーのサポートページで、対応している BIOS の版を確かめます。</p>
+</div>
+<div class="sc sc-question">
+<p class="sc-title">Q</p>
+<p>CSM を切ったら Windows が起動しなくなりました</p>
+</div>
+<div class="sc sc-answer">
+<p class="sc-title">A</p>
+<p>BIOS で CSM を元に戻せば起動します。Windows が MBR 形式のディスクに入っているときに起きます。GPT への変換は元に戻せない作業なので、<a href="/archives/2775/">TPM 2.0・セキュアブートの記事</a>の注意を読んでから判断してください。ReBAR のためだけに急いで変換する必要はありません。</p>
+</div>
+<div class="sc sc-question">
+<p class="sc-title">Q</p>
+<p>ゲームごとに上書きしたら、fps が下がったり落ちたりします</p>
+</div>
+<div class="sc sc-answer">
+<p class="sc-title">A</p>
+<p>NVIDIA App の「プログラム設定」で、そのゲームの「Resizable BAR」を既定に戻してください。ドライバーが判断する状態に戻ります。</p>
+</div>
+<p>BIOS 側を元に戻すときは、作業前に撮った写真のとおり、Re-Size BAR と Above 4G Decoding を元の値に、CSM を元の状態に戻します。</p>
+<div class="tool-inline"><a class="tool" href="/app/pc/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-42 -72v-14M-42 72v14M-72 -42h-14M72 -42h14"/><path d="M-21 -72v-14M-21 72v14M-72 -21h-14M72 -21h14"/><path d="M0 -72v-14M0 72v14M-72 0h-14M72 0h14"/><path d="M21 -72v-14M21 72v14M-72 21h-14M72 21h14"/><path d="M42 -72v-14M42 72v14M-72 42h-14M72 42h14"/><rect x="-72" y="-72" width="144" height="144" rx="6" fill="#FFFFFF"/><rect x="-36" y="-36" width="72" height="72" rx="2" fill="#FF5A1F"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · CPU × GPU</span><span class="tool-t">CPU・GPU 性能表と相性チェック</span><span class="tool-d">CPU とグラボの組み合わせから、ボトルネック・推定 fps・競技 FPS で狙える Hz・電源容量の目安を表示。乗り換え候補と GPU・CPU の性能表も。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>Resizable BAR は、CPU が VRAM 全体にまとめてアクセスできるようにする機能。効果は数%ほどのことが多く、下がるゲームもある</li>
+<li>まず NVIDIA コントロールパネルの「システム情報」で確かめ、「No」なら BIOS で Above 4G Decoding・Re-Size BAR を有効にし、CSM をオフにする(先にバックアップと元の設定の写真を用意する)</li>
+<li>NVIDIA App 11.0.9 からゲームごとに上書きできる。よく遊ぶゲームでオンとオフを数字で比べ、差がなければ既定のままにする</li>
+</ul>
+</div>
+
+
+<aside class="tuner-box"><div class="tuner-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></div><div class="tuner-txt"><p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p><p class="tuner-h">PC の設定、まとめて確かめませんか</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p><div class="tuner-btns"><a class="btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する<span>→</span></a><a class="tuner-more" href="/archives/2776/">AIM TUNER の詳しい説明</a></div></div></aside>
+<aside class="partners-box"><p class="partners-h">ラグ対策のおすすめツール</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside>
+<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/hz/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>Hz 比較(リフレッシュレート)</b><span>60Hz と 240Hz の違いを目で見る</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/mouse-compare/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>マウス比較(手の大きさ・形・似たマウス)</b><span>手の大きさに合うマウスを約220機種から探す</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/pad/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-104" y="-70" width="208" height="140" rx="12" fill="#FFFFFF"/><path d="M-104 44H104" stroke-dasharray="4 6"/><g transform="translate(30 -12) scale(.42)"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/></g><path d="M-74 -20h40M-74 0h28" stroke="#FF5A1F"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>マウスパッド比較・診断</b><span>自分に合う滑りと止めのパッドを診断</span></span><span class="tt-go">OPEN</span></a></div></aside>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://www.nvidia.com/en-us/software/nvidia-app/release-highlights/" rel="noopener" target="_blank">NVIDIA App Updates and Release Highlights(NVIDIA)</a></li><li><a href="https://www.nvidia.com/en-gb/geforce/news/geforce-rtx-30-series-resizable-bar-support" rel="noopener" target="_blank">GeForce RTX 30 Series Performance Accelerates With Resizable BAR Support(NVIDIA)</a></li><li><a href="https://www.gigabyte.com/WebPage/785/NVIDIA_resizable_bar.html" rel="noopener" target="_blank">Resizable BAR Support On! Now available for GIGABYTE GeForce RTX 30 Series(GIGABYTE)</a></li><li><a href="https://overclock3d.net/news/software/nvidia-app-update-adds-dlss-4-5-ray-reconstruction-and-resizable-bar-controls/" rel="noopener" target="_blank">Nvidia App update adds DLSS 4.5 RR and Resizable BAR controls(OC3D)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/category/グラボ/">グラボ</a><a href="/archives/tag/gpu/">#GPU</a><a href="/archives/tag/グラフィック/">#グラフィック</a><a href="/archives/tag/パーツ/">#パーツ</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-c33dbf">Resizable BAR とは何か</a></li><li class="toc-3"><a href="#h-712be8">効果は「ゲームしだい」で、下がることもある</a></li><li class="toc-2"><a href="#h-6ba684">使うための条件</a></li><li class="toc-2"><a href="#h-8d1f07">まず効いているかを確かめる</a></li><li class="toc-2"><a href="#h-eb8c76">BIOS で有効にする手順</a></li><li class="toc-2"><a href="#h-c6e858">NVIDIA App でゲームごとに切り替える</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+<section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい</span></span></h2></div></div><div class="grid grid-3"><article class="card" data-sec="pc"><a class="card-a" href="/archives/1945/"><div class="thumb cov cv1 cp0" data-sec="pc" style="--fs:7.6;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="24" y="24" width="52" height="52" rx="4"/><rect class="f" x="40" y="40" width="20" height="20" rx="2"/><path d="M30 24V8M30 76v16M24 30H8M76 30h16"/><path d="M40 24V8M40 76v16M24 40H8M76 40h16"/><path d="M50 24V8M50 76v16M24 50H8M76 50h16"/><path d="M60 24V8M60 76v16M24 60H8M76 60h16"/><path d="M70 24V8M70 76v16M24 70H8M76 70h16"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1945</span><span class="cov-t" lang="ja">グラボが認識しない・映らないとき</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2024-04-10">2024.04.10</time></div><h3 class="card-t">グラボが認識しない・映らないときの原因と対処法｜ファンは回るのに</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/2558/"><div class="thumb cov cv0 cp0" data-sec="pc" style="--fs:9;--fl:7.3" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2558</span><span class="cov-t" lang="ja">SLI Compatibility Bits</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2024-12-06">2024.12.06</time></div><h3 class="card-t">SLI Compatibility Bitsはシングルグラボで効く？根拠と試す前の注意点</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/2713/"><div class="thumb cov cv1 cp0" data-sec="pc" style="--fs:9;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2713</span><span class="cov-t" lang="ja">グラボの買い時と選び方</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2025-02-04">2025.02.04</time></div><h3 class="card-t">グラボの買い時と選び方｜FPSゲーマー向けRTX 50・RX 9000の考え方</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/14/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:7.6;--fl:9.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.14</span><span class="cov-t" lang="ja">NVIDIAコントロールパネルのFPS向け設定</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-03">2023.04.03</time></div><h3 class="card-t">NVIDIAコントロールパネルのFPS向け設定｜消えた後のNVIDIA Appでの場所</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/28/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:9;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.28</span><span class="cov-t" lang="ja">NVIDIA Profile Inspector</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-04">2023.04.04</time></div><h3 class="card-t">NVIDIA Profile Inspectorの使い方｜入手先・設定の優先順位とバックアップ</h3></div></a></article><article class="card" data-sec="pc"><a class="card-a" href="/archives/149/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:11;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.149</span><span class="cov-t" lang="ja">GPUのMSIモード</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-27">2023.04.27</time></div><h3 class="card-t">GPUのMSIモードとは?MSI Utilityでの確かめ方と変更時の注意点</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>TOOLS</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/hz/">Hz 比較(リフレッシュレート)</a></li><li><a href="/app/pc/">CPU・GPU 性能表と相性チェック</a></li><li><a href="/app/mouse-compare/">マウス比較(手の大きさ・形・似たマウス)</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/monitor-compare/">モニター比較(見え方・Hz・つなぐ機器)</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/pad/">マウスパッド比較・診断</a></li><li><a href="/app/headset-compare/">ヘッドセット比較(つながる機械・重さ・電池)</a></li><li><a href="/app/keyboard-compare/">キーボード比較(ラピトリ・大きさ・配列)</a></li><li><a href="/app/mixamp-compare/">ミックスアンプ比較(配線図・対応機種)</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2026 AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>
+<script>
+/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
+  document.body.appendChild(c);
+  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
+  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
+  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
+  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
+    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
+    var t=e.target.closest?e.target:null;
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
+    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
+  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
+  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
+})();
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+})();
+</script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
+</body>
+</html>

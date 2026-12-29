@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — センサーの読み取りと PC への報告(模式図)</text>
+<text x="48" y="90" font-size="36" font-weight="900" fill="#17181C">読み取りを報告の直前にそろえる</text>
+<rect x="48" y="130" width="864" height="160" rx="14" fill="#F4F2EE"/>
+<text x="72" y="222" font-size="28" font-weight="700" fill="#17181C">オフ</text>
+<line x1="180" y1="215" x2="920" y2="215" stroke="#CFCBC2" stroke-width="3"/>
+<line x1="260" y1="215" x2="290" y2="215" stroke="#17181C" stroke-width="8" stroke-linecap="round"/>
+<line x1="290" y1="173" x2="290" y2="245" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="260" cy="215" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="350" y1="215" x2="440" y2="215" stroke="#17181C" stroke-width="8" stroke-linecap="round"/>
+<line x1="440" y1="173" x2="440" y2="245" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="350" cy="215" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="535" y1="215" x2="590" y2="215" stroke="#17181C" stroke-width="8" stroke-linecap="round"/>
+<line x1="590" y1="173" x2="590" y2="245" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="535" cy="215" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="640" y1="215" x2="740" y2="215" stroke="#17181C" stroke-width="8" stroke-linecap="round"/>
+<line x1="740" y1="173" x2="740" y2="245" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="640" cy="215" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="870" y1="215" x2="890" y2="215" stroke="#17181C" stroke-width="8" stroke-linecap="round"/>
+<line x1="890" y1="173" x2="890" y2="245" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="870" cy="215" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+
+<text x="180" y="276" font-size="22" fill="#17181C">太い線 = データの古さ。報告ごとにばらつく</text>
+<rect x="48" y="310" width="864" height="160" rx="14" fill="#F4F2EE"/>
+<text x="72" y="402" font-size="28" font-weight="700" fill="#17181C">オン</text>
+<line x1="180" y1="395" x2="920" y2="395" stroke="#CFCBC2" stroke-width="3"/>
+<line x1="250" y1="395" x2="290" y2="395" stroke="#FF5A1F" stroke-width="8" stroke-linecap="round"/>
+<line x1="290" y1="353" x2="290" y2="425" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="250" cy="395" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="400" y1="395" x2="440" y2="395" stroke="#FF5A1F" stroke-width="8" stroke-linecap="round"/>
+<line x1="440" y1="353" x2="440" y2="425" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="400" cy="395" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="550" y1="395" x2="590" y2="395" stroke="#FF5A1F" stroke-width="8" stroke-linecap="round"/>
+<line x1="590" y1="353" x2="590" y2="425" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="550" cy="395" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="700" y1="395" x2="740" y2="395" stroke="#FF5A1F" stroke-width="8" stroke-linecap="round"/>
+<line x1="740" y1="353" x2="740" y2="425" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="700" cy="395" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="850" y1="395" x2="890" y2="395" stroke="#FF5A1F" stroke-width="8" stroke-linecap="round"/>
+<line x1="890" y1="353" x2="890" y2="425" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="850" cy="395" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+
+<text x="180" y="456" font-size="22" fill="#FF5A1F" font-weight="700">古さがそろう。そのぶん少し遅れる</text>
+<line x1="60" y1="510" x2="60" y2="546" stroke="#17181C" stroke-width="3"/>
+<text x="76" y="537" font-size="22" fill="#17181C">PC が聞く(報告)</text>
+<circle cx="310" cy="528" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="330" y="537" font-size="22" fill="#17181C">センサーの読み取り</text>
+<text x="48" y="582" font-size="20" fill="#6F717A">間隔と長さは例。実際のセンサーは報告より多く読み取っている</text>
+</svg>

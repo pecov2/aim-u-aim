@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>マウスのMotion Syncとは?オンとオフの違いとポーリングレート別の決め方｜AIM UNIVERSITY</title>
+<meta name="description" content="ゲーミングマウスの設定にあるMotion Sync(モーションシンク)の仕組みを図で解説します。動きがそろう代わりに増える遅延の大きさ、ポーリングレートごとのオンとオフの決め方、設定の場所と比べ方をまとめます。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2810/">
+<meta property="og:title" content="マウスのMotion Syncとは?オンとオフの違いとポーリングレート別の決め方｜AIM UNIVERSITY">
+<meta property="og:description" content="ゲーミングマウスの設定にあるMotion Sync(モーションシンク)の仕組みを図で解説します。動きがそろう代わりに増える遅延の大きさ、ポーリングレートごとのオンとオフの決め方、設定の場所と比べ方をまとめます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2810/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=838b165f">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "マウスのMotion Syncとは?オンとオフの違いとポーリングレート別の決め方", "description": "ゲーミングマウスの設定にあるMotion Sync(モーションシンク)の仕組みを図で解説します。動きがそろう代わりに増える遅延の大きさ、ポーリングレートごとのオンとオフの決め方、設定の場所と比べ方をまとめます。", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2810/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOME", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "デバイス", "item": "https://aim.u-aim.com/device/"}, {"@type": "ListItem", "position": 3, "name": "マウスのMotion Syncとは?オンとオフの違いとポーリングレート別の決め方", "item": "https://aim.u-aim.com/archives/2810/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Motion Sync の項目が見つかりません", "acceptedAnswer": {"@type": "Answer", "text": "メーカーの設定ソフトを最新版にし、マウスのファームウェアも更新してから探してください。Pulsar の古い Xlite V1・V2 のように、項目そのものがない機種もあります。その場合は、ポーリングレートと DPI を決めておけば十分です。"}}, {"@type": "Question", "name": "8000Hz にしたら、Motion Sync をオンにできなくなりました", "acceptedAnswer": {"@type": "Answer", "text": "故障ではありません。Keychron のマウスのように、8000Hz では Motion Sync が自動でオフになる機種があります。Motion Sync を使いたいときは、ポーリングレートを 4000Hz 以下に下げます。"}}, {"@type": "Question", "name": "オンにしたら、動きが重く感じます", "acceptedAnswer": {"@type": "Answer", "text": "オフに戻してください。Motion Sync はマウスの中の設定なので、切り替えても PC やゲームに影響は残りません。迷ったら、設定ソフトの「初期設定に戻す」でメーカーの標準に戻せます。戻す前に、今の DPI とポーリングレートを控えておくと、すぐ元に戻せます。"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  <nav id="gnav" aria-label="メイン"><a href="/pc/">PC設定</a><a href="/fps/">FPS</a><a href="/network/">回線</a><a href="/device/" aria-current="page">デバイス</a><a href="/archives/2776/" class="nav-tuner">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策</a><a href="/#tools">ツール</a><a href="/games/" class="nav-games">ゲーム図鑑</a><a href="/aim/" class="nav-guide">PC設定大全</a></nav>
+</div></header>
+<script>(function(){var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}b.addEventListener("click",function(){t(!h.classList.contains("open"))});h.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){t(false)})});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){t(false);b.focus()}});matchMedia("(min-width:981px)").addEventListener("change",function(m){if(m.matches)t(false)});var a=document.querySelector(".prose");if(a){var f=0,u=function(){f=0;var r=a.getBoundingClientRect(),v=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/Math.max(1,r.height-innerHeight*.5)));h.style.setProperty("--p",v.toFixed(4))};addEventListener("scroll",function(){if(!f){f=1;requestAnimationFrame(u)}},{passive:true});u()}})();</script>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/device/">デバイス</a></nav>
+  <h1>マウスのMotion Syncとは?オンとオフの違いとポーリングレート別の決め方</h1>
+  <div class="p-meta"><a class="lbl-a" href="/device/"><span class="lbl" data-sec="device">デバイス</span></a><span>公開 <time datetime="2026-12-29">2026.12.29</time></span><span class="rt">約9分で読めます</span></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<figure class="p-eye cov cv1 cp0" data-sec="device" style="--fs:9;--fl:3.4" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2810</span><span class="cov-t" lang="ja">Motion Syncの決め方</span></span></figure><p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p>
+<div class="prose">
+<p>結論から言うと、Motion Sync(モーションシンク)は<strong>ポーリングレートが 1000Hz 前後ならどちらでもよく、4000Hz 以上ならオフで構いません</strong>。動きの届き方をそろえる代わりに、ほんの少し遅延が増える設定だからです。増える量はポーリングレートが高いほど小さくなり、8000Hz では自動でオフになるマウスもあります。</p>
+<p>Motion Sync は、最近のゲーミングマウスの設定ソフトでよく見かける項目です。ただ、メーカーの説明は短く、「オンとオフのどちらが速いのか」で迷う人が多い項目です。</p>
+<p>この記事では、Motion Sync の仕組み、増える遅延の大きさ、ポーリングレート別の決め方、設定の場所と比べ方を順番にまとめます。</p>
+<details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-3e5c66">Motion Sync とは何か</a></li><li class="toc-3"><a href="#h-af1089">オフのとき・オンのとき</a></li><li class="toc-3"><a href="#h-4de0fb">速くなる設定ではない</a></li><li class="toc-2"><a href="#h-7be027">増える遅延はどのくらいか</a></li><li class="toc-2"><a href="#h-8143cb">ポーリングレート別の決め方</a></li><li class="toc-2"><a href="#h-8fd5ed">設定の場所</a></li><li class="toc-3"><a href="#h-2e50b3">一緒に見ておきたい項目</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-3e5c66">Motion Sync とは何か</h2>
+<p>マウスの中では、2つの動きが別々のリズムで進んでいます。</p>
+<ul>
+<li><strong>センサーの読み取り</strong>: センサーがマウスパッドの表面を撮って、どれだけ動いたかを計算する</li>
+<li><strong>PC への報告</strong>: PC が決まった間隔でマウスに「今どれだけ動いた?」と聞く(これがポーリングレート。1000Hz なら 1ms ごと)</li>
+</ul>
+<p>Keychron の説明では、Motion Sync は「センサーの読み取りのタイミングを、USB の報告の間隔に合わせるしくみ」です。Pulsar も「PC が位置を求める頻度と、まったく同じ頻度でセンサーの情報を送る」と説明しています。</p>
+<h3 id="h-af1089">オフのとき・オンのとき</h3>
+<p>オフのときは、センサーは自分のリズムで読み取りを続け、PC に聞かれた時点の最新の値を返します。読み取りと報告の間隔がずれているので、<strong>報告ごとに「何 ms 前に読んだ値か」が少しずつ違います</strong>。そのぶん、1回の報告に入る移動量が、わずかに多かったり少なかったりします。</p>
+<p>オンにすると、読み取りを報告の直前にそろえます。どの報告も「同じくらい前に読んだ値」になるので、移動量のばらつきが減ります。CORSAIR は、その結果を「より滑らかで、予測しやすい感触」と説明しています。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2810-1.svg"><svg role="img" aria-label="Motion Sync のオフとオンを比べたタイミングの模式図。オフではセンサーの読み取りと PC の報告がずれていて、報告ごとにデータの古さがばらつく。オンでは読み取りを報告の直前にそろえるので、古さがそろう代わりに、そろえるぶん少し遅れる" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — センサーの読み取りと PC への報告(模式図)</text>
+<text x="48" y="90" font-size="36" font-weight="900" fill="#17181C">読み取りを報告の直前にそろえる</text>
+<rect x="48" y="130" width="864" height="160" rx="14" fill="#F4F2EE"/>
+<text x="72" y="222" font-size="28" font-weight="700" fill="#17181C">オフ</text>
+<line x1="180" y1="215" x2="920" y2="215" stroke="#CFCBC2" stroke-width="3"/>
+<line x1="260" y1="215" x2="290" y2="215" stroke="#17181C" stroke-width="8" stroke-linecap="round"/>
+<line x1="290" y1="173" x2="290" y2="245" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="260" cy="215" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="350" y1="215" x2="440" y2="215" stroke="#17181C" stroke-width="8" stroke-linecap="round"/>
+<line x1="440" y1="173" x2="440" y2="245" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="350" cy="215" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="535" y1="215" x2="590" y2="215" stroke="#17181C" stroke-width="8" stroke-linecap="round"/>
+<line x1="590" y1="173" x2="590" y2="245" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="535" cy="215" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="640" y1="215" x2="740" y2="215" stroke="#17181C" stroke-width="8" stroke-linecap="round"/>
+<line x1="740" y1="173" x2="740" y2="245" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="640" cy="215" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="870" y1="215" x2="890" y2="215" stroke="#17181C" stroke-width="8" stroke-linecap="round"/>
+<line x1="890" y1="173" x2="890" y2="245" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="870" cy="215" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+
+<text x="180" y="276" font-size="22" fill="#17181C">太い線 = データの古さ。報告ごとにばらつく</text>
+<rect x="48" y="310" width="864" height="160" rx="14" fill="#F4F2EE"/>
+<text x="72" y="402" font-size="28" font-weight="700" fill="#17181C">オン</text>
+<line x1="180" y1="395" x2="920" y2="395" stroke="#CFCBC2" stroke-width="3"/>
+<line x1="250" y1="395" x2="290" y2="395" stroke="#FF5A1F" stroke-width="8" stroke-linecap="round"/>
+<line x1="290" y1="353" x2="290" y2="425" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="250" cy="395" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="400" y1="395" x2="440" y2="395" stroke="#FF5A1F" stroke-width="8" stroke-linecap="round"/>
+<line x1="440" y1="353" x2="440" y2="425" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="400" cy="395" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="550" y1="395" x2="590" y2="395" stroke="#FF5A1F" stroke-width="8" stroke-linecap="round"/>
+<line x1="590" y1="353" x2="590" y2="425" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="550" cy="395" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="700" y1="395" x2="740" y2="395" stroke="#FF5A1F" stroke-width="8" stroke-linecap="round"/>
+<line x1="740" y1="353" x2="740" y2="425" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="700" cy="395" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<line x1="850" y1="395" x2="890" y2="395" stroke="#FF5A1F" stroke-width="8" stroke-linecap="round"/>
+<line x1="890" y1="353" x2="890" y2="425" stroke="#17181C" stroke-width="3" stroke-linecap="round"/>
+<circle cx="850" cy="395" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+
+<text x="180" y="456" font-size="22" fill="#FF5A1F" font-weight="700">古さがそろう。そのぶん少し遅れる</text>
+<line x1="60" y1="510" x2="60" y2="546" stroke="#17181C" stroke-width="3"/>
+<text x="76" y="537" font-size="22" fill="#17181C">PC が聞く(報告)</text>
+<circle cx="310" cy="528" r="9" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="330" y="537" font-size="22" fill="#17181C">センサーの読み取り</text>
+<text x="48" y="582" font-size="20" fill="#6F717A">間隔と長さは例。実際のセンサーは報告より多く読み取っている</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<h3 id="h-4de0fb">速くなる設定ではない</h3>
+<p>ここがいちばん誤解されやすい点です。CORSAIR は、Motion Sync は「速さそのものを上げるものではない」と書いています。Keychron は、Motion Sync は「少しの遅延を追加する」とはっきり書いています。</p>
+<p>つまり Motion Sync は、<strong>届くまでの速さを少し譲って、届き方のそろい具合を取る</strong>設定です。遅延を1msでも詰めたい人と、動きの安定を優先したい人で、答えが分かれます。</p>
+<h2 id="h-7be027">増える遅延はどのくらいか</h2>
+<p>GravaStar の説明では、Motion Sync で増える遅延は、ポーリングレートが 1000Hz なら 1ms、2000Hz なら 0.5ms、4000Hz なら 0.25ms です。ちょうど報告の間隔1回分にあたる大きさで、ポーリングレートが上がるほど小さくなります。</p>
+<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2810-2.svg"><svg role="img" aria-label="Motion Sync で増える遅延をポーリングレート別に比べた棒グラフ。GravaStar の説明では 1000Hz で 1ms、2000Hz で 0.5ms、4000Hz で 0.25ms。8000Hz では、Keychron のマウスは Motion Sync が自動でオフになる" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect width="960" height="600" fill="#FFFFFF"/>
+<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — Motion Sync で増える遅延</text>
+<text x="48" y="90" font-size="36" font-weight="900" fill="#17181C">Hz が高いほど、増える遅延は小さい</text>
+<line x1="270" y1="150" x2="270" y2="490" stroke="#CFCBC2" stroke-width="2"/>
+<text x="270" y="522" font-size="22" fill="#6F717A" text-anchor="middle">0</text>
+<line x1="410.0" y1="150" x2="410.0" y2="490" stroke="#CFCBC2" stroke-width="2"/>
+<text x="410.0" y="522" font-size="22" fill="#6F717A" text-anchor="middle">0.25</text>
+<line x1="550.0" y1="150" x2="550.0" y2="490" stroke="#CFCBC2" stroke-width="2"/>
+<text x="550.0" y="522" font-size="22" fill="#6F717A" text-anchor="middle">0.5</text>
+<line x1="690.0" y1="150" x2="690.0" y2="490" stroke="#CFCBC2" stroke-width="2"/>
+<text x="690.0" y="522" font-size="22" fill="#6F717A" text-anchor="middle">0.75</text>
+<line x1="830.0" y1="150" x2="830.0" y2="490" stroke="#CFCBC2" stroke-width="2"/>
+<text x="830.0" y="522" font-size="22" fill="#6F717A" text-anchor="middle">1</text>
+<line x1="270" y1="490" x2="830" y2="490" stroke="#17181C" stroke-width="2"/>
+<text x="250" y="196" font-size="28" font-weight="700" fill="#17181C" text-anchor="end">1000Hz</text>
+<rect x="270" y="166" width="560.0" height="44" rx="6" fill="#FF5A1F"/>
+<text x="844.0" y="198" font-size="26" font-weight="700" fill="#17181C">1ms</text>
+<text x="250" y="281" font-size="28" font-weight="700" fill="#17181C" text-anchor="end">2000Hz</text>
+<rect x="270" y="251" width="280.0" height="44" rx="6" fill="#17181C"/>
+<text x="564.0" y="283" font-size="26" font-weight="700" fill="#17181C">0.5ms</text>
+<text x="250" y="366" font-size="28" font-weight="700" fill="#17181C" text-anchor="end">4000Hz</text>
+<rect x="270" y="336" width="140.0" height="44" rx="6" fill="#17181C"/>
+<text x="424.0" y="368" font-size="26" font-weight="700" fill="#17181C">0.25ms</text>
+<text x="250" y="451" font-size="28" font-weight="700" fill="#17181C" text-anchor="end">8000Hz</text>
+<rect x="270" y="421" width="520" height="44" rx="6" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="288" y="452" font-size="24" fill="#17181C">Keychron の機種は自動でオフ</text>
+<text x="830" y="552" font-size="22" fill="#6F717A" text-anchor="end">増える遅延(ms)</text>
+<text x="48" y="586" font-size="20" fill="#6F717A">数値は GravaStar の説明。8000Hz は Keychron の説明</text>
+</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+<p>この値はメーカーの説明で、マウスやセンサーによって変わることがあります。CORSAIR や Pulsar は数値を出していません。</p>
+<p>一方で、報告の間隔そのものが短くなると、読み取りと報告のずれも小さくなります。そのため、高いポーリングレートでは Motion Sync を入れる意味が薄れます。Keychron は「8K のポーリングレートでは勧めない」とし、8000Hz にすると<strong>ファームウェアが Motion Sync を自動でオフにする</strong>と説明しています。</p>
+<p>ポーリングレートそのものの選び方は、次の記事にまとめています。</p>
+<a class="lc" href="/archives/2803/"><div class="lc-thumb cov cv1 cp0" data-sec="device" style="--fs:13.5;--fl:3.4" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="10" cy="10" r="2.5"/><circle cx="26" cy="10" r="5"/><circle cx="42" cy="10" r="5"/><circle cx="58" cy="10" r="2.5"/><circle cx="74" cy="10" r="5"/><circle cx="90" cy="10" r="5"/><circle cx="10" cy="26" r="5"/><circle cx="26" cy="26" r="5"/><circle cx="42" cy="26" r="2.5"/><circle cx="58" cy="26" r="5"/><circle cx="74" cy="26" r="5"/><circle cx="90" cy="26" r="2.5"/><circle cx="10" cy="42" r="5"/><circle cx="26" cy="42" r="2.5"/><circle cx="42" cy="42" r="5"/><circle cx="58" cy="42" r="5" class=f/><circle cx="74" cy="42" r="2.5"/><circle cx="90" cy="42" r="5"/><circle cx="10" cy="58" r="2.5"/><circle cx="26" cy="58" r="5"/><circle cx="42" cy="58" r="5"/><circle cx="58" cy="58" r="2.5"/><circle cx="74" cy="58" r="5"/><circle cx="90" cy="58" r="5"/><circle cx="10" cy="74" r="5"/><circle cx="26" cy="74" r="5"/><circle cx="42" cy="74" r="2.5"/><circle cx="58" cy="74" r="5"/><circle cx="74" cy="74" r="5"/><circle cx="90" cy="74" r="2.5"/><circle cx="10" cy="90" r="5"/><circle cx="26" cy="90" r="2.5"/><circle cx="42" cy="90" r="5"/><circle cx="58" cy="90" r="5"/><circle cx="74" cy="90" r="2.5"/><circle cx="90" cy="90" r="5"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2803</span><span class="cov-t" lang="ja">8000Hzは必要?</span></span></div><span class="lc-b"><span class="lc-label">こちらもCHECK</span><span class="lc-t">マウスのポーリングレート8000Hzは必要?1000Hzとの差とカクつく時の下げ方</span><span class="lc-d">8000Hz(8K)のポーリングレートで縮む遅延は1ミリ秒未満で、4000Hzから先の差はごくわずかです。PCやゲームが追いつかないとカクつ…</span><span class="lc-more">READ MORE →</span></span></a>
+<h2 id="h-8143cb">ポーリングレート別の決め方</h2>
+<p>数字を見ると、決め方はポーリングレートでほぼ分かれます。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>ポーリングレート</th>
+<th>Motion Sync の目安</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1000Hz 以下</td>
+<td>どちらでもよい。動きの安定を取るならオン、1ms を惜しむならオフ</td>
+</tr>
+<tr>
+<td>2000Hz</td>
+<td>どちらでもよい。増える遅延は 0.5ms ほど</td>
+</tr>
+<tr>
+<td>4000Hz</td>
+<td>オフで構わない。オンでも差はごく小さい</td>
+</tr>
+<tr>
+<td>8000Hz</td>
+<td>オフ(自動でオフになる機種もある)</td>
+</tr>
+</tbody>
+</table></div>
+<p>迷ったときは、次の順番で決めると無理がありません。</p>
+<ol>
+<li><strong>まずポーリングレートを決める</strong>: PC とゲームがカクつかない、いちばん上の値にする。無線で電池の持ちを優先するなら 1000Hz でも十分です。</li>
+<li><strong>1000〜2000Hz なら、両方を試す</strong>: Keychron は、Motion Sync を「低めのポーリングレートで、安定を重視する人向け」としています。止めて狙う撃ち方が多い人ほど、オンの感触が合うことがあります。</li>
+<li><strong>4000Hz 以上なら、オフのままにする</strong>: そろえる効果も増える遅延も小さくなり、どちらにしても体感の差は出にくくなります。</li>
+</ol>
+<p>プロの設定をそのまま真似する必要はありません。Motion Sync の差は小さいので、自分が狙いやすいと感じる方を選んで構いません。</p>
+<h2 id="h-8fd5ed">設定の場所</h2>
+<p>Motion Sync は、Windows やゲームの設定ではなく、<strong>マウスのメーカーの設定ソフト</strong>の中にあります。メーカーごとに場所と呼び方が違います。</p>
+<ul>
+<li><strong>Pulsar</strong>: Windows 用の設定ソフト(公式サイトのダウンロードページから入手)のメイン画面に「Motion Sync」の項目があります。ポーリングレート、LOD、Angle snapping and Rippling は「Performance」の画面にまとまっています。対応する機種には、ブラウザで使うウェブドライバーもあります。古い Xlite V1・V2 には、この項目がありません。</li>
+<li><strong>CORSAIR</strong>: CORSAIR は、Motion Sync・LOD・Angle Snapping・Ripple Control を、インストールのいらないオンラインの「Web Hub」で設定できると案内しています。</li>
+<li><strong>Keychron</strong>: Motion Sync のほか、Ripple Control、Angle Snap、センサーを 20K で動かし続ける「FPS (20K)」の項目があります。</li>
+</ul>
+<p>項目が見つからないときは、マウスの型番で設定ソフトの説明書を確かめてください。設定ソフトは、必ずメーカーの公式サイトから入手してください。</p>
+<h3 id="h-2e50b3">一緒に見ておきたい項目</h3>
+<p>同じ画面にある項目のうち、FPS で気にしておきたいのは次の3つです。</p>
+<ul>
+<li><strong>Angle Snapping(直線補正)</strong>: 動きをまっすぐに補正します。CORSAIR は「FPS をする人の多くはオフにする」と書いています。詳しくは<a href="/archives/1312/">直線補正の記事</a>にまとめています。</li>
+<li><strong>Ripple Control</strong>: 高い DPI で出る細かな揺れをならすフィルターです。CORSAIR は、ならすぶん入力がわずかに遅れたり鈍くなったりすると説明しています。Keychron のマウスは、DPI を 7000 以上にすると自動でオンになり、それより下では通常オフのままでよいとしています。</li>
+<li><strong>LOD(リフトオフ距離)</strong>: マウスを持ち上げたとき、どの高さまで読み取るかです。CORSAIR は FPS では 1〜2mm ほどの低めを勧めています。センサーの用語は<a href="/archives/2701/">センサーの見方の記事</a>で説明しています。</li>
+</ul>
+<h2 id="h-34b440">効果の確かめ方</h2>
+<p>Motion Sync で変わる遅延は 1ms 以下なので、体感で比べるのはほぼ無理です。確かめるのは「速さ」ではなく、<strong>自分にとって狙いやすいか</strong>です。</p>
+<ol>
+<li>ポーリングレートと DPI を決め、比べている間は変えない</li>
+<li>エイムトレーナーやゲームの射撃場で、同じ課題を1つ選ぶ(止めて合わせる課題と、追いかける課題が1つずつあると分かりやすい)</li>
+<li>Motion Sync をオフにして、課題を数回やってスコアを記録する</li>
+<li>オンに切り替えて、同じ課題を同じ回数やる</li>
+<li>日を変えてもう一度くり返し、スコアと感触が同じ向きに変わるかを見る</li>
+</ol>
+<p>1日だけの差は、調子のばらつきでいくらでも変わります。2〜3日続けて同じ向きの差が出たときだけ、その設定を残してください。差がなければ、どちらを選んでも構いません。</p>
+<p>切り替えたあとに、ポーリングレートが設定どおり出ているかは、無料の<a href="/app/mouse/">マウス診断</a>で確かめられます。</p>
+<h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
+<div class="sc sc-question">
+<p class="sc-title">Q</p>
+<p>Motion Sync の項目が見つかりません</p>
+</div>
+<div class="sc sc-answer">
+<p class="sc-title">A</p>
+<p>メーカーの設定ソフトを最新版にし、マウスのファームウェアも更新してから探してください。Pulsar の古い Xlite V1・V2 のように、項目そのものがない機種もあります。その場合は、ポーリングレートと DPI を決めておけば十分です。</p>
+</div>
+<div class="sc sc-question">
+<p class="sc-title">Q</p>
+<p>8000Hz にしたら、Motion Sync をオンにできなくなりました</p>
+</div>
+<div class="sc sc-answer">
+<p class="sc-title">A</p>
+<p>故障ではありません。Keychron のマウスのように、8000Hz では Motion Sync が自動でオフになる機種があります。Motion Sync を使いたいときは、ポーリングレートを 4000Hz 以下に下げます。</p>
+</div>
+<div class="sc sc-question">
+<p class="sc-title">Q</p>
+<p>オンにしたら、動きが重く感じます</p>
+</div>
+<div class="sc sc-answer">
+<p class="sc-title">A</p>
+<p>オフに戻してください。Motion Sync はマウスの中の設定なので、切り替えても PC やゲームに影響は残りません。迷ったら、設定ソフトの「初期設定に戻す」でメーカーの標準に戻せます。戻す前に、今の DPI とポーリングレートを控えておくと、すぐ元に戻せます。</p>
+</div>
+<div class="prod"><span class="prod-pr">PR</span><div class="prod-img prod-noimg"><svg class="thumb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="5"/><path d="M12 2.5v6M7 9h10"/></svg></div><div class="prod-body"><p class="prod-name">Motion Syncを切り替えられるワイヤレスゲーミングマウス</p><p class="prod-note">ポーリングレートとMotion Syncを自分で切り替えられるので、オンとオフを同じマウスで比べられます。</p><div class="prod-btns"><a class="pb pb-amazon" href="https://www.amazon.co.jp/s?k=%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%A6%E3%82%B9%20%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%AF%20%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9&amp;tag=aim01-22" rel="sponsored nofollow noopener" target="_blank">Amazon</a><a class="pb pb-rakuten" href="https://hb.afl.rakuten.co.jp/hgc/1d37b754.97b26f56.1d37b755.887edd0a/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%259F%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%2520%25E3%2583%25A2%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25AF%2520%25E3%2583%25AF%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%25AC%25E3%2582%25B9%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%259F%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%2520%25E3%2583%25A2%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25AF%2520%25E3%2583%25AF%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%25AC%25E3%2582%25B9%2F" rel="sponsored nofollow noopener" target="_blank">楽天市場</a><a class="pb pb-yahoo" href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3574134&amp;pid=887147799&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%259F%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%2520%25E3%2583%25A2%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25B3%25E3%2582%25AF%2520%25E3%2583%25AF%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%25AC%25E3%2582%25B9" rel="sponsored nofollow noopener" target="_blank">Yahoo!ショッピング</a></div></div></div><aside class="partners-box"><p class="partners-h">ラグ・Ping が気になるなら、経路を変えるツールを試す</p><p class="partners-d">回線の速度は出ているのにラグがあるなら、原因はゲームサーバーまでの「通り道」かもしれません。どちらも無料体験で、使う前と後の Ping を比べられます。<a href="/lag/">2つの違いと選び方 →</a></p><div class="partners"><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">GearUP Booster</p><p class="partner-c">独自技術 AIR で、つながりやすい経路に自動で切り替え</p><ul><li>ゲームの通信だけを、条件の良い経路に乗せ替える</li><li>PC・スマホに加えて、ルーター版でゲーム機にも</li><li>対応3,000タイトル以上。無料体験あり</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/1474/">詳しい解説</a></div></div><div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p><p class="partner-t">ExitLag</p><p class="partner-c">複数の経路に同時に送って、パケットロスに強い</p><ul><li>遅延・ロス・揺らぎを見て経路を選ぶ(VPNではない)</li><li>マルチパスで、1本の経路の取りこぼしを防ぐ</li><li>3日間の無料体験(カード登録不要)</li></ul><div class="partner-btns"><a class="btn partner-go" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">無料体験を試す<span>→</span></a><a class="partner-more" href="/archives/155/">詳しい解説</a></div></div></div></aside><div class="tool-inline"><a class="tool" href="/app/mouse/"><span class="tool-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="#FFFFFF"/><path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="#FF5A1F"/></g></svg></span><span class="tool-b"><span class="tool-k">FREE TOOL · MOUSE CHECK</span><span class="tool-t">マウス診断</span><span class="tool-d">マウスの故障をブラウザだけで無料診断。チャタリング(二重クリック)、ドラッグ切れ、ホイールの逆回転、ポーリングレート(8000Hz対応)、カーソルの飛び、DPIの実測と、症状ごとの直しかた・メーカー保証の期間まで。</span><span class="tool-go">無料で使う →</span></span></a></div><h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>Motion Sync は、センサーの読み取りを PC への報告の間隔にそろえる設定。動きのばらつきが減る代わりに、ほんの少し遅延が増える(速くなる設定ではない)</li>
+<li>増える遅延は GravaStar の説明で 1000Hz なら 1ms、4000Hz なら 0.25ms。1000〜2000Hz ならどちらでもよく、4000Hz 以上ならオフで構わない</li>
+<li>設定はメーカーのソフトの中にある。オンとオフは同じ課題のスコアで数日かけて比べ、差がなければ好きな方を選ぶ</li>
+</ul>
+</div>
+
+
+<aside class="tuner-box"><div class="tuner-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></div><div class="tuner-txt"><p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p><p class="tuner-h">PC の設定、まとめて確かめませんか</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p><div class="tuner-btns"><a class="btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する<span>→</span></a><a class="tuner-more" href="/archives/2776/">AIM TUNER の詳しい説明</a></div></div></aside>
+
+<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div><div class="tt-grid tt-3"><a class="tt" href="/app/hz/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>Hz 比較(リフレッシュレート)</b><span>60Hz と 240Hz の違いを目で見る</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/monitor-compare/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>モニター比較(見え方・Hz・つなぐ機器)</b><span>敵の見え方と Hz で、約300機種から選ぶ</span></span><span class="tt-go">OPEN</span></a><a class="tt" href="/app/monitor/"><span class="tt-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tt-b"><span class="free">FREE</span><b>モニター診断</b><span>Hz・フレーム落ち・残像をチェック</span></span><span class="tt-go">OPEN</span></a></div></aside>
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://help-center.keychron.com/en-us/article/38042297710103-mouse-settings-explained-what-ripple-control-angle-snap-motion-sync-an" rel="noopener" target="_blank">Mouse Settings Explained: What Ripple Control, Angle Snap, Motion Sync, and FPS (20K) Actually Do(Keychron ヘルプセンター)</a></li><li><a href="https://www.corsair.com/explorer/gamer/mice/understanding-advanced-mouse-sensor-features-motion-sync-lod-angle-snapping-and-ripple-control/" rel="noopener" target="_blank">Understanding Advanced Mouse Sensor Features: Motion Sync, LOD, Angle Snapping and Ripple Control(CORSAIR)</a></li><li><a href="https://support.pulsar.gg/hc/en-us/articles/58623651313689-How-to-use-the-mouse-Windows-software" rel="noopener" target="_blank">How to use the mouse Windows software?(Pulsar サポート)</a></li><li><a href="https://www.gravastar.com/blogs/learn/what-is-motion-sync-on-a-mouse" rel="noopener" target="_blank">What Is Motion Sync on a Mouse?(GravaStar)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/category/マウス/">マウス</a><a href="/archives/tag/マウス/">#マウス</a><a href="/archives/tag/デバイス/">#デバイス</a><a href="/archives/tag/競技fps/">#競技FPS</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-3e5c66">Motion Sync とは何か</a></li><li class="toc-3"><a href="#h-af1089">オフのとき・オンのとき</a></li><li class="toc-3"><a href="#h-4de0fb">速くなる設定ではない</a></li><li class="toc-2"><a href="#h-7be027">増える遅延はどのくらいか</a></li><li class="toc-2"><a href="#h-8143cb">ポーリングレート別の決め方</a></li><li class="toc-2"><a href="#h-8fd5ed">設定の場所</a></li><li class="toc-3"><a href="#h-2e50b3">一緒に見ておきたい項目</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn" href="/dl/AIM-TUNER-setup.zip">無料で診断する →</a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div><div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+<section class="in sec"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい</span></span></h2></div></div><div class="grid grid-3"><article class="card" data-sec="device"><a class="card-a" href="/archives/2512/"><div class="thumb cov cv2 cp0" data-sec="device" style="--fs:7.6;--fl:7.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2512</span><span class="cov-t" lang="ja">FPS用アームカバー(アームスリーブ)</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2024-09-05">2024.09.05</time></div><h3 class="card-t">FPS用アームカバー(アームスリーブ)の効果とおすすめ4選｜選び方とガラスパッドとの相性</h3></div></a></article><article class="card" data-sec="device"><a class="card-a" href="/archives/2783/"><div class="thumb cov cv2 cp0" data-sec="device" style="--fs:9;--fl:8.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2783</span><span class="cov-t" lang="ja">マウスのラピッドトリガー</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2026-12-10">2026.12.10</time></div><h3 class="card-t">マウスのラピッドトリガーとは?PRO X3 SUPERSTRIKEのクリック設定の決め方</h3></div></a></article><article class="card" data-sec="device"><a class="card-a" href="/archives/2803/"><div class="thumb cov cv1 cp0" data-sec="device" style="--fs:13.5;--fl:3.4" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="10" cy="10" r="2.5"/><circle cx="26" cy="10" r="5"/><circle cx="42" cy="10" r="5"/><circle cx="58" cy="10" r="2.5"/><circle cx="74" cy="10" r="5"/><circle cx="90" cy="10" r="5"/><circle cx="10" cy="26" r="5"/><circle cx="26" cy="26" r="5"/><circle cx="42" cy="26" r="2.5"/><circle cx="58" cy="26" r="5"/><circle cx="74" cy="26" r="5"/><circle cx="90" cy="26" r="2.5"/><circle cx="10" cy="42" r="5"/><circle cx="26" cy="42" r="2.5"/><circle cx="42" cy="42" r="5"/><circle cx="58" cy="42" r="5" class=f/><circle cx="74" cy="42" r="2.5"/><circle cx="90" cy="42" r="5"/><circle cx="10" cy="58" r="2.5"/><circle cx="26" cy="58" r="5"/><circle cx="42" cy="58" r="5"/><circle cx="58" cy="58" r="2.5"/><circle cx="74" cy="58" r="5"/><circle cx="90" cy="58" r="5"/><circle cx="10" cy="74" r="5"/><circle cx="26" cy="74" r="5"/><circle cx="42" cy="74" r="2.5"/><circle cx="58" cy="74" r="5"/><circle cx="74" cy="74" r="5"/><circle cx="90" cy="74" r="2.5"/><circle cx="10" cy="90" r="5"/><circle cx="26" cy="90" r="2.5"/><circle cx="42" cy="90" r="5"/><circle cx="58" cy="90" r="5"/><circle cx="74" cy="90" r="2.5"/><circle cx="90" cy="90" r="5"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2803</span><span class="cov-t" lang="ja">8000Hzは必要?</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2026-12-22">2026.12.22</time></div><h3 class="card-t">マウスのポーリングレート8000Hzは必要?1000Hzとの差とカクつく時の下げ方</h3></div></a></article><article class="card" data-sec="device"><a class="card-a" href="/archives/830/"><div class="thumb cov cv2 cp0" data-sec="device" style="--fs:11;--fl:4.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="28" y="6" width="44" height="88" rx="22"/><path d="M50 6v34M28 40h44"/><rect class="f" x="46" y="16" width="8" height="14" rx="4"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.830</span><span class="cov-t" lang="ja">Fnatic JETレビュー</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2023-06-05">2023.06.05</time></div><h3 class="card-t">Fnatic JETレビュー｜ホログラム表面のスピード系マウスパッドの特徴と注意点</h3></div></a></article><article class="card" data-sec="device"><a class="card-a" href="/archives/2720/"><div class="thumb cov cv2 cp1" data-sec="device" style="--fs:13.5;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="10" cy="10" r="2.5"/><circle cx="26" cy="10" r="5"/><circle cx="42" cy="10" r="5"/><circle cx="58" cy="10" r="2.5"/><circle cx="74" cy="10" r="5"/><circle cx="90" cy="10" r="5"/><circle cx="10" cy="26" r="5"/><circle cx="26" cy="26" r="5"/><circle cx="42" cy="26" r="2.5"/><circle cx="58" cy="26" r="5"/><circle cx="74" cy="26" r="5"/><circle cx="90" cy="26" r="2.5"/><circle cx="10" cy="42" r="5"/><circle cx="26" cy="42" r="2.5"/><circle cx="42" cy="42" r="5"/><circle cx="58" cy="42" r="5" class=f/><circle cx="74" cy="42" r="2.5"/><circle cx="90" cy="42" r="5"/><circle cx="10" cy="58" r="2.5"/><circle cx="26" cy="58" r="5"/><circle cx="42" cy="58" r="5"/><circle cx="58" cy="58" r="2.5"/><circle cx="74" cy="58" r="5"/><circle cx="90" cy="58" r="5"/><circle cx="10" cy="74" r="5"/><circle cx="26" cy="74" r="5"/><circle cx="42" cy="74" r="2.5"/><circle cx="58" cy="74" r="5"/><circle cx="74" cy="74" r="5"/><circle cx="90" cy="74" r="2.5"/><circle cx="10" cy="90" r="5"/><circle cx="26" cy="90" r="2.5"/><circle cx="42" cy="90" r="5"/><circle cx="58" cy="90" r="5"/><circle cx="74" cy="90" r="2.5"/><circle cx="90" cy="90" r="5"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2720</span><span class="cov-t" lang="ja">ARTISAN零</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2025-02-05">2025.02.05</time></div><h3 class="card-t">ARTISAN零(ゼロ)の選び方:XSOFT・SOFT・MIDの違いと高い理由</h3></div></a></article><article class="card" data-sec="device"><a class="card-a" href="/archives/81/"><div class="thumb cov cv2 cp0" data-sec="device" style="--fs:7.6;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.81</span><span class="cov-t" lang="ja">Raw Accelの使い方とおすすめ設定</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="device">デバイス</span><time datetime="2023-04-16">2023.04.16</time></div><h3 class="card-t">Raw Accelの使い方とおすすめ設定｜入れ方・加速カーブの決め方・戻し方</h3></div></a></article></div></section>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>SECTIONS</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">FPS</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li></ul></div>
+  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+  <div><h2>TOOLS</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/hz/">Hz 比較(リフレッシュレート)</a></li><li><a href="/app/pc/">CPU・GPU 性能表と相性チェック</a></li><li><a href="/app/mouse-compare/">マウス比較(手の大きさ・形・似たマウス)</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/monitor-compare/">モニター比較(見え方・Hz・つなぐ機器)</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/pad/">マウスパッド比較・診断</a></li><li><a href="/app/headset-compare/">ヘッドセット比較(つながる機械・重さ・電池)</a></li><li><a href="/app/keyboard-compare/">キーボード比較(ラピトリ・大きさ・配列)</a></li><li><a href="/app/mixamp-compare/">ミックスアンプ比較(配線図・対応機種)</a></li></ul></div>
+  <div><h2>U-AIM</h2><ul><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2026 AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>
+<script>
+/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
+  document.body.appendChild(c);
+  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
+  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
+  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
+  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
+    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
+    var t=e.target.closest?e.target:null;
+    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
+    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
+  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
+  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
+})();
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
+  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+})();
+</script>
+<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
+function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
+var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
+function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
+</body>
+</html>

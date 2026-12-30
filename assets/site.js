@@ -406,7 +406,7 @@
     } else if (location.hash === '#tsuzuki') { try { history.replaceState(null, '', location.pathname); } catch (e) { } }
     var step = function () {
       tick = 0; var r = prose.getBoundingClientRect(), v = Math.min(1, Math.max(0, (innerHeight * .35 - r.top) / Math.max(1, r.height - innerHeight * .5))), y = scrollY; hd.style.setProperty('--p', v.toFixed(4)); mx = Math.max(mx, Math.min(100, Math.round((innerHeight - r.top) / r.height * 100)));
-      var c = -1; hs.forEach(function (h, i) { if (h.getBoundingClientRect().top < 130) c = i; });
+      var c = -1; hs.forEach(function (h, i) { if (h.getBoundingClientRect().top < 165) c = i; });
       if (bar) {
         var on = r.top < 110 && r.bottom > 120; bar.classList.toggle('on', on); bar.style.setProperty('--p', v.toFixed(4));
         if (c !== cur || !bar.dataset.i) { bar.dataset.i = 1; $('b', bar).textContent = Math.max(1, c + 1) + '/' + hs.length; $('.ab-t span', bar).textContent = c < 0 ? 'はじめに' : hs[c].textContent; }

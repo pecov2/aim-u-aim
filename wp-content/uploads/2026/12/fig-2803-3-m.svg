@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 414" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="14" y="10" width="372" height="94" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<circle cx="45" cy="57" r="19" fill="#17181C"/>
+<text x="45" y="64.0" font-size="20" font-weight="900" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="76" y="41" font-size="18" font-weight="700" fill="#17181C">Windows を最新にする</text>
+<text x="76" y="66" font-size="15" font-weight="400" fill="#6F717A">2026年10月の更新に、</text>
+<text x="76" y="87" font-size="15" font-weight="400" fill="#6F717A">一部ゲームのカクつき修正</text>
+<path d="M45 107 V126 M39 119 L45 126 L51 119" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="14" y="131" width="372" height="73" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<circle cx="45" cy="167.5" r="19" fill="#17181C"/>
+<text x="45" y="174.5" font-size="20" font-weight="900" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="76" y="162" font-size="18" font-weight="700" fill="#17181C">つなぎ方を直す</text>
+<text x="76" y="187" font-size="15" font-weight="400" fill="#6F717A">PC 本体に直挿し、レシーバーは近くに</text>
+<path d="M45 207 V226 M39 219 L45 226 L51 219" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="14" y="231" width="372" height="73" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<circle cx="45" cy="267.5" r="19" fill="#17181C"/>
+<text x="45" y="274.5" font-size="20" font-weight="900" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="76" y="262" font-size="18" font-weight="700" fill="#17181C">常駐ソフトを減らす</text>
+<text x="76" y="287" font-size="15" font-weight="400" fill="#6F717A">オーバーレイや録画ソフトを閉じて比べる</text>
+<path d="M45 307 V326 M39 319 L45 326 L51 319" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="14" y="331" width="372" height="73" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<circle cx="45" cy="367.5" r="19" fill="#FF5A1F"/>
+<text x="45" y="374.5" font-size="20" font-weight="900" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="76" y="362" font-size="18" font-weight="700" fill="#17181C">Hz を 1 段ずつ下げる</text>
+<text x="76" y="387" font-size="15" font-weight="400" fill="#6F717A">8000 → 4000 → 2000 → 1000 Hz</text>
+</svg>

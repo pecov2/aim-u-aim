@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 346" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="104" y="26" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">ゆっくり 10cm</text>
+<text x="296" y="26" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">速く 10cm</text>
+<rect x="12" y="40" width="376" height="150" rx="10" fill="#F4F2EE"/>
+<text x="28" y="68" font-size="18" font-weight="700" fill="#17181C">加速なし</text>
+<text x="372" y="68" font-size="16" font-weight="400" fill="#6F717A" text-anchor="end">いつも同じ</text>
+<circle cx="80" cy="130" r="46" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M80,130 L80,84 A46,46 0 0 1 126.0,130.0 Z" fill="#17181C" fill-opacity="0.25" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="136" y="137" font-size="20" font-weight="700" fill="#17181C">90°</text>
+<circle cx="268" cy="130" r="46" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M268,130 L268,84 A46,46 0 0 1 314.0,130.0 Z" fill="#17181C" fill-opacity="0.25" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="324" y="137" font-size="20" font-weight="700" fill="#17181C">90°</text>
+<text x="28" y="226" font-size="18" font-weight="700" fill="#17181C">加速あり</text>
+<text x="372" y="226" font-size="16" font-weight="700" fill="#C23A06" text-anchor="end">速さで変わる</text>
+<circle cx="80" cy="288" r="46" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M80,288 L80,242 A46,46 0 0 1 126.0,288.0 Z" fill="#17181C" fill-opacity="0.25" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="136" y="295" font-size="20" font-weight="700" fill="#17181C">90°</text>
+<circle cx="268" cy="288" r="46" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2"/>
+<path d="M268,288 L268,242 A46,46 0 0 1 300.5,320.5 Z" fill="#FF5A1F" fill-opacity="0.25" stroke="#FF5A1F" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="324" y="295" font-size="20" font-weight="700" fill="#C23A06">135°</text>
+</svg>

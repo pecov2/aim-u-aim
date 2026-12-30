@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="28" font-size="19" font-weight="700" fill="#C23A06">×  重なっている</text>
+<rect x="13" y="42" width="374" height="54" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="30" y="76" font-size="18" font-weight="700" fill="#17181C">ゲーム</text>
+<text x="370" y="75" font-size="17" font-weight="700" fill="#17181C" text-anchor="end">HRTF オン</text>
+<path d="M200 99 V121 M193 113 L200 121 L207 113" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="126" width="374" height="54" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="30" y="160" font-size="18" font-weight="700" fill="#17181C">Windows</text>
+<text x="370" y="159" font-size="17" font-weight="700" fill="#17181C" text-anchor="end">空間サウンド オン</text>
+<path d="M200 183 V205 M193 197 L200 205 L207 197" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="210" width="374" height="54" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="30" y="244" font-size="18" font-weight="700" fill="#17181C">ヘッドセット</text>
+<text x="370" y="243" font-size="17" font-weight="700" fill="#17181C" text-anchor="end">7.1サラウンド オン</text>
+<text x="12" y="292" font-size="16" font-weight="400" fill="#6F717A">処理が重なり、足音の方向の手がかりが</text>
+<text x="12" y="315" font-size="16" font-weight="400" fill="#6F717A">ぼやけやすい</text>
+<path d="M12 338 H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="12" y="374" font-size="19" font-weight="700" fill="#17181C">○  1回だけ</text>
+<rect x="13" y="388" width="374" height="54" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="30" y="422" font-size="18" font-weight="700" fill="#17181C">ゲーム</text>
+<text x="370" y="421" font-size="17" font-weight="700" fill="#17181C" text-anchor="end">HRTF オン</text>
+<path d="M200 445 V467 M193 459 L200 467 L207 459" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="472" width="374" height="54" rx="10" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2.5"/>
+<text x="30" y="506" font-size="18" font-weight="700" fill="#17181C">Windows</text>
+<text x="370" y="505" font-size="17" font-weight="400" fill="#6F717A" text-anchor="end">オフ(そのまま)</text>
+<path d="M200 529 V551 M193 543 L200 551 L207 543" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="556" width="374" height="54" rx="10" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2.5"/>
+<text x="30" y="590" font-size="18" font-weight="700" fill="#17181C">ヘッドセット</text>
+<text x="370" y="589" font-size="17" font-weight="400" fill="#6F717A" text-anchor="end">ステレオ</text>
+</svg>

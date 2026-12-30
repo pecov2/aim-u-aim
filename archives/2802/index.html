@@ -22,8 +22,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=838b165f">
-<link rel="stylesheet" href="/assets/ui.css?v=d2945feb">
+<link rel="stylesheet" href="/assets/style.css?v=99123e57">
+<link rel="stylesheet" href="/assets/ui.css?v=f5d0ef35">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "タスクマネージャーのCPU速度が上がらない?Windows 11の表示不具合と確かめ方", "description": "Windows 11の2026年11月以降の更新で、タスク マネージャーのCPU速度が基本速度のまま動かない不具合を解説。実際のクロックをHWiNFOで確かめる方法と、本当に低いときに見る順番をまとめます。", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2802/"}</script>
@@ -34,13 +34,13 @@
 <a class="skip" href="#main">本文へスキップ</a><header class="site google-anno-skip"><i class="rp" aria-hidden="true"></i><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
   <nav id="gnav" aria-label="メイン">
-    <button class="nv-find" type="button" data-find><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>記事・ツール・製品を探す</span></button>
-    <a class="nv-tr" href="/trouble/">困りごと</a>
-    <div class="nv-g is-here"><button type="button" aria-expanded="false" aria-controls="nv-art">記事<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <div class="nv-p" id="nv-art"><p class="nv-t">記事</p><div class="nv-sec"><a href="/pc/" data-sec="pc" aria-current="page"><b>PC設定</b><small>Windows・グラボ・パーツ</small></a><a href="/fps/" data-sec="fps"><b>ゲーム・上達</b><small>ゲーム別・感度・上達・用語</small></a><a href="/network/" data-sec="network"><b>回線</b><small>Ping・ラグ・Wi-Fi</small></a><a href="/device/" data-sec="device"><b>デバイス</b><small>マウス・モニター・音</small></a></div><div class="nv-row"><a href="/archives/">すべての記事</a><a href="/topics/">話題・ゲームから探す</a><a href="/saved/">あとで読む・履歴</a></div></div></div>
-    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-tl">ツール<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <div class="nv-p nv-p-t" id="nv-tl"><p class="nv-t">無料ツール</p><div class="nv-cols"><div class="nv-c"><p>調べる・測る</p><a href="/app/mouse/">マウス診断</a><a href="/app/keyboard/">キーボード診断</a><a href="/app/monitor/">モニター診断</a><a href="/app/hz/">Hzの見え方</a></div><div class="nv-c"><p>感度・エイム・PCの計算</p><a href="/app/aim-turn/">振り向き計算・感度変換</a><a href="/app/aim-test/">エイムテスト</a><a href="/app/pc/">CPU・GPU相性チェック</a></div><div class="nv-c"><p>選ぶ・比べる</p><a href="/app/mouse-compare/">マウス比較</a><a href="/app/keyboard-compare/">キーボード比較</a><a href="/app/monitor-compare/">モニター比較</a><a href="/app/headset-compare/">ヘッドセット比較</a><a href="/app/pad/">マウスパッド比較</a><a href="/app/mixamp-compare/">ミックスアンプ比較</a></div></div><div class="nv-row"><a href="/app/">ツール一覧(選び方つき)</a></div></div></div>
-    <a href="/aim/">PC設定大全</a><a href="/games/">ゲーム図鑑</a><a href="/archives/2776/">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策<small>PR</small></a>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-tr">困りごと<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-1" id="nv-tr"><div class="nv-l"><a href="/trouble/ping/"><b>Pingが高い・ラグい</b></a><a href="/trouble/fps/"><b>fpsが出ない・カクつく</b></a><a href="/trouble/delay/"><b>撃ち負ける・操作が遅れる</b></a><a href="/trouble/aim/"><b>感度を決めたい・エイムが合わない</b></a><a href="/trouble/broken/"><b>マウスやキーボードの調子が悪い</b></a><a href="/trouble/buy/"><b>デバイスを買いたい・選びたい</b></a><a href="/trouble/sound/"><b>足音の方向がわからない</b></a><a href="/trouble/crash/"><b>PCが固まる・映らない・起動しない</b></a><a href="/trouble/start/"><b>これからPCでFPSを始める</b></a></div><div class="nv-row"><a href="/trouble/">困りごとの一覧</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-gm">ゲーム別<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-gm"><div class="nv-l"><a href="/games/valorant/"><b>VALORANT</b></a><a href="/games/apex-legends/"><b>Apex Legends</b></a><a href="/games/counter-strike-2/"><b>CS2</b></a><a href="/games/overwatch/"><b>オーバーウォッチ</b></a><a href="/games/fortnite/"><b>フォートナイト</b></a><a href="/games/marvel-rivals/"><b>マーベル・ライバルズ</b></a><a href="/games/escape-from-tarkov/"><b>タルコフ</b></a><a href="/games/battlefield-6/"><b>バトルフィールド 6</b></a><a href="/games/arc-raiders/"><b>ARC Raiders</b></a><a href="/games/the-finals/"><b>THE FINALS</b></a><a href="/games/efootball/"><b>イーフト</b></a></div><div class="nv-row"><a href="/games/">すべてのゲーム(図鑑)</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-pk">選ぶ<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-pk"><div class="nv-l"><a href="/app/mouse-compare/"><b>マウス比較</b><small>手の大きさに合うマウスを約220機種から探す</small></a><a href="/app/keyboard-compare/"><b>キーボード比較</b><small>ラピトリ・横幅・配列で、合う1台を探す</small></a><a href="/app/monitor-compare/"><b>モニター比較</b><small>敵の見え方と Hz で、約300機種から選ぶ</small></a><a href="/app/headset-compare/"><b>ヘッドセット比較</b><small>使う機械につながるヘッドセットだけを残す</small></a><a href="/app/pad/"><b>マウスパッド比較</b><small>自分に合う滑りと止めのパッドを診断</small></a><a href="/app/mixamp-compare/"><b>ミックスアンプ比較</b><small>つなぎ方を配線図で。要らない場合も分かる</small></a><a href="/app/pc/"><b>グラボ・CPU</b><small>組み合わせと、出る fps の目安</small></a></div><div class="nv-row"><a href="/device/">デバイスの記事</a><a href="/app/">無料ツール一覧</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-ts">測る・計算<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-ts"><div class="nv-l"><a href="/app/mouse/"><b>マウス診断</b><small>二重クリック・ポーリングレート・DPI の異常を診断</small></a><a href="/app/keyboard/"><b>キーボード診断</b><small>同時押し・チャタリング・入力をテスト</small></a><a href="/app/monitor/"><b>モニター診断</b><small>Hz・フレーム落ち・残像をチェック</small></a><a href="/app/hz/"><b>Hzの見え方</b><small>60Hz と 240Hz の違いを目で見る</small></a><a href="/app/aim-turn/"><b>振り向き計算・感度変換</b><small>ゲームが変わっても同じ振り向きにする</small></a><a href="/app/aim-test/"><b>エイムテスト</b><small>ゲームと同じ感度で、エイムを6種目測定</small></a><a href="/app/pc/"><b>CPU・GPU相性チェック</b><small>CPU と GPU の相性・ボトルネックを確認</small></a></div><div class="nv-row"><a href="/archives/2776/">AIM TUNER(Windows用ソフト)</a><a href="/app/">無料ツール一覧</a></div></div></div>
+    <div class="nv-g is-here"><button type="button" aria-expanded="false" aria-controls="nv-ar">記事<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-ar"><div class="nv-l"><a href="/pc/" aria-current="page"><b>PC設定</b><small>Windows・グラボ・パーツ</small></a><a href="/fps/"><b>ゲーム・上達</b><small>ゲーム別・感度・上達・用語</small></a><a href="/network/"><b>回線</b><small>Ping・ラグ・Wi-Fi</small></a><a href="/device/"><b>デバイス</b><small>マウス・モニター・音</small></a></div><div class="nv-row"><a href="/archives/">すべての記事</a><a href="/aim/">PC設定大全(効果と安全さで選ぶ図鑑)</a><a href="/topics/">話題の索引</a><a href="/saved/">あとで読む・履歴</a></div></div></div>
+    <a class="nv-x" href="/archives/2776/">AIM TUNER</a><a href="/lag/" class="nv-x nav-lag">ラグ対策<small>PR</small></a>
+    <a class="nv-sv" href="/saved/">あとで読む・履歴</a>
   </nav>
   <button class="find-btn" type="button" data-find aria-label="サイトの中を探す" aria-keyshortcuts="/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>探す</span><kbd aria-hidden="true">/</kbd></button>
   <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
@@ -48,21 +48,21 @@
 <main id="main">
 <div class="in p-layout"><article class="post p-col">
 <div class="p-head">
-  <nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><a href="/archives/">記事</a><span>›</span><a href="/pc/">PC設定</a></nav>
+  <a class="skip-l sk-toc" href="#sbtoc">目次へ移動</a><nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><a href="/archives/">記事</a><span>›</span><a href="/pc/">PC設定</a></nav>
   <h1>タスクマネージャーのCPU速度が上がらない?Windows 11の表示不具合と確かめ方</h1>
-  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC設定</span></a><span>公開 <time datetime="2026-12-21">2026.12.21</time></span><span class="rt">約9分で読めます</span><button class="sv-b" type="button" data-save="2802" aria-pressed="false" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 4h11v16l-5.5-4-5.5 4z"/></svg><span>あとで読む</span></button></div>
+  <div class="p-meta"><span class="d0">公開 <time datetime="2026-12-21">2026.12.21</time></span><span class="rt">約9分で読めます</span><button class="sv-b" type="button" data-save="2802" aria-pressed="false" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 4h11v16l-5.5-4-5.5 4z"/></svg><span>あとで読む</span></button></div>
 </div>
 <div class="p-wrap"><div class="p-main">
-<figure class="p-eye cov cv0 cp1" data-sec="pc" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2802</span><span class="cov-t" lang="ja">CPU速度の表示</span></span></figure>
+<section class="ans" aria-label="結論"><p class="ans-k">結論</p><p class="ans-p">2026年11月後半からの Windows 11 の更新を入れた PC で、タスク マネージャーの CPU の「速度」が基本速度のまま動かないなら、<strong>表示だけの不具合の可能性が高い</strong>です。Microsoft が不具合だと認めていて、実際の CPU の性能には影響しないと説明しています。</p><ul class="ans-l google-anno-skip"><li><a href="#h-9f5d86"><small>確かめる</small><b>自分の PC が当てはまるか確かめる</b><i aria-hidden="true">↓</i></a></li><li><a class="ans-t" href="/app/pc/"><small>無料ツール</small><b>CPU・GPU相性チェック</b><i aria-hidden="true">→</i></a></li></ul></section>
 <div class="prose">
-<p>結論から言うと、2026年11月後半からの Windows 11 の更新を入れた PC で、タスク マネージャーの CPU の「速度」が基本速度のまま動かないなら、<strong>表示だけの不具合の可能性が高い</strong>です。Microsoft が不具合だと認めていて、実際の CPU の性能には影響しないと説明しています。</p>
+
 <p>ですから、あわてて BIOS や電源の設定を変える必要はありません。まず HWiNFO のような別のソフトで、ゲーム中のクロックを見てください。この記事では、不具合の中身、本当のクロックの確かめ方、もし本当に低かったときに見る順番を説明します。</p>
-<details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-df38ee">何が起きているのか</a></li><li class="toc-3"><a href="#h-5d394a">基本速度とブーストの関係</a></li><li class="toc-2"><a href="#h-9f5d86">自分の PC が当てはまるか確かめる</a></li><li class="toc-2"><a href="#h-f861fc">本当のクロックを HWiNFO で見る</a></li><li class="toc-3"><a href="#h-27af15">「実効クロック」が低くても慌てない</a></li><li class="toc-2"><a href="#h-8188b2">やらなくていいこと</a></li><li class="toc-2"><a href="#h-fdd3cb">本当にクロックが低いときに見る順番</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-91db46">うまくいかないとき</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-df38ee">何が起きているのか</h2>
+<details class="toc"><summary>目次<small>8章</small></summary><ol><li class="toc-2"><a href="#h-df38ee">何が起きているのか</a></li><li class="toc-3"><a href="#h-5d394a">基本速度とブーストの関係</a></li><li class="toc-2"><a href="#h-9f5d86">自分の PC が当てはまるか確かめる</a></li><li class="toc-2"><a href="#h-f861fc">本当のクロックを HWiNFO で見る</a></li><li class="toc-3"><a href="#h-27af15">「実効クロック」が低くても慌てない</a></li><li class="toc-2"><a href="#h-8188b2">やらなくていいこと</a></li><li class="toc-2"><a href="#h-fdd3cb">本当にクロックが低いときに見る順番</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-91db46">うまくいかないとき</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-df38ee">何が起きているのか</h2>
 <p>Microsoft の Windows release health によると、2026年11月19日のプレビュー更新(KB5132057)と、それ以降の更新を入れた一部の PC で起きます。タスク マネージャーの CPU 速度が基本速度に張りつくか、低い値のまま変わらなくなります。</p>
-<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2802-1.svg"><svg role="img" aria-label="実際のクロックとタスク マネージャーの表示の違いを示した例のグラフ。ゲーム中に実際のクロックは5GHz近くまで上がるが、表示は基本速度の3.6GHzから動かない" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 表示と実際のクロックの違い(例)</small><b>実際は上がっても、表示は動かない</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2802-1.svg"><svg role="img" aria-label="実際のクロックとタスク マネージャーの表示の違いを示した例のグラフ。ゲーム中に実際のクロックは5GHz近くまで上がるが、表示は基本速度の3.6GHzから動かない" xmlns="http://www.w3.org/2000/svg" viewBox="38 104 872 459" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="600" fill="#FFFFFF"/>
-<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.01 — 表示と実際のクロックの違い(例)</text>
-<text x="48" y="92" font-size="36" font-weight="900" fill="#17181C" text-anchor="start">実際は上がっても、表示は動かない</text>
+
+
 <line x1="120" y1="470" x2="900" y2="470" stroke="#CFCBC2" stroke-width="1.5"/>
 <text x="106" y="478" font-size="22" font-weight="400" fill="#6F717A" text-anchor="end">2</text>
 <line x1="120" y1="370" x2="900" y2="370" stroke="#CFCBC2" stroke-width="1.5"/>
@@ -80,12 +80,32 @@
 <text x="900" y="502" font-size="20" font-weight="400" fill="#6F717A" text-anchor="end">時間 →</text>
 <line x1="120" y1="540" x2="170" y2="540" stroke="#17181C" stroke-width="3.5"/><text x="182" y="548" font-size="24" font-weight="700" fill="#17181C" text-anchor="start">実際のクロック</text>
 <line x1="440" y1="540" x2="490" y2="540" stroke="#FF5A1F" stroke-width="5" stroke-dasharray="14 8"/><text x="502" y="548" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="start">タスク マネージャーの表示</text>
-<text x="48" y="586" font-size="20" font-weight="400" fill="#6F717A" text-anchor="start">数値は例(基本速度 3.6GHz の CPU の場合)</text>
-</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+
+</svg></div><div class="fig-s fig-m"><svg role="img" aria-label="実際のクロックとタスク マネージャーの表示の違いを示した例のグラフ。ゲーム中に実際のクロックは5GHz近くまで上がるが、表示は基本速度の3.6GHzから動かない" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="20" font-size="14" font-weight="400" fill="#6F717A">GHz</text>
+<rect x="130.231" y="32" width="175" height="234" fill="#F4F2EE"/>
+<path d="M36 266.0H386" fill="none" stroke="#CFCBC2" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="27" y="271" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">2</text>
+<path d="M36 194.0H386" fill="none" stroke="#CFCBC2" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="27" y="199" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">3</text>
+<path d="M36 122.0H386" fill="none" stroke="#CFCBC2" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="27" y="127" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">4</text>
+<path d="M36 50.0H386" fill="none" stroke="#CFCBC2" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="27" y="55" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">5</text>
+<path d="M36 28V266.0H386" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="217.731" y="253.04" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">ゲーム中</text>
+<polyline points="36.0,222.8 58.4,194.0 80.9,230.0 107.8,208.4 130.2,78.8 152.7,50.0 175.1,64.4 197.5,50.0 220.0,57.2 242.4,50.0 264.8,71.6 287.3,53.6 305.2,64.4 327.7,194.0 350.1,222.8 386.0,208.4" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<path d="M36 150.8H386" fill="none" stroke="#FF5A1F" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 6"/>
+<text x="388" y="288" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">時間 →</text>
+<path d="M12 314.0H48" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<text x="58" y="320" font-size="16" font-weight="700" fill="#17181C">実際のクロック</text>
+<path d="M12 342.0H48" fill="none" stroke="#FF5A1F" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 6"/>
+<text x="58" y="348" font-size="16" font-weight="700" fill="#C23A06">タスク マネージャーの表示</text>
+</svg></div></div><p class="fig-n"><span>数値は例(基本速度 3.6GHz の CPU の場合)</span></p><figcaption class="fig-hint"><span aria-hidden="true">横に動かせます</span><button type="button" class="fig-b" aria-pressed="false">全体を1画面で見る</button></figcaption></figure>
 <p class="cap">CPU は負荷に合わせて動いているのに、表示だけが止まっている状態です</p>
 
 <p>おもな点を整理すると、次のとおりです(2026年12月21日に確認した内容)。</p>
-<div class="tbl"><table>
+<div class="tbl"><table class="t-card">
 <thead>
 <tr>
 <th>項目</th>
@@ -94,20 +114,28 @@
 </thead>
 <tbody>
 <tr>
-<td>対象</td>
-<td>Windows 11 の 24H2・25H2・26H1・26H2</td>
+<td data-l="
+
+項目"><div class="cc">対象</div></td>
+<td data-l=""><div class="cc">Windows 11 の 24H2・25H2・26H1・26H2</div></td>
 </tr>
 <tr>
-<td>きっかけ</td>
-<td>KB5132057 と、それ以降の更新</td>
+<td data-l="
+
+項目"><div class="cc">きっかけ</div></td>
+<td data-l=""><div class="cc">KB5132057 と、それ以降の更新</div></td>
 </tr>
 <tr>
-<td>影響</td>
-<td>タスク マネージャーでの速度の読み取りと表示だけ</td>
+<td data-l="
+
+項目"><div class="cc">影響</div></td>
+<td data-l=""><div class="cc">タスク マネージャーでの速度の読み取りと表示だけ</div></td>
 </tr>
 <tr>
-<td>状態</td>
-<td>Microsoft が確認済み。今後の更新で直す予定(日付は未発表)</td>
+<td data-l="
+
+項目"><div class="cc">状態</div></td>
+<td data-l=""><div class="cc">Microsoft が確認済み。今後の更新で直す予定(日付は未発表)</div></td>
 </tr>
 </tbody>
 </table></div>
@@ -136,10 +164,10 @@
 <p>ゲーム中のコア クロックが基本速度を上回っていれば、ブーストは働いています。タスク マネージャーの数字は、修正が出るまで気にしなくて大丈夫です。</p>
 <h3 id="h-27af15">「実効クロック」が低くても慌てない</h3>
 <p>HWiNFO には、ふつうのコア クロックとは別に「Effective Clock(実効クロック)」という項目があります。こちらは、コアが休んでいる時間も 0 として平均した値です。</p>
-<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2802-2.svg"><svg role="img" aria-label="コア クロックと実効クロックの違い。1つのコアを4回見て、1回だけ800MHzで動き3回は休止していた場合、コア クロックは800MHz、実効クロックは平均の200MHzになる" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 実効クロックの考え方</small><b>実効クロックは「寝ている時間」も平均する</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2802-2.svg"><svg role="img" aria-label="コア クロックと実効クロックの違い。1つのコアを4回見て、1回だけ800MHzで動き3回は休止していた場合、コア クロックは800MHz、実効クロックは平均の200MHzになる" xmlns="http://www.w3.org/2000/svg" viewBox="50 104 797 341" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="540" fill="#FFFFFF"/>
-<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.02 — 実効クロックの考え方</text>
-<text x="48" y="92" font-size="36" font-weight="900" fill="#17181C" text-anchor="start">実効クロックは「寝ている時間」も平均する</text>
+
+
 <rect x="70" y="190" width="110" height="200" rx="6" fill="#17181C"/>
 <text x="125" y="176" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">800</text>
 <text x="125" y="300" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">動作</text>
@@ -159,8 +187,28 @@
 <text x="680" y="248" font-size="38" font-weight="900" fill="#17181C" text-anchor="start">800 MHz</text>
 <text x="680" y="330" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="start">実効クロック</text>
 <text x="680" y="378" font-size="38" font-weight="900" fill="#FF5A1F" text-anchor="start">200 MHz</text>
-<text x="48" y="500" font-size="22" font-weight="400" fill="#6F717A" text-anchor="start">(800+0+0+0)÷4=200。低く見えても、遅くなったわけではない</text>
-</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+
+</svg></div><div class="fig-s fig-m"><svg role="img" aria-label="コア クロックと実効クロックの違い。1つのコアを4回見て、1回だけ800MHzで動き3回は休止していた場合、コア クロックは800MHz、実効クロックは平均の200MHzになる" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 316" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="57.5" y="28" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">800</text>
+<rect x="14" y="38" width="87" height="130" rx="6" fill="#17181C"/>
+<text x="57.5" y="109" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">動作</text>
+<text x="152.5" y="28" font-size="18" font-weight="700" fill="#6F717A" text-anchor="middle">0</text>
+<rect x="109" y="38" width="87" height="130" rx="6" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="152.5" y="109" font-size="18" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<text x="247.5" y="28" font-size="18" font-weight="700" fill="#6F717A" text-anchor="middle">0</text>
+<rect x="204" y="38" width="87" height="130" rx="6" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="247.5" y="109" font-size="18" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<text x="342.5" y="28" font-size="18" font-weight="700" fill="#6F717A" text-anchor="middle">0</text>
+<rect x="299" y="38" width="87" height="130" rx="6" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="342.5" y="109" font-size="18" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<path d="M12 170 H388" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="200" y="194" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">1つのコアを4回見たとき(MHz)</text>
+<path d="M200 206 V238 M194 231 L200 238 L206 231" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="106" y="266" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">コア クロック</text>
+<text x="106" y="302" font-size="28" font-weight="900" fill="#17181C" text-anchor="middle">800 MHz</text>
+<text x="294" y="266" font-size="18" font-weight="700" fill="#C23A06" text-anchor="middle">実効クロック</text>
+<text x="294" y="302" font-size="28" font-weight="900" fill="#C23A06" text-anchor="middle">200 MHz</text>
+</svg></div></div><p class="fig-n"><span>(800+0+0+0)÷4=200。低く見えても、遅くなったわけではない</span></p><figcaption class="fig-hint"><span aria-hidden="true">横に動かせます</span><button type="button" class="fig-b" aria-pressed="false">全体を1画面で見る</button></figcaption></figure>
 <p class="cap">HWiNFO の作者が公式フォーラムで挙げている計算例をもとにした図です</p>
 
 <p>ゲームがすべてのコアを使い切ることは多くありません。使われていないコアの実効クロックは、大きく下がります。これは休んでいるだけで、異常ではありません。ブーストしているかを見るなら、まずコア クロックのほうを見てください。</p>
@@ -179,10 +227,10 @@
 <a class="lc" href="/archives/1233/"><div class="lc-thumb cov cv1 cp0" data-sec="pc" style="--fs:7.6;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1233</span><span class="cov-t" lang="ja">Windows Updateとゲームの関係</span></span></div><span class="lc-b"><span class="lc-t">Windows Updateとゲームの関係|試合中の再起動を防ぐ設定と不具合時の対処</span><span class="lc-d">Windows Update がゲームに与える影響と、試合中の再起動や更新を避ける設定を解説。アクティブ時間、更新の一時停止(最大35日)、…</span><span class="lc-more">この記事を読む →</span></span></a>
 <h2 id="h-fdd3cb">本当にクロックが低いときに見る順番</h2>
 <p>HWiNFO でも、ゲーム中のコア クロックが基本速度の近くか、それより低いままなら、表示ではなく本当に低い可能性があります。</p>
-<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2802-3.svg"><svg role="img" aria-label="CPU速度が低く見えるときの切り分けの流れ。HWiNFOなどでゲーム中のコア クロックを見て、基本速度より上がっていれば表示だけの不具合、低いままなら電源モード、温度、BIOSの順に見る" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図3 切り分けの流れ</small><b>速度が低いときの切り分け</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2802-3.svg"><svg role="img" aria-label="CPU速度が低く見えるときの切り分けの流れ。HWiNFOなどでゲーム中のコア クロックを見て、基本速度より上がっていれば表示だけの不具合、低いままなら電源モード、温度、BIOSの順に見る" xmlns="http://www.w3.org/2000/svg" viewBox="50 104 860 552" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="720" fill="#FFFFFF"/>
-<text x="48" y="40" font-size="16" fill="#6F717A" font-family="monospace">FIG.03 — 切り分けの流れ</text>
-<text x="48" y="92" font-size="36" font-weight="900" fill="#17181C" text-anchor="start">速度が低いときの切り分け</text>
+
+
 <rect x="180" y="130" width="600" height="90" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
 <text x="480.0" y="166.0" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">HWiNFO などで、ゲーム中の</text>
 <text x="480.0" y="202.0" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">コア クロックを見る</text>
@@ -203,8 +251,29 @@
 <text x="710.0" y="534.0" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">本当に低い可能性</text>
 <text x="710.0" y="570.0" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">電源モード → 温度</text>
 <text x="710.0" y="606.0" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">→ BIOS の順に見る</text>
-<text x="48" y="694" font-size="22" font-weight="400" fill="#6F717A" text-anchor="start">fps が前と変わらないなら、まず表示の不具合を疑う</text>
-</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+
+</svg></div><div class="fig-s fig-m"><svg role="img" aria-label="CPU速度が低く見えるときの切り分けの流れ。HWiNFOなどでゲーム中のコア クロックを見て、基本速度より上がっていれば表示だけの不具合、低いままなら電源モード、温度、BIOSの順に見る" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 352" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="50" y="9" width="300" height="74" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="40" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">HWiNFO などで、ゲーム中の</text>
+<text x="200" y="66" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">コア クロックを見る</text>
+<path d="M200 83V99M104 119V99H296V119M97 111L104 119L111 111M289 111L296 119L303 111" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="126" width="182" height="74" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="104" y="156.5" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">基本速度より</text>
+<text x="104" y="181.5" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">上がっている</text>
+<rect x="205" y="126" width="182" height="74" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="296" y="156.5" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">基本速度の近くか</text>
+<text x="296" y="181.5" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">それより低いまま</text>
+<path d="M104 204V228M97 220L104 228L111 220" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M296 204V228M289 220L296 228L303 220" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="235" width="182" height="108" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="104" y="270" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">表示だけの不具合</text>
+<text x="104" y="295" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">設定は変えない</text>
+<text x="104" y="320" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">修正の更新を待つ</text>
+<rect x="205" y="235" width="182" height="108" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="296" y="270" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">本当に低い可能性</text>
+<text x="296" y="295" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">電源モード → 温度</text>
+<text x="296" y="320" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">→ BIOS の順に見る</text>
+</svg></div></div><p class="fig-n"><span>fps が前と変わらないなら、まず表示の不具合を疑う</span></p><figcaption class="fig-hint"><span aria-hidden="true">横に動かせます</span><button type="button" class="fig-b" aria-pressed="false">全体を1画面で見る</button></figcaption></figure>
 <p class="cap">分かれ目は、別のソフトで見たクロックが上がっているかどうかです</p>
 
 <p>ただし、クロックが低くても、CPU に余裕があるだけのこともあります。Intel も、CPU はいつも最大のクロックで動くわけではなく、負荷に合わせて選ぶと説明しています。fps が落ちていないなら、無理に上げなくて構いません。</p>
@@ -262,16 +331,13 @@
 </ul>
 </div>
 
-<nav class="nx" aria-label="次に読む"><a class="nx-1" href="/archives/1951/" data-post="1951" data-sec="pc"><div class="nx-th cov cv0 cp0" data-sec="pc" style="--fs:9;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1951</span><span class="cov-t" lang="ja">CPUグリス交換の効果は</span></span></div><span class="nx-b"><span class="nx-k">次に読む</span><span class="nx-t">CPUグリス交換の効果は？温度が下がる条件と交換時期・正しい塗り方</span><span class="nx-d">CPUグリスの交換で性能が上がるのは、温度が高くクロックが下がっているときだけです。効果が出る条件、交換時期の目安、Intel の手順にそった塗り替え方、グリス…</span></span></a><ul><li><a href="/archives/59/" data-post="59">ParkControlの使い方｜CPUコアパーキングの設定・効果と元に戻す方法</a></li><li><a href="/archives/1372/" data-post="1372">XMP・EXPOとは?メモリを表示どおりの速度で動かすBIOS設定と注意点</a></li><li><a href="/archives/1327/" data-post="1327">仮想メモリ(ページファイル)の設定｜ゲームのカクつき対策と適切なサイズ</a></li></ul></nav>
-
+<nav class="fin" aria-label="次に読む"><a class="fin-1" href="/archives/2806/" data-post="2806" data-sec="pc"><span class="fin-k">次に読む<em>12月の更新が入らないとき</em></span><b>Windows 11の12月更新が99%で失敗する0x800f081fの直し方｜アプリを残す修復</b><span class="fin-d">Windows 11の12月のセキュリティ更新KB5135566が0x800f081fで失敗し続ける不具合を解説。</span><i aria-hidden="true">→</i></a><p class="fin-w"><span>まとめて見る</span><a href="/archives/?t=parts">CPU・メモリ・電源の記事 11本</a></p></nav>
 <aside class="tuner-box"><div class="tuner-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></div><div class="tuner-txt"><p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p><p class="tuner-h">PC の設定、まとめて確かめませんか</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p><div class="tuner-btns"><a class="btn dl-pc" href="/dl/AIM-TUNER-setup.zip">無料版をダウンロード<small>Windows・3.0MB</small><span aria-hidden="true">↓</span></a><a class="btn dl-sp" href="/archives/2776/">Windows用ソフトの説明を見る<span aria-hidden="true">→</span></a><a class="tuner-more" href="/archives/2776/">AIM TUNER の詳しい説明</a></div></div></aside>
-
 
 <section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2" rel="noopener" target="_blank">Windows 11, version 25H2 known issues and notifications(Microsoft Learn)</a></li><li><a href="https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update" rel="noopener" target="_blank">December 8, 2026 — KB5135566(Microsoft サポート)</a></li><li><a href="https://www.intel.com/content/www/us/en/support/articles/000029339/processors/intel-core-processors.html" rel="noopener" target="_blank">My Intel Core Processor Does Not Reach the Maximum Turbo Boost Frequency(Intel サポート)</a></li><li><a href="https://hwinfo.com/forum/threads/effective-clock-vs-instant-discrete-clock.5958/" rel="noopener" target="_blank">Effective clock vs instant (discrete) clock(HWiNFO 公式フォーラム)</a></li></ul></section>
 <div class="p-terms"><a href="/archives/?t=parts">CPU・メモリ・電源</a><a href="/archives/?t=windows">Windows の設定</a><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/cpu/">#CPU</a><a href="/archives/tag/os/">#OS</a></div>
 </div></div>
-</article><aside class="side" aria-label="サイドバー"><div class="sb-run"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-df38ee">何が起きているのか</a></li><li class="toc-3"><a href="#h-5d394a">基本速度とブーストの関係</a></li><li class="toc-2"><a href="#h-9f5d86">自分の PC が当てはまるか確かめる</a></li><li class="toc-2"><a href="#h-f861fc">本当のクロックを HWiNFO で見る</a></li><li class="toc-3"><a href="#h-27af15">「実効クロック」が低くても慌てない</a></li><li class="toc-2"><a href="#h-8188b2">やらなくていいこと</a></li><li class="toc-2"><a href="#h-fdd3cb">本当にクロックが低いときに見る順番</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-91db46">うまくいかないとき</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner dup"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn dl-pc" href="/dl/AIM-TUNER-setup.zip">無料版をダウンロード<small>Windows・3.0MB</small><span aria-hidden="true">↓</span></a><a class="btn sb-btn dl-sp" href="/archives/2776/">Windows用ソフトの説明を見る<span aria-hidden="true">→</span></a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div></div><div class="sb sb-lag dup"><p class="sb-h">ラグ対策ツール <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
-<section class="in sec p-rel"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>同じ話題の記事</span></span></h2></div><a class="more" href="/archives/?t=parts">CPU・メモリ・電源の記事をすべて見る →</a></div><div class="grid grid-3"><article class="card" data-sec="pc" data-post="1266"><a class="card-a" href="/archives/1266/"><div class="thumb cov cv0 cp0" data-sec="pc" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1266</span><span class="cov-t" lang="ja">SSDの空き容量</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-12-21">2023.12.21</time><span class="upd">更新 2026.12.09</span></div><h3 class="card-t">SSDの空き容量が少ないと遅くなる理由と対策｜Windows 11での確認手順</h3></div></a></article><article class="card" data-sec="pc" data-post="2745"><a class="card-a" href="/archives/2745/"><div class="thumb cov cv0 cp0" data-sec="pc" style="--fs:7.6;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="24" y="24" width="52" height="52" rx="4"/><rect class="f" x="40" y="40" width="20" height="20" rx="2"/><path d="M30 24V8M30 76v16M24 30H8M76 30h16"/><path d="M40 24V8M40 76v16M24 40H8M76 40h16"/><path d="M50 24V8M50 76v16M24 50H8M76 50h16"/><path d="M60 24V8M60 76v16M24 60H8M76 60h16"/><path d="M70 24V8M70 76v16M24 70H8M76 70h16"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2745</span><span class="cov-t" lang="ja">タコ足配線はゲーミングPCに悪い</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2025-02-21">2025.02.21</time><span class="upd">更新 2026.12.09</span></div><h3 class="card-t">タコ足配線はゲーミングPCに悪い？電源タップの容量と安全な電源環境</h3></div></a></article><article class="card" data-sec="pc" data-post="2781"><a class="card-a" href="/archives/2781/"><div class="thumb cov cv1 cp1" data-sec="pc" style="--fs:11;--fl:8.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2781</span><span class="cov-t" lang="ja">スタンバイメモリ</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2026-12-09">2026.12.09</time></div><h3 class="card-t">スタンバイメモリとは?ゲーム中のメモリ不足とカクつきの見分け方</h3></div></a></article></div></section>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-run"><div class="sb-sticky has-toc"><details class="toc sb-toc" id="sbtoc" tabindex="-1" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-df38ee">何が起きているのか</a></li><li class="toc-3"><a href="#h-5d394a">基本速度とブーストの関係</a></li><li class="toc-2"><a href="#h-9f5d86">自分の PC が当てはまるか確かめる</a></li><li class="toc-2"><a href="#h-f861fc">本当のクロックを HWiNFO で見る</a></li><li class="toc-3"><a href="#h-27af15">「実効クロック」が低くても慌てない</a></li><li class="toc-2"><a href="#h-8188b2">やらなくていいこと</a></li><li class="toc-2"><a href="#h-fdd3cb">本当にクロックが低いときに見る順番</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-91db46">うまくいかないとき</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner dup"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn dl-pc" href="/dl/AIM-TUNER-setup.zip">無料版をダウンロード<small>Windows・3.0MB</small><span aria-hidden="true">↓</span></a><a class="btn sb-btn dl-sp" href="/archives/2776/">Windows用ソフトの説明を見る<span aria-hidden="true">→</span></a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div></div><div class="sb sb-lag dup"><p class="sb-h">ラグ対策ツール <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
 </main>
 <footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><div class="f-go"><button class="btn f-find" type="button" data-find>サイトの中を探す<span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span></button><a class="f-tr" href="/trouble/">困りごとから探す →</a></div></div><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
@@ -295,25 +361,19 @@
 })();
 </script>
 <noscript><style>.fd{display:none}</style></noscript>
-<script>window.UAIM={ix:"/assets/search.json?v=99b79166",pr:"/assets/products.json?v=f00e10c9"}</script>
-<script defer src="/assets/site.js?v=1a9e40e9"></script>
+<script>window.UAIM={ix:"/assets/search.json?v=f927fc11",pr:"/assets/products.json?v=388fa054"}</script>
+<script defer src="/assets/site.js?v=11a05ff1"></script>
 <script>
 (function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
   var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length) return;
   var hs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); }), now=-2, k=0;
   /* 小見出しは、いま読んでいる章のぶんだけ開く(目次が枠に収まるように) */
   var li=links.map(function(a){ return a.parentNode; }), ch=0, own=li.map(function(l){ if(l.className==='toc-2') ch++; return ch; });
-  function f(){ k=0; var c=-1; hs.forEach(function(h,i){ if(h&&h.getBoundingClientRect().top<150) c=i; }); if(c===now) return;
+  function f(){ k=0; var c=-1; hs.forEach(function(h,i){ if(h&&h.getBoundingClientRect().top<innerHeight*.3) c=i; }); if(c===now) return;
     if(links[now]) links[now].classList.remove('on'); now=c; var o=c<0?1:own[c]; li.forEach(function(l,i){ l.classList.toggle('fold',l.className.indexOf('toc-3')>=0&&own[i]!==o); }); var a=links[c]; if(!a) return; a.classList.add('on');
     var b=a.closest('.sb-toc'), r=a.getBoundingClientRect(), q=b.getBoundingClientRect(); if(r.bottom>q.bottom-34||r.top<q.top+40) b.scrollTop+=r.top-q.top-b.clientHeight/2; }
   addEventListener('scroll',function(){ if(!k){ k=1; requestAnimationFrame(f); } },{passive:true}); f();
 })();
 </script>
-<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
-function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
-var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
-var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");var U=window.UAIMSite;if(U)U.layer(d,z);setTimeout(function(){t.classList.add("off")},2600);
-function z(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function c(){z();if(U)U.unlay(d)}function k(e){if(e.key==="Escape")c()}
-x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
 </body>
 </html>

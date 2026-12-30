@@ -1,0 +1,167 @@
+# 製品名の英語の読み。検索で「バイパー」「デスアダー」と打っても見つかるようにする。
+# 1行に1語(小文字)。読みが複数あれば空白で区切る。ヴァ/バ、語尾の「ー」の違いは自動でそろうので書かない。
+# 新しい製品を足したとき、カタカナで呼ばれる名前ならここにも足す。
+razer: レイザー
+logicool: ロジクール ロジテック
+corsair: コルセア
+hyperx: ハイパーエックス
+steelseries: スティールシリーズ
+asus: エイスース アスース
+rog: アールオージー
+strix: ストリックス
+pulsar: パルサー
+zowie: ゾーイ
+benq: ベンキュー
+vaxee: バクシー ヴァクシー
+artisan: アーチサン アルチザン アルティザン アーティザン アーティサン
+ninja: 忍者 ニンジャ
+hien: 飛燕 ヒエン
+raiden: 雷電 ライデン
+hayate-otsu: 疾風乙 ハヤテ 疾風
+hayate-kou: 疾風甲 ハヤテ 疾風
+shidenkai: 紫電改 シデンカイ
+zero: 零 ゼロ
+turtle: タートルビーチ
+arctis: アークティス
+nova: ノヴァ
+jbl: ジェイビーエル
+quantum: クアンタム
+gigabyte: ギガバイト
+aorus: オーラス アオルス
+alienware: エイリアンウェア エイリアンウエア
+sony: ソニー
+inzone: インゾーン
+glorious: グロリアス
+samsung: サムスン
+odyssey: オデッセイ
+ultragear: ウルトラギア
+lg: エルジー
+keychron: キークロン
+creative: クリエイティブ
+blackshark: ブラックシャーク
+kraken: クラーケン
+stinger: スティンガー
+cloud: クラウド
+cherry: チェリー
+elecom: エレコム
+lamzu: ラムズ
+acer: エイサー
+astro: アストロ
+lenovo: レノボ
+legion: レギオン
+huntsman: ハンツマン
+blackwidow: ブラックウィドウ
+fnatic: フナティック
+superlight: スーパーライト
+apex: エイペックス エーペックス
+viper: バイパー
+deathadder: デスアダー
+deathstalker: デスストーカー
+basilisk: バジリスク
+cobra: コブラ
+naga: ナーガ
+orochi: オロチ
+hammerhead: ハンマーヘッド
+barracuda: バラクーダ
+kaira: カイラ
+goliathus: ゴライアサス
+gigantus: ギガンタス
+strider: ストライダー
+atlas: アトラス
+firefly: ファイヤーフライ
+realforce: リアルフォース
+filco: フィルコ
+majestouch: マジェスタッチ
+archiss: アーキス
+ducky: ダッキー
+wooting: ウーティング
+drunkdeer: ドランクディア
+melgeek: メルギーク
+monsgeek: モンスギーク
+epomaker: エポメーカー
+nuphy: ヌーフィー
+iqunix: アイクニックス
+hori: ホリ
+omen: オーメン
+hp: エイチピー
+philips: フィリップス
+evnia: エブニア
+iiyama: イーヤマ イイヤマ 飯山
+japannext: ジャパンネクスト
+pixio: ピクシオ
+viewsonic: ビューソニック
+xiaomi: シャオミ
+dell: デル
+gigacrysta: ギガクリスタ
+i-o: アイオーデータ
+mobiuz: モビウズ モビウス
+nitro: ニトロ
+predator: プレデター
+msi: エムエスアイ
+audeze: オーデジー
+maxwell: マクスウェル マックスウェル
+beyerdynamic: ベイヤーダイナミック ベイヤー
+sennheiser: ゼンハイザー
+epos: イーポス
+edifier: エディファイア
+moondrop: 水月雨 ムーンドロップ
+final: ファイナル
+skullcandy: スカルキャンディー
+xtrfy: エクストリファイ
+roccat: ロキャット
+redragon: レッドドラゴン
+wallhack: ウォールハック
+ninjutso: ニンジャツソ 忍術
+endgame: エンドゲームギア
+finalmouse: ファイナルマウス
+g-wolves: ジーウルブズ
+wlmouse: ダブルエルマウス
+hitscan: ヒットスキャン
+mchose: エムチョーズ
+sharkoon: シャークーン
+thermaltake: サーマルテイク
+pulsefire: パルスファイア
+haste: ヘイスト
+alloy: アロイ
+aerox: エアロックス
+rival: ライバル
+sensei: センセイ
+prime: プライム
+virtuoso: ヴァーチュオーソ
+void: ヴォイド
+harpe: ハープ
+keris: ケリス
+azoth: アゾート
+falchion: ファルシオン
+mercury: マーキュリー
+saturn: サターン
+jupiter: ジュピター
+venus: ヴィーナス
+qck: キューシーケー
+fiio: フィーオ
+mixamp: ミックスアンプ
+goxlr: ゴーエックスエルアール
+roland: ローランド
+bridge: ブリッジキャスト
+yamaha: ヤマハ
+elgato: エルガト
+xbox: エックスボックス
+playstation: プレイステーション プレステ
+realmax: リアルマックス
+maestro: マエストロ
+hhkb: ハッピーハッキング
+lemokey: レモキー
+akko: アッコ
+thorn: ソーン
+maya: マヤ
+atlantis: アトランティス
+beast: ビースト
+dragonfly: ドラゴンフライ
+crazylight: クレイジーライト
+lightspeed: ライトスピード
+hyperspeed: ハイパースピード
+wireless: ワイヤレス 無線
+varmilo: アミロ ヴァルミロ
+audio-technica: オーディオテクニカ
+anker: アンカー
+soundcore: サウンドコア

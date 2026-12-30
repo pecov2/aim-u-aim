@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 667" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<path d="M331 60H381V496" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<path d="M331 204H381" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round"/>
+<path d="M374 487L381 496L388 487" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="334" y="53" font-size="14" font-weight="400" fill="#6F717A">いいえ</text>
+<text x="334" y="197" font-size="14" font-weight="400" fill="#6F717A">いいえ</text>
+<rect x="13" y="10" width="318" height="100" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="26" y="40" font-size="16" font-weight="700" fill="#17181C">① カクつく瞬間、「利用可能」が</text>
+<text x="46" y="65" font-size="16" font-weight="700" fill="#17181C">ほとんど残っていない?</text>
+<text x="46" y="92" font-size="14" font-weight="400" fill="#6F717A">または「コミット済み」が上限に近い</text>
+<path d="M172 114V150M165 141L172 150L179 141" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="188" y="138" font-size="16" font-weight="400" fill="#6F717A">はい</text>
+<rect x="13" y="154" width="318" height="100" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="26" y="184" font-size="16" font-weight="700" fill="#17181C">② 同じ瞬間に「ハードフォールト/秒」</text>
+<text x="46" y="209" font-size="16" font-weight="700" fill="#17181C">とディスクの読み書きが跳ね上がる?</text>
+<text x="46" y="236" font-size="14" font-weight="400" fill="#6F717A">リソースモニター →「メモリ」タブ</text>
+<path d="M172 258V294M165 285L172 294L179 285" fill="none" stroke="#FF5A1F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="188" y="282" font-size="16" font-weight="400" fill="#C23A06">はい</text>
+<rect x="13.5" y="299" width="318" height="158" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="28" y="329" font-size="18" font-weight="700" fill="#C23A06">メモリ不足の可能性が高い</text>
+<text x="28" y="360" font-size="16" font-weight="400" fill="#17181C">・同時に開くアプリを減らす</text>
+<text x="28" y="386" font-size="16" font-weight="400" fill="#17181C">・ページファイルを自動管理に戻す</text>
+<text x="28" y="412" font-size="16" font-weight="400" fill="#17181C">・メモリを増設する(根本の対処)</text>
+<text x="28" y="442" font-size="14" font-weight="400" fill="#6F717A">ISLC は増設までのつなぎとして試す程度</text>
+<rect x="13" y="500" width="374" height="158" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="28" y="530" font-size="18" font-weight="700" fill="#17181C">メモリ以外を疑う</text>
+<text x="28" y="561" font-size="16" font-weight="400" fill="#17181C">・ドライバーの遅延 → LatencyMon</text>
+<text x="28" y="587" font-size="16" font-weight="400" fill="#17181C">・GPU / CPU の使用率が 100% 近い</text>
+<text x="28" y="613" font-size="16" font-weight="400" fill="#17181C">・温度、電源設定、常駐ソフト</text>
+<text x="28" y="643" font-size="14" font-weight="400" fill="#6F717A">ISLC を入れても変わらない可能性が高い</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 583" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="13" y="188" width="374" height="298" rx="14" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="8 8"/>
+<rect x="40" y="9" width="320" height="62" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="36" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">① 復元ポイント</text>
+<text x="200" y="59" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">とバックアップ</text>
+<path d="M200 73 V95 M194 88 L200 95 L206 88" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="99" width="320" height="62" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="126" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">② 戻したい版を</text>
+<text x="200" y="149" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">先にダウンロード</text>
+<path d="M200 163 V226 M194 219 L200 226 L206 219" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="22" y="214" font-size="14" font-weight="700" fill="#6F717A">ネット接続を切っている間</text>
+<rect x="40" y="230" width="320" height="62" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="257" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">③ ネットを切る</text>
+<text x="200" y="280" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">自動で入るのを防ぐ</text>
+<path d="M200 294 V316 M194 309 L200 316 L206 309" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="320" width="320" height="62" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="200" y="347" font-size="18" font-weight="700" fill="#C23A06" text-anchor="middle">④ セーフモードで</text>
+<text x="200" y="370" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">DDU を実行・再起動</text>
+<path d="M200 384 V406 M194 399 L200 406 L206 399" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="410" width="320" height="62" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="437" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">⑤ ②の版を</text>
+<text x="200" y="460" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">インストール</text>
+<path d="M200 474 V508 M194 501 L200 508 L206 501" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="512" width="320" height="62" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="539" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">⑥ ネットに戻す</text>
+<text x="200" y="562" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">設定を入れ直す</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 554" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="13.5" y="10" width="373" height="74" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="3"/>
+<text x="200" y="41" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ゲームのオーディオ設定に</text>
+<text x="200" y="68" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">HRTF・3D の項目がある?</text>
+<path d="M172 86V124M165 115L172 124L179 115" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="188" y="112" font-size="17" font-weight="700" fill="#17181C">ある</text>
+<path d="M368 86V320M361 311L368 320L375 311" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="356" y="112" font-size="17" font-weight="700" fill="#17181C" text-anchor="end">ない</text>
+<rect x="13.5" y="129" width="318" height="148" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="172" y="160" font-size="18" font-weight="700" fill="#C23A06" text-anchor="middle">ゲーム内をオン</text>
+<text x="28" y="194" font-size="16" font-weight="400" fill="#17181C">・Windows の空間サウンド:オフ</text>
+<text x="28" y="221" font-size="16" font-weight="400" fill="#17181C">・ヘッドセットのサラウンド:オフ</text>
+<text x="28" y="254" font-size="14" font-weight="400" fill="#6F717A">例: VALORANT、フォートナイト</text>
+<rect x="13.5" y="325" width="373" height="148" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="200" y="356" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">まずステレオで遊ぶ</text>
+<text x="28" y="390" font-size="16" font-weight="400" fill="#17181C">・試すなら Windows か</text>
+<text x="44" y="415" font-size="16" font-weight="400" fill="#17181C">ヘッドセットの1つだけ</text>
+<text x="28" y="449" font-size="14" font-weight="400" fill="#6F717A">ゲームがステレオだと効果は小さい</text>
+<rect x="12" y="492" width="376" height="54" rx="10" fill="#F4F2EE"/>
+<text x="200" y="525" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">どちらも、同じ場所で聞き比べて決める</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 696" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="26" font-size="18" font-weight="700" fill="#17181C">ゲーム中の画面</text>
+<rect x="13.5" y="38" width="373" height="210" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="3"/>
+<rect x="28" y="52" width="84" height="84" rx="6" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="70" y="100" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">マップ</text>
+<rect x="28" y="178" width="140" height="28" rx="4" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="98" y="198" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">体力</text>
+<rect x="284" y="168" width="90" height="38" rx="4" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="329" y="193" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">30/90</text>
+<path d="M189 138h22M200 127v22" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15 216H385V238Q385 246.5 376.5 246.5H23.5Q15 246.5 15 238Z" fill="#17181C"/>
+<text x="200" y="236" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">タスクバー</text>
+<text x="200" y="274" font-size="16" font-weight="400" fill="#6F717A" text-anchor="middle">枠の場所は、何時間も同じ形のまま</text>
+<path d="M200 288V320M193 311L200 320L207 311" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="12" y="350" font-size="18" font-weight="700" fill="#17181C">灰色一色を出すと</text>
+<rect x="13.5" y="362" width="373" height="210" rx="10" fill="#B9B6B0" stroke="#17181C" stroke-width="3"/>
+<rect x="28" y="376" width="84" height="84" rx="6" fill="#A9A6A0"/>
+<rect x="28" y="502" width="140" height="28" rx="4" fill="#A9A6A0"/>
+<rect x="284" y="492" width="90" height="38" rx="4" fill="#A9A6A0"/>
+<path d="M15 540H385V562Q385 570.5 376.5 570.5H23.5Q15 570.5 15 562Z" fill="#A9A6A0"/>
+<text x="200" y="598" font-size="16" font-weight="400" fill="#6F717A" text-anchor="middle">HUD の形がうっすら残る(イメージ)</text>
+<rect x="12" y="616" width="376" height="72" rx="10" fill="#F4F2EE"/>
+<text x="200" y="646" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">画面全体が動いていれば、</text>
+<text x="200" y="672" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">劣化も均一で目立たない</text>
+</svg>

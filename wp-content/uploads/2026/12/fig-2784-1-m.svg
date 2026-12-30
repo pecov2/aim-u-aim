@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="26" font-size="18" font-weight="700" fill="#17181C">Anti-Lag オフ</text>
+<rect x="13" y="40" width="70" height="64" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="48" y="78" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">CPU</text>
+<rect x="92" y="40" width="52" height="64" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="118" y="78" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">待ち</text>
+<rect x="150" y="40" width="52" height="64" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="176" y="78" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">待ち</text>
+<rect x="208" y="40" width="52" height="64" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="234" y="78" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">待ち</text>
+<path d="M268 72 H308 M301 66 L308 72 L301 78" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="315" y="40" width="72" height="64" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="351" y="78" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">GPU</text>
+<path d="M92 112 V120 H260 V112" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="176" y="142" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">先に作ったフレームが並ぶ</text>
+<text x="388" y="129" font-size="16" font-weight="400" fill="#17181C" text-anchor="end">古い入力で</text>
+<text x="388" y="151" font-size="16" font-weight="400" fill="#17181C" text-anchor="end">描かれる</text>
+<path d="M12 172 H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 8"/>
+<text x="12" y="204" font-size="18" font-weight="700" fill="#C23A06">Anti-Lag オン</text>
+<rect x="13" y="218" width="70" height="64" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="48" y="256" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">CPU</text>
+<path d="M90 250 H308 M301 244 L308 250 L301 256" fill="none" stroke="#FF5A1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="199" y="238" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">GPU が空く直前に入力を読む</text>
+<rect x="315" y="218" width="72" height="64" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="351" y="256" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">GPU</text>
+<text x="388" y="307" font-size="16" font-weight="700" fill="#C23A06" text-anchor="end">新しい入力で</text>
+<text x="388" y="329" font-size="16" font-weight="700" fill="#C23A06" text-anchor="end">描かれる</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 528" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="28" font-size="20" font-weight="900" fill="#17181C">240Hz で点滅 × 240fps</text>
+<rect x="12" y="42" width="94" height="68" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<rect x="77" y="42" width="26" height="68" rx="4" fill="#FF5A1F"/>
+<text x="44" y="85" font-size="24" font-weight="900" fill="#17181C" text-anchor="middle">A</text>
+<rect x="106" y="42" width="94" height="68" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<rect x="171" y="42" width="26" height="68" rx="4" fill="#FF5A1F"/>
+<text x="138" y="85" font-size="24" font-weight="900" fill="#17181C" text-anchor="middle">B</text>
+<rect x="200" y="42" width="94" height="68" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<rect x="265" y="42" width="26" height="68" rx="4" fill="#FF5A1F"/>
+<text x="232" y="85" font-size="24" font-weight="900" fill="#17181C" text-anchor="middle">C</text>
+<rect x="294" y="42" width="94" height="68" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<rect x="359" y="42" width="26" height="68" rx="4" fill="#FF5A1F"/>
+<text x="326" y="85" font-size="24" font-weight="900" fill="#17181C" text-anchor="middle">D</text>
+<path d="M12 124 H340 M332 117 L340 124 L332 131" fill="none" stroke="#6F717A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="348" y="130" font-size="16" font-weight="700" fill="#6F717A">時間</text>
+<rect x="12" y="148" width="150" height="96" rx="8" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2"/>
+<g opacity="1"><circle cx="68" cy="170" r="12" fill="#17181C"/><rect x="53" y="185" width="30" height="46" rx="8" fill="#17181C"/></g>
+<text x="130" y="203" font-size="20" font-weight="900" fill="#17181C" text-anchor="middle">1つ</text>
+<text x="176" y="176" font-size="17" font-weight="700" fill="#17181C">毎回ちがう</text>
+<text x="176" y="202" font-size="17" font-weight="700" fill="#17181C">フレームが光る</text>
+<text x="176" y="228" font-size="17" font-weight="700" fill="#17181C">→ 像は1つ</text>
+<path d="M12 266 H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="12" y="302" font-size="20" font-weight="900" fill="#17181C">240Hz で点滅 × 120fps</text>
+<rect x="12" y="316" width="94" height="68" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<rect x="77" y="316" width="26" height="68" rx="4" fill="#FF5A1F"/>
+<text x="44" y="359" font-size="24" font-weight="900" fill="#17181C" text-anchor="middle">A</text>
+<rect x="106" y="316" width="94" height="68" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<rect x="171" y="316" width="26" height="68" rx="4" fill="#FF5A1F"/>
+<text x="138" y="359" font-size="24" font-weight="900" fill="#17181C" text-anchor="middle">A</text>
+<rect x="200" y="316" width="94" height="68" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<rect x="265" y="316" width="26" height="68" rx="4" fill="#FF5A1F"/>
+<text x="232" y="359" font-size="24" font-weight="900" fill="#17181C" text-anchor="middle">B</text>
+<rect x="294" y="316" width="94" height="68" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<rect x="359" y="316" width="26" height="68" rx="4" fill="#FF5A1F"/>
+<text x="326" y="359" font-size="24" font-weight="900" fill="#17181C" text-anchor="middle">B</text>
+<path d="M12 398 H340 M332 391 L340 398 L332 405" fill="none" stroke="#6F717A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="348" y="404" font-size="16" font-weight="700" fill="#6F717A">時間</text>
+<rect x="12" y="422" width="150" height="96" rx="8" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2"/>
+<g opacity="1"><circle cx="52" cy="444" r="12" fill="#17181C"/><rect x="37" y="459" width="30" height="46" rx="8" fill="#17181C"/></g>
+<g opacity="0.55"><circle cx="82" cy="444" r="12" fill="#17181C"/><rect x="67" y="459" width="30" height="46" rx="8" fill="#17181C"/></g>
+<text x="130" y="477" font-size="20" font-weight="900" fill="#C23A06" text-anchor="middle">2つ</text>
+<text x="176" y="450" font-size="17" font-weight="700" fill="#C23A06">同じフレームが2回光る</text>
+<text x="176" y="476" font-size="17" font-weight="700" fill="#C23A06">→ 目で追うと</text>
+<text x="176" y="502" font-size="17" font-weight="700" fill="#C23A06">2つに見える</text>
+</svg>

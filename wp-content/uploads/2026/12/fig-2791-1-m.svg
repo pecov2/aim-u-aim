@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 468" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="160.1" y="8" width="73.6" height="452" fill="#F4F2EE"/>
+<text x="12" y="28" font-size="18" font-weight="700" fill="#17181C">指の動き</text>
+<rect x="13" y="40" width="220.7" height="32" rx="6" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="25" y="62" font-size="17" font-weight="700" fill="#17181C">A を押す</text>
+<rect x="160.1" y="80" width="226.9" height="32" rx="6" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="375" y="102" font-size="17" font-weight="700" fill="#17181C" text-anchor="end">D を押す</text>
+<path d="M12 130H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 8"/>
+<text x="12" y="160" font-size="18" font-weight="700" fill="#17181C">SOCD なし</text>
+<text x="112" y="160" font-size="15" font-weight="400" fill="#6F717A">両方を送る</text>
+<rect x="14.5" y="174" width="144.1" height="42" rx="6" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="86.55" y="201" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">左へ</text>
+<rect x="161.6" y="174" width="70.6" height="42" rx="6" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="196.9" y="201" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">止まる</text>
+<rect x="235.2" y="174" width="150.3" height="42" rx="6" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="310.35" y="201" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">右へ</text>
+<text x="12" y="250" font-size="18" font-weight="700" fill="#17181C">後押し優先</text>
+<text x="112" y="250" font-size="15" font-weight="400" fill="#6F717A">Snap Tap など</text>
+<rect x="14.5" y="264" width="144.1" height="42" rx="6" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="86.55" y="291" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">左へ</text>
+<rect x="161.6" y="264" width="223.9" height="42" rx="6" fill="#FF5A1F" stroke="#FF5A1F" stroke-width="2"/>
+<text x="273.55" y="291" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">すぐ右へ</text>
+<text x="12" y="340" font-size="18" font-weight="700" fill="#17181C">ニュートラル</text>
+<text x="130" y="340" font-size="15" font-weight="400" fill="#6F717A">両方を切る</text>
+<rect x="14.5" y="354" width="144.1" height="42" rx="6" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="86.55" y="381" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">左へ</text>
+<rect x="161.6" y="354" width="70.6" height="42" rx="6" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="196.9" y="381" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">止まる</text>
+<rect x="235.2" y="354" width="150.3" height="42" rx="6" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="310.35" y="381" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">右へ</text>
+<text x="196.9" y="424" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">重なった</text>
+<text x="196.9" y="446" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">時間</text>
+</svg>

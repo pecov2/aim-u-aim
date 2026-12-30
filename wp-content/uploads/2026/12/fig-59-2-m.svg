@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 570" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="24" font-size="16" font-weight="700" fill="#17181C">A. 電源モードを使う PC(新しい PC に多い)</text>
+<rect x="13" y="36" width="338" height="84" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="26" y="64" font-size="16" font-weight="700" fill="#17181C">電源モード(設定アプリ)</text>
+<text x="26" y="88" font-size="14" font-weight="400" fill="#6F717A">最適な電力効率 / バランス /</text>
+<text x="26" y="108" font-size="14" font-weight="400" fill="#6F717A">最適なパフォーマンス</text>
+<rect x="13" y="130" width="338" height="84" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="26" y="158" font-size="16" font-weight="700" fill="#17181C">土台:「バランス」のプラン</text>
+<text x="26" y="182" font-size="14" font-weight="400" fill="#6F717A">モードはこの上に重なり、</text>
+<text x="26" y="202" font-size="14" font-weight="400" fill="#6F717A">パーキングの値も変える</text>
+<text x="12" y="250" font-size="16" font-weight="700" fill="#17181C">B. 独自のプランを有効にした PC</text>
+<rect x="13" y="262" width="338" height="66" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="26" y="290" font-size="16" font-weight="700" fill="#6F717A">電源モード: 選べなくなる</text>
+<text x="26" y="314" font-size="14" font-weight="400" fill="#6F717A">戻すには電源オプションで「バランス」を選ぶ</text>
+<rect x="13" y="338" width="338" height="66" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="26" y="366" font-size="16" font-weight="700" fill="#17181C">高パフォーマンス / Bitsum HP など</text>
+<text x="26" y="390" font-size="14" font-weight="400" fill="#6F717A">プランそのものの値で動く</text>
+<path d="M182 442V410M175 419L182 410L189 419" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M374 442V172H358M367 165L358 172L367 179" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13.5" y="447" width="373" height="114" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="28" y="476" font-size="18" font-weight="700" fill="#17181C">ParkControl が変えるもの</text>
+<text x="28" y="502" font-size="14" font-weight="400" fill="#6F717A">A ならモードごとの重ね設定、</text>
+<text x="28" y="523" font-size="14" font-weight="400" fill="#6F717A">B ならそのプランの、パーキングと周波数の値</text>
+<text x="28" y="544" font-size="14" font-weight="400" fill="#6F717A">(設定はプランに保存される)</text>
+</svg>

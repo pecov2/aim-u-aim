@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="60" y="9" width="280" height="76" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="41" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">PC のアダプターに</text>
+<text x="200" y="67" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">802.11be がある?</text>
+<path d="M200 85V101M104 133V101H296V133M97 125L104 133L111 125M289 125L296 133L303 125" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="118" y="125" font-size="17" font-weight="700" fill="#17181C">ない</text>
+<text x="282" y="125" font-size="17" font-weight="700" fill="#17181C" text-anchor="end">ある</text>
+<rect x="13" y="140" width="182" height="102" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="104" y="170" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">MLO の恩恵はない</text>
+<text x="104" y="200" font-size="15" font-weight="400" fill="#17181C" text-anchor="middle">古い機器が不安定なら</text>
+<text x="104" y="223" font-size="15" font-weight="400" fill="#17181C" text-anchor="middle">オフ / 別ネットワーク</text>
+<rect x="205" y="140" width="182" height="102" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="296" y="170" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">MLO あり・なしで</text>
+<text x="296" y="200" font-size="15" font-weight="400" fill="#17181C" text-anchor="middle">同じ宛先に ping を</text>
+<text x="296" y="223" font-size="15" font-weight="400" fill="#17181C" text-anchor="middle">100回ずつ打って比べる</text>
+<path d="M296 246V272M289 264L296 272L303 264" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="205" y="280" width="182" height="74" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="296" y="310.5" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">最大値と損失が</text>
+<text x="296" y="335.5" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">小さいほうを選ぶ</text>
+<text x="12" y="384" font-size="16" font-weight="400" fill="#6F717A">差がなければ、機器の多い家は</text>
+<text x="12" y="408" font-size="16" font-weight="400" fill="#6F717A">トラブルの少ない MLO なしでよい</text>
+</svg>

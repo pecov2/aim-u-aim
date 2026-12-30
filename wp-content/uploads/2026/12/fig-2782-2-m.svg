@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="12" y="11" width="14" height="14" fill="#17181C"/>
+<text x="33" y="24" font-size="15" font-weight="400" fill="#6F717A">パケットが届く</text>
+<path d="M172 9V28" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="182" y="24" font-size="15" font-weight="400" fill="#6F717A">CPU への割り込み</text>
+<text x="12" y="68" font-size="18" font-weight="700" fill="#17181C">オフ</text>
+<path d="M12 126H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="25.8" y="82" width="12" height="12" fill="#17181C"/>
+<rect x="55.5" y="82" width="12" height="12" fill="#17181C"/>
+<rect x="90.1" y="82" width="12" height="12" fill="#17181C"/>
+<rect x="134.6" y="82" width="12" height="12" fill="#17181C"/>
+<rect x="164.3" y="82" width="12" height="12" fill="#17181C"/>
+<rect x="203.9" y="82" width="12" height="12" fill="#17181C"/>
+<rect x="243.5" y="82" width="12" height="12" fill="#17181C"/>
+<rect x="273.2" y="82" width="12" height="12" fill="#17181C"/>
+<rect x="317.7" y="82" width="12" height="12" fill="#17181C"/>
+<rect x="347.4" y="82" width="12" height="12" fill="#17181C"/>
+<path d="M31.8 104V148" stroke="#17181C" stroke-width="3"/>
+<path d="M61.5 104V148" stroke="#17181C" stroke-width="3"/>
+<path d="M96.1 104V148" stroke="#17181C" stroke-width="3"/>
+<path d="M140.6 104V148" stroke="#17181C" stroke-width="3"/>
+<path d="M170.3 104V148" stroke="#17181C" stroke-width="3"/>
+<path d="M209.9 104V148" stroke="#17181C" stroke-width="3"/>
+<path d="M249.5 104V148" stroke="#17181C" stroke-width="3"/>
+<path d="M279.2 104V148" stroke="#17181C" stroke-width="3"/>
+<path d="M323.7 104V148" stroke="#17181C" stroke-width="3"/>
+<path d="M353.4 104V148" stroke="#17181C" stroke-width="3"/>
+<text x="12" y="176" font-size="16" font-weight="400" fill="#17181C">割り込み 10回:待ちは最小。</text>
+<text x="12" y="200" font-size="16" font-weight="400" fill="#17181C">そのぶん CPU の仕事が増える</text>
+<text x="12" y="250" font-size="18" font-weight="700" fill="#17181C">オン</text>
+<text x="56" y="250" font-size="15" font-weight="400" fill="#6F717A">まとめる</text>
+<path d="M12 308H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="25.8" y="264" width="12" height="12" fill="#17181C"/>
+<rect x="55.5" y="264" width="12" height="12" fill="#17181C"/>
+<rect x="90.1" y="264" width="12" height="12" fill="#17181C"/>
+<rect x="134.6" y="264" width="12" height="12" fill="#17181C"/>
+<rect x="164.3" y="264" width="12" height="12" fill="#17181C"/>
+<rect x="203.9" y="264" width="12" height="12" fill="#17181C"/>
+<rect x="243.5" y="264" width="12" height="12" fill="#17181C"/>
+<rect x="273.2" y="264" width="12" height="12" fill="#17181C"/>
+<rect x="317.7" y="264" width="12" height="12" fill="#17181C"/>
+<rect x="347.4" y="264" width="12" height="12" fill="#17181C"/>
+<path d="M110.9 286V330" stroke="#FF5A1F" stroke-width="4"/>
+<path d="M224.7 286V330" stroke="#FF5A1F" stroke-width="4"/>
+<path d="M368.2 286V330" stroke="#FF5A1F" stroke-width="4"/>
+<path d="M31.8 336V344H110.9V336" fill="none" stroke="#6F717A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="12" y="366" font-size="15" font-weight="400" fill="#6F717A">少し待ってまとめる</text>
+<text x="12" y="400" font-size="16" font-weight="400" fill="#17181C">割り込み 3回:CPU の仕事は減る。</text>
+<text x="12" y="424" font-size="16" font-weight="400" fill="#17181C">最初のパケットは少し待たされる</text>
+<path d="M12 446H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="388" y="470" font-size="15" font-weight="400" fill="#6F717A" text-anchor="end">時間 →(回数と間隔はイメージ)</text>
+</svg>

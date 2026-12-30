@@ -266,10 +266,12 @@
     if ($('toDpi').value) q.set('to', $('toDpi').value);
     return q;
   }
+  var used = false; ['input', 'change', 'click'].forEach(function (k) { document.addEventListener(k, function (e) { if (e.isTrusted && e.target.closest && e.target.closest('.app input,.app select,.app button')) used = true; }, true); });
   function syncUrl() {
     var q = state().toString();
     try { history.replaceState(null, '', '?' + q); } catch (e) { /* file:// など */ }
-    try { localStorage.setItem(KEY, q); } catch (e) { /* 保存できない環境 */ }
+    if (!used && !location.search) return; // 開いただけの値は残さない(ほかのツールが「入れた値」として使うため)
+    try { if (used || localStorage.getItem(KEY)) localStorage.setItem(KEY, q); } catch (e) { /* 保存できない環境 */ }
   }
   function apply(q) {
     if (q.get('dpi')) $('dpi').value = q.get('dpi');
@@ -288,6 +290,8 @@
     if (!q.get('dpi') && !q.get('g') && !q.get('s') && !q.get('cm')) {
       try { var saved = localStorage.getItem(KEY); if (saved) q = new URLSearchParams(saved); } catch (e) { /* なし */ }
     }
+    var want = new URLSearchParams(location.search).get('t');   // ?t= だけのとき(ゲーム別のまとめから来たとき)は、前の値を残して合わせ先だけ変える
+    if (want && C.byId(want)) { if (!q.get('g') && selGame.value === want) q.set('g', want === 'valorant' ? 'cs2' : 'valorant'); if ((q.get('g') || selGame.value) !== want) q.set('t', want); }
     return apply(q);
   }
 

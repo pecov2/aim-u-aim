@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 369" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="28" font-size="17" font-weight="700" fill="#17181C">PPPoE</text>
+<rect x="13" y="44" width="178" height="50" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="102" y="75" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">家</text>
+<path d="M102 98V119M95 111L102 119L109 111" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="124" width="178" height="50" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="102" y="155" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">NTTの網</text>
+<path d="M102 178V199M95 191L102 199L109 191" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="204" width="178" height="76" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="102" y="237" font-size="18" font-weight="700" fill="#C23A06" text-anchor="middle">網終端装置</text>
+<text x="102" y="263" font-size="16" font-weight="700" fill="#C23A06" text-anchor="middle">夜に混みやすい</text>
+<path d="M102 284V305M95 297L102 305L109 297" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="310" width="178" height="50" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="102" y="341" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ネットへ</text>
+<text x="208" y="28" font-size="17" font-weight="700" fill="#17181C">IPoE(v6プラスなど)</text>
+<rect x="209" y="44" width="178" height="50" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="298" y="75" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">家</text>
+<path d="M298 98V119M291 111L298 119L305 111" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="209" y="124" width="178" height="50" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="298" y="155" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">NTTの網</text>
+<path d="M298 178V199M291 191L298 199L305 191" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="209" y="204" width="178" height="76" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="298" y="248" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">VNEの設備</text>
+<path d="M298 284V305M291 297L298 305L305 297" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="209" y="310" width="178" height="50" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="298" y="341" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ネットへ</text>
+<path d="M200 14V360" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 8"/>
+</svg>

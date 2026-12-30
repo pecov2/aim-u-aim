@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 367" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="20" font-size="14" font-weight="400" fill="#6F717A">fps</text>
+<path d="M48 272.7H386" fill="none" stroke="#CFCBC2" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="40" y="277.662" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">120</text>
+<path d="M48 199.1H386" fill="none" stroke="#CFCBC2" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="40" y="204.108" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">160</text>
+<path d="M48 125.6H386" fill="none" stroke="#CFCBC2" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="40" y="130.554" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">200</text>
+<path d="M48 52.0H386" fill="none" stroke="#CFCBC2" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="40" y="57" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">240</text>
+<path d="M48 28V272.7H386" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="48.0,61.2 69.1,52.0 90.2,70.4 111.4,55.7 132.5,125.6 153.6,171.6 174.8,199.1 195.9,189.9 217.0,125.6 238.1,66.7 259.2,52.0 280.4,79.6 301.5,162.4 322.6,195.4 343.8,180.7 364.9,98.0 386.0,55.7" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M48 199.1H386" fill="none" stroke="#FF5A1F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="388" y="294.662" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">時間(試合の流れ)→</text>
+<path d="M12 320.662H48" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="58" y="326.662" font-size="16" font-weight="700" fill="#17181C">上限なし:160〜240 で上下</text>
+<path d="M12 348.662H48" fill="none" stroke="#FF5A1F" stroke-width="4" stroke-linejoin="round"/>
+<text x="58" y="354.662" font-size="16" font-weight="700" fill="#C23A06">上限 160:ほぼ一定</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 583" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="28" font-size="20" font-weight="900" fill="#17181C">ふつうの表示</text>
+<rect x="12" y="42" width="112" height="62" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<rect x="15" y="45" width="106" height="56" rx="3" fill="#17181C" opacity="0.85"/>
+<text x="68" y="125" font-size="15" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム1</text>
+<rect x="124" y="42" width="112" height="62" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<rect x="127" y="45" width="106" height="56" rx="3" fill="#17181C" opacity="0.85"/>
+<text x="180" y="125" font-size="15" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム2</text>
+<rect x="236" y="42" width="112" height="62" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<rect x="239" y="45" width="106" height="56" rx="3" fill="#17181C" opacity="0.85"/>
+<text x="292" y="125" font-size="15" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム3</text>
+<path d="M12 142H346M338 135L346 142L338 149" fill="none" stroke="#6F717A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="354" y="147" font-size="15" font-weight="700" fill="#6F717A">時間</text>
+<text x="60" y="214" font-size="16" font-weight="700" fill="#6F717A">目で追うと…</text>
+<rect x="180" y="160" width="207" height="100" rx="8" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2"/>
+<g opacity="0.12"><circle cx="262" cy="184" r="13" fill="#17181C"/><rect x="246" y="200" width="32" height="45" rx="8" fill="#17181C"/></g>
+<g opacity="0.2"><circle cx="273" cy="184" r="13" fill="#17181C"/><rect x="257" y="200" width="32" height="45" rx="8" fill="#17181C"/></g>
+<g opacity="0.3"><circle cx="284" cy="184" r="13" fill="#17181C"/><rect x="268" y="200" width="32" height="45" rx="8" fill="#17181C"/></g>
+<g opacity="0.45"><circle cx="296" cy="184" r="13" fill="#17181C"/><rect x="280" y="200" width="32" height="45" rx="8" fill="#17181C"/></g>
+<g opacity="1"><circle cx="300" cy="184" r="13" fill="#17181C"/><rect x="284" y="200" width="32" height="45" rx="8" fill="#17181C"/></g>
+<text x="12" y="288" font-size="17" font-weight="700" fill="#17181C">1フレームの間ずっと光る → 像がにじむ</text>
+<text x="12" y="342" font-size="20" font-weight="900" fill="#17181C">残像低減</text>
+<rect x="12" y="356" width="112" height="62" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<rect x="92.8889" y="356" width="28" height="62" rx="3" fill="#FF5A1F"/>
+<text x="68" y="439" font-size="15" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム1</text>
+<rect x="124" y="356" width="112" height="62" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<rect x="204.889" y="356" width="28" height="62" rx="3" fill="#FF5A1F"/>
+<text x="180" y="439" font-size="15" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム2</text>
+<rect x="236" y="356" width="112" height="62" rx="4" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<rect x="316.889" y="356" width="28" height="62" rx="3" fill="#FF5A1F"/>
+<text x="292" y="439" font-size="15" font-weight="700" fill="#6F717A" text-anchor="middle">フレーム3</text>
+<path d="M12 456H346M338 449L346 456L338 463" fill="none" stroke="#6F717A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="354" y="461" font-size="15" font-weight="700" fill="#6F717A">時間</text>
+<text x="60" y="528" font-size="16" font-weight="700" fill="#6F717A">目で追うと…</text>
+<rect x="180" y="474" width="207" height="100" rx="8" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2"/>
+<g opacity="1"><circle cx="300" cy="498" r="13" fill="#FF5A1F"/><rect x="284" y="514" width="32" height="45" rx="8" fill="#FF5A1F"/></g>
+</svg>

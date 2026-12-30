@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 404" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="104" y="28" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">EA app</text>
+<rect x="13" y="42" width="182" height="66" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="25" y="81" font-size="18" font-weight="900" fill="#6F717A">1</text>
+<text x="47" y="81" font-size="16" font-weight="700" fill="#17181C">ライブラリを開く</text>
+<path d="M104 110 V132 M98 125 L104 132 L110 125" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="136" width="182" height="66" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="25" y="175" font-size="18" font-weight="900" fill="#6F717A">2</text>
+<text x="47" y="164" font-size="16" font-weight="700" fill="#17181C">「…」→</text>
+<text x="47" y="187" font-size="16" font-weight="700" fill="#17181C">プロパティを表示</text>
+<path d="M104 204 V226 M98 219 L104 226 L110 219" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="230" width="182" height="66" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="25" y="269" font-size="18" font-weight="900" fill="#6F717A">3</text>
+<text x="47" y="258" font-size="16" font-weight="700" fill="#17181C">詳細な</text>
+<text x="47" y="281" font-size="16" font-weight="700" fill="#17181C">起動オプション</text>
+<path d="M104 298 V328 M98 321 L104 328 L110 321" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="296" y="28" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">Steam</text>
+<rect x="205" y="42" width="182" height="66" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="217" y="81" font-size="18" font-weight="900" fill="#6F717A">1</text>
+<text x="239" y="81" font-size="16" font-weight="700" fill="#17181C">ライブラリを開く</text>
+<path d="M296 110 V132 M290 125 L296 132 L302 125" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="205" y="136" width="182" height="66" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="217" y="175" font-size="18" font-weight="900" fill="#6F717A">2</text>
+<text x="239" y="164" font-size="16" font-weight="700" fill="#17181C">右クリック →</text>
+<text x="239" y="187" font-size="16" font-weight="700" fill="#17181C">プロパティ</text>
+<path d="M296 204 V226 M290 219 L296 226 L302 219" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="205" y="230" width="182" height="66" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="217" y="269" font-size="18" font-weight="900" fill="#6F717A">3</text>
+<text x="239" y="258" font-size="16" font-weight="700" fill="#17181C">一般 →</text>
+<text x="239" y="281" font-size="16" font-weight="700" fill="#17181C">起動オプション</text>
+<path d="M296 298 V328 M290 321 L296 328 L302 321" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="14" y="331" width="372" height="62" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="4"/>
+<text x="200" y="371" font-size="24" font-weight="900" fill="#C23A06" text-anchor="middle" font-family="monospace">+fps_max 160</text>
+</svg>

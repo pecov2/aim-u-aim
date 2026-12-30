@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 622" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="44" y="10" width="344" height="66" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="62" y="50" font-size="19" font-weight="700" fill="#17181C">1 書き出す</text>
+<text x="222" y="38" font-size="16" font-weight="400" fill="#6F717A">Export で</text>
+<text x="222" y="61" font-size="16" font-weight="400" fill="#6F717A">.nip に保存</text>
+<path d="M216 80 V104 M209 96 L216 104 L223 96" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="44" y="108" width="344" height="66" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="62" y="148" font-size="19" font-weight="700" fill="#17181C">2 1項目だけ</text>
+<text x="222" y="136" font-size="16" font-weight="400" fill="#6F717A">ゲーム別の</text>
+<text x="222" y="159" font-size="16" font-weight="400" fill="#6F717A">プロファイルで変更</text>
+<path d="M216 178 V202 M209 194 L216 202 L223 194" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="44" y="206" width="344" height="66" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="62" y="246" font-size="19" font-weight="700" fill="#17181C">3 適用</text>
+<text x="222" y="234" font-size="16" font-weight="400" fill="#6F717A">Apply Changes</text>
+<text x="222" y="257" font-size="16" font-weight="400" fill="#6F717A">→ ゲーム再起動</text>
+<path d="M216 276 V300 M209 292 L216 300 L223 292" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="44" y="304" width="344" height="66" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="62" y="344" font-size="19" font-weight="700" fill="#17181C">4 測る</text>
+<text x="222" y="332" font-size="16" font-weight="400" fill="#6F717A">同じ場面で</text>
+<text x="222" y="355" font-size="16" font-weight="400" fill="#6F717A">平均・最低 fps</text>
+<path d="M216 374 V398 M209 390 L216 398 L223 390" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="44" y="402" width="344" height="176" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<text x="60" y="434" font-size="18" font-weight="700" fill="#17181C">差が出た → 残す</text>
+<text x="60" y="458" font-size="16" font-weight="400" fill="#6F717A">何を変えたかメモし、</text>
+<text x="60" y="480" font-size="16" font-weight="400" fill="#6F717A">もう一度書き出す</text>
+<text x="60" y="516" font-size="18" font-weight="700" fill="#17181C">差が出ない → 戻す</text>
+<text x="60" y="540" font-size="16" font-weight="400" fill="#6F717A">Restore で初期値、</text>
+<text x="60" y="562" font-size="16" font-weight="400" fill="#6F717A">または .nip を Import</text>
+<path d="M44 604 H28 Q20 604 20 596 V51 Q20 43 28 43 H37" fill="none" stroke="#6F717A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
+<path d="M31 36 L39 43 L31 50" fill="none" stroke="#6F717A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52" y="609" font-size="16" font-weight="400" fill="#6F717A">次の項目を試すときも 1 から</text>
+</svg>

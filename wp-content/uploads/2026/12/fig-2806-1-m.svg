@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 608" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="13" y="9" width="374" height="88" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="35" font-size="16" font-weight="400" fill="#6F717A" text-anchor="middle">2026年10月</text>
+<text x="200" y="60" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">プレビュー更新</text>
+<text x="200" y="84" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">KB5127936</text>
+<path d="M200 101V121M193 113L200 121L207 113" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="127" width="374" height="88" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="153" font-size="16" font-weight="400" fill="#6F717A" text-anchor="middle">2026年12月8日</text>
+<text x="200" y="178" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">セキュリティ更新</text>
+<text x="200" y="202" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">KB5135566</text>
+<path d="M200 219V239M193 231L200 239L207 231" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="245" width="374" height="66" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="200" y="274" font-size="19" font-weight="900" fill="#C23A06" text-anchor="middle">99%で失敗</text>
+<text x="200" y="298" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">0x800f081f</text>
+<path d="M200 316V336M193 328L200 336L207 328" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="342" width="374" height="88" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="368" font-size="16" font-weight="400" fill="#6F717A" text-anchor="middle">直し方1</text>
+<text x="200" y="393" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">Windows Update の自動修復</text>
+<text x="200" y="417" font-size="16" font-weight="400" fill="#6F717A" text-anchor="middle">つないだまま更新をチェック</text>
+<path d="M200 434V462M193 454L200 462L207 454" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="214" y="454" font-size="16" font-weight="400" fill="#6F717A">直らない</text>
+<rect x="13" y="468" width="374" height="66" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="494" font-size="16" font-weight="400" fill="#6F717A" text-anchor="middle">直し方2</text>
+<text x="200" y="519" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">回復から Windows を入れ直す</text>
+<rect x="12" y="552" width="376" height="48" rx="10" fill="#F4F2EE"/>
+<text x="200" y="582" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">どちらもアプリ・ファイル・設定は残る</text>
+</svg>

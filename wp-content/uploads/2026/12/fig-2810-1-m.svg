@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="12" y="8" width="376" height="136" rx="12" fill="#F4F2EE"/>
+<text x="26" y="38" font-size="18" font-weight="700" fill="#17181C">オフ</text>
+<path d="M24 80H376" fill="none" stroke="#CFCBC2" stroke-width="3" stroke-linejoin="round"/>
+<path d="M62.1 80H76.3" fill="none" stroke="#17181C" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76.3 52V98" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="62.1" cy="80" r="5.5" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<path d="M104.9 80H147.7" fill="none" stroke="#17181C" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147.7 52V98" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="104.9" cy="80" r="5.5" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<path d="M192.9 80H219.0" fill="none" stroke="#17181C" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M219.0 52V98" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="192.9" cy="80" r="5.5" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<path d="M242.8 80H290.4" fill="none" stroke="#17181C" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290.4 52V98" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="242.8" cy="80" r="5.5" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<path d="M352.2 80H361.7" fill="none" stroke="#17181C" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M361.7 52V98" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="352.2" cy="80" r="5.5" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="26" y="126" font-size="15" font-weight="400" fill="#17181C">太い線 = データの古さ。報告ごとにばらつく</text>
+<rect x="12" y="156" width="376" height="136" rx="12" fill="#F4F2EE"/>
+<text x="26" y="186" font-size="18" font-weight="700" fill="#17181C">オン</text>
+<path d="M24 228H376" fill="none" stroke="#CFCBC2" stroke-width="3" stroke-linejoin="round"/>
+<path d="M57.3 228H76.3" fill="none" stroke="#FF5A1F" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76.3 200V246" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="57.3" cy="228" r="5.5" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<path d="M128.6 228H147.7" fill="none" stroke="#FF5A1F" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147.7 200V246" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="128.6" cy="228" r="5.5" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<path d="M200.0 228H219.0" fill="none" stroke="#FF5A1F" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M219.0 200V246" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200.0" cy="228" r="5.5" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<path d="M271.4 228H290.4" fill="none" stroke="#FF5A1F" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290.4 200V246" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="271.4" cy="228" r="5.5" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<path d="M342.7 228H361.7" fill="none" stroke="#FF5A1F" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M361.7 200V246" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="342.7" cy="228" r="5.5" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="26" y="274" font-size="15" font-weight="700" fill="#C23A06">古さがそろう。そのぶん少し遅れる</text>
+<path d="M20 308V332" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<text x="30" y="326" font-size="15" font-weight="400" fill="#17181C">PC が聞く(報告)</text>
+<circle cx="202" cy="320" r="5.5" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="215" y="326" font-size="15" font-weight="400" fill="#17181C">センサーの読み取り</text>
+</svg>

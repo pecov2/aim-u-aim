@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 526" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="24" font-size="15" font-weight="400" fill="#6F717A">リソースモニター「メモリ」タブの</text>
+<text x="12" y="46" font-size="15" font-weight="400" fill="#6F717A">「物理メモリ」の帯(例)</text>
+<text x="183.898" y="78" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">変更済み</text>
+<path d="M183.898 85 V94" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="12" y="96" width="156.667" height="60" rx="0" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="90.3333" y="132" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">使用中</text>
+<rect x="168.667" y="96" width="30.463" height="60" rx="0" fill="#CFCBC2" stroke="#17181C" stroke-width="2"/>
+<rect x="199.13" y="96" width="143.611" height="60" rx="0" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="270.935" y="132" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">スタンバイ</text>
+<rect x="342.741" y="96" width="45.2593" height="60" rx="0" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="365.37" y="132" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">空き</text>
+<path d="M199.1 168 V182 H388 V168" fill="none" stroke="#FF5A1F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="388" y="209" font-size="18" font-weight="700" fill="#C23A06" text-anchor="end">利用可能 = スタンバイ + 空き</text>
+<text x="388" y="232" font-size="15" font-weight="400" fill="#6F717A" text-anchor="end">必要になれば、スタンバイはすぐ明け渡される</text>
+<path d="M168.7 250 V264 H342.7 V250" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="388" y="290" font-size="17" font-weight="700" fill="#17181C" text-anchor="end">キャッシュ済み = 変更済み + スタンバイ</text>
+<rect x="13" y="314" width="18" height="18" rx="4" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="40" y="329" font-size="16" font-weight="700" fill="#17181C">使用中</text>
+<text x="132" y="329" font-size="16" font-weight="400" fill="#6F717A">アプリ・ドライバー・OS が使用中</text>
+<rect x="13" y="344" width="18" height="18" rx="4" fill="#CFCBC2" stroke="#17181C" stroke-width="2"/>
+<text x="40" y="359" font-size="16" font-weight="700" fill="#17181C">変更済み</text>
+<text x="132" y="359" font-size="16" font-weight="400" fill="#6F717A">書き戻し待ち</text>
+<rect x="13" y="374" width="18" height="18" rx="4" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="40" y="389" font-size="16" font-weight="700" fill="#17181C">スタンバイ</text>
+<text x="132" y="389" font-size="16" font-weight="400" fill="#6F717A">今は使っていないキャッシュ</text>
+<rect x="13" y="404" width="18" height="18" rx="4" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="40" y="419" font-size="16" font-weight="700" fill="#17181C">空き</text>
+<text x="132" y="419" font-size="16" font-weight="400" fill="#6F717A">何も入っていない</text>
+<rect x="12" y="444" width="376" height="72" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<text x="26" y="474" font-size="17" font-weight="700" fill="#17181C">見るべきは「空き」ではなく</text>
+<text x="26" y="500" font-size="17" font-weight="700" fill="#17181C">「利用可能」と「コミット済み」</text>
+</svg>

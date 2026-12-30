@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 272" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="190.841" y="26" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">次のパッチ(例: 10日後)</text>
+<rect x="13" y="56" width="177.841" height="44" rx="8" fill="#FF5A1F"/>
+<text x="101.921" y="84" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">見られる</text>
+<rect x="190.841" y="56" width="196.159" height="44" rx="8" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<text x="288.921" y="84" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">互換性がなく見られない</text>
+<path d="M12 122 H388" fill="none" stroke="#CFCBC2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M13 112 V132 M387 112 V132" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190.8 38 V132" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
+<text x="12" y="156" font-size="16" font-weight="700" fill="#17181C">試合の日</text>
+<text x="388" y="156" font-size="16" font-weight="700" fill="#17181C" text-anchor="end">21日後</text>
+<rect x="13" y="178" width="374" height="84" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="27" y="212" font-size="16.5" font-weight="700" fill="#17181C">パッチが来なくても、21日たつと削除される</text>
+<text x="27" y="242" font-size="16" font-weight="400" fill="#6F717A">見直したい試合は、次のパッチの前に見る</text>
+</svg>

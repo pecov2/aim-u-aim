@@ -648,13 +648,7 @@ header nav .nav-lag{color:var(--ac)}
 .fig-hint{display:none}
 @media (max-width:760px){
   .fig{margin-left:-24px;margin-right:-24px}
-  .fig img{border-radius:0;cursor:zoom-in}
   .fig-hint{display:block;text-align:center;font-size:.76rem;color:var(--mute);margin-top:6px;line-height:1.4}
-  .figbox{position:fixed;inset:0;z-index:300;display:flex;overflow:auto;background:#F4F2EE;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
-  .figbox img{flex:none;width:900px;max-width:none;height:auto;margin:auto;padding:56px 16px;box-sizing:content-box;background:#FFFFFF;border-radius:0;background-clip:content-box}
-  .figbox-x{position:fixed;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:50%;background:#17181C;color:#FFFFFF;font-size:26px;line-height:44px;cursor:pointer}
-  .figbox-hint{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);margin:0;padding:8px 14px;border-radius:999px;background:#17181C;color:#FFFFFF;font-size:.8rem;white-space:nowrap;transition:opacity .4s}
-  .figbox-hint.off{opacity:0}
 }
 
 /* ---------- home: hero ---------- */

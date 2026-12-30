@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 498" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="26" font-size="19" font-weight="700" fill="#17181C">制限なし</text>
+<rect x="12" y="38" width="247.086" height="54" rx="0" fill="#CFCBC2" stroke="#17181C" stroke-width="2"/>
+<text x="135.543" y="71" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">アップデート</text>
+<rect x="259.086" y="38" width="102.057" height="54" rx="0" fill="#E7E3DB" stroke="#17181C" stroke-width="2"/>
+<text x="310.114" y="71" font-size="15" font-weight="700" fill="#17181C" text-anchor="middle">クラウド同期</text>
+<rect x="361.143" y="38" width="26.8571" height="54" rx="0" fill="#FF5A1F" stroke="#17181C" stroke-width="2"/>
+<text x="388" y="113" font-size="16" font-weight="700" fill="#17181C" text-anchor="end">ゲーム</text>
+<text x="12" y="140" font-size="16" font-weight="400" fill="#6F717A">上限まで埋まり、ゲームの通信が順番待ちに</text>
+<text x="12" y="163" font-size="16" font-weight="400" fill="#6F717A">→ Ping が跳ねる</text>
+<text x="12" y="210" font-size="19" font-weight="700" fill="#17181C">NetLimiter</text>
+<text x="124" y="210" font-size="16" font-weight="400" fill="#6F717A">優先度・制限あり</text>
+<rect x="12" y="222" width="139.657" height="54" rx="0" fill="#CFCBC2" stroke="#17181C" stroke-width="2"/>
+<text x="81.8286" y="255" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">アップデート</text>
+<rect x="151.657" y="222" width="59.0857" height="54" rx="0" fill="#E7E3DB" stroke="#17181C" stroke-width="2"/>
+<text x="181.2" y="255" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">同期</text>
+<rect x="210.743" y="222" width="26.8571" height="54" rx="0" fill="#FF5A1F" stroke="#17181C" stroke-width="2"/>
+<rect x="237.6" y="222" width="150.4" height="54" rx="0" fill="#FFFFFF" stroke="#17181C" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="312.8" y="255" font-size="17" font-weight="700" fill="#6F717A" text-anchor="middle">空き</text>
+<text x="224.171" y="297" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">ゲーム</text>
+<text x="12" y="324" font-size="16" font-weight="400" fill="#6F717A">余裕が残るので、ゲームの通信が待たされにくい</text>
+<path d="M12 350 H388 M12 343 V357 M388 343 V357" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="12" y="376" font-size="14" font-weight="400" fill="#6F717A">0</text>
+<text x="150" y="376" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">割合はイメージ</text>
+<text x="388" y="376" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">回線の上限(帯域)</text>
+<rect x="12" y="394" width="376" height="96" rx="10" fill="#F4F2EE"/>
+<text x="26" y="422" font-size="16" font-weight="700" fill="#17181C">抑えられるのは NetLimiter を入れた</text>
+<text x="26" y="446" font-size="16" font-weight="700" fill="#17181C">PC の通信だけ</text>
+<text x="26" y="470" font-size="16" font-weight="700" fill="#17181C">(家族のスマホやゲーム機は対象外)</text>
+</svg>

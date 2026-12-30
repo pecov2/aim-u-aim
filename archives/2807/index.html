@@ -22,8 +22,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=838b165f">
-<link rel="stylesheet" href="/assets/ui.css?v=d2945feb">
+<link rel="stylesheet" href="/assets/style.css?v=99123e57">
+<link rel="stylesheet" href="/assets/ui.css?v=f5d0ef35">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "足音の方向がわかりにくい原因は音の二重処理｜HRTFと空間サウンドの正しい組み合わせ", "description": "FPSで足音の方向がつかみにくいときは、ゲームのHRTFとWindowsの空間サウンド、ヘッドセットのサラウンドが重なっていないかを確かめます。VALORANTとフォートナイトの設定と、正しい組み合わせ、聞き比べ方を解説します。", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2807/"}</script>
@@ -34,13 +34,13 @@
 <a class="skip" href="#main">本文へスキップ</a><header class="site google-anno-skip"><i class="rp" aria-hidden="true"></i><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
   <nav id="gnav" aria-label="メイン">
-    <button class="nv-find" type="button" data-find><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>記事・ツール・製品を探す</span></button>
-    <a class="nv-tr" href="/trouble/">困りごと</a>
-    <div class="nv-g is-here"><button type="button" aria-expanded="false" aria-controls="nv-art">記事<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <div class="nv-p" id="nv-art"><p class="nv-t">記事</p><div class="nv-sec"><a href="/pc/" data-sec="pc"><b>PC設定</b><small>Windows・グラボ・パーツ</small></a><a href="/fps/" data-sec="fps" aria-current="page"><b>ゲーム・上達</b><small>ゲーム別・感度・上達・用語</small></a><a href="/network/" data-sec="network"><b>回線</b><small>Ping・ラグ・Wi-Fi</small></a><a href="/device/" data-sec="device"><b>デバイス</b><small>マウス・モニター・音</small></a></div><div class="nv-row"><a href="/archives/">すべての記事</a><a href="/topics/">話題・ゲームから探す</a><a href="/saved/">あとで読む・履歴</a></div></div></div>
-    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-tl">ツール<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <div class="nv-p nv-p-t" id="nv-tl"><p class="nv-t">無料ツール</p><div class="nv-cols"><div class="nv-c"><p>調べる・測る</p><a href="/app/mouse/">マウス診断</a><a href="/app/keyboard/">キーボード診断</a><a href="/app/monitor/">モニター診断</a><a href="/app/hz/">Hzの見え方</a></div><div class="nv-c"><p>感度・エイム・PCの計算</p><a href="/app/aim-turn/">振り向き計算・感度変換</a><a href="/app/aim-test/">エイムテスト</a><a href="/app/pc/">CPU・GPU相性チェック</a></div><div class="nv-c"><p>選ぶ・比べる</p><a href="/app/mouse-compare/">マウス比較</a><a href="/app/keyboard-compare/">キーボード比較</a><a href="/app/monitor-compare/">モニター比較</a><a href="/app/headset-compare/">ヘッドセット比較</a><a href="/app/pad/">マウスパッド比較</a><a href="/app/mixamp-compare/">ミックスアンプ比較</a></div></div><div class="nv-row"><a href="/app/">ツール一覧(選び方つき)</a></div></div></div>
-    <a href="/aim/">PC設定大全</a><a href="/games/">ゲーム図鑑</a><a href="/archives/2776/">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策<small>PR</small></a>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-tr">困りごと<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-1" id="nv-tr"><div class="nv-l"><a href="/trouble/ping/"><b>Pingが高い・ラグい</b></a><a href="/trouble/fps/"><b>fpsが出ない・カクつく</b></a><a href="/trouble/delay/"><b>撃ち負ける・操作が遅れる</b></a><a href="/trouble/aim/"><b>感度を決めたい・エイムが合わない</b></a><a href="/trouble/broken/"><b>マウスやキーボードの調子が悪い</b></a><a href="/trouble/buy/"><b>デバイスを買いたい・選びたい</b></a><a href="/trouble/sound/"><b>足音の方向がわからない</b></a><a href="/trouble/crash/"><b>PCが固まる・映らない・起動しない</b></a><a href="/trouble/start/"><b>これからPCでFPSを始める</b></a></div><div class="nv-row"><a href="/trouble/">困りごとの一覧</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-gm">ゲーム別<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-gm"><div class="nv-l"><a href="/games/valorant/"><b>VALORANT</b></a><a href="/games/apex-legends/"><b>Apex Legends</b></a><a href="/games/counter-strike-2/"><b>CS2</b></a><a href="/games/overwatch/"><b>オーバーウォッチ</b></a><a href="/games/fortnite/"><b>フォートナイト</b></a><a href="/games/marvel-rivals/"><b>マーベル・ライバルズ</b></a><a href="/games/escape-from-tarkov/"><b>タルコフ</b></a><a href="/games/battlefield-6/"><b>バトルフィールド 6</b></a><a href="/games/arc-raiders/"><b>ARC Raiders</b></a><a href="/games/the-finals/"><b>THE FINALS</b></a><a href="/games/efootball/"><b>イーフト</b></a></div><div class="nv-row"><a href="/games/">すべてのゲーム(図鑑)</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-pk">選ぶ<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-pk"><div class="nv-l"><a href="/app/mouse-compare/"><b>マウス比較</b><small>手の大きさに合うマウスを約220機種から探す</small></a><a href="/app/keyboard-compare/"><b>キーボード比較</b><small>ラピトリ・横幅・配列で、合う1台を探す</small></a><a href="/app/monitor-compare/"><b>モニター比較</b><small>敵の見え方と Hz で、約300機種から選ぶ</small></a><a href="/app/headset-compare/"><b>ヘッドセット比較</b><small>使う機械につながるヘッドセットだけを残す</small></a><a href="/app/pad/"><b>マウスパッド比較</b><small>自分に合う滑りと止めのパッドを診断</small></a><a href="/app/mixamp-compare/"><b>ミックスアンプ比較</b><small>つなぎ方を配線図で。要らない場合も分かる</small></a><a href="/app/pc/"><b>グラボ・CPU</b><small>組み合わせと、出る fps の目安</small></a></div><div class="nv-row"><a href="/device/">デバイスの記事</a><a href="/app/">無料ツール一覧</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-ts">測る・計算<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-ts"><div class="nv-l"><a href="/app/mouse/"><b>マウス診断</b><small>二重クリック・ポーリングレート・DPI の異常を診断</small></a><a href="/app/keyboard/"><b>キーボード診断</b><small>同時押し・チャタリング・入力をテスト</small></a><a href="/app/monitor/"><b>モニター診断</b><small>Hz・フレーム落ち・残像をチェック</small></a><a href="/app/hz/"><b>Hzの見え方</b><small>60Hz と 240Hz の違いを目で見る</small></a><a href="/app/aim-turn/"><b>振り向き計算・感度変換</b><small>ゲームが変わっても同じ振り向きにする</small></a><a href="/app/aim-test/"><b>エイムテスト</b><small>ゲームと同じ感度で、エイムを6種目測定</small></a><a href="/app/pc/"><b>CPU・GPU相性チェック</b><small>CPU と GPU の相性・ボトルネックを確認</small></a></div><div class="nv-row"><a href="/archives/2776/">AIM TUNER(Windows用ソフト)</a><a href="/app/">無料ツール一覧</a></div></div></div>
+    <div class="nv-g is-here"><button type="button" aria-expanded="false" aria-controls="nv-ar">記事<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-ar"><div class="nv-l"><a href="/pc/"><b>PC設定</b><small>Windows・グラボ・パーツ</small></a><a href="/fps/" aria-current="page"><b>ゲーム・上達</b><small>ゲーム別・感度・上達・用語</small></a><a href="/network/"><b>回線</b><small>Ping・ラグ・Wi-Fi</small></a><a href="/device/"><b>デバイス</b><small>マウス・モニター・音</small></a></div><div class="nv-row"><a href="/archives/">すべての記事</a><a href="/aim/">PC設定大全(効果と安全さで選ぶ図鑑)</a><a href="/topics/">話題の索引</a><a href="/saved/">あとで読む・履歴</a></div></div></div>
+    <a class="nv-x" href="/archives/2776/">AIM TUNER</a><a href="/lag/" class="nv-x nav-lag">ラグ対策<small>PR</small></a>
+    <a class="nv-sv" href="/saved/">あとで読む・履歴</a>
   </nav>
   <button class="find-btn" type="button" data-find aria-label="サイトの中を探す" aria-keyshortcuts="/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>探す</span><kbd aria-hidden="true">/</kbd></button>
   <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
@@ -48,23 +48,23 @@
 <main id="main">
 <div class="in p-layout"><article class="post p-col">
 <div class="p-head">
-  <nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><a href="/archives/">記事</a><span>›</span><a href="/fps/">ゲーム・上達</a></nav>
-  <h1><span class="tseg">足音の方向がわかりにくい原因は音の二重処理｜</span><span class="tseg">HRTFと空間サウンドの正しい組み合わせ</span></h1>
-  <div class="p-meta"><a class="lbl-a" href="/fps/"><span class="lbl" data-sec="fps">ゲーム・上達</span></a><span>公開 <time datetime="2026-12-26">2026.12.26</time></span><span class="rt">約9分で読めます</span><button class="sv-b" type="button" data-save="2807" aria-pressed="false" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 4h11v16l-5.5-4-5.5 4z"/></svg><span>あとで読む</span></button></div>
+  <a class="skip-l sk-toc" href="#sbtoc">目次へ移動</a><nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><a href="/archives/">記事</a><span>›</span><a href="/fps/">ゲーム・上達</a></nav>
+  <h1><span class="tseg">足音の方向がわかりにくい原因は音の二重処理⁠｜</span><span class="tseg">HRTFと空間サウンドの正しい組み合わせ</span></h1>
+  <div class="p-meta"><span class="d0">公開 <time datetime="2026-12-26">2026.12.26</time></span><span class="rt">約9分で読めます</span><button class="sv-b" type="button" data-save="2807" aria-pressed="false" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 4h11v16l-5.5-4-5.5 4z"/></svg><span>あとで読む</span></button></div>
 </div>
 <div class="p-wrap"><div class="p-main">
-<figure class="p-eye cov cv0 cp0" data-sec="fps" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6v30M50 64v30M6 50h30M64 50h30M8 22V8h14M78 8h14v14M92 78v14H78M22 92H8V78"/><circle class="f" cx="50" cy="50" r="3.5"/></svg><span class="cov-k">GAME</span><span class="cov-no">No.2807</span><span class="cov-t" lang="ja">音は1回だけ</span></span></figure><p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p>
+<section class="ans" aria-label="結論"><p class="ans-k">結論</p><p class="ans-p">足音の方向がつかみにくいときに最初に確かめたいのは、<strong>立体音響の処理が2回以上かかっていないか</strong>です。ゲームの HRTF(立体音響の設定)、Windows の空間サウンド、ヘッドセットのソフトのバーチャルサラウンド。この3つのうち、使うのは1つだけにします。</p><ul class="ans-l google-anno-skip"><li><a href="#h-da6d32"><small>やること</small><b>ゲーム内の設定を確かめる</b><i aria-hidden="true">↓</i></a></li><li><a href="#h-34b440"><small>確かめる</small><b>効果の確かめ方</b><i aria-hidden="true">↓</i></a></li><li><a href="#h-c82b12"><small>元に戻す</small><b>うまくいかないとき・元に戻す方法</b><i aria-hidden="true">↓</i></a></li><li><a class="ans-t" href="/app/headset-compare/"><small>無料ツール</small><b>ヘッドセット比較</b><i aria-hidden="true">→</i></a></li></ul></section><p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p>
 <div class="prose">
-<p>結論から言うと、足音の方向がつかみにくいときに最初に確かめたいのは、<strong>立体音響の処理が2回以上かかっていないか</strong>です。ゲームの HRTF(立体音響の設定)、Windows の空間サウンド、ヘッドセットのソフトのバーチャルサラウンド。この3つのうち、使うのは1つだけにします。</p>
+
 <p>VALORANT の公式パッチノートでも、ゲーム内の HRTF とほかのサラウンド化ソフトを同時に使うことは「二重の処理になる」としておすすめしていません。この記事では、二重処理が起きる仕組み、VALORANT・フォートナイト・Windows での設定の場所、正しい組み合わせの決め方と、聞き比べの手順を説明します。</p>
 <p>年末年始に新しいヘッドセットや PC を使い始めると、付属ソフトのサラウンドが最初からオンになっていることがあります。音の設定をまとめて見直すよい機会です。</p>
-<details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-aaf08e">なぜ「1回だけ」がよいのか</a></li><li class="toc-3"><a href="#h-68526b">HRTF でも、すべての音が立体になるわけではない</a></li><li class="toc-2"><a href="#h-da6d32">ゲーム内の設定を確かめる</a></li><li class="toc-3"><a href="#h-b2a173">VALORANT</a></li><li class="toc-3"><a href="#h-c94862">フォートナイト</a></li><li class="toc-3"><a href="#h-2a9a35">ほかのゲーム</a></li><li class="toc-2"><a href="#h-292285">Windows とヘッドセットのサラウンドを止める</a></li><li class="toc-3"><a href="#h-8af31f">Windows の空間サウンド</a></li><li class="toc-3"><a href="#h-1cc308">ヘッドセットの専用ソフト</a></li><li class="toc-2"><a href="#h-eb1791">どれを使うかの決め方</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-aaf08e">なぜ「1回だけ」がよいのか</h2>
+<details class="toc"><summary>目次<small>7章</small></summary><ol><li class="toc-2"><a href="#h-aaf08e">なぜ「1回だけ」がよいのか</a></li><li class="toc-3"><a href="#h-68526b">HRTF でも、すべての音が立体になるわけではない</a></li><li class="toc-2"><a href="#h-da6d32">ゲーム内の設定を確かめる</a></li><li class="toc-3"><a href="#h-b2a173">VALORANT</a></li><li class="toc-3"><a href="#h-c94862">フォートナイト</a></li><li class="toc-3"><a href="#h-2a9a35">ほかのゲーム</a></li><li class="toc-2"><a href="#h-292285">Windows とヘッドセットのサラウンドを止める</a></li><li class="toc-3"><a href="#h-8af31f">Windows の空間サウンド</a></li><li class="toc-3"><a href="#h-1cc308">ヘッドセットの専用ソフト</a></li><li class="toc-2"><a href="#h-eb1791">どれを使うかの決め方</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-aaf08e">なぜ「1回だけ」がよいのか</h2>
 <p>人は、左右の耳に届く音のわずかな時間差や、頭や耳の形で変わる音色の違いから、音の方向を聞き分けています。HRTF(頭部伝達関数)は、この変化を計算でまねして、ヘッドホンの2つのスピーカーだけで前後や上下の感じを作る仕組みです。</p>
 <p>問題は、この処理を重ねたときです。ゲームが HRTF で「右後ろの音」として作ったステレオの音に、Windows やヘッドセットのソフトがもう一度サラウンドの処理をかけると、方向の手がかりがさらに加工されます。音が広がったように聞こえても、方向はかえってぼやけることがあります。</p>
-<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2807-1.svg"><svg role="img" aria-label="音の二重処理と1回だけの処理を比べた図。上の段はゲームのHRTF、Windowsの空間サウンド、ヘッドセットのサラウンドが重なって方向がぼやける。下の段はゲームのHRTFだけを使い、Windowsとヘッドセットはステレオのまま通す" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 音の通り道と立体音響の処理</small><b>立体音響の処理は1か所だけ</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2807-1.svg"><svg role="img" aria-label="音の二重処理と1回だけの処理を比べた図。上の段はゲームのHRTF、Windowsの空間サウンド、ヘッドセットのサラウンドが重なって方向がぼやける。下の段はゲームのHRTFだけを使い、Windowsとヘッドセットはステレオのまま通す" xmlns="http://www.w3.org/2000/svg" viewBox="38 102 884 432" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
 <rect x="0" y="0" width="960" height="600" fill="#FFFFFF"/>
-<text x="48" y="40" font-size="16" fill="#6F717A">FIG.01 — 音の通り道と立体音響の処理</text>
-<text x="48" y="90" font-size="34" font-weight="900" fill="#17181C">立体音響の処理は1か所だけ</text>
+
+
 
 <text x="48" y="146" font-size="26" font-weight="700" fill="#FF5A1F">×  重なっている</text>
 <rect x="48" y="166" width="230" height="110" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="3"/>
@@ -97,8 +97,36 @@
 <rect x="616" y="414" width="296" height="110" rx="12" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="3"/>
 <text x="764" y="458" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">ヘッドセット</text>
 <text x="764" y="498" font-size="22" fill="#6F717A" text-anchor="middle">ステレオ</text>
-<text x="48" y="566" font-size="22" fill="#6F717A">ゲームが作った方向の情報が、そのまま耳に届く</text>
-</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+
+</svg></div><div class="fig-s fig-m"><svg role="img" aria-label="音の二重処理と1回だけの処理を比べた図。上の段はゲームのHRTF、Windowsの空間サウンド、ヘッドセットのサラウンドが重なって方向がぼやける。下の段はゲームのHRTFだけを使い、Windowsとヘッドセットはステレオのまま通す" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="28" font-size="19" font-weight="700" fill="#C23A06">×  重なっている</text>
+<rect x="13" y="42" width="374" height="54" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="30" y="76" font-size="18" font-weight="700" fill="#17181C">ゲーム</text>
+<text x="370" y="75" font-size="17" font-weight="700" fill="#17181C" text-anchor="end">HRTF オン</text>
+<path d="M200 99 V121 M193 113 L200 121 L207 113" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="126" width="374" height="54" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="30" y="160" font-size="18" font-weight="700" fill="#17181C">Windows</text>
+<text x="370" y="159" font-size="17" font-weight="700" fill="#17181C" text-anchor="end">空間サウンド オン</text>
+<path d="M200 183 V205 M193 197 L200 205 L207 197" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="210" width="374" height="54" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="30" y="244" font-size="18" font-weight="700" fill="#17181C">ヘッドセット</text>
+<text x="370" y="243" font-size="17" font-weight="700" fill="#17181C" text-anchor="end">7.1サラウンド オン</text>
+<text x="12" y="292" font-size="16" font-weight="400" fill="#6F717A">処理が重なり、足音の方向の手がかりが</text>
+<text x="12" y="315" font-size="16" font-weight="400" fill="#6F717A">ぼやけやすい</text>
+<path d="M12 338 H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="12" y="374" font-size="19" font-weight="700" fill="#17181C">○  1回だけ</text>
+<rect x="13" y="388" width="374" height="54" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="30" y="422" font-size="18" font-weight="700" fill="#17181C">ゲーム</text>
+<text x="370" y="421" font-size="17" font-weight="700" fill="#17181C" text-anchor="end">HRTF オン</text>
+<path d="M200 445 V467 M193 459 L200 467 L207 459" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="472" width="374" height="54" rx="10" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2.5"/>
+<text x="30" y="506" font-size="18" font-weight="700" fill="#17181C">Windows</text>
+<text x="370" y="505" font-size="17" font-weight="400" fill="#6F717A" text-anchor="end">オフ(そのまま)</text>
+<path d="M200 529 V551 M193 543 L200 551 L207 543" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="556" width="374" height="54" rx="10" fill="#FFFFFF" stroke="#CFCBC2" stroke-width="2.5"/>
+<text x="30" y="590" font-size="18" font-weight="700" fill="#17181C">ヘッドセット</text>
+<text x="370" y="589" font-size="17" font-weight="400" fill="#6F717A" text-anchor="end">ステレオ</text>
+</svg></div></div><p class="fig-n"><span>ゲームが作った方向の情報が、そのまま耳に届く</span></p><figcaption class="fig-hint"><span aria-hidden="true">横に動かせます</span><button type="button" class="fig-b" aria-pressed="false">全体を1画面で見る</button></figcaption></figure>
 <p class="cap">立体音響の処理は、音の通り道のどこか1か所だけでかけます</p>
 
 <p>Riot Games は VALORANT のパッチノート 7.07 で、VALORANT が出す音はステレオとモノラルだけで、サラウンドには対応していないと説明しています。あわせて、ほかのサラウンド化ソフトはステレオの音からサラウンドの情報を取り出せないとも書いています。つまり VALORANT では、外側のサラウンド機能を足しても、方向の情報が増えることはありません。</p>
@@ -137,13 +165,13 @@
 <h3 id="h-1cc308">ヘッドセットの専用ソフト</h3>
 <p>USB でつなぐヘッドセットや、USB のサウンドアダプターを使う製品では、専用ソフトや本体のボタンに「7.1 サラウンド」「バーチャルサラウンド」などの切り替えがあることがあります。ゲーム側の HRTF を使うときは、これをオフ(ステレオ)にします。</p>
 <p>3.5mm のプラグで PC やコントローラーに直接つないでいる場合は、ヘッドセット側の処理は通らないことが多いです。製品によって違うので、取扱説明書やメーカーのサポートで確かめてください。選び方の考え方は、こちらにまとめています。</p>
-<a class="lc" href="/archives/1815/"><div class="lc-thumb cov cv2 cp0" data-sec="device" style="--fs:7.6;--fl:11.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.1815</span><span class="cov-t" lang="ja">FPS向けゲーミングヘッドセット</span></span></div><span class="lc-b"><span class="lc-t">FPS向けゲーミングヘッドセットの選び方｜足音が聞きやすい定番3機種</span><span class="lc-d">FPS で足音の方向を聞き分けやすいゲーミングヘッドセットの選び方を、ドライバー、密閉型と開放型、バーチャルサラウンド、マイクの順に解説し、…</span><span class="lc-more">この記事を読む →</span></span></a>
+<a class="lc" href="/archives/1815/"><div class="lc-thumb cov cv2 cp0" data-sec="device" style="--fs:6.6;--fl:11.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.1815</span><span class="cov-t" lang="ja">FPS向けゲーミングヘッドセット</span></span></div><span class="lc-b"><span class="lc-t">FPS向けゲーミングヘッドセットの選び方｜足音が聞きやすい定番3機種</span><span class="lc-d">FPS で足音の方向を聞き分けやすいゲーミングヘッドセットの選び方を、ドライバー、密閉型と開放型、バーチャルサラウンド、マイクの順に解説し、…</span><span class="lc-more">この記事を読む →</span></span></a>
 <h2 id="h-eb1791">どれを使うかの決め方</h2>
 <p>組み合わせの決め方は、次の図のとおりです。</p>
-<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2807-2.svg"><svg role="img" aria-label="立体音響をどこで使うかを決める流れの図。ゲームに立体音響の設定があれば、ゲーム内をオンにしてWindowsとヘッドセットはオフ。なければステレオのまま遊び、試すならWindowsかヘッドセットのどちらか1つだけをオンにして聞き比べる" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 どこで立体音響を使うか</small><b>ゲーム側にあれば、ゲーム側を使う</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2807-2.svg"><svg role="img" aria-label="立体音響をどこで使うかを決める流れの図。ゲームに立体音響の設定があれば、ゲーム内をオンにしてWindowsとヘッドセットはオフ。なければステレオのまま遊び、試すならWindowsかヘッドセットのどちらか1つだけをオンにして聞き比べる" xmlns="http://www.w3.org/2000/svg" viewBox="38 102 884 506" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
 <rect x="0" y="0" width="960" height="620" fill="#FFFFFF"/>
-<text x="48" y="40" font-size="16" fill="#6F717A">FIG.02 — どこで立体音響を使うか</text>
-<text x="48" y="90" font-size="34" font-weight="900" fill="#17181C">ゲーム側にあれば、ゲーム側を使う</text>
+
+
 
 <rect x="230" y="122" width="500" height="96" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="3"/>
 <text x="480" y="162" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">ゲームのオーディオ設定に</text>
@@ -170,11 +198,31 @@
 
 <rect x="48" y="528" width="864" height="70" rx="10" fill="#F4F2EE"/>
 <text x="480" y="572" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">どちらも、同じ場所で聞き比べて決める</text>
-</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+</svg></div><div class="fig-s fig-m"><svg role="img" aria-label="立体音響をどこで使うかを決める流れの図。ゲームに立体音響の設定があれば、ゲーム内をオンにしてWindowsとヘッドセットはオフ。なければステレオのまま遊び、試すならWindowsかヘッドセットのどちらか1つだけをオンにして聞き比べる" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 554" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="13.5" y="10" width="373" height="74" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="3"/>
+<text x="200" y="41" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ゲームのオーディオ設定に</text>
+<text x="200" y="68" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">HRTF・3D の項目がある?</text>
+<path d="M172 86V124M165 115L172 124L179 115" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="188" y="112" font-size="17" font-weight="700" fill="#17181C">ある</text>
+<path d="M368 86V320M361 311L368 320L375 311" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="356" y="112" font-size="17" font-weight="700" fill="#17181C" text-anchor="end">ない</text>
+<rect x="13.5" y="129" width="318" height="148" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="172" y="160" font-size="18" font-weight="700" fill="#C23A06" text-anchor="middle">ゲーム内をオン</text>
+<text x="28" y="194" font-size="16" font-weight="400" fill="#17181C">・Windows の空間サウンド:オフ</text>
+<text x="28" y="221" font-size="16" font-weight="400" fill="#17181C">・ヘッドセットのサラウンド:オフ</text>
+<text x="28" y="254" font-size="14" font-weight="400" fill="#6F717A">例: VALORANT、フォートナイト</text>
+<rect x="13.5" y="325" width="373" height="148" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<text x="200" y="356" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">まずステレオで遊ぶ</text>
+<text x="28" y="390" font-size="16" font-weight="400" fill="#17181C">・試すなら Windows か</text>
+<text x="44" y="415" font-size="16" font-weight="400" fill="#17181C">ヘッドセットの1つだけ</text>
+<text x="28" y="449" font-size="14" font-weight="400" fill="#6F717A">ゲームがステレオだと効果は小さい</text>
+<rect x="12" y="492" width="376" height="54" rx="10" fill="#F4F2EE"/>
+<text x="200" y="525" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">どちらも、同じ場所で聞き比べて決める</text>
+</svg></div></div><figcaption class="fig-hint"><span aria-hidden="true">横に動かせます</span><button type="button" class="fig-b" aria-pressed="false">全体を1画面で見る</button></figcaption></figure>
 <p class="cap">ゲーム側にあればゲーム側、なければ外側を1つだけ。迷ったらステレオに戻します</p>
 
 <p>ゲームに立体音響の設定がない場合は、まずステレオのままで遊びます。Windows の空間サウンドやヘッドセットのサラウンドを試すなら、どちらか1つだけにしてください。ただし、VALORANT の例のように、ゲームがステレオしか出していないと、外側の処理で方向の情報が増えることはありません。効果があるかどうかは、ゲームと環境しだいです。</p>
-<div class="tbl"><table>
+<div class="tbl"><table class="t-card">
 <thead>
 <tr>
 <th>組み合わせ</th>
@@ -184,24 +232,32 @@
 </thead>
 <tbody>
 <tr>
-<td>ゲームの HRTF だけ</td>
-<td>◎</td>
-<td>どの音がどこで鳴るかをゲームが知ったうえで処理できる</td>
+<td data-l="
+
+組み合わせ"><div class="cc">ゲームの HRTF だけ</div></td>
+<td data-l="おすすめ"><div class="cc">◎</div></td>
+<td data-l="理由"><div class="cc">どの音がどこで鳴るかをゲームが知ったうえで処理できる</div> <a class="row-go" href="#h-da6d32">くわしい章へ ↓</a></td>
 </tr>
 <tr>
-<td>ステレオだけ(どれもオフ)</td>
-<td>○</td>
-<td>加工がなく、左右の聞き分けは素直。前後はわかりにくい</td>
+<td data-l="
+
+組み合わせ"><div class="cc">ステレオだけ(どれもオフ)</div></td>
+<td data-l="おすすめ"><div class="cc">○</div></td>
+<td data-l="理由"><div class="cc">加工がなく、左右の聞き分けは素直。前後はわかりにくい</div> <a class="row-go" href="#h-292285">くわしい章へ ↓</a></td>
 </tr>
 <tr>
-<td>Windows かヘッドセットの1つだけ</td>
-<td>△</td>
-<td>ゲームがサラウンドで音を出していないと効果は小さい</td>
+<td data-l="
+
+組み合わせ"><div class="cc">Windows かヘッドセットの1つだけ</div></td>
+<td data-l="おすすめ"><div class="cc">△</div></td>
+<td data-l="理由"><div class="cc">ゲームがサラウンドで音を出していないと効果は小さい</div> <a class="row-go" href="#h-aaf08e">くわしい章へ ↓</a></td>
 </tr>
 <tr>
-<td>2つ以上を同時にオン</td>
-<td>×</td>
-<td>二重の処理になり、方向がぼやけやすい</td>
+<td data-l="
+
+組み合わせ"><div class="cc">2つ以上を同時にオン</div></td>
+<td data-l="おすすめ"><div class="cc">×</div></td>
+<td data-l="理由"><div class="cc">二重の処理になり、方向がぼやけやすい</div> <a class="row-go" href="#h-292285">くわしい章へ ↓</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -250,16 +306,13 @@
 </ul>
 </div>
 
-<nav class="nx" aria-label="次に読む"><a class="nx-1" href="/archives/2434/" data-post="2434" data-sec="device"><div class="nx-th cov cv1 cp0" data-sec="device" style="--fs:7.6;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="28" y="6" width="44" height="88" rx="22"/><path d="M50 6v34M28 40h44"/><rect class="f" x="46" y="16" width="8" height="14" rx="4"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2434</span><span class="cov-t" lang="ja">3APLUS Retroヘッドホンの特徴</span></span></div><span class="nx-b"><span class="nx-k">次に読む</span><span class="nx-t">3APLUS Retroヘッドホンの特徴｜FPSに向かない理由とゲーム用との使い分け</span><span class="nx-d">レトロな見た目の 3APLUS Retro Bluetooth ヘッドホンの仕様を、販売ページの情報で整理しました。開放型・65g などの特徴と、Bluetoo…</span></span></a><ul><li><a href="/archives/1917/" data-post="1917">マイクの指向性とは？ゲームのボイスチャット・配信に合うマイクの選び方</a></li><li><a href="/archives/910/" data-post="910">ミックスアンプとは?PCでゲーム音とボイスチャットを分ける使い方</a></li><li><a href="/archives/2775/" data-post="2775">VALORANTのTPM 2.0・セキュアブート必須化｜確認方法と有効にする手順</a></li></ul></nav>
+<nav class="fin" aria-label="次に読む"><a class="fin-1" href="/archives/910/" data-post="910" data-sec="device"><span class="fin-k">次に読む<em>味方の声で足音が消えるとき</em></span><b>ミックスアンプとは?PCでゲーム音とボイスチャットを分ける使い方</b><span class="fin-d">ミックスアンプでできること・できないことを整理し、PC で ASTRO MixAmp Pro TR を使うときの Windows と Di…</span><i aria-hidden="true">→</i></a><ul><li><a href="/archives/1917/" data-post="1917"><small>自分の声も聞き取りにくいとき</small><span>マイクの指向性とは？ゲームのボイスチャット・配信に合うマイクの選び方</span></a></li></ul><p class="fin-w fin-tl"><span>無料ツールで確かめる</span><a href="/app/mixamp-compare/">ミックスアンプ比較</a></p><p class="fin-w"><span>まとめて見る</span><a href="/trouble/sound/">困りごと「足音がわからない」</a><a href="/archives/?t=sound">音・ヘッドセットの記事 5本</a></p></nav>
 
 
-
-<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/app/">ツール一覧 →</a></div><div class="tl-list"><a class="tl" href="/app/mixamp-compare/" data-tool="mix"><span class="tl-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-100" y="-66" width="200" height="132" rx="18" fill="#FFFFFF"/><path d="M0 -50v-9" transform="translate(-26 0) rotate(-120)"/><path d="M0 -50v-9" transform="translate(-26 0) rotate(-60)"/><path d="M0 -50v-9" transform="translate(-26 0) rotate(0)"/><path d="M0 -50v-9" transform="translate(-26 0) rotate(60)"/><path d="M0 -50v-9" transform="translate(-26 0) rotate(120)"/><circle cx="-26" cy="0" r="38" fill="#FFFFFF"/><path d="M-26 -14V-32" stroke="#FF5A1F" stroke-width="9"/><circle cx="62" cy="-30" r="11"/><circle cx="62" cy="-30" r="3" fill="#17181C" stroke="none"/><circle cx="62" cy="6" r="7" fill="#FF5A1F"/><path d="M52 36h20"/><path d="M-60 66v22M0 66v22M62 66v22"/></g></svg></span><span class="tl-b"><b>ミックスアンプ比較</b><span class="tl-d">つなぎ方を配線図で。要らない場合も分かる</span><span class="tl-can"><i>配線図</i><i>要るかどうか</i><i>PS5・Switch</i></span></span><span class="tl-go" aria-hidden="true">→</span></a></div></aside>
 <section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://playvalorant.com/ja-jp/news/game-updates/valorant-patch-notes-2-06/" rel="noopener" target="_blank">VALORANT パッチノート 2.06(HRTF の追加)</a></li><li><a href="https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-7-07/" rel="noopener" target="_blank">VALORANT Patch Notes 7.07(サラウンド出力と HRTF の併用について)</a></li><li><a href="https://support.microsoft.com/en-us/windows/hardware/drivers/how-to-turn-on-spatial-sound-in-windows" rel="noopener" target="_blank">How to turn on spatial sound in Windows(Microsoft サポート)</a></li><li><a href="https://store.epicgames.com/news/fortnite-on-pc-best-settings-for-competitive-play-in-2026" rel="noopener" target="_blank">Fortnite on PC best settings for competitive play in 2026(Epic Games Store)</a></li></ul></section>
 <div class="p-terms"><a href="/archives/?t=sound">音・ヘッドセット</a><a href="/archives/tag/サウンド/">#サウンド</a><a href="/archives/tag/valorant/">#VALORANT</a><a href="/archives/tag/競技fps/">#競技FPS</a></div>
 </div></div>
-</article><aside class="side" aria-label="サイドバー"><div class="sb-run"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-aaf08e">なぜ「1回だけ」がよいのか</a></li><li class="toc-3"><a href="#h-68526b">HRTF でも、すべての音が立体になるわけではない</a></li><li class="toc-2"><a href="#h-da6d32">ゲーム内の設定を確かめる</a></li><li class="toc-3"><a href="#h-b2a173">VALORANT</a></li><li class="toc-3"><a href="#h-c94862">フォートナイト</a></li><li class="toc-3"><a href="#h-2a9a35">ほかのゲーム</a></li><li class="toc-2"><a href="#h-292285">Windows とヘッドセットのサラウンドを止める</a></li><li class="toc-3"><a href="#h-8af31f">Windows の空間サウンド</a></li><li class="toc-3"><a href="#h-1cc308">ヘッドセットの専用ソフト</a></li><li class="toc-2"><a href="#h-eb1791">どれを使うかの決め方</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner dup"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn dl-pc" href="/dl/AIM-TUNER-setup.zip">無料版をダウンロード<small>Windows・3.0MB</small><span aria-hidden="true">↓</span></a><a class="btn sb-btn dl-sp" href="/archives/2776/">Windows用ソフトの説明を見る<span aria-hidden="true">→</span></a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div></div><div class="sb sb-lag dup"><p class="sb-h">ラグ対策ツール <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
-<section class="in sec p-rel"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>あわせて読みたい記事</span></span></h2></div><a class="more" href="/archives/?t=sound">音・ヘッドセットの記事をすべて見る →</a></div><div class="grid grid-3"><article class="card" data-sec="fps" data-post="2604"><a class="card-a" href="/archives/2604/"><div class="thumb cov cv1 cp1" data-sec="fps" style="--fs:17;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="20"/><circle cx="53" cy="48" r="2.6" class=f/><circle cx="42" cy="55" r="2.6"/><circle cx="61" cy="59" r="2.6"/><circle cx="46" cy="37" r="2.6"/><circle cx="66" cy="44" r="2.6"/><circle cx="35" cy="46" r="2.6"/><circle cx="56" cy="68" r="2.6"/><circle cx="38" cy="65" r="2.6"/></svg><span class="cov-k">GAME</span><span class="cov-no">No.2604</span><span class="cov-t" lang="ja">Blitz</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">ゲーム・上達</span><time datetime="2024-12-26">2024.12.26</time><span class="upd">更新 2026.12.09</span></div><h3 class="card-t">Blitz(Blitz.gg)の使い方|FPSの戦績分析とオーバーレイの注意点</h3></div></a></article><article class="card" data-sec="fps" data-post="2599"><a class="card-a" href="/archives/2599/"><div class="thumb cov cv2 cp0" data-sec="fps" style="--fs:7.6;--fl:4.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">GAME</span><span class="cov-no">No.2599</span><span class="cov-t" lang="ja">FPSのチーターがいなくならない理由</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">ゲーム・上達</span><time datetime="2024-12-24">2024.12.24</time><span class="upd">更新 2026.12.09</span></div><h3 class="card-t">FPSのチーターがいなくならない理由｜アンチチートの仕組みと限界</h3></div></a></article><article class="card" data-sec="fps" data-post="2419"><a class="card-a" href="/archives/2419/"><div class="thumb cov cv1 cp1" data-sec="fps" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><path d="M50 0v30M50 70v30M0 50h30M70 50h30"/><circle class="f" cx="50" cy="50" r="4"/></svg><span class="cov-k">GAME</span><span class="cov-no">No.2419</span><span class="cov-t" lang="ja">FPSとAIの今</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="fps">ゲーム・上達</span><time datetime="2024-06-25">2024.06.25</time><span class="upd">更新 2026.12.09</span></div><h3 class="card-t">FPSとAIの今:不正対策・チャット監視・AIチームメイトで何が変わったか</h3></div></a></article></div></section>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-run"><div class="sb-sticky has-toc"><details class="toc sb-toc" id="sbtoc" tabindex="-1" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-aaf08e">なぜ「1回だけ」がよいのか</a></li><li class="toc-3"><a href="#h-68526b">HRTF でも、すべての音が立体になるわけではない</a></li><li class="toc-2"><a href="#h-da6d32">ゲーム内の設定を確かめる</a></li><li class="toc-3"><a href="#h-b2a173">VALORANT</a></li><li class="toc-3"><a href="#h-c94862">フォートナイト</a></li><li class="toc-3"><a href="#h-2a9a35">ほかのゲーム</a></li><li class="toc-2"><a href="#h-292285">Windows とヘッドセットのサラウンドを止める</a></li><li class="toc-3"><a href="#h-8af31f">Windows の空間サウンド</a></li><li class="toc-3"><a href="#h-1cc308">ヘッドセットの専用ソフト</a></li><li class="toc-2"><a href="#h-eb1791">どれを使うかの決め方</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner dup"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn dl-pc" href="/dl/AIM-TUNER-setup.zip">無料版をダウンロード<small>Windows・3.0MB</small><span aria-hidden="true">↓</span></a><a class="btn sb-btn dl-sp" href="/archives/2776/">Windows用ソフトの説明を見る<span aria-hidden="true">→</span></a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div></div><div class="sb sb-lag dup"><p class="sb-h">ラグ対策ツール <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
 </main>
 <footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><div class="f-go"><button class="btn f-find" type="button" data-find>サイトの中を探す<span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span></button><a class="f-tr" href="/trouble/">困りごとから探す →</a></div></div><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
@@ -283,25 +336,19 @@
 })();
 </script>
 <noscript><style>.fd{display:none}</style></noscript>
-<script>window.UAIM={ix:"/assets/search.json?v=99b79166",pr:"/assets/products.json?v=f00e10c9"}</script>
-<script defer src="/assets/site.js?v=1a9e40e9"></script>
+<script>window.UAIM={ix:"/assets/search.json?v=f927fc11",pr:"/assets/products.json?v=388fa054"}</script>
+<script defer src="/assets/site.js?v=11a05ff1"></script>
 <script>
 (function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
   var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length) return;
   var hs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); }), now=-2, k=0;
   /* 小見出しは、いま読んでいる章のぶんだけ開く(目次が枠に収まるように) */
   var li=links.map(function(a){ return a.parentNode; }), ch=0, own=li.map(function(l){ if(l.className==='toc-2') ch++; return ch; });
-  function f(){ k=0; var c=-1; hs.forEach(function(h,i){ if(h&&h.getBoundingClientRect().top<150) c=i; }); if(c===now) return;
+  function f(){ k=0; var c=-1; hs.forEach(function(h,i){ if(h&&h.getBoundingClientRect().top<innerHeight*.3) c=i; }); if(c===now) return;
     if(links[now]) links[now].classList.remove('on'); now=c; var o=c<0?1:own[c]; li.forEach(function(l,i){ l.classList.toggle('fold',l.className.indexOf('toc-3')>=0&&own[i]!==o); }); var a=links[c]; if(!a) return; a.classList.add('on');
     var b=a.closest('.sb-toc'), r=a.getBoundingClientRect(), q=b.getBoundingClientRect(); if(r.bottom>q.bottom-34||r.top<q.top+40) b.scrollTop+=r.top-q.top-b.clientHeight/2; }
   addEventListener('scroll',function(){ if(!k){ k=1; requestAnimationFrame(f); } },{passive:true}); f();
 })();
 </script>
-<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
-function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
-var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
-var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");var U=window.UAIMSite;if(U)U.layer(d,z);setTimeout(function(){t.classList.add("off")},2600);
-function z(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function c(){z();if(U)U.unlay(d)}function k(e){if(e.key==="Escape")c()}
-x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
 </body>
 </html>

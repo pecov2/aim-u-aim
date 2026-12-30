@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 424" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="13" y="9" width="374" height="76" rx="10" fill="#F4F2EE" stroke="#FF5A1F" stroke-width="3"/>
+<text x="30" y="40" font-size="19" font-weight="900" fill="#C23A06">1  試合中</text>
+<text x="30" y="69" font-size="17" font-weight="700" fill="#17181C">負けた直後にブックマークのキー</text>
+<path d="M200 90V113M193 105L200 113L207 105" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="119" width="374" height="76" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="30" y="150" font-size="19" font-weight="900" fill="#6F717A">2  試合後</text>
+<text x="30" y="179" font-size="17" font-weight="700" fill="#17181C">ダウンロード → 再生</text>
+<path d="M200 200V223M193 215L200 223L207 215" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="229" width="374" height="76" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="30" y="260" font-size="19" font-weight="900" fill="#6F717A">3  タイムライン</text>
+<text x="30" y="289" font-size="17" font-weight="700" fill="#17181C">印へ跳び、← で5秒戻る</text>
+<path d="M200 310V333M193 325L200 333L207 325" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="339" width="374" height="76" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="30" y="370" font-size="19" font-weight="900" fill="#6F717A">4  見比べる</text>
+<text x="30" y="399" font-size="17" font-weight="700" fill="#17181C">0.25倍で自分の視点 → 相手の視点</text>
+</svg>

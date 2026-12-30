@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 418" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="13" y="9" width="374" height="132" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="30" y="42" font-size="20" font-weight="900" fill="#C23A06">1 フィルターを外す</text>
+<text x="30" y="72" font-size="17" font-weight="400" fill="#17181C">Filter On Device の</text>
+<text x="30" y="97" font-size="17" font-weight="400" fill="#17181C">チェックを外す</text>
+<text x="30" y="122" font-size="17" font-weight="700" fill="#17181C">→ Restart を押す</text>
+<path d="M200 146V170M193 162L200 170L207 162" fill="none" stroke="#FF5A1F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="177" width="374" height="107" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="30" y="210" font-size="20" font-weight="900" fill="#C23A06">2 ドライバーを消す</text>
+<text x="30" y="240" font-size="17" font-weight="400" fill="#17181C">Install Service を右クリック</text>
+<text x="30" y="265" font-size="17" font-weight="700" fill="#17181C">→ UnInstall Service</text>
+<rect x="13" y="306" width="374" height="103" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="30" y="337" font-size="18" font-weight="900" fill="#17181C">逆の順番にすると…</text>
+<text x="30" y="366" font-size="17" font-weight="400" fill="#17181C">フィルターだけが機器に残り、</text>
+<text x="30" y="391" font-size="17" font-weight="400" fill="#17181C">マウスが動かなくなる</text>
+</svg>

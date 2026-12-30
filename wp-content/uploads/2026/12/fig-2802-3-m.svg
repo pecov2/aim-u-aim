@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 352" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="50" y="9" width="300" height="74" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="40" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">HWiNFO などで、ゲーム中の</text>
+<text x="200" y="66" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">コア クロックを見る</text>
+<path d="M200 83V99M104 119V99H296V119M97 111L104 119L111 111M289 111L296 119L303 111" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="126" width="182" height="74" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="104" y="156.5" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">基本速度より</text>
+<text x="104" y="181.5" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">上がっている</text>
+<rect x="205" y="126" width="182" height="74" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="296" y="156.5" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">基本速度の近くか</text>
+<text x="296" y="181.5" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">それより低いまま</text>
+<path d="M104 204V228M97 220L104 228L111 220" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M296 204V228M289 220L296 228L303 220" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="235" width="182" height="108" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="104" y="270" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">表示だけの不具合</text>
+<text x="104" y="295" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">設定は変えない</text>
+<text x="104" y="320" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">修正の更新を待つ</text>
+<rect x="205" y="235" width="182" height="108" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="296" y="270" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">本当に低い可能性</text>
+<text x="296" y="295" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">電源モード → 温度</text>
+<text x="296" y="320" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">→ BIOS の順に見る</text>
+</svg>

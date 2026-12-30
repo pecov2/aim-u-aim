@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="20" font-size="14" font-weight="400" fill="#6F717A">GHz</text>
+<rect x="130.231" y="32" width="175" height="234" fill="#F4F2EE"/>
+<path d="M36 266.0H386" fill="none" stroke="#CFCBC2" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="27" y="271" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">2</text>
+<path d="M36 194.0H386" fill="none" stroke="#CFCBC2" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="27" y="199" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">3</text>
+<path d="M36 122.0H386" fill="none" stroke="#CFCBC2" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="27" y="127" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">4</text>
+<path d="M36 50.0H386" fill="none" stroke="#CFCBC2" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="27" y="55" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">5</text>
+<path d="M36 28V266.0H386" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round"/>
+<text x="217.731" y="253.04" font-size="16" font-weight="700" fill="#6F717A" text-anchor="middle">ゲーム中</text>
+<polyline points="36.0,222.8 58.4,194.0 80.9,230.0 107.8,208.4 130.2,78.8 152.7,50.0 175.1,64.4 197.5,50.0 220.0,57.2 242.4,50.0 264.8,71.6 287.3,53.6 305.2,64.4 327.7,194.0 350.1,222.8 386.0,208.4" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<path d="M36 150.8H386" fill="none" stroke="#FF5A1F" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 6"/>
+<text x="388" y="288" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">時間 →</text>
+<path d="M12 314.0H48" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round"/>
+<text x="58" y="320" font-size="16" font-weight="700" fill="#17181C">実際のクロック</text>
+<path d="M12 342.0H48" fill="none" stroke="#FF5A1F" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 6"/>
+<text x="58" y="348" font-size="16" font-weight="700" fill="#C23A06">タスク マネージャーの表示</text>
+</svg>

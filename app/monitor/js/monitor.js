@@ -51,7 +51,12 @@
     if (rate > 0.02) out.push('フレーム落ちが多めです(' + nf(rate * 100, 1) + '%)。ほかのタブや録画ソフトを閉じる、ブラウザのハードウェアアクセラレーションを有効にする、で減ることがあります。');
     else out.push('フレーム落ちはほとんどありません。');
     if (sd > med * 0.25) out.push('描画の間隔が不安定です。省電力設定や、G-SYNC / FreeSync とブラウザの組み合わせで起きることがあります。');
-    return out.join(' ');
+    var phone = !matchMedia('(any-pointer:fine)').matches, go = [];
+    if (phone) return '<b>いま測っているのは、このスマホやタブレットの画面です。</b>PC のモニターを調べるときは、PC でこのページを開いてください。';
+    if (hz <= 61) go.push(['/archives/153/', 'リフレッシュレートを上げる手順']);
+    if (rate > 0.02 || sd > med * 0.25) go.push(['/archives/1940/', 'fps とフレームの乱れを直す手順']);
+    if (hz > 61 && !go.length) go.push(['/app/hz/', hz + 'Hz の見え方を比べる']);
+    return out.join(' ') + '<span class="go-n">' + go.filter(function (x) { return x[1]; }).map(function (x) { return '<a href="' + x[0] + '">' + x[1] + ' →</a>'; }).join('') + '</span>';
   }
 
   /* ---------- 2. 残像・応答速度 ---------- */

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 448" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="12" y="10" width="186" height="74" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="105" y="41" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">「なし」で</text>
+<text x="105" y="66" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">取りこぼしを見る</text>
+<text x="225" y="39" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">出ない</text>
+<path d="M199 50 H249 M241 43 L249 50 L241 57" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="254" y="19" width="134" height="56" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="321" y="53" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">「なし」のまま</text>
+<path d="M105 86 V124 M98 116 L105 124 L112 116" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="111" font-size="16" font-weight="400" fill="#6F717A">出る</text>
+<rect x="12" y="128" width="186" height="74" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="2.5"/>
+<text x="105" y="159" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">有線化・宅内の</text>
+<text x="105" y="184" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">混雑を直して見る</text>
+<text x="225" y="157" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">出ない</text>
+<path d="M199 168 H249 M241 161 L249 168 L241 175" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="254" y="137" width="134" height="56" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="321" y="171" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">「なし」のまま</text>
+<path d="M105 204 V242 M98 234 L105 242 L112 234" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="229" font-size="16" font-weight="400" fill="#6F717A">出る</text>
+<rect x="12" y="246" width="186" height="74" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="105" y="289" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">「1」にして見る</text>
+<text x="225" y="275" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">出ない</text>
+<path d="M199 286 H249 M241 279 L249 286 L241 293" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="254" y="255" width="134" height="56" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="321" y="289" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">「1」で使う</text>
+<path d="M105 322 V360 M98 352 L105 360 L112 352" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="347" font-size="16" font-weight="400" fill="#6F717A">出る</text>
+<rect x="12" y="364" width="186" height="74" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="105" y="407" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">「2」を試す</text>
+<text x="212" y="382" font-size="16" font-weight="400" fill="#6F717A">最後の手段。</text>
+<text x="212" y="406" font-size="16" font-weight="400" fill="#6F717A">約31.3ミリ秒の</text>
+<text x="212" y="430" font-size="16" font-weight="400" fill="#6F717A">待ちが増える</text>
+</svg>

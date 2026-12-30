@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="28" font-size="19" font-weight="700" fill="#17181C">設定「なし」</text>
+<text x="165.2" y="56" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">使う時刻</text>
+<text x="82.5" y="82" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">時間どおりに届いた</text>
+<text x="221.8" y="82" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">遅れて届いた</text>
+<rect x="12" y="94" width="376" height="54" rx="10" fill="#F4F2EE"/>
+<path d="M22 121H376" fill="none" stroke="#CFCBC2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="47.7" cy="121" r="11" fill="#17181C"/>
+<circle cx="82.5" cy="121" r="11" fill="#17181C"/>
+<circle cx="117.3" cy="121" r="11" fill="#17181C"/>
+<circle cx="221.8" cy="121" r="11" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<path d="M165.2 64V156" stroke="#FF5A1F" stroke-width="4"/>
+<text x="12" y="182" font-size="17" font-weight="700" fill="#17181C">使う時刻に間に合わず、取りこぼしになる</text>
+<path d="M12 204H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 8"/>
+<text x="12" y="242" font-size="19" font-weight="700" fill="#17181C">設定「1」</text>
+<text x="291.4" y="270" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">使う時刻</text>
+<text x="82.5" y="296" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">時間どおりに届いた</text>
+<text x="221.8" y="296" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">遅れて届いた</text>
+<rect x="12" y="308" width="376" height="54" rx="10" fill="#F4F2EE"/>
+<path d="M22 335H376" fill="none" stroke="#CFCBC2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="47.7" cy="335" r="11" fill="#17181C"/>
+<circle cx="82.5" cy="335" r="11" fill="#17181C"/>
+<circle cx="117.3" cy="335" r="11" fill="#17181C"/>
+<circle cx="221.8" cy="335" r="11" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<path d="M291.4 278V370" stroke="#FF5A1F" stroke-width="4"/>
+</svg>

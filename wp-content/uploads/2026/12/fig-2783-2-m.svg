@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 608" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="24" font-size="16" font-weight="700" fill="#6F717A">ボタンを押し込んだ深さ</text>
+<path d="M50 44.0 V412.0 H388" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="72" font-size="15" font-weight="700" fill="#6F717A" text-anchor="end">浅い</text>
+<text x="42" y="359.5" font-size="15" font-weight="700" fill="#6F717A" text-anchor="end">深い</text>
+<text x="388" y="436" font-size="16" font-weight="700" fill="#6F717A" text-anchor="end">時間 →</text>
+<path d="M50 147.5 H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
+<path d="M50 205.0 H388" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
+<text x="388" y="166.5" font-size="14" font-weight="700" fill="#6F717A" text-anchor="end">ふつうの解除位置</text>
+<text x="388" y="225" font-size="14" font-weight="700" fill="#17181C" text-anchor="end">クリックが入る深さ</text>
+<path d="M50.0,67.0 L93.9,67.0 C124.6,67.0 137.8,354.5 168.5,354.5 C190.5,354.5 199.2,354.5 208.0,349.9 C238.8,285.5 265.1,67.0 300.2,67.0 L388.0,67.0" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M199.0 322.3 L242.0 177.4" fill="none" stroke="#FF5A1F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<path d="M246.3 167.5 l-1.5 12 l-9 -7 z" fill="#FF5A1F"/>
+<circle cx="134.281" cy="205" r="7" fill="#17181C"/>
+<text x="144.281" y="197" font-size="18" font-weight="700" fill="#17181C">①</text>
+<circle cx="208.026" cy="349.9" r="8" fill="#FF5A1F"/>
+<text x="218.026" y="366.9" font-size="18" font-weight="700" fill="#C23A06">②</text>
+<circle cx="265.091" cy="147.5" r="7" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="255.091" y="139.5" font-size="18" font-weight="700" fill="#17181C" text-anchor="end">③</text>
+<circle cx="22" cy="464" r="7" fill="#17181C"/>
+<text x="38" y="470" font-size="17" font-weight="700" fill="#17181C">① クリックが入る</text>
+<circle cx="22" cy="496" r="8" fill="#FF5A1F"/>
+<text x="38" y="502" font-size="17" font-weight="700" fill="#C23A06">② ラピッドトリガー:</text>
+<text x="57" y="526" font-size="17" font-weight="700" fill="#C23A06">指が戻り始めた所で解除</text>
+<circle cx="22" cy="552" r="7" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="38" y="558" font-size="17" font-weight="700" fill="#17181C">③ ふつう: ここまで戻して解除</text>
+<path d="M15 595.0 L25 582.0" fill="none" stroke="#FF5A1F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<path d="M30 575.0 l-1.5 12 l-9 -7 z" fill="#FF5A1F"/>
+<text x="38" y="592" font-size="16" font-weight="700" fill="#C23A06">この差の分だけ次の1発の準備が早い</text>
+</svg>

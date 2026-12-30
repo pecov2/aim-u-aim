@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 368" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="24" font-size="16" font-weight="700" fill="#17181C">感度の倍率</text>
+<rect x="46" y="60" width="67.2" height="246" fill="#F4F2EE"/>
+<path d="M46.0 306H382.0" fill="none" stroke="#CFCBC2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="38" y="311" font-size="15" font-weight="400" fill="#6F717A" text-anchor="end">1.0</text>
+<path d="M46.0 224.0H382.0" fill="none" stroke="#CFCBC2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="38" y="229" font-size="15" font-weight="400" fill="#6F717A" text-anchor="end">1.5</text>
+<path d="M46.0 142H382.0" fill="none" stroke="#CFCBC2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="38" y="147" font-size="15" font-weight="400" fill="#6F717A" text-anchor="end">2.0</text>
+<path d="M46.0 60.0H382.0" fill="none" stroke="#CFCBC2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="38" y="65" font-size="15" font-weight="400" fill="#6F717A" text-anchor="end">2.5</text>
+<path d="M46.0 306V312" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="46" y="330" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">0</text>
+<path d="M130.0 306V312" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="130" y="330" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">10</text>
+<path d="M214.0 306V312" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="214" y="330" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">20</text>
+<path d="M298.0 306V312" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="298" y="330" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">30</text>
+<path d="M382.0 306V312" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="382" y="330" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">40</text>
+<text x="79.6" y="250" font-size="14" font-weight="700" fill="#6F717A" text-anchor="middle">細かい</text>
+<text x="79.6" y="268" font-size="14" font-weight="700" fill="#6F717A" text-anchor="middle">調整の</text>
+<text x="79.6" y="286" font-size="14" font-weight="700" fill="#6F717A" text-anchor="middle">速さ</text>
+<circle cx="65.1" cy="302" r="3" fill="#6F717A"/>
+<circle cx="81.1" cy="302" r="3" fill="#6F717A"/>
+<circle cx="72.0" cy="302" r="3" fill="#6F717A"/>
+<circle cx="84.2" cy="302" r="3" fill="#6F717A"/>
+<circle cx="85.3" cy="302" r="3" fill="#6F717A"/>
+<circle cx="56.1" cy="302" r="3" fill="#6F717A"/>
+<circle cx="53.4" cy="302" r="3" fill="#6F717A"/>
+<circle cx="96.4" cy="302" r="3" fill="#6F717A"/>
+<circle cx="66.2" cy="302" r="3" fill="#6F717A"/>
+<circle cx="64.9" cy="302" r="3" fill="#6F717A"/>
+<circle cx="104.6" cy="302" r="3" fill="#6F717A"/>
+<circle cx="77.2" cy="302" r="3" fill="#6F717A"/>
+<circle cx="96.3" cy="302" r="3" fill="#6F717A"/>
+<circle cx="77.5" cy="302" r="3" fill="#6F717A"/>
+<path d="M46.0 306H390M382 300L390 306L382 312" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46.0 306V42M40.0 50L46.0 42L52.0 50" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46.0 306H113.2L281.2 142H382.0" fill="none" stroke="#17181C" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46.0 142H382.0" fill="none" stroke="#FF5A1F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<text x="382" y="132" font-size="16" font-weight="700" fill="#C23A06" text-anchor="end">Cap:倍率の上限</text>
+<path d="M113.2 306V84.6" fill="none" stroke="#17181C" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="120.2" y="90.6" font-size="16" font-weight="700" fill="#17181C">Offset:加速が始まる速さ</text>
+<path d="M163.6 256.8H230.8V191.2" fill="none" stroke="#6F717A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="238.8" y="217" font-size="16" font-weight="700" fill="#17181C">Acceleration:</text>
+<text x="238.8" y="243" font-size="16" font-weight="700" fill="#17181C">上がり方の傾き</text>
+<text x="214" y="358" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">マウスを動かす速さ(counts/ms)</text>
+</svg>

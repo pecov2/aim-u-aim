@@ -22,8 +22,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=838b165f">
-<link rel="stylesheet" href="/assets/ui.css?v=d2945feb">
+<link rel="stylesheet" href="/assets/style.css?v=99123e57">
+<link rel="stylesheet" href="/assets/ui.css?v=f5d0ef35">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "CS2のパケットロス・ジッター対策｜バッファリング設定とテレメトリの見方", "description": "CS2 で敵がワープする、弾が抜けると感じるときの調べ方を解説。テレメトリの表示の出し方と見方、パケットロス/ジッター用バッファリングの「なし・1・2」の選び方、増える遅れ、宅内の直し方をまとめます。", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2789/"}</script>
@@ -33,13 +33,13 @@
 <a class="skip" href="#main">本文へスキップ</a><header class="site google-anno-skip"><i class="rp" aria-hidden="true"></i><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
   <nav id="gnav" aria-label="メイン">
-    <button class="nv-find" type="button" data-find><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>記事・ツール・製品を探す</span></button>
-    <a class="nv-tr" href="/trouble/">困りごと</a>
-    <div class="nv-g is-here"><button type="button" aria-expanded="false" aria-controls="nv-art">記事<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <div class="nv-p" id="nv-art"><p class="nv-t">記事</p><div class="nv-sec"><a href="/pc/" data-sec="pc"><b>PC設定</b><small>Windows・グラボ・パーツ</small></a><a href="/fps/" data-sec="fps"><b>ゲーム・上達</b><small>ゲーム別・感度・上達・用語</small></a><a href="/network/" data-sec="network" aria-current="page"><b>回線</b><small>Ping・ラグ・Wi-Fi</small></a><a href="/device/" data-sec="device"><b>デバイス</b><small>マウス・モニター・音</small></a></div><div class="nv-row"><a href="/archives/">すべての記事</a><a href="/topics/">話題・ゲームから探す</a><a href="/saved/">あとで読む・履歴</a></div></div></div>
-    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-tl">ツール<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <div class="nv-p nv-p-t" id="nv-tl"><p class="nv-t">無料ツール</p><div class="nv-cols"><div class="nv-c"><p>調べる・測る</p><a href="/app/mouse/">マウス診断</a><a href="/app/keyboard/">キーボード診断</a><a href="/app/monitor/">モニター診断</a><a href="/app/hz/">Hzの見え方</a></div><div class="nv-c"><p>感度・エイム・PCの計算</p><a href="/app/aim-turn/">振り向き計算・感度変換</a><a href="/app/aim-test/">エイムテスト</a><a href="/app/pc/">CPU・GPU相性チェック</a></div><div class="nv-c"><p>選ぶ・比べる</p><a href="/app/mouse-compare/">マウス比較</a><a href="/app/keyboard-compare/">キーボード比較</a><a href="/app/monitor-compare/">モニター比較</a><a href="/app/headset-compare/">ヘッドセット比較</a><a href="/app/pad/">マウスパッド比較</a><a href="/app/mixamp-compare/">ミックスアンプ比較</a></div></div><div class="nv-row"><a href="/app/">ツール一覧(選び方つき)</a></div></div></div>
-    <a href="/aim/">PC設定大全</a><a href="/games/">ゲーム図鑑</a><a href="/archives/2776/">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策<small>PR</small></a>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-tr">困りごと<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-1" id="nv-tr"><div class="nv-l"><a href="/trouble/ping/"><b>Pingが高い・ラグい</b></a><a href="/trouble/fps/"><b>fpsが出ない・カクつく</b></a><a href="/trouble/delay/"><b>撃ち負ける・操作が遅れる</b></a><a href="/trouble/aim/"><b>感度を決めたい・エイムが合わない</b></a><a href="/trouble/broken/"><b>マウスやキーボードの調子が悪い</b></a><a href="/trouble/buy/"><b>デバイスを買いたい・選びたい</b></a><a href="/trouble/sound/"><b>足音の方向がわからない</b></a><a href="/trouble/crash/"><b>PCが固まる・映らない・起動しない</b></a><a href="/trouble/start/"><b>これからPCでFPSを始める</b></a></div><div class="nv-row"><a href="/trouble/">困りごとの一覧</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-gm">ゲーム別<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-gm"><div class="nv-l"><a href="/games/valorant/"><b>VALORANT</b></a><a href="/games/apex-legends/"><b>Apex Legends</b></a><a href="/games/counter-strike-2/"><b>CS2</b></a><a href="/games/overwatch/"><b>オーバーウォッチ</b></a><a href="/games/fortnite/"><b>フォートナイト</b></a><a href="/games/marvel-rivals/"><b>マーベル・ライバルズ</b></a><a href="/games/escape-from-tarkov/"><b>タルコフ</b></a><a href="/games/battlefield-6/"><b>バトルフィールド 6</b></a><a href="/games/arc-raiders/"><b>ARC Raiders</b></a><a href="/games/the-finals/"><b>THE FINALS</b></a><a href="/games/efootball/"><b>イーフト</b></a></div><div class="nv-row"><a href="/games/">すべてのゲーム(図鑑)</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-pk">選ぶ<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-pk"><div class="nv-l"><a href="/app/mouse-compare/"><b>マウス比較</b><small>手の大きさに合うマウスを約220機種から探す</small></a><a href="/app/keyboard-compare/"><b>キーボード比較</b><small>ラピトリ・横幅・配列で、合う1台を探す</small></a><a href="/app/monitor-compare/"><b>モニター比較</b><small>敵の見え方と Hz で、約300機種から選ぶ</small></a><a href="/app/headset-compare/"><b>ヘッドセット比較</b><small>使う機械につながるヘッドセットだけを残す</small></a><a href="/app/pad/"><b>マウスパッド比較</b><small>自分に合う滑りと止めのパッドを診断</small></a><a href="/app/mixamp-compare/"><b>ミックスアンプ比較</b><small>つなぎ方を配線図で。要らない場合も分かる</small></a><a href="/app/pc/"><b>グラボ・CPU</b><small>組み合わせと、出る fps の目安</small></a></div><div class="nv-row"><a href="/device/">デバイスの記事</a><a href="/app/">無料ツール一覧</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-ts">測る・計算<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-ts"><div class="nv-l"><a href="/app/mouse/"><b>マウス診断</b><small>二重クリック・ポーリングレート・DPI の異常を診断</small></a><a href="/app/keyboard/"><b>キーボード診断</b><small>同時押し・チャタリング・入力をテスト</small></a><a href="/app/monitor/"><b>モニター診断</b><small>Hz・フレーム落ち・残像をチェック</small></a><a href="/app/hz/"><b>Hzの見え方</b><small>60Hz と 240Hz の違いを目で見る</small></a><a href="/app/aim-turn/"><b>振り向き計算・感度変換</b><small>ゲームが変わっても同じ振り向きにする</small></a><a href="/app/aim-test/"><b>エイムテスト</b><small>ゲームと同じ感度で、エイムを6種目測定</small></a><a href="/app/pc/"><b>CPU・GPU相性チェック</b><small>CPU と GPU の相性・ボトルネックを確認</small></a></div><div class="nv-row"><a href="/archives/2776/">AIM TUNER(Windows用ソフト)</a><a href="/app/">無料ツール一覧</a></div></div></div>
+    <div class="nv-g is-here"><button type="button" aria-expanded="false" aria-controls="nv-ar">記事<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-ar"><div class="nv-l"><a href="/pc/"><b>PC設定</b><small>Windows・グラボ・パーツ</small></a><a href="/fps/"><b>ゲーム・上達</b><small>ゲーム別・感度・上達・用語</small></a><a href="/network/" aria-current="page"><b>回線</b><small>Ping・ラグ・Wi-Fi</small></a><a href="/device/"><b>デバイス</b><small>マウス・モニター・音</small></a></div><div class="nv-row"><a href="/archives/">すべての記事</a><a href="/aim/">PC設定大全(効果と安全さで選ぶ図鑑)</a><a href="/topics/">話題の索引</a><a href="/saved/">あとで読む・履歴</a></div></div></div>
+    <a class="nv-x" href="/archives/2776/">AIM TUNER</a><a href="/lag/" class="nv-x nav-lag">ラグ対策<small>PR</small></a>
+    <a class="nv-sv" href="/saved/">あとで読む・履歴</a>
   </nav>
   <button class="find-btn" type="button" data-find aria-label="サイトの中を探す" aria-keyshortcuts="/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>探す</span><kbd aria-hidden="true">/</kbd></button>
   <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
@@ -47,23 +47,23 @@
 <main id="main">
 <div class="in p-layout"><article class="post p-col">
 <div class="p-head">
-  <nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><a href="/archives/">記事</a><span>›</span><a href="/network/">回線</a></nav>
-  <h1><span class="tseg">CS2のパケットロス・ジッター対策｜</span><span class="tseg">バッファリング設定とテレメトリの見方</span></h1>
-  <div class="p-meta"><a class="lbl-a" href="/network/"><span class="lbl" data-sec="network">回線</span></a><span>公開 <time datetime="2026-12-15">2026.12.15</time></span><span class="rt">約9分で読めます</span><button class="sv-b" type="button" data-save="2789" aria-pressed="false" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 4h11v16l-5.5-4-5.5 4z"/></svg><span>あとで読む</span></button></div>
+  <a class="skip-l sk-toc" href="#sbtoc">目次へ移動</a><nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><a href="/archives/">記事</a><span>›</span><a href="/network/">回線</a></nav>
+  <h1><span class="tseg">CS2のパケットロス・ジッター対策⁠｜</span><span class="tseg">バッファリング設定とテレメトリの見方</span></h1>
+  <div class="p-meta"><a class="gch" href="/games/counter-strike-2/" style="--gc:#9D681B">CS2</a><span class="d0">公開 <time datetime="2026-12-15">2026.12.15</time></span><span class="rt">約9分で読めます</span><button class="sv-b" type="button" data-save="2789" aria-pressed="false" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 4h11v16l-5.5-4-5.5 4z"/></svg><span>あとで読む</span></button></div>
 </div>
 <div class="p-wrap"><div class="p-main">
-<figure class="p-eye cov cv0 cp1" data-sec="network" style="--fs:13.5;--fl:4.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2789</span><span class="cov-t" lang="ja">CS2の通信設定</span></span></figure><p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p>
+<section class="ans" aria-label="結論"><p class="ans-k">結論</p><p class="ans-p">CS2 のバッファリング設定は、<strong>有線で通信が安定しているなら「なし(None)」のまま、宅内を直しても取りこぼしが残るときだけ「1」を試す</strong>のが基本です。上げるほど通信の乱れには強くなりますが、そのぶん実質の Ping が増えます。</p><ul class="ans-l google-anno-skip"><li><a href="#h-e1052c"><small>やること</small><b>バッファリング設定の選び方</b><i aria-hidden="true">↓</i></a></li><li><a href="#h-c82b12"><small>元に戻す</small><b>うまくいかないとき・元に戻す方法</b><i aria-hidden="true">↓</i></a></li></ul></section><p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。</p>
 <div class="prose">
-<p>結論から言うと、CS2 のバッファリング設定は、<strong>有線で通信が安定しているなら「なし(None)」のまま、宅内を直しても取りこぼしが残るときだけ「1」を試す</strong>のが基本です。上げるほど通信の乱れには強くなりますが、そのぶん実質の Ping が増えます。</p>
+
 <p>「とりあえず 2 にしておく」と、もともと安定している人は遅れだけを足すことになります。先にテレメトリ(画面に出る通信の状態表示)で、乱れが本当に起きているかを見てください。この記事では、表示の出し方と見方、設定の選び方、先に直したい宅内の原因を順に説明します。</p>
-<details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-7feca8">そもそもバッファリングは何をしているのか</a></li><li class="toc-2"><a href="#h-1e01a3">テレメトリで通信の状態を表示する</a></li><li class="toc-3"><a href="#h-c90a76">どの数字を見るか</a></li><li class="toc-2"><a href="#h-e1052c">バッファリング設定の選び方</a></li><li class="toc-3"><a href="#h-2355fc">試す順番</a></li><li class="toc-2"><a href="#h-0fb820">設定より先に直したい宅内の原因</a></li><li class="toc-3"><a href="#h-e04891">Wi-Fi から有線に変えて比べる</a></li><li class="toc-3"><a href="#h-3fa307">家族の動画やダウンロードと重なっていないか</a></li><li class="toc-3"><a href="#h-a78a25">ルーターまでの通信を確かめる</a></li><li class="toc-3"><a href="#h-04acf0">自宅の外が原因のとき</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-7feca8">そもそもバッファリングは何をしているのか</h2>
+<details class="toc"><summary>目次<small>6章</small></summary><ol><li class="toc-2"><a href="#h-7feca8">そもそもバッファリングは何をしているのか</a></li><li class="toc-2"><a href="#h-1e01a3">テレメトリで通信の状態を表示する</a></li><li class="toc-3"><a href="#h-c90a76">どの数字を見るか</a></li><li class="toc-2"><a href="#h-e1052c">バッファリング設定の選び方</a></li><li class="toc-3"><a href="#h-2355fc">試す順番</a></li><li class="toc-2"><a href="#h-0fb820">設定より先に直したい宅内の原因</a></li><li class="toc-3"><a href="#h-e04891">Wi-Fi から有線に変えて比べる</a></li><li class="toc-3"><a href="#h-3fa307">家族の動画やダウンロードと重なっていないか</a></li><li class="toc-3"><a href="#h-a78a25">ルーターまでの通信を確かめる</a></li><li class="toc-3"><a href="#h-04acf0">自宅の外が原因のとき</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-7feca8">そもそもバッファリングは何をしているのか</h2>
 <p>CS2 の公式サーバーは、1秒を64回に区切ってゲームを進めています。この1区切りが「ティック」で、長さは約15.6ミリ秒です。PC には、このペースに合わせてサーバーから情報が届きます。</p>
 <p>ところが、回線の状態によっては情報の届く間隔がばらつきます。これが<strong>ジッター</strong>です。途中で消えて届かないのが<strong>パケットロス</strong>です。使う時刻までに情報がそろわないと、そのティックは取りこぼしになり、敵の動きが飛んだり、カクッと引っかかったりします。</p>
 <p>バッファリングは、情報を使う時刻を少し後ろにずらして、遅れて届いたぶんを待つ仕組みです。</p>
-<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2789-1.svg"><svg role="img" aria-label="バッファなしでは遅れて届いた情報が使う時刻に間に合わず取りこぼしになり、バッファ1では使う時刻を約15.6ミリ秒後ろにずらすので間に合うが、そのぶん表示も遅れることを比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 バッファリングの働き(例)</small><b>少し待てば、遅れた情報も間に合う</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2789-1.svg"><svg role="img" aria-label="バッファなしでは遅れて届いた情報が使う時刻に間に合わず取りこぼしになり、バッファ1では使う時刻を約15.6ミリ秒後ろにずらすので間に合うが、そのぶん表示も遅れることを比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="37 102 885 466" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="640" fill="#FFFFFF"/>
-<text x="48" y="40" font-size="16" font-weight="400" fill="#6F717A" text-anchor="start" letter-spacing="1">FIG.01 — バッファリングの働き(例)</text>
-<text x="48" y="90" font-size="36" font-weight="900" fill="#17181C" text-anchor="start">少し待てば、遅れた情報も間に合う</text>
+
+
 <text x="48" y="150" font-size="26" font-weight="700" fill="#17181C" text-anchor="start">設定「なし」</text>
 <rect x="48" y="212" width="864" height="76" rx="12" fill="#F4F2EE"/>
 <path d="M72 250 H880" stroke="#CFCBC2" stroke-width="3"/>
@@ -88,8 +88,33 @@
 <text x="530" y="460" font-size="22" font-weight="400" fill="#6F717A" text-anchor="middle">遅れて届いた</text>
 <path d="M690 442 V558" stroke="#FF5A1F" stroke-width="5"/>
 <text x="690" y="430" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">使う時刻</text>
-<text x="48" y="592" font-size="24" font-weight="700" fill="#17181C" text-anchor="start">間に合う。ただし全部が約15.6ミリ秒遅れる</text>
-</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+
+</svg></div><div class="fig-s fig-m"><svg role="img" aria-label="バッファなしでは遅れて届いた情報が使う時刻に間に合わず取りこぼしになり、バッファ1では使う時刻を約15.6ミリ秒後ろにずらすので間に合うが、そのぶん表示も遅れることを比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="28" font-size="19" font-weight="700" fill="#17181C">設定「なし」</text>
+<text x="165.2" y="56" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">使う時刻</text>
+<text x="82.5" y="82" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">時間どおりに届いた</text>
+<text x="221.8" y="82" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">遅れて届いた</text>
+<rect x="12" y="94" width="376" height="54" rx="10" fill="#F4F2EE"/>
+<path d="M22 121H376" fill="none" stroke="#CFCBC2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="47.7" cy="121" r="11" fill="#17181C"/>
+<circle cx="82.5" cy="121" r="11" fill="#17181C"/>
+<circle cx="117.3" cy="121" r="11" fill="#17181C"/>
+<circle cx="221.8" cy="121" r="11" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<path d="M165.2 64V156" stroke="#FF5A1F" stroke-width="4"/>
+<text x="12" y="182" font-size="17" font-weight="700" fill="#17181C">使う時刻に間に合わず、取りこぼしになる</text>
+<path d="M12 204H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 8"/>
+<text x="12" y="242" font-size="19" font-weight="700" fill="#17181C">設定「1」</text>
+<text x="291.4" y="270" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">使う時刻</text>
+<text x="82.5" y="296" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">時間どおりに届いた</text>
+<text x="221.8" y="296" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">遅れて届いた</text>
+<rect x="12" y="308" width="376" height="54" rx="10" fill="#F4F2EE"/>
+<path d="M22 335H376" fill="none" stroke="#CFCBC2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="47.7" cy="335" r="11" fill="#17181C"/>
+<circle cx="82.5" cy="335" r="11" fill="#17181C"/>
+<circle cx="117.3" cy="335" r="11" fill="#17181C"/>
+<circle cx="221.8" cy="335" r="11" fill="#FFFFFF" stroke="#17181C" stroke-width="3"/>
+<path d="M291.4 278V370" stroke="#FF5A1F" stroke-width="4"/>
+</svg></div></div><p class="fig-n"><span>間に合う。ただし全部が約15.6ミリ秒遅れる</span></p><figcaption class="fig-hint"><span aria-hidden="true">横に動かせます</span><button type="button" class="fig-b" aria-pressed="false">全体を1画面で見る</button></figcaption></figure>
 <p class="cap">乱れに強くなる代わりに、間に合っていた情報まで遅れて使うことになる(時間のずれは例)</p>
 
 <p>ここで知っておきたいのは、<strong>「なし」でも、まったく待っていないわけではない</strong>ことです。Valve は、Source 2 エンジンがジッターをならすためのバッファを自動で足しており、多くのプレイヤーはそれで足りる、と説明しています。設定の「1」「2」は、その自動のぶんに上乗せするものです。</p>
@@ -104,7 +129,7 @@
 </ol>
 <p>原因が分かったら、「状態が悪いときだけ表示(If conditions are poor)」に変えると、ふだんは画面がすっきりします。</p>
 <h3 id="h-c90a76">どの数字を見るか</h3>
-<div class="tbl"><table>
+<div class="tbl"><table class="t-card">
 <thead>
 <tr>
 <th>表示</th>
@@ -114,24 +139,32 @@
 </thead>
 <tbody>
 <tr>
-<td>FPS・フレーム時間</td>
-<td>PC が絵を作る速さ</td>
-<td>グラフィック設定、裏で動くアプリ</td>
+<td data-l="
+
+表示"><div class="cc">FPS・フレーム時間</div></td>
+<td data-l="分かること"><div class="cc">PC が絵を作る速さ</div></td>
+<td data-l="乱れたときに疑うもの"><div class="cc">グラフィック設定、裏で動くアプリ</div></td>
 </tr>
 <tr>
-<td>Ping</td>
-<td>サーバーとの往復にかかる時間</td>
-<td>サーバーの距離、経路、宅内の混雑</td>
+<td data-l="
+
+表示"><div class="cc">Ping</div></td>
+<td data-l="分かること"><div class="cc">サーバーとの往復にかかる時間</div></td>
+<td data-l="乱れたときに疑うもの"><div class="cc">サーバーの距離、経路、宅内の混雑</div></td>
 </tr>
 <tr>
-<td>ネットワークの問題(取りこぼし)</td>
-<td>通信の乱れで失われたティックの割合</td>
-<td>Wi-Fi、宅内の混雑、回線</td>
+<td data-l="
+
+表示"><div class="cc">ネットワークの問題(取りこぼし)</div></td>
+<td data-l="分かること"><div class="cc">通信の乱れで失われたティックの割合</div></td>
+<td data-l="乱れたときに疑うもの"><div class="cc">Wi-Fi、宅内の混雑、回線</div></td>
 </tr>
 <tr>
-<td>詳細なネットワーク品質</td>
-<td>パケットロスとジッターの生の数字</td>
-<td>ロスかジッターか、原因の切り分け</td>
+<td data-l="
+
+表示"><div class="cc">詳細なネットワーク品質</div></td>
+<td data-l="分かること"><div class="cc">パケットロスとジッターの生の数字</div></td>
+<td data-l="乱れたときに疑うもの"><div class="cc">ロスかジッターか、原因の切り分け</div></td>
 </tr>
 </tbody>
 </table></div>
@@ -143,7 +176,7 @@
 <p>詳細なネットワーク品質でジッターが出ていても、取りこぼしがほぼ 0 なら、自動のバッファで吸収できています。この場合は、設定を触る必要はありません。</p>
 <h2 id="h-e1052c">バッファリング設定の選び方</h2>
 <p>設定は、同じ「ゲーム」タブにあります。英語版の名前は「Buffering to smooth over packet loss / jitter」、Valve の日本語のお知らせでは「パケットロス/ジッターを解決するためのバッファリング」です。選択肢は「なし」「1」「2」の3つで、単位は「パケット」や「ティック」と表示されます。</p>
-<div class="tbl"><table>
+<div class="tbl"><table class="t-card">
 <thead>
 <tr>
 <th>設定</th>
@@ -153,29 +186,35 @@
 </thead>
 <tbody>
 <tr>
-<td>なし(None)</td>
-<td>追加なし(自動のぶんだけ)</td>
-<td>取りこぼしがほぼ出ない人。まずはここ</td>
+<td data-l="
+
+設定"><div class="cc">なし(None)</div></td>
+<td data-l="追加で待つ時間の目安"><div class="cc">追加なし(自動のぶんだけ)</div></td>
+<td data-l="向いている人"><div class="cc">取りこぼしがほぼ出ない人。まずはここ</div></td>
 </tr>
 <tr>
-<td>1</td>
-<td>約15.6ミリ秒(1ティック)</td>
-<td>宅内を直しても、ときどき取りこぼしが出る人</td>
+<td data-l="
+
+設定"><div class="cc">1</div></td>
+<td data-l="追加で待つ時間の目安"><div class="cc">約15.6ミリ秒(1ティック)</div></td>
+<td data-l="向いている人"><div class="cc">宅内を直しても、ときどき取りこぼしが出る人</div></td>
 </tr>
 <tr>
-<td>2</td>
-<td>約31.3ミリ秒(2ティック)</td>
-<td>1でも取りこぼしが続き、環境をすぐに変えられない人</td>
+<td data-l="
+
+設定"><div class="cc">2</div></td>
+<td data-l="追加で待つ時間の目安"><div class="cc">約31.3ミリ秒(2ティック)</div></td>
+<td data-l="向いている人"><div class="cc">1でも取りこぼしが続き、環境をすぐに変えられない人</div></td>
 </tr>
 </tbody>
 </table></div>
 <p>時間は、64ティックのサーバーで1ティックの長さから計算した目安です。海外の解説記事によると、ゲーム内の説明文にも「取りこぼしは減るが、実質の Ping は増える」という内容が書かれています。また、この待ち時間は、サーバーから届く情報だけでなく、自分の操作を送る側にもかかるとされています。</p>
 <p>たとえば 2 は、片側だけでも約31ミリ秒の上乗せです。Ping が低い国内サーバーで遊んでいる人ほど、この差は相対的に大きくなります。一方で、取りこぼしが多い環境では、敵の動きが飛ぶよりも、少し遅れてなめらかに見えるほうが撃ちやすいこともあります。<strong>どちらが得かは、取りこぼしが実際に出ているかで決まります。</strong></p>
 <h3 id="h-2355fc">試す順番</h3>
-<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2789-2.svg"><svg role="img" aria-label="テレメトリで取りこぼしを見て、ほぼなければバッファリングなしのまま、出ていれば有線化と宅内の混雑対策をし、それでも残るときだけ1、さらに残るときだけ2を試す流れの図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 試す順番</small><b>数字を見てから、1段ずつ上げる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2789-2.svg"><svg role="img" aria-label="テレメトリで取りこぼしを見て、ほぼなければバッファリングなしのまま、出ていれば有線化と宅内の混雑対策をし、それでも残るときだけ1、さらに残るときだけ2を試す流れの図" xmlns="http://www.w3.org/2000/svg" viewBox="38 102 884 578" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="720" fill="#FFFFFF"/>
-<text x="48" y="40" font-size="16" font-weight="400" fill="#6F717A" text-anchor="start" letter-spacing="1">FIG.02 — 試す順番</text>
-<text x="48" y="90" font-size="36" font-weight="900" fill="#17181C" text-anchor="start">数字を見てから、1段ずつ上げる</text>
+
+
 <rect x="48" y="124" width="424" height="96" rx="12" fill="#F4F2EE" stroke="#17181C" stroke-width="3"/>
 <text x="260.0" y="164.0" font-size="25" font-weight="700" fill="#17181C" text-anchor="middle">「なし」で</text>
 <text x="260.0" y="198.0" font-size="25" font-weight="700" fill="#17181C" text-anchor="middle">取りこぼしを見る</text>
@@ -206,7 +245,39 @@
 <text x="260.0" y="631.0" font-size="25" font-weight="700" fill="#17181C" text-anchor="middle">「2」を試す</text>
 <text x="500" y="614" font-size="22" font-weight="400" fill="#6F717A" text-anchor="start">最後の手段。</text>
 <text x="500" y="646" font-size="22" font-weight="400" fill="#6F717A" text-anchor="start">約31.3ミリ秒の待ちが増える</text>
-</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+</svg></div><div class="fig-s fig-m"><svg role="img" aria-label="テレメトリで取りこぼしを見て、ほぼなければバッファリングなしのまま、出ていれば有線化と宅内の混雑対策をし、それでも残るときだけ1、さらに残るときだけ2を試す流れの図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 448" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="12" y="10" width="186" height="74" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="105" y="41" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">「なし」で</text>
+<text x="105" y="66" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">取りこぼしを見る</text>
+<text x="225" y="39" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">出ない</text>
+<path d="M199 50 H249 M241 43 L249 50 L241 57" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="254" y="19" width="134" height="56" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="321" y="53" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">「なし」のまま</text>
+<path d="M105 86 V124 M98 116 L105 124 L112 116" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="111" font-size="16" font-weight="400" fill="#6F717A">出る</text>
+<rect x="12" y="128" width="186" height="74" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="2.5"/>
+<text x="105" y="159" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">有線化・宅内の</text>
+<text x="105" y="184" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">混雑を直して見る</text>
+<text x="225" y="157" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">出ない</text>
+<path d="M199 168 H249 M241 161 L249 168 L241 175" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="254" y="137" width="134" height="56" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="321" y="171" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">「なし」のまま</text>
+<path d="M105 204 V242 M98 234 L105 242 L112 234" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="229" font-size="16" font-weight="400" fill="#6F717A">出る</text>
+<rect x="12" y="246" width="186" height="74" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="105" y="289" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">「1」にして見る</text>
+<text x="225" y="275" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">出ない</text>
+<path d="M199 286 H249 M241 279 L249 286 L241 293" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="254" y="255" width="134" height="56" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="321" y="289" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">「1」で使う</text>
+<path d="M105 322 V360 M98 352 L105 360 L112 352" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="347" font-size="16" font-weight="400" fill="#6F717A">出る</text>
+<rect x="12" y="364" width="186" height="74" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="105" y="407" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">「2」を試す</text>
+<text x="212" y="382" font-size="16" font-weight="400" fill="#6F717A">最後の手段。</text>
+<text x="212" y="406" font-size="16" font-weight="400" fill="#6F717A">約31.3ミリ秒の</text>
+<text x="212" y="430" font-size="16" font-weight="400" fill="#6F717A">待ちが増える</text>
+</svg></div></div><figcaption class="fig-hint"><span aria-hidden="true">横に動かせます</span><button type="button" class="fig-b" aria-pressed="false">全体を1画面で見る</button></figcaption></figure>
 <ol>
 <li>「なし」にして、いつもの時間帯に数試合遊び、取りこぼしの出方を書き留めます。</li>
 <li>ほぼ出ないなら、そのままで終わりです。</li>
@@ -220,10 +291,10 @@
 <h3 id="h-e04891">Wi-Fi から有線に変えて比べる</h3>
 <p>Wi-Fi は、電波の干渉や、ほかの機器との順番待ちで、届く間隔がばらつきやすい接続です。一度 LAN ケーブルでルーターに直接つなぎ、同じテレメトリを見てください。有線で取りこぼしが消えるなら、原因は Wi-Fi です。</p>
 <p>有線にできないときは、<a href="/archives/1869/">ゲームに向く Wi-Fi の帯域</a>を参考に、5GHz か 6GHz でルーターの近くから試します。</p>
-<div class="prod"><span class="prod-pr">PR</span><div class="prod-img prod-noimg"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-42 -72v-14M-42 72v14M-72 -42h-14M72 -42h14"/><path d="M-21 -72v-14M-21 72v14M-72 -21h-14M72 -21h14"/><path d="M0 -72v-14M0 72v14M-72 0h-14M72 0h14"/><path d="M21 -72v-14M21 72v14M-72 21h-14M72 21h14"/><path d="M42 -72v-14M42 72v14M-72 42h-14M72 42h14"/><rect x="-72" y="-72" width="144" height="144" rx="6" fill="#FFFFFF"/><rect x="-36" y="-36" width="72" height="72" rx="2" fill="#FF5A1F"/></g></svg></div><div class="prod-body"><p class="prod-name">CAT6A の LAN ケーブル</p><p class="prod-note">Wi-Fi の揺れが原因かどうかは、有線でつないで同じ表示を見比べるのがいちばん確実です。</p><div class="prod-btns"><a class="pb pb-amazon" href="https://www.amazon.co.jp/s?k=LAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%20CAT6A&amp;tag=aim01-22" rel="sponsored nofollow noopener" target="_blank">Amazon</a><a class="pb pb-rakuten" href="https://hb.afl.rakuten.co.jp/hgc/1d37b754.97b26f56.1d37b755.887edd0a/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLAN%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2520CAT6A%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLAN%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2520CAT6A%2F" rel="sponsored nofollow noopener" target="_blank">楽天市場</a><a class="pb pb-yahoo" href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3574134&amp;pid=887147799&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DLAN%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2520CAT6A" rel="sponsored nofollow noopener" target="_blank">Yahoo!ショッピング</a></div></div></div>
+<div class="prod"><span class="prod-pr">PR</span><div class="prod-img prod-noimg"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-44 -66V-6M44 -66V-6"/><rect x="-86" y="-8" width="172" height="60" rx="6" fill="#FFFFFF"/><circle cx="-52" cy="22" r="5" fill="#FF5A1F" stroke="none"/><circle cx="-32" cy="22" r="5"/><circle cx="-12" cy="22" r="5"/><path d="M-30 -92a60 60 0 0 1 60 0M-17 -76a32 32 0 0 1 34 0"/></g></svg></div><div class="prod-body"><p class="prod-name">CAT6A の LAN ケーブル</p><p class="prod-note">Wi-Fi の揺れが原因かどうかは、有線でつないで同じ表示を見比べるのがいちばん確実です。</p><div class="prod-btns"><a class="pb pb-amazon" href="https://www.amazon.co.jp/s?k=LAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%20CAT6A&amp;tag=aim01-22" rel="sponsored nofollow noopener" target="_blank">Amazon</a><a class="pb pb-rakuten" href="https://hb.afl.rakuten.co.jp/hgc/1d37b754.97b26f56.1d37b755.887edd0a/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLAN%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2520CAT6A%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLAN%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2520CAT6A%2F" rel="sponsored nofollow noopener" target="_blank">楽天市場</a><a class="pb pb-yahoo" href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3574134&amp;pid=887147799&amp;vc_url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DLAN%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2520CAT6A" rel="sponsored nofollow noopener" target="_blank">Yahoo!ショッピング</a></div></div></div>
 <h3 id="h-3fa307">家族の動画やダウンロードと重なっていないか</h3>
 <p>特定の時間だけ乱れるなら、宅内の混雑を疑います。大きなダウンロードやアップロードが走ると、ルーターの中に行列ができ、ゲームの通信まで待たされます。自分の PC でも、Steam のダウンロードやクラウドの同期が裏で動いていないかを確かめてください。</p>
-<a class="lc" href="/archives/2786/"><div class="lc-thumb cov cv1 cp0" data-sec="network" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2786</span><span class="cov-t" lang="ja">混むと遅れる</span></span></div><span class="lc-b"><span class="lc-t">バッファブロートとは?家族の動画やDLでPingが跳ねる原因と調べ方</span><span class="lc-d">速度テストは速いのに、家族が動画を見たりダウンロードしたりするとPingが跳ねるならバッファブロートを疑います。負荷時の遅延を測るテストの使…</span><span class="lc-more">この記事を読む →</span></span></a>
+<a class="lc" href="/archives/2786/"><div class="lc-thumb cov cv1 cp0" data-sec="network" style="--fs:12.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2786</span><span class="cov-t" lang="ja">混むと遅れる</span></span></div><span class="lc-b"><span class="lc-t">バッファブロートとは?家族の動画やDLでPingが跳ねる原因と調べ方</span><span class="lc-d">速度テストは速いのに、家族が動画を見たりダウンロードしたりするとPingが跳ねるならバッファブロートを疑います。負荷時の遅延を測るテストの使…</span><span class="lc-more">この記事を読む →</span></span></a>
 <h3 id="h-a78a25">ルーターまでの通信を確かめる</h3>
 <p>乱れの場所が自宅の中か外かは、Windows の ping でおおよそ分かります。</p>
 <ol>
@@ -251,16 +322,13 @@
 </ul>
 </div>
 
-<nav class="nx" aria-label="次に読む"><a class="nx-1" href="/archives/2791/" data-post="2791" data-sec="device"><div class="nx-th cov cv2 cp1" data-sec="device" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="28" y="6" width="44" height="88" rx="22"/><path d="M50 6v34M28 40h44"/><rect class="f" x="46" y="16" width="8" height="14" rx="4"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2791</span><span class="cov-t" lang="ja">SOCDのルール</span></span></div><span class="nx-b"><span class="nx-k">次に読む</span><span class="nx-t">SOCD(Snap Tap)とは?CS2でキックされる理由とゲーム別のルール・切り方</span><span class="nx-d">キーボードの SOCD(Snap Tap)の仕組みと、ラピッドトリガーとの違いを図で解説。CS2 は公式サーバーでキックの対象、VALORANT は大会規約で条…</span></span></a><ul><li><a href="/archives/2785/" data-post="2785">CS2の新しいクロスヘア設定｜ピクセル単位の数値とスタイルの決め方</a></li><li><a href="/archives/2801/" data-post="2801">海外から日本のゲームサーバーで遊ぶとPingが高い理由と下げ方</a></li><li><a href="/archives/2796/" data-post="2796">ラバーバンドとは?ゲームで巻き戻る・ワープする原因と直し方</a></li></ul></nav>
-<p class="ls-one"><a href="/archives/1474/"><small>連載 全6本</small><b>ラグ・Ping の悩みを、順番に解決する →</b></a></p>
-
+<nav class="fin" aria-label="次に読む"><a class="fin-1" href="/archives/2779/" data-post="2779" data-sec="network"><span class="fin-k">次に読む<em>取りこぼしの場所を探すとき</em></span><b>パケットロスの原因と調べ方｜pingとpathpingで場所を切り分けて直す方法</b><span class="fin-d">Ping・ジッターとの違い、Windows の ping・pathping・tracert で起きている場所を切り分ける手順と結果の読み方…</span><i aria-hidden="true">→</i></a><ul><li><a href="/archives/2759/" data-post="2759"><small>数字は良いのに撃ち負けるとき</small><span>Pingは低いのに撃ち負ける？回線遅延とPCの遅延の違いと見直し方</span></a></li><li><a href="/archives/1940/" data-post="1940"><small>ロスがないのにカクつくとき</small><span>fpsが安定しない原因と直し方｜上限設定・Reflex・温度の見直し順</span></a></li></ul><p class="fin-w"><span>まとめて見る</span><a href="/games/counter-strike-2/">CS2のまとめ</a><a href="/trouble/ping/">困りごと「Ping・ラグ」</a><a href="/archives/?t=ping">Ping・ラグの記事 27本</a></p></nav>
 
 
 <section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://steamcommunity.com/games/CSGO/announcements/detail/4472731215261073716?l=japanese" rel="noopener" target="_blank">Counter-Strike 2 アップデート 2024年11月12日(Valve のお知らせ・日本語)</a></li><li><a href="https://store.steampowered.com/news/posts/?feed=steam_community_announcements&amp;appids=730&amp;enddate=1732746537" rel="noopener" target="_blank">Counter-Strike 2 のお知らせ一覧(Steam。2024年11月のパッチノートを含む)</a></li><li><a href="https://www.negitaku.org/news/n-26690" rel="noopener" target="_blank">『Counter-Strike 2』アップデート(2024-11-12)、ネットワークの改善を実施(Negitaku。Valve の説明の日本語訳)</a></li><li><a href="https://community.skin.club/en/articles/interp-settings-cs2" rel="noopener" target="_blank">CS2 Interp Settings(skin.club。現在の設定メニューと遅れの解説。非公式)</a></li></ul></section>
-<div class="p-terms"><a href="/archives/?g=cs2">CS2</a><a href="/archives/?t=ping">Ping・ラグ</a><a href="/archives/tag/回線/">#回線</a><a href="/archives/tag/競技fps/">#競技FPS</a></div>
+<div class="p-terms"><a href="/games/counter-strike-2/">CS2</a><a href="/archives/?t=ping">Ping・ラグ</a><a href="/archives/tag/回線/">#回線</a><a href="/archives/tag/競技fps/">#競技FPS</a></div>
 </div></div>
-</article><aside class="side" aria-label="サイドバー"><div class="sb-run"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-7feca8">そもそもバッファリングは何をしているのか</a></li><li class="toc-2"><a href="#h-1e01a3">テレメトリで通信の状態を表示する</a></li><li class="toc-3"><a href="#h-c90a76">どの数字を見るか</a></li><li class="toc-2"><a href="#h-e1052c">バッファリング設定の選び方</a></li><li class="toc-3"><a href="#h-2355fc">試す順番</a></li><li class="toc-2"><a href="#h-0fb820">設定より先に直したい宅内の原因</a></li><li class="toc-3"><a href="#h-e04891">Wi-Fi から有線に変えて比べる</a></li><li class="toc-3"><a href="#h-3fa307">家族の動画やダウンロードと重なっていないか</a></li><li class="toc-3"><a href="#h-a78a25">ルーターまでの通信を確かめる</a></li><li class="toc-3"><a href="#h-04acf0">自宅の外が原因のとき</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn dl-pc" href="/dl/AIM-TUNER-setup.zip">無料版をダウンロード<small>Windows・3.0MB</small><span aria-hidden="true">↓</span></a><a class="btn sb-btn dl-sp" href="/archives/2776/">Windows用ソフトの説明を見る<span aria-hidden="true">→</span></a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div></div><div class="sb sb-lag dup"><p class="sb-h">ラグ対策ツール <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
-<section class="in sec p-rel"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>同じ話題の記事</span></span></h2></div><a class="more" href="/archives/?t=ping">Ping・ラグの記事をすべて見る →</a></div><div class="grid grid-3"><article class="card" data-sec="network" data-post="2763"><a class="card-a" href="/archives/2763/"><div class="thumb cov cv2 cp0" data-sec="network" style="--fs:9;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 22L50 50L84 26M50 50L28 82M50 50L80 74M18 22L28 82"/><circle cx="18" cy="22" r="7"/><circle cx="84" cy="26" r="7"/><circle cx="28" cy="82" r="7"/><circle cx="80" cy="74" r="7"/><circle class="f" cx="50" cy="50" r="9"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2763</span><span class="cov-t" lang="ja">GearUP Boosterは危険</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2025-08-12">2025.08.12</time><span class="upd">更新 2026.12.13</span></div><h3 class="card-t">GearUP Boosterは危険？BANされる？運営会社と安全に使う確認ポイント</h3></div></a></article><article class="card" data-sec="network" data-post="2589"><a class="card-a" href="/archives/2589/"><div class="thumb cov cv2 cp1" data-sec="network" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2589</span><span class="cov-t" lang="ja">VPNとGPN</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2024-12-23">2024.12.23</time><span class="upd">更新 2026.12.13</span></div><h3 class="card-t">VPNとGPNの違い｜ゲームのPingを下げたいときに選ぶべきはどっち？</h3></div></a></article><article class="card" data-sec="network" data-post="2575"><a class="card-a" href="/archives/2575/"><div class="thumb cov cv2 cp1" data-sec="network" style="--fs:17;--fl:3.4" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="73" width="12" height="17" rx="2"/><rect x="25" y="56" width="12" height="34" rx="2"/><rect x="44" y="39" width="12" height="51" rx="2"/><rect x="63" y="22" width="12" height="68" rx="2" class=f/><rect x="82" y="5" width="12" height="85" rx="2"/></svg><span class="cov-k">NETWORK</span><span class="cov-no">No.2575</span><span class="cov-t" lang="ja">WTFast</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="network">回線</span><time datetime="2024-12-23">2024.12.23</time><span class="upd">更新 2026.12.09</span></div><h3 class="card-t">WTFastとは？GPNでPingが下がる仕組みと、効く人・効かない人</h3></div></a></article></div></section>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-run"><div class="sb-sticky has-toc"><details class="toc sb-toc" id="sbtoc" tabindex="-1" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-7feca8">そもそもバッファリングは何をしているのか</a></li><li class="toc-2"><a href="#h-1e01a3">テレメトリで通信の状態を表示する</a></li><li class="toc-3"><a href="#h-c90a76">どの数字を見るか</a></li><li class="toc-2"><a href="#h-e1052c">バッファリング設定の選び方</a></li><li class="toc-3"><a href="#h-2355fc">試す順番</a></li><li class="toc-2"><a href="#h-0fb820">設定より先に直したい宅内の原因</a></li><li class="toc-3"><a href="#h-e04891">Wi-Fi から有線に変えて比べる</a></li><li class="toc-3"><a href="#h-3fa307">家族の動画やダウンロードと重なっていないか</a></li><li class="toc-3"><a href="#h-a78a25">ルーターまでの通信を確かめる</a></li><li class="toc-3"><a href="#h-04acf0">自宅の外が原因のとき</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn dl-pc" href="/dl/AIM-TUNER-setup.zip">無料版をダウンロード<small>Windows・3.0MB</small><span aria-hidden="true">↓</span></a><a class="btn sb-btn dl-sp" href="/archives/2776/">Windows用ソフトの説明を見る<span aria-hidden="true">→</span></a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div></div></aside></div>
 </main>
 <footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><div class="f-go"><button class="btn f-find" type="button" data-find>サイトの中を探す<span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span></button><a class="f-tr" href="/trouble/">困りごとから探す →</a></div></div><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
@@ -284,25 +352,19 @@
 })();
 </script>
 <noscript><style>.fd{display:none}</style></noscript>
-<script>window.UAIM={ix:"/assets/search.json?v=99b79166",pr:"/assets/products.json?v=f00e10c9"}</script>
-<script defer src="/assets/site.js?v=1a9e40e9"></script>
+<script>window.UAIM={ix:"/assets/search.json?v=f927fc11",pr:"/assets/products.json?v=388fa054"}</script>
+<script defer src="/assets/site.js?v=11a05ff1"></script>
 <script>
 (function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
   var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length) return;
   var hs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); }), now=-2, k=0;
   /* 小見出しは、いま読んでいる章のぶんだけ開く(目次が枠に収まるように) */
   var li=links.map(function(a){ return a.parentNode; }), ch=0, own=li.map(function(l){ if(l.className==='toc-2') ch++; return ch; });
-  function f(){ k=0; var c=-1; hs.forEach(function(h,i){ if(h&&h.getBoundingClientRect().top<150) c=i; }); if(c===now) return;
+  function f(){ k=0; var c=-1; hs.forEach(function(h,i){ if(h&&h.getBoundingClientRect().top<innerHeight*.3) c=i; }); if(c===now) return;
     if(links[now]) links[now].classList.remove('on'); now=c; var o=c<0?1:own[c]; li.forEach(function(l,i){ l.classList.toggle('fold',l.className.indexOf('toc-3')>=0&&own[i]!==o); }); var a=links[c]; if(!a) return; a.classList.add('on');
     var b=a.closest('.sb-toc'), r=a.getBoundingClientRect(), q=b.getBoundingClientRect(); if(r.bottom>q.bottom-34||r.top<q.top+40) b.scrollTop+=r.top-q.top-b.clientHeight/2; }
   addEventListener('scroll',function(){ if(!k){ k=1; requestAnimationFrame(f); } },{passive:true}); f();
 })();
 </script>
-<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
-function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
-var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
-var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");var U=window.UAIMSite;if(U)U.layer(d,z);setTimeout(function(){t.classList.add("off")},2600);
-function z(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function c(){z();if(U)U.unlay(d)}function k(e){if(e.key==="Escape")c()}
-x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
 </body>
 </html>

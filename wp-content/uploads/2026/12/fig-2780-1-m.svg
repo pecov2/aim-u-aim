@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 472" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="110" y="9" width="180" height="62" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="36" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">マウス</text>
+<text x="200" y="59" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">センサー・DPI</text>
+<path d="M200 73 V97 M194 90 L200 97 L206 90" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="100" y="102" width="200" height="66" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="200" y="131" font-size="18" font-weight="700" fill="#C23A06" text-anchor="middle">Raw Accel</text>
+<text x="200" y="155" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">ドライバーで変える</text>
+<text x="212" y="196" font-size="16" font-weight="700" fill="#C23A06">この後ろのすべてに効く</text>
+<path d="M200 171 V220 M40 220 H234" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 220 V298 M34 291 L40 298 L46 291" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M234 220 V298 M228 291 L234 298 L240 291" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="54" y="248" font-size="14" font-weight="400" fill="#6F717A">ふつうの入力</text>
+<text x="248" y="248" font-size="16" font-weight="700" fill="#17181C">Raw Input</text>
+<text x="248" y="269" font-size="14" font-weight="400" fill="#6F717A">(Windows の</text>
+<text x="248" y="288" font-size="14" font-weight="400" fill="#6F717A">加速を通らない)</text>
+<rect x="13" y="303" width="182" height="66" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="104" y="331" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">Windows の加速</text>
+<text x="104" y="355" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">ポインターの精度を高める</text>
+<path d="M104 371 V396 M98 389 L104 396 L110 389" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="401" width="182" height="62" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="104" y="428" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">カーソル</text>
+<text x="104" y="451" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">デスクトップ</text>
+<rect x="205" y="303" width="182" height="66" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="296" y="331" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ゲーム内の加速</text>
+<text x="296" y="355" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">ゲームの設定項目</text>
+<path d="M296 371 V396 M290 389 L296 396 L302 389" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="205" y="401" width="182" height="62" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="296" y="428" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">視点</text>
+<text x="296" y="451" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">FPS のエイム</text>
+</svg>

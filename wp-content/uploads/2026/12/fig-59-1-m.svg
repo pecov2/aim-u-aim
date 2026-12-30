@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="28" font-size="19" font-weight="700" fill="#17181C">パーキングあり(Windows default)</text>
+<text x="12" y="53" font-size="16" font-weight="400" fill="#6F717A">使わないコアを休ませ、電力と発熱を抑える</text>
+<rect x="22" y="70" width="80" height="58" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="62" y="105" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">稼働</text>
+<rect x="114" y="70" width="80" height="58" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="154" y="105" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">稼働</text>
+<rect x="206" y="70" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="246" y="105" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="298" y="70" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="338" y="105" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="22" y="140" width="80" height="58" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="62" y="175" font-size="17" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<rect x="114" y="140" width="80" height="58" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="154" y="175" font-size="17" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<rect x="206" y="140" width="80" height="58" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="246" y="175" font-size="17" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<rect x="298" y="140" width="80" height="58" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="338" y="175" font-size="17" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<text x="12" y="242" font-size="19" font-weight="700" fill="#17181C">パーキングなし(Off)</text>
+<text x="12" y="267" font-size="16" font-weight="400" fill="#6F717A">すべてのコアがすぐ仕事を受けられる</text>
+<rect x="13" y="280" width="374" height="148" rx="14" fill="none" stroke="#FF5A1F" stroke-width="3"/>
+<rect x="22" y="290" width="80" height="58" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="62" y="325" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">稼働</text>
+<rect x="114" y="290" width="80" height="58" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="154" y="325" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">稼働</text>
+<rect x="206" y="290" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="246" y="325" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="298" y="290" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="338" y="325" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="22" y="360" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="62" y="395" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="114" y="360" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="154" y="395" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="206" y="360" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="246" y="395" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="298" y="360" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="338" y="395" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="13" y="450" width="20" height="20" rx="5" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="44" y="466" font-size="16" font-weight="400" fill="#6F717A">稼働: 仕事をしている</text>
+<rect x="13" y="480" width="20" height="20" rx="5" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="44" y="496" font-size="16" font-weight="400" fill="#6F717A">待機: 起きていて、すぐ使える</text>
+<rect x="13" y="510" width="20" height="20" rx="5" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="44" y="526" font-size="16" font-weight="400" fill="#6F717A">休止(パーキング): 起きるまで少し待つ</text>
+</svg>

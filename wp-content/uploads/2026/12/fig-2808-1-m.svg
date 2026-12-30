@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 396" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="27" font-size="18" font-weight="700" fill="#17181C">ふつう</text>
+<text x="84" y="27" font-size="15" font-weight="400" fill="#6F717A">1つの帯域だけ</text>
+<rect x="13" y="42" width="58" height="56" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="42" y="76" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">PC</text>
+<rect x="303" y="42" width="84" height="56" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="345" y="76" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">ルーター</text>
+<path d="M75 70 H299" fill="none" stroke="#17181C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="187" y="60" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">5GHz</text>
+<path d="M12 112 H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 8"/>
+<text x="12" y="141" font-size="18" font-weight="700" fill="#17181C">eMLSR</text>
+<text x="84" y="141" font-size="15" font-weight="400" fill="#6F717A">空いた帯域へ切替</text>
+<rect x="13" y="174" width="58" height="56" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="42" y="208" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">PC</text>
+<rect x="303" y="174" width="84" height="56" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="345" y="208" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">ルーター</text>
+<path d="M75 188 H299" fill="none" stroke="#CFCBC2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8"/>
+<path d="M75 216 H299" fill="none" stroke="#FF5A1F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="187" y="178" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">5GHz(混雑)</text>
+<text x="187" y="240" font-size="16" font-weight="700" fill="#C23A06" text-anchor="middle">6GHz に切り替えて使う</text>
+<path d="M12 258 H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 8"/>
+<text x="12" y="287" font-size="18" font-weight="700" fill="#17181C">STR</text>
+<text x="84" y="287" font-size="15" font-weight="400" fill="#6F717A">複数で同時に送受信</text>
+<rect x="13" y="320" width="58" height="56" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="42" y="354" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">PC</text>
+<rect x="303" y="320" width="84" height="56" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="345" y="354" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">ルーター</text>
+<path d="M75 334 H299" fill="none" stroke="#17181C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M75 362 H299" fill="none" stroke="#17181C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="187" y="324" font-size="15" font-weight="400" fill="#17181C" text-anchor="middle">5GHz</text>
+<text x="187" y="385" font-size="15" font-weight="400" fill="#17181C" text-anchor="middle">6GHz</text>
+</svg>

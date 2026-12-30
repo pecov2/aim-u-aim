@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 372" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="12" y="8" width="376" height="330" rx="10" fill="#F4F2EE"/>
+<text x="26" y="36" font-size="18" font-weight="700" fill="#17181C">1000 Hz</text>
+<text x="374" y="36" font-size="16" font-weight="400" fill="#6F717A" text-anchor="end">間隔 1 ms</text>
+<path d="M28 64 H372" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 50 V78" fill="none" stroke="#17181C" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M372 50 V78" fill="none" stroke="#17181C" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="116" font-size="18" font-weight="700" fill="#17181C">2000 Hz</text>
+<text x="374" y="116" font-size="16" font-weight="400" fill="#6F717A" text-anchor="end">間隔 0.5 ms</text>
+<path d="M28 144 H372" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 130 V158" fill="none" stroke="#17181C" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 130 V158" fill="none" stroke="#17181C" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M372 130 V158" fill="none" stroke="#17181C" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="196" font-size="18" font-weight="700" fill="#17181C">4000 Hz</text>
+<text x="374" y="196" font-size="16" font-weight="400" fill="#6F717A" text-anchor="end">間隔 0.25 ms</text>
+<path d="M28 224 H372" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 210 V238" fill="none" stroke="#17181C" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M114 210 V238" fill="none" stroke="#17181C" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 210 V238" fill="none" stroke="#17181C" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M286 210 V238" fill="none" stroke="#17181C" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M372 210 V238" fill="none" stroke="#17181C" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="276" font-size="18" font-weight="700" fill="#17181C">8000 Hz</text>
+<text x="374" y="276" font-size="16" font-weight="400" fill="#6F717A" text-anchor="end">間隔 0.125 ms</text>
+<path d="M28 304 H372" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 290 V318" fill="none" stroke="#FF5A1F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M71 290 V318" fill="none" stroke="#FF5A1F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M114 290 V318" fill="none" stroke="#FF5A1F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M157 290 V318" fill="none" stroke="#FF5A1F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 290 V318" fill="none" stroke="#FF5A1F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M243 290 V318" fill="none" stroke="#FF5A1F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M286 290 V318" fill="none" stroke="#FF5A1F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M329 290 V318" fill="none" stroke="#FF5A1F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M372 290 V318" fill="none" stroke="#FF5A1F" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24" y="362" font-size="16" font-weight="400" fill="#6F717A">0 ms</text>
+<text x="376" y="362" font-size="16" font-weight="400" fill="#6F717A" text-anchor="end">1 ms</text>
+</svg>

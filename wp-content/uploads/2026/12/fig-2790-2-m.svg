@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 382" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="26" font-size="18" font-weight="700" fill="#17181C">何もしない場合</text>
+<rect x="13" y="38" width="166" height="68" rx="10" fill="#FF5A1F" stroke="#17181C" stroke-width="2"/>
+<text x="96" y="67" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">試合中に自分の</text>
+<text x="96" y="91" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">PC で作る</text>
+<path d="M186 72 H214 M207 66 L214 72 L207 78" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="221" y="38" width="166" height="68" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="304" y="67" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">作る瞬間に</text>
+<text x="304" y="91" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">カクつく</text>
+<path d="M12 123 H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 8"/>
+<text x="12" y="158" font-size="18" font-weight="700" fill="#17181C">NVIDIA の自動コンパイル</text>
+<rect x="13" y="170" width="166" height="68" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="96" y="199" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">空き時間に PC で</text>
+<text x="96" y="223" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">作り直す</text>
+<path d="M186 204 H214 M207 198 L214 204 L207 210" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="221" y="170" width="166" height="68" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="304" y="199" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">ドライバー</text>
+<text x="304" y="223" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">更新後に効く</text>
+<path d="M12 255 H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 8"/>
+<text x="12" y="290" font-size="18" font-weight="700" fill="#17181C">Advanced Shader Delivery</text>
+<rect x="13" y="302" width="166" height="68" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="96" y="331" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">先にクラウドで</text>
+<text x="96" y="355" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">作る</text>
+<path d="M186 336 H214 M207 330 L214 336 L207 342" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="221" y="302" width="166" height="68" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="304" y="331" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">完成品を</text>
+<text x="304" y="355" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">ダウンロード</text>
+</svg>

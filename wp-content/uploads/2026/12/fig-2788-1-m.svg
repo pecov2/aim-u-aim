@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 627" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="26" font-size="18" font-weight="700" fill="#17181C">ふつう</text>
+<rect x="13" y="38" width="198" height="48" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="112" y="68" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">マウス位置を読む</text>
+<path d="M112 90V114M105 105L112 114L119 105" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="118" width="198" height="48" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="112" y="148" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">GPU が描く</text>
+<path d="M112 170V194M105 185L112 194L119 185" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="198" width="198" height="48" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="112" y="228" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">画面に出る</text>
+<text x="228" y="117" font-size="15" font-weight="400" fill="#6F717A">描いている間に</text>
+<text x="228" y="139" font-size="15" font-weight="400" fill="#6F717A">動いたマウスの分は、</text>
+<text x="228" y="161" font-size="15" font-weight="400" fill="#6F717A">次のフレームまで</text>
+<text x="228" y="183" font-size="15" font-weight="400" fill="#6F717A">反映されない</text>
+<path d="M12 266H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 8"/>
+<text x="12" y="298" font-size="18" font-weight="700" fill="#C23A06">Frame Warp</text>
+<rect x="13" y="310" width="198" height="48" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="112" y="340" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">マウス位置を読む</text>
+<path d="M112 362V386M105 377L112 386L119 377" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="390" width="198" height="48" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="112" y="420" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">GPU が描く</text>
+<path d="M112 442V466M105 457L112 466L119 457" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="471" width="198" height="66" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="112" y="498.5" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">最新の位置へ</text>
+<text x="112" y="521.5" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">ずらす</text>
+<path d="M112 542V566M105 557L112 566L119 557" fill="none" stroke="#17181C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="570" width="198" height="48" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="112" y="600" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">画面に出る</text>
+<path d="M248 504H217M226 497L217 504L226 511" fill="none" stroke="#FF5A1F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256" y="510" font-size="16" font-weight="700" fill="#C23A06">直前のマウス入力</text>
+<text x="228" y="548" font-size="14" font-weight="400" fill="#6F717A">ずらしてできた隙間は、</text>
+<text x="228" y="570" font-size="14" font-weight="400" fill="#6F717A">前のフレームの情報で</text>
+<text x="228" y="592" font-size="14" font-weight="400" fill="#6F717A">埋める</text>
+</svg>

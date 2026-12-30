@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="13" y="9" width="374" height="68" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="28" y="37" font-size="18" font-weight="700" fill="#17181C">メーカーのソフトや本体で</text>
+<text x="28" y="63" font-size="18" font-weight="700" fill="#17181C">1000Hz を選べる?</text>
+<path d="M290 79 V117 M284 110 L290 117 L296 110" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="302" y="104" font-size="16" font-weight="700" fill="#6F717A">はい</text>
+<rect x="193" y="121" width="194" height="50" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="290" y="152" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">hidusbf は不要</text>
+<path d="M70 79 V195 M64 188 L70 195 L76 188" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="82" y="142" font-size="16" font-weight="700" fill="#6F717A">いいえ</text>
+<rect x="13" y="199" width="374" height="68" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="28" y="227" font-size="18" font-weight="700" fill="#17181C">Setup.exe の「Copy IDs」で</text>
+<text x="28" y="253" font-size="18" font-weight="700" fill="#17181C">BusSpeed を見る</text>
+<path d="M30 269 V511" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 327 H104 M97 321 L104 327 L97 333" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="44" y="317" font-size="18" font-weight="900" fill="#C23A06">Full</text>
+<rect x="110" y="287" width="277" height="80" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="248" y="321" font-size="18" font-weight="900" fill="#C23A06" text-anchor="middle">NOPATCH 版で試す</text>
+<text x="248" y="349" font-size="16" font-weight="400" fill="#17181C" text-anchor="middle">整合性はオンのまま</text>
+<path d="M30 419 H104 M97 413 L104 419 L97 425" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="44" y="409" font-size="18" font-weight="900" fill="#6F717A">High</text>
+<rect x="110" y="379" width="277" height="80" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="248" y="413" font-size="18" font-weight="900" fill="#17181C" text-anchor="middle">NOPATCH 版で試せる</text>
+<text x="248" y="441" font-size="16" font-weight="400" fill="#17181C" text-anchor="middle">上がる保証はない</text>
+<path d="M30 511 H104 M97 505 L104 511 L97 517" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="44" y="501" font-size="18" font-weight="900" fill="#6F717A">Low</text>
+<rect x="110" y="471" width="277" height="80" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="248" y="505" font-size="18" font-weight="900" fill="#17181C" text-anchor="middle">買い替えがおすすめ</text>
+<text x="248" y="533" font-size="16" font-weight="400" fill="#17181C" text-anchor="middle">2000Hz 以上も同じ</text>
+</svg>

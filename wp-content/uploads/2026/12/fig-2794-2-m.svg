@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 554" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="28" font-size="20" font-weight="700" fill="#17181C">ふつうの IPv4</text>
+<rect x="12" y="42" width="376" height="50" rx="10" fill="#17181C"/>
+<text x="200" y="73" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">IPv4 アドレス 1つ</text>
+<path d="M200 96 V122 M193 114 L200 122 L207 114" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="12" y="128" width="376" height="74" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="160" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">1軒で全部のポートを使える</text>
+<text x="200" y="186" font-size="16" font-weight="400" fill="#6F717A" text-anchor="middle">約6万5,000</text>
+<path d="M12 228 H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 8"/>
+<text x="12" y="266" font-size="20" font-weight="700" fill="#17181C">v6プラスなど(MAP-E)</text>
+<rect x="12" y="280" width="376" height="50" rx="10" fill="#17181C"/>
+<text x="200" y="311" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">IPv4 アドレス 1つ</text>
+<path d="M200 334 V360 M193 352 L200 360 L207 352" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13" y="368" width="374" height="52" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="36" y="400" font-size="18" font-weight="700" fill="#C23A06">あなた</text>
+<text x="364" y="400" font-size="16" font-weight="400" fill="#6F717A" text-anchor="end">範囲 A だけ</text>
+<rect x="13" y="430" width="374" height="52" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="36" y="462" font-size="18" font-weight="700" fill="#17181C">家 B</text>
+<text x="364" y="462" font-size="16" font-weight="400" fill="#6F717A" text-anchor="end">範囲 B だけ</text>
+<rect x="13" y="492" width="374" height="52" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="36" y="524" font-size="18" font-weight="700" fill="#17181C">家 C</text>
+<text x="364" y="524" font-size="16" font-weight="400" fill="#6F717A" text-anchor="end">範囲 C だけ</text>
+</svg>

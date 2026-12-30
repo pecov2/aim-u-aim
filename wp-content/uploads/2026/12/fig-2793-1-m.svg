@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 344" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="13.5" y="10" width="373" height="76" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="26" y="42" font-size="17" font-weight="900" fill="#17181C">1. NVIDIA App で「再インストール」</text>
+<text x="26" y="68" font-size="14" font-weight="400" fill="#6F717A">直前に入れていた1つ前のドライバーへ戻す</text>
+<path d="M200 91V129M193 120L200 129L207 120" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="216" y="116" font-size="15" font-weight="400" fill="#6F717A">直らない・選べない</text>
+<rect x="13.5" y="134" width="373" height="76" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="26" y="166" font-size="17" font-weight="900" fill="#17181C">2. デバイスマネージャーで「元に戻す」</text>
+<text x="26" y="192" font-size="14" font-weight="400" fill="#6F717A">前のドライバーが PC に残っているときだけ押せる</text>
+<path d="M200 215V253M193 244L200 253L207 244" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="216" y="240" font-size="15" font-weight="400" fill="#6F717A">直らない・押せない</text>
+<rect x="13.5" y="258" width="373" height="76" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="26" y="290" font-size="17" font-weight="900" fill="#C23A06">3. DDU で消して、古い版を入れ直す</text>
+<text x="26" y="316" font-size="14" font-weight="400" fill="#6F717A">2つ以上前に戻す・1と2で直らないとき</text>
+</svg>

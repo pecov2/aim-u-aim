@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 434" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="13" y="10" width="374" height="98" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="30" y="43" font-size="21" font-weight="900" fill="#17181C">1</text>
+<text x="58" y="43" font-size="19" font-weight="700" fill="#17181C">ハードの対応</text>
+<text x="58" y="70" font-size="16" font-weight="400" fill="#6F717A">GPU・CPU・マザーボード</text>
+<text x="58" y="94" font-size="16" font-weight="400" fill="#6F717A">(必要なら BIOS 更新)</text>
+<rect x="13" y="122" width="374" height="126" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="30" y="155" font-size="21" font-weight="900" fill="#17181C">2</text>
+<text x="58" y="155" font-size="19" font-weight="700" fill="#17181C">BIOS で有効</text>
+<text x="58" y="182" font-size="16" font-weight="400" fill="#6F717A">Above 4G Decoding・</text>
+<text x="58" y="206" font-size="16" font-weight="400" fill="#6F717A">Re-Size BAR・CSM オフ</text>
+<text x="58" y="234" font-size="16" font-weight="700" fill="#17181C">確認: システム情報で Yes</text>
+<rect x="13" y="262" width="374" height="74" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="30" y="295" font-size="21" font-weight="900" fill="#17181C">3</text>
+<text x="58" y="295" font-size="19" font-weight="700" fill="#17181C">ドライバーの判断</text>
+<text x="58" y="322" font-size="16" font-weight="400" fill="#6F717A">試したゲームだけプロファイルで有効</text>
+<rect x="13" y="350" width="374" height="74" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="30" y="383" font-size="21" font-weight="900" fill="#C23A06">4</text>
+<text x="58" y="383" font-size="19" font-weight="700" fill="#17181C">NVIDIA App で上書き</text>
+<text x="58" y="410" font-size="16" font-weight="400" fill="#6F717A">ゲームごとに有効・無効を切り替える</text>
+</svg>

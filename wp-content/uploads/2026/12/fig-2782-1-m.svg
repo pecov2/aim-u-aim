@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 652" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<path d="M164 104 H76" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164 296 H124" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164 405 H40" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164 517 H40" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="9" width="136" height="62" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="81" y="36" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">CPU</text>
+<text x="81" y="59" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">Windows・ゲーム</text>
+<path d="M76 187 V77 M70 84 L76 77 L82 84" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86" y="138" font-size="14" font-weight="400" fill="#6F717A">割り込み</text>
+<rect x="164" y="79" width="223" height="102" rx="10" fill="#F4F2EE" stroke="#FF5A1F" stroke-width="2.5"/>
+<text x="174" y="105" font-size="17" font-weight="700" fill="#17181C">割り込みモデレーション</text>
+<text x="174" y="128" font-size="14" font-weight="400" fill="#6F717A">届いた知らせをまとめて</text>
+<text x="174" y="148" font-size="14" font-weight="400" fill="#6F717A">CPU に伝えるか</text>
+<text x="174" y="168" font-size="14" font-weight="400" fill="#6F717A">1つずつ伝えるか</text>
+<rect x="13" y="190" width="136" height="62" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="81" y="217" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">NIC</text>
+<text x="81" y="240" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">LAN アダプター</text>
+<path d="M40 254 V578" fill="none" stroke="#17181C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M124 576 V262" fill="none" stroke="#17181C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M118 267 L124 260 L130 267" fill="none" stroke="#17181C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="74" y="301" font-size="14" font-weight="400" fill="#6F717A">待って</text>
+<text x="50" y="452" font-size="14" font-weight="400" fill="#6F717A">LAN</text>
+<text x="50" y="471" font-size="14" font-weight="400" fill="#6F717A">ケーブル</text>
+<rect x="164" y="256" width="223" height="80" rx="10" fill="#F4F2EE"/>
+<text x="174" y="282" font-size="17" font-weight="700" fill="#17181C">フロー制御</text>
+<text x="174" y="305" font-size="14" font-weight="400" fill="#6F717A">受け取りきれないとき</text>
+<text x="174" y="325" font-size="14" font-weight="400" fill="#6F717A">相手に「待って」と合図する</text>
+<rect x="164" y="352" width="223" height="104" rx="10" fill="#F4F2EE" stroke="#FF5A1F" stroke-width="2.5"/>
+<text x="174" y="378" font-size="17" font-weight="700" fill="#17181C">省電力イーサネット</text>
+<text x="174" y="401" font-size="14" font-weight="400" fill="#6F717A">通信のすき間で低電力に。</text>
+<text x="174" y="421" font-size="14" font-weight="400" fill="#6F717A">両端が対応して働く</text>
+<text x="174" y="441" font-size="14" font-weight="400" fill="#6F717A">(戻りに少し待ち)</text>
+<rect x="164" y="468" width="223" height="104" rx="10" fill="#F4F2EE"/>
+<text x="174" y="494" font-size="17" font-weight="700" fill="#17181C">速度とデュプレックス</text>
+<text x="174" y="517" font-size="14" font-weight="400" fill="#6F717A">ケーブルの両端で速さと</text>
+<text x="174" y="537" font-size="14" font-weight="400" fill="#6F717A">送り方をそろえる</text>
+<text x="174" y="557" font-size="14" font-weight="400" fill="#6F717A">基本は自動ネゴシエーション</text>
+<rect x="13" y="580" width="136" height="62" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="81" y="607" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ルーター</text>
+<text x="81" y="630" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">またはスイッチ</text>
+</svg>

@@ -23,8 +23,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/style.css?v=838b165f">
-<link rel="stylesheet" href="/assets/ui.css?v=d2945feb">
+<link rel="stylesheet" href="/assets/style.css?v=99123e57">
+<link rel="stylesheet" href="/assets/ui.css?v=f5d0ef35">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ParkControlの使い方｜CPUコアパーキングの設定・効果と元に戻す方法", "description": "Bitsum の無料ソフト ParkControl でコアパーキングを切る手順を解説。今の CPU で効果が小さい理由、Windows 11 の電源モードとの関係、Ryzen X3D の注意点、効いたかの確かめ方と戻し方もまとめます。", "datePublished": "2023-04-07", "dateModified": "2026-12-19", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/59/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/04/parkcontrol_screenshot.png"}</script>
@@ -35,13 +35,13 @@
 <a class="skip" href="#main">本文へスキップ</a><header class="site google-anno-skip"><i class="rp" aria-hidden="true"></i><div class="in">
   <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
   <nav id="gnav" aria-label="メイン">
-    <button class="nv-find" type="button" data-find><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>記事・ツール・製品を探す</span></button>
-    <a class="nv-tr" href="/trouble/">困りごと</a>
-    <div class="nv-g is-here"><button type="button" aria-expanded="false" aria-controls="nv-art">記事<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <div class="nv-p" id="nv-art"><p class="nv-t">記事</p><div class="nv-sec"><a href="/pc/" data-sec="pc" aria-current="page"><b>PC設定</b><small>Windows・グラボ・パーツ</small></a><a href="/fps/" data-sec="fps"><b>ゲーム・上達</b><small>ゲーム別・感度・上達・用語</small></a><a href="/network/" data-sec="network"><b>回線</b><small>Ping・ラグ・Wi-Fi</small></a><a href="/device/" data-sec="device"><b>デバイス</b><small>マウス・モニター・音</small></a></div><div class="nv-row"><a href="/archives/">すべての記事</a><a href="/topics/">話題・ゲームから探す</a><a href="/saved/">あとで読む・履歴</a></div></div></div>
-    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-tl">ツール<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <div class="nv-p nv-p-t" id="nv-tl"><p class="nv-t">無料ツール</p><div class="nv-cols"><div class="nv-c"><p>調べる・測る</p><a href="/app/mouse/">マウス診断</a><a href="/app/keyboard/">キーボード診断</a><a href="/app/monitor/">モニター診断</a><a href="/app/hz/">Hzの見え方</a></div><div class="nv-c"><p>感度・エイム・PCの計算</p><a href="/app/aim-turn/">振り向き計算・感度変換</a><a href="/app/aim-test/">エイムテスト</a><a href="/app/pc/">CPU・GPU相性チェック</a></div><div class="nv-c"><p>選ぶ・比べる</p><a href="/app/mouse-compare/">マウス比較</a><a href="/app/keyboard-compare/">キーボード比較</a><a href="/app/monitor-compare/">モニター比較</a><a href="/app/headset-compare/">ヘッドセット比較</a><a href="/app/pad/">マウスパッド比較</a><a href="/app/mixamp-compare/">ミックスアンプ比較</a></div></div><div class="nv-row"><a href="/app/">ツール一覧(選び方つき)</a></div></div></div>
-    <a href="/aim/">PC設定大全</a><a href="/games/">ゲーム図鑑</a><a href="/archives/2776/">AIM TUNER</a><a href="/lag/" class="nav-lag">ラグ対策<small>PR</small></a>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-tr">困りごと<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-1" id="nv-tr"><div class="nv-l"><a href="/trouble/ping/"><b>Pingが高い・ラグい</b></a><a href="/trouble/fps/"><b>fpsが出ない・カクつく</b></a><a href="/trouble/delay/"><b>撃ち負ける・操作が遅れる</b></a><a href="/trouble/aim/"><b>感度を決めたい・エイムが合わない</b></a><a href="/trouble/broken/"><b>マウスやキーボードの調子が悪い</b></a><a href="/trouble/buy/"><b>デバイスを買いたい・選びたい</b></a><a href="/trouble/sound/"><b>足音の方向がわからない</b></a><a href="/trouble/crash/"><b>PCが固まる・映らない・起動しない</b></a><a href="/trouble/start/"><b>これからPCでFPSを始める</b></a></div><div class="nv-row"><a href="/trouble/">困りごとの一覧</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-gm">ゲーム別<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-gm"><div class="nv-l"><a href="/games/valorant/"><b>VALORANT</b></a><a href="/games/apex-legends/"><b>Apex Legends</b></a><a href="/games/counter-strike-2/"><b>CS2</b></a><a href="/games/overwatch/"><b>オーバーウォッチ</b></a><a href="/games/fortnite/"><b>フォートナイト</b></a><a href="/games/marvel-rivals/"><b>マーベル・ライバルズ</b></a><a href="/games/escape-from-tarkov/"><b>タルコフ</b></a><a href="/games/battlefield-6/"><b>バトルフィールド 6</b></a><a href="/games/arc-raiders/"><b>ARC Raiders</b></a><a href="/games/the-finals/"><b>THE FINALS</b></a><a href="/games/efootball/"><b>イーフト</b></a></div><div class="nv-row"><a href="/games/">すべてのゲーム(図鑑)</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-pk">選ぶ<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-pk"><div class="nv-l"><a href="/app/mouse-compare/"><b>マウス比較</b><small>手の大きさに合うマウスを約220機種から探す</small></a><a href="/app/keyboard-compare/"><b>キーボード比較</b><small>ラピトリ・横幅・配列で、合う1台を探す</small></a><a href="/app/monitor-compare/"><b>モニター比較</b><small>敵の見え方と Hz で、約300機種から選ぶ</small></a><a href="/app/headset-compare/"><b>ヘッドセット比較</b><small>使う機械につながるヘッドセットだけを残す</small></a><a href="/app/pad/"><b>マウスパッド比較</b><small>自分に合う滑りと止めのパッドを診断</small></a><a href="/app/mixamp-compare/"><b>ミックスアンプ比較</b><small>つなぎ方を配線図で。要らない場合も分かる</small></a><a href="/app/pc/"><b>グラボ・CPU</b><small>組み合わせと、出る fps の目安</small></a></div><div class="nv-row"><a href="/device/">デバイスの記事</a><a href="/app/">無料ツール一覧</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-ts">測る・計算<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-ts"><div class="nv-l"><a href="/app/mouse/"><b>マウス診断</b><small>二重クリック・ポーリングレート・DPI の異常を診断</small></a><a href="/app/keyboard/"><b>キーボード診断</b><small>同時押し・チャタリング・入力をテスト</small></a><a href="/app/monitor/"><b>モニター診断</b><small>Hz・フレーム落ち・残像をチェック</small></a><a href="/app/hz/"><b>Hzの見え方</b><small>60Hz と 240Hz の違いを目で見る</small></a><a href="/app/aim-turn/"><b>振り向き計算・感度変換</b><small>ゲームが変わっても同じ振り向きにする</small></a><a href="/app/aim-test/"><b>エイムテスト</b><small>ゲームと同じ感度で、エイムを6種目測定</small></a><a href="/app/pc/"><b>CPU・GPU相性チェック</b><small>CPU と GPU の相性・ボトルネックを確認</small></a></div><div class="nv-row"><a href="/archives/2776/">AIM TUNER(Windows用ソフト)</a><a href="/app/">無料ツール一覧</a></div></div></div>
+    <div class="nv-g is-here"><button type="button" aria-expanded="false" aria-controls="nv-ar">記事<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-ar"><div class="nv-l"><a href="/pc/" aria-current="page"><b>PC設定</b><small>Windows・グラボ・パーツ</small></a><a href="/fps/"><b>ゲーム・上達</b><small>ゲーム別・感度・上達・用語</small></a><a href="/network/"><b>回線</b><small>Ping・ラグ・Wi-Fi</small></a><a href="/device/"><b>デバイス</b><small>マウス・モニター・音</small></a></div><div class="nv-row"><a href="/archives/">すべての記事</a><a href="/aim/">PC設定大全(効果と安全さで選ぶ図鑑)</a><a href="/topics/">話題の索引</a><a href="/saved/">あとで読む・履歴</a></div></div></div>
+    <a class="nv-x" href="/archives/2776/">AIM TUNER</a><a href="/lag/" class="nv-x nav-lag">ラグ対策<small>PR</small></a>
+    <a class="nv-sv" href="/saved/">あとで読む・履歴</a>
   </nav>
   <button class="find-btn" type="button" data-find aria-label="サイトの中を探す" aria-keyshortcuts="/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>探す</span><kbd aria-hidden="true">/</kbd></button>
   <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
@@ -49,18 +49,18 @@
 <main id="main">
 <div class="in p-layout"><article class="post p-col">
 <div class="p-head">
-  <nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><a href="/archives/">記事</a><span>›</span><a href="/pc/">PC設定</a></nav>
-  <h1><span class="tseg">ParkControlの使い方｜</span><span class="tseg">CPUコアパーキングの設定・効果と元に戻す方法</span></h1>
-  <div class="p-meta"><a class="lbl-a" href="/pc/"><span class="lbl" data-sec="pc">PC設定</span></a><span>公開 <time datetime="2023-04-07">2023.04.07</time></span><span>更新 <time datetime="2026-12-19">2026.12.19</time></span><span class="rt">約15分で読めます</span><button class="sv-b" type="button" data-save="59" aria-pressed="false" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 4h11v16l-5.5-4-5.5 4z"/></svg><span>あとで読む</span></button></div>
+  <a class="skip-l sk-toc" href="#sbtoc">目次へ移動</a><nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><a href="/archives/">記事</a><span>›</span><a href="/pc/">PC設定</a></nav>
+  <h1><span class="tseg">ParkControlの使い方⁠｜</span><span class="tseg">CPUコアパーキングの設定・効果と元に戻す方法</span></h1>
+  <div class="p-meta"><span class="d0">公開 <time datetime="2023-04-07">2023.04.07</time></span><span class="d1">更新 <time datetime="2026-12-19">2026.12.19</time></span><span class="rt">約15分で読めます</span><button class="sv-b" type="button" data-save="59" aria-pressed="false" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 4h11v16l-5.5-4-5.5 4z"/></svg><span>あとで読む</span></button></div>
 </div>
 <div class="p-wrap"><div class="p-main">
-<figure class="p-eye cov cv1 cp1" data-sec="pc" style="--fs:13.5;--fl:5.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.59</span><span class="cov-t" lang="ja">パーキング</span></span></figure>
+<section class="ans" aria-label="結論"><p class="ans-k">結論</p><p class="ans-p">ParkControl でできるのは「CPU のコアを休ませる仕組み(コアパーキング)の強さを、電源プランごとに変えること」です。パーキングを「Off」にすると、負荷が急に上がった瞬間にコアが起きる待ち時間がなくなります。ただし今の CPU では差が小さく、fps がほとんど変わらない環境も多いです。</p><dl class="ans-f"><div><dt>効果</dt><dd>小さめ</dd></div><div><dt>難しさ</dt><dd>ふつう</dd></div><div><dt>安全さ</dt><dd class="rk-warn">元の値を控えてから</dd></div></dl><ul class="ans-l google-anno-skip"><li><a href="#h-d09811"><small>見分ける</small><b>自分の PC ではどうするか(早見表)</b><i aria-hidden="true">↓</i></a></li><li><a href="#h-34b440"><small>確かめる</small><b>効果の確かめ方</b><i aria-hidden="true">↓</i></a></li><li><a href="#h-c82b12"><small>元に戻す</small><b>うまくいかないとき・元に戻す方法</b><i aria-hidden="true">↓</i></a></li><li><a class="ans-t" href="/app/pc/"><small>無料ツール</small><b>CPU・GPU相性チェック</b><i aria-hidden="true">→</i></a></li></ul></section>
 <div class="prose">
-<p>結論から言うと、ParkControl でできるのは「CPU のコアを休ませる仕組み(コアパーキング)の強さを、電源プランごとに変えること」です。パーキングを「Off」にすると、負荷が急に上がった瞬間にコアが起きる待ち時間がなくなります。ただし今の CPU では差が小さく、fps がほとんど変わらない環境も多いです。</p>
+
 <p>まず試すべきなのは、Windows 11 の電源モードを「最適なパフォーマンス」にすることです。それで足りないと感じたときに、ParkControl で「Off」を試し、数字で差を確かめます。Ryzen 9 の X3D(片側の CCD だけに 3D V-Cache がある型番)では、パーキングを止めると逆効果になりうるので触らないでください。</p>
 <p>この記事では、コアパーキングの仕組み、ParkControl の設定手順、効果の確かめ方、元に戻す方法を順に説明します。</p>
-<details class="toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-d09811">自分の PC ではどうするか(早見表)</a></li><li class="toc-2"><a href="#h-5832b0">コアパーキングとは：コアを「駐車」させて電力を抑える仕組み</a></li><li class="toc-2"><a href="#h-78cd66">ParkControlでできること(無料版とPro版)</a></li><li class="toc-2"><a href="#h-0e44f8">設定の前に：Windows 11の電源モードとの関係</a></li><li class="toc-2"><a href="#h-796fe5">ParkControlの設定手順</a></li><li class="toc-3"><a href="#h-c39d0c">1. 今の電源プランを書き出す(バックアップ)</a></li><li class="toc-3"><a href="#h-567b77">2. ParkControlを入れて、パーキングを切り替える</a></li><li class="toc-3"><a href="#h-b34c92">Intel 第12世代以降(PコアとEコアがあるCPU)</a></li><li class="toc-2"><a href="#h-a55c8e">触らないほうがいいケース：Ryzen 9のX3D(2CCD)</a></li><li class="toc-2"><a href="#h-69984a">ParkControlを使わずにWindowsの機能だけで止める方法</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-6adf0d">よくある質問</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-d09811">自分の PC ではどうするか(早見表)</h2>
-<div class="tbl"><table>
+<details class="toc"><summary>目次<small>11章</small></summary><ol><li class="toc-2"><a href="#h-d09811">自分の PC ではどうするか(早見表)</a></li><li class="toc-2"><a href="#h-5832b0">コアパーキングとは：コアを「駐車」させて電力を抑える仕組み</a></li><li class="toc-2"><a href="#h-78cd66">ParkControlでできること(無料版とPro版)</a></li><li class="toc-2"><a href="#h-0e44f8">設定の前に：Windows 11の電源モードとの関係</a></li><li class="toc-2"><a href="#h-796fe5">ParkControlの設定手順</a></li><li class="toc-3"><a href="#h-c39d0c">1. 今の電源プランを書き出す(バックアップ)</a></li><li class="toc-3"><a href="#h-567b77">2. ParkControlを入れて、パーキングを切り替える</a></li><li class="toc-3"><a href="#h-b34c92">Intel 第12世代以降(PコアとEコアがあるCPU)</a></li><li class="toc-2"><a href="#h-a55c8e">触らないほうがいいケース：Ryzen 9のX3D(2CCD)</a></li><li class="toc-2"><a href="#h-69984a">ParkControlを使わずにWindowsの機能だけで止める方法</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-6adf0d">よくある質問</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-d09811">自分の PC ではどうするか(早見表)</h2>
+<div class="tbl"><table class="t-card">
 <thead>
 <tr>
 <th>PC・CPU</th>
@@ -69,34 +69,44 @@
 </thead>
 <tbody>
 <tr>
-<td>片側の CCD だけに 3D V-Cache がある Ryzen 9 の X3D(7900X3D / 7950X3D / 9900X3D / 9950X3D)</td>
-<td>触らない。プランは「バランス」のまま、AMD のチップセットドライバーを最新に(<a href="#h-a55c8e">理由</a>)</td>
+<td data-l="
+
+PC・CPU"><div class="cc">片側の CCD だけに 3D V-Cache がある Ryzen 9 の X3D(7900X3D / 7950X3D / 9900X3D / 9950X3D)</div></td>
+<td data-l=""><div class="cc">触らない。プランは「バランス」のまま、AMD のチップセットドライバーを最新に(<a href="#h-a55c8e">理由</a>)</div> <a class="row-go" href="#h-a55c8e">くわしい章へ ↓</a></td>
 </tr>
 <tr>
-<td>Ryzen 7 の X3D(7800X3D / 9800X3D)など、CCD が1つの CPU</td>
-<td>電源モード「最適なパフォーマンス」を試し、足りなければ ParkControl で「Off」</td>
+<td data-l="
+
+PC・CPU"><div class="cc">Ryzen 7 の X3D(7800X3D / 9800X3D)など、CCD が1つの CPU</div></td>
+<td data-l=""><div class="cc">電源モード「最適なパフォーマンス」を試し、足りなければ ParkControl で「Off」</div> <a class="row-go" href="#h-0e44f8">くわしい章へ ↓</a></td>
 </tr>
 <tr>
-<td>Intel 第12世代以降(P コアと E コアがある CPU)</td>
-<td>同上。ParkControl では P コアと E コアの両方を「Off」にし、割り当ての項目は既定のまま</td>
+<td data-l="
+
+PC・CPU"><div class="cc">Intel 第12世代以降(P コアと E コアがある CPU)</div></td>
+<td data-l=""><div class="cc">同上。ParkControl では P コアと E コアの両方を「Off」にし、割り当ての項目は既定のまま</div> <a class="row-go" href="#h-b34c92">くわしい章へ ↓</a></td>
 </tr>
 <tr>
-<td>ノート PC</td>
-<td>変えるなら電源接続時(AC)だけ。バッテリー時は既定のまま</td>
+<td data-l="
+
+PC・CPU"><div class="cc">ノート PC</div></td>
+<td data-l=""><div class="cc">変えるなら電源接続時(AC)だけ。バッテリー時は既定のまま</div> <a class="row-go" href="#h-567b77">くわしい章へ ↓</a></td>
 </tr>
 <tr>
-<td>どれも当てはまらない、または fps と温度を測れない</td>
-<td>電源モードだけ変えて終わりにする</td>
+<td data-l="
+
+PC・CPU"><div class="cc">どれも当てはまらない、または fps と温度を測れない</div></td>
+<td data-l=""><div class="cc">電源モードだけ変えて終わりにする</div> <a class="row-go" href="#h-0e44f8">くわしい章へ ↓</a></td>
 </tr>
 </tbody>
 </table></div>
 <p>7800X3D や 9800X3D は、8 コアすべてが 3D V-Cache の載った1つの CCD にあるので、下で説明する「ゲーム中にわざとパーキングする仕組み」は関係しません。</p>
 <h2 id="h-5832b0">コアパーキングとは：コアを「駐車」させて電力を抑える仕組み</h2>
 <p>コアパーキングは、Windows の電源管理の機能の1つです。負荷が軽いときに一部の CPU コアを「駐車(park)」させて仕事を割り当てず、消費電力と発熱を抑えます。どれだけのコアを起こしておくかは、電源プランの中の「最小で起きているコアの割合」などの設定で決まります。</p>
-<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-59-1.svg"><svg role="img" aria-label="コアパーキングがオンのときとオフのときで、起きているコアと休んでいるコアの数を比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 コアパーキングのオンとオフ(8コアの例)</small><b>負荷が軽いとき、休むコアがあるかどうか</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-59-1.svg"><svg role="img" aria-label="コアパーキングがオンのときとオフのときで、起きているコアと休んでいるコアの数を比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="37 98 885 370" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="540" fill="#FFFFFF"/>
-<text x="48" y="44" font-size="13" fill="#6F717A" font-family="ui-monospace,Menlo,Consolas,monospace">FIG.01 — コアパーキングのオンとオフ(8コアの例)</text>
-<text x="48" y="86" font-size="30" font-weight="900" fill="#17181C">負荷が軽いとき、休むコアがあるかどうか</text>
+
+
 <text x="48" y="140" font-size="22" font-weight="700" fill="#17181C">パーキングあり(Windows default)</text>
 <text x="48" y="166" font-size="15" fill="#6F717A">使わないコアを休ませ、電力と発熱を抑える</text>
 <rect x="48" y="190" width="76" height="76" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/><text x="86" y="235" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">稼働</text>
@@ -124,9 +134,53 @@
 <rect x="520" y="410" width="22" height="22" rx="5" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="4 3"/><text x="552" y="427">休止(パーキング): 起きるまで少し待つ</text>
 </g>
 <line x1="48" y1="458" x2="912" y2="458" stroke="#CFCBC2" stroke-width="2"/>
-<text x="48" y="490" font-size="16" fill="#17181C">急に負荷がはねたとき、右は待ちがない。そのかわり電力と発熱は増える</text>
-<text x="48" y="516" font-size="15" fill="#6F717A">※ コアの数と休む数は説明のための例です。実際の数は CPU と電源プランの設定で変わります</text>
-</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+
+
+</svg></div><div class="fig-s fig-m"><svg role="img" aria-label="コアパーキングがオンのときとオフのときで、起きているコアと休んでいるコアの数を比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="28" font-size="19" font-weight="700" fill="#17181C">パーキングあり(Windows default)</text>
+<text x="12" y="53" font-size="16" font-weight="400" fill="#6F717A">使わないコアを休ませ、電力と発熱を抑える</text>
+<rect x="22" y="70" width="80" height="58" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="62" y="105" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">稼働</text>
+<rect x="114" y="70" width="80" height="58" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="154" y="105" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">稼働</text>
+<rect x="206" y="70" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="246" y="105" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="298" y="70" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="338" y="105" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="22" y="140" width="80" height="58" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="62" y="175" font-size="17" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<rect x="114" y="140" width="80" height="58" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="154" y="175" font-size="17" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<rect x="206" y="140" width="80" height="58" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="246" y="175" font-size="17" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<rect x="298" y="140" width="80" height="58" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="338" y="175" font-size="17" font-weight="700" fill="#6F717A" text-anchor="middle">休止</text>
+<text x="12" y="242" font-size="19" font-weight="700" fill="#17181C">パーキングなし(Off)</text>
+<text x="12" y="267" font-size="16" font-weight="400" fill="#6F717A">すべてのコアがすぐ仕事を受けられる</text>
+<rect x="13" y="280" width="374" height="148" rx="14" fill="none" stroke="#FF5A1F" stroke-width="3"/>
+<rect x="22" y="290" width="80" height="58" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="62" y="325" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">稼働</text>
+<rect x="114" y="290" width="80" height="58" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="154" y="325" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">稼働</text>
+<rect x="206" y="290" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="246" y="325" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="298" y="290" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="338" y="325" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="22" y="360" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="62" y="395" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="114" y="360" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="154" y="395" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="206" y="360" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="246" y="395" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="298" y="360" width="80" height="58" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="338" y="395" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">待機</text>
+<rect x="13" y="450" width="20" height="20" rx="5" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="44" y="466" font-size="16" font-weight="400" fill="#6F717A">稼働: 仕事をしている</text>
+<rect x="13" y="480" width="20" height="20" rx="5" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="44" y="496" font-size="16" font-weight="400" fill="#6F717A">待機: 起きていて、すぐ使える</text>
+<rect x="13" y="510" width="20" height="20" rx="5" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="44" y="526" font-size="16" font-weight="400" fill="#6F717A">休止(パーキング): 起きるまで少し待つ</text>
+</svg></div></div><p class="fig-n"><span>急に負荷がはねたとき、<span class="f-pc">右は待ちがない</span><span class="f-sp">下は待ちがない</span>。そのかわり電力と発熱は増える</span><span>※ コアの数と休む数は説明のための例です。実際の数は CPU と電源プランの設定で変わります</span></p><figcaption class="fig-hint"><span aria-hidden="true">横に動かせます</span><button type="button" class="fig-b" aria-pressed="false">全体を1画面で見る</button></figcaption></figure>
 <p class="cap">パーキングを止めると、負荷が軽いときもすべてのコアが仕事を受けられる状態になります</p>
 
 <p>ゲーム中に気になるのは、休んでいたコアが起きるまでのわずかな待ち時間です。負荷が急にはねたとき、使えるコアが一瞬足りないと、フレームの処理が遅れることがあります。パーキングを止めればこの待ちはなくなりますが、そのぶん電力と発熱は増えます。</p>
@@ -136,7 +190,7 @@
 </div>
 <h2 id="h-78cd66">ParkControlでできること(無料版とPro版)</h2>
 <p>ParkControl は Bitsum が配布している Windows 10 / 11 用のソフトです。2026年12月時点の最新版は 2026年12月10日公開の 6.0.2.30 で、Intel・AMD に加えて Windows on ARM(ARM64)版もあります。公式サイトによると、主な機能は次のとおりです。</p>
-<div class="tbl"><table>
+<div class="tbl"><table class="t-card">
 <thead>
 <tr>
 <th>機能</th>
@@ -146,39 +200,49 @@
 </thead>
 <tbody>
 <tr>
-<td>コアパーキングと周波数の設定</td>
-<td>プランごとに「Off」「Windows default」「Aggressive」を選ぶ。電源接続時とバッテリー時を別に決められる</td>
-<td>使える</td>
+<td data-l="
+
+機能"><div class="cc">コアパーキングと周波数の設定</div></td>
+<td data-l="内容"><div class="cc">プランごとに「Off」「Windows default」「Aggressive」を選ぶ。電源接続時とバッテリー時を別に決められる</div></td>
+<td data-l="無料版"><div class="cc">使える</div></td>
 </tr>
 <tr>
-<td>ハイブリッド CPU のスケジューリング</td>
-<td>P コアと E コアがある CPU で、パーキングの方式やスレッドの割り当て先を選ぶ</td>
-<td>使える</td>
+<td data-l="
+
+機能"><div class="cc">ハイブリッド CPU のスケジューリング</div></td>
+<td data-l="内容"><div class="cc">P コアと E コアがある CPU で、パーキングの方式やスレッドの割り当て先を選ぶ</div></td>
+<td data-l="無料版"><div class="cc">使える</div></td>
 </tr>
 <tr>
-<td>タスクトレイのコアマップ</td>
-<td>どのコアが起きているかを、通知領域でリアルタイムに表示</td>
-<td>使える</td>
+<td data-l="
+
+機能"><div class="cc">タスクトレイのコアマップ</div></td>
+<td data-l="内容"><div class="cc">どのコアが起きているかを、通知領域でリアルタイムに表示</div></td>
+<td data-l="無料版"><div class="cc">使える</div></td>
 </tr>
 <tr>
-<td>Advanced Core Parking</td>
-<td>隠れたプロセッサー設定の一覧と説明</td>
-<td>見るだけ(保存は Pro)</td>
+<td data-l="
+
+機能"><div class="cc">Advanced Core Parking</div></td>
+<td data-l="内容"><div class="cc">隠れたプロセッサー設定の一覧と説明</div></td>
+<td data-l="無料版"><div class="cc">見るだけ(保存は Pro)</div></td>
 </tr>
 <tr>
-<td>Dynamic Boost</td>
-<td>PC を使っている間は高性能プラン、離席中は省電力プランへ自動で切り替える</td>
-<td>Pro のみ</td>
+<td data-l="
+
+機能"><div class="cc">Dynamic Boost</div></td>
+<td data-l="内容"><div class="cc">PC を使っている間は高性能プラン、離席中は省電力プランへ自動で切り替える</div></td>
+<td data-l="無料版"><div class="cc">Pro のみ</div></td>
 </tr>
 </tbody>
 </table></div>
 <p>ParkControl の設定は、Windows の電源プランそのものに保存されます。つまり ParkControl を常駐させなくても設定は残り、アンインストールしても、変えたプランの値はそのままです。戻すときは、後で説明する「Restore defaults」を使います。</p>
 <h2 id="h-0e44f8">設定の前に：Windows 11の電源モードとの関係</h2>
 <p>いまの Windows 11 では、電源プランを選ぶ代わりに「電源モード」を使う PC が増えています。電源モードは「バランス」のプランの上に重ねて動く仕組みで、モードごとにパーキングの値も変わります。</p>
-<figure class="fig"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-59-2.svg"><svg role="img" aria-label="Windows 11 の電源モード、電源プラン、ParkControl がそれぞれどこを変えるかを示した図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 電源モード・電源プラン・ParkControl の関係</small><b>どこで、何が決まっているか</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-59-2.svg"><svg role="img" aria-label="Windows 11 の電源モード、電源プラン、ParkControl がそれぞれどこを変えるかを示した図" xmlns="http://www.w3.org/2000/svg" viewBox="38 98 884 342" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="540" fill="#FFFFFF"/>
-<text x="48" y="44" font-size="13" fill="#6F717A" font-family="ui-monospace,Menlo,Consolas,monospace">FIG.02 — 電源モード・電源プラン・ParkControl の関係</text>
-<text x="48" y="86" font-size="30" font-weight="900" fill="#17181C">どこで、何が決まっているか</text>
+
+
 
 <text x="48" y="132" font-size="20" font-weight="700" fill="#17181C">A. 電源モードを使う PC(新しい PC に多い)</text>
 <rect x="48" y="150" width="420" height="72" rx="12" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
@@ -203,10 +267,34 @@
 <line x1="258" y1="344" x2="258" y2="314"/><polyline points="248,326 258,312 268,326"/>
 <line x1="706" y1="344" x2="706" y2="314"/><polyline points="696,326 706,312 716,326"/>
 </g>
-<text x="48" y="472" font-size="16" font-weight="700" fill="#17181C">Ryzen 9 X3D(2CCD)の場合</text>
-<text x="48" y="498" font-size="15" fill="#6F717A">AMD のチップセットドライバーが、ゲーム中に V-Cache のない側のコアを休ませる。</text>
-<text x="48" y="520" font-size="15" fill="#6F717A">プランは「バランス」のまま使い、ParkControl でパーキングを止めない</text>
-</svg></div><figcaption class="fig-hint">タップで拡大</figcaption></figure>
+
+
+
+</svg></div><div class="fig-s fig-m"><svg role="img" aria-label="Windows 11 の電源モード、電源プラン、ParkControl がそれぞれどこを変えるかを示した図" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 570" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="24" font-size="16" font-weight="700" fill="#17181C">A. 電源モードを使う PC(新しい PC に多い)</text>
+<rect x="13" y="36" width="338" height="84" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="26" y="64" font-size="16" font-weight="700" fill="#17181C">電源モード(設定アプリ)</text>
+<text x="26" y="88" font-size="14" font-weight="400" fill="#6F717A">最適な電力効率 / バランス /</text>
+<text x="26" y="108" font-size="14" font-weight="400" fill="#6F717A">最適なパフォーマンス</text>
+<rect x="13" y="130" width="338" height="84" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="26" y="158" font-size="16" font-weight="700" fill="#17181C">土台:「バランス」のプラン</text>
+<text x="26" y="182" font-size="14" font-weight="400" fill="#6F717A">モードはこの上に重なり、</text>
+<text x="26" y="202" font-size="14" font-weight="400" fill="#6F717A">パーキングの値も変える</text>
+<text x="12" y="250" font-size="16" font-weight="700" fill="#17181C">B. 独自のプランを有効にした PC</text>
+<rect x="13" y="262" width="338" height="66" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="26" y="290" font-size="16" font-weight="700" fill="#6F717A">電源モード: 選べなくなる</text>
+<text x="26" y="314" font-size="14" font-weight="400" fill="#6F717A">戻すには電源オプションで「バランス」を選ぶ</text>
+<rect x="13" y="338" width="338" height="66" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="26" y="366" font-size="16" font-weight="700" fill="#17181C">高パフォーマンス / Bitsum HP など</text>
+<text x="26" y="390" font-size="14" font-weight="400" fill="#6F717A">プランそのものの値で動く</text>
+<path d="M182 442V410M175 419L182 410L189 419" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M374 442V172H358M367 165L358 172L367 179" fill="none" stroke="#17181C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="13.5" y="447" width="373" height="114" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="28" y="476" font-size="18" font-weight="700" fill="#17181C">ParkControl が変えるもの</text>
+<text x="28" y="502" font-size="14" font-weight="400" fill="#6F717A">A ならモードごとの重ね設定、</text>
+<text x="28" y="523" font-size="14" font-weight="400" fill="#6F717A">B ならそのプランの、パーキングと周波数の値</text>
+<text x="28" y="544" font-size="14" font-weight="400" fill="#6F717A">(設定はプランに保存される)</text>
+</svg></div></div><p class="fig-n"><span>Ryzen 9 X3D(2CCD)の場合</span><span>AMD のチップセットドライバーが、ゲーム中に V-Cache のない側のコアを休ませる。</span><span>プランは「バランス」のまま使い、ParkControl でパーキングを止めない</span></p><figcaption class="fig-hint"><span aria-hidden="true">横に動かせます</span><button type="button" class="fig-b" aria-pressed="false">全体を1画面で見る</button></figcaption></figure>
 <p class="cap">電源モードは「バランス」のプランの上に重なる。独自のプランを有効にすると、電源モードは選べなくなります</p>
 
 <p>電源モードは、[設定] → [システム] → [電源とバッテリー]（デスクトップでは [電源]）→ [電源モード] で、「最適な電力効率」「バランス」「最適なパフォーマンス」から選びます。Microsoft によると、独自の電源プランを使っているとこの電源モードは変えられず、コントロールパネルの電源オプションで「バランス」を選び直す必要があります。</p>
@@ -259,7 +347,7 @@
 <p>Windows 側の電源やゲームモードの整え方は、次の記事にまとめています。</p>
 <a class="lc" href="/archives/153/"><div class="lc-thumb cov cv0 cp0" data-sec="pc" style="--fs:7.6;--fl:3.9" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.153</span><span class="cov-t" lang="ja">Windows 11をゲーム向けに整える設定</span></span></div><span class="lc-b"><span class="lc-t">Windows 11をゲーム向けに整える設定｜リフレッシュレート・ゲームモード・電源</span><span class="lc-d">Windows 11 でゲームの快適さに効く設定を、効果の大きい順に整理。リフレッシュレート、マウスの加速、ゲーム モード、GPU スケジュ…</span><span class="lc-more">この記事を読む →</span></span></a>
 <p>細かい引っかかりの原因が CPU の電源管理ではなく、ドライバーの遅れ(DPC)にあることもあります。その場合は LatencyMon で原因を探します。</p>
-<a class="lc" href="/archives/119/"><div class="lc-thumb cov cv1 cp0" data-sec="pc" style="--fs:13.5;--fl:5.6" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.119</span><span class="cov-t" lang="ja">LatencyMon</span></span></div><span class="lc-b"><span class="lc-t">LatencyMonの使い方:DPC・ISR遅延の原因ドライバーを見つける手順</span><span class="lc-d">LatencyMon で DPC・ISR の遅延を測り、カクつきや音の途切れの原因になっているドライバーを見つける手順を解説します。最新版の…</span><span class="lc-more">この記事を読む →</span></span></a>
+<a class="lc" href="/archives/119/"><div class="lc-thumb cov cv1 cp0" data-sec="pc" style="--fs:8.5;--fl:5.6" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.119</span><span class="cov-t" lang="ja">LatencyMon</span></span></div><span class="lc-b"><span class="lc-t">LatencyMonの使い方:DPC・ISR遅延の原因ドライバーを見つける手順</span><span class="lc-d">LatencyMon で DPC・ISR の遅延を測り、カクつきや音の途切れの原因になっているドライバーを見つける手順を解説します。最新版の…</span><span class="lc-more">この記事を読む →</span></span></a>
 <h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
 <p>軽い順に試してください。</p>
 <ol>
@@ -302,16 +390,13 @@
 <p class="btn-wrap"><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></p>
 </div>
 
-<nav class="nx" aria-label="次に読む"><a class="nx-1" href="/archives/2781/" data-post="2781" data-sec="pc"><div class="nx-th cov cv1 cp1" data-sec="pc" style="--fs:11;--fl:8.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2781</span><span class="cov-t" lang="ja">スタンバイメモリ</span></span></div><span class="nx-b"><span class="nx-k">次に読む</span><span class="nx-t">スタンバイメモリとは?ゲーム中のメモリ不足とカクつきの見分け方</span><span class="nx-d">スタンバイメモリの正体と、タスクマネージャー・リソースモニターでメモリ不足を見分ける手順を解説。本当に足りないときの対処と、ISLCが効く場面・効かない場面もま…</span></span></a><ul><li><a href="/archives/1266/" data-post="1266">SSDの空き容量が少ないと遅くなる理由と対策｜Windows 11での確認手順</a></li><li><a href="/archives/1951/" data-post="1951">CPUグリス交換の効果は？温度が下がる条件と交換時期・正しい塗り方</a></li><li><a href="/archives/2802/" data-post="2802">タスクマネージャーのCPU速度が上がらない?Windows 11の表示不具合と確かめ方</a></li></ul></nav>
-
+<nav class="fin" aria-label="次に読む"><a class="fin-1" href="/archives/1940/" data-post="1940" data-sec="pc"><span class="fin-k">次に読む<em>切っても fps が上下するとき</em></span><b>fpsが安定しない原因と直し方｜上限設定・Reflex・温度の見直し順</b><span class="fin-d">ゲームの fps が上下してカクつくときに、何から確かめればよいかを順番に解説。</span><i aria-hidden="true">→</i></a><ul><li><a href="/archives/2802/" data-post="2802"><small>CPU の速度表示が動かないとき</small><span>タスクマネージャーのCPU速度が上がらない?Windows 11の表示不具合と確かめ方</span></a></li></ul><p class="fin-w fin-tl"><span>無料ツールで確かめる</span><a href="/app/monitor/">モニター診断</a><a href="/app/hz/">Hzの見え方</a></p><p class="fin-w"><span>まとめて見る</span><a href="/trouble/fps/">困りごと「カクつく・fpsが低い」</a><a href="/archives/?t=fps">fps・カクつきの記事 20本</a></p></nav>
 <aside class="tuner-box"><div class="tuner-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></div><div class="tuner-txt"><p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p><p class="tuner-h">PC の設定、まとめて確かめませんか</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p><div class="tuner-btns"><a class="btn dl-pc" href="/dl/AIM-TUNER-setup.zip">無料版をダウンロード<small>Windows・3.0MB</small><span aria-hidden="true">↓</span></a><a class="btn dl-sp" href="/archives/2776/">Windows用ソフトの説明を見る<span aria-hidden="true">→</span></a><a class="tuner-more" href="/archives/2776/">AIM TUNER の詳しい説明</a></div></div></aside>
 
-<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/app/">ツール一覧 →</a></div><div class="tl-list"><a class="tl" href="/app/monitor/" data-tool="mon"><span class="tl-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></span><span class="tl-b"><b>モニター診断</b><span class="tl-d">Hz・フレーム落ち・残像をチェック</span><span class="tl-can"><i>いまのHz</i><i>フレーム落ち</i><i>残像</i><i>ドット抜け</i></span></span><span class="tl-go" aria-hidden="true">→</span></a><a class="tl" href="/app/hz/" data-tool="hz"><span class="tl-ico"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-96" y="-78" width="192" height="68" rx="8" fill="#FFFFFF"/><circle cx="-62" cy="-44" r="12" fill="#FFFFFF"/><circle cx="62" cy="-44" r="12" fill="#FF5A1F"/><rect x="-96" y="10" width="192" height="68" rx="8" fill="#FFFFFF"/><circle cx="-66" cy="44" r="12" fill="#FFFFFF"/><circle cx="-33" cy="44" r="12" fill="#FFFFFF"/><circle cx="0" cy="44" r="12" fill="#FFFFFF"/><circle cx="33" cy="44" r="12" fill="#FFFFFF"/><circle cx="66" cy="44" r="12" fill="#FF5A1F"/></g></svg></span><span class="tl-b"><b>Hzの見え方</b><span class="tl-d">60Hz と 240Hz の違いを目で見る</span><span class="tl-can"><i>60〜360Hzの見え方</i><i>1コマの時間</i></span></span><span class="tl-go" aria-hidden="true">→</span></a></div></aside>
 <section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://bitsum.com/parkcontrol/" rel="noopener" target="_blank">ParkControl – Tweak CPU Core Parking and More(Bitsum)</a></li><li><a href="https://support.microsoft.com/topic/c2aff038-22c9-f46d-5ca0-78696fdf2de8" rel="noopener" target="_blank">Windows の電源モードを変更する(Microsoft サポート)</a></li><li><a href="https://learn.microsoft.com/windows-hardware/design/device-experiences/powercfg-command-line-options" rel="noopener" target="_blank">Powercfg command-line options(Microsoft Learn)</a></li><li><a href="https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-core-parking-cpmincores" rel="noopener" target="_blank">Core parking minimum cores(CPMINCORES)(Microsoft Learn)</a></li></ul></section>
 <div class="p-terms"><a href="/archives/?t=fps">fps・カクつき</a><a href="/archives/?t=parts">CPU・メモリ・電源</a><a href="/archives/?t=safe">安全・トラブル</a><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/cpu/">#CPU</a><a href="/archives/tag/os/">#OS</a><a href="/archives/tag/パーツ/">#パーツ</a></div>
 </div></div>
-</article><aside class="side" aria-label="サイドバー"><div class="sb-run"><div class="sb-sticky has-toc"><details class="toc sb-toc" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-d09811">自分の PC ではどうするか(早見表)</a></li><li class="toc-2"><a href="#h-5832b0">コアパーキングとは：コアを「駐車」させて電力を抑える仕組み</a></li><li class="toc-2"><a href="#h-78cd66">ParkControlでできること(無料版とPro版)</a></li><li class="toc-2"><a href="#h-0e44f8">設定の前に：Windows 11の電源モードとの関係</a></li><li class="toc-2"><a href="#h-796fe5">ParkControlの設定手順</a></li><li class="toc-3"><a href="#h-c39d0c">1. 今の電源プランを書き出す(バックアップ)</a></li><li class="toc-3"><a href="#h-567b77">2. ParkControlを入れて、パーキングを切り替える</a></li><li class="toc-3"><a href="#h-b34c92">Intel 第12世代以降(PコアとEコアがあるCPU)</a></li><li class="toc-2"><a href="#h-a55c8e">触らないほうがいいケース：Ryzen 9のX3D(2CCD)</a></li><li class="toc-2"><a href="#h-69984a">ParkControlを使わずにWindowsの機能だけで止める方法</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-6adf0d">よくある質問</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner dup"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn dl-pc" href="/dl/AIM-TUNER-setup.zip">無料版をダウンロード<small>Windows・3.0MB</small><span aria-hidden="true">↓</span></a><a class="btn sb-btn dl-sp" href="/archives/2776/">Windows用ソフトの説明を見る<span aria-hidden="true">→</span></a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div></div><div class="sb sb-lag dup"><p class="sb-h">ラグ対策ツール <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
-<section class="in sec p-rel"><div class="sec-h"><div><p class="kick">RELATED</p><h2><span class="ln"><span>同じ話題の記事</span></span></h2></div><a class="more" href="/archives/?t=fps">fps・カクつきの記事をすべて見る →</a></div><div class="grid grid-3"><article class="card" data-sec="pc" data-post="1327"><a class="card-a" href="/archives/1327/"><div class="thumb cov cv1 cp1" data-sec="pc" style="--fs:13.5;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="24" y="24" width="52" height="52" rx="4"/><rect class="f" x="40" y="40" width="20" height="20" rx="2"/><path d="M30 24V8M30 76v16M24 30H8M76 30h16"/><path d="M40 24V8M40 76v16M24 40H8M76 40h16"/><path d="M50 24V8M50 76v16M24 50H8M76 50h16"/><path d="M60 24V8M60 76v16M24 60H8M76 60h16"/><path d="M70 24V8M70 76v16M24 70H8M76 70h16"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1327</span><span class="cov-t" lang="ja">仮想メモリ</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2024-01-08">2024.01.08</time><span class="upd">更新 2026.12.09</span></div><h3 class="card-t">仮想メモリ(ページファイル)の設定｜ゲームのカクつき対策と適切なサイズ</h3></div></a></article><article class="card" data-sec="pc" data-post="41"><a class="card-a" href="/archives/41/"><div class="thumb cov cv0 cp0" data-sec="pc" style="--fs:9;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.41</span><span class="cov-t" lang="ja">ISLCのおすすめ設定と効果</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-04-05">2023.04.05</time><span class="upd">更新 2026.12.27</span></div><h3 class="card-t">ISLCのおすすめ設定と効果｜16GB・32GBの目安とタイマー解像度の注意点</h3></div></a></article><article class="card" data-sec="pc" data-post="1243"><a class="card-a" href="/archives/1243/"><div class="thumb cov cv2 cp0" data-sec="pc" style="--fs:7.6;--fl:4.5" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1243</span><span class="cov-t" lang="ja">Windows Defenderはオフにすべき</span></span></div><div class="card-b"><div class="card-meta"><span class="lbl" data-sec="pc">PC設定</span><time datetime="2023-12-19">2023.12.19</time><span class="upd">更新 2026.12.13</span></div><h3 class="card-t">Windows Defenderはオフにすべき？ゲームが重いときの確かめ方と一時オフの手順</h3></div></a></article></div></section>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-run"><div class="sb-sticky has-toc"><details class="toc sb-toc" id="sbtoc" tabindex="-1" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-d09811">自分の PC ではどうするか(早見表)</a></li><li class="toc-2"><a href="#h-5832b0">コアパーキングとは：コアを「駐車」させて電力を抑える仕組み</a></li><li class="toc-2"><a href="#h-78cd66">ParkControlでできること(無料版とPro版)</a></li><li class="toc-2"><a href="#h-0e44f8">設定の前に：Windows 11の電源モードとの関係</a></li><li class="toc-2"><a href="#h-796fe5">ParkControlの設定手順</a></li><li class="toc-3"><a href="#h-c39d0c">1. 今の電源プランを書き出す(バックアップ)</a></li><li class="toc-3"><a href="#h-567b77">2. ParkControlを入れて、パーキングを切り替える</a></li><li class="toc-3"><a href="#h-b34c92">Intel 第12世代以降(PコアとEコアがあるCPU)</a></li><li class="toc-2"><a href="#h-a55c8e">触らないほうがいいケース：Ryzen 9のX3D(2CCD)</a></li><li class="toc-2"><a href="#h-69984a">ParkControlを使わずにWindowsの機能だけで止める方法</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-6adf0d">よくある質問</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner dup"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn dl-pc" href="/dl/AIM-TUNER-setup.zip">無料版をダウンロード<small>Windows・3.0MB</small><span aria-hidden="true">↓</span></a><a class="btn sb-btn dl-sp" href="/archives/2776/">Windows用ソフトの説明を見る<span aria-hidden="true">→</span></a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div></div><div class="sb sb-lag dup"><p class="sb-h">ラグ対策ツール <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
 </main>
 <footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><div class="f-go"><button class="btn f-find" type="button" data-find>サイトの中を探す<span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span></button><a class="f-tr" href="/trouble/">困りごとから探す →</a></div></div><div class="in f-grid">
   <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
@@ -335,25 +420,19 @@
 })();
 </script>
 <noscript><style>.fd{display:none}</style></noscript>
-<script>window.UAIM={ix:"/assets/search.json?v=99b79166",pr:"/assets/products.json?v=f00e10c9"}</script>
-<script defer src="/assets/site.js?v=1a9e40e9"></script>
+<script>window.UAIM={ix:"/assets/search.json?v=f927fc11",pr:"/assets/products.json?v=388fa054"}</script>
+<script defer src="/assets/site.js?v=11a05ff1"></script>
 <script>
 (function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
   var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length) return;
   var hs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); }), now=-2, k=0;
   /* 小見出しは、いま読んでいる章のぶんだけ開く(目次が枠に収まるように) */
   var li=links.map(function(a){ return a.parentNode; }), ch=0, own=li.map(function(l){ if(l.className==='toc-2') ch++; return ch; });
-  function f(){ k=0; var c=-1; hs.forEach(function(h,i){ if(h&&h.getBoundingClientRect().top<150) c=i; }); if(c===now) return;
+  function f(){ k=0; var c=-1; hs.forEach(function(h,i){ if(h&&h.getBoundingClientRect().top<innerHeight*.3) c=i; }); if(c===now) return;
     if(links[now]) links[now].classList.remove('on'); now=c; var o=c<0?1:own[c]; li.forEach(function(l,i){ l.classList.toggle('fold',l.className.indexOf('toc-3')>=0&&own[i]!==o); }); var a=links[c]; if(!a) return; a.classList.add('on');
     var b=a.closest('.sb-toc'), r=a.getBoundingClientRect(), q=b.getBoundingClientRect(); if(r.bottom>q.bottom-34||r.top<q.top+40) b.scrollTop+=r.top-q.top-b.clientHeight/2; }
   addEventListener('scroll',function(){ if(!k){ k=1; requestAnimationFrame(f); } },{passive:true}); f();
 })();
 </script>
-<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
-function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
-var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="×";
-var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");var U=window.UAIMSite;if(U)U.layer(d,z);setTimeout(function(){t.classList.add("off")},2600);
-function z(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function c(){z();if(U)U.unlay(d)}function k(e){if(e.key==="Escape")c()}
-x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>
 </body>
 </html>

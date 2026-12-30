@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 374" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<path d="M14 10 V320" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M91 10 V320" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168 10 V320" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M245 10 V320" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M322 10 V320" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 320 H322" fill="none" stroke="#17181C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="18" y="10" width="68" height="25" fill="#FFFFFF"/>
+<text x="22" y="30" font-size="17" font-weight="700" fill="#17181C">1000Hz</text>
+<rect x="14" y="39" width="308" height="38" rx="6" fill="#FF5A1F"/>
+<text x="331" y="64" font-size="18" font-weight="700" fill="#17181C" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round" paint-order="stroke">1ms</text>
+<rect x="18" y="88" width="68" height="25" fill="#FFFFFF"/>
+<text x="22" y="108" font-size="17" font-weight="700" fill="#17181C">2000Hz</text>
+<rect x="14" y="117" width="154.0" height="38" rx="6" fill="#17181C"/>
+<text x="177.0" y="142" font-size="18" font-weight="700" fill="#17181C" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round" paint-order="stroke">0.5ms</text>
+<rect x="18" y="166" width="68" height="25" fill="#FFFFFF"/>
+<text x="22" y="186" font-size="17" font-weight="700" fill="#17181C">4000Hz</text>
+<rect x="14" y="195" width="77.0" height="38" rx="6" fill="#17181C"/>
+<text x="100.0" y="220" font-size="18" font-weight="700" fill="#17181C" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round" paint-order="stroke">0.25ms</text>
+<rect x="18" y="244" width="68" height="25" fill="#FFFFFF"/>
+<text x="22" y="264" font-size="17" font-weight="700" fill="#17181C">8000Hz</text>
+<rect x="14" y="273" width="286" height="38" rx="6" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="26" y="298" font-size="16" font-weight="400" fill="#17181C">Keychron の機種は自動でオフ</text>
+<text x="12" y="341" font-size="14" font-weight="400" fill="#6F717A">0</text>
+<text x="91.0" y="341" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">0.25</text>
+<text x="168.0" y="341" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">0.5</text>
+<text x="245.0" y="341" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">0.75</text>
+<text x="322" y="341" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">1</text>
+<text x="388" y="364" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">増える遅延(ms)</text>
+</svg>

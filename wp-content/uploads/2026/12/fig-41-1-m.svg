@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 507" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="12" y="26" font-size="18" font-weight="700" fill="#17181C">動く前</text>
+<rect x="13" y="38" width="189.5" height="50" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<rect x="202.5" y="38" width="24.9" height="50" fill="#CFCBC2" stroke="#17181C" stroke-width="2"/>
+<rect x="227.4" y="38" width="129.7" height="50" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<rect x="357.1" y="38" width="29.9" height="50" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="107.7" y="69" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">使用中</text>
+<text x="292.3" y="60" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">スタンバイ</text>
+<text x="292.3" y="80" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">(キャッシュ)</text>
+<text x="215" y="108" font-size="15" font-weight="400" fill="#6F717A" text-anchor="middle">変更済み</text>
+<text x="372" y="108" font-size="15" font-weight="700" fill="#17181C" text-anchor="middle">空き</text>
+<rect x="13" y="126" width="374" height="150" rx="10" fill="#F4F2EE" stroke="#CFCBC2" stroke-width="2"/>
+<text x="27" y="155" font-size="17" font-weight="700" fill="#17181C">2つの条件が両方そろったときだけ動く</text>
+<text x="27" y="184" font-size="16" font-weight="400" fill="#17181C">① スタンバイが</text>
+<text x="45" y="206" font-size="16" font-weight="400" fill="#17181C">「The list size is at least」以上</text>
+<text x="27" y="236" font-size="16" font-weight="400" fill="#17181C">② 空きが</text>
+<text x="45" y="258" font-size="16" font-weight="400" fill="#17181C">「Free memory is lower than」より少ない</text>
+<text x="373" y="184" font-size="17" font-weight="900" fill="#C23A06" text-anchor="end">AND</text>
+<path d="M200 284V310M193 302L200 310L207 302" fill="none" stroke="#FF5A1F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="12" y="334" font-size="18" font-weight="700" fill="#17181C">動いた後</text>
+<rect x="13" y="346" width="189.5" height="50" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<rect x="202.5" y="346" width="24.9" height="50" fill="#CFCBC2" stroke="#17181C" stroke-width="2"/>
+<rect x="227.4" y="346" width="20" height="50" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<rect x="247.4" y="346" width="139.6" height="50" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="107.7" y="377" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">使用中</text>
+<text x="317.2" y="377" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">空き</text>
+<text x="12" y="424" font-size="16" font-weight="400" fill="#6F717A">使用中のメモリは減らない。</text>
+<text x="12" y="447" font-size="16" font-weight="400" fill="#6F717A">空けたキャッシュは、次に同じファイルを</text>
+<text x="12" y="470" font-size="16" font-weight="400" fill="#6F717A">読むときに読み直しになる。</text>
+<text x="12" y="497" font-size="15" font-weight="400" fill="#6F717A">※ 帯の長さは説明のための例です</text>
+</svg>

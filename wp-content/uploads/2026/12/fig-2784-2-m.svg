@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 499" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="60" y="9" width="280" height="76" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="41" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">ゲーム内に</text>
+<text x="200" y="67" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">Anti-Lag 2 がある?</text>
+<path d="M200 85V101M104 133V101H296V133M97 125L104 133L111 125M289 125L296 133L303 125" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="118" y="125" font-size="17" font-weight="700" fill="#17181C">ある</text>
+<text x="282" y="125" font-size="17" font-weight="700" fill="#17181C" text-anchor="end">ない</text>
+<rect x="13" y="140" width="182" height="92" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="104" y="192" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">ゲーム内でオン</text>
+<rect x="205" y="140" width="182" height="92" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="296" y="169" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">AMD Software で</text>
+<text x="296" y="193" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">Radeon Anti-Lag</text>
+<text x="296" y="217" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">をオン</text>
+<path d="M12 256H388" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 8"/>
+<rect x="13" y="280" width="374" height="98" rx="10" fill="#17181C" stroke="#17181C" stroke-width="2"/>
+<text x="30" y="312" font-size="20" font-weight="900" fill="#FFFFFF">Radeon Chill → オフ</text>
+<text x="30" y="340" font-size="17" font-weight="400" fill="#FFFFFF">オンにすると Anti-Lag と</text>
+<text x="30" y="364" font-size="17" font-weight="400" fill="#FFFFFF">Boost がオフになる</text>
+<rect x="13" y="392" width="374" height="98" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="30" y="424" font-size="20" font-weight="900" fill="#17181C">Radeon Boost → 好みで</text>
+<text x="30" y="452" font-size="17" font-weight="400" fill="#6F717A">動かしている間は</text>
+<text x="30" y="476" font-size="17" font-weight="400" fill="#6F717A">解像度が下がる</text>
+</svg>

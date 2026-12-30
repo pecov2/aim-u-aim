@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 288" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<path d="M14 10 V256" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74 10 V256" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<path d="M134 10 V256" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<path d="M194 10 V256" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<path d="M254 10 V256" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<path d="M314 10 V256" fill="none" stroke="#CFCBC2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<path d="M14 256 H374" fill="none" stroke="#17181C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="18" y="10" width="116" height="26" fill="#FFFFFF"/>
+<text x="22" y="30" font-size="16" font-weight="700" fill="#17181C">Reflex なし</text>
+<rect x="14" y="40" width="300" height="42" rx="6" fill="#CFCBC2"/>
+<text x="323" y="68" font-size="18" font-weight="700" fill="#17181C" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round" paint-order="stroke">約50</text>
+<rect x="18" y="90" width="116" height="26" fill="#FFFFFF"/>
+<text x="22" y="110" font-size="16" font-weight="700" fill="#17181C">Low Latency</text>
+<rect x="14" y="120" width="156" height="42" rx="6" fill="#17181C"/>
+<text x="179" y="148" font-size="18" font-weight="700" fill="#17181C" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round" paint-order="stroke">約26</text>
+<rect x="18" y="170" width="116" height="26" fill="#FFFFFF"/>
+<text x="22" y="190" font-size="16" font-weight="700" fill="#C23A06">+ Frame Warp</text>
+<rect x="14" y="200" width="78" height="42" rx="6" fill="#FF5A1F"/>
+<text x="101" y="228" font-size="18" font-weight="700" fill="#C23A06" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round" paint-order="stroke">約13</text>
+<text x="12" y="277" font-size="14" font-weight="400" fill="#6F717A">0</text>
+<text x="74" y="277" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">10</text>
+<text x="134" y="277" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">20</text>
+<text x="194" y="277" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">30</text>
+<text x="254" y="277" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">40</text>
+<text x="314" y="277" font-size="14" font-weight="400" fill="#6F717A" text-anchor="middle">50</text>
+<text x="388" y="277" font-size="14" font-weight="400" fill="#6F717A" text-anchor="end">ミリ秒</text>
+</svg>

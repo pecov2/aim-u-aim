@@ -24,7 +24,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Raw Accelの使い方とおすすめ設定｜入れ方・加速カーブの決め方・戻し方", "description": "マウス加速ドライバー「Raw Accel」の安全な入れ方(v1.7.1)と、VALORANTなどで使うおすすめ設定の決め方を解説。Linear・Naturalの選び方、Offset・Capの目安、再起動で設定が消えるときの対処、外し方まで。", "datePublished": "2023-04-16", "dateModified": "2026-12-19", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/81/", "image": "https://aim.u-aim.com/wp-content/uploads/2023/04/FS_UVGlUsAEW4C_.png"}</script>
@@ -95,7 +95,7 @@
 <p>画面の中央には、マウスを動かす速さと感度の倍率の関係を表すグラフが出ます。最初は触る項目を絞ってください。</p>
 <h3 id="h-6b2ea3">1. 加速の形(Style)を選ぶ</h3>
 <p>公式のガイドにある形は、Linear、Classic、Power、Natural、Jump、Motivity、Look Up Table の7つです。なお、v1.7.0 のリリースノートには「Motivity の形を Synchronous に変更した」とあるため、新しい版では Motivity にあたる形が Synchronous という名前になっています。よく使う3つの違いは、次の図のとおりです。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1 ACCEL STYLES (例)</small><b>加速の形の違い(Linear・Classic・Natural)</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-81-1.svg"><svg role="img" aria-label="Raw Accel の加速の形の例。横軸がマウスを動かす速さ、縦軸が感度の倍率。Linear はまっすぐ、Classic は後半に急に、Natural は前半に上がって上限へなだらかに近づく" xmlns="http://www.w3.org/2000/svg" viewBox="62 88 878 424" width="960" height="540" role="img" aria-label="加速の形の違い(Linear・Classic・Natural)">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 ACCEL STYLES (例)</small><b>加速の形の違い(Linear・Classic・Natural)</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-81-1.svg"><svg role="img" aria-label="Raw Accel の加速の形の例。横軸がマウスを動かす速さ、縦軸が感度の倍率。Linear はまっすぐ、Classic は後半に急に、Natural は前半に上がって上限へなだらかに近づく" xmlns="http://www.w3.org/2000/svg" viewBox="62 88 878 424" width="960" height="540" role="img" aria-label="加速の形の違い(Linear・Classic・Natural)">
 <title>加速の形の違い(Linear・Classic・Natural)</title>
 <rect width="960" height="540" fill="#FFFFFF"/>
 
@@ -248,7 +248,7 @@
 <p>迷ったら Linear から始めてください。形がまっすぐなので、どの数値を変えると何が起きるかがわかりやすいからです。公式ガイドは、触る値が2つで済む Natural(Gain 版)も初めての人に向いているとしています。上限を別に決めたくない人は Natural を選んでもかまいません。</p>
 <h3 id="h-bdea34">2. Offset・Acceleration・Cap を決める</h3>
 <p>Linear で触るのは、主に次の3つです。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 OFFSET / ACCELERATION / CAP (例)</small><b>Linear の3つのつまみ:Offset・Acceleration・Cap</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-81-2.svg"><svg role="img" aria-label="Linear の曲線で、Offset が加速の始まる速さ、Acceleration が傾き、Cap が倍率の上限を表すことを示した図" xmlns="http://www.w3.org/2000/svg" viewBox="62 88 788 424" width="960" height="540" role="img" aria-label="Linear の3つのつまみ:Offset・Acceleration・Cap">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 OFFSET / ACCELERATION / CAP (例)</small><b>Linear の3つのつまみ:Offset・Acceleration・Cap</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-81-2.svg"><svg role="img" aria-label="Linear の曲線で、Offset が加速の始まる速さ、Acceleration が傾き、Cap が倍率の上限を表すことを示した図" xmlns="http://www.w3.org/2000/svg" viewBox="62 88 788 424" width="960" height="540" role="img" aria-label="Linear の3つのつまみ:Offset・Acceleration・Cap">
 <title>Linear の3つのつまみ:Offset・Acceleration・Cap</title>
 <rect width="960" height="540" fill="#FFFFFF"/>
 

@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "IPoE(v6プラス)とPPPoEの違い｜ゲームのラグとつながらない時の確かめ方", "description": "夜だけPingが跳ねるならPPPoEの混雑、v6プラスにしてから一部のゲームがつながらないならポートの制限を疑います。IPoEとPPPoEの違い、今の接続方式の確かめ方、困ったときの切り分け順をまとめます。", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2794/"}</script>
@@ -63,7 +63,7 @@
 <li><strong>IPoE</strong>: ID とパスワードを使わず、VNE(仮想通信事業者)と呼ばれる事業者の設備を通ってインターネットへ出る方式。網終端装置を通りません。</li>
 </ul>
 <p>NTT東日本の解説では、PPPoE は網終端装置を経由するため、利用者が集中する時間帯にこの装置が混雑しやすく、速度が落ちることがあると説明されています。IPoE はこの装置を通らないので、混雑(輻輳)が起こりにくい方式です。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1 PPPoE と IPoE の経路(イメージ)</small><b>混みやすい装置を通るかどうかの違い</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2794-1.svg"><svg role="img" aria-label="PPPoE は NTT の網からプロバイダーへ出る所で網終端装置を通り、夜に混みやすい。IPoE は網終端装置を通らず VNE の設備からインターネットへ出る、という経路の違いを比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="38 100 884 372" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 PPPoE と IPoE の経路(イメージ)</small><b>混みやすい装置を通るかどうかの違い</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2794-1.svg"><svg role="img" aria-label="PPPoE は NTT の網からプロバイダーへ出る所で網終端装置を通り、夜に混みやすい。IPoE は網終端装置を通らず VNE の設備からインターネットへ出る、という経路の違いを比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="38 100 884 372" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="560" fill="#FFFFFF"/>
 
 
@@ -142,7 +142,7 @@
 <p>IPoE は、もともと IPv6 の通信のための方式です。ところが、多くのゲームやサイトはいまも IPv4 で動いています。そこで、IPv4 の通信を IPv6 の中に包んで運ぶのが <strong>IPv4 over IPv6</strong> です。「v6プラス」「transix」「クロスパス」「OCN バーチャルコネクト」などは、この仕組みのサービス名です。使うには、対応したルーターと、対応サービスのある契約が必要です。</p>
 <h2 id="h-427529">v6プラスで「つながらない」が起きる理由</h2>
 <p>v6プラス(MAP-E という方式)では、1つの IPv4 アドレスを複数の利用者で分け合い、利用者ごとに使えるポート番号の範囲を割り当てます。ふつうの IPv4 なら約6万5,000のポートを使えますが、分け合うぶん、1人あたりの数は少なくなります。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 IPv4 アドレスとポートの分け方(数は例)</small><b>アドレスを分け合うと、ポートも分ける</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2794-2.svg"><svg role="img" aria-label="ふつうの IPv4 では1つのアドレスのポートを1軒で使うが、v6プラスなどでは1つのアドレスを複数の家で分け、家ごとに決まった範囲のポートだけを使う、という違いを示した図。家の数とポートの範囲は例" xmlns="http://www.w3.org/2000/svg" viewBox="37 100 885 348" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 IPv4 アドレスとポートの分け方(数は例)</small><b>アドレスを分け合うと、ポートも分ける</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2794-2.svg"><svg role="img" aria-label="ふつうの IPv4 では1つのアドレスのポートを1軒で使うが、v6プラスなどでは1つのアドレスを複数の家で分け、家ごとに決まった範囲のポートだけを使う、という違いを示した図。家の数とポートの範囲は例" xmlns="http://www.w3.org/2000/svg" viewBox="37 100 885 348" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="600" fill="#FFFFFF"/>
 
 

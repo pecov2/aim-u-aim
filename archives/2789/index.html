@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "CS2のパケットロス・ジッター対策｜バッファリング設定とテレメトリの見方", "description": "CS2 で敵がワープする、弾が抜けると感じるときの調べ方を解説。テレメトリの表示の出し方と見方、パケットロス/ジッター用バッファリングの「なし・1・2」の選び方、増える遅れ、宅内の直し方をまとめます。", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2789/"}</script>
@@ -60,7 +60,7 @@
 <p>CS2 の公式サーバーは、1秒を64回に区切ってゲームを進めています。この1区切りが「ティック」で、長さは約15.6ミリ秒です。PC には、このペースに合わせてサーバーから情報が届きます。</p>
 <p>ところが、回線の状態によっては情報の届く間隔がばらつきます。これが<strong>ジッター</strong>です。途中で消えて届かないのが<strong>パケットロス</strong>です。使う時刻までに情報がそろわないと、そのティックは取りこぼしになり、敵の動きが飛んだり、カクッと引っかかったりします。</p>
 <p>バッファリングは、情報を使う時刻を少し後ろにずらして、遅れて届いたぶんを待つ仕組みです。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1 バッファリングの働き(例)</small><b>少し待てば、遅れた情報も間に合う</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2789-1.svg"><svg role="img" aria-label="バッファなしでは遅れて届いた情報が使う時刻に間に合わず取りこぼしになり、バッファ1では使う時刻を約15.6ミリ秒後ろにずらすので間に合うが、そのぶん表示も遅れることを比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="37 102 885 466" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 バッファリングの働き(例)</small><b>少し待てば、遅れた情報も間に合う</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2789-1.svg"><svg role="img" aria-label="バッファなしでは遅れて届いた情報が使う時刻に間に合わず取りこぼしになり、バッファ1では使う時刻を約15.6ミリ秒後ろにずらすので間に合うが、そのぶん表示も遅れることを比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="37 102 885 466" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="640" fill="#FFFFFF"/>
 
 
@@ -211,7 +211,7 @@
 <p>時間は、64ティックのサーバーで1ティックの長さから計算した目安です。海外の解説記事によると、ゲーム内の説明文にも「取りこぼしは減るが、実質の Ping は増える」という内容が書かれています。また、この待ち時間は、サーバーから届く情報だけでなく、自分の操作を送る側にもかかるとされています。</p>
 <p>たとえば 2 は、片側だけでも約31ミリ秒の上乗せです。Ping が低い国内サーバーで遊んでいる人ほど、この差は相対的に大きくなります。一方で、取りこぼしが多い環境では、敵の動きが飛ぶよりも、少し遅れてなめらかに見えるほうが撃ちやすいこともあります。<strong>どちらが得かは、取りこぼしが実際に出ているかで決まります。</strong></p>
 <h3 id="h-2355fc">試す順番</h3>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 試す順番</small><b>数字を見てから、1段ずつ上げる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2789-2.svg"><svg role="img" aria-label="テレメトリで取りこぼしを見て、ほぼなければバッファリングなしのまま、出ていれば有線化と宅内の混雑対策をし、それでも残るときだけ1、さらに残るときだけ2を試す流れの図" xmlns="http://www.w3.org/2000/svg" viewBox="38 102 884 578" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 試す順番</small><b>数字を見てから、1段ずつ上げる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2789-2.svg"><svg role="img" aria-label="テレメトリで取りこぼしを見て、ほぼなければバッファリングなしのまま、出ていれば有線化と宅内の混雑対策をし、それでも残るときだけ1、さらに残るときだけ2を試す流れの図" xmlns="http://www.w3.org/2000/svg" viewBox="38 102 884 578" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="720" fill="#FFFFFF"/>
 
 

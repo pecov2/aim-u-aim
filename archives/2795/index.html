@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Apex Legendsのfps上限の決め方｜+fps_maxの入れ方と表示・カクつきの確かめ方", "description": "Apex Legends の fps が上下してカクつくときは、起動オプション +fps_max で上限をかけるのが手堅い方法です。fps の表示方法、上限の値の決め方、EA app と Steam での入れ方、元に戻す方法をまとめます。", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2795/"}</script>
@@ -59,7 +59,7 @@
 <details class="toc"><summary>目次<small>7章</small></summary><ol><li class="toc-2"><a href="#h-577a80">なぜ上限をかけると安定するのか</a></li><li class="toc-2"><a href="#h-0a6995">まず今の fps を表示して見る</a></li><li class="toc-3"><a href="#h-c0ff94">ゲーム内の表示(パフォーマンス表示)</a></li><li class="toc-3"><a href="#h-2769b1">Steam の表示</a></li><li class="toc-3"><a href="#h-8f1083">見るのは「いちばん低いとき」</a></li><li class="toc-2"><a href="#h-a27576">上限の値の決め方</a></li><li class="toc-2"><a href="#h-8ebe03">+fps_max の入れ方(EA app・Steam)</a></li><li class="toc-3"><a href="#h-81c377">EA app の場合</a></li><li class="toc-3"><a href="#h-50c2ae">Steam の場合</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-f32b6e">うまくいかないとき / 元に戻す方法</a></li><li class="toc-3"><a href="#h-117db7">上限が効いていないように見える</a></li><li class="toc-3"><a href="#h-da812c">上限をかけても、ときどきガクッと落ちる</a></li><li class="toc-3"><a href="#h-f72c31">元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-577a80">なぜ上限をかけると安定するのか</h2>
 <p>fps が高いときと低いときの差が大きいと、同じ量だけマウスを動かしても、画面の動きのなめらかさが場面ごとに変わります。たとえば、静かな場面では 240fps 出ていても、リングの終盤や撃ち合いで 160fps まで落ちると、その落ちた瞬間に「重くなった」と感じます。</p>
 <p>上限を 160fps にしておけば、静かな場面でも 160fps で止まるので、重い場面との差がほとんどなくなります。最高値は下がりますが、感触がいつも同じになるのが利点です。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1 上限なしと上限ありの fps の動き(例)</small><b>上限をかけると、上下の幅が小さくなる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2795-1.svg"><svg role="img" aria-label="上限なしでは fps が 240 と 160 のあいだで大きく上下し、上限を 160 にかけると線がほぼ平らになる、という比べの図。数値は例" xmlns="http://www.w3.org/2000/svg" viewBox="30 100 880 463" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 上限なしと上限ありの fps の動き(例)</small><b>上限をかけると、上下の幅が小さくなる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2795-1.svg"><svg role="img" aria-label="上限なしでは fps が 240 と 160 のあいだで大きく上下し、上限を 160 にかけると線がほぼ平らになる、という比べの図。数値は例" xmlns="http://www.w3.org/2000/svg" viewBox="30 100 880 463" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="600" fill="#FFFFFF"/>
 
 
@@ -143,7 +143,7 @@
 <p>数値はあくまで例です。上限を低くするほど安定しますが、低くしすぎると、高いリフレッシュレートのモニターの良さを活かせません。まず目安の値で数戦遊び、安定していればそのまま、余裕がありそうなら少しずつ上げていきます。</p>
 <h2 id="h-8ebe03">+fps_max の入れ方(EA app・Steam)</h2>
 <p>上限は、ゲームを起動するときの「起動オプション」に <code>+fps_max 数値</code> と書いて設定します。EA のヘルプには、200fps に制限したいなら <code>+fps_max 200</code> と入れる例が載っています。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 起動オプションに上限を書くまでの流れ</small><b>開く場所は違っても、書く内容は同じ</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2795-2.svg"><svg role="img" aria-label="EA app と Steam で起動オプションを開くまでの流れを並べ、どちらも最後に「+fps_max 160」と書く、という手順の全体像の図。160 は例" xmlns="http://www.w3.org/2000/svg" viewBox="38 100 884 524" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 起動オプションに上限を書くまでの流れ</small><b>開く場所は違っても、書く内容は同じ</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2795-2.svg"><svg role="img" aria-label="EA app と Steam で起動オプションを開くまでの流れを並べ、どちらも最後に「+fps_max 160」と書く、という手順の全体像の図。160 は例" xmlns="http://www.w3.org/2000/svg" viewBox="38 100 884 524" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="680" fill="#FFFFFF"/>
 
 

@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "CS2の新しいクロスヘア設定｜ピクセル単位の数値とスタイルの決め方", "description": "CS2 のクロスヘアは2026年9月の更新でピクセル単位になり、スタイルや既定の形も変わりました。新しいタブの中身、数値の決め方、Dynamic と Static の選び方、共有コードの注意をまとめます。", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2785/"}</script>
@@ -89,7 +89,7 @@
 <p>既定のスタイルを Dynamic Quad に変えた理由について、Valve は「武器の精度をよりよく表す」と説明しています。撃ったり動いたりして弾がばらけるとき、それがクロスヘアの広がりで見える形です。</p>
 <h3 id="h-c42289">単位が「ピクセル」になった意味</h3>
 <p>以前のクロスヘアの数値は、解像度に合わせて換算される独自の目盛りでした。新しい仕組みでは、太さと長さをピクセルで指定します。Valve のパッチノートでは「太さ 1、長さ 8、すき間 4」が例として挙がっています。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1 クロスヘアの各部の名前(拡大図)</small><b>数値はどこを指しているか</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2785-1.svg"><svg role="img" aria-label="クロスヘアを拡大し、中心からのすき間、線の長さ、線の太さ、アウトラインがそれぞれどこを指すかを示した図。例として太さ1・長さ8・すき間4ピクセル" xmlns="http://www.w3.org/2000/svg" viewBox="86 98 810 442" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif"><g id="fig27851-all">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 クロスヘアの各部の名前(拡大図)</small><b>数値はどこを指しているか</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2785-1.svg"><svg role="img" aria-label="クロスヘアを拡大し、中心からのすき間、線の長さ、線の太さ、アウトラインがそれぞれどこを指すかを示した図。例として太さ1・長さ8・すき間4ピクセル" xmlns="http://www.w3.org/2000/svg" viewBox="86 98 810 442" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif"><g id="fig27851-all">
   <rect width="960" height="540" fill="#FFFFFF"/>
   
   
@@ -141,7 +141,7 @@
 <p>単位が変わったので、昔の設定を同じ数字で入れ直しても、同じ見た目になるとは限りません。メモしてある数値やプロの設定の数字をそのまま写すより、画面を見て合わせ直すほうが確実です。</p>
 <h3 id="h-fac61f">解像度を変えても見た目の大きさは同じ</h3>
 <p>ピクセルで指定するといっても、解像度を変えるたびに小さくなるわけではありません。Valve によると、新しい仕組みは解像度が変わるとピクセル数を自動で拡大・縮小します。例として、1280×720 で太さ 2 のクロスヘアは、2560×1440 では太さ 4 になります。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 解像度が変わったときの自動の拡大・縮小</small><b>ピクセル数は変わり、見た目の大きさは同じ</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2785-2.svg"><svg role="img" aria-label="1280×720 では太さ2ピクセル、2560×1440 では太さ4ピクセルになり、画面に対する大きさは変わらないことを示す図" xmlns="http://www.w3.org/2000/svg" viewBox="38 98 884 342" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif"><g id="fig27852-all">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 解像度が変わったときの自動の拡大・縮小</small><b>ピクセル数は変わり、見た目の大きさは同じ</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2785-2.svg"><svg role="img" aria-label="1280×720 では太さ2ピクセル、2560×1440 では太さ4ピクセルになり、画面に対する大きさは変わらないことを示す図" xmlns="http://www.w3.org/2000/svg" viewBox="38 98 884 342" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif"><g id="fig27852-all">
   <rect width="960" height="540" fill="#FFFFFF"/>
   
   
@@ -197,7 +197,7 @@
 <p>細かい調整は、手順 3〜6 を1つずつ変えて、そのたびに同じ場所で見比べるのがコツです。一度に2つ以上変えると、どれが効いたのか分からなくなります。</p>
 <h2 id="h-9cf5fe">Dynamic と Static の選び方</h2>
 <p>スタイルは大きく分けて、撃ったり動いたりすると広がる「Dynamic」系と、形が変わらない「Static」系があります。どちらが正解というものではなく、何をクロスヘアに求めるかで選びます。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図3 Static と Dynamic の違い(イメージ)</small><b>撃ち続けたとき、形が変わるかどうか</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2785-3.svg"><svg role="img" aria-label="Static は撃っても形が変わらず、Dynamic は撃ち続けると広がり、Dynamic Spread Limit で決めた上限で広がりが止まることを示す図" xmlns="http://www.w3.org/2000/svg" viewBox="38 98 884 437" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図3 Static と Dynamic の違い(イメージ)</small><b>撃ち続けたとき、形が変わるかどうか</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2785-3.svg"><svg role="img" aria-label="Static は撃っても形が変わらず、Dynamic は撃ち続けると広がり、Dynamic Spread Limit で決めた上限で広がりが止まることを示す図" xmlns="http://www.w3.org/2000/svg" viewBox="38 98 884 437" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
   <rect width="960" height="540" fill="#FFFFFF"/>
   
   

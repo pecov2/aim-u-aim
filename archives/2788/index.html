@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "NVIDIA Reflex 2(Frame Warp)とは?THE FINALSでの設定と効く条件", "description": "2026年12月に使えるようになった NVIDIA Reflex 2 の Frame Warp を解説。視点の動きだけを最後に描き直す仕組み、THE FINALS での設定手順、70fps 以上などの条件、効果の測り方と戻し方をまとめます。", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2788/"}</script>
@@ -65,7 +65,7 @@
 <li>画面に送る直前に、描き終わったフレームを、その新しいカメラの位置に合わせてずらす(ワープする)。</li>
 <li>ずらしたことで画面の端などにできる「まだ描かれていない隙間」を、前のフレームの色・奥行き・カメラの情報から埋める。</li>
 </ol>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1 Frame Warp の流れ(イメージ)</small><b>出す直前に、視点だけを最新に合わせる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2788-1.svg"><svg role="img" aria-label="ふつうは描き始めた時点のマウス位置で作った絵がそのまま画面に出るが、Frame Warp では画面に出す直前に最新のマウス位置に合わせて絵をずらし、できた隙間を前のフレームの情報で埋める流れを示した図" xmlns="http://www.w3.org/2000/svg" viewBox="37 98 885 459" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 Frame Warp の流れ(イメージ)</small><b>出す直前に、視点だけを最新に合わせる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2788-1.svg"><svg role="img" aria-label="ふつうは描き始めた時点のマウス位置で作った絵がそのまま画面に出るが、Frame Warp では画面に出す直前に最新のマウス位置に合わせて絵をずらし、できた隙間を前のフレームの情報で埋める流れを示した図" xmlns="http://www.w3.org/2000/svg" viewBox="37 98 885 459" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
   <rect width="960" height="600" fill="#FFFFFF"/>
   
   
@@ -176,7 +176,7 @@
 </tr>
 </tbody>
 </table></div>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 THE FINALS の PC 遅延(NVIDIA の測定)</small><b>Frame Warp で、さらに半分ほどに</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2788-2.svg"><svg role="img" aria-label="NVIDIA が THE FINALS で測った PC の遅延の棒グラフ。Reflex なし約50ミリ秒、Low Latency 約26ミリ秒、Frame Warp を足すと約13ミリ秒" xmlns="http://www.w3.org/2000/svg" viewBox="112 98 798 364" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 THE FINALS の PC 遅延(NVIDIA の測定)</small><b>Frame Warp で、さらに半分ほどに</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2788-2.svg"><svg role="img" aria-label="NVIDIA が THE FINALS で測った PC の遅延の棒グラフ。Reflex なし約50ミリ秒、Low Latency 約26ミリ秒、Frame Warp を足すと約13ミリ秒" xmlns="http://www.w3.org/2000/svg" viewBox="112 98 798 364" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
   <rect width="960" height="540" fill="#FFFFFF"/>
   
   
@@ -242,7 +242,7 @@
 <p>競技設定で fps を高く出している人ほど、もともとの遅延が小さいので、縮む幅も数ミリ秒の単位になります。「何もしなくても勝てるようになる」ほどの差ではなく、視点の追従が少し軽くなる、くらいに考えるのが正直なところです。</p>
 <h2 id="h-cda814">何が縮んで、何が縮まないのか</h2>
 <p>ここは誤解されやすいところです。NVIDIA は、Frame Warp が縮めるのは「カメラの回転の遅延」で、<strong>マウスクリックの遅延は縮まない</strong>と明記しています。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図3 Frame Warp が縮める遅れ</small><b>縮むのは「視点」、撃つ反応は同じ</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2788-3.svg"><svg role="img" aria-label="Frame Warp で縮むのはマウスを動かして視点が回るまでの遅れで、クリックしてから弾が出るまでの遅れは Low Latency までの効果のまま変わらないことを比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="38 98 884 374" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif"><g id="fig27883-all">
+<figure class="fig fig-stk"><p class="fig-t"><small>図3 Frame Warp が縮める遅れ</small><b>縮むのは「視点」、撃つ反応は同じ</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2788-3.svg"><svg role="img" aria-label="Frame Warp で縮むのはマウスを動かして視点が回るまでの遅れで、クリックしてから弾が出るまでの遅れは Low Latency までの効果のまま変わらないことを比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="38 98 884 374" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif"><g id="fig27883-all">
   <rect width="960" height="540" fill="#FFFFFF"/>
   
   

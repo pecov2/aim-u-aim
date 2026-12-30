@@ -24,7 +24,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "直線補正(Angle Snapping)とは?仕組みと向き不向き、Raw Accelでの設定", "description": "マウスの直線補正(Angle Snapping)は、水平・垂直に近い動きを軸にそろえる機能です。仕組みと FPS での向き不向き、マウスのソフトでの切り替え方、Raw Accel で角度を数値で決める手順と戻し方を解説します。", "datePublished": "2024-01-07", "dateModified": "2026-12-09", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/1312/", "image": "https://aim.u-aim.com/wp-content/uploads/2024/01/kA090000000M9EZ_1.jpg"}</script>
@@ -62,7 +62,7 @@
 <p class="cap">直線補正のイメージ(引用: Cooler Master)</p>
 
 <p>マウスを横に動かしたつもりでも、手の動きは少し上下にぶれます。直線補正は、マウスから届く1回ぶんの入力ごとに向きを見て、水平から一定の角度(θ)以内なら上下の成分を 0 にします。垂直に近い動きも同じように、左右の成分を 0 にします。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1</small><b>直線補正のしくみ:水平に近い動きだけ横一直線にする</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-1312-1.svg"><svg role="img" aria-label="直線補正の仕組み。水平から ±θ の範囲に入った入力は横一直線にそろえられ、範囲の外の斜めの入力はそのまま通る" xmlns="http://www.w3.org/2000/svg" viewBox="60 88 870 416" width="960" height="540" role="img" aria-label="直線補正のしくみ:水平に近い動きだけ横一直線にする"><g id="fig13121-all">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1</small><b>直線補正のしくみ:水平に近い動きだけ横一直線にする</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-1312-1.svg"><svg role="img" aria-label="直線補正の仕組み。水平から ±θ の範囲に入った入力は横一直線にそろえられ、範囲の外の斜めの入力はそのまま通る" xmlns="http://www.w3.org/2000/svg" viewBox="60 88 870 416" width="960" height="540" role="img" aria-label="直線補正のしくみ:水平に近い動きだけ横一直線にする"><g id="fig13121-all">
 <title>直線補正のしくみ:水平に近い動きだけ横一直線にする</title>
 <rect width="960" height="540" fill="#FFFFFF"/>
 
@@ -95,7 +95,7 @@
 <p class="cap">塗った範囲に入った動きだけが、長さはそのままで向きを軸にそろえられます</p>
 
 <p>Raw Accel のソースコードを見ると、動かした量(長さ)は変えずに、向きだけを軸にそろえる処理になっています。θ を大きくするほど、多少斜めに動かしても横一直線として扱われます。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 PATH (例)</small><b>横に振ったときの軌跡:補正なしと補正あり</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-1312-2.svg"><svg role="img" aria-label="補正なしでは横に振った軌跡が上下にぶれ、補正ありでは横一直線になる。はっきりした斜めの動きは補正ありでもそのまま残る" xmlns="http://www.w3.org/2000/svg" viewBox="20 88 920 362" width="960" height="540" role="img" aria-label="横に振ったときの軌跡:補正なしと補正あり"><g id="fig13122-all">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 PATH (例)</small><b>横に振ったときの軌跡:補正なしと補正あり</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-1312-2.svg"><svg role="img" aria-label="補正なしでは横に振った軌跡が上下にぶれ、補正ありでは横一直線になる。はっきりした斜めの動きは補正ありでもそのまま残る" xmlns="http://www.w3.org/2000/svg" viewBox="20 88 920 362" width="960" height="540" role="img" aria-label="横に振ったときの軌跡:補正なしと補正あり"><g id="fig13122-all">
 <title>横に振ったときの軌跡:補正なしと補正あり</title>
 <rect width="960" height="540" fill="#FFFFFF"/>
 

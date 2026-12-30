@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "マウス加速とは?ポインターの精度・ゲーム内加速・Raw Accelの違いと選び方", "description": "マウス加速の仕組みと、Windows の「ポインターの精度を高める」・ゲーム内の加速・Raw Accel がそれぞれどこに効くのかを図で解説。FPS でのおすすめの組み合わせ、オフにする手順、確かめ方もまとめます。", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2780/"}</script>
@@ -58,7 +58,7 @@
 <p>マウス加速と呼ばれるものには、Windows の加速、ゲーム内の加速、Raw Accel のようなドライバーの3種類があり、効く場所が違います。この記事では、加速の仕組み、3つの違い、オフにする手順、加速を試したい人の選び方を順にまとめます。</p>
 <details class="toc"><summary>目次<small>7章</small></summary><ol><li class="toc-2"><a href="#h-ce4297">マウス加速とは</a></li><li class="toc-2"><a href="#h-65ac9e">3つの加速の違い</a></li><li class="toc-3"><a href="#h-ca1e74">Windows の「ポインターの精度を高める」</a></li><li class="toc-3"><a href="#h-bcfebb">ゲーム内の加速</a></li><li class="toc-3"><a href="#h-b85bb5">Raw Accel</a></li><li class="toc-2"><a href="#h-fbe60c">FPS での選び方</a></li><li class="toc-2"><a href="#h-8c773f">加速をオフにする手順</a></li><li class="toc-3"><a href="#h-8c4731">Windows 11</a></li><li class="toc-3"><a href="#h-454e46">ゲーム内</a></li><li class="toc-3"><a href="#h-ca036d">Raw Accel を入れている場合</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-6adf0d">よくある質問</a></li><li class="toc-3"><a href="#h-0509d0">「ポインターの精度を高める」をオフにすると、ゲームのエイムは良くなりますか?</a></li><li class="toc-3"><a href="#h-602db6">マウスのセンサーの「加速度」と同じものですか?</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-ce4297">マウス加速とは</h2>
 <p>ふつう、照準が動く量は「マウスを動かした距離 × 感度」で決まり、速さは関係ありません。マウス加速は、ここに「動かした速さ」を加える仕組みです。速く動かすほど感度が上がり、同じ距離でも大きく動きます。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 SAME DISTANCE (例)</small><b>同じ10cmでも、加速ありだと振り向く量が変わる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2780-2.svg"><svg role="img" aria-label="同じ10cmの動きでも、加速なしならゆっくりでも速くても90度、加速ありだと速く動かしたときだけ135度になる例" xmlns="http://www.w3.org/2000/svg" viewBox="30 88 900 357" width="960" height="540" role="img" aria-label="同じ10cmでも、加速ありだと振り向く量が変わる">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 SAME DISTANCE (例)</small><b>同じ10cmでも、加速ありだと振り向く量が変わる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2780-2.svg"><svg role="img" aria-label="同じ10cmの動きでも、加速なしならゆっくりでも速くても90度、加速ありだと速く動かしたときだけ135度になる例" xmlns="http://www.w3.org/2000/svg" viewBox="30 88 900 357" width="960" height="540" role="img" aria-label="同じ10cmでも、加速ありだと振り向く量が変わる">
 <title>同じ10cmでも、加速ありだと振り向く量が変わる</title>
 <rect width="960" height="540" fill="#FFFFFF"/>
 
@@ -115,7 +115,7 @@
 <p>ただし、加速そのものが悪いわけではありません。低感度の安定感を残したまま、大きな振り向きを少ない腕の動きで済ませたい人には、意図して入れる選択肢もあります。</p>
 <h2 id="h-65ac9e">3つの加速の違い</h2>
 <p>3つの加速は、マウスの信号が通る道のどこで効くかが違います。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1</small><b>3つの加速が効く場所の違い</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2780-1.svg"><svg role="img" aria-label="マウスの信号の流れ。Raw Accel はドライバーで値を変えるためその後ろのすべてに効く。Windows の加速はデスクトップのカーソルに効き、Raw Input で読むゲームの視点には通らない。ゲーム内の加速はそのゲームの視点だけに効く" xmlns="http://www.w3.org/2000/svg" viewBox="30 88 900 387" width="960" height="600" role="img" aria-label="3つの加速が効く場所の違い">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1</small><b>3つの加速が効く場所の違い</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2780-1.svg"><svg role="img" aria-label="マウスの信号の流れ。Raw Accel はドライバーで値を変えるためその後ろのすべてに効く。Windows の加速はデスクトップのカーソルに効き、Raw Input で読むゲームの視点には通らない。ゲーム内の加速はそのゲームの視点だけに効く" xmlns="http://www.w3.org/2000/svg" viewBox="30 88 900 387" width="960" height="600" role="img" aria-label="3つの加速が効く場所の違い">
 <title>3つの加速が効く場所の違い</title>
 <rect width="960" height="600" fill="#FFFFFF"/>
 

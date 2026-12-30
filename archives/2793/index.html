@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "NVIDIAドライバーを前のバージョンに戻す方法｜更新後の不具合とDDUの使いどころ", "description": "NVIDIA ドライバーの更新後にクラッシュやカクつきが出たときの戻し方を、NVIDIA App・デバイスマネージャー・DDU の3段階で解説。どれを選ぶか、古い版の選び方、戻した後の確かめ方と注意点をまとめます。", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2793/"}</script>
@@ -65,7 +65,7 @@
 <p>戻すと、新しいドライバーに入っていた新作ゲーム向けの調整や修正も一緒に外れます。問題が出ていないなら、戻す必要はありません。</p>
 </div>
 <h2 id="h-78432e">どの戻し方を選ぶか</h2>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1 ドライバーの戻し方の選び方</small><b>軽い方法から順に試す</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2793-1.svg"><svg role="img" aria-label="ドライバーの戻し方の選び方。1. NVIDIA App で1つ前の版を再インストール、2. デバイスマネージャーで元に戻す、3. DDU で消して古い版を入れ直す、の順に軽い方法から試す流れ図" xmlns="http://www.w3.org/2000/svg" viewBox="38 98 884 466" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 ドライバーの戻し方の選び方</small><b>軽い方法から順に試す</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2793-1.svg"><svg role="img" aria-label="ドライバーの戻し方の選び方。1. NVIDIA App で1つ前の版を再インストール、2. デバイスマネージャーで元に戻す、3. DDU で消して古い版を入れ直す、の順に軽い方法から試す流れ図" xmlns="http://www.w3.org/2000/svg" viewBox="38 98 884 466" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
   <rect width="960" height="600" fill="#FFFFFF"/>
   
   
@@ -170,7 +170,7 @@
 <p>「ドライバーを元に戻す」が灰色で押せないときは、前のドライバーが PC に残っていません。前の版を消してから新しい版を入れた場合などがこれに当たります。その場合は手順3に進みます。</p>
 <h2 id="h-4a1d8c">手順3:DDU で消して、古い版を入れ直す</h2>
 <p>DDU(Display Driver Uninstaller)は、グラフィックドライバーを跡形なく消すための無料ソフトです。上書きでは残るファイルや設定も消せるので、上書きで戻しても直らないときや、2つ以上前の版に戻したいときに使います。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 DDU でのクリーンインストールの流れ</small><b>ネットを切っている間に入れ替える</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2793-2.svg"><svg role="img" aria-label="DDU を使ったクリーンインストールの流れ。復元ポイントとバックアップ、戻したい版のダウンロードを済ませてからネットを切り、セーフモードで DDU を実行して再起動、用意した版をインストールしてからネットに戻す" xmlns="http://www.w3.org/2000/svg" viewBox="38 98 884 484" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 DDU でのクリーンインストールの流れ</small><b>ネットを切っている間に入れ替える</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2793-2.svg"><svg role="img" aria-label="DDU を使ったクリーンインストールの流れ。復元ポイントとバックアップ、戻したい版のダウンロードを済ませてからネットを切り、セーフモードで DDU を実行して再起動、用意した版をインストールしてからネットに戻す" xmlns="http://www.w3.org/2000/svg" viewBox="38 98 884 484" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
   <rect width="960" height="680" fill="#FFFFFF"/>
   
   

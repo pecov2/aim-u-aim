@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "バッファブロートとは?家族の動画やDLでPingが跳ねる原因と調べ方", "description": "速度テストは速いのに、家族が動画を見たりダウンロードしたりするとPingが跳ねるならバッファブロートを疑います。負荷時の遅延を測るテストの使い方と、ルーターのQoS・SQMなど家の中でできる対策をまとめます。", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2786/"}</script>
@@ -59,7 +59,7 @@
 <details class="toc"><summary>目次<small>6章</small></summary><ol><li class="toc-2"><a href="#h-9a4035">バッファブロートとは</a></li><li class="toc-2"><a href="#h-a27ddc">バッファブロートが起きているか調べる</a></li><li class="toc-3"><a href="#h-a236f7">ブラウザーのテストで測る</a></li><li class="toc-3"><a href="#h-5d7df2">ping とダウンロードで確かめる</a></li><li class="toc-2"><a href="#h-ed5329">家の中でできる対策</a></li><li class="toc-3"><a href="#h-33e4e3">1. 重い通信をゲームの時間からずらす</a></li><li class="toc-3"><a href="#h-b28304">2. ルーターの QoS / SQM を使う</a></li><li class="toc-3"><a href="#h-584587">3. Wi-Fi なら有線にする</a></li><li class="toc-3"><a href="#h-73ad24">負荷なしでも Ping が高いとき</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-9a4035">バッファブロートとは</h2>
 <p>ルーターやモデムには、送りきれないパケットを一時的にためておく「バッファ(待ち行列)」があります。バッファブロートは、このバッファが大きすぎるために、<strong>パケットが長く待たされて遅延が増える</strong>現象です。遅延だけでなく、ジッター(Ping のばらつき)の原因にもなります。</p>
 <p>回線が空いているときは、行列がほぼ空なので問題は出ません。ところが、動画やダウンロードで回線の上限まで使われると、大きなバッファがいっぱいまで埋まります。ゲームのパケットは小さく数も少ないのに、その行列の最後尾に並ぶことになります。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1 ルーターの待ち行列(イメージ)</small><b>行列が長いと、ゲームの通信も待たされる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2786-1.svg"><svg role="img" aria-label="回線が混むと、ルーターの大きな待ち行列にダウンロードのパケットがたまり、ゲームのパケットが最後尾で待たされる様子と、SQM で行列を短く保つとゲームのパケットが早く出られる様子を比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="37 100 885 388" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 ルーターの待ち行列(イメージ)</small><b>行列が長いと、ゲームの通信も待たされる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2786-1.svg"><svg role="img" aria-label="回線が混むと、ルーターの大きな待ち行列にダウンロードのパケットがたまり、ゲームのパケットが最後尾で待たされる様子と、SQM で行列を短く保つとゲームのパケットが早く出られる様子を比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="37 100 885 388" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="600" fill="#FFFFFF"/>
 
 
@@ -170,7 +170,7 @@
 <li>時間帯を変えて(夜の混む時間など)もう1回測る。</li>
 </ol>
 <p>Cloudflare のテストは、ダウンロードやアップロードで回線を使っている最中にも小さなリクエストを送り続け、そのときの遅延を「loaded latency」として出します。空いているときの値との差が、行列で待たされている時間の目安です。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 テスト結果の見方(数値は例)</small><b>見るのは「空いているときとの差」</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2786-2.svg"><svg role="img" aria-label="速度テストの結果を、空いているときの遅延と、ダウンロード中・アップロード中の遅延に分けて比べる見方を示した図。数値は例" xmlns="http://www.w3.org/2000/svg" viewBox="100 100 802 427" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 テスト結果の見方(数値は例)</small><b>見るのは「空いているときとの差」</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2786-2.svg"><svg role="img" aria-label="速度テストの結果を、空いているときの遅延と、ダウンロード中・アップロード中の遅延に分けて比べる見方を示した図。数値は例" xmlns="http://www.w3.org/2000/svg" viewBox="100 100 802 427" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="560" fill="#FFFFFF"/>
 
 

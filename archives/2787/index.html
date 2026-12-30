@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "モニターの残像低減とは?ULMB 2・Pulsar・DyAc 2の違いと選び方", "description": "バックライトを点滅させて動く物をくっきり見せる「残像低減」。ULMB 2・G-SYNC Pulsar・DyAc 2 の仕組みの違い、VRR と同時に使えるか、fps との関係、設定手順と合わないときの戻し方をまとめます。", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2787/"}</script>
@@ -59,7 +59,7 @@
 <details class="toc"><summary>目次<small>7章</small></summary><ol><li class="toc-2"><a href="#h-835cc7">残像低減(バックライトの点滅)とは</a></li><li class="toc-3"><a href="#h-48b16a">代わりに起きること</a></li><li class="toc-2"><a href="#h-514611">ULMB 2・G-SYNC Pulsar・DyAc 2 の違い</a></li><li class="toc-3"><a href="#h-6f5b9e">ULMB 2</a></li><li class="toc-3"><a href="#h-c6c5fd">G-SYNC Pulsar</a></li><li class="toc-3"><a href="#h-877eaa">DyAc 2</a></li><li class="toc-2"><a href="#h-e6f541">fps との関係で選ぶ</a></li><li class="toc-2"><a href="#h-edb14c">設定の手順</a></li><li class="toc-3"><a href="#h-6f5b9e_1">ULMB 2</a></li><li class="toc-3"><a href="#h-c6c5fd_1">G-SYNC Pulsar</a></li><li class="toc-3"><a href="#h-877eaa_1">DyAc 2</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-835cc7">残像低減(バックライトの点滅)とは</h2>
 <p>ふつうの液晶モニターは、1枚のフレームを次のフレームが来るまでずっと光らせています。ところが、私たちの目は動く敵を追いかけながら見ているので、止まって光り続ける像が網膜の上でずれて、にじんで見えます。これが「動きのぼやけ」です。応答速度(GtG)が速いモニターでも、この見え方のぼやけは残ります。</p>
 <p>残像低減は、フレームを<strong>ずっと光らせず、短い時間だけ光らせる</strong>ことで、このにじみを減らします。NVIDIA は ULMB 2 について、ピクセルの色が切り替わり終わったときだけバックライトを点けるので、切り替わる途中の色が見えなくなると説明しています。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1 HOLD vs STROBE</small><b>光る時間を短くすると、動く物がくっきり見える</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2787-1.svg"><svg role="img" aria-label="ふつうの表示は1フレームの間ずっと光り続け、目で追うと像がにじむ。残像低減はフレームの終わりに短く光らせるので、光っている時間が短く像がくっきり見える。光らせる時間が短いぶん画面は暗くなる" xmlns="http://www.w3.org/2000/svg" viewBox="29 92 901 469" width="960" height="600" role="img" aria-label="光る時間を短くすると、動く物がくっきり見える">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 HOLD vs STROBE</small><b>光る時間を短くすると、動く物がくっきり見える</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2787-1.svg"><svg role="img" aria-label="ふつうの表示は1フレームの間ずっと光り続け、目で追うと像がにじむ。残像低減はフレームの終わりに短く光らせるので、光っている時間が短く像がくっきり見える。光らせる時間が短いぶん画面は暗くなる" xmlns="http://www.w3.org/2000/svg" viewBox="29 92 901 469" width="960" height="600" role="img" aria-label="光る時間を短くすると、動く物がくっきり見える">
 <title>光る時間を短くすると、動く物がくっきり見える</title>
 <rect width="960" height="600" fill="#FFFFFF"/>
 
@@ -205,7 +205,7 @@
 <p>対応モニターどうしの比べ方は、<a href="/archives/2774/">PG248QP と XL2586X+ の比較</a>でまとめています。</p>
 <h2 id="h-e6f541">fps との関係で選ぶ</h2>
 <p>ULMB 2 と DyAc 2 は、リフレッシュレートどおりに一定の間隔で光ります。このため、<strong>fps がリフレッシュレートに届かないと、同じフレームが2回以上光る</strong>ことになります。目で追っている物が2回光ると、ずれた位置に2回見えて、像が二重になります。残像低減の解説で知られる Blur Busters も、fps とリフレッシュレートと点滅の回数をそろえるのがいちばんきれいに見えると説明しています。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 240Hz STROBE</small><b>固定の点滅で fps が足りないと、像が二重になる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2787-2.svg"><svg role="img" aria-label="240Hz で点滅しているとき、240fps なら1フレームが1回だけ光り像は1つに見える。120fps だと同じフレームが2回光り、目で追うと像が2つに見える(例)" xmlns="http://www.w3.org/2000/svg" viewBox="29 92 901 445" width="960" height="560" role="img" aria-label="固定の点滅で fps が足りないと、像が二重になる">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 240Hz STROBE</small><b>固定の点滅で fps が足りないと、像が二重になる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2787-2.svg"><svg role="img" aria-label="240Hz で点滅しているとき、240fps なら1フレームが1回だけ光り像は1つに見える。120fps だと同じフレームが2回光り、目で追うと像が2つに見える(例)" xmlns="http://www.w3.org/2000/svg" viewBox="29 92 901 445" width="960" height="560" role="img" aria-label="固定の点滅で fps が足りないと、像が二重になる">
 <title>固定の点滅で fps が足りないと、像が二重になる</title>
 <rect width="960" height="560" fill="#FFFFFF"/>
 
@@ -305,7 +305,7 @@
 <li><strong>fps がリフレッシュレートより下がる場面がある</strong>(重いゲーム、画質を上げている): 固定の点滅では二重像が出やすいので、G-SYNC Pulsar を使うか、残像低減はオフにして VRR を使います。</li>
 <li><strong>明るい部屋で暗さが気になる、ちらつきがつらい</strong>: 残像低減はオフで構いません。高いリフレッシュレートだけでも、ぼやけはかなり減ります。</li>
 </ol>
-<figure class="fig fig-stk"><p class="fig-t"><small>図3</small><b>残像低減の選び方</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2787-3.svg"><svg role="img" aria-label="選び方の流れ。fps がいつもリフレッシュレート以上なら ULMB 2 か DyAc 2。下がる場面があり Pulsar 対応モニターなら Pulsar、そうでなければ残像低減はオフにして VRR。暗さやちらつきが気になるならどの場合もオフ" xmlns="http://www.w3.org/2000/svg" viewBox="30 92 900 478" width="960" height="600" role="img" aria-label="残像低減の選び方"><g id="fig27873-all">
+<figure class="fig fig-stk"><p class="fig-t"><small>図3</small><b>残像低減の選び方</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2787-3.svg"><svg role="img" aria-label="選び方の流れ。fps がいつもリフレッシュレート以上なら ULMB 2 か DyAc 2。下がる場面があり Pulsar 対応モニターなら Pulsar、そうでなければ残像低減はオフにして VRR。暗さやちらつきが気になるならどの場合もオフ" xmlns="http://www.w3.org/2000/svg" viewBox="30 92 900 478" width="960" height="600" role="img" aria-label="残像低減の選び方"><g id="fig27873-all">
 <title>残像低減の選び方</title>
 <rect width="960" height="600" fill="#FFFFFF"/>
 

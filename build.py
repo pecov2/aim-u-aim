@@ -455,7 +455,7 @@ def render_body(md, ctx, by_id, posts):
     h = re.sub(r'(<img [^>]*src=")(/wp-content/[^"]+)"', lambda m: m.group(1) + webp(m.group(2)) + '"', h)
     h = re.sub(r'<img (?![^>]*(?:width|height)=)[^>]*src="(/[^"?]+)[^>]*>', size_img, h)
     # 図解(fig-*.svg)は枠に入れる。スマホでは字が読める大きさのまま横に動かして読む(FIG_JS)
-    h = re.sub(r'<p>(<img [^>]*src="[^"]*/fig-[^"/]*\.svg"[^>]*>)</p>', r'<figure class="fig"><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)">\1</div><figcaption class="fig-hint"><span aria-hidden="true">横に動かせます</span><button type="button" class="fig-b" aria-pressed="false">全体を1画面で見る</button></figcaption></figure>', h)
+    h = re.sub(r'<p>(<img [^>]*src="[^"]*/fig-[^"/]*\.svg"[^>]*>)</p>', r'<figure class="fig"><div class="fig-w" tabindex="0" role="group" aria-label="図">\1</div><figcaption class="fig-hint"><span aria-hidden="true">横に動かせます</span><button type="button" class="fig-b" aria-pressed="false">全体を1画面で見る</button></figcaption></figure>', h)
     # 画面写真は、押すと大きく開く
     h = re.sub(r'<p>(<img [^>]*?src="(/wp-content/[^"]+\.(?:png|jpe?g|webp))"[^>]*>)</p>', r'<p class="zi"><a href="\2" target="_blank" rel="noopener" aria-label="画像を大きく開く">\1</a></p>', h)
     # 外部リンクは新しいタブ

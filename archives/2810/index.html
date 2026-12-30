@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "マウスのMotion Syncとは?オンとオフの違いとポーリングレート別の決め方", "description": "ゲーミングマウスの設定にあるMotion Sync(モーションシンク)の仕組みを図で解説します。動きがそろう代わりに増える遅延の大きさ、ポーリングレートごとのオンとオフの決め方、設定の場所と比べ方をまとめます。", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2810/"}</script>
@@ -68,7 +68,7 @@
 <h3 id="h-af1089">オフのとき・オンのとき</h3>
 <p>オフのときは、センサーは自分のリズムで読み取りを続け、PC に聞かれた時点の最新の値を返します。読み取りと報告の間隔がずれているので、<strong>報告ごとに「何 ms 前に読んだ値か」が少しずつ違います</strong>。そのぶん、1回の報告に入る移動量が、わずかに多かったり少なかったりします。</p>
 <p>オンにすると、読み取りを報告の直前にそろえます。どの報告も「同じくらい前に読んだ値」になるので、移動量のばらつきが減ります。CORSAIR は、その結果を「より滑らかで、予測しやすい感触」と説明しています。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1 センサーの読み取りと PC への報告(模式図)</small><b>読み取りを報告の直前にそろえる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2810-1.svg"><svg role="img" aria-label="Motion Sync のオフとオンを比べたタイミングの模式図。オフではセンサーの読み取りと PC の報告がずれていて、報告ごとにデータの古さがばらつく。オンでは読み取りを報告の直前にそろえるので、古さがそろう代わりに、そろえるぶん少し遅れる" xmlns="http://www.w3.org/2000/svg" viewBox="38 102 892 454" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 センサーの読み取りと PC への報告(模式図)</small><b>読み取りを報告の直前にそろえる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2810-1.svg"><svg role="img" aria-label="Motion Sync のオフとオンを比べたタイミングの模式図。オフではセンサーの読み取りと PC の報告がずれていて、報告ごとにデータの古さがばらつく。オンでは読み取りを報告の直前にそろえるので、古さがそろう代わりに、そろえるぶん少し遅れる" xmlns="http://www.w3.org/2000/svg" viewBox="38 102 892 454" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="600" fill="#FFFFFF"/>
 
 
@@ -166,7 +166,7 @@
 <p>つまり Motion Sync は、<strong>届くまでの速さを少し譲って、届き方のそろい具合を取る</strong>設定です。遅延を1msでも詰めたい人と、動きの安定を優先したい人で、答えが分かれます。</p>
 <h2 id="h-7be027">増える遅延はどのくらいか</h2>
 <p>GravaStar の説明では、Motion Sync で増える遅延は、ポーリングレートが 1000Hz なら 1ms、2000Hz なら 0.5ms、4000Hz なら 0.25ms です。ちょうど報告の間隔1回分にあたる大きさで、ポーリングレートが上がるほど小さくなります。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 Motion Sync で増える遅延</small><b>Hz が高いほど、増える遅延は小さい</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2810-2.svg"><svg role="img" aria-label="Motion Sync で増える遅延をポーリングレート別に比べた棒グラフ。GravaStar の説明では 1000Hz で 1ms、2000Hz で 0.5ms、4000Hz で 0.25ms。8000Hz では、Keychron のマウスは Motion Sync が自動でオフになる" xmlns="http://www.w3.org/2000/svg" viewBox="143 102 763 465" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 Motion Sync で増える遅延</small><b>Hz が高いほど、増える遅延は小さい</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2810-2.svg"><svg role="img" aria-label="Motion Sync で増える遅延をポーリングレート別に比べた棒グラフ。GravaStar の説明では 1000Hz で 1ms、2000Hz で 0.5ms、4000Hz で 0.25ms。8000Hz では、Keychron のマウスは Motion Sync が自動でオフになる" xmlns="http://www.w3.org/2000/svg" viewBox="143 102 763 465" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="600" fill="#FFFFFF"/>
 
 

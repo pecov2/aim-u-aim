@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "有機ELモニターの焼き付き対策｜ピクセルクリーニングの仕組みとFPS向けの設定", "description": "有機EL(OLED)ゲーミングモニターの焼き付きは、HUDなど動かない表示の場所だけ劣化が進んで起こります。ピクセルクリーニングが動く条件、電源の切り方、モニターとWindowsの設定、残像が消えないときの対処を図で解説します。", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2805/"}</script>
@@ -60,7 +60,7 @@
 <details class="toc"><summary>目次<small>6章</small></summary><ol><li class="toc-2"><a href="#h-a40d37">焼き付きとは、動かない表示の場所だけ劣化が進むこと</a></li><li class="toc-2"><a href="#h-8e1dab">モニターが自動でやっている手入れと、動く条件</a></li><li class="toc-2"><a href="#h-bc4cbb">焼き付きを抑える設定の手順</a></li><li class="toc-3"><a href="#h-808a18">1. モニター側の保護機能をオンにする</a></li><li class="toc-3"><a href="#h-40eee6">2. 遊び終わったら、モニターの電源ボタンで消す</a></li><li class="toc-3"><a href="#h-b0b9ac">3. Windows 側で、動かない表示を減らす</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-b25a0e">残像が消えないときと、保証の確かめ方</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-a40d37">焼き付きとは、動かない表示の場所だけ劣化が進むこと</h2>
 <p>有機EL は、画素(ピクセル)の一つひとつが自分で光ります。液晶のように後ろのバックライトで照らす方式ではないので、黒がしっかり沈み、応答も速いのが長所です。その代わり、光らせた時間と明るさに応じて、画素が少しずつ劣化します。</p>
 <p>画面全体がまんべんなく動いていれば、劣化もまんべんなく進むので目立ちません。問題になるのは、FPS の HUD のように、何時間も同じ場所に同じ形の表示が出続けるときです。その場所の画素だけ劣化が進み、灰色一色などの画面を出したときに、HUD の形がうっすら浮かんで見えるようになります。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1 焼き付きが起こるしくみ</small><b>同じ場所に出る表示だけ、劣化が進む</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2805-1.svg"><svg role="img" aria-label="FPS の画面のうち、ミニマップ・体力・残弾・タスクバーの場所だけ画素の劣化が進み、灰色一色の画面を出すとその形がうっすら残って見える、という仕組みを示した図。劣化の濃さはイメージ" xmlns="http://www.w3.org/2000/svg" viewBox="37 102 885 482" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 焼き付きが起こるしくみ</small><b>同じ場所に出る表示だけ、劣化が進む</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2805-1.svg"><svg role="img" aria-label="FPS の画面のうち、ミニマップ・体力・残弾・タスクバーの場所だけ画素の劣化が進み、灰色一色の画面を出すとその形がうっすら残って見える、という仕組みを示した図。劣化の濃さはイメージ" xmlns="http://www.w3.org/2000/svg" viewBox="37 102 885 482" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
 <rect x="0" y="0" width="960" height="600" fill="#FFFFFF"/>
 
 
@@ -159,7 +159,7 @@
 </table></div>
 <p>ASUS は、ふだんの使い方ならピクセルクリーニングを4時間ごとに行うことを勧めています。また、ピクセルクリーニング中は電源コードを抜かないこと、途中でモニターの電源を入れると止まることも書いています。</p>
 <p>ここが大事なところです。手入れは「画面は消えているけれど、モニターに電気は来ている」状態で動きます。遊び終わってすぐに電源タップのスイッチを切ると、手入れの時間がありません。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 電源の切り方と手入れ</small><b>電気が来ていないと、手入れは動かない</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2805-2.svg"><svg role="img" aria-label="遊び終わったあとの電源の切り方で、手入れが動くかどうかが変わることを比べた図。モニターの電源ボタンで消すと、電気は来たままなので約6分の手入れが動く。電源タップのスイッチで電気ごと切ると、手入れは動かない" xmlns="http://www.w3.org/2000/svg" viewBox="38 102 884 408" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 電源の切り方と手入れ</small><b>電気が来ていないと、手入れは動かない</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2805-2.svg"><svg role="img" aria-label="遊び終わったあとの電源の切り方で、手入れが動くかどうかが変わることを比べた図。モニターの電源ボタンで消すと、電気は来たままなので約6分の手入れが動く。電源タップのスイッチで電気ごと切ると、手入れは動かない" xmlns="http://www.w3.org/2000/svg" viewBox="38 102 884 408" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
 <rect x="0" y="0" width="960" height="560" fill="#FFFFFF"/>
 
 

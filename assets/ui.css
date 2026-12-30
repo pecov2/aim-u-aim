@@ -839,3 +839,4 @@ header.site .in{height:auto;min-height:var(--hh)}
 .dl-pc{white-space:nowrap}
 @media (max-width:640px){.p-meta{position:relative;padding-right:54px;min-height:44px;align-content:center}.p-meta .sv-b{position:absolute;right:0;bottom:6px;margin:0}}
 @media (prefers-reduced-motion:reduce){.rv,.js .rv,.hx *,main>*{animation:none!important;transition-duration:.01ms!important}}
+@media (max-width:760px){.fig-stk:has(.fig-m) .fig-svg{display:none}}

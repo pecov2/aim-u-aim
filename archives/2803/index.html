@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "マウスのポーリングレート8000Hzは必要?1000Hzとの差とカクつく時の下げ方", "description": "8000Hz(8K)のポーリングレートで縮む遅延は1ミリ秒未満で、4000Hzから先の差はごくわずかです。PCやゲームが追いつかないとカクつく理由、Windowsの更新・つなぎ方・Hzの下げ方の順番を図で解説します。", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2803/"}</script>
@@ -58,7 +58,7 @@
 <p>2026年は新作マウスの多くが 8000Hz に対応し、Windows 側でもマウスのカクつきに関わる修正が入りました。この記事では、ポーリングレートで何が変わるのか、なぜ上げすぎると重くなるのか、カクつくときにどの順番で見直すかを説明します。</p>
 <details class="toc"><summary>目次<small>6章</small></summary><ol><li class="toc-2"><a href="#h-58e328">ポーリングレートとは、PC への報告の回数</a></li><li class="toc-3"><a href="#h-6f1ee0">実際の測定では、4000Hz から先は横ばい</a></li><li class="toc-2"><a href="#h-901dbe">8000Hz でカクつくのは、PC とゲームが受け止めきれないから</a></li><li class="toc-3"><a href="#h-511e71">Windows 側の修正も続いている</a></li><li class="toc-2"><a href="#h-384681">自分に合うポーリングレートの決め方</a></li><li class="toc-3"><a href="#h-3c45af">ゲームと Windows の設定も合わせて見る</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-58e328">ポーリングレートとは、PC への報告の回数</h2>
 <p>ポーリングレートは、マウスが「どれだけ動いたか」を PC に報告する回数です。1000Hz なら1秒に1000回、つまり 1ミリ秒ごとに1回報告します。8000Hz なら1秒に8000回で、間隔は 0.125ミリ秒になります。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1 1ミリ秒のあいだに届く報告の数</small><b>Hz を上げると、報告の間隔が細かくなる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2803-1.svg"><svg role="img" aria-label="1000・2000・4000・8000Hz で、1ミリ秒の間に届く報告の回数を縦線で並べた図。8000Hz では8回、1000Hz では1回で、Hz を上げるほど1段ごとに縮む待ち時間が小さくなることを示している" xmlns="http://www.w3.org/2000/svg" viewBox="38 102 872 433" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 1ミリ秒のあいだに届く報告の数</small><b>Hz を上げると、報告の間隔が細かくなる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2803-1.svg"><svg role="img" aria-label="1000・2000・4000・8000Hz で、1ミリ秒の間に届く報告の回数を縦線で並べた図。8000Hz では8回、1000Hz では1回で、Hz を上げるほど1段ごとに縮む待ち時間が小さくなることを示している" xmlns="http://www.w3.org/2000/svg" viewBox="38 102 872 433" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
 <rect x="0" y="0" width="960" height="690" fill="#FFFFFF"/>
 
 
@@ -140,7 +140,7 @@
 <p>報告の間隔が細かくなると、マウスを動かしてから PC が動きを知るまでの待ち時間が短くなり、動きのデータも細かくなります。ただし、縮む時間には上限があります。1000Hz から 2000Hz では最大 0.5ミリ秒縮みますが、4000Hz から 8000Hz では最大 0.125ミリ秒です。</p>
 <h3 id="h-6f1ee0">実際の測定では、4000Hz から先は横ばい</h3>
 <p>TechPowerUp のレビューでは、Logitech の PRO X SUPERLIGHT 2 を無線でつなぎ、ポーリングレートごとのクリック遅延を測っています。結果は次のとおりです。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 測定例:PRO X SUPERLIGHT 2(無線)のクリック遅延</small><b>4000 Hz から先は、ほぼ横ばい</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2803-2.svg"><svg role="img" aria-label="PRO X SUPERLIGHT 2 の無線接続でのクリック遅延の棒グラフ。1000Hz は 1.4ms、2000Hz は 1.0ms、4000Hz と 8000Hz はどちらも 0.9ms" xmlns="http://www.w3.org/2000/svg" viewBox="73 102 821 453" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 測定例:PRO X SUPERLIGHT 2(無線)のクリック遅延</small><b>4000 Hz から先は、ほぼ横ばい</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2803-2.svg"><svg role="img" aria-label="PRO X SUPERLIGHT 2 の無線接続でのクリック遅延の棒グラフ。1000Hz は 1.4ms、2000Hz は 1.0ms、4000Hz と 8000Hz はどちらも 0.9ms" xmlns="http://www.w3.org/2000/svg" viewBox="73 102 821 453" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
 <rect x="0" y="0" width="960" height="670" fill="#FFFFFF"/>
 
 
@@ -219,7 +219,7 @@
 <li>よく遊ぶゲームを 10〜15分ほど遊び、fps の表示と、視点を素早く振ったときの滑らかさを確かめる。</li>
 <li>カクつきや fps の落ち込みがあれば、1段下げて同じように確かめる。止まらなくなった値が、その PC とゲームでの上限です。</li>
 </ol>
-<figure class="fig fig-stk"><p class="fig-t"><small>図3 カクつくときに見直す順番</small><b>安い順に試して、1 つずつ確かめる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2803-3.svg"><svg role="img" aria-label="カクつくときに見直す順番の図。1 Windows を最新にする、2 PC 本体に直挿しし、レシーバーを近くに置く、3 オーバーレイや録画ソフトを閉じて比べる、4 Hz を 8000→4000→2000→1000 と1段ずつ下げる" xmlns="http://www.w3.org/2000/svg" viewBox="38 102 884 528" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<figure class="fig fig-stk"><p class="fig-t"><small>図3 カクつくときに見直す順番</small><b>安い順に試して、1 つずつ確かめる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2803-3.svg"><svg role="img" aria-label="カクつくときに見直す順番の図。1 Windows を最新にする、2 PC 本体に直挿しし、レシーバーを近くに置く、3 オーバーレイや録画ソフトを閉じて比べる、4 Hz を 8000→4000→2000→1000 と1段ずつ下げる" xmlns="http://www.w3.org/2000/svg" viewBox="38 102 884 528" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
 <rect x="0" y="0" width="960" height="650" fill="#FFFFFF"/>
 
 

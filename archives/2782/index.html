@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ネットワークアダプターの詳細設定おすすめ一覧｜ゲーム向けに変える項目・変えない項目", "description": "ネットワークアダプター(Realtek・Intel など)の詳細設定を項目ごとに一覧で解説。ゲーム向けに無効にしてよい省電力系、試す価値のある割り込みモデレーション、初期値のままにするオフロード・RSS・フロー制御と、記録と元に戻す方法がわかります。", "datePublished": "2026-12-09", "dateModified": "2026-12-19", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2782/"}</script>
@@ -232,7 +232,7 @@ Get-NetAdapterAdvancedProperty -Name &quot;イーサネット&quot; | Export-Csv
 </code></pre>
 <p>「Green Ethernet」のようなドライバー独自の項目は、頭に <code>*</code> のない独自の名前になっていることが多いので、詳細設定タブから変えてください。</p>
 <h2 id="h-e90d95">各項目の解説</h2>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1 詳細設定が働く場所</small><b>4つの設定は、それぞれ違う場所で働く</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2782-1.svg"><svg role="img" aria-label="ネットワークアダプターの4つの設定が、CPU と NIC のあいだ、LAN ケーブルの両端、ルーターとのあいだのどこで働くかを示した図" xmlns="http://www.w3.org/2000/svg" viewBox="30 94 900 380" width="960" height="540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 詳細設定が働く場所</small><b>4つの設定は、それぞれ違う場所で働く</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2782-1.svg"><svg role="img" aria-label="ネットワークアダプターの4つの設定が、CPU と NIC のあいだ、LAN ケーブルの両端、ルーターとのあいだのどこで働くかを示した図" xmlns="http://www.w3.org/2000/svg" viewBox="30 94 900 380" width="960" height="540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
   <defs>
     <marker id="fig27821-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
       <path d="M0,0 L10,5 L0,10 z" fill="#17181C"/>
@@ -347,7 +347,7 @@ Get-NetAdapterAdvancedProperty -Name &quot;イーサネット&quot; | Export-Csv
 <p>同じプロパティの「電源の管理」タブにある「電力の節約のために、コンピューターでこのデバイスの電源をオフにできるようにする」も省電力の設定です。スリープ明けに有線 LAN がつながらない症状があるときは、チェックを外して様子を見てください。</p>
 <h3 id="h-1fc52f">割り込みモデレーション</h3>
 <p>データが届くたびに、アダプターは CPU に「割り込み」で知らせます。割り込みモデレーションは、この知らせをまとめて回数を減らす機能で、Windows の決まりでは初期値は「有効」です。Intel は、まとめる度合いを強くすると CPU の負担は減るが、そのぶんパケットを処理するまでの遅れが増えると説明しています。Microsoft も、遅延をできるだけ減らしたいなら無効にする選択肢がある一方、CPU 時間が増える「取引」だと書いています。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 割り込みモデレーション(イメージ)</small><b>1つずつ知らせるか、まとめて知らせるか</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2782-2.svg"><svg role="img" aria-label="割り込みモデレーションがオフだとパケットごとに CPU へ割り込みが入り、オンだと複数のパケットをまとめて1回の割り込みで知らせることを比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="30 94 900 440" width="960" height="540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 割り込みモデレーション(イメージ)</small><b>1つずつ知らせるか、まとめて知らせるか</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2782-2.svg"><svg role="img" aria-label="割り込みモデレーションがオフだとパケットごとに CPU へ割り込みが入り、オンだと複数のパケットをまとめて1回の割り込みで知らせることを比べた図" xmlns="http://www.w3.org/2000/svg" viewBox="30 94 900 440" width="960" height="540" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
   <rect width="960" height="540" fill="#FFFFFF"/>
   
   

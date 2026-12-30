@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v=99123e57">
-<link rel="stylesheet" href="/assets/ui.css?v=720551d0">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
 <script>document.documentElement.classList.add("jsok")</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Resizable BAR(ReBAR)とは?NVIDIA Appのゲームごとの設定と確かめ方", "description": "NVIDIA App 11.0.9で、Resizable BARをゲームごとに切り替えられるようになりました。ReBARの仕組み、BIOSで有効にする手順、効いているかの確かめ方、ゲーム別に上書きするときの比べ方と戻し方をまとめます。", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2809/"}</script>
@@ -61,7 +61,7 @@
 <details class="toc"><summary>目次<small>8章</small></summary><ol><li class="toc-2"><a href="#h-c33dbf">Resizable BAR とは何か</a></li><li class="toc-3"><a href="#h-712be8">効果は「ゲームしだい」で、下がることもある</a></li><li class="toc-2"><a href="#h-6ba684">使うための条件</a></li><li class="toc-2"><a href="#h-8d1f07">まず効いているかを確かめる</a></li><li class="toc-2"><a href="#h-eb8c76">BIOS で有効にする手順</a></li><li class="toc-2"><a href="#h-c6e858">NVIDIA App でゲームごとに切り替える</a></li><li class="toc-2"><a href="#h-34b440">効果の確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-c33dbf">Resizable BAR とは何か</h2>
 <p>NVIDIA の説明では、Resizable BAR は PCI Express の任意の機能で、<strong>CPU がグラフィックボードのメモリ(VRAM)全体にまとめてアクセスできるようにする</strong>ものです。</p>
 <p>オフのときは、CPU から見える VRAM の範囲が狭く、テクスチャなどのデータを小分けにして何度も送ります。オンにすると見える範囲が広がり、まとめて送れるようになります。送るたびの手間が減るぶん、データのやり取りが多い場面でフレームレートが上がることがあります。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図1 CPU から VRAM への見え方(イメージ)</small><b>ReBAR は「窓」を広げる仕組み</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2809-1.svg"><svg role="img" aria-label="Resizable BAR のオフとオンを比べた図。オフでは CPU から見える VRAM の窓が小さく、データを小分けにして何度も送る。オンでは VRAM 全体が窓になり、まとめて直接送れる。窓の大きさは模式図で、効果はゲームしだい" xmlns="http://www.w3.org/2000/svg" viewBox="54 100 854 440" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif"><g id="fig28091-all">
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 CPU から VRAM への見え方(イメージ)</small><b>ReBAR は「窓」を広げる仕組み</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2809-1.svg"><svg role="img" aria-label="Resizable BAR のオフとオンを比べた図。オフでは CPU から見える VRAM の窓が小さく、データを小分けにして何度も送る。オンでは VRAM 全体が窓になり、まとめて直接送れる。窓の大きさは模式図で、効果はゲームしだい" xmlns="http://www.w3.org/2000/svg" viewBox="54 100 854 440" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif"><g id="fig28091-all">
 <rect width="960" height="600" fill="#FFFFFF"/>
 
 
@@ -137,7 +137,7 @@
 </ol>
 <p>MSI の案内では、「Settings」→「Advanced」→「PCI Subsystem Settings」の中に「Re-size BAR」と「Above 4G memory」があります。ほかのメーカーでも、名前は似ていることが多いので、マザーボードのマニュアルで探してください。</p>
 <p>再起動したら、もう一度 NVIDIA コントロールパネルの「システム情報」で「Yes」になっているかを確かめます。</p>
-<figure class="fig fig-stk"><p class="fig-t"><small>図2 ReBAR が働くまでの段</small><b>上の段が欠けると下は効かない</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図(横に動かせます)"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2809-2.svg"><svg role="img" aria-label="Resizable BAR が働くまでの4つの段を示した図。1 GPU・CPU・マザーボードの対応、2 BIOS で Above 4G Decoding と Re-Size BAR を有効にし CSM をオフ(確認はシステム情報で Yes)、3 ドライバーが試したゲームだけプロファイルで有効、4 NVIDIA App でゲームごとに上書き。上の段が欠けると下の段は効かない" xmlns="http://www.w3.org/2000/svg" viewBox="38 100 884 530" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 ReBAR が働くまでの段</small><b>上の段が欠けると下は効かない</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2809-2.svg"><svg role="img" aria-label="Resizable BAR が働くまでの4つの段を示した図。1 GPU・CPU・マザーボードの対応、2 BIOS で Above 4G Decoding と Re-Size BAR を有効にし CSM をオフ(確認はシステム情報で Yes)、3 ドライバーが試したゲームだけプロファイルで有効、4 NVIDIA App でゲームごとに上書き。上の段が欠けると下の段は効かない" xmlns="http://www.w3.org/2000/svg" viewBox="38 100 884 530" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
 <rect width="960" height="640" fill="#FFFFFF"/>
 
 

@@ -13,9 +13,10 @@
 import glob, hashlib, html, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import illus  # noqa: E402
+import uiparts as ui  # noqa: E402  (検索・困りごと・ツール一覧・絞り込みなど、探すための部品)
 from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 try:
     import markdown, yaml
@@ -28,7 +29,7 @@ esc = lambda s: html.escape(str(s), quote=True)
 
 SITE = {
     "name": "AIM UNIVERSITY",
-    "catch": "Focus on what matters.",
+    "catch": "FPSのPC設定・回線・デバイスの教科書",
     "tagline": "撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。",
     "url": "https://aim.u-aim.com",
     "author": "AIM UNIVERSITY",
@@ -48,7 +49,7 @@ SITE = {
 # セクション: キー → (英名, 日本語, 説明)
 SECTIONS = {
     "pc": ("PC SETTINGS", "PC設定", "OS・ドライバー・パーツの設定を詰めて、入力遅延とフレームのブレを減らす。"),
-    "fps": ("FPS", "FPS", "感度・トレーニング・プロの設定。撃ち合いに勝つための考え方。"),
+    "fps": ("GAME", "ゲーム・上達", "感度・トレーニング・プロの設定。撃ち合いに勝つための考え方。"),
     "network": ("NETWORK", "回線", "Ping・パケットロス・ルーター。ラグの原因を一つずつ消す。"),
     "device": ("DEVICE", "デバイス", "マウス・キーボード・モニター・サウンドの選び方と設定。"),
     "journal": ("JOURNAL", "ジャーナル", "ゲームの外の話。テック・暮らし・雑記。"),
@@ -147,16 +148,6 @@ def thumb_src(p, want=480):
         if mm and int(mm.group(1)) >= want and (best is None or int(mm.group(1)) < best[0]):
             best = (int(mm.group(1)), f)
     return im if not best else im[: im.rfind("/") + 1] + os.path.basename(best[1])
-
-
-def img_size(src):
-    """画像の幅と高さ(レイアウトのずれを防ぐため img に書く)。読めなければ None。"""
-    try:
-        from PIL import Image
-        with Image.open(os.path.join(ROOT, src.lstrip("/"))) as im:
-            return im.size
-    except Exception:
-        return None
 
 
 def webp(src):
@@ -284,11 +275,17 @@ def sec_label(key, link=True):
     return f'<a class="lbl-a" href="/{key}/">{inner}</a>' if link else inner
 
 
+def upd_label(p):
+    """公開から1か月以上あとに直した記事は、一覧でも更新日を出す(古い情報に見えないように)。"""
+    gap = (datetime.fromisoformat(p["updated"]) - datetime.fromisoformat(p["date"])).days
+    return f'<span class="upd">更新 {fmt_date(p["updated"])}</span>' if gap > 30 else ""
+
+
 def card(p, big=False):
     """編集誌風の記事カード: 写真(またはイラスト)、セクション、タイトル。"""
-    return (f'<article class="card{" card-big" if big else ""}" data-sec="{p["section"]}"><a class="card-a" href="{p["path"]}">'
+    return (f'<article class="card{" card-big" if big else ""}" data-sec="{p["section"]}" data-post="{p["id"]}"><a class="card-a" href="{p["path"]}">'
             f'{thumb(p, want=768 if big else 480, eager=big)}'
-            f'<div class="card-b"><div class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["date"]}">{fmt_date(p["date"])}</time></div>'
+            f'<div class="card-b"><div class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["date"]}">{fmt_date(p["date"])}</time>{upd_label(p)}</div>'
             f'<h3 class="card-t">{esc(p["title"])}</h3>'
             + (f'<p class="card-d">{esc(p["description"][:90])}…</p>' if big else "") +
             '</div></a></article>')
@@ -296,8 +293,8 @@ def card(p, big=False):
 
 def card_row(p):
     """雑誌の右段のような、小さな横長カード(写真+タイトル)。"""
-    return (f'<article class="crow" data-sec="{p["section"]}"><a href="{p["path"]}">{thumb(p, "crow-thumb", 300)}'
-            f'<span class="crow-b"><span class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["date"]}">{fmt_date(p["date"])}</time></span>'
+    return (f'<article class="crow" data-sec="{p["section"]}" data-post="{p["id"]}"><a href="{p["path"]}">{thumb(p, "crow-thumb", 300)}'
+            f'<span class="crow-b"><span class="card-meta">{sec_label(p["section"], False)}<time datetime="{p["date"]}">{fmt_date(p["date"])}</time>{upd_label(p)}</span>'
             f'<span class="crow-t">{esc(p["title"])}</span></span></a></article>')
 
 
@@ -316,7 +313,7 @@ def link_card(q, label=""):
     lab = f'<span class="lc-label">{esc(label)}</span>' if label else ""
     return (f'<a class="lc" href="{q["path"]}">{thumb(q, "lc-thumb", 300)}<span class="lc-b">{lab}'
             f'<span class="lc-t">{esc(q["title"])}</span><span class="lc-d">{esc(q["description"][:70])}…</span>'
-            f'<span class="lc-more">READ MORE →</span></span></a>')
+            f'<span class="lc-more">この記事を読む →</span></span></a>')
 
 
 def aff_links(prod):
@@ -332,11 +329,19 @@ def aff_links(prod):
     return amazon, rakuten, yahoo
 
 
+def prod_obj(name):
+    """写真が無い商品の絵を、名前から選ぶ。"""
+    for k, o in (("モニター", "monitor"), ("ディスプレイ", "monitor"), ("パッド", "pad"), ("キーボード", "keyboard"), ("ヘッド", "headset"), ("イヤホン", "headset"), ("アンプ", "mixamp"), ("DAC", "mixamp"), ("マウス", "mouse")):
+        if k in name:
+            return o
+    return "chip"
+
+
 def product_box(prod):
     amazon, rakuten, yahoo = aff_links(prod)
     rel = 'rel="sponsored nofollow noopener" target="_blank"'
     img = (f'<div class="prod-img"><img src="{esc(prod["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer"></div>'
-           if prod.get("image") else f'<div class="prod-img prod-noimg">{icon("device", "thumb-ico")}</div>')
+           if prod.get("image") else f'<div class="prod-img prod-noimg">{illus.tool_art(prod_obj(prod["name"]))}</div>')
     return (f'<div class="prod"><span class="prod-pr">PR</span>{img}<div class="prod-body">'
             f'<p class="prod-name">{esc(prod["name"])}</p>'
             + (f'<p class="prod-note">{esc(prod["note"])}</p>' if prod.get("note") else "") +
@@ -421,6 +426,7 @@ def render_body(md, ctx, by_id, posts):
     h = re.sub(r"<table>", '<div class="tbl"><table>', h).replace("</table>", "</table></div>")
     h = re.sub(r'<img (?![^>]*loading=)', '<img loading="lazy" decoding="async" ', h)
     h = re.sub(r'(<img [^>]*src=")(/wp-content/[^"]+)"', lambda m: m.group(1) + webp(m.group(2)) + '"', h)
+    h = re.sub(r'<img (?![^>]*(?:width|height)=)[^>]*src="(/[^"?]+)[^>]*>', size_img, h)
     # 図解(fig-*.svg)は枠に入れる。スマホでは画面いっぱいに広げ、タップで拡大できるようにする(FIG_JS)
     h = re.sub(r'<p>(<img [^>]*src="[^"]*/fig-[^"/]*\.svg"[^>]*>)</p>', r'<figure class="fig">\1<figcaption class="fig-hint">タップで拡大</figcaption></figure>', h)
     # 外部リンクは新しいタブ
@@ -428,12 +434,60 @@ def render_body(md, ctx, by_id, posts):
     return h
 
 
+_SIZE = {}
+
+
+def img_size(path):
+    """画像の縦横(png / jpg / gif / webp / svg)。読めないときは None。追加の部品は使わない。"""
+    if path not in _SIZE:
+        r = None
+        try:
+            b = open(os.path.join(ROOT, unquote(path).lstrip("/")), "rb").read()
+            if b[:8] == b"\x89PNG\r\n\x1a\n":
+                r = (int.from_bytes(b[16:20], "big"), int.from_bytes(b[20:24], "big"))
+            elif b[:3] == b"GIF":
+                r = (int.from_bytes(b[6:8], "little"), int.from_bytes(b[8:10], "little"))
+            elif b[:4] == b"RIFF" and b[8:12] == b"WEBP":
+                if b[12:16] == b"VP8X":
+                    r = (1 + int.from_bytes(b[24:27], "little"), 1 + int.from_bytes(b[27:30], "little"))
+                elif b[12:16] == b"VP8L":
+                    v = int.from_bytes(b[21:25], "little")
+                    r = ((v & 0x3FFF) + 1, (v >> 14 & 0x3FFF) + 1)
+                else:
+                    r = (int.from_bytes(b[26:28], "little") & 0x3FFF, int.from_bytes(b[28:30], "little") & 0x3FFF)
+            elif b[:2] == b"\xff\xd8":
+                i = 2
+                while i < len(b) - 9:
+                    if b[i] != 0xFF:
+                        i += 1
+                        continue
+                    m = b[i + 1]
+                    if 0xC0 <= m <= 0xCF and m not in (0xC4, 0xC8, 0xCC):
+                        r = (int.from_bytes(b[i + 7:i + 9], "big"), int.from_bytes(b[i + 5:i + 7], "big"))
+                        break
+                    i += 2 if m == 0xFF or 0xD0 <= m <= 0xD9 else 2 + int.from_bytes(b[i + 2:i + 4], "big")
+            elif b"<svg" in b[:600]:
+                m = re.search(rb'viewBox="[-\d.]+ [-\d.]+ ([\d.]+) ([\d.]+)"', b[:1500])
+                r = (round(float(m[1])), round(float(m[2]))) if m else None
+        except (OSError, ValueError):
+            r = None
+        _SIZE[path] = r if r and min(r) > 0 else None
+    return _SIZE[path]
+
+
+def size_img(m):
+    """本文の画像に縦横を書いておく(読み込む前から高さが決まり、目次で飛んだ先がずれない)。"""
+    z = img_size(m.group(1))
+    return m.group(0).replace("<img ", f'<img width="{z[0]}" height="{z[1]}" ', 1) if z else m.group(0)
+
+
 def title_html(t):
     """記事の大見出し。「｜」で区切った後ろは次の行から始め、Chill・Boost のような語は途中で折り返さない。"""
     parts = re.split(r"(?<=[｜|])", t)
     def seg(x):
         x = esc(x)
-        return re.sub(r"[A-Za-z0-9][A-Za-z0-9.+\-]*(?:・[A-Za-z0-9][A-Za-z0-9.+\-]*)+", lambda m: f'<span class="nw">{m.group(0)}</span>', x)
+        x = re.sub(r"([A-Za-z]{2,}) (?=\d{1,2}(?![\d]))", "\\1\u00a0", x)   # 「ULMB 2」のような名前は途中で折り返さない
+        return re.sub(r"[A-Za-z0-9][A-Za-z0-9.+\-\u00a0]*(?:・[A-Za-z0-9][A-Za-z0-9.+\-]*)+", lambda m: f'<span class="nw">{m.group(0)}</span>', x)
     if len(parts) == 1:
         return seg(t)
     return "".join(f'<span class="tseg">{seg(x)}</span>' for x in parts)
@@ -484,7 +538,7 @@ TOOLS = [
          lead="そのマウス、故障か、設定か。二重クリック、ドラッグ切れ、ホイールの逆回転、ポーリングレート、カーソルの飛び、実際の DPI を約3分で調べ、結果を1枚の診断書にまとめます。", obj="mouse", color="#8CCBFF",
          desc="マウスの故障をブラウザだけで無料診断。チャタリング(二重クリック)、ドラッグ切れ、ホイールの逆回転、ポーリングレート(8000Hz対応)、カーソルの飛び、DPIの実測と、症状ごとの直しかた・メーカー保証の期間まで。",
          words=["マウス", "ポーリングレート", "チャタリング", "クリック", "ソール", "センサー", "ワイヤレス", "持ち方"]),
-    dict(key="hz", name="Hz 比較(リフレッシュレート)", en="REFRESH RATE", url="/app/hz/", page="hz", obj="monitor", color="",
+    dict(key="hz", name="Hz 比較(リフレッシュレート)", en="REFRESH RATE", url="/app/hz/", page="hz", obj="frames", color="",
          title="リフレッシュレート比較(60Hz・144Hz・240Hz・360Hzの違い)",
          lead="60Hz・144Hz・240Hz・360Hz…。同じ速さで動く的を Hz ごとに並べて、見え方の違いを目で確かめられます。お使いのモニターの Hz も自動で測ります。",
          desc="60Hz・144Hz・240Hz・360Hz の動きの違いを並べて見比べ。お使いのモニターの Hz を自動で測り、1コマの時間や2つの Hz の差も計算します。",
@@ -571,20 +625,24 @@ def offer_card(key, where="top"):
 
 
 def lag_series(by_id, current=None):
-    items = [by_id[i] for i in LAG_SERIES if i in by_id and i != current]
+    items = [by_id[i] for i in LAG_SERIES if i in by_id]
     if not items:
         return ""
-    lis = "".join(f'<li><a href="{q["path"]}">{thumb(q, "ls-thumb", 300)}<span>{esc(q["title"])}</span></a></li>' for q in items)
-    return ('<aside class="lag-series"><p class="ls-k">SERIES · ラグ・Ping 対策</p><p class="ls-h">ラグ・Ping の悩みを、順番に解決する</p>'
-            '<a class="ls-lead" href="/lag/"><b>GearUP Booster と ExitLag の違いと選び方</b><span>2つを比べて、自分に合う方を無料体験で確かめる →</span></a>'
-            f'<ul class="ls-list">{lis}</ul></aside>')
+    pos = next((n for n, q in enumerate(items) if q["id"] == current), None)
+    lis = "".join(f'<li{" class=now aria-current=true" if n == pos else ""}><a href="{q["path"]}" data-post="{q["id"]}"><i>{n + 1}</i><span>{esc(q["title"])}{"<em>いまここ</em>" if n == pos else ""}</span></a></li>' for n, q in enumerate(items))
+    k = f"連載 {pos + 1}/{len(items)}本目" if pos is not None else f"連載 全{len(items)}本"
+    nxt = f'<a class="ls-next" href="{items[pos + 1]["path"]}">次の回を読む →</a>' if pos is not None and pos + 1 < len(items) else ""
+    if current is not None and pos is None:   # 連載の外の記事では、1行の案内だけにする
+        return f'<p class="ls-one"><a href="{items[0]["path"]}"><small>連載 全{len(items)}本</small><b>ラグ・Ping の悩みを、順番に解決する →</b></a></p>'
+    return (f'<aside class="lag-series"><p class="ls-k">{k}</p><p class="ls-h">ラグ・Ping の悩みを、順番に解決する</p>'
+            f'<ol class="ls-list">{lis}</ol><div class="ls-ft">{nxt}<a class="ls-lead" href="/lag/">GearUP Booster と ExitLag の違いと選び方(PR) →</a></div></aside>')
 LAG_WORDS = ["Ping", "ping", "ラグ", "パケットロス", "回線", "遅延", "サーバー"]
 
 
 def partner_card(pt):
     rel = 'rel="sponsored nofollow noopener" target="_blank"'
     pts = "".join(f"<li>{esc(x)}</li>" for x in pt["points"])
-    return (f'<div class="partner"><span class="partner-pr">PR</span><p class="partner-k">LAG SOLUTION</p>'
+    return (f'<div class="partner"><span class="partner-pr">PR</span><p class="partner-k">ラグ対策ツール</p>'
             f'<p class="partner-t">{esc(pt["name"])}</p><p class="partner-c">{esc(pt["catch"])}</p><ul>{pts}</ul>'
             f'<div class="partner-btns"><a class="btn partner-go" href="{esc(pt["url"])}" {rel}>無料体験を試す<span>→</span></a>'
             f'<a class="partner-more" href="/archives/{pt["article"]}/">詳しい解説</a></div></div>')
@@ -594,12 +652,25 @@ def partner_card(pt):
 TUNER = dict(article="/archives/2776/", dl="/dl/AIM-TUNER-setup.zip", buy="https://aimuniversity.gumroad.com/l/aim-tuner-pro", id=2776)
 
 
+def no_self(h, path):
+    """いま開いているページへ戻るだけのリンクを消す(/lag/ の案内の枠など)。"""
+    return re.sub(r'<a [^>]*href="' + re.escape(path) + r'"[^>]*>.*?</a>', "", h, flags=re.S)
+
+
+def tuner_dl(cls="btn"):
+    """AIM TUNER のボタン。PC では押すと ZIP が落ちることを書く。スマホでは使えないので、説明の記事へ送る。"""
+    f = os.path.join(ROOT, TUNER["dl"].lstrip("/"))
+    mb = f'・{os.path.getsize(f) / 1048576:.1f}MB' if os.path.exists(f) else ""
+    return (f'<a class="{cls} dl-pc" href="{TUNER["dl"]}">無料版をダウンロード<small>Windows{mb}</small><span aria-hidden="true">↓</span></a>'
+            f'<a class="{cls} dl-sp" href="{TUNER["article"]}">Windows用ソフトの説明を見る<span aria-hidden="true">→</span></a>')
+
+
 def tuner_box(title="PC の設定、まとめて確かめませんか"):
     return (f'<aside class="tuner-box"><div class="tuner-art">{illus.tool_art("monitor")}</div><div class="tuner-txt">'
             '<p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p>'
             f'<p class="tuner-h">{esc(title)}</p>'
             '<p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p>'
-            f'<div class="tuner-btns"><a class="btn" href="{TUNER["dl"]}">無料で診断する<span>→</span></a><a class="tuner-more" href="{TUNER["article"]}">AIM TUNER の詳しい説明</a></div>'
+            f'<div class="tuner-btns">{tuner_dl()}<a class="tuner-more" href="{TUNER["article"]}">AIM TUNER の詳しい説明</a></div>'
             '</div></aside>')
 
 
@@ -627,7 +698,7 @@ def tool_card(t, big=False):
             f'<span class="tool-d">{esc(t["desc"])}</span><span class="tool-go">無料で使う →</span></span></a>')
 
 
-TOOL_ONE = {"kc": "ラピトリ・横幅・配列で、合う1台を探す", "hs": "使う機械につながるヘッドセットだけを残す", "mix": "つなぎ方を配線図で。要らない場合も分かる", "turn": "ゲームが変わっても同じ振り向きにする", "mouse": "二重クリック・ホイール・Hz・DPI の故障を診断",
+TOOL_ONE = {"kc": "ラピトリ・横幅・配列で、合う1台を探す", "hs": "使う機械につながるヘッドセットだけを残す", "mix": "つなぎ方を配線図で。要らない場合も分かる", "turn": "ゲームが変わっても同じ振り向きにする", "mouse": "二重クリック・ポーリングレート・DPI の異常を診断",
             "hz": "60Hz と 240Hz の違いを目で見る", "pc": "CPU と GPU の相性・ボトルネックを確認", "mc": "手の大きさに合うマウスを約220機種から探す",
             "at": "ゲームと同じ感度で、エイムを6種目測定", "mon": "Hz・フレーム落ち・残像をチェック", "mcmp": "敵の見え方と Hz で、約300機種から選ぶ", "kb": "同時押し・チャタリング・入力をテスト",
             "pad": "自分に合う滑りと止めのパッドを診断"}
@@ -635,13 +706,13 @@ TOOL_FEATURED = ["mouse", "at"]
 
 
 def tool_feature(t):
-    demo = {"mouse": ("mouse", "ここでマウスを動かす", "EVENTS/S"), "at": ("aim", "的をクリック", "HITS")}.get(t["key"])
+    demo = {"mouse": ("mouse", "ここでマウスを動かす", "入力/秒"), "at": ("aim", "的をクリック", "命中")}.get(t["key"])
     live = (f'<span class="tf-demo" data-demo="{demo[0]}" aria-hidden="true"><canvas></canvas>'
             f'<span class="tf-hud"><span class="tf-hud-k">{demo[2]}</span><b class="tf-hud-v">0</b><span class="tf-hud-s"></span></span>'
             f'<span class="tf-hint">{demo[1]}</span></span>') if demo else ""
     return (f'<a class="tf" href="{t["url"]}"><span class="tf-art">{illus.tool_art(t["obj"])}{live}</span><span class="tf-b">'
             f'<span class="tf-top"><span class="free">FREE</span><span class="tf-k">{t["en"]}</span></span>'
-            f'<span class="tf-t">{esc(t["name"])}</span><span class="tf-d">{esc(TOOL_ONE.get(t["key"], ""))}</span>'
+            f'<span class="tf-t">{esc(t["short"])}</span><span class="tf-d">{esc(TOOL_ONE.get(t["key"], ""))}</span>'
             '<span class="tf-go">いますぐ使う<span>→</span></span></span></a>')
 
 
@@ -651,10 +722,24 @@ def tool_tile(t):
             '<span class="tt-go">OPEN</span></a>')
 
 
-def tools_box(scores, skip=None):
-    order = [t for t in sorted(TOOLS, key=lambda t: -scores.get(t["key"], 0)) if t["key"] != skip][:3]
-    return ('<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/#tools">すべてのツール →</a></div>'
-            '<div class="tt-grid tt-3">' + "".join(tool_tile(t) for t in order) + "</div></aside>")
+def tools_box(p, skip=None):
+    """記事の話題に合う無料ツールだけを並べる。合うものがなければ出さない。"""
+    keys = [k for k in ui.tools_for(p) if k != skip]
+    if not keys:
+        return ""
+    return ('<aside class="tools-box"><div class="tools-hd"><p class="tools-h">この記事と一緒に使える無料ツール</p><a class="tools-all" href="/app/">ツール一覧 →</a></div>'
+            '<div class="tl-list">' + "".join(ui.tile(ui.tool(k)) for k in keys) + "</div></aside>")
+
+
+def next_box(rel):
+    """本文のすぐあとに置く「次に読む」。1本目を大きく、2本を添える。"""
+    if not rel:
+        return ""
+    p = rel[0]
+    one = (f'<a class="nx-1" href="{p["path"]}" data-post="{p["id"]}" data-sec="{p["section"]}">{thumb(p, "nx-th")}<span class="nx-b"><span class="nx-k">次に読む</span>'
+           f'<span class="nx-t">{esc(p["title"])}</span><span class="nx-d">{esc(p["description"][:80])}…</span></span></a>')
+    li = "".join(f'<li><a href="{q["path"]}" data-post="{q["id"]}">{esc(q["title"])}</a></li>' for q in rel[1:4])
+    return f'<nav class="nx" aria-label="次に読む">{one}<ul>{li}</ul></nav>'
 
 
 def logo():
@@ -668,27 +753,21 @@ CUR = {"path": "/", "sec": None}   # いま作っているページ(ナビの「
 
 
 def header():
-    cur = lambda href, sec=None: ' aria-current="page"' if (CUR["path"].startswith(href) and href != "/") or (sec and CUR["sec"] == sec) else ""
-    nav = "".join(f'<a href="/{k}/"{cur(f"/{k}/", k)}>{v[1]}</a>' for k, v in SECTIONS.items() if k in ACTIVE)
-    return f"""<a class="skip" href="#main">本文へスキップ</a><header class="site"><i class="rp" aria-hidden="true"></i><div class="in">
-  {logo()}
-  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
-  <nav id="gnav" aria-label="メイン">{nav}<a href="/archives/2776/" class="nav-tuner"{cur("/archives/2776/")}>AIM TUNER</a><a href="/lag/" class="nav-lag"{cur("/lag/")}>ラグ対策</a><a href="/#tools"{cur("/app/")}>ツール</a><a href="/games/" class="nav-games"{cur("/games/")}>ゲーム図鑑</a><a href="/aim/" class="nav-guide"{cur("/aim/")}>PC設定大全</a></nav>
-</div></header>
-<script>(function(){{var h=document.querySelector("header.site"),b=h.querySelector(".nav-btn");function t(o){{h.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く");document.documentElement.classList.toggle("nav-lock",o)}}b.addEventListener("click",function(){{t(!h.classList.contains("open"))}});h.querySelectorAll("nav a").forEach(function(a){{a.addEventListener("click",function(){{t(false)}})}});document.addEventListener("keydown",function(e){{if(e.key==="Escape"&&h.classList.contains("open")){{t(false);b.focus()}}}});matchMedia("(min-width:981px)").addEventListener("change",function(m){{if(m.matches)t(false)}});var a=document.querySelector(".prose");if(a){{var f=0,u=function(){{f=0;var r=a.getBoundingClientRect(),v=Math.min(1,Math.max(0,(innerHeight*.35-r.top)/Math.max(1,r.height-innerHeight*.5)));h.style.setProperty("--p",v.toFixed(4))}};addEventListener("scroll",function(){{if(!f){{f=1;requestAnimationFrame(u)}}}},{{passive:true}});u()}}}})();</script>"""
+    return ui.header(CUR, ACTIVE)
 
 
 def footer():
     secs = "".join(f'<li><a href="/{k}/">{v[1]}</a></li>' for k, v in SECTIONS.items() if k in ACTIVE)
     x = f'<li><a href="{esc(SITE["x"])}" rel="noopener" target="_blank">X</a></li>' if SITE["x"] else ""
-    return f"""<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><a class="btn" href="/aim/">PC設定大全を読む<span>→</span></a></div><div class="in f-grid">
+    tl = "".join(f'<div class="f-tl"><h2>{esc(g["name"])}</h2><ul>' + "".join(f'<li><a href="{ui.tool(k)["url"]}">{esc(ui.tool(k)["short"])}</a></li>' for k in g["tools"] if ui.tool(k)) + "</ul></div>" for g in ui.G["tool_groups"])
+    return f"""<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><div class="f-go"><button class="btn f-find" type="button" data-find>サイトの中を探す<span>{ui.ic("search")}</span></button><a class="f-tr" href="/trouble/">困りごとから探す →</a></div></div><div class="in f-grid">
   <div class="f-about">{logo()}
     <p>{esc(SITE['tagline'])}</p></div>
-  <div><h2>SECTIONS</h2><ul>{secs}</ul></div>
-  <div><h2>INFO</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER(PC診断・調整ソフト)</a></li><li><a href="/lag/">ラグ対策ツールの選び方</a></li><li><a href="/archives/">記事一覧</a></li><li><a href="/contact/">お問い合わせ</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li>{x}</ul></div>
-  <div><h2>TOOLS</h2><ul>{"".join(f'<li><a href="{t["url"]}">{esc(t["name"])}</a></li>' for t in TOOLS)}</ul></div>
-  <div><h2>U-AIM</h2><ul><li><a href="{esc(SITE['portal'])}">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
-</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; {datetime.now(JST).year} AIM UNIVERSITY</span><span>FPS × PC SETTINGS MAGAZINE</span></p></div></div></footer>"""
+  <div><h2>記事</h2><ul>{secs}<li><a href="/archives/">すべての記事</a></li><li><a href="/topics/">話題・ゲームから探す</a></li><li><a href="/saved/">あとで読む・履歴</a></li></ul></div>
+  {tl}
+  <div><h2>ガイド</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER</a></li><li><a href="/lag/">ラグ対策ツール(PR)</a></li></ul></div>
+  <div><h2>サイトについて</h2><ul><li><a href="/contact/">お問い合わせ{"" if SITE["contact"] else "(準備中)"}</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li>{x}<li><a href="{esc(SITE['portal'])}">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; {datetime.now(JST).year} AIM UNIVERSITY</span></p></div></div></footer>"""
 
 
 def page(title, body, desc="", path="/", og_type="website", image=None, extra_head="", sec=None):
@@ -726,6 +805,8 @@ def page(title, body, desc="", path="/", og_type="website", image=None, extra_he
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/style.css?v={CSS_V}">
+<link rel="stylesheet" href="/assets/ui.css?v={ui.UI_V}">
+<script>document.documentElement.classList.add("jsok")</script>
 {ga}{ads}{extra_head}</head>
 <body>
 {header()}
@@ -733,7 +814,8 @@ def page(title, body, desc="", path="/", og_type="website", image=None, extra_he
 {body}
 </main>
 {footer()}
-{"" if path.startswith("/app/") else SITE_FX}
+{"" if path.startswith("/app/") and path != "/app/" else SITE_FX}
+{ui.scripts()}
 </body>
 </html>
 """
@@ -756,24 +838,6 @@ def sec_head(kicker, title, more="", badge=""):
 
 
 SITE_FX = """<script>
-/* 照準のカーソル(マウスで見ているときだけ。動きを減らす設定やタッチ操作、計測ツールのページでは出さない) */
-(function(){
-  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var c=document.createElement('div'); c.className='cur'; c.setAttribute('aria-hidden','true'); c.innerHTML='<i class="cur-r"></i><i class="cur-d"></i>';
-  document.body.appendChild(c);
-  var r=c.firstChild, d=c.lastChild, x=-99, y=-99, rx=-99, ry=-99, on=false, raf=0;
-  var HOT='a,button,summary,label,[role="button"],.card,.tf,.tt', TXT='input,textarea,select,[contenteditable],iframe,ins';
-  function tick(){ rx+=(x-rx)*.2; ry+=(y-ry)*.2; r.style.transform='translate3d('+rx+'px,'+ry+'px,0)'; d.style.transform='translate3d('+x+'px,'+y+'px,0)';
-    raf=(Math.abs(x-rx)+Math.abs(y-ry)>.2)?requestAnimationFrame(tick):0; }
-  addEventListener('pointermove',function(e){ if(e.pointerType!=='mouse') return; x=e.clientX; y=e.clientY;
-    if(!on){ on=true; rx=x; ry=y; document.documentElement.classList.add('has-cur'); }
-    var t=e.target.closest?e.target:null;
-    c.classList.toggle('hot',!!(t&&t.closest(HOT))); c.classList.toggle('off',!!(t&&t.closest(TXT))); c.classList.toggle('inhx',!!(t&&t.closest('.hx,.tf-demo')));
-    if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
-  document.addEventListener('mouseleave',function(){ c.classList.add('off'); });
-  document.addEventListener('mouseenter',function(){ c.classList.remove('off'); });
-  addEventListener('pointerdown',function(){ c.classList.add('down'); }); addEventListener('pointerup',function(){ c.classList.remove('down'); });
-})();
 /* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
 (function(){
   if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
@@ -783,7 +847,7 @@ SITE_FX = """<script>
     var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
     (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
   })},{rootMargin:'0px 0px -6% 0px'});
-  document.querySelectorAll('.f-mark,.lh-n .num').forEach(function(e){io.observe(e)});
+  document.querySelectorAll('.f-mark').forEach(function(e){io.observe(e)});
 })();
 </script>"""
 
@@ -793,7 +857,7 @@ HOME_JS = """<script>
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.documentElement.classList.add('js');
   /* スクロールで、カードや見出しをふわっと出す(最初の画面に入っているものは、すぐ表示) */
-  var els=document.querySelectorAll('main .sec-h, main .card, main .crow, main .partner, main .tf, main .tt, main .guide, main .sx-h, main .tb-txt, main .tb-shot');
+  var els=document.querySelectorAll('main .sec-h, main .card, main .crow, main .partner, main .tf, main .guide, main .tb-txt, main .tb-shot');
   els.forEach(function(e){ e.classList.add('rv'); if(e.getBoundingClientRect().top<innerHeight) e.classList.add('shown','now'); });
   if('IntersectionObserver' in window && !reduce){
     var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('shown');io.unobserve(x.target);}})},{rootMargin:'0px 0px 12% 0px'});
@@ -886,55 +950,49 @@ def home(posts):
     cnt = {k: sum(1 for p in posts if p["section"] == k) for k, _ in act}
     hero = f"""<section class="hx" aria-labelledby="hx-h"><div class="hx-grid" aria-hidden="true"></div><div class="hx-glow" aria-hidden="true"></div>
 <div class="in hx-in">
-  <div class="hx-top"><p class="hx-live">FPS × PC SETTINGS MAGAZINE</p><p class="hx-xy" aria-hidden="true">X <span id="hxX">0000</span> / Y <span id="hxY">0000</span></p></div>
+  <div class="hx-top"><p class="hx-live">FPSのための、PC設定・回線・デバイスの教科書</p><a class="hx-hz" href="/app/monitor/"><span>あなたの画面</span><b class="num" id="hxHz">--<i>Hz</i></b><b class="num" id="hxMs">--<i>ms</i></b><em>詳しく測る →</em></a></div>
   <h1 class="hx-t" id="hx-h"><span>撃ち勝つ環境は、</span><span><em class="hx-target">設定</em>で作る。</span></h1>
-  <div class="hx-bot">
-    <p class="hx-d">PC設定・回線・デバイスを、勝ちに直結する順番で。<b>理由までわかる、FPSのための教科書です。</b></p>
-    <div class="hx-hud"><div><b class="num" id="hxHz">--<i>Hz</i></b><small>あなたの画面</small></div><div><b class="num" id="hxMs">--<i>ms</i></b><small>1フレームの時間</small></div>
-      <a class="btn" href="/app/monitor/">モニターを詳しく測る<span>→</span></a></div>
+  <div class="hx-go google-anno-skip">
+    <div class="hx-gl"><button class="big-find" type="button" data-find>{ui.ic("search")}<span>言葉で探す<small>例: Ping、hidusbf、Viper V3 Pro</small></span><kbd aria-hidden="true">/</kbd></button><nav class="fyl" id="foryou" aria-label="続きから" hidden></nav>{ui.game_row()}</div>
+    <div class="hx-tr"><p id="hx-trl">いま困っていることから</p>{ui.trouble_chips("tr-chips hx-chips")}</div>
   </div>
 </div>
 <div class="hx-ret" aria-hidden="true">{RETICLE}</div></section>
-<nav class="hx-idx" aria-label="セクション" style="--n:{len(act)}"><div class="in">{"".join(
-        f'<a href="/{k}/" data-sec="{k}"><span class="i-n"><span>{i:02d}</span><span>{cnt[k]} 本</span></span><span class="i-en">{v[0]}</span>{"" if v[0] == v[1] else f'<span class="i-ja">{v[1]}</span>'}<span class="i-go" aria-hidden="true">→</span></a>'
-        for i, (k, v) in enumerate(act, 1))}</div></nav>"""
+<nav class="hx-idx" aria-label="記事の分野" style="--n:{len(act)}"><div class="in">{"".join(
+        f'<a href="/{k}/" data-sec="{k}"><span class="i-ja">{v[1]}</span><span class="i-one">{esc(ui.SEC_ONE[k])}</span><span class="i-n">{cnt[k]}本</span><span class="i-go" aria-hidden="true">→</span></a>'
+        for k, v in act)}</div></nav>"""
     words = ["PING", "FPS", "DPI", "POLLING RATE", "INPUT LAG", "PACKET LOSS", "eDPI", "cm/360", "REFRESH RATE", "NVIDIA REFLEX", "JITTER", "LATENCY"]
     run = "".join(f"<span>{w}</span><i>✦</i>" for w in words)
     ticker = f'<div class="ticker" aria-hidden="true"><div class="ticker-in">{run}{run}</div></div>'
     feat = [t for t in TOOLS if t["key"] in TOOL_FEATURED]
-    rest = [t for t in TOOLS if t["key"] not in TOOL_FEATURED]
-    tools = (f'<section class="band band-paper" id="tools"><div class="in">{sec_head("FREE TOOLS", f"{len(TOOLS)}個の無料ツール")}'
+    tools = (f'<section class="band band-paper" id="tools"><div class="in">{sec_head("FREE TOOLS", f"{len(TOOLS)}個の無料ツール", ("/app/", "選び方つきの一覧"))}'
              '<p class="sec-d">すべて無料・登録なし・インストールなし。ブラウザを開くだけで、マウスもモニターも、自分のエイムも測れます。</p>'
-             f'<div class="tf-row">{"".join(tool_feature(t) for t in feat)}</div>'
-             f'<div class="tt-grid">{"".join(tool_tile(t) for t in rest)}'
-             f'<a class="tt tt-tuner" href="{TUNER["article"]}"><span class="tt-ico">{illus.tool_art("monitor")}</span><span class="tt-b"><span class="free">FREE</span><b>AIM TUNER(Windows 用)</b><span>PC の設定 20 項目と回線をまとめて診断</span></span><span class="tt-go">DOWNLOAD</span></a>'
-             '</div></div></section>')
+             f'<div class="tf-row">{"".join(tool_feature(t) for t in feat)}</div><div class="tgs">{ui.groups(True)}</div></div></section>')
     latest = (f'<section class="in sec" id="latest">{sec_head("LATEST", "新着記事", ("/archives/", f"すべての記事 {len(posts)}本"))}'
               f'<div class="lt">{card(posts[0], big=True)}<div class="lt-list">{"".join(card_row(q) for q in posts[1:5])}</div></div></section>')
-    shown = {q["id"] for q in posts[:5]} | {TUNER["id"]} | PARTNER_ARTICLES   # 新着・専用の枠で出す記事は、テーマの段でくり返さない
+    shown = {q["id"] for q in posts[:5]} | {TUNER["id"]} | PARTNER_ARTICLES   # 新着・専用の枠で出す記事は、分野の段でくり返さない
     sx = ""
-    for i, (k, v) in enumerate(act, 1):
-        ps = [p for p in posts if p["section"] == k and p["id"] not in shown] or [p for p in posts if p["section"] == k]
-        cards = "".join(card(p) for p in ps[:3])
-        sx += (f'<div class="sx" id="{k}" data-sec="{k}"><div class="sx-h"><p class="sx-n">{i:02d} / {cnt[k]} ARTICLES</p>' +
-               (f'<h3 class="sx-en">{v[0]}</h3>' if v[0] == v[1] else f'<p class="sx-en" aria-hidden="true">{v[0]}</p><h3 class="sx-ja">{v[1]}</h3>') + f'<p class="sx-d">{v[2]}</p>'
-               f'<a class="pill" href="/{k}/">{v[1]}の記事をすべて見る →</a></div><div class="grid grid-3">{cards}</div></div>')
-    secs = f'<section class="in sec" id="sections">{sec_head("SECTIONS", "テーマから読む")}{sx}</section>'
+    for k, v in act:
+        ps = [p for p in posts if p["section"] == k and p["id"] not in shown][:5]
+        sx += (f'<div class="sc4" data-sec="{k}"><h3><a href="/{k}/">{v[1]}<span>{cnt[k]}本</span></a></h3><p>{v[2]}</p><ul>'
+               + "".join(f'<li><a href="{p["path"]}" data-post="{p["id"]}">{esc(p["title"])}</a></li>' for p in ps) + f'</ul><a class="pill" href="/{k}/">{v[1]}の記事をすべて見る →</a></div>')
+    games_ = (f'<section class="in sec" id="by-game">{sec_head("BY GAME", "遊んでいるゲームから", ("/games/", "FPSゲーム図鑑"))}<div class="gls">{ui.game_links(posts)}</div></section>')
+    secs = f'<section class="in sec" id="sections">{sec_head("SECTIONS", "分野から読む", ("/topics/", "話題ごとの索引"))}<div class="sc4s">{sx}</div></section>'
     shot = "/wp-content/uploads/2026/12/aim-tuner-diagnose.png"
     tunersec = (f'<section class="band band-dark" id="tuner"><div class="in tb"><div class="tb-txt">'
                 '<p class="tb-k">AIM TUNER <span>/ AIM UNIVERSITY のソフト</span></p>'
                 '<h2>ゲームの前に、<br>PC の設定を<br>まとめて診断。</h2>'
                 '<p class="tb-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。</p>'
                 '<ul class="tb-pts"><li>ゲームに関わる Windows の設定を20項目</li><li>回線の遅延・揺れ・パケットロス</li><li>診断と回線テストは無料</li><li>変えた設定はいつでも元に戻せる</li></ul>'
-                f'<div class="tb-btns"><a class="btn" href="{TUNER["dl"]}">無料で診断する<span>→</span></a><a class="tb-more" href="{TUNER["article"]}">AIM TUNER の詳しい説明</a></div></div>'
+                f'<div class="tb-btns">{tuner_dl()}<a class="tb-more" href="{TUNER["article"]}">AIM TUNER の詳しい説明</a></div></div>'
                 f'<figure class="tb-shot"><div class="tb-win"><div class="tb-bar" aria-hidden="true"><i></i><i></i><i></i></div>'
                 f'<img src="{webp(shot)}" alt="AIM TUNER の診断画面" width="1120" height="720" loading="lazy" decoding="async"></div>'
                 '<figcaption>AIM TUNER — 診断の画面</figcaption></figure></div></section>')
-    lagsec = (f'<section class="in sec" id="lag">{sec_head("LAG SOLUTION", "ラグを減らすなら、経路を変える", ("/lag/", "2つの違いと選び方"))}'
+    lagsec = (f'<section class="in sec" id="lag">{sec_head("LAG SOLUTION / PR", "ラグを減らすなら、経路を変える", ("/lag/", "2つの違いと選び方"))}'
               '<p class="sec-d">回線の速度は出ているのに Ping が高い・時間帯でラグが出るなら、ゲームサーバーまでの「通り道」を選び直すツールが効くことがあります。どちらも無料体験で、自分の回線で数字を比べられます。</p>'
               f'<div class="partners">{"".join(partner_card(pt) for pt in PARTNERS)}</div></section>')
     guide = f"""<section class="in sec"><a class="guide" href="/aim/"><div class="guide-txt"><span class="kick">COMPLETE GUIDE</span><span class="guide-t">勝ちに直結する<br>PC設定大全</span><span class="guide-d">ゲーム内設定・Windows・パーツ・グラフィック・ネットワーク・デバイス・サウンド。プロが最初に詰める基礎を、順番にまとめました。</span><span class="btn">設定大全を読む<span>→</span></span></div><div class="guide-art">{illus.guide_art()}</div></a></section>"""
-    body = hero + ticker + tools + latest + secs + tunersec + lagsec + guide
+    body = hero + ticker + tools + latest + games_ + secs + tunersec + lagsec + guide
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "alternateName": ["aim.u-aim.com"], "url": SITE["url"] + "/"}
     html_ = page(SITE["name"], body, path="/", extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
     write("/", html_.replace("</body>", HOME_JS + "\n</body>"))
@@ -944,17 +1002,21 @@ def home(posts):
 FIG_JS = """<script>(function(){var mq=matchMedia("(max-width:760px)");document.querySelectorAll(".fig img,.fig .fig-svg").forEach(function(i){i.addEventListener("click",function(){if(mq.matches)show(i)})});
 function show(i){var d=document.createElement("div");d.className="figbox";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","図の拡大表示");
 var im;if(i.tagName==="IMG"){im=document.createElement("img");im.src=i.currentSrc||i.src;im.alt=i.alt}else{im=i.querySelector("svg").cloneNode(true);im.classList.add("figbox-svg")}var x=document.createElement("button");x.type="button";x.className="figbox-x";x.setAttribute("aria-label","閉じる");x.textContent="\u00d7";
-var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");setTimeout(function(){t.classList.add("off")},2600);
-function c(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function k(e){if(e.key==="Escape")c()}
+var t=document.createElement("p");t.className="figbox-hint";t.textContent="横にスクロールできます。ピンチでさらに拡大";d.appendChild(im);d.appendChild(x);d.appendChild(t);document.body.appendChild(d);document.documentElement.classList.add("nav-lock");var U=window.UAIMSite;if(U)U.layer(d,z);setTimeout(function(){t.classList.add("off")},2600);
+function z(){d.remove();document.documentElement.classList.remove("nav-lock");removeEventListener("keydown",k)}function c(){z();if(U)U.unlay(d)}function k(e){if(e.key==="Escape")c()}
 x.addEventListener("click",c);d.addEventListener("click",function(e){if(e.target===d)c()});addEventListener("keydown",k);x.focus()}})();</script>"""
 
 
 TOC_JS = """<script>
 (function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
-  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length||!('IntersectionObserver' in window)) return;
-  var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
-  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){a.classList.remove('on')}); var a=map[e.target.id]; if(a) a.classList.add('on'); } }); },{rootMargin:'-80px 0px -70% 0px'});
-  Object.keys(map).forEach(function(id){ var h=document.getElementById(id); if(h) io.observe(h); });
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length) return;
+  var hs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); }), now=-2, k=0;
+  /* 小見出しは、いま読んでいる章のぶんだけ開く(目次が枠に収まるように) */
+  var li=links.map(function(a){ return a.parentNode; }), ch=0, own=li.map(function(l){ if(l.className==='toc-2') ch++; return ch; });
+  function f(){ k=0; var c=-1; hs.forEach(function(h,i){ if(h&&h.getBoundingClientRect().top<150) c=i; }); if(c===now) return;
+    if(links[now]) links[now].classList.remove('on'); now=c; var o=c<0?1:own[c]; li.forEach(function(l,i){ l.classList.toggle('fold',l.className.indexOf('toc-3')>=0&&own[i]!==o); }); var a=links[c]; if(!a) return; a.classList.add('on');
+    var b=a.closest('.sb-toc'), r=a.getBoundingClientRect(), q=b.getBoundingClientRect(); if(r.bottom>q.bottom-34||r.top<q.top+40) b.scrollTop+=r.top-q.top-b.clientHeight/2; }
+  addEventListener('scroll',function(){ if(!k){ k=1; requestAnimationFrame(f); } },{passive:true}); f();
 })();
 </script>"""
 
@@ -963,17 +1025,19 @@ def sidebar(posts, p=None, toc_html="", hide_lag=False):
     """記事ページの右のサイドバー(PC): 目次を上に固定し、その下に AIM TUNER とラグ対策(PR)を小さく置く。
     関連記事・ツール・セクションは本文の下とナビにあるので、ここでは重ねて出さない。"""
     rel = 'rel="sponsored nofollow noopener" target="_blank"'
-    tun = ('<div class="sb sb-tuner"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p>'
+    d_tun = " dup" if p and p["section"] in ("pc", "fps", "device") else ""   # 本文の下にも同じ案内がある記事では、スマホで重ねて出さない
+    d_lag = " dup" if p else ""
+    tun = (f'<div class="sb sb-tuner{d_tun}"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p>'
            '<p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p>'
-           f'<a class="btn sb-btn" href="{TUNER["dl"]}">無料で診断する →</a><a class="sb-more" href="{TUNER["article"]}">AIM TUNER とは</a></div>')
-    lag = ('<div class="sb sb-lag"><p class="sb-h">LAG SOLUTION <span class="sb-pr">PR</span></p>'
+           f'{tuner_dl("btn sb-btn")}<a class="sb-more" href="{TUNER["article"]}">AIM TUNER とは</a></div>')
+    lag = (f'<div class="sb sb-lag{d_lag}"><p class="sb-h">ラグ対策ツール <span class="sb-pr">PR</span></p>'
            + "".join(f'<a class="sb-partner" href="{esc(pt["url"])}" {rel}><b>{esc(pt["name"])}</b><span>{esc(pt["catch"])}</span><em>無料体験を試す →</em></a>' for pt in PARTNERS)
            + '<a class="sb-more" href="/lag/">2つの違いと選び方</a></div>')
     toc_s = toc_html.replace('<details class="toc" open>', '<details class="toc sb-toc" open>') if toc_html else ""
     show_tun = not (p and p["id"] == TUNER["id"])
     show_lag = not hide_lag and not (p and p["id"] in PARTNER_ARTICLES)
-    return (f'<aside class="side" aria-label="サイドバー"><div class="sb-sticky{" has-toc" if toc_s else ""}">{toc_s}'
-            f'{tun if show_tun else ""}{lag if (show_lag and not (toc_s and show_tun)) else ""}</div>'
+    return (f'<aside class="side" aria-label="サイドバー"><div class="sb-run"><div class="sb-sticky{" has-toc" if toc_s else ""}">{toc_s}'
+            f'{tun if show_tun else ""}{lag if (show_lag and not (toc_s and show_tun)) else ""}</div></div>'
             f'{lag if (show_lag and toc_s and show_tun) else ""}</aside>')
 
 
@@ -1012,19 +1076,23 @@ def faq_ld(pairs):
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
 
 
+TUNER_TOPICS = {"fps", "delay", "windows", "gpu", "parts"}   # AIM TUNER を記事の終わりで案内する話題(用語や選び方の記事には出さない)
+
+
 def post_page(p, posts, by_id):
     h = render_body(p["_md"], p, by_id, posts)
-    scores = tool_scores(p["_md"])
-    best = max(TOOLS, key=lambda t: scores[t["key"]])
     lag = sum(p["_md"].count(w) for w in LAG_WORDS)
+    promo = p["id"] in PARTNER_OF   # まとめの前に、もう案内を入れたか(1つまでにする)
     if "{{partners}}" in p["_md"]:
         end_partner = ""   # 本文に案内があるので、重ねて出さない
+        promo = True
     elif p["id"] not in PARTNER_ARTICLES and (p["section"] == "network" or lag >= 4):
         # 回線・ラグの記事では、まとめの前にラグ対策ツールを案内する
         idx = h.rfind("<h2")
         h = h[:idx] + partners_box() + h[idx:] if idx > 0 else h + partners_box()
         end_partner = ""
-    elif p["id"] not in PARTNER_ARTICLES:
+        promo = True
+    elif p["id"] not in PARTNER_ARTICLES and "ping" in p["_topics"]:
         end_partner = partners_box("ラグ対策のおすすめツール")
     else:
         end_partner = ""
@@ -1041,17 +1109,19 @@ def post_page(p, posts, by_id):
                   '<script>(function(){var s=document.getElementById("stickyCta");if(!s)return;addEventListener("scroll",function(){s.classList.toggle("on",scrollY>700&&scrollY<document.body.scrollHeight-innerHeight-500)},{passive:true})})();</script>')
     series = lag_series(by_id, p["id"]) if (p["section"] == "network" or p["id"] in PARTNER_ARTICLES or p["id"] in LAG_SERIES) else ""
     inline_key = None
-    if scores[best["key"]] >= 3 and p["id"] not in PARTNER_OF:   # 関係の深い記事では、まとめの前にも1つ案内する
-        inline_key = best["key"]
+    fit = ui.tools_for(p)
+    if fit and not promo and not any(f'{ui.tool(k)["url"]}' in p["_md"] for k in fit):   # 関係の深い記事では、まとめの前にも1つ案内する(本文でもう触れていれば出さない)
+        inline_key = fit[0]
         idx = h.rfind("<h2")
-        inline = f'<div class="tool-inline">{tool_card(best)}</div>'
+        inline = f'<div class="tool-inline">{ui.tile(ui.tool(inline_key))}</div>'
         h = h[:idx] + inline + h[idx:] if idx > 0 else h + inline
     sec = SECTIONS[p["section"]]
     cats = "".join(f'<a href="/archives/category/{esc(c)}/">{esc(CAT_NAMES.get(c, c))}</a>' for c in p["categories"])
-    tags = "".join(f'<a href="/archives/tag/{esc(tag_slug(t))}/">#{esc(t)}</a>' for t in p["tags"])
-    rel = [q for q in posts if q is not p and q["section"] == p["section"]]
-    shared = lambda q: len(set(q["tags"]) & set(p["tags"])) * 2 + len(set(q["categories"]) & set(p["categories"]))
-    rel = sorted(rel, key=lambda q: (-shared(q), q["date"]), reverse=False)[:6]
+    same_ = {ui.TOPIC[k]["name"] for k in p["_topics"]} | {ui.GAME[k]["name"] for k in p["_game_main"]}   # 話題と同じ名前のタグは重ねて出さない
+    tags = "".join(f'<a href="/archives/tag/{esc(tag_slug(t))}/">#{esc(t)}</a>' for t in p["tags"] if t not in same_)
+    cats = "".join(f'<a href="/archives/category/{esc(c)}/">{esc(CAT_NAMES.get(c, c))}</a>' for c in p["categories"] if CAT_NAMES.get(c, c) not in p["tags"] and CAT_NAMES.get(c, c) not in same_)
+    cats = "".join(f'<a href="/archives/?g={k}">{esc(ui.GAME[k]["name"])}</a>' for k in p["_game_main"]) + "".join(f'<a href="/archives/?t={k}">{esc(ui.TOPIC[k]["name"])}</a>' for k in p["_topics"]) + cats
+    rel = ui.related(p, posts, 7)
     srcs = ""
     if p["sources"]:
         srcs = '<section class="sources"><h2>参考にした情報</h2><ul>' + "".join(
@@ -1075,9 +1145,9 @@ def post_page(p, posts, by_id):
             h = h[:i2] + tc + h[i2:]
     body = f"""<div class="in p-layout"><article class="post p-col">
 <div class="p-head">
-  <nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/{p['section']}/">{sec[1]}</a></nav>
+  <nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><a href="/archives/">記事</a><span>›</span><a href="/{p['section']}/">{sec[1]}</a></nav>
   <h1>{title_html(p['title'])}</h1>
-  <div class="p-meta">{sec_label(p['section'])}<span>公開 <time datetime="{p['date']}">{fmt_date(p['date'])}</time></span>{upd}{rt}</div>
+  <div class="p-meta">{sec_label(p['section'])}<span>公開 <time datetime="{p['date']}">{fmt_date(p['date'])}</time></span>{upd}{rt}<button class="sv-b" type="button" data-save="{p['id']}" aria-pressed="false" hidden>{ui.ic("save")}<span>あとで読む</span></button></div>
 </div>
 <div class="p-wrap"><div class="p-main">
 {cover(p, "p-eye", "figure")}{pr}{"" if tc and h.find(tc) >= 0 else tc}
@@ -1085,22 +1155,23 @@ def post_page(p, posts, by_id):
 {h}
 </div>
 {offer_end}
+{next_box(rel[:4])}
 {series}
-{tuner_box() if p["id"] != TUNER["id"] and p["section"] in ("pc", "fps", "device") else ""}
+{tuner_box() if p["id"] != TUNER["id"] and set(p["_topics"]) & TUNER_TOPICS and p["section"] != "network" else ""}
 {end_partner}
-{tools_box(scores, inline_key) if p["id"] not in PARTNER_OF else ""}
+{tools_box(p, inline_key) if p["id"] not in PARTNER_OF else ""}
 {srcs}
 <div class="p-terms">{cats}{tags}</div>
 </div></div>
 </article>{sidebar(posts, p, tc)}</div>{sticky}
-<section class="in sec">{sec_head("RELATED", "あわせて読みたい")}{grid(rel, "grid grid-3")}</section>"""
+<section class="in sec p-rel">{sec_head("RELATED", "同じ話題の記事" if p["_topics"] and all(p["_topics"][0] in q["_topics"] for q in rel[4:7]) else "あわせて読みたい記事", (f"/archives/?t={p['_topics'][0]}", f"{ui.TOPIC[p['_topics'][0]]['name']}の記事をすべて見る") if p["_topics"] else ("/archives/", "すべての記事"))}{grid(rel[4:7], "grid grid-3")}</section>"""
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "description": p["description"],
           "datePublished": p["date"], "dateModified": p["updated"], "inLanguage": "ja",
           "author": {"@type": "Organization", "name": SITE["author"], "url": SITE["url"] + "/"},
           "publisher": PUBLISHER, "mainEntityOfPage": SITE["url"] + p["path"]}
     if p.get("image"):
         ld["image"] = SITE["url"] + p["image"]
-    extra = ld_tag(ld) + ld_tag(crumb_ld([("HOME", "/"), (sec[1], f"/{p['section']}/"), (p["title"], p["path"])]))
+    extra = ld_tag(ld) + ld_tag(crumb_ld([("トップ", "/"), (sec[1], f"/{p['section']}/"), (p["title"], p["path"])]))
     faq = faq_ld(re.findall(r"(?ms)^:::question[ \t]*\n(.*?)^:::[ \t]*$\s*^:::answer[ \t]*\n(.*?)^:::[ \t]*$", p["_md"]))
     if faq:
         extra += ld_tag(faq)
@@ -1112,17 +1183,21 @@ def post_page(p, posts, by_id):
 SEC_N = {}   # セクションごとの記事数(build で決まる)
 
 
+SEC_NOTE = {"/pc/": ' 設定を効果と難しさで選ぶなら<a href="/aim/">PC設定大全</a>へ。'}
+
+
 def list_head(kicker, title, lead, n, path="", sec=None, pg=0):
     """一覧ページの頭: 暗い帯に大きな見出しと記事数、下にセクションの切り替え。"""
-    chips = [("/archives/", "すべて", sum(SEC_N.values()))] + [(f"/{k}/", v[1], SEC_N.get(k, 0)) for k, v in SECTIONS.items() if k in ACTIVE]
+    chips = [("/archives/", "すべての記事", sum(SEC_N.values()))] + [(f"/{k}/", v[1], SEC_N.get(k, 0)) for k, v in SECTIONS.items() if k in ACTIVE]
     nav = "".join(f'<a href="{h}"{" aria-current=page" if h == path else ""}>{esc(t)}<span>{c}</span></a>' for h, t, c in chips)
-    page_no = f'<span class="lh-pg">PAGE {pg:02d}</span>' if pg > 1 else ""
-    return (f'<section class="lh"{f" data-sec={chr(34)}{sec}{chr(34)}" if sec else ""}><div class="in lh-in"><div><p class="kick">{esc(kicker)}{page_no}</p><h1>{esc(title)}</h1>'
-            + (f'<p class="sec-d">{esc(lead)}</p>' if lead else "") + f'</div><p class="lh-n"><b class="num">{n}</b>ARTICLES</p></div>'
+    page_no = f'<span class="lh-pg">{pg}ページ目</span>' if pg > 1 else ""
+    here = '<nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><span>記事</span></nav>' if path == "/archives/" else (f'<nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><a href="/archives/">記事</a><span>›</span><span>{esc(title)}</span></nav>')
+    return (f'<section class="lh"{f" data-sec={chr(34)}{sec}{chr(34)}" if sec else ""}><div class="in lh-in"><div>{here}<h1>{esc(title)}{page_no}</h1>'
+            + (f'<p class="sec-d">{esc(lead)}{SEC_NOTE.get(path, "")}</p>' if lead else "") + f'</div><p class="lh-n"><b class="num">{n}</b>本の記事</p></div>'
             f'<nav class="lh-nav" aria-label="記事の分野"><div class="in">{nav}</div></nav></section>')
 
 
-def list_page(title, kicker, lead, posts, path, desc="", sec=None):
+def list_page(title, kicker, lead, posts, path, desc="", sec=None, scope=None):
     n = SITE["per_page"]
     pages = max(1, -(-len(posts) // n))
     for i in range(pages):
@@ -1130,9 +1205,11 @@ def list_page(title, kicker, lead, posts, path, desc="", sec=None):
         pth = path if i == 0 else f"{path}page/{i + 1}/"
         nav = ""
         if pages > 1:
-            nav = '<nav class="pager">' + "".join(
-                f'<a href="{path if j == 0 else f"{path}page/{j + 1}/"}"{" aria-current=page" if j == i else ""}>{j + 1}</a>' for j in range(pages)) + "</nav>"
-        body = list_head(kicker, title, lead, len(posts), path, sec, i + 1 if pages > 1 else 0) + f'<section class="in list-body">{grid(chunk)}{nav}</section>'
+            url = lambda j: path if j == 0 else f"{path}page/{j + 1}/"
+            nav = ('<nav class="pager" aria-label="ページ">' + (f'<a class="pg-w" rel="prev" href="{url(i - 1)}">← 前へ</a>' if i else "") + "".join(
+                f'<a href="{url(j)}"{" aria-current=page" if j == i else ""} aria-label="{j + 1}ページ目">{j + 1}</a>' for j in range(pages))
+                + (f'<a class="pg-w" rel="next" href="{url(i + 1)}">次へ →</a>' if i < pages - 1 else "") + "</nav>")
+        body = list_head(kicker, title, lead, len(posts), path, sec, i + 1 if pages > 1 else 0) + f'<section class="in list-body"><a class="skip-l" href="#list">絞り込みを飛ばして記事の一覧へ</a>{ui.finder(posts, scope)}<div class="list-r" id="list" tabindex="-1">{grid(chunk)}{nav}</div></section>'
         write(pth, page(title if i == 0 else f"{title}({i + 1}ページ目)", body, desc or lead, pth, sec=sec))
 
 
@@ -1327,24 +1404,40 @@ def app_page(t, posts):
         base = os.path.join(ROOT, "app", "monitor-compare")
         ver = hashlib.md5(b"".join(open(os.path.join(base, x), "rb").read() for x in ("mn.css", "js/monitors.js", "js/see.js", "js/mn.js"))).hexdigest()[:8]
         inner = inner.replace("@V@", ver).replace("@N@", str(MON_N["n"]))
-    rel = sorted(posts, key=lambda p: -tool_scores(p["_md"])[t["key"]])[:4]
-    other = [o for o in TOOLS if o is not t]
+    # ツールに合う記事: そのツールが話題に合う記事を先に、本文の言葉の多い順で
+    rel = sorted(posts, key=lambda p: (-(3 - ui.tools_for(p).index(t["key"]) if t["key"] in ui.tools_for(p) else 0), -tool_scores(p["_md"])[t["key"]]))[:4]
+    grp = next((g for g in ui.G["tool_groups"] if t["key"] in g["tools"]), None)
+    same = [ui.tool(k) for k in grp["tools"] if ui.tool(k) and k != t["key"]] if grp else []
+    same += [ui.tool(k) for k in ("mc", "pad", "mouse", "turn") if len(same) < 3 and k != t["key"] and ui.tool(k) and ui.tool(k) not in same][:3 - len(same)] if len(same) < 3 else []
+    # ページの中の案内(data/guide.yml の jump)。見出しに id を付けて、頭に並べる
+    jm = ""
+    for n, (head_, label) in enumerate((t.get("jump") or {}).items(), 1):
+        m = re.search(r'<h2([^>]*)>' + re.escape(head_), inner)
+        if not m:
+            raise SystemExit(f'{t["page"]}: jump の見出し「{head_}」がありません')
+        k = re.search(r'id="([^"]+)"', m.group(1))
+        k = k.group(1) if k else f"j{n}"
+        if "id=" not in m.group(1):
+            inner = inner[:m.start()] + f'<h2 id="{k}"{m.group(1)}>' + inner[m.start() + len(m.group(0)) - len(head_):]
+        jm += f'<a href="#{k}">{esc(label)}</a>'
+    if jm:
+        inner = f'<nav class="app-jump google-anno-skip" aria-label="このページの中">{jm}</nav>\n' + inner
     body = f"""<section class="app-head"><div class="in app-head-in">
-  <div><nav class="crumb"><a href="/">HOME</a><span>›</span><a href="/#tools">FREE TOOLS</a></nav>
-  <p class="kick">FREE TOOL · {t["en"]}</p><h1>{t.get("h1") or esc(t["name"])}</h1><p class="app-lead">{esc(t["lead"])}</p></div>
+  <div><nav class="crumb"><a href="/">トップ</a><span>›</span><a href="/app/">無料ツール</a><span>›</span><span>{esc(t["short"])}</span></nav>
+  <h1>{t.get("h1") or esc(t["name"])}</h1><p class="app-lead">{esc(t["lead"])}</p></div>
   <div class="app-art">{illus.tool_art(t["obj"])}</div>
 </div></section>
 <div class="in app">
 {inner}
 </div>
-<section class="in sec">{sec_head("RELATED", "この設定に関係する記事")}{grid(rel)}</section>
-<section class="in sec">{sec_head("MORE TOOLS", "ほかの無料ツール")}<div class="tools">{"".join(tool_card(o, True) for o in other)}</div></section>"""
+<section class="in sec">{sec_head("RELATED", "一緒に読みたい記事")}{grid(rel)}</section>
+<section class="in sec app-more">{sec_head("MORE TOOLS", "ほかの無料ツール", ("/app/", "ツール一覧"))}<div class="tl-list tl-3">{"".join(ui.tile(o) for o in same)}</div></section>"""
     path = t["url"]
     ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": t["name"], "description": t["desc"],
           "url": SITE["url"] + path, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (Web browser)",
           "browserRequirements": "JavaScript", "inLanguage": "ja", "isAccessibleForFree": True,
           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "publisher": PUBLISHER}
-    extra = ld_tag(ld) + ld_tag(crumb_ld([("HOME", "/"), (t["name"], path)]))
+    extra = ld_tag(ld) + ld_tag(crumb_ld([("トップ", "/"), ("無料ツール", "/app/"), (t["short"], path)]))
     faq = faq_ld(re.findall(r'(?s)<h3 class="faq-q">(.*?)</h3>\s*<div class="faq-a">(.*?)</div>', inner))
     if faq:
         extra += ld_tag(faq)
@@ -1354,24 +1447,18 @@ def app_page(t, posts):
 def static_page(pg, posts, by_id):
     h = render_body(pg["_md"], pg, by_id, posts)
     tc = toc(h)
-    body = (f'<div class="in p-layout"><article class="post p-col"><div class="p-head"><nav class="crumb"><a href="/">HOME</a><span>›</span><span>{esc(pg["title"].split("｜")[0])}</span></nav><h1>{esc(pg["title"])}</h1></div>'
-            f'<div class="p-wrap"><div class="p-main">{tc}<div class="prose">{h}</div>{lag_series(by_id) if pg["path"] == "/lag/" else ""}</div></div></article>{sidebar(posts, None, tc, pg["path"] == "/lag/")}</div>')
+    body = (f'<div class="in p-layout"><article class="post p-col"><div class="p-head"><nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><span>{esc(pg["title"].split("｜")[0])}</span></nav><h1>{esc(pg["title"])}</h1></div>'
+            f'<div class="p-wrap"><div class="p-main">{tc}<div class="prose">{no_self(h, pg["path"])}</div>{no_self(lag_series(by_id), "/lag/") if pg["path"] == "/lag/" else ""}</div></div></article>{sidebar(posts, None, tc, pg["path"] == "/lag/")}</div>')
     return page(pg["title"], body, pg.get("description", ""), pg["path"])
 
 
-ZUKAN_JS = """<script>
-(function(){ /* 図鑑の絞り込み: 章・やさしい・効果が大きい・安全 */
-  var bs=[].slice.call(document.querySelectorAll('.zk-f button')), cards=[].slice.call(document.querySelectorAll('.zk-card')), chs=[].slice.call(document.querySelectorAll('.zk-ch'));
-  var st={ch:'',f:''};
-  function apply(){
-    cards.forEach(function(c){ var ok=(!st.ch||c.dataset.ch===st.ch)&&(!st.f||(st.f==='easy'&&c.dataset.lvl==='1')||(st.f==='big'&&c.dataset.eff==='3')||(st.f==='safe'&&c.dataset.risk==='0')); c.hidden=!ok; });
-    chs.forEach(function(s){ s.hidden=!s.querySelector('.zk-card:not([hidden])'); });
-    document.getElementById('zkCount').textContent=cards.filter(function(c){return !c.hidden}).length;
-  }
-  bs.forEach(function(b){ b.addEventListener('click',function(){ var k=b.dataset.k, v=b.dataset.v; st[k]=st[k]===v?'':v;
-    bs.forEach(function(x){ x.setAttribute('aria-pressed', st[x.dataset.k]===x.dataset.v && x.dataset.v!=='' ? 'true' : (x.dataset.v===''&&!st[x.dataset.k]?'true':'false')); }); apply(); }); });
-})();
-</script>"""
+def filter_bar(kind, rows, n, unit, ph):
+    """図鑑の絞り込み。PC では上に固定、スマホでは「絞り込み」ボタンにたたむ。選んだ条件はアドレスに残る(動きは site.js)。"""
+    h = "".join(f'<div class="xf-r" role="group" aria-label="{esc(k)}">{b}</div>' for k, b in rows)
+    return (f'<form class="xf google-anno-skip" data-list="{kind}" role="search"><div class="xf-top"><label class="fd-q">{ui.ic("search")}<input type="search" name="q" placeholder="{esc(ph)}" aria-label="{esc(ph)}" autocomplete="off" enterkeyhint="search"></label>'
+            f'<button type="button" class="xf-t" aria-expanded="false" aria-controls="xf-p">{ui.ic("tune")}絞り込み<b hidden></b></button>'
+            f'<p class="xf-n" role="status" aria-live="polite"><b>{n}</b><span>{unit}</span></p></div><div class="xf-p" id="xf-p">{h}<button type="button" class="fd-x" hidden>条件をすべて外す</button><button type="button" class="pn-go"><b>{n}</b>{unit}を見る</button></div></form>'
+            '<p class="xf-0" hidden>この条件に合うものはありません。<button type="button" class="fd-x">条件をすべて外す</button><button type="button" data-find>サイト全体で探す</button></p>')
 
 
 def zukan_page(posts, by_id):
@@ -1405,47 +1492,32 @@ def zukan_page(posts, by_id):
             if it["eff"] == 3 and it["lvl"] == 1 and it["risk"] == 0:
                 starters.append((no, it, href))
         chapters += (f'<section class="zk-ch" id="ch-{ch["key"]}"><div class="zk-ch-h"><span class="zk-ch-ico">{illus.tool_art(ch["obj"])}</span>'
-                     f'<div><p class="kick">CHAPTER · {ch["en"]}</p><h2>{esc(ch["name"])}</h2><p>{esc(ch["lead"])}</p></div></div>'
+                     f'<div><h2>{esc(ch["name"])}</h2><p>{esc(ch["lead"])}</p></div></div>'
                      f'<div class="zk-grid">{cards}</div></section>')
-    start = "".join(f'<a href="{h}"><span>No.{n:03d}</span><b>{esc(it["name"])}</b></a>' for n, it, h in starters)
-    chips = '<button type="button" data-k="ch" data-v="" aria-pressed="true">すべて</button>' + "".join(
-        f'<button type="button" data-k="ch" data-v="{c["key"]}" aria-pressed="false">{esc(c["name"])}</button>' for c in z["chapters"])
-    chips2 = ('<button type="button" data-k="f" data-v="" aria-pressed="true">条件なし</button>'
-              '<button type="button" data-k="f" data-v="big" aria-pressed="false">効果が大きい</button>'
-              '<button type="button" data-k="f" data-v="easy" aria-pressed="false">やさしい</button>'
-              '<button type="button" data-k="f" data-v="safe" aria-pressed="false">安全なものだけ</button>')
-    body = (f'<section class="zk-hero"><div class="in"><p class="kick">THE PC SETTINGS ENCYCLOPEDIA</p><h1>{esc(pg["title"])}<span>図鑑</span></h1>'
+    start = "".join(f'<a href="{h}"><b>{esc(it["name"])}</b></a>' for n, it, h in starters)
+    b_ = lambda k, v, t: f'<button type="button" data-k="{k}" data-v="{v}" aria-pressed="{"true" if v == "" else "false"}">{esc(t)}</button>'
+    f1 = b_("ch", "", "すべて") + "".join(b_("ch", c["key"], c["name"]) for c in z["chapters"])
+    f2 = b_("f", "", "条件なし") + b_("f", "big", "効果が大きい") + b_("f", "easy", "やさしい") + b_("f", "safe", "安全なものだけ")
+    body = (f'<section class="zk-hero"><div class="in"><nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><span>PC設定大全</span></nav><h1>{esc(pg["title"])}<span>図鑑</span></h1>'
             f'<p class="zk-lead">FPS で勝つための PC 設定を、{no} 種類の図鑑にしました。それぞれに「効果」「難しさ」「安全」をつけています。'
-            '迷ったら、効果が大きくてやさしく安全な「まずはここから」の設定から順に試してください。効果は環境によって違うので、星の数は編集部の目安です。ゲームそのものを探すなら<a href="/games/">FPSゲーム図鑑</a>へ。</p>'
+            '読みもの順に見るなら<a href="/pc/">PC設定の記事</a>へ。迷ったら、効果が大きくてやさしく安全な「まずはここから」の設定から順に試してください。効果は環境によって違うので、星の数は編集部の目安です。ゲームそのものを探すなら<a href="/games/">FPSゲーム図鑑</a>へ。</p>'
             f'<div class="zk-start"><p>まずはここから</p><div>{start}</div></div></div></section>'
-            f'<div class="in zk-body"><div class="zk-f" role="group" aria-label="絞り込み"><div>{chips}</div><div>{chips2}</div><p class="zk-count"><b id="zkCount">{no}</b> 種類</p></div>'
-            f'{chapters}'
-            '<p class="zk-note">「安全」の見かた: 安全=元に戻すのが簡単で壊れる心配がない / 注意して=手順どおりなら安全、変える前に元の値を控える / 上級者向け=復元ポイントを作ってから、意味が分かる人だけ。</p></div>')
+            f'<div class="in zk-body">{filter_bar("zk", [("章", f1), ("条件", f2)], no, "種類", "設定の名前で探す(例: 電源、G-SYNC)")}'
+            '<dl class="zk-leg" aria-label="安全の見かた"><div><dt class="zk-rk zk-ok">安全</dt><dd>元に戻すのが簡単</dd></div><div><dt class="zk-rk zk-warn">注意して</dt><dd>変える前に元の値を控える</dd></div><div><dt class="zk-rk zk-adv">上級者向け</dt><dd>復元ポイントを作ってから</dd></div></dl>'
+            f'{chapters}</div>')
     html_ = page(pg["title"], body, pg.get("description", ""), "/aim/")
-    write("/aim/", html_.replace("</body>", ZUKAN_JS + "\n</body>"))
+    write("/aim/", html_.replace("</body>", "</body>"))
 
 
 GENRES = {"tactical": ("タクティカル", "#1F6FEB"), "br": ("バトルロイヤル", "#FF5A1F"), "hero": ("ヒーローシューター", "#8B5CF6"),
           "arena": ("アリーナ", "#0E9F6E"), "extraction": ("脱出系", "#8A5A2B"), "large": ("大規模戦", "#4D7C0F"),
           "milsim": ("ミリタリー", "#475569"), "arcade": ("カジュアル", "#DB2777")}
 PLAT = {"pc": "PC", "ps5": "PS5", "ps4": "PS4", "xbox": "Xbox", "switch": "Switch", "switch2": "Switch 2", "ios": "iOS", "android": "Android"}
-GAME_JS = """<script>
-(function(){ /* ゲーム図鑑の絞り込み */
-  var st={plat:'',genre:'',price:'',view:'',ended:false}, cards=[].slice.call(document.querySelectorAll('.gm-card'));
-  function plat(c){ var p=c.dataset.plat.split(' '); if(st.plat==='console') return p.some(function(x){return /ps|xbox|switch/.test(x)}); if(st.plat==='mobile') return p.indexOf('ios')>=0||p.indexOf('android')>=0; return !st.plat||p.indexOf(st.plat)>=0; }
-  function apply(){ var n=0; cards.forEach(function(c){ var ok=plat(c)&&(!st.genre||c.dataset.genre===st.genre)&&(!st.price||c.dataset.price===st.price)&&(!st.view||c.dataset.view===st.view||c.dataset.view==='both')&&(st.ended||c.dataset.status!=='ended'); c.hidden=!ok; if(ok)n++; }); document.getElementById('gmCount').textContent=n; }
-  document.querySelectorAll('.gm-f [data-k]').forEach(function(b){ b.addEventListener('click',function(){ var k=b.dataset.k; if(k==='ended'){ st.ended=!st.ended; b.setAttribute('aria-pressed',st.ended); apply(); return; }
-    st[k]=st[k]===b.dataset.v?'':b.dataset.v; document.querySelectorAll('.gm-f [data-k="'+k+'"]').forEach(function(x){ x.setAttribute('aria-pressed', x.dataset.v===st[k]); }); apply(); }); });
-  apply();
-})();
-</script>"""
-
-
-def games_page(posts):
-    """FPSゲーム図鑑(/games/)。data/games/*.json(公式で確かめた情報)から作る。data/games/READY があるときだけ出す。"""
-    gdir = os.environ.get("PREVIEW_GAMES") or os.path.join(ROOT, "data", "games")   # 確認用に別の場所のデータでも試せる
+def load_games():
+    """data/games/*.json を読んで、図鑑の並び順にする。"""
+    gdir = os.environ.get("PREVIEW_GAMES") or os.path.join(ROOT, "data", "games")
     if not os.path.exists(os.path.join(gdir, "READY")):
-        return False
+        return []
     games, seen = [], set()
     for f in sorted(glob.glob(os.path.join(gdir, "*.json"))):
         for g in json.load(open(f, encoding="utf-8")):
@@ -1453,12 +1525,27 @@ def games_page(posts):
                 seen.add(g["id"]); games.append(g)
     order = {"live": 0, "beta": 1, "upcoming": 2, "ended": 3}
     games.sort(key=lambda g: (order.get(g.get("status"), 9), 0 if "pc" in (g.get("platforms") or []) else 1, g.get("release") or "9999"))
+    return games
+
+
+def games_page(posts):
+    """FPSゲーム図鑑(/games/)。data/games/*.json(公式で確かめた情報)から作る。data/games/READY があるときだけ出す。"""
+    gdir = os.environ.get("PREVIEW_GAMES") or os.path.join(ROOT, "data", "games")   # 確認用に別の場所のデータでも試せる
+    if not os.path.exists(os.path.join(gdir, "READY")):
+        return False
+    games = load_games()
     pub = [p for p in posts]
     cards = ""
+    # このサイトに記事があるゲームを先に出す
+    has_ = {g["id"]: sum(1 for p in posts if next((x["key"] for x in ui.G["games"] if x.get("id") == g["id"]), "-") in p["_games"]) for g in games}
+    games = sorted(games, key=lambda g: (g.get("status") == "ended", -has_[g["id"]]))
     for i, g in enumerate(games, 1):
         gl, gc = GENRES[g["genre"]]
         keys = [k for k in (g.get("short"), g.get("name"), g.get("name_en")) if k and len(k) >= 3]
-        rel = [p for p in pub if any(k.lower() in p["title"].lower() for k in keys)][:3]
+        gk = next((x["key"] for x in ui.G["games"] if x.get("id") == g["id"]), None)
+        rel = [p for p in pub if (gk in p["_games"] if gk else any(k.lower() in p["title"].lower() for k in keys))]
+        nrel = len(rel)
+        rel = sorted(rel, key=lambda p: gk not in p["_game_main"])[:3]
         plats = g.get("platforms") or []
         mobile = any(x in plats for x in ("ios", "android"))
         mobile_only = mobile and not any(x in plats for x in ("pc", "ps5", "ps4", "xbox", "switch", "switch2"))
@@ -1475,32 +1562,33 @@ def games_page(posts):
             ("試合の形式", g.get("team") or ""), ("クロスプレイ", g.get("crossplay") or ""), ("アンチチート", g.get("anticheat") or ""),
             ("日本では", g.get("jp") or ""), ("補足", g.get("note") or "")] if v)
         relh = "".join(f'<a href="{q["path"]}">{esc(q["title"])}</a>' for q in rel)
-        cards += (f'<article class="gm-card" data-plat="{" ".join(plats)}" data-genre="{g["genre"]}" data-price="{g.get("price") or ""}" data-view="{g.get("view") or ""}" data-status="{g.get("status") or ""}" style="--gc:{gc}"'
+        cards += (f'<article class="gm-card" id="g-{g["id"]}" data-has="{1 if nrel else ""}" data-name="{esc(" ".join(x for x in (g.get("name"), g.get("name_en"), g.get("short")) if x))}" data-plat="{" ".join(plats)}" data-genre="{g["genre"]}" data-price="{g.get("price") or ""}" data-view="{g.get("view") or ""}" data-status="{g.get("status") or ""}" style="--gc:{ui.deep(gc)}"'
                   + (' hidden' if g.get("status") == "ended" else "") + '>'
                   f'<div class="gm-cover"><span class="gm-no">No.{i:03d}</span>{f"<span class=gm-badge>{badge}</span>" if badge else ""}'
                   f'<span class="gm-ini">{esc(initials)}</span><span class="gm-art">{illus.tool_art(obj)}</span><span class="gm-genre">{gl}</span></div>'
                   f'<div class="gm-b"><h3>{esc(g["name"])}</h3><p class="gm-en">{esc(g.get("name_en") or "")}</p>'
                   f'<p class="gm-chips">{"".join(f"<span>{PLAT[x]}</span>" for x in plats if x in PLAT)}</p>'
-                  f'<p class="gm-meta"><b>{price}</b><b>{view}</b>{team_h}</p>'
+                  f'<p class="gm-meta">{f"<b>{price}</b>" if price else ""}{f"<b>{view}</b>" if view else ""}{team_h}</p>'
                   f'<p class="gm-one">{esc(g.get("one") or "")}</p><p class="gm-for"><em>向いている人</em>{esc(g.get("for_who") or "")}</p>'
+                  + (f'<a class="gm-go" href="{f"/archives/?g={gk}" if gk and nrel > 1 else rel[0]["path"]}">{f"記事{nrel}本を見る" if nrel > 1 else "このゲームの記事を読む"} →</a>' if nrel else "") +
                   f'<details><summary>くわしく</summary><dl>{det}</dl>'
                   + (f'<p class="gm-rel"><em>AIM UNIVERSITY の関連記事</em>{relh}</p>' if relh else "")
                   + (f'<a class="gm-off" href="{esc(g["url"])}" rel="noopener" target="_blank">公式サイト →</a>' if g.get("url") else "")
                   + '</details></div></article>')
     live = sum(1 for g in games if g.get("status") != "ended")
-    f1 = '<button data-k="plat" data-v="" aria-pressed="true">すべて</button>' + "".join(f'<button data-k="plat" data-v="{k}" aria-pressed="false">{v}</button>' for k, v in [("pc", "PC"), ("console", "家庭用ゲーム機"), ("mobile", "スマホ")])
-    f2 = '<button data-k="genre" data-v="" aria-pressed="true">全ジャンル</button>' + "".join(f'<button data-k="genre" data-v="{k}" aria-pressed="false" style="--gc:{v[1]}">{v[0]}</button>' for k, v in GENRES.items() if any(g["genre"] == k for g in games))
-    f3 = ('<button data-k="price" data-v="free" aria-pressed="false">基本無料だけ</button><button data-k="view" data-v="fps" aria-pressed="false">FPS 視点</button>'
-          '<button data-k="view" data-v="tps" aria-pressed="false">TPS 視点</button><button data-k="ended" aria-pressed="false">サービス終了も表示</button>')
-    body = (f'<section class="zk-hero gm-hero"><div class="in"><p class="kick">THE FPS GAME ENCYCLOPEDIA</p><h1>FPSゲーム図鑑<span>{live} タイトル</span></h1>'
+    b_ = lambda k, v, t, on=False, st="": f'<button type="button" data-k="{k}" data-v="{v}" aria-pressed="{"true" if on else "false"}"{st}>{esc(t)}</button>'
+    f1 = b_("plat", "", "すべての機種", True) + "".join(b_("plat", k, v) for k, v in [("pc", "PC"), ("console", "家庭用ゲーム機"), ("mobile", "スマホ")])
+    f2 = b_("genre", "", "全ジャンル", True) + "".join(b_("genre", k, v[0], False, f' style="--gc:{ui.deep(v[1])}"') for k, v in GENRES.items() if any(g["genre"] == k for g in games))
+    f3 = b_("has", "1", "記事があるゲーム") + b_("price", "free", "基本無料だけ") + b_("view", "fps", "FPS 視点") + b_("view", "tps", "TPS 視点") + b_("ended", "1", "サービス終了も表示")
+    body = (f'<section class="zk-hero gm-hero"><div class="in"><nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><span>ゲーム図鑑</span></nav><h1>FPSゲーム図鑑<span>{live} タイトル</span></h1>'
             '<p class="zk-lead">PC・家庭用ゲーム機・スマホのシューティングゲームを、ジャンル・遊べる機種・基本無料かどうかで探せる図鑑です。情報は各ゲームの公式サイトや公式ストアで確かめたもの(2026年12月時点)です。'
             '感度をゲーム間でそろえるなら<a href="/app/aim-turn/">振り向き計算</a>、PC の設定は<a href="/aim/">PC設定大全</a>もどうぞ。</p></div></section>'
-            f'<div class="in zk-body"><div class="gm-f zk-f" role="group" aria-label="絞り込み"><div>{f1}</div><div>{f2}</div><div>{f3}</div><p class="zk-count"><b id="gmCount">{live}</b> タイトル</p></div>'
+            f'<div class="in zk-body">{filter_bar("gm", [("機種", f1), ("ジャンル", f2), ("そのほか", f3)], live, "タイトル", "ゲームの名前で探す(例: シージ、APEX)")}'
             f'<div class="gm-grid">{cards}</div>'
             '<p class="zk-note">ゲームの名前は各社の商標です。このページは各ゲームの公式情報をもとに AIM UNIVERSITY がまとめたもので、各社とは関係ありません。料金や対応機種は変わることがあるので、遊ぶ前に公式サイトで確かめてください。</p></div>')
     html_ = page("FPSゲーム図鑑｜PC・家庭用・スマホのシューターをジャンル別に", body,
                  "VALORANT・Apex・R6S・フォートナイトから CoD モバイル・荒野行動まで。PC・家庭用ゲーム機・スマホの FPS / TPS を、ジャンル・機種・基本無料かどうかで探せる図鑑です。", "/games/")
-    write("/games/", html_.replace("</body>", GAME_JS + "\n</body>"))
+    write("/games/", html_.replace("</body>", "</body>"))
     return True
 
 
@@ -1508,8 +1596,11 @@ def contact_page():
     if SITE["contact"]:
         inner = f'<p>お問い合わせは、下のフォームからお送りください。</p><p class="btn-wrap"><a class="btn" href="{esc(SITE["contact"])}" rel="noopener" target="_blank">お問い合わせフォーム<span>→</span></a></p>'
     else:
-        inner = "<p>お問い合わせフォームは現在準備中です。</p>"
-    body = f'<article class="post"><div class="in p-head"><h1>お問い合わせ</h1></div><div class="in p-wrap"><div class="p-main"><div class="prose">{inner}</div></div></div></article>'
+        inner = ('<p>お問い合わせフォームは現在準備中です。使えるようになったら、このページに載せます。</p>'
+                 '<p>設定や回線のことでお困りなら、次のページで答えが見つかるかもしれません。</p>'
+                 '<ul><li><a href="/trouble/">困りごとから探す</a>(症状から、読む記事とツールへ)</li><li><a href="/app/">無料ツール一覧</a>(故障か設定かを、ブラウザで調べる)</li>'
+                 '<li><a href="/archives/2776/">AIM TUNER の使い方と注意点</a></li></ul>')
+    body = f'<article class="post"><div class="in p-head"><nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><span>お問い合わせ</span></nav><h1>お問い合わせ</h1></div><div class="in p-wrap"><div class="p-main"><div class="prose">{inner}</div></div></div></article>'
     return page("お問い合わせ", body, "AIM UNIVERSITY へのお問い合わせ", "/contact/")
 
 
@@ -1539,7 +1630,7 @@ def sitemap(urls):
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}</urlset>\n')
 
 
-GENERATED = ["index.html", "archives", "pc", "fps", "network", "device", "journal", "aim", "privacy", "contact",
+GENERATED = ["trouble", "topics", "saved", "index.html", "archives", "pc", "fps", "network", "device", "journal", "aim", "privacy", "contact",
              "プライバシーポリシー", "お問い合わせ", "404.html"]
 
 
@@ -1549,6 +1640,11 @@ def build():
     build_monitors()   # 同じく、機種数をツールの紹介文に入れる
     build_keyboards()
     build_mixamp()   # 台数をツールの紹介文に入れるので、最初に呼ぶ
+    build_mice()
+    build_pads()
+    ui.init(sys.modules[__name__])
+    ui.classify(posts)
+    ui.write_index(posts, load_games())
     by_id = {p["id"]: p for p in posts}
     ACTIVE.clear()
     ACTIVE.update(p["section"] for p in posts)
@@ -1571,15 +1667,15 @@ def build():
         ps = [p for p in posts if p["section"] == k]
         if not ps:
             continue
-        list_page(v[1], v[0], v[2], ps, f"/{k}/", sec=k)
+        list_page(v[1], v[0], v[2], ps, f"/{k}/", sec=k, scope={"s": k})
         urls.append((f"/{k}/", None))
     # WordPress 時代のカテゴリーとタグの URL をそのまま残す
     for slug in sorted({c for p in posts for c in p["categories"]}):
         ps = [p for p in posts if slug in p["categories"]]
-        list_page(CAT_NAMES.get(slug, slug), "CATEGORY", "", ps, f"/archives/category/{slug}/")
+        list_page(CAT_NAMES.get(slug, slug), "CATEGORY", "", ps, f"/archives/category/{slug}/", scope={"i": [p["id"] for p in ps]})
     for name in sorted({t for p in posts for t in p["tags"]}):
         ps = [p for p in posts if name in p["tags"]]
-        list_page(f"#{name}", "TAG", "", ps, f"/archives/tag/{tag_slug(name)}/")
+        list_page(f"#{name}", "TAG", "", ps, f"/archives/tag/{tag_slug(name)}/", scope={"a": name})
     for pg in load_pages():
         write(pg["path"], static_page(pg, posts, by_id))
         urls.append((pg["path"], None))
@@ -1587,16 +1683,21 @@ def build():
     if games_page(posts):
         urls.append(("/games/", None))
     write("/contact/", contact_page())
-    build_mice()
-    build_pads()
+    ui.trouble_page(posts, by_id)
+    ui.tools_page()
+    ui.topics_page(posts)
+    ui.saved_page()
+    urls += [("/trouble/", None), ("/app/", None), ("/topics/", None)]
     for t in TOOLS:
         write(t["url"], app_page(t, posts))
         urls.append((t["url"], None))
     write("/お問い合わせ/", redirect_page("/contact/"))
     write("/プライバシーポリシー/", redirect_page("/privacy/"))
-    nf = page("ページが見つかりません", '<section class="lh nf"><div class="in lh-in"><div><p class="kick">ERROR 404 · TARGET LOST</p><h1>ページが見つかりません</h1>'
-              '<p class="sec-d">URL が変わったか、記事が削除された可能性があります。</p><p class="nf-btns"><a class="btn" href="/">トップへ戻る<span>→</span></a><a class="pill" href="/archives/">記事一覧</a></p></div><p class="lh-n" aria-hidden="true"><b class="num">404</b>NOT FOUND</p></div></section>'
-              f'<section class="in sec list-body">{sec_head("LATEST", "新着記事")}{grid(posts[:8])}</section>', "", "/404.html")
+    nf = page("ページが見つかりません", '<section class="uh nf"><div class="in"><h1>ページが見つかりません</h1>'
+              '<p class="uh-d">URL が変わったか、記事が削除された可能性があります。言葉で探すか、困りごとから選んでください。</p>'
+              f'<button class="big-find" type="button" data-find>{ui.ic("search")}<span>記事・ツール・製品を探す</span></button>{ui.trouble_chips()}'
+              '<p class="nf-l"><a href="/">トップ</a><a href="/archives/">すべての記事</a><a href="/app/">無料ツール一覧</a><a href="/topics/">話題・ゲームから探す</a></p></div></section>'
+              f'<section class="in sec list-body">{sec_head("LATEST", "新着記事")}{grid(posts[:4])}</section>', "", "/404.html")
     open(os.path.join(ROOT, "404.html"), "w", encoding="utf-8").write(nf)
     feed(posts)
     sitemap(urls)

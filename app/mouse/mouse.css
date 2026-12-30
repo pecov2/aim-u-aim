@@ -32,7 +32,7 @@
 .mm-tabs button[aria-selected="true"]{background:#fff;color:var(--ink)}
 .mm-tabs i{font-style:normal;font-family:var(--mono);font-size:.76rem;color:var(--ac)}
 .mm-tabs span{font-weight:800;font-size:.93rem;line-height:1.45}
-.mm-tabs em{font-style:normal;font-size:.7rem;font-weight:800;white-space:nowrap}
+.mm-tabs em{font-style:normal;font-size:.75rem;font-weight:800;white-space:nowrap}
 .mm-tabs em:not(:empty){padding:2px 8px;border-radius:999px;background:rgba(255,255,255,.12)}
 .mm-tabs em.ok{background:#1F7A4D!important;color:#fff}.mm-tabs em.warn{background:#FFC24B!important;color:#241900}.mm-tabs em.bad{background:var(--ac)!important;color:#fff}
 .mm-tabs button[aria-selected="true"] em:not(:empty):not(.ok):not(.warn):not(.bad){background:#ECE9E2}
@@ -102,7 +102,7 @@
 @media (max-width:760px){.mm-lock.run:not(.low) .mm-ov{align-items:center;justify-content:flex-start;text-align:center;padding:16px;max-width:none}}
 .mm-out{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:22px 40px;padding:26px 30px 4px}
 .mm-out .big{margin:0;font-family:var(--en);font-weight:900;font-size:clamp(3.4rem,7vw,5.2rem);line-height:1.05;letter-spacing:-.05em}.mm-out .big small{font-size:.26em;letter-spacing:0;margin-left:.35em;color:var(--ac)}
-.mm-out dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 0;padding-top:14px;border-top:1px solid rgba(255,255,255,.13)}.mm-out dt{font-size:.74rem;line-height:1.5;color:var(--dm)}.mm-out dd{margin:2px 0 0;font-family:var(--hd);font-weight:900;font-size:1.06rem;line-height:1.4}
+.mm-out dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 0;padding-top:14px;border-top:1px solid rgba(255,255,255,.13)}.mm-out dt{font-size:.75rem;line-height:1.5;color:var(--dm)}.mm-out dd{margin:2px 0 0;font-family:var(--hd);font-weight:900;font-size:1.06rem;line-height:1.4}
 .mm-out figure{margin:0 0 16px}.mm-out figcaption{margin-top:4px;font-size:.76rem;line-height:1.65;color:var(--dm)}
 .mm-out svg{display:block;width:100%;height:auto;overflow:visible}.mm-out svg text{font-family:var(--ja);font-size:11.5px;fill:rgba(255,255,255,.66)}
 .mm-out .g{stroke:rgba(255,255,255,.16)}.mm-out .ln{fill:none;stroke:var(--ac);stroke-width:2.2;stroke-linejoin:round}.mm-out .br{fill:rgba(255,255,255,.3)}.mm-out .br.on{fill:var(--ac)}.mm-out .tr{fill:none;stroke:rgba(255,255,255,.72);stroke-width:1.5;stroke-linejoin:round}.mm-out .jp{fill:none;stroke:var(--ac);stroke-width:2.5}

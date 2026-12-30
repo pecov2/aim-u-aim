@@ -7,7 +7,7 @@
 #histList button b{font-weight:800}
 #histList button small{color:var(--mute);margin-left:1px}
 #histList button:hover,#histList button.on{border-color:var(--ac);background:var(--ac-soft)}
-.tn-hist-x{font:inherit;font-size:.74rem;color:var(--mute);background:none;border:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:4px}
+.tn-hist-x{font:inherit;font-size:.75rem;color:var(--mute);background:none;border:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:4px}
 
 .tn-dialsec{display:grid;grid-template-columns:200px minmax(0,1fr);gap:26px;align-items:center;margin:14px 0 6px;padding:20px 24px;border:1px solid var(--line);border-radius:4px;background:var(--paper)}
 .tn-dialwrap svg{display:block;width:100%;height:auto}
@@ -50,6 +50,6 @@
 .tn-meas-in .tn-unit{max-width:260px}
 @media (max-width:760px){
   .app #yawTbl .tn-src,.app #yawTbl th:nth-child(4){display:none}
-  .tn-src-m{display:block;margin-top:2px;font-size:.72rem;line-height:1.45;color:var(--mute);font-weight:400;white-space:normal}
+  .tn-src-m{display:block;margin-top:2px;font-size:.75rem;line-height:1.45;color:var(--mute);font-weight:400;white-space:normal}
   .app #yawTbl td:first-child{white-space:normal;min-width:9em}
 }

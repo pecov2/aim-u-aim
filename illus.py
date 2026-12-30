@@ -46,6 +46,13 @@ def monitor(a=True):
             f'<path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/>')
 
 
+def frames(a=True):
+    """コマの多さの違い(Hz比較)。上は少ないコマ、下は多いコマ。"""
+    row = lambda y, xs: "".join(f'<circle cx="{x}" cy="{y}" r="12" fill="{AC if a and x == xs[-1] else W}"/>' for x in xs)
+    return (f'<rect x="-96" y="-78" width="192" height="68" rx="8" fill="{W}"/>{row(-44, (-62, 62))}'
+            f'<rect x="-96" y="10" width="192" height="68" rx="8" fill="{W}"/>{row(44, (-66, -33, 0, 33, 66))}')
+
+
 def mouse(a=True):
     return (f'<path d="M0 -86C42 -86 56 -50 56 -6V28C56 70 30 88 0 88S-56 70 -56 28V-6C-56 -50 -42 -86 0 -86Z" fill="{W}"/>'
             f'<path d="M0 -86V-24M-56 -14H56"/><rect x="-7" y="-62" width="14" height="24" rx="7" fill="{AC if a else W}"/>')
@@ -110,7 +117,7 @@ def mixamp(a=True):
             f'<path d="M-60 66v22M0 66v22M62 66v22"/>')
 
 
-OBJ = {"mixamp": mixamp, "phone": phone, "pad": pad, "monitor": monitor, "mouse": mouse, "keyboard": keyboard, "headset": headset, "router": router,
+OBJ = {"mixamp": mixamp, "phone": phone, "pad": pad, "monitor": monitor, "frames": frames, "mouse": mouse, "keyboard": keyboard, "headset": headset, "router": router,
        "chip": chip, "crosshair": crosshair, "notebook": notebook}
 SEC_OBJ = {"pc": ["chip", "monitor"], "fps": ["crosshair", "monitor"], "network": ["router"],
            "device": ["mouse", "headset", "keyboard"], "journal": ["notebook"]}

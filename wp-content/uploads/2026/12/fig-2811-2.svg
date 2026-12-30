@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="振り向きをそろえる4つの手順。元のゲームで測る、新しいゲームで測る、比で感度を直す、もう一度測る">
+<title>振り向きをそろえる4つの手順</title>
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="16" fill="#6F717A" letter-spacing="1">FIG.02 — MATCH STEPS</text>
+<text x="40" y="82" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="34" font-weight="900" fill="#17181C">振り向きをそろえる4つの手順</text>
+<g stroke-linejoin="round">
+<rect x="40" y="120" width="420" height="140" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="68" y="168" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="26" font-weight="700" fill="#17181C">1. 元のゲームで測る</text>
+<text x="68" y="208" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" fill="#6F717A">印を決めて360°回し、</text>
+<text x="68" y="238" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" fill="#6F717A">動かした距離を3回測る</text>
+<rect x="500" y="120" width="420" height="140" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="528" y="168" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="26" font-weight="700" fill="#17181C">2. 新しいゲームで測る</text>
+<text x="528" y="208" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" fill="#6F717A">DPIは同じまま。</text>
+<text x="528" y="238" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" fill="#6F717A">同じやり方で距離を測る</text>
+<rect x="40" y="300" width="420" height="160" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="68" y="348" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="26" font-weight="700" fill="#FF5A1F">3. 比で感度を直す</text>
+<text x="68" y="390" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" fill="#17181C">新しい感度 = いまの感度</text>
+<text x="68" y="424" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" fill="#17181C">× (2の距離 ÷ 1の距離)</text>
+<rect x="500" y="300" width="420" height="160" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="528" y="348" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="26" font-weight="700" fill="#17181C">4. もう一度測る</text>
+<text x="528" y="390" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" fill="#6F717A">差が測る誤差の範囲なら</text>
+<text x="528" y="424" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" fill="#6F717A">完了。ずれたら3へ</text>
+</g>
+<g stroke="#17181C" stroke-width="2.5" fill="none">
+<line x1="462" y1="190" x2="494" y2="190"/><path d="M486,183 L496,190 L486,197" />
+<path d="M710,264 L710,280 L250,280 L250,294"/><path d="M243,286 L250,296 L257,286"/>
+<line x1="462" y1="380" x2="494" y2="380"/><path d="M486,373 L496,380 L486,387"/>
+</g>
+<text x="480" y="508" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" fill="#6F717A" text-anchor="middle">スコープ・ADS時の感度は、腰だめが合ってから別に決める</text>
+</svg>

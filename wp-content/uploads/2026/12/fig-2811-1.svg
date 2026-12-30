@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="マウスを動かした距離が視点の回る角度になるまで。DPIと感度に加えてゲームごとの係数が掛かる">
+<title>同じ感度の数字でも、回る角度はゲームごとに違う</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker></defs>
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="16" fill="#6F717A" letter-spacing="1">FIG.01 — SENS CHAIN</text>
+<text x="40" y="82" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="34" font-weight="900" fill="#17181C">同じ感度の数字でも、回る角度は違う</text>
+<g stroke-linejoin="round">
+<rect x="40" y="150" width="190" height="130" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="135" y="205" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">手の動き</text>
+<text x="135" y="245" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" fill="#6F717A" text-anchor="middle">何cm動かしたか</text>
+<rect x="280" y="150" width="190" height="130" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="375" y="205" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">× DPI</text>
+<text x="375" y="245" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" fill="#6F717A" text-anchor="middle">マウスの設定</text>
+<rect x="520" y="150" width="190" height="130" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="615" y="205" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">× 感度</text>
+<text x="615" y="245" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" fill="#6F717A" text-anchor="middle">ゲームの設定</text>
+<rect x="760" y="150" width="160" height="130" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="840" y="205" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="26" font-weight="700" fill="#FF5A1F" text-anchor="middle">× 係数</text>
+<text x="840" y="245" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" fill="#6F717A" text-anchor="middle">ゲームごと</text>
+</g>
+<g stroke="#17181C" stroke-width="2.5" marker-end="url(#ah)">
+<line x1="234" y1="215" x2="274" y2="215"/><line x1="474" y1="215" x2="514" y2="215"/><line x1="714" y1="215" x2="754" y2="215"/>
+<line x1="480" y1="290" x2="480" y2="340"/>
+</g>
+<rect x="250" y="348" width="460" height="70" rx="14" fill="#17181C"/>
+<text x="480" y="393" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle">視点が回る角度</text>
+<text x="480" y="468" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">係数がゲームごとに違うので、感度の数字は比べられない</text>
+<text x="480" y="506" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="22" fill="#6F717A" text-anchor="middle">→「360°回るのに何cm動かすか」でそろえる</text>
+</svg>

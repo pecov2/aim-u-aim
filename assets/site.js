@@ -33,7 +33,7 @@
   }, true);
 
   /* ---------- 言葉をそろえる ---------- */
-  var tail = function (s) { return String(s).normalize('NFKC').replace(/ー(?![ァ-ヶ])/g, ''); };
+  var tail = function (s) { return String(s).normalize('NFKC').replace(/([ァ-ヶ])ー(?![ァ-ヶ])|([ぁ-ん])ー(?![ぁ-ん])|(^|[^ぁ-んァ-ヶ])ー/g, '$1$2$3'); };
   function base(s) { return String(s).normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 96); }); }
   var flat = function (s) { return base(tail(s)).replace(/[^0-9a-zぁ-んー一-龥々]/g, ''); };   // 記号・空白と、語の終わりの長音を落とす
   var wide = function (s) { s = base(s); var w = function (t) { return ' ' + t.replace(/[^0-9a-z.ぁ-ん一-龥々]+/g, ' ') + ' '; }; return w(s) + (/[a-z0-9][-‐][a-z0-9]/.test(s) ? w(s.replace(/([a-z0-9])[-‐](?=[a-z0-9])/g, '$1')) : ''); };  // 英語の短い言葉は、語の頭でだけ当てる
@@ -129,7 +129,7 @@
   }
   function mark(text, ts) {   /* 当たった言葉に印を付ける */
     var hits = [], b = base(text), map = [], f = '';
-    for (var i = 0; i < b.length; i++) if (/[0-9a-zぁ-ん一-龥々]/.test(b[i]) || b[i] === 'ー' && /[ァ-ヶ]/.test(text[i + 1] || '')) { map.push(i); f += b[i]; }
+    for (var i = 0; i < b.length; i++) if (/[0-9a-zぁ-ん一-龥々]/.test(b[i]) || b[i] === 'ー' && /^(?:[ァ-ヶ][ァ-ヶ]|[ぁ-ん][ぁ-ん])$/.test((text[i - 1] || '') + (text[i + 1] || ''))) { map.push(i); f += b[i]; }
     if (b.length !== text.length) return esc(text);
     ts.forEach(function (g) { g.forEach(function (a) { var t = a[0], p = -1; if (t.length < 2) return; while ((p = f.indexOf(t, p + 1)) >= 0) { if (/^[0-9a-z]{1,4}$/.test(t) && p && /[a-z0-9]/.test(b[map[p] - 1] || '')) continue; hits.push([map[p], map[p + t.length - 1] + 1]); } }); });
     hits.sort(function (x, y) { return x[0] - y[0]; }); var o = '', at = 0;
@@ -182,13 +182,13 @@
     var r = find(q), ts = r.ts, h = '', N = r.posts.length, all = N + r.tools.length + r.pages.length + r.games.length + r.prods.length + r.trouble.length;
     var sure2 = !r.games.length;
     var tools = r.tools.slice(0, 4).map(function (x) { return row(x[2].u, mark(x[2].t, ts), mark(x[2].x, ts), 'ツール', 'fr-tool'); }).join('');
-    var posts = r.posts.slice(0, r.weak ? 3 : 8).map(function (x) { var p = x[2]; return row(p.u0, mark(p.t, ts) + badge(p), dt(p) + why(p, ts), IX.sec[p.s]); }).join('');
+    var posts = r.posts.slice(0, r.weak ? 2 : 8).map(function (x) { var p = x[2]; return row(p.u0, mark(p.t, ts) + badge(p), dt(p) + why(p, ts), IX.sec[p.s]); }).join('');
     var games = r.games.slice(0, 3).map(function (x) { var g = x[2], n = g.k ? IX.posts.filter(function (p) { return p.g.indexOf(g.k) >= 0; }).length : 0; return row(n ? '/archives/?g=' + g.k : g.u, mark(g.t, ts), n ? 'このゲームの記事 ' + n + '本' : '図鑑で見る', 'ゲーム'); }).join('');
     var prods = r.prods.slice(0, 6).map(function (x) { return row(x[2].u, mark(x[2].t, ts), '大きさ・仕様・似た製品を見る', x[2].k); }).join('');
     var trb = r.trouble.map(function (x) { return row(x[2].u, mark(x[2].t, ts), esc(x[2].x), '困りごと'); }).join('');
     var pages = r.pages.slice(0, 2).map(function (x) { return row(x[2].u, mark(x[2].t, ts), esc(x[2].x), 'ページ'); }).join('');
     var gear = /^(ps ?[345]|playstation|プレステ|xbox|switch ?2?|スイッチ|pc)$/i.test(q), tS = r.tools.length ? r.tools[0][0] : 0, pS = N ? r.posts[0][0] : 0, rS = r.prods.length && r.prods.length < 60 ? r.prods[0][0] * 1.25 : 0;
-    var parts = [[tS, sect('ツール', tools)], [r.weak ? .01 : pS + .1, sect(r.weak ? '本文に「' + q + '」が出てくる記事' : '記事', posts, N > (r.weak ? 3 : 8) ? '<a class="fb-all" href="/archives/?q=' + encodeURIComponent(q) + '">' + (sure2 ? N + '本すべて見る →' : '言葉が出てくる' + N + '本を見る →') + '</a>' : '')], [r.games.length ? r.games[0][0] * .9 : 0, sect('ゲーム', games)], [gear ? .02 : rS, sect('製品', prods, r.prods.length > 6 ? '<span class="fb-n">' + r.prods.length + '件中6件。型番を足すとしぼれます</span>' : '')], [r.pages.length ? r.pages[0][0] * .7 : 0, sect('ページ', pages)], [r.trouble.length ? r.trouble[0][0] * .95 + (r.mode === 'any' ? 6 : 0) : 0, sect('困りごとから', trb)]];
+    var parts = [[tS, sect('ツール', tools)], [r.weak ? .01 : pS + .1, sect(r.weak ? '本文に「' + q + '」が出てくる記事' : '記事', posts, N > (r.weak ? 2 : 8) ? '<a class="fb-all" href="/archives/?q=' + encodeURIComponent(q) + '">' + (sure2 ? N + '本すべて見る →' : '言葉が出てくる' + N + '本を見る →') + '</a>' : '')], [r.games.length ? r.games[0][0] * .9 : 0, sect('ゲーム', games)], [gear ? .02 : rS, sect('製品', prods, r.prods.length > 6 ? '<span class="fb-n">' + r.prods.length + '件中6件。型番を足すとしぼれます</span>' : '')], [r.pages.length ? r.pages[0][0] * .7 : 0, sect('ページ', pages)], [r.trouble.length ? r.trouble[0][0] * .95 + (r.mode === 'any' ? 6 : 0) : 0, sect('困りごとから', trb)]];
     parts.sort(function (a, b) { return b[0] - a[0]; }); h = parts.map(function (p) { return p[1]; }).join('');
     foot.textContent = all ? (r.mode === 'any' ? (r.prods.length ? r.prods.length + '件の製品。' : '') + '記事は、全部の言葉を含むものがないので近いものを出しています' : N + '本の記事' + (r.tools.length ? '、' + r.tools.length + '個のツール' : '') + (r.prods.length ? '、' + r.prods.length + '件の製品' : '')) : '「' + q + '」は見つかりませんでした';
     if (!all) {
@@ -274,10 +274,12 @@
     /* 効いている条件は、0本でも名前を出して、1つずつ外せるようにする */
     function active() { var w = $('.fd-on', f), x = $('.fd-n .fd-x', f), h = ''; ['t', 'g', 'q'].forEach(function (k) { if (S[k]) { var o = S; S = { q: '', t: '', g: '' }; S[k] = o[k]; var n = names()[0]; S = o; if (n) h += '<button type="button" data-off="' + k + '">' + esc(n) + '<i aria-hidden="true">×</i><span class="vh">を外す</span></button>'; } }); w.innerHTML = h; x.hidden = !(S.q || S.t || S.g || S.s); }
     function names() { var a = [], n = function (k) { var b = $('button[data-' + k + '="' + S[k] + '"]', f); return b ? b.firstChild.data : IX ? IX[k === 't' ? 'topic' : 'game'][S[k]] : ''; }; if (S.t) a.push(n('t')); if (S.g) a.push(n('g')); if (S.q) a.push('「' + S.q + '」'); return a.filter(Boolean); }
+    var cr = $('.lh .crumb'), cr0 = cr && cr.innerHTML;
+    function crumb(l) { if (!cr) return; cr.innerHTML = cr0; if (!l) return; var e = cr.lastElementChild; e.outerHTML = '<a href="' + base + '">' + esc(e.textContent) + '</a><span>›</span><span>' + esc(l) + '</span>'; }
     function headline(n) {
       if (!h1) return; var nm = names(), l = nm.join('・');
-      if (n < 0 || !l) { h1.innerHTML = h0; num.textContent = n0; D.title = ti; if (S.s) $$('.lh-pg', h1).forEach(function (x) { x.remove(); }); return; }
-      h1.innerHTML = (Object.keys(scope).length ? h0.replace(/<span class="lh-pg">.*/, '') + '<small>' + esc(l) + '</small>' : esc(l) + 'の記事'); num.textContent = n; D.title = l + 'の記事 ' + n + '本|AIM UNIVERSITY';
+      if (n < 0 || !l) { crumb(''); h1.innerHTML = h0; num.textContent = n0; D.title = ti; if (S.s) $$('.lh-pg', h1).forEach(function (x) { x.remove(); }); return; }
+      crumb(l); h1.innerHTML = (Object.keys(scope).length ? h0.replace(/<span class="lh-pg">.*/, '') + '<small>' + esc(l) + '</small>' : esc(l) + 'の記事'); num.textContent = n; D.title = l + 'の記事 ' + n + '本|AIM UNIVERSITY';
     }
     function run() {
       paint(); active(); if (!(S.q || S.t || S.g || S.s)) { if (res.dataset.f) { res.innerHTML = orig; delete res.dataset.f; marks(res); } headline(-1); tabsOf(null); if (paged && location.pathname === base) { location.href = base; return; } if (IX) counts(IX.posts.filter(inScope)); $('b', note).textContent = $('.pn-go b', f).textContent = total; $('b', note).append('本'); active(); return; }
@@ -372,24 +374,25 @@
   if (prose) {
     /* コードのコピー */
     $$('pre', prose).forEach(function (p) {
-      var w = D.createElement('div'); w.className = 'cd'; p.parentNode.insertBefore(w, p); w.appendChild(p); var b = D.createElement('button'); b.type = 'button'; b.className = 'cd-c'; b.textContent = 'コピー'; w.appendChild(b); if (p.scrollWidth > p.clientWidth) p.tabIndex = 0;
+      var w = D.createElement('div'); w.className = 'cd'; p.parentNode.insertBefore(w, p); w.appendChild(p); var b = D.createElement('button'); b.type = 'button'; b.className = 'cd-c'; b.textContent = 'コピー'; w.appendChild(b); var wd = function () { var o = p.scrollWidth > p.clientWidth + 2; if (o) p.tabIndex = 0; w.classList.toggle('more', o && p.scrollLeft + p.clientWidth < p.scrollWidth - 4); }; wd(); p.addEventListener('scroll', wd, { passive: true }); if (D.fonts && D.fonts.ready) D.fonts.ready.then(wd);
       b.addEventListener('click', function () { var t = p.textContent.replace(/\n$/, ''), ok = function () { b.textContent = 'コピーしました'; b.classList.add('ok'); setTimeout(function () { b.textContent = 'コピー'; b.classList.remove('ok'); }, 1800); }, ng = function () { var r = D.createRange(); r.selectNodeContents(p); var s = getSelection(); s.removeAllRanges(); s.addRange(r); var d = false; try { d = D.execCommand('copy'); } catch (e) { } if (d) ok(); else b.textContent = '選択しました。Ctrl+C で写せます'; }; if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, ng); else ng(); });
     });
     $$('.tbl', prose).forEach(function (t) { if (t.scrollWidth > t.clientWidth + 2) { t.classList.add('wide'); t.tabIndex = 0; t.addEventListener('scroll', function () { t.classList.toggle('end', t.scrollLeft + t.clientWidth >= t.scrollWidth - 4); }, { passive: true }); } });
     /* スマホ: 上に「いまの見出し」の帯。押すと目次が開く。下へ読み進める間はヘッダーをしまう */
     var hs = $$('h2[id]', prose), links = $$('.toc a'), bar = null, sh = null, cur = -1, last = scrollY, tick = 0, jump = 0, far = pid && ST.r[pid] ? ST.r[pid][2] || 0 : 0, mx = pid && ST.r[pid] ? ST.r[pid][1] : 0, t1 = Date.now();
+    var subs = function (h) { var o = '', e = h; while ((e = e.nextElementSibling) && e.tagName !== 'H2') if (e.tagName === 'H3' && e.id) o += '<li><a href="#' + e.id + '">' + esc(e.textContent) + '</a></li>'; return o ? '<ul>' + o + '</ul>' : ''; };
     if (hs.length >= 3) {
       bar = D.createElement('div'); bar.className = 'ab google-anno-skip'; bar.innerHTML = '<button type="button" class="ab-t" aria-haspopup="dialog"><b></b><span></span>' + ic(IC.chev) + '</button>' + (pid ? '<button type="button" class="ab-s" data-save="' + pid + '" aria-pressed="false" aria-label="あとで読む">' + ic(IC.save) + '</button>' : '') + '<i></i>';
       hd.parentNode.insertBefore(bar, hd.nextSibling); syncSave();
       $('.ab-t', bar).addEventListener('click', function () {
         if (!sh) {
           sh = D.createElement('dialog'); sh.className = 'ts google-anno-skip'; sh.setAttribute('aria-label', '目次');
-          sh.innerHTML = '<div class="ts-in"><p class="ts-h">目次<button type="button">閉じる</button></p><ol>' + hs.map(function (h, i) { return '<li><a href="#' + h.id + '"><b>' + (i + 1) + '</b><span>' + esc(h.textContent) + '</span></a></li>'; }).join('') + '</ol><a class="ts-top" href="#main">記事の先頭へ</a></div>';
+          sh.innerHTML = '<div class="ts-in"><p class="ts-h">目次<button type="button">閉じる</button></p><ol>' + hs.map(function (h, i) { return '<li><a href="#' + h.id + '"><b>' + (i + 1) + '</b><span>' + esc(h.textContent) + '</span></a>' + subs(h) + '</li>'; }).join('') + '</ol><a class="ts-top" href="#main">記事の先頭へ</a></div>';
           D.body.appendChild(sh); sh.addEventListener('click', function (e) { if (e.target === sh || e.target.closest('button')) sh.close(); var a = e.target.closest('a'); if (a) { e.preventDefault(); var to = a.classList.contains('ts-top') ? 0 : D.getElementById(a.getAttribute('href').slice(1)).getBoundingClientRect().top + scrollY - 62; root.classList.add('hdr-up'); last = to - 1; jump = 1; sh.close(); jump = 0; unlay(sh, function () { try { history.pushState(null, '', a.getAttribute('href')); } catch (x) { } scrollTo({ top: to, behavior: 'instant' }); }); } });
           sh.addEventListener('close', function () { root.classList.remove('nav-lock'); if (!jump) unlay(sh); });
         }
-        $$('a[aria-current]', sh).forEach(function (a) { a.removeAttribute('aria-current'); }); if (cur >= 0) $$('ol a', sh)[cur].setAttribute('aria-current', 'true');
-        root.classList.add('nav-lock'); sh.showModal(); layer(sh, function () { sh.close(); }); if (cur > 4) $$('ol a', sh)[cur].scrollIntoView({ block: 'center' });
+        $$('a[aria-current]', sh).forEach(function (a) { a.removeAttribute('aria-current'); }); if (cur >= 0) $$('ol>li>a', sh)[cur].setAttribute('aria-current', 'true');
+        root.classList.add('nav-lock'); sh.showModal(); layer(sh, function () { sh.close(); }); if (cur > 4) $$('ol>li>a', sh)[cur].scrollIntoView({ block: 'center' });
       });
     }
     /* 読みかけの記事: 前回いた見出しへ進む(トップや履歴の「読みかけ」から来たときは、開いた時点でそこへ) */
@@ -426,7 +429,7 @@
       var it = function (u, k, t) { h += '<a href="' + u + '"><b>' + k + '</b><span>' + esc(t) + '</span></a>'; };
       if (half) it(IX.by[half.i].u0 + (more(half) ? '#tsuzuki' : ''), '続き ' + half.p + '%', IX.by[half.i].t);
       if (np.length) it(np.length > 1 ? '/archives/' : np[0].u0, '新着 ' + np.length + '本', np[0].t);
-      if (sv_.length) it(sv_.length > 1 ? '/saved/' : sv_[0].u0, 'あとで読む ' + sv_.length + '本', sv_[0].t);
+      if (sv_.length && !(sv_.length === 1 && half && sv_[0].i === half.i)) it(sv_.length > 1 ? '/saved/' : sv_[0].u0, 'あとで読む ' + sv_.length + '本', sv_[0].t);
       if (!h) return; fy.innerHTML = h; fy.hidden = false;
     }).catch(function () { });
   }

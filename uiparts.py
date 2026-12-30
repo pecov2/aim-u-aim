@@ -279,7 +279,7 @@ def game_links(posts):
 
 def game_row():
     """スマホのトップの、ゲームからの近道(1行)。"""
-    return '<p class="hx-gm"><span>遊んでいるゲーム</span>' + "".join(f'<a href="/archives/?g={g["key"]}">{esc(g["name"])}</a>' for g in G["games"][:5]) + '<a href="/topics/#games">ほか</a></p>'
+    return '<p class="hx-gm"><span><i>遊んでいる</i>ゲーム</span>' + "".join(f'<a href="/archives/?g={g["key"]}">{esc(g["name"])}</a>' for g in G["games"][:5]) + '<a class="hx-gx" href="/topics/#games">ほか</a></p>'
 
 
 def trouble_page(posts, by_id):
@@ -330,7 +330,8 @@ def topics_page(posts):
         more = f'<button type="button" class="tx-more" hidden>残り{len(ps) - 6}本も見る</button>' if len(ps) > 6 else ""
         body += (f'<section class="tx" id="{t["key"]}"><div class="tx-h"><h2>{esc(t["name"])}</h2><a href="/archives/?t={t["key"]}">{len(ps)}本を一覧で見る →</a></div><ul>{li}</ul>{more}</section>')
     tags = Counter(t for p in posts for t in p["tags"])
-    tg = "".join(f'<a href="/archives/tag/{esc(B.tag_slug(t))}/">#{esc(t)}<span>{c}</span></a>' for t, c in tags.most_common())
+    dup_ = {t["name"] for t in G["topics"]} | {g["name"] for g in G["games"]}   # 話題・ゲームと同じ名前のタグは、上にもうある
+    tg = "".join(f'<a href="/archives/tag/{esc(B.tag_slug(t))}/">#{esc(t)}<span>{c}</span></a>' for t, c in tags.most_common() if t not in dup_)
     b = (head("INDEX", "話題・ゲームから探す", "記事を、ゲームと話題ごとに並べました。1本の記事が2つ以上の話題に出ることがあります。")
          + f'<section class="in tx-games" id="games"><h2 class="tx-gh">ゲーム</h2><div class="gls">{game_links(posts)}</div></section>' + nav + f'<div class="in txs">{body}</div>'
          + f'<section class="in tx-tags"><h2 class="tx-gh">すべてのタグ</h2><div class="tagcloud">{tg}</div></section>')

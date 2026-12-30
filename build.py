@@ -1502,7 +1502,7 @@ def zukan_page(posts, by_id):
             f'<p class="zk-lead">FPS で勝つための PC 設定を、{no} 種類の図鑑にしました。それぞれに「効果」「難しさ」「安全」をつけています。'
             '読みもの順に見るなら<a href="/pc/">PC設定の記事</a>へ。迷ったら、効果が大きくてやさしく安全な「まずはここから」の設定から順に試してください。効果は環境によって違うので、星の数は編集部の目安です。ゲームそのものを探すなら<a href="/games/">FPSゲーム図鑑</a>へ。</p>'
             f'<div class="zk-start"><p>まずはここから</p><div>{start}</div></div></div></section>'
-            f'<div class="in zk-body">{filter_bar("zk", [("章", f1), ("条件", f2)], no, "種類", "設定の名前で探す(例: 電源、G-SYNC)")}'
+            f'<div class="in zk-body">{filter_bar("zk", [("章", f1), ("条件", f2)], no, "種類", "設定の名前")}'
             '<dl class="zk-leg" aria-label="安全の見かた"><div><dt class="zk-rk zk-ok">安全</dt><dd>元に戻すのが簡単</dd></div><div><dt class="zk-rk zk-warn">注意して</dt><dd>変える前に元の値を控える</dd></div><div><dt class="zk-rk zk-adv">上級者向け</dt><dd>復元ポイントを作ってから</dd></div></dl>'
             f'{chapters}</div>')
     html_ = page(pg["title"], body, pg.get("description", ""), "/aim/")
@@ -1583,7 +1583,7 @@ def games_page(posts):
     body = (f'<section class="zk-hero gm-hero"><div class="in"><nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><span>ゲーム図鑑</span></nav><h1>FPSゲーム図鑑<span>{live} タイトル</span></h1>'
             '<p class="zk-lead">PC・家庭用ゲーム機・スマホのシューティングゲームを、ジャンル・遊べる機種・基本無料かどうかで探せる図鑑です。情報は各ゲームの公式サイトや公式ストアで確かめたもの(2026年12月時点)です。'
             '感度をゲーム間でそろえるなら<a href="/app/aim-turn/">振り向き計算</a>、PC の設定は<a href="/aim/">PC設定大全</a>もどうぞ。</p></div></section>'
-            f'<div class="in zk-body">{filter_bar("gm", [("機種", f1), ("ジャンル", f2), ("そのほか", f3)], live, "タイトル", "ゲームの名前で探す(例: シージ、APEX)")}'
+            f'<div class="in zk-body">{filter_bar("gm", [("機種", f1), ("ジャンル", f2), ("そのほか", f3)], live, "タイトル", "ゲームの名前")}'
             f'<div class="gm-grid">{cards}</div>'
             '<p class="zk-note">ゲームの名前は各社の商標です。このページは各ゲームの公式情報をもとに AIM UNIVERSITY がまとめたもので、各社とは関係ありません。料金や対応機種は変わることがあるので、遊ぶ前に公式サイトで確かめてください。</p></div>')
     html_ = page("FPSゲーム図鑑｜PC・家庭用・スマホのシューターをジャンル別に", body,

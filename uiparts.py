@@ -566,7 +566,7 @@ def head(kicker, h1, lead, extra="", crumb=""):
 def game_links(posts, more=True):
     out = ""
     for g in G["games"]:
-        ps = own(posts, g["key"])
+        ps = tagged(posts, g["key"])
         if ps:
             out += (f'<a class="gl" style="--gc:{deep(g["color"])}" href="{hub(g["key"])}"><b>{esc(g["name"])}</b><small>{esc(g.get("ja") or "")}</small><span>{len(ps)}本</span></a>')
     return out if not more else out + f'<a class="gl gl-all" href="/games/"><b>ほかのゲーム</b><small>図鑑で{len([g for g in B.load_games() if g.get("status") != "ended"])}タイトルから探す</small></a>'
@@ -663,7 +663,7 @@ def trouble_page(posts, by_id):
         meas = ""
         if t.get("measure"):
             q = t["measure"]
-            meas = f'<div class="tp-m"><p><b>{esc(q["name"])}</b>{esc(q["how"])}</p><div class="cd"><pre><code>{esc(q["code"])}</code></pre></div><p class="tp-n">{esc(q["read"])}<a href="{by_id[q["post"]]["path"]}">くわしい見かた →</a></p></div>'
+            meas = f'<div class="tp-m"><p><b>{esc(q["name"])}<i class="pc-t">PCで</i></b>{esc(q["how"])}</p><div class="cd"><pre><code>{esc(q["code"])}</code></pre></div><p class="tp-n">{esc(q["read"])}<a href="{by_id[q["post"]]["path"]}">くわしい見かた →</a></p></div>'
         test = ""
         if ts or meas:
             test = f'<section class="tp-s"><h2>{ {"buy": "条件からしぼりこむ", "start": "使うツール", "sound": "つながる機械から探す"}.get(t["key"], "先に測る")}</h2>{meas}<div class="tl-list">' + "".join(tile(x) for x in ts) + "</div></section>"

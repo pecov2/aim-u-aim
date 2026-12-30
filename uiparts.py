@@ -81,6 +81,7 @@ def related(p, posts, n=6):
             continue
         s = sum(IDF.get(k, 0) * (1.5 if k[:2] in ("t:", "g:") else .8 if k[0] == "#" else 1.2) for k in a & feats(q))
         s += 3 if p["_topics"] and q["_topics"] and p["_topics"][0] == q["_topics"][0] else 1.2 if p["_topics"] and p["_topics"][0] in q["_topics"] else 0   # いちばんの話題が同じ記事を先に
+        s -= 12 if q["_game_main"] and not set(q["_game_main"]) & set(p["_games"]) else 0   # 遊んでいない、ほかのゲームの記事は後ろに
         s += .6 if q["section"] == p["section"] else 0
         s += .5 if q["date"] >= "2026" else 0
         out.append((s, q["date"], q["id"], q))

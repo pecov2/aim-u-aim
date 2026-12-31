@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 486" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<rect x="12" y="10" width="376" height="146" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="2.5"/>
+<text x="28" y="42" font-size="15" fill="#6F717A">キー操作</text>
+<text x="28" y="68" font-size="18" font-weight="700" fill="#C23A06">Shift を5回</text>
+<text x="372" y="68" font-size="18" font-weight="700" fill="#17181C" text-anchor="end">固定キー</text>
+<line x1="28" y1="84" x2="372" y2="84" stroke="#CFCBC2" stroke-width="1.5"/>
+<text x="28" y="110" font-size="16" fill="#17181C">確認の画面が出て</text>
+<text x="28" y="136" font-size="16" fill="#17181C">操作が途切れる</text>
+<rect x="12" y="170" width="376" height="146" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="28" y="202" font-size="15" fill="#6F717A">キー操作</text>
+<text x="28" y="228" font-size="18" font-weight="700" fill="#17181C">右 Shift を8秒</text>
+<text x="372" y="228" font-size="18" font-weight="700" fill="#17181C" text-anchor="end">フィルター キー</text>
+<line x1="28" y1="244" x2="372" y2="244" stroke="#CFCBC2" stroke-width="1.5"/>
+<text x="28" y="270" font-size="16" fill="#17181C">短い入力や連続の</text>
+<text x="28" y="296" font-size="16" fill="#17181C">入力が無視される</text>
+<rect x="12" y="330" width="376" height="146" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="28" y="362" font-size="15" fill="#6F717A">キー操作</text>
+<text x="28" y="388" font-size="18" font-weight="700" fill="#17181C">Num Lock を5秒</text>
+<text x="372" y="388" font-size="18" font-weight="700" fill="#17181C" text-anchor="end">切り替えキー</text>
+<line x1="28" y1="404" x2="372" y2="404" stroke="#CFCBC2" stroke-width="1.5"/>
+<text x="28" y="430" font-size="16" fill="#17181C">Caps Lock などを</text>
+<text x="28" y="456" font-size="16" fill="#17181C">押すと音が鳴る</text>
+<text x="372" y="42" font-size="15" fill="#6F717A" text-anchor="end">呼び出される機能</text>
+<text x="372" y="202" font-size="15" fill="#6F717A" text-anchor="end">呼び出される機能</text>
+<text x="372" y="362" font-size="15" fill="#6F717A" text-anchor="end">呼び出される機能</text>
+</svg>

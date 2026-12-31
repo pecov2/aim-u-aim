@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Shift5回・右Shift8秒・Num Lock5秒のショートカットと、試合中に起きること">
+<title>ゲームの操作と重なる3つのショートカット</title>
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="16" fill="#6F717A" letter-spacing="1">FIG.01 — 3つのショートカット</text>
+<text x="40" y="82" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="34" font-weight="900" fill="#17181C">ゲームの操作と重なる3つのショートカット</text>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="60" y="140" font-size="20" fill="#6F717A">キー操作</text>
+<text x="370" y="140" font-size="20" fill="#6F717A">呼び出される機能</text>
+<text x="640" y="140" font-size="20" fill="#6F717A">試合中に起きること</text>
+<g stroke-linejoin="round" stroke-width="2.5">
+<rect x="40" y="158" width="880" height="100" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<rect x="40" y="278" width="880" height="100" rx="14" fill="#F4F2EE" stroke="#17181C"/>
+<rect x="40" y="398" width="880" height="100" rx="14" fill="#F4F2EE" stroke="#17181C"/>
+</g>
+<text x="60" y="217" font-size="28" font-weight="700" fill="#FF5A1F">Shift を5回</text>
+<text x="370" y="217" font-size="26" font-weight="700" fill="#17181C">固定キー</text>
+<text x="640" y="203" font-size="22" fill="#17181C">確認の画面が出て</text>
+<text x="640" y="235" font-size="22" fill="#17181C">操作が途切れる</text>
+<text x="60" y="337" font-size="28" font-weight="700" fill="#17181C">右 Shift を8秒</text>
+<text x="370" y="337" font-size="26" font-weight="700" fill="#17181C">フィルター キー</text>
+<text x="640" y="323" font-size="22" fill="#17181C">短い入力や連続の</text>
+<text x="640" y="355" font-size="22" fill="#17181C">入力が無視される</text>
+<text x="60" y="457" font-size="28" font-weight="700" fill="#17181C">Num Lock を5秒</text>
+<text x="370" y="457" font-size="26" font-weight="700" fill="#17181C">切り替えキー</text>
+<text x="640" y="443" font-size="22" fill="#17181C">Caps Lock などを</text>
+<text x="640" y="475" font-size="22" fill="#17181C">押すと音が鳴る</text>
+<g stroke="#CFCBC2" stroke-width="2"><line x1="345" y1="178" x2="345" y2="238"/><line x1="615" y1="178" x2="615" y2="238"/><line x1="345" y1="298" x2="345" y2="358"/><line x1="615" y1="298" x2="615" y2="358"/><line x1="345" y1="418" x2="345" y2="478"/><line x1="615" y1="418" x2="615" y2="478"/></g>
+</g>
+</svg>

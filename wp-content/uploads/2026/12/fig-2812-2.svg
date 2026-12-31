@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="固定キーのショートカットを止める流れ。表示から切るか、設定から切り、最後に確かめる">
+<title>表示から切るか、設定から切るか</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#CFCBC2"/></marker><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker></defs>
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="16" fill="#6F717A" letter-spacing="1">FIG.02 — 止め方の流れ</text>
+<text x="40" y="82" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="34" font-weight="900" fill="#17181C">表示から切るか、設定から切るか</text>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="40" y="130" width="260" height="110" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="170" y="178" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">Shift を5回押す</text>
+<text x="170" y="212" font-size="20" fill="#6F717A" text-anchor="middle">確認の表示が出る</text>
+<rect x="360" y="130" width="280" height="110" rx="14" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="500" y="172" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">表示にショートカットを</text>
+<text x="500" y="206" font-size="22" font-weight="700" fill="#17181C" text-anchor="middle">切る項目がある?</text>
+<rect x="710" y="130" width="210" height="110" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="815" y="178" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="middle">その場でオフ</text>
+<text x="815" y="212" font-size="20" fill="#6F717A" text-anchor="middle">KB5132057 以降</text>
+<rect x="360" y="300" width="560" height="110" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="640" y="342" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">設定 → アクセシビリティ → キーボード</text>
+<text x="640" y="378" font-size="22" fill="#17181C" text-anchor="middle">3つの機能のショートカットをオフ</text>
+<rect x="40" y="440" width="880" height="72" rx="14" fill="#17181C"/>
+<text x="480" y="485" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">もう一度 Shift を5回押し、表示が出なければ完了</text>
+</g>
+<g stroke="#17181C" stroke-width="2.5" fill="none" marker-end="url(#ah)">
+<line x1="304" y1="185" x2="354" y2="185"/>
+<line x1="644" y1="185" x2="704" y2="185"/>
+<line x1="500" y1="244" x2="500" y2="294"/>
+<path d="M815 244 V272 H940 V476 H926" stroke="#CFCBC2" marker-end="url(#ag)"/>
+<line x1="640" y1="414" x2="640" y2="434"/>
+</g>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C">
+<text x="674" y="172" text-anchor="middle">はい</text>
+<text x="512" y="276">いいえ</text>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<g stroke-linejoin="round">
+<rect x="40" y="10" width="260" height="70" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="170" y="40" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">Shift を5回押す</text>
+<text x="170" y="66" font-size="15" fill="#6F717A" text-anchor="middle">確認の表示が出る</text>
+<rect x="40" y="112" width="260" height="76" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="170" y="144" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">表示にショートカットを</text>
+<text x="170" y="170" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">切る項目がある?</text>
+<rect x="40" y="236" width="320" height="70" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="2.5"/>
+<text x="200" y="266" font-size="18" font-weight="700" fill="#C23A06" text-anchor="middle">その場でオフ</text>
+<text x="200" y="292" font-size="15" fill="#6F717A" text-anchor="middle">KB5132057 以降</text>
+<rect x="40" y="354" width="320" height="76" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="200" y="386" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">設定 → アクセシビリティ → キーボード</text>
+<text x="200" y="412" font-size="16" fill="#17181C" text-anchor="middle">3つの機能のショートカットをオフ</text>
+<rect x="12" y="474" width="376" height="76" rx="10" fill="#17181C"/>
+<text x="200" y="506" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">もう一度 Shift を5回押し、</text>
+<text x="200" y="532" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">表示が出なければ完了</text>
+</g>
+<g stroke="#17181C" stroke-width="2" fill="none">
+<path d="M170 84V106M164 99L170 106L176 99"/>
+<path d="M170 192V230M164 223L170 230L176 223"/>
+<path d="M304 150H384V392H366M373 386L366 392L373 398"/>
+<path d="M40 271H24V468M18 461L24 468L30 461" stroke="#CFCBC2"/>
+<path d="M200 434V468M194 461L200 468L206 461"/>
+</g>
+<g font-size="15" font-weight="700" fill="#17181C">
+<text x="182" y="216">はい ↓</text>
+<text x="310" y="140">いいえ →</text>
+</g>
+</svg>

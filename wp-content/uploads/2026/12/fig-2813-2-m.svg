@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<g stroke-linejoin="round">
+<rect x="12" y="10" width="230" height="76" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="127" y="42" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">GPU 使用率が</text>
+<text x="127" y="68" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">ほぼ 100% に張りつく?</text>
+<rect x="12" y="130" width="340" height="66" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="2.5"/>
+<text x="182" y="158" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">GPU が限界</text>
+<text x="182" y="182" font-size="15" fill="#17181C" text-anchor="middle">画質や解像度を下げる</text>
+<rect x="12" y="234" width="230" height="76" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="127" y="266" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">CPU 温度が上がると</text>
+<text x="127" y="292" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">CPU クロックが下がる?</text>
+<rect x="12" y="354" width="340" height="66" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="182" y="382" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">熱で下がっている</text>
+<text x="182" y="406" font-size="15" fill="#17181C" text-anchor="middle">冷却とほこりを見直す</text>
+<rect x="12" y="474" width="376" height="76" rx="10" fill="#17181C"/>
+<text x="200" y="506" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">CPU・ゲームの処理が限界</text>
+<text x="200" y="532" font-size="15" fill="#FFFFFF" text-anchor="middle">CPU の負荷が高い設定や fps 上限を見直す</text>
+</g>
+<g stroke="#17181C" stroke-width="2" fill="none">
+<path d="M127 90V124M121 117L127 124L133 117"/>
+<path d="M127 314V348M121 341L127 348L133 341"/>
+<path d="M246 48H376V216H127V228M121 221L127 228L133 221"/>
+<path d="M246 272H376V468M370 461L376 468L382 461"/>
+</g>
+<g font-size="15" font-weight="700" fill="#17181C">
+<text x="137" y="112">はい ↓</text>
+<text x="137" y="336">はい ↓</text>
+<text x="262" y="40">いいえ →</text>
+<text x="262" y="264">いいえ →</text>
+</g>
+</svg>

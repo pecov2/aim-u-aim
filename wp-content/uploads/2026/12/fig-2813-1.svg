@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="入力から表示までの流れと、NVIDIAオーバーレイの遅延の数字が測る範囲。Render Latencyは描画の待ちとGPUの描画、PC LatencyはPCが入力を受けてから画面へ送るまで、System Latencyはマウスから表示までのすべて">
+<title>遅延の数字は、測る範囲が違う</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker></defs>
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="16" fill="#6F717A" letter-spacing="1">FIG.01 — 遅延の数字が測る範囲</text>
+<text x="40" y="82" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="34" font-weight="900" fill="#17181C">遅延の数字は、測る範囲が違う</text>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="40" y="140" width="150" height="100" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="115" y="188" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">マウス</text>
+<text x="115" y="220" font-size="20" fill="#6F717A" text-anchor="middle">クリック</text>
+<rect x="230" y="140" width="210" height="100" rx="14" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="335" y="188" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">CPU</text>
+<text x="335" y="220" font-size="20" fill="#6F717A" text-anchor="middle">ゲームの処理</text>
+<rect x="480" y="140" width="230" height="100" rx="14" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="595" y="188" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">待ち → GPU</text>
+<text x="595" y="220" font-size="20" fill="#6F717A" text-anchor="middle">描画</text>
+<rect x="750" y="140" width="170" height="100" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="835" y="188" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">モニター</text>
+<text x="835" y="220" font-size="20" fill="#6F717A" text-anchor="middle">表示</text>
+</g>
+<g stroke="#17181C" stroke-width="2.5" fill="none" marker-end="url(#ah)">
+<line x1="194" y1="190" x2="224" y2="190"/>
+<line x1="444" y1="190" x2="474" y2="190"/>
+<line x1="714" y1="190" x2="744" y2="190"/>
+</g>
+<g fill="none" stroke-linejoin="round">
+<path d="M480 272 V284 H710 V272" stroke="#17181C" stroke-width="2.5"/>
+<path d="M230 342 V354 H710 V342" stroke="#FF5A1F" stroke-width="3"/>
+<path d="M40 412 V424 H920 V412" stroke="#17181C" stroke-width="2.5"/>
+</g>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="595" y="316" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">Render Latency</text>
+<text x="470" y="386" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="middle">PC Latency(Reflex 対応ゲーム)</text>
+<text x="480" y="456" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">System Latency(対応モニターとマウスが必要)</text>
+<text x="480" y="512" font-size="20" fill="#6F717A" text-anchor="middle">図は範囲を表した模式図で、箱の長さは時間の長さではありません</text>
+</g>
+</svg>

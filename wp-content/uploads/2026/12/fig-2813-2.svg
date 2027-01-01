@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="fpsが伸びないときにオーバーレイで見る順番。GPU使用率がほぼ100%ならGPUが限界なので画質を下げる。そうでなく、CPU温度が上がるとCPUクロックが下がるなら熱が原因なので冷却を見直す。どちらでもなければCPUやゲームの処理が限界なので、CPUの負荷が高い設定やfps上限を見直す">
+<title>fps が伸びないときに見る順番</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker></defs>
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="16" fill="#6F717A" letter-spacing="1">FIG.02 — 見分ける順番</text>
+<text x="40" y="82" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="34" font-weight="900" fill="#17181C">fps が伸びないときに見る順番</text>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="40" y="124" width="340" height="110" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="210" y="170" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">GPU 使用率が</text>
+<text x="210" y="206" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">ほぼ 100% に張りつく?</text>
+<rect x="560" y="124" width="360" height="110" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="740" y="170" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="middle">GPU が限界</text>
+<text x="740" y="206" font-size="22" fill="#17181C" text-anchor="middle">画質や解像度を下げる</text>
+<rect x="40" y="284" width="340" height="110" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="210" y="330" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">CPU 温度が上がると</text>
+<text x="210" y="366" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">CPU クロックが下がる?</text>
+<rect x="560" y="284" width="360" height="110" rx="14" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="740" y="330" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">熱で下がっている</text>
+<text x="740" y="366" font-size="22" fill="#17181C" text-anchor="middle">冷却とほこりを見直す</text>
+<rect x="40" y="436" width="880" height="80" rx="14" fill="#17181C"/>
+<text x="480" y="468" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">CPU・ゲームの処理が限界</text>
+<text x="480" y="500" font-size="20" fill="#FFFFFF" text-anchor="middle">CPU の負荷が高い設定や fps 上限を見直す</text>
+</g>
+<g stroke="#17181C" stroke-width="2.5" fill="none" marker-end="url(#ah)">
+<line x1="384" y1="179" x2="554" y2="179"/>
+<line x1="384" y1="339" x2="554" y2="339"/>
+<line x1="210" y1="238" x2="210" y2="278"/>
+<line x1="210" y1="398" x2="210" y2="430"/>
+</g>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C">
+<text x="469" y="166" text-anchor="middle">はい</text>
+<text x="469" y="326" text-anchor="middle">はい</text>
+<text x="224" y="266">いいえ</text>
+<text x="224" y="422">いいえ</text>
+</g>
+</svg>

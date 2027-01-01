@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NVIDIAオーバーレイの統計の見方｜fps・1% Low・PC遅延とCPU温度の出し方｜AIM UNIVERSITY</title>
+<meta name="description" content="NVIDIA App のオーバーレイ(Alt+Z の統計、Alt+R)で fps・1% Low・PC Latency と、11.0.9.565 で増えた CPU の温度・クロック・電力を出す方法と、数字から原因を見分ける順番を解説します。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2813/">
+<meta property="og:title" content="NVIDIAオーバーレイの統計の見方｜fps・1% Low・PC遅延とCPU温度の出し方｜AIM UNIVERSITY">
+<meta property="og:description" content="NVIDIA App のオーバーレイ(Alt+Z の統計、Alt+R)で fps・1% Low・PC Latency と、11.0.9.565 で増えた CPU の温度・クロック・電力を出す方法と、数字から原因を見分ける順番を解説します。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2813/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=99123e57">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
+<script>document.documentElement.classList.add("jsok")</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "NVIDIAオーバーレイの統計の見方｜fps・1% Low・PC遅延とCPU温度の出し方", "description": "NVIDIA App のオーバーレイ(Alt+Z の統計、Alt+R)で fps・1% Low・PC Latency と、11.0.9.565 で増えた CPU の温度・クロック・電力を出す方法と、数字から原因を見分ける順番を解説します。", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2813/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "PC設定", "item": "https://aim.u-aim.com/pc/"}, {"@type": "ListItem", "position": 3, "name": "NVIDIAオーバーレイの統計の見方｜fps・1% Low・PC遅延とCPU温度の出し方", "item": "https://aim.u-aim.com/archives/2813/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site google-anno-skip"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <nav id="gnav" aria-label="メイン">
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-tr">困りごと<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-1" id="nv-tr"><div class="nv-l"><a href="/trouble/ping/"><b>Pingが高い・ラグい</b></a><a href="/trouble/fps/"><b>fpsが出ない・カクつく</b></a><a href="/trouble/delay/"><b>撃ち負ける・操作が遅れる</b></a><a href="/trouble/aim/"><b>感度を決めたい・エイムが合わない</b></a><a href="/trouble/broken/"><b>マウスやキーボードの調子が悪い</b></a><a href="/trouble/buy/"><b>デバイスを買いたい・選びたい</b></a><a href="/trouble/sound/"><b>足音の方向がわからない</b></a><a href="/trouble/crash/"><b>PCが固まる・映らない・起動しない</b></a><a href="/trouble/start/"><b>これからPCでFPSを始める</b></a></div><div class="nv-row"><a href="/trouble/">困りごとの一覧</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-gm">ゲーム別<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-gm"><div class="nv-l"><a href="/games/valorant/"><b>VALORANT</b></a><a href="/games/apex-legends/"><b>Apex Legends</b></a><a href="/games/counter-strike-2/"><b>CS2</b></a><a href="/games/overwatch/"><b>オーバーウォッチ</b></a><a href="/games/fortnite/"><b>フォートナイト</b></a><a href="/games/marvel-rivals/"><b>マーベル・ライバルズ</b></a><a href="/games/escape-from-tarkov/"><b>タルコフ</b></a><a href="/games/battlefield-6/"><b>バトルフィールド 6</b></a><a href="/games/arc-raiders/"><b>ARC Raiders</b></a><a href="/games/the-finals/"><b>THE FINALS</b></a><a href="/games/efootball/"><b>イーフト</b></a></div><div class="nv-row"><a href="/games/">すべてのゲーム(図鑑)</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-pk">選ぶ<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-pk"><div class="nv-l"><a href="/app/mouse-compare/"><b>マウス比較</b><small>手の大きさに合うマウスを約220機種から探す</small></a><a href="/app/keyboard-compare/"><b>キーボード比較</b><small>ラピトリ・横幅・配列で、合う1台を探す</small></a><a href="/app/monitor-compare/"><b>モニター比較</b><small>敵の見え方と Hz で、約300機種から選ぶ</small></a><a href="/app/headset-compare/"><b>ヘッドセット比較</b><small>使う機械につながるヘッドセットだけを残す</small></a><a href="/app/pad/"><b>マウスパッド比較</b><small>自分に合う滑りと止めのパッドを診断</small></a><a href="/app/mixamp-compare/"><b>ミックスアンプ比較</b><small>つなぎ方を配線図で。要らない場合も分かる</small></a><a href="/app/pc/"><b>グラボ・CPU</b><small>組み合わせと、出る fps の目安</small></a></div><div class="nv-row"><a href="/device/">デバイスの記事</a><a href="/app/">無料ツール一覧</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-ts">測る・計算<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-ts"><div class="nv-l"><a href="/app/mouse/"><b>マウス診断</b><small>二重クリック・ポーリングレート・DPI の異常を診断</small></a><a href="/app/keyboard/"><b>キーボード診断</b><small>同時押し・チャタリング・入力をテスト</small></a><a href="/app/monitor/"><b>モニター診断</b><small>Hz・フレーム落ち・残像をチェック</small></a><a href="/app/hz/"><b>Hzの見え方</b><small>60Hz と 240Hz の違いを目で見る</small></a><a href="/app/aim-turn/"><b>振り向き計算・感度変換</b><small>ゲームが変わっても同じ振り向きにする</small></a><a href="/app/aim-test/"><b>エイムテスト</b><small>ゲームと同じ感度で、エイムを6種目測定</small></a><a href="/app/pc/"><b>CPU・GPU相性チェック</b><small>CPU と GPU の相性・ボトルネックを確認</small></a></div><div class="nv-row"><a href="/archives/2776/">AIM TUNER(Windows用ソフト)</a><a href="/app/">無料ツール一覧</a></div></div></div>
+    <div class="nv-g is-here"><button type="button" aria-expanded="false" aria-controls="nv-ar">記事<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-ar"><div class="nv-l"><a href="/pc/" aria-current="page"><b>PC設定</b><small>Windows・グラボ・パーツ</small></a><a href="/fps/"><b>ゲーム・上達</b><small>ゲーム別・感度・上達・用語</small></a><a href="/network/"><b>回線</b><small>Ping・ラグ・Wi-Fi</small></a><a href="/device/"><b>デバイス</b><small>マウス・モニター・音</small></a></div><div class="nv-row"><a href="/archives/">すべての記事</a><a href="/aim/">PC設定大全(効果と安全さで選ぶ図鑑)</a><a href="/topics/">話題の索引</a><a href="/saved/">あとで読む・履歴</a></div></div></div>
+    <a class="nv-x" href="/archives/2776/">AIM TUNER</a><a href="/lag/" class="nv-x nav-lag">ラグ対策<small>PR</small></a>
+    <a class="nv-sv" href="/saved/">あとで読む・履歴</a>
+  </nav>
+  <button class="find-btn" type="button" data-find aria-label="サイトの中を探す" aria-keyshortcuts="/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>探す</span><kbd aria-hidden="true">/</kbd></button>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+</div></header>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <a class="skip-l sk-toc" href="#sbtoc">目次へ移動</a><nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><a href="/archives/">記事</a><span>›</span><a href="/pc/">PC設定</a></nav>
+  <h1><span class="tseg">NVIDIAオーバーレイの統計の見方⁠｜</span><span class="tseg"><span class="nw">fps・1</span>% <span class="nw">Low・PC</span>遅延とCPU温度の出し方</span></h1>
+  <div class="p-meta"><span class="d0">公開 <time datetime="2027-01-01">2027.01.01</time></span><span class="rt">約7分で読めます</span><button class="sv-b" type="button" data-save="2813" aria-pressed="false" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 4h11v16l-5.5-4-5.5 4z"/></svg><span>あとで読む</span></button></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<section class="ans" aria-label="結論"><p class="ans-k">結論</p><p class="ans-p">NVIDIA のグラボを使っているなら、別のソフトを入れなくても、NVIDIA App のオーバーレイで fps と遅延と温度を並べて見られます。Alt+Z でオーバーレイを開いて「Statistics(統計)」で表示する項目を選び、ゲーム中は Alt+R で出したり消したりします。NVIDIA App 11.0.9.565 からは、CPU の温度・クロック・消費電力も出せるようになりました。</p><ul class="ans-l google-anno-skip"><li><a href="#h-3a9f2b"><small>やること</small><b>統計の出し方の手順</b><i aria-hidden="true">↓</i></a></li><li><a href="#h-9962a6"><small>見分ける</small><b>数字の読み方と原因の見分け方</b><i aria-hidden="true">↓</i></a></li><li><a class="ans-t" href="/app/pc/"><small>無料ツール</small><b>CPU・GPU相性チェック</b><i aria-hidden="true">→</i></a></li></ul></section>
+<div class="prose">
+
+<p>大事なのは、数字を出すことより、どの数字を組み合わせて見るかです。この記事では、オーバーレイの出し方、見るべき項目とその意味、fps が伸びないときの見分け方、うまく出ないときの直し方を説明します。</p>
+<details class="toc"><summary>目次<small>5章</small></summary><ol><li class="toc-2"><a href="#h-73d728">オーバーレイの統計で何がわかるのか</a></li><li class="toc-3"><a href="#h-506aa8">遅延の数字は、測る範囲が違う</a></li><li class="toc-2"><a href="#h-3a9f2b">統計の出し方の手順</a></li><li class="toc-2"><a href="#h-9962a6">数字の読み方と原因の見分け方</a></li><li class="toc-3"><a href="#h-53ff07">平均 fps と 1% Low の差を見る</a></li><li class="toc-3"><a href="#h-2af5af">使用率と温度から、どこが限界かを見る</a></li><li class="toc-3"><a href="#h-d0945e">設定を変えたら、同じ場面で比べる</a></li><li class="toc-2"><a href="#h-46f4ac">うまくいかないとき・表示を消す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-73d728">オーバーレイの統計で何がわかるのか</h2>
+<p>NVIDIA App のオーバーレイは、ゲームの上に性能の数字を重ねて表示する機能です。NVIDIA の説明では、「Statistics」の画面で、表示するソフトとシステムの数字、位置、色、大きさを選べます。NVIDIA App の紹介ページでは、GPU と CPU の使用率、fps の 1% Low、PC の遅延とシステムの遅延が、見られる数字として挙げられています。</p>
+<p>NVIDIA App 11.0.9.565 では、リリースノートに「New Statistics to the NVIDIA Overlay」として、CPU Clock(CPU のクロック)、CPU Power(CPU の消費電力)、CPU Temperature(CPU の温度)が足されました。これまでは GPU 側の数字が中心で、CPU の温度を見るには別のソフトが要りました。いまは GPU と CPU の両方を、同じ画面で見比べられます。</p>
+<p>数字は、大きく4つの仲間に分けると読みやすくなります。</p>
+<div class="tbl"><table class="t-card">
+<thead>
+<tr>
+<th>仲間</th>
+<th>主な項目</th>
+<th>わかること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="
+
+仲間"><div class="cc">滑らかさ</div></td>
+<td data-l="主な項目"><div class="cc">FPS、1% Low、フレームタイム</div></td>
+<td data-l="わかること"><div class="cc">平均の速さと、ときどき来るカクつき</div></td>
+</tr>
+<tr>
+<td data-l="
+
+仲間"><div class="cc">遅延</div></td>
+<td data-l="主な項目"><div class="cc">Render Latency、PC Latency</div></td>
+<td data-l="わかること"><div class="cc">入力から画面に出るまでの PC の中の時間</div></td>
+</tr>
+<tr>
+<td data-l="
+
+仲間"><div class="cc">負荷</div></td>
+<td data-l="主な項目"><div class="cc">GPU 使用率、CPU 使用率</div></td>
+<td data-l="わかること"><div class="cc">どちらが先に限界に来ているか</div></td>
+</tr>
+<tr>
+<td data-l="
+
+仲間"><div class="cc">熱と電力</div></td>
+<td data-l="主な項目"><div class="cc">GPU 温度、CPU 温度・クロック・電力</div></td>
+<td data-l="わかること"><div class="cc">熱で速度が落ちていないか</div></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="h-506aa8">遅延の数字は、測る範囲が違う</h3>
+<p>オーバーレイには遅延の数字が複数あり、名前が似ているので混ざりやすいところです。NVIDIA の説明を元に整理すると、次のとおりです。</p>
+<ul>
+<li><strong>Render Latency</strong>: フレームが描画の順番待ちに入ってから、GPU が描き終えるまでの時間。</li>
+<li><strong>PC Latency</strong>: PC が入力を受け取ってから、できたフレームを画面へ送り出すまでの時間。マウスとモニターの中の時間は含みません。</li>
+<li><strong>System Latency</strong>: マウスから表示までの全部。Reflex Analyzer に対応したモニターとマウスが要ります。</li>
+</ul>
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 遅延の数字が測る範囲</small><b>遅延の数字は、測る範囲が違う</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2813-1.svg"><svg role="img" aria-label="入力から表示までの流れと、遅延の数字が測る範囲の図。Render Latencyは描画の待ちとGPUの描画、PC LatencyはPCが入力を受けてから画面へ送るまで、System Latencyはマウスから表示までのすべて" xmlns="http://www.w3.org/2000/svg" viewBox="0 94 960 442" width="960" height="540" role="img" aria-label="入力から表示までの流れと、NVIDIAオーバーレイの遅延の数字が測る範囲。Render Latencyは描画の待ちとGPUの描画、PC LatencyはPCが入力を受けてから画面へ送るまで、System Latencyはマウスから表示までのすべて">
+<title>遅延の数字は、測る範囲が違う</title>
+<defs><marker id="fig28131-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker></defs>
+<rect width="960" height="540" fill="#FFFFFF"/>
+
+
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="40" y="140" width="150" height="100" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="115" y="188" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">マウス</text>
+<text x="115" y="220" font-size="20" fill="#6F717A" text-anchor="middle">クリック</text>
+<rect x="230" y="140" width="210" height="100" rx="14" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="335" y="188" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">CPU</text>
+<text x="335" y="220" font-size="20" fill="#6F717A" text-anchor="middle">ゲームの処理</text>
+<rect x="480" y="140" width="230" height="100" rx="14" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="595" y="188" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">待ち → GPU</text>
+<text x="595" y="220" font-size="20" fill="#6F717A" text-anchor="middle">描画</text>
+<rect x="750" y="140" width="170" height="100" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="835" y="188" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">モニター</text>
+<text x="835" y="220" font-size="20" fill="#6F717A" text-anchor="middle">表示</text>
+</g>
+<g stroke="#17181C" stroke-width="2.5" fill="none" marker-end="url(#fig28131-ah)">
+<line x1="194" y1="190" x2="224" y2="190"/>
+<line x1="444" y1="190" x2="474" y2="190"/>
+<line x1="714" y1="190" x2="744" y2="190"/>
+</g>
+<g fill="none" stroke-linejoin="round">
+<path d="M480 272 V284 H710 V272" stroke="#17181C" stroke-width="2.5"/>
+<path d="M230 342 V354 H710 V342" stroke="#FF5A1F" stroke-width="3"/>
+<path d="M40 412 V424 H920 V412" stroke="#17181C" stroke-width="2.5"/>
+</g>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<text x="595" y="316" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">Render Latency</text>
+<text x="470" y="386" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="middle">PC Latency(Reflex 対応ゲーム)</text>
+<text x="480" y="456" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">System Latency(対応モニターとマウスが必要)</text>
+<text x="480" y="512" font-size="20" fill="#6F717A" text-anchor="middle">図は範囲を表した模式図で、箱の長さは時間の長さではありません</text>
+</g>
+</svg></div><div class="fig-s fig-m"><svg role="img" aria-label="入力から表示までの流れと、遅延の数字が測る範囲の図。Render Latencyは描画の待ちとGPUの描画、PC LatencyはPCが入力を受けてから画面へ送るまで、System Latencyはマウスから表示までのすべて" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<g stroke-linejoin="round">
+<rect x="12" y="10" width="236" height="64" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="130" y="38" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">マウス</text>
+<text x="130" y="62" font-size="15" fill="#6F717A" text-anchor="middle">クリック</text>
+<rect x="12" y="104" width="236" height="64" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="130" y="132" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">CPU</text>
+<text x="130" y="156" font-size="15" fill="#6F717A" text-anchor="middle">ゲームの処理</text>
+<rect x="12" y="198" width="236" height="64" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="130" y="226" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">待ち → GPU</text>
+<text x="130" y="250" font-size="15" fill="#6F717A" text-anchor="middle">描画</text>
+<rect x="12" y="292" width="236" height="64" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="130" y="320" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">モニター</text>
+<text x="130" y="344" font-size="15" fill="#6F717A" text-anchor="middle">表示</text>
+</g>
+<g stroke="#17181C" stroke-width="2" fill="none">
+<path d="M130 78V98M124 91L130 98L136 91"/>
+<path d="M130 172V192M124 185L130 192L136 185"/>
+<path d="M130 266V286M124 279L130 286L136 279"/>
+</g>
+<g fill="none" stroke-linejoin="round">
+<path d="M258 198 H270 V262 H258" stroke="#17181C" stroke-width="2"/>
+<path d="M298 104 H310 V262 H298" stroke="#FF5A1F" stroke-width="2.5"/>
+<path d="M338 10 H350 V356 H338" stroke="#17181C" stroke-width="2"/>
+</g>
+<g font-size="15" font-weight="700">
+<text x="276" y="236" fill="#17181C">①</text>
+<text x="316" y="190" fill="#C23A06">②</text>
+<text x="356" y="190" fill="#17181C">③</text>
+</g>
+<g>
+<text x="12" y="400" font-size="17" font-weight="700" fill="#17181C">① Render Latency</text>
+<text x="12" y="436" font-size="17" font-weight="700" fill="#C23A06">② PC Latency</text>
+<text x="12" y="460" font-size="15" fill="#6F717A">Reflex 対応ゲーム</text>
+<text x="12" y="496" font-size="17" font-weight="700" fill="#17181C">③ System Latency</text>
+<text x="12" y="520" font-size="15" fill="#6F717A">対応モニターとマウスが必要</text>
+<text x="12" y="562" font-size="14" fill="#6F717A">図は範囲を表した模式図で、箱の長さは</text>
+<text x="12" y="584" font-size="14" fill="#6F717A">時間の長さではありません</text>
+</g>
+</svg></div></div><figcaption class="fig-hint"><span aria-hidden="true">横に動かせます</span><button type="button" class="fig-b" aria-pressed="false">全体を1画面で見る</button></figcaption></figure>
+<p class="cap">ふだん設定を比べるときは、PC Latency を見れば十分です</p>
+
+<p>NVIDIA は、Reflex 2 の調整ガイドで、PC Latency を設定を詰めるときの主な数字として扱っています。PC Latency は、ゲームが NVIDIA Reflex に対応しているときに出ます。対応していないゲームや、ゲームのメニュー画面では数字が出ません。Reflex の仕組みは <a href="/archives/2788/">NVIDIA Reflex 2(Frame Warp)の記事</a>で詳しく説明しています。</p>
+<h2 id="h-3a9f2b">統計の出し方の手順</h2>
+<p>NVIDIA App が入っていて、オーバーレイがオンになっている前提です。</p>
+<ol>
+<li>デスクトップかゲーム中に <strong>Alt+Z</strong> を押して、NVIDIA のオーバーレイを開きます。NVIDIA App の画面の右上のボタンからも開けます。</li>
+<li>オーバーレイの下にある「Statistics(統計)」を選びます。</li>
+<li>表示の種類から、自分で項目を選べるもの(カスタム)を選び、出したい項目にチェックを入れます。まずは FPS、1% Low、GPU 使用率、CPU 使用率、CPU 温度、CPU クロック、PC Latency の7つで十分です。</li>
+<li>表示の位置、文字の大きさ、色を決めます。照準の近くは避け、画面の角に小さく置くと、試合の邪魔になりません。</li>
+<li>ゲーム中は <strong>Alt+R</strong> で、統計の表示を出したり消したりします。</li>
+</ol>
+<p>CPU の3つの項目が一覧にないときは、NVIDIA App が古い可能性があります。NVIDIA App の画面で更新を確かめ、11.0.9.565 以降にしてから選び直してください。</p>
+<div class="sc sc-memo">
+<p class="sc-title">メモ</p>
+<p>項目を増やしすぎると、画面の角が数字で埋まって読めなくなります。調べたいことが決まっているときだけ項目を足し、ふだんは FPS と 1% Low くらいに絞るのがおすすめです。</p>
+</div>
+<h2 id="h-9962a6">数字の読み方と原因の見分け方</h2>
+<h3 id="h-53ff07">平均 fps と 1% Low の差を見る</h3>
+<p>1% Low は、いちばん遅かった1%のフレームを平均した値です。NVIDIA の FrameView の説明でも、カクつきを表す数字とされています。平均 fps が高くても、1% Low が大きく下がっていれば、ときどき引っかかる感じが出ます。</p>
+<p>フレームタイムは、1フレームにかかった時間です。144fps なら約6.9ms、240fps なら約4.2ms が平らに続くのが理想です。グラフにときどき高い山が出るなら、その瞬間に何かが詰まっています。</p>
+<h3 id="h-2af5af">使用率と温度から、どこが限界かを見る</h3>
+<p>fps が思ったほど出ないときは、次の順で見ると原因を絞れます。</p>
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 見分ける順番</small><b>fps が伸びないときに見る順番</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2813-2.svg"><svg role="img" aria-label="fpsが伸びないときにオーバーレイで見る順番の図。GPU使用率がほぼ100%ならGPUが限界なので画質を下げる。そうでなく、CPU温度が上がるとCPUクロックが下がるなら熱が原因なので冷却を見直す。どちらでもなければCPUやゲームの処理が限界" xmlns="http://www.w3.org/2000/svg" viewBox="0 94 960 442" width="960" height="540" role="img" aria-label="fpsが伸びないときにオーバーレイで見る順番。GPU使用率がほぼ100%ならGPUが限界なので画質を下げる。そうでなく、CPU温度が上がるとCPUクロックが下がるなら熱が原因なので冷却を見直す。どちらでもなければCPUやゲームの処理が限界なので、CPUの負荷が高い設定やfps上限を見直す">
+<title>fps が伸びないときに見る順番</title>
+<defs><marker id="fig28132-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker></defs>
+<rect width="960" height="540" fill="#FFFFFF"/>
+
+
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="40" y="124" width="340" height="110" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="210" y="170" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">GPU 使用率が</text>
+<text x="210" y="206" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">ほぼ 100% に張りつく?</text>
+<rect x="560" y="124" width="360" height="110" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="740" y="170" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="middle">GPU が限界</text>
+<text x="740" y="206" font-size="22" fill="#17181C" text-anchor="middle">画質や解像度を下げる</text>
+<rect x="40" y="284" width="340" height="110" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="210" y="330" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">CPU 温度が上がると</text>
+<text x="210" y="366" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">CPU クロックが下がる?</text>
+<rect x="560" y="284" width="360" height="110" rx="14" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="740" y="330" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">熱で下がっている</text>
+<text x="740" y="366" font-size="22" fill="#17181C" text-anchor="middle">冷却とほこりを見直す</text>
+<rect x="40" y="436" width="880" height="80" rx="14" fill="#17181C"/>
+<text x="480" y="468" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">CPU・ゲームの処理が限界</text>
+<text x="480" y="500" font-size="20" fill="#FFFFFF" text-anchor="middle">CPU の負荷が高い設定や fps 上限を見直す</text>
+</g>
+<g stroke="#17181C" stroke-width="2.5" fill="none" marker-end="url(#fig28132-ah)">
+<line x1="384" y1="179" x2="554" y2="179"/>
+<line x1="384" y1="339" x2="554" y2="339"/>
+<line x1="210" y1="238" x2="210" y2="278"/>
+<line x1="210" y1="398" x2="210" y2="430"/>
+</g>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C">
+<text x="469" y="166" text-anchor="middle">はい</text>
+<text x="469" y="326" text-anchor="middle">はい</text>
+<text x="224" y="266">いいえ</text>
+<text x="224" y="422">いいえ</text>
+</g>
+</svg></div><div class="fig-s fig-m"><svg role="img" aria-label="fpsが伸びないときにオーバーレイで見る順番の図。GPU使用率がほぼ100%ならGPUが限界なので画質を下げる。そうでなく、CPU温度が上がるとCPUクロックが下がるなら熱が原因なので冷却を見直す。どちらでもなければCPUやゲームの処理が限界" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<g stroke-linejoin="round">
+<rect x="12" y="10" width="230" height="76" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="127" y="42" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">GPU 使用率が</text>
+<text x="127" y="68" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">ほぼ 100% に張りつく?</text>
+<rect x="12" y="130" width="340" height="66" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="2.5"/>
+<text x="182" y="158" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">GPU が限界</text>
+<text x="182" y="182" font-size="15" fill="#17181C" text-anchor="middle">画質や解像度を下げる</text>
+<rect x="12" y="234" width="230" height="76" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="127" y="266" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">CPU 温度が上がると</text>
+<text x="127" y="292" font-size="16" font-weight="700" fill="#17181C" text-anchor="middle">CPU クロックが下がる?</text>
+<rect x="12" y="354" width="340" height="66" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="182" y="382" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">熱で下がっている</text>
+<text x="182" y="406" font-size="15" fill="#17181C" text-anchor="middle">冷却とほこりを見直す</text>
+<rect x="12" y="474" width="376" height="76" rx="10" fill="#17181C"/>
+<text x="200" y="506" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">CPU・ゲームの処理が限界</text>
+<text x="200" y="532" font-size="15" fill="#FFFFFF" text-anchor="middle">CPU の負荷が高い設定や fps 上限を見直す</text>
+</g>
+<g stroke="#17181C" stroke-width="2" fill="none">
+<path d="M127 90V124M121 117L127 124L133 117"/>
+<path d="M127 314V348M121 341L127 348L133 341"/>
+<path d="M246 48H376V216H127V228M121 221L127 228L133 221"/>
+<path d="M246 272H376V468M370 461L376 468L382 461"/>
+</g>
+<g font-size="15" font-weight="700" fill="#17181C">
+<text x="137" y="112">はい ↓</text>
+<text x="137" y="336">はい ↓</text>
+<text x="262" y="40">いいえ →</text>
+<text x="262" y="264">いいえ →</text>
+</g>
+</svg></div></div><figcaption class="fig-hint"><span aria-hidden="true">横に動かせます</span><button type="button" class="fig-b" aria-pressed="false">全体を1画面で見る</button></figcaption></figure>
+<p class="cap">fps の上限をかけているときは、先に上限を外してから見ます</p>
+
+<ol>
+<li><strong>GPU 使用率がほぼ100%に張りついている</strong>なら、GPU が限界です。画質、解像度、レイトレーシングなどを下げると fps が伸びます。</li>
+<li>GPU に余裕があるのに fps が伸びないときは、<strong>CPU 温度とクロック</strong>を見ます。試合が進んで温度が上がるにつれてクロックが下がっていくなら、熱で速度を落としている可能性があります。ファンやフィルターのほこり、ケースの空気の流れを見直します。</li>
+<li>どちらでもなければ、CPU やゲームの処理が先に限界に来ています。CPU の負荷が高い設定(描画距離、人やものの数が増える設定など)を下げるか、fps 上限を、安定して出せる値にします。</li>
+</ol>
+<p>CPU 使用率は、全部のコアの平均で表示されます。1つのコアだけが忙しくても全体では低く見えるので、「CPU 使用率が低いから CPU は関係ない」とは言い切れません。コアごとの様子を見たいときは、HWiNFO などのソフトを使います。タスクマネージャーの CPU 速度の表示がおかしいときの確かめ方は、次の記事にまとめています。</p>
+<a class="lc" href="/archives/2802/"><div class="lc-thumb cov cv0 cp1" data-sec="pc" style="--fs:12.0;--fl:3.0" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="10" width="88" height="12" rx="2"/><rect x="12" y="13" width="9" height="6"/><rect x="26" y="13" width="9" height="6"/><rect x="40" y="13" width="9" height="6"/><rect x="54" y="13" width="9" height="6"/><rect x="68" y="13" width="9" height="6"/><rect x="6" y="30" width="88" height="12" rx="2"/><rect x="12" y="33" width="9" height="6"/><rect x="26" y="33" width="9" height="6"/><rect x="40" y="33" width="9" height="6"/><rect x="54" y="33" width="9" height="6"/><rect x="68" y="33" width="9" height="6"/><rect x="6" y="50" width="88" height="12" rx="2"/><rect x="12" y="53" width="9" height="6"/><rect x="26" y="53" width="9" height="6"/><rect x="40" y="53" width="9" height="6"/><rect x="54" y="53" width="9" height="6"/><rect x="68" y="53" width="9" height="6" class=f/><rect x="6" y="70" width="88" height="12" rx="2"/><rect x="12" y="73" width="9" height="6"/><rect x="26" y="73" width="9" height="6"/><rect x="40" y="73" width="9" height="6"/><rect x="54" y="73" width="9" height="6"/><rect x="68" y="73" width="9" height="6"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.2802</span><span class="cov-t" lang="ja">CPU速度の表示</span></span></div><span class="lc-b"><span class="lc-t">タスクマネージャーのCPU速度が上がらない?Windows 11の表示不具合と確かめ方</span><span class="lc-d">Windows 11の2026年11月以降の更新で、タスク マネージャーのCPU速度が基本速度のまま動かない不具合を解説。実際のクロックをH…</span><span class="lc-more">この記事を読む →</span></span></a>
+<h3 id="h-d0945e">設定を変えたら、同じ場面で比べる</h3>
+<p>数字は場面によって大きく変わります。射撃場やカスタムマッチなど、毎回同じ場所、同じ動きで比べてください。1回だけではぶれるので、同じ条件で2〜3回見て、だいたいの値を比べるのが確実です。</p>
+<p>記録を残したいときは、NVIDIA が配っている FrameView を使うと、fps、1% Low、PC Latency などを記録できます。fps 上限の決め方は <a href="/archives/73/">240Hz で 237fps に制限する理由</a>、fps の上下を直す順番は <a href="/archives/1940/">fps が安定しない原因と直し方</a>で説明しています。</p>
+<h2 id="h-46f4ac">うまくいかないとき・表示を消す方法</h2>
+<ul>
+<li><strong>Alt+Z で開かない</strong>: NVIDIA App の設定で、オーバーレイがオンになっているかを確かめます。ほかのソフトに同じキーの組み合わせを割り当てていないかも見てください。</li>
+<li><strong>PC Latency が出ない</strong>: そのゲームが NVIDIA Reflex に対応していないか、メニュー画面にいる可能性があります。試合や射撃場に入ってから見ます。ゲーム内で Reflex の設定がある場合は、オンにすると出ることがあります。</li>
+<li><strong>CPU の温度やクロックが選べない</strong>: NVIDIA App を 11.0.9.565 以降に更新します。</li>
+<li><strong>数字を見ていると気が散る</strong>: Alt+R で消せます。完全に使わないなら、NVIDIA App の設定でオーバーレイをオフにします。オーバーレイを切っても、ドライバーやゲームの設定は変わりません。</li>
+</ul>
+<p>オーバーレイは表示するだけの機能なので、オンにしても PC の設定は何も変わりません。試してみて合わなければ、消すだけで元どおりです。</p>
+<aside class="pl-1"><span class="pl-pr">PR</span><p>ラグや Ping も気になる人へ: <a href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank">GearUP Booster</a>・<a href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank">ExitLag</a><a class="pl-m" href="/lag/">2つの違い →</a></p></aside><h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>NVIDIA App のオーバーレイは、Alt+Z の「Statistics(統計)」で項目を選び、ゲーム中は Alt+R で出し入れする。11.0.9.565 から CPU の温度・クロック・電力も出せる。</li>
+<li>カクつきは平均 fps ではなく 1% Low とフレームタイムで見る。遅延は、Reflex 対応ゲームなら PC Latency を基準にする。</li>
+<li>fps が伸びないときは、GPU 使用率 → CPU の温度とクロック → CPU・ゲームの処理の順に疑うと、どこを直せばよいかが絞れる。</li>
+</ul>
+</div>
+
+<nav class="fin" aria-label="次に読む"><a class="fin-1" href="/archives/1940/" data-post="1940" data-sec="pc"><span class="fin-k">次に読む<em>fps の上下を直したい人</em></span><b>fpsが安定しない原因と直し方｜上限設定・Reflex・温度の見直し順</b><span class="fin-d">ゲームの fps が上下してカクつくときに、何から確かめればよいかを順番に解説。</span><i aria-hidden="true">→</i></a><ul><li><a href="/archives/2788/" data-post="2788"><small>PC Latency を下げたい人</small><span>NVIDIA Reflex 2(Frame Warp)とは?THE FINALSでの設定と効く条件</span></a></li><li><a href="/archives/73/" data-post="73"><small>fps 上限の値に迷うとき</small><span>240Hzで237fpsに制限する理由｜G-SYNC時のfps上限の決め方</span></a></li></ul><p class="fin-w fin-tl"><span>無料ツールで確かめる</span><a href="/app/pc/">CPU・GPU相性チェック</a><a href="/app/monitor/">モニター診断</a></p><p class="fin-w"><span>まとめて見る</span><a href="/trouble/fps/">困りごと「カクつく・fpsが低い」</a><a href="/archives/?t=fps">fps・カクつきの記事 21本</a></p></nav>
+<aside class="tuner-box"><div class="tuner-art"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="0" y="0" width="160" height="120" rx="6" fill="#F4F2EE"/><circle cx="88" cy="56" r="40" fill="none" stroke="#FF5A1F" stroke-width="1.4"/><g transform="translate(80.0 62.0) rotate(0) scale(0.400)" stroke="#17181C" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-92" y="-82" width="184" height="122" rx="6" fill="#FFFFFF"/><rect x="-80" y="-70" width="160" height="98" rx="2"/><g class="reticle"><circle cx="0" cy="-22" r="24"/><path d="M0 -60v16M0 0v16M-38 -22h16M22 -22h16"/><circle class="reticle-dot" cx="0" cy="-22" r="4.5" fill="#FF5A1F" stroke="none"/></g><path d="M-12 40l-6 32M12 40l6 32M-44 74h88"/></g></svg></div><div class="tuner-txt"><p class="tuner-k">AIM TUNER <span>AIM UNIVERSITY のソフト</span></p><p class="tuner-h">PC の設定、まとめて確かめませんか</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を20項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p><div class="tuner-btns"><a class="btn dl-pc" href="/dl/AIM-TUNER-setup.zip">無料版をダウンロード<small>Windows・3.0MB</small><span aria-hidden="true">↓</span></a><a class="btn dl-sp" href="/archives/2776/">Windows用ソフトの説明を見る<span aria-hidden="true">→</span></a><a class="tuner-more" href="/archives/2776/">AIM TUNER の詳しい説明</a></div></div></aside>
+
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://www.nvidia.com/en-us/software/nvidia-app/release-highlights/" rel="noopener" target="_blank">NVIDIA App Release Highlights(NVIDIA)</a></li><li><a href="https://www.nvidia.com/en-us/geforce/news/nvidia-app-download-and-features/" rel="noopener" target="_blank">NVIDIA App Officially Released: Download The Essential Companion For PC Gamers &amp; Creators(NVIDIA)</a></li><li><a href="https://www.nvidia.com/en-us/geforce/news/reflex-2-the-finals-pc-latency-optimization-guide/" rel="noopener" target="_blank">THE FINALS: Reflex 2 PC Latency Optimization Guide(NVIDIA)</a></li><li><a href="https://images.nvidia.com/content/geforce/technologies/frameview/frameview-2-0-user-guide-web-version.pdf" rel="noopener" target="_blank">FrameView 2.0 User Guide(NVIDIA)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/?t=fps">fps・カクつき</a><a href="/archives/?t=gpu">グラボ・ドライバー</a><a href="/archives/?t=delay">入力遅延</a><a href="/archives/category/pc設定/">PC設定</a><a href="/archives/tag/gpu/">#GPU</a><a href="/archives/tag/cpu/">#CPU</a><a href="/archives/tag/nvidia-reflex/">#NVIDIA Reflex</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-run"><div class="sb-sticky has-toc"><details class="toc sb-toc" id="sbtoc" tabindex="-1" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-73d728">オーバーレイの統計で何がわかるのか</a></li><li class="toc-3"><a href="#h-506aa8">遅延の数字は、測る範囲が違う</a></li><li class="toc-2"><a href="#h-3a9f2b">統計の出し方の手順</a></li><li class="toc-2"><a href="#h-9962a6">数字の読み方と原因の見分け方</a></li><li class="toc-3"><a href="#h-53ff07">平均 fps と 1% Low の差を見る</a></li><li class="toc-3"><a href="#h-2af5af">使用率と温度から、どこが限界かを見る</a></li><li class="toc-3"><a href="#h-d0945e">設定を変えたら、同じ場面で比べる</a></li><li class="toc-2"><a href="#h-46f4ac">うまくいかないとき・表示を消す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner dup"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn dl-pc" href="/dl/AIM-TUNER-setup.zip">無料版をダウンロード<small>Windows・3.0MB</small><span aria-hidden="true">↓</span></a><a class="btn sb-btn dl-sp" href="/archives/2776/">Windows用ソフトの説明を見る<span aria-hidden="true">→</span></a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div></div></aside></div>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><div class="f-go"><button class="btn f-find" type="button" data-find>サイトの中を探す<span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span></button><a class="f-tr" href="/trouble/">困りごとから探す →</a></div></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>記事</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">ゲーム・上達</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/archives/">すべての記事</a></li><li><a href="/topics/">話題・ゲームから探す</a></li><li><a href="/saved/">あとで読む・履歴</a></li></ul></div>
+  <div class="f-tl"><h2>調べる・測る</h2><ul><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/hz/">Hzの見え方</a></li></ul></div><div class="f-tl"><h2>感度・エイム・PCの計算</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/pc/">CPU・GPU相性チェック</a></li></ul></div><div class="f-tl"><h2>選ぶ・比べる</h2><ul><li><a href="/app/mouse-compare/">マウス比較</a></li><li><a href="/app/keyboard-compare/">キーボード比較</a></li><li><a href="/app/monitor-compare/">モニター比較</a></li><li><a href="/app/headset-compare/">ヘッドセット比較</a></li><li><a href="/app/pad/">マウスパッド比較</a></li><li><a href="/app/mixamp-compare/">ミックスアンプ比較</a></li></ul></div>
+  <div><h2>ガイド</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER</a></li><li><a href="/lag/">ラグ対策ツール(PR)</a></li></ul></div>
+  <div><h2>サイトについて</h2><ul><li><a href="/contact/">お問い合わせ(準備中)</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2027 AIM UNIVERSITY</span></p></div></div></footer>
+<script>
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark').forEach(function(e){io.observe(e)});
+})();
+</script>
+<noscript><style>.fd{display:none}</style></noscript>
+<script>window.UAIM={ix:"/assets/search.json?v=a0a6ff95",pr:"/assets/products.json?v=388fa054"}</script>
+<script defer src="/assets/site.js?v=f7297d23"></script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length) return;
+  var hs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); }), now=-2, k=0;
+  /* 小見出しは、いま読んでいる章のぶんだけ開く(目次が枠に収まるように) */
+  var li=links.map(function(a){ return a.parentNode; }), ch=0, own=li.map(function(l){ if(l.className==='toc-2') ch++; return ch; });
+  function f(){ k=0; var c=-1; hs.forEach(function(h,i){ if(h&&h.getBoundingClientRect().top<innerHeight*.3) c=i; }); if(c===now) return;
+    if(links[now]) links[now].classList.remove('on'); now=c; var o=c<0?1:own[c]; li.forEach(function(l,i){ l.classList.toggle('fold',l.className.indexOf('toc-3')>=0&&own[i]!==o); }); var a=links[c]; if(!a) return; a.classList.add('on');
+    var b=a.closest('.sb-toc'), r=a.getBoundingClientRect(), q=b.getBoundingClientRect(); if(r.bottom>q.bottom-34||r.top<q.top+40) b.scrollTop+=r.top-q.top-b.clientHeight/2; }
+  addEventListener('scroll',function(){ if(!k){ k=1; requestAnimationFrame(f); } },{passive:true}); f();
+})();
+</script>
+</body>
+</html>

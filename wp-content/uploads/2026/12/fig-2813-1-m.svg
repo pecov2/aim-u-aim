@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<g stroke-linejoin="round">
+<rect x="12" y="10" width="236" height="64" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="130" y="38" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">マウス</text>
+<text x="130" y="62" font-size="15" fill="#6F717A" text-anchor="middle">クリック</text>
+<rect x="12" y="104" width="236" height="64" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="130" y="132" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">CPU</text>
+<text x="130" y="156" font-size="15" fill="#6F717A" text-anchor="middle">ゲームの処理</text>
+<rect x="12" y="198" width="236" height="64" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="130" y="226" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">待ち → GPU</text>
+<text x="130" y="250" font-size="15" fill="#6F717A" text-anchor="middle">描画</text>
+<rect x="12" y="292" width="236" height="64" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="130" y="320" font-size="18" font-weight="700" fill="#17181C" text-anchor="middle">モニター</text>
+<text x="130" y="344" font-size="15" fill="#6F717A" text-anchor="middle">表示</text>
+</g>
+<g stroke="#17181C" stroke-width="2" fill="none">
+<path d="M130 78V98M124 91L130 98L136 91"/>
+<path d="M130 172V192M124 185L130 192L136 185"/>
+<path d="M130 266V286M124 279L130 286L136 279"/>
+</g>
+<g fill="none" stroke-linejoin="round">
+<path d="M258 198 H270 V262 H258" stroke="#17181C" stroke-width="2"/>
+<path d="M298 104 H310 V262 H298" stroke="#FF5A1F" stroke-width="2.5"/>
+<path d="M338 10 H350 V356 H338" stroke="#17181C" stroke-width="2"/>
+</g>
+<g font-size="15" font-weight="700">
+<text x="276" y="236" fill="#17181C">①</text>
+<text x="316" y="190" fill="#C23A06">②</text>
+<text x="356" y="190" fill="#17181C">③</text>
+</g>
+<g>
+<text x="12" y="400" font-size="17" font-weight="700" fill="#17181C">① Render Latency</text>
+<text x="12" y="436" font-size="17" font-weight="700" fill="#C23A06">② PC Latency</text>
+<text x="12" y="460" font-size="15" fill="#6F717A">Reflex 対応ゲーム</text>
+<text x="12" y="496" font-size="17" font-weight="700" fill="#17181C">③ System Latency</text>
+<text x="12" y="520" font-size="15" fill="#6F717A">対応モニターとマウスが必要</text>
+<text x="12" y="562" font-size="14" fill="#6F717A">図は範囲を表した模式図で、箱の長さは</text>
+<text x="12" y="584" font-size="14" fill="#6F717A">時間の長さではありません</text>
+</g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 670" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<g stroke-linejoin="round">
+<rect x="12" y="10" width="270" height="80" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="147" y="40" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">① 準備</text>
+<text x="147" y="64" font-size="14" fill="#6F717A" text-anchor="middle">いまの段をメモ・Hzを</text>
+<text x="147" y="82" font-size="14" fill="#6F717A" text-anchor="middle">いつもの値に</text>
+<rect x="12" y="120" width="270" height="80" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="147" y="150" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">② UFOテスト</text>
+<text x="147" y="176" font-size="14" fill="#6F717A" text-anchor="middle">全画面・いちばん弱い段から</text>
+<rect x="12" y="230" width="270" height="80" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="147" y="260" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">③ 一段上げる</text>
+<text x="147" y="286" font-size="14" fill="#6F717A" text-anchor="middle">UFOの後ろの影を見る</text>
+<rect x="12" y="340" width="270" height="80" rx="40" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="147" y="374" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">明るいふちが出た?</text>
+<text x="147" y="400" font-size="14" fill="#6F717A" text-anchor="middle">色の縁取り=逆残像</text>
+<rect x="12" y="480" width="270" height="80" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="2.5"/>
+<text x="147" y="512" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">④ 一段下げて決める</text>
+<text x="147" y="538" font-size="14" fill="#6F717A" text-anchor="middle">逆残像が出ない中で最も強い段</text>
+<rect x="12" y="590" width="270" height="60" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="147" y="626" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">⑤ 暗い場面で確かめる</text>
+</g>
+<g stroke="#17181C" stroke-width="2" fill="none" stroke-linejoin="round">
+<path d="M147 94V114M141 107L147 114L153 107"/>
+<path d="M147 204V224M141 217L147 224L153 217"/>
+<path d="M147 314V334M141 327L147 334L153 327"/>
+<path d="M147 424V474M141 467L147 474L153 467"/>
+<path d="M147 564V584M141 577L147 584L153 577"/>
+<path d="M286 380H316V270H290M297 264L290 270L297 276"/>
+</g>
+<text x="157" y="456" font-size="15" font-weight="700" fill="#17181C">はい ↓</text>
+<text x="324" y="322" font-size="15" font-weight="700" fill="#17181C">いいえ</text>
+<text x="324" y="342" font-size="14" fill="#6F717A">もう一段</text>
+</svg>

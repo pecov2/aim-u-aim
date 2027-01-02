@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<g stroke-linejoin="round" stroke-linecap="round" fill="none">
+<rect x="12" y="10" width="376" height="210" rx="12" fill="#F4F2EE"/>
+<rect x="12" y="236" width="376" height="210" rx="12" fill="#F4F2EE"/>
+<rect x="12" y="462" width="376" height="210" rx="12" fill="#F4F2EE"/>
+</g>
+<g stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="40" y1="92" x2="220" y2="92" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="40" y1="318" x2="220" y2="318" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="40" y1="544" x2="220" y2="544" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M40 60 V190 H220" stroke="#6F717A" stroke-width="2"/>
+<path d="M40 286 V416 H220" stroke="#6F717A" stroke-width="2"/>
+<path d="M40 512 V642 H220" stroke="#6F717A" stroke-width="2"/>
+<path d="M42 184 C100 178 150 125 218 100" stroke="#17181C" stroke-width="2.5"/>
+<path d="M42 410 C60 360 76 324 104 320 L218 318" stroke="#17181C" stroke-width="2.5"/>
+<path d="M42 636 C56 570 70 516 92 516 C114 516 128 548 156 544 L218 544" stroke="#FF5A1F" stroke-width="3"/>
+</g>
+<text x="40" y="44" font-size="18" font-weight="700" fill="#17181C">弱い</text>
+<text x="40" y="270" font-size="18" font-weight="700" fill="#17181C">ちょうどよい</text>
+<text x="40" y="496" font-size="18" font-weight="700" fill="#C23A06">強すぎる</text>
+<text x="220" y="84" font-size="14" fill="#6F717A" text-anchor="end">目的の色</text>
+<text x="130" y="210" font-size="14" fill="#6F717A" text-anchor="middle">時間 →</text>
+<text x="130" y="436" font-size="14" fill="#6F717A" text-anchor="middle">時間 →</text>
+<text x="130" y="662" font-size="14" fill="#6F717A" text-anchor="middle">時間 →</text>
+<text x="236" y="120" font-size="16" font-weight="700" fill="#17181C">届くのが遅い</text>
+<text x="236" y="146" font-size="14" fill="#6F717A">後ろに暗い影</text>
+<text x="236" y="166" font-size="14" fill="#6F717A">(残像)</text>
+<text x="236" y="346" font-size="16" font-weight="700" fill="#17181C">速く届いて</text>
+<text x="236" y="368" font-size="16" font-weight="700" fill="#17181C">止まる</text>
+<text x="236" y="394" font-size="14" fill="#6F717A">影もふちも少ない</text>
+<text x="236" y="572" font-size="16" font-weight="700" fill="#C23A06">行き過ぎて戻る</text>
+<text x="236" y="598" font-size="14" fill="#6F717A">明るいふち</text>
+<text x="236" y="618" font-size="14" fill="#6F717A">(逆残像)</text>
+</svg>

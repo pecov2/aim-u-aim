@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="オーバードライブの強さと画素の色の変わり方の模式図。弱いと目的の色に届くのが遅く残像になる。ちょうどよいと速く届いて止まる。強すぎると目的の色を通り過ぎてから戻り、逆残像になる">
+<title>オーバードライブの強さと画素の変わり方</title>
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="16" fill="#6F717A" letter-spacing="1">FIG.01 — 画素の色の変わり方</text>
+<text x="40" y="82" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="34" font-weight="900" fill="#17181C">強すぎると、目的の色を通り過ぎる</text>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<g stroke-linejoin="round" stroke-linecap="round" fill="none">
+<!-- panel frames -->
+<rect x="40" y="130" width="280" height="290" rx="14" fill="#F4F2EE" stroke="none"/>
+<rect x="340" y="130" width="280" height="290" rx="14" fill="#F4F2EE" stroke="none"/>
+<rect x="640" y="130" width="280" height="290" rx="14" fill="#F4F2EE" stroke="none"/>
+<!-- target lines -->
+<line x1="70" y1="230" x2="300" y2="230" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="370" y1="230" x2="600" y2="230" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="670" y1="230" x2="900" y2="230" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 6"/>
+<!-- axes -->
+<path d="M70 190 V380 H300" stroke="#6F717A" stroke-width="2"/>
+<path d="M370 190 V380 H600" stroke="#6F717A" stroke-width="2"/>
+<path d="M670 190 V380 H900" stroke="#6F717A" stroke-width="2"/>
+<!-- curves -->
+<path d="M72 370 C150 360 200 280 298 240" stroke="#17181C" stroke-width="3"/>
+<path d="M372 370 C400 300 420 240 460 232 L598 230" stroke="#17181C" stroke-width="3"/>
+<path d="M672 370 C690 280 710 190 740 190 C770 190 790 235 830 230 L898 230" stroke="#FF5A1F" stroke-width="3.5"/>
+</g>
+<text x="180" y="170" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">弱い</text>
+<text x="480" y="170" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">ちょうどよい</text>
+<text x="780" y="170" font-size="26" font-weight="700" fill="#FF5A1F" text-anchor="middle">強すぎる</text>
+<text x="296" y="218" font-size="20" fill="#6F717A" text-anchor="end">目的の色</text>
+<text x="180" y="408" font-size="20" fill="#6F717A" text-anchor="middle">時間 →</text>
+<text x="480" y="408" font-size="20" fill="#6F717A" text-anchor="middle">時間 →</text>
+<text x="780" y="408" font-size="20" fill="#6F717A" text-anchor="middle">時間 →</text>
+<text x="180" y="462" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">届くのが遅い</text>
+<text x="180" y="494" font-size="22" fill="#6F717A" text-anchor="middle">後ろに暗い影(残像)</text>
+<text x="480" y="462" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">速く届いて止まる</text>
+<text x="480" y="494" font-size="22" fill="#6F717A" text-anchor="middle">影もふちも少ない</text>
+<text x="780" y="462" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="middle">行き過ぎて戻る</text>
+<text x="780" y="494" font-size="22" fill="#6F717A" text-anchor="middle">明るいふち(逆残像)</text>
+</g>
+</svg>

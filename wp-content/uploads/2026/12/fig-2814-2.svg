@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="オーバードライブの強さを決める手順。いまの段をメモし、リフレッシュレートをいつもの値にする。UFOテストでいちばん弱い段から一段ずつ上げ、後ろに明るいふちが出たら一段下げる。最後にゲームの暗い場面で確かめる">
+<title>オーバードライブの決め方</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker></defs>
+<rect width="960" height="540" fill="#FFFFFF"/>
+<text x="40" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="16" fill="#6F717A" letter-spacing="1">FIG.02 — 強さを決める手順</text>
+<text x="40" y="82" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="34" font-weight="900" fill="#17181C">ふちが出たら、一段戻す</text>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="40" y="130" width="250" height="120" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="165" y="180" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">① 準備</text>
+<text x="165" y="216" font-size="20" fill="#6F717A" text-anchor="middle">いまの段をメモ・Hzを</text>
+<text x="165" y="240" font-size="20" fill="#6F717A" text-anchor="middle">いつもの値に</text>
+<rect x="355" y="130" width="250" height="120" rx="14" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="480" y="180" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">② UFOテスト</text>
+<text x="480" y="216" font-size="20" fill="#6F717A" text-anchor="middle">全画面・いちばん</text>
+<text x="480" y="240" font-size="20" fill="#6F717A" text-anchor="middle">弱い段から</text>
+<rect x="670" y="130" width="250" height="120" rx="14" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="795" y="180" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">③ 一段上げる</text>
+<text x="795" y="216" font-size="20" fill="#6F717A" text-anchor="middle">UFOの後ろの</text>
+<text x="795" y="240" font-size="20" fill="#6F717A" text-anchor="middle">影を見る</text>
+<rect x="600" y="310" width="320" height="90" rx="45" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="760" y="352" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">明るいふちが出た?</text>
+<text x="760" y="382" font-size="20" fill="#6F717A" text-anchor="middle">色の縁取り=逆残像</text>
+<rect x="40" y="310" width="390" height="90" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="235" y="352" font-size="26" font-weight="700" fill="#FF5A1F" text-anchor="middle">④ 一段下げて決める</text>
+<text x="235" y="382" font-size="20" fill="#6F717A" text-anchor="middle">逆残像が出ない中で最も強い段</text>
+<rect x="40" y="440" width="390" height="70" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="235" y="484" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">⑤ 暗い場面で確かめる</text>
+</g>
+<g stroke="#17181C" stroke-width="2.5" fill="none" marker-end="url(#ah)">
+<line x1="294" y1="190" x2="349" y2="190"/>
+<line x1="609" y1="190" x2="664" y2="190"/>
+<line x1="795" y1="254" x2="795" y2="304"/>
+<line x1="596" y1="355" x2="436" y2="355"/>
+<line x1="235" y1="404" x2="235" y2="434"/>
+<path d="M920 355 H940 V110 H795 V124"/>
+</g>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C">
+<text x="516" y="342" text-anchor="middle">はい</text>
+<text x="860" y="102" text-anchor="middle">いいえ(もう一段)</text>
+</g>
+</svg>

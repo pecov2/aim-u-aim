@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>モニターのオーバードライブ設定の決め方｜残像と逆残像の見分け方とUFOテスト｜AIM UNIVERSITY</title>
+<meta name="description" content="液晶モニターのオーバードライブ(ASUS の Trace Free、BenQ の AMA など)の仕組みと、残像と逆残像の見分け方、UFO テストで強さを一段ずつ決める手順、VRR で fps が下がるときの確かめ方を解説します。">
+<meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<link rel="canonical" href="https://aim.u-aim.com/archives/2814/">
+<meta property="og:title" content="モニターのオーバードライブ設定の決め方｜残像と逆残像の見分け方とUFOテスト｜AIM UNIVERSITY">
+<meta property="og:description" content="液晶モニターのオーバードライブ(ASUS の Trace Free、BenQ の AMA など)の仕組みと、残像と逆残像の見分け方、UFO テストで強さを一段ずつ決める手順、VRR で fps が下がるときの確かめ方を解説します。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aim.u-aim.com/archives/2814/">
+<meta property="og:site_name" content="AIM UNIVERSITY">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AIM UNIVERSITY" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=JetBrains+Mono:wght@500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=99123e57">
+<link rel="stylesheet" href="/assets/ui.css?v=cb5756e9">
+<script>document.documentElement.classList.add("jsok")</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "モニターのオーバードライブ設定の決め方｜残像と逆残像の見分け方とUFOテスト", "description": "液晶モニターのオーバードライブ(ASUS の Trace Free、BenQ の AMA など)の仕組みと、残像と逆残像の見分け方、UFO テストで強さを一段ずつ決める手順、VRR で fps が下がるときの確かめ方を解説します。", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "inLanguage": "ja", "author": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/"}, "publisher": {"@type": "Organization", "name": "AIM UNIVERSITY", "url": "https://aim.u-aim.com/", "logo": {"@type": "ImageObject", "url": "https://aim.u-aim.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://aim.u-aim.com/archives/2814/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://aim.u-aim.com/"}, {"@type": "ListItem", "position": 2, "name": "デバイス", "item": "https://aim.u-aim.com/device/"}, {"@type": "ListItem", "position": 3, "name": "モニターのオーバードライブ設定の決め方｜残像と逆残像の見分け方とUFOテスト", "item": "https://aim.u-aim.com/archives/2814/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a><header class="site google-anno-skip"><i class="rp" aria-hidden="true"></i><div class="in">
+  <a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+  <nav id="gnav" aria-label="メイン">
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-tr">困りごと<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-1" id="nv-tr"><div class="nv-l"><a href="/trouble/ping/"><b>Pingが高い・ラグい</b></a><a href="/trouble/fps/"><b>fpsが出ない・カクつく</b></a><a href="/trouble/delay/"><b>撃ち負ける・操作が遅れる</b></a><a href="/trouble/aim/"><b>感度を決めたい・エイムが合わない</b></a><a href="/trouble/broken/"><b>マウスやキーボードの調子が悪い</b></a><a href="/trouble/buy/"><b>デバイスを買いたい・選びたい</b></a><a href="/trouble/sound/"><b>足音の方向がわからない</b></a><a href="/trouble/crash/"><b>PCが固まる・映らない・起動しない</b></a><a href="/trouble/start/"><b>これからPCでFPSを始める</b></a></div><div class="nv-row"><a href="/trouble/">困りごとの一覧</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-gm">ゲーム別<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-gm"><div class="nv-l"><a href="/games/valorant/"><b>VALORANT</b></a><a href="/games/apex-legends/"><b>Apex Legends</b></a><a href="/games/counter-strike-2/"><b>CS2</b></a><a href="/games/overwatch/"><b>オーバーウォッチ</b></a><a href="/games/fortnite/"><b>フォートナイト</b></a><a href="/games/marvel-rivals/"><b>マーベル・ライバルズ</b></a><a href="/games/escape-from-tarkov/"><b>タルコフ</b></a><a href="/games/battlefield-6/"><b>バトルフィールド 6</b></a><a href="/games/arc-raiders/"><b>ARC Raiders</b></a><a href="/games/the-finals/"><b>THE FINALS</b></a><a href="/games/efootball/"><b>イーフト</b></a></div><div class="nv-row"><a href="/games/">すべてのゲーム(図鑑)</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-pk">選ぶ<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-pk"><div class="nv-l"><a href="/app/mouse-compare/"><b>マウス比較</b><small>手の大きさに合うマウスを約220機種から探す</small></a><a href="/app/keyboard-compare/"><b>キーボード比較</b><small>ラピトリ・横幅・配列で、合う1台を探す</small></a><a href="/app/monitor-compare/"><b>モニター比較</b><small>敵の見え方と Hz で、約300機種から選ぶ</small></a><a href="/app/headset-compare/"><b>ヘッドセット比較</b><small>使う機械につながるヘッドセットだけを残す</small></a><a href="/app/pad/"><b>マウスパッド比較</b><small>自分に合う滑りと止めのパッドを診断</small></a><a href="/app/mixamp-compare/"><b>ミックスアンプ比較</b><small>つなぎ方を配線図で。要らない場合も分かる</small></a><a href="/app/pc/"><b>グラボ・CPU</b><small>組み合わせと、出る fps の目安</small></a></div><div class="nv-row"><a href="/device/">デバイスの記事</a><a href="/app/">無料ツール一覧</a></div></div></div>
+    <div class="nv-g"><button type="button" aria-expanded="false" aria-controls="nv-ts">測る・計算<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-ts"><div class="nv-l"><a href="/app/mouse/"><b>マウス診断</b><small>二重クリック・ポーリングレート・DPI の異常を診断</small></a><a href="/app/keyboard/"><b>キーボード診断</b><small>同時押し・チャタリング・入力をテスト</small></a><a href="/app/monitor/"><b>モニター診断</b><small>Hz・フレーム落ち・残像をチェック</small></a><a href="/app/hz/"><b>Hzの見え方</b><small>60Hz と 240Hz の違いを目で見る</small></a><a href="/app/aim-turn/"><b>振り向き計算・感度変換</b><small>ゲームが変わっても同じ振り向きにする</small></a><a href="/app/aim-test/"><b>エイムテスト</b><small>ゲームと同じ感度で、エイムを6種目測定</small></a><a href="/app/pc/"><b>CPU・GPU相性チェック</b><small>CPU と GPU の相性・ボトルネックを確認</small></a></div><div class="nv-row"><a href="/archives/2776/">AIM TUNER(Windows用ソフト)</a><a href="/app/">無料ツール一覧</a></div></div></div>
+    <div class="nv-g is-here"><button type="button" aria-expanded="false" aria-controls="nv-ar">記事<svg class="nv-ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nv-p nv-2" id="nv-ar"><div class="nv-l"><a href="/pc/"><b>PC設定</b><small>Windows・グラボ・パーツ</small></a><a href="/fps/"><b>ゲーム・上達</b><small>ゲーム別・感度・上達・用語</small></a><a href="/network/"><b>回線</b><small>Ping・ラグ・Wi-Fi</small></a><a href="/device/" aria-current="page"><b>デバイス</b><small>マウス・モニター・音</small></a></div><div class="nv-row"><a href="/archives/">すべての記事</a><a href="/aim/">PC設定大全(効果と安全さで選ぶ図鑑)</a><a href="/topics/">話題の索引</a><a href="/saved/">あとで読む・履歴</a></div></div></div>
+    <a class="nv-x" href="/archives/2776/">AIM TUNER</a><a href="/lag/" class="nv-x nav-lag">ラグ対策<small>PR</small></a>
+    <a class="nv-sv" href="/saved/">あとで読む・履歴</a>
+  </nav>
+  <button class="find-btn" type="button" data-find aria-label="サイトの中を探す" aria-keyshortcuts="/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>探す</span><kbd aria-hidden="true">/</kbd></button>
+  <button class="nav-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+</div></header>
+<main id="main">
+<div class="in p-layout"><article class="post p-col">
+<div class="p-head">
+  <a class="skip-l sk-toc" href="#sbtoc">目次へ移動</a><nav class="crumb" aria-label="パンくず"><a href="/">トップ</a><span>›</span><a href="/archives/">記事</a><span>›</span><a href="/device/">デバイス</a></nav>
+  <h1><span class="tseg">モニターのオーバードライブ設定の決め方⁠｜</span><span class="tseg">残像と逆残像の見分け方とUFOテスト</span></h1>
+  <div class="p-meta"><span class="d0">公開 <time datetime="2027-01-02">2027.01.02</time></span><span class="rt">約7分で読めます</span><button class="sv-b" type="button" data-save="2814" aria-pressed="false" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 4h11v16l-5.5-4-5.5 4z"/></svg><span>あとで読む</span></button></div>
+</div>
+<div class="p-wrap"><div class="p-main">
+<section class="ans" aria-label="結論"><p class="ans-k">結論</p><p class="ans-p">液晶モニターのオーバードライブは、いちばん強い段にすれば良いわけではありません。強すぎると、動くものの後ろに明るいふちや色のついた影が出る「逆残像」が起きます。UFO テストを見ながら一段ずつ上げ、逆残像が出る一つ手前の段で止めるのが、いちばん確かな決め方です。</p><ul class="ans-l google-anno-skip"><li><a href="#h-74c4c1"><small>やること</small><b>オーバードライブの強さの決め方(手順)</b><i aria-hidden="true">↓</i></a></li><li><a href="#h-5cf515"><small>確かめる</small><b>VRR で fps が上下するときの確かめ方</b><i aria-hidden="true">↓</i></a></li><li><a href="#h-c82b12"><small>元に戻す</small><b>うまくいかないとき・元に戻す方法</b><i aria-hidden="true">↓</i></a></li><li><a class="ans-t" href="/app/monitor/"><small>無料ツール</small><b>モニター診断</b><i aria-hidden="true">→</i></a></li></ul></section>
+<div class="prose">
+
+<p>この記事では、オーバードライブが何をしているのか、残像と逆残像の見分け方、強さを決める手順、VRR(G-SYNC・FreeSync)で fps が上下するときの確かめ方、元に戻す方法を説明します。話の中心は液晶(IPS・TN・VA)のモニターです。</p>
+<details class="toc"><summary>目次<small>5章</small></summary><ol><li class="toc-2"><a href="#h-fb0888">オーバードライブとは何をしている設定か</a></li><li class="toc-3"><a href="#h-c83d9f">メーカーごとの名前</a></li><li class="toc-3"><a href="#h-d908b7">カタログの応答速度(ms)との関係</a></li><li class="toc-2"><a href="#h-74c4c1">オーバードライブの強さの決め方(手順)</a></li><li class="toc-2"><a href="#h-5cf515">VRR で fps が上下するときの確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><h2 id="h-fb0888">オーバードライブとは何をしている設定か</h2>
+<p>液晶の画面は、小さな点(画素)が色を変えることで絵を作っています。ところが、画素が次の色に変わりきるまでには少し時間がかかります。この時間が長いと、動く敵の後ろにうっすらと前の絵が残って見えます。これが残像(ゴースト)です。</p>
+<p>オーバードライブは、画素に一時的に強い電圧をかけて、色の変わりを速くする機能です。Blur Busters の解説でも、高い電圧で画素の移り変わりを速め、残像を減らす仕組みとして説明されています。</p>
+<p>ただし、押しすぎると画素が目的の色を通り過ぎてから戻ってきます。この「行き過ぎ」が、逆残像(コロナ、オーバーシュートとも呼ばれます)です。Blur Busters は、オーバードライブが弱いと残像が、強いと逆残像が出る、という「残像と逆残像の綱引き」として整理しています。</p>
+<figure class="fig fig-stk"><p class="fig-t"><small>図1 画素の色の変わり方</small><b>強すぎると、目的の色を通り過ぎる</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2814-1.svg"><svg role="img" aria-label="オーバードライブの強さと画素の色の変わり方を比べた模式図。弱いと目的の色に届くのが遅く残像になる。ちょうどよいと速く届いて止まる。強すぎると目的の色を通り過ぎてから戻り、逆残像になる" xmlns="http://www.w3.org/2000/svg" viewBox="0 94 960 442" width="960" height="540" role="img" aria-label="オーバードライブの強さと画素の色の変わり方の模式図。弱いと目的の色に届くのが遅く残像になる。ちょうどよいと速く届いて止まる。強すぎると目的の色を通り過ぎてから戻り、逆残像になる">
+<title>オーバードライブの強さと画素の変わり方</title>
+<rect width="960" height="540" fill="#FFFFFF"/>
+
+
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<g stroke-linejoin="round" stroke-linecap="round" fill="none">
+
+<rect x="40" y="130" width="280" height="290" rx="14" fill="#F4F2EE" stroke="none"/>
+<rect x="340" y="130" width="280" height="290" rx="14" fill="#F4F2EE" stroke="none"/>
+<rect x="640" y="130" width="280" height="290" rx="14" fill="#F4F2EE" stroke="none"/>
+
+<line x1="70" y1="230" x2="300" y2="230" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="370" y1="230" x2="600" y2="230" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="670" y1="230" x2="900" y2="230" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="6 6"/>
+
+<path d="M70 190 V380 H300" stroke="#6F717A" stroke-width="2"/>
+<path d="M370 190 V380 H600" stroke="#6F717A" stroke-width="2"/>
+<path d="M670 190 V380 H900" stroke="#6F717A" stroke-width="2"/>
+
+<path d="M72 370 C150 360 200 280 298 240" stroke="#17181C" stroke-width="3"/>
+<path d="M372 370 C400 300 420 240 460 232 L598 230" stroke="#17181C" stroke-width="3"/>
+<path d="M672 370 C690 280 710 190 740 190 C770 190 790 235 830 230 L898 230" stroke="#FF5A1F" stroke-width="3.5"/>
+</g>
+<text x="180" y="170" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">弱い</text>
+<text x="480" y="170" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">ちょうどよい</text>
+<text x="780" y="170" font-size="26" font-weight="700" fill="#FF5A1F" text-anchor="middle">強すぎる</text>
+<text x="296" y="218" font-size="20" fill="#6F717A" text-anchor="end">目的の色</text>
+<text x="180" y="408" font-size="20" fill="#6F717A" text-anchor="middle">時間 →</text>
+<text x="480" y="408" font-size="20" fill="#6F717A" text-anchor="middle">時間 →</text>
+<text x="780" y="408" font-size="20" fill="#6F717A" text-anchor="middle">時間 →</text>
+<text x="180" y="462" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">届くのが遅い</text>
+<text x="180" y="494" font-size="22" fill="#6F717A" text-anchor="middle">後ろに暗い影(残像)</text>
+<text x="480" y="462" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">速く届いて止まる</text>
+<text x="480" y="494" font-size="22" fill="#6F717A" text-anchor="middle">影もふちも少ない</text>
+<text x="780" y="462" font-size="24" font-weight="700" fill="#FF5A1F" text-anchor="middle">行き過ぎて戻る</text>
+<text x="780" y="494" font-size="22" fill="#6F717A" text-anchor="middle">明るいふち(逆残像)</text>
+</g>
+</svg></div><div class="fig-s fig-m"><svg role="img" aria-label="オーバードライブの強さと画素の色の変わり方を比べた模式図。弱いと目的の色に届くのが遅く残像になる。ちょうどよいと速く届いて止まる。強すぎると目的の色を通り過ぎてから戻り、逆残像になる" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<g stroke-linejoin="round" stroke-linecap="round" fill="none">
+<rect x="12" y="10" width="376" height="210" rx="12" fill="#F4F2EE"/>
+<rect x="12" y="236" width="376" height="210" rx="12" fill="#F4F2EE"/>
+<rect x="12" y="462" width="376" height="210" rx="12" fill="#F4F2EE"/>
+</g>
+<g stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="40" y1="92" x2="220" y2="92" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="40" y1="318" x2="220" y2="318" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="40" y1="544" x2="220" y2="544" stroke="#CFCBC2" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M40 60 V190 H220" stroke="#6F717A" stroke-width="2"/>
+<path d="M40 286 V416 H220" stroke="#6F717A" stroke-width="2"/>
+<path d="M40 512 V642 H220" stroke="#6F717A" stroke-width="2"/>
+<path d="M42 184 C100 178 150 125 218 100" stroke="#17181C" stroke-width="2.5"/>
+<path d="M42 410 C60 360 76 324 104 320 L218 318" stroke="#17181C" stroke-width="2.5"/>
+<path d="M42 636 C56 570 70 516 92 516 C114 516 128 548 156 544 L218 544" stroke="#FF5A1F" stroke-width="3"/>
+</g>
+<text x="40" y="44" font-size="18" font-weight="700" fill="#17181C">弱い</text>
+<text x="40" y="270" font-size="18" font-weight="700" fill="#17181C">ちょうどよい</text>
+<text x="40" y="496" font-size="18" font-weight="700" fill="#C23A06">強すぎる</text>
+<text x="220" y="84" font-size="14" fill="#6F717A" text-anchor="end">目的の色</text>
+<text x="130" y="210" font-size="14" fill="#6F717A" text-anchor="middle">時間 →</text>
+<text x="130" y="436" font-size="14" fill="#6F717A" text-anchor="middle">時間 →</text>
+<text x="130" y="662" font-size="14" fill="#6F717A" text-anchor="middle">時間 →</text>
+<text x="236" y="120" font-size="16" font-weight="700" fill="#17181C">届くのが遅い</text>
+<text x="236" y="146" font-size="14" fill="#6F717A">後ろに暗い影</text>
+<text x="236" y="166" font-size="14" fill="#6F717A">(残像)</text>
+<text x="236" y="346" font-size="16" font-weight="700" fill="#17181C">速く届いて</text>
+<text x="236" y="368" font-size="16" font-weight="700" fill="#17181C">止まる</text>
+<text x="236" y="394" font-size="14" fill="#6F717A">影もふちも少ない</text>
+<text x="236" y="572" font-size="16" font-weight="700" fill="#C23A06">行き過ぎて戻る</text>
+<text x="236" y="598" font-size="14" fill="#6F717A">明るいふち</text>
+<text x="236" y="618" font-size="14" fill="#6F717A">(逆残像)</text>
+</svg></div></div><figcaption class="fig-hint"><span aria-hidden="true">横に動かせます</span><button type="button" class="fig-b" aria-pressed="false">全体を1画面で見る</button></figcaption></figure>
+<p class="cap">線の形は仕組みを表した模式図で、実際の時間や量ではありません</p>
+
+<h3 id="h-c83d9f">メーカーごとの名前</h3>
+<p>同じ機能でも、メーカーによってメニューの名前が違います。Blur Busters の解説では、ASUS は「Trace Free」、BenQ は「AMA」、Acer は「Overdrive」と呼んでいます。ASUS ROG の設定ガイドでは「Overdrive」の名前で紹介されていて、画像には「Extreme」「Normal」「Off」のような段が並んでいます。</p>
+<p>段の数も機種しだいです。2〜4段しかないものもあれば、0〜100 のように細かく選べるものもあります。日本語のメニューでは名前が訳されていることがあるので、見つからないときは取扱説明書でこれらの名前を探してください。</p>
+<h3 id="h-d908b7">カタログの応答速度(ms)との関係</h3>
+<p>カタログの「1ms(GtG)」のような数字は、画素が色を変えるのにかかる時間の目安です。BenQ の解説では、GtG は画素そのものの速さに近い数字で、MPRT は fps やリフレッシュレートに強く左右される数字だと説明されています。</p>
+<p>数字が小さいモニターでも、オーバードライブの段が合っていなければ、残像か逆残像のどちらかが見えます。買ったときの初期値のまま使っている人は、一度は確かめる価値があります。</p>
+<h2 id="h-74c4c1">オーバードライブの強さの決め方(手順)</h2>
+<p>ROG の設定ガイドも、いちばん強い段にして終わりにするのではなく、Blur Busters の UFO テストで決めることを勧めています。次の順番で進めます。</p>
+<ol>
+<li>決める前に、いまの段をメモしておきます。元に戻すときに使います。</li>
+<li>Windows の「設定」→「システム」→「ディスプレイ」→「ディスプレイの詳細設定」で、リフレッシュレートをいつも遊ぶ値(多くはモニターの最大)にします。段の合い方はリフレッシュレートで変わるので、ここを先にそろえます。</li>
+<li>ブラウザで TestUFO の Ghosting テスト(https://www.testufo.com/ghosting)を開き、全画面にします。ほかのタブやソフトは閉じます。速さは、ふだんは 960 ピクセル/秒、240Hz 以上のモニターは 1920 ピクセル/秒も見ます。</li>
+<li>モニターのボタンでメニューを開き、オーバードライブをいちばん弱い段(Off か最小)にします。</li>
+<li>一段ずつ上げながら、UFO の後ろを見ます。段を上げるほど、後ろに伸びる暗い影(残像)が短くなります。</li>
+<li>UFO の後ろに、背景より明るいふちや、色のついた縁取りが出てきたら、逆残像です。そこで一段下げます。</li>
+<li>最後に、ゲームの暗い場面(影の多いマップや夜のマップ)で、動く敵やクロスヘアの周りを見ます。ROG のガイドも、テストの後に暗い場面で確かめることを勧めています。</li>
+</ol>
+<p>このサイトの<a href="/app/monitor/">モニターテスト</a>でも、残像の出方をブラウザで見られます。</p>
+<figure class="fig fig-stk"><p class="fig-t"><small>図2 強さを決める手順</small><b>ふちが出たら、一段戻す</b></p><div class="fig-w" tabindex="0" role="group" aria-label="図"><div class="fig-svg" data-src="/wp-content/uploads/2026/12/fig-2814-2.svg"><svg role="img" aria-label="オーバードライブの強さを決める手順の図。いまの段をメモし、リフレッシュレートをいつもの値にする。UFOテストでいちばん弱い段から一段ずつ上げ、後ろに明るいふちが出たら一段下げる。最後にゲームの暗い場面で確かめる" xmlns="http://www.w3.org/2000/svg" viewBox="0 94 960 442" width="960" height="540" role="img" aria-label="オーバードライブの強さを決める手順。いまの段をメモし、リフレッシュレートをいつもの値にする。UFOテストでいちばん弱い段から一段ずつ上げ、後ろに明るいふちが出たら一段下げる。最後にゲームの暗い場面で確かめる">
+<title>オーバードライブの決め方</title>
+<defs><marker id="fig28142-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17181C"/></marker></defs>
+<rect width="960" height="540" fill="#FFFFFF"/>
+
+
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" stroke-linejoin="round">
+<rect x="40" y="130" width="250" height="120" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="165" y="180" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">① 準備</text>
+<text x="165" y="216" font-size="20" fill="#6F717A" text-anchor="middle">いまの段をメモ・Hzを</text>
+<text x="165" y="240" font-size="20" fill="#6F717A" text-anchor="middle">いつもの値に</text>
+<rect x="355" y="130" width="250" height="120" rx="14" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="480" y="180" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">② UFOテスト</text>
+<text x="480" y="216" font-size="20" fill="#6F717A" text-anchor="middle">全画面・いちばん</text>
+<text x="480" y="240" font-size="20" fill="#6F717A" text-anchor="middle">弱い段から</text>
+<rect x="670" y="130" width="250" height="120" rx="14" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="795" y="180" font-size="26" font-weight="700" fill="#17181C" text-anchor="middle">③ 一段上げる</text>
+<text x="795" y="216" font-size="20" fill="#6F717A" text-anchor="middle">UFOの後ろの</text>
+<text x="795" y="240" font-size="20" fill="#6F717A" text-anchor="middle">影を見る</text>
+<rect x="600" y="310" width="320" height="90" rx="45" fill="#FFFFFF" stroke="#17181C" stroke-width="2.5"/>
+<text x="760" y="352" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">明るいふちが出た?</text>
+<text x="760" y="382" font-size="20" fill="#6F717A" text-anchor="middle">色の縁取り=逆残像</text>
+<rect x="40" y="310" width="390" height="90" rx="14" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="3"/>
+<text x="235" y="352" font-size="26" font-weight="700" fill="#FF5A1F" text-anchor="middle">④ 一段下げて決める</text>
+<text x="235" y="382" font-size="20" fill="#6F717A" text-anchor="middle">逆残像が出ない中で最も強い段</text>
+<rect x="40" y="440" width="390" height="70" rx="14" fill="#F4F2EE" stroke="#17181C" stroke-width="2.5"/>
+<text x="235" y="484" font-size="24" font-weight="700" fill="#17181C" text-anchor="middle">⑤ 暗い場面で確かめる</text>
+</g>
+<g stroke="#17181C" stroke-width="2.5" fill="none" marker-end="url(#fig28142-ah)">
+<line x1="294" y1="190" x2="349" y2="190"/>
+<line x1="609" y1="190" x2="664" y2="190"/>
+<line x1="795" y1="254" x2="795" y2="304"/>
+<line x1="596" y1="355" x2="436" y2="355"/>
+<line x1="235" y1="404" x2="235" y2="434"/>
+<path d="M920 355 H940 V110 H795 V124"/>
+</g>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-size="20" font-weight="700" fill="#17181C">
+<text x="516" y="342" text-anchor="middle">はい</text>
+<text x="860" y="102" text-anchor="middle">いいえ(もう一段)</text>
+</g>
+</svg></div><div class="fig-s fig-m"><svg role="img" aria-label="オーバードライブの強さを決める手順の図。いまの段をメモし、リフレッシュレートをいつもの値にする。UFOテストでいちばん弱い段から一段ずつ上げ、後ろに明るいふちが出たら一段下げる。最後にゲームの暗い場面で確かめる" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 670" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<g stroke-linejoin="round">
+<rect x="12" y="10" width="270" height="80" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="147" y="40" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">① 準備</text>
+<text x="147" y="64" font-size="14" fill="#6F717A" text-anchor="middle">いまの段をメモ・Hzを</text>
+<text x="147" y="82" font-size="14" fill="#6F717A" text-anchor="middle">いつもの値に</text>
+<rect x="12" y="120" width="270" height="80" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="147" y="150" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">② UFOテスト</text>
+<text x="147" y="176" font-size="14" fill="#6F717A" text-anchor="middle">全画面・いちばん弱い段から</text>
+<rect x="12" y="230" width="270" height="80" rx="10" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="147" y="260" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">③ 一段上げる</text>
+<text x="147" y="286" font-size="14" fill="#6F717A" text-anchor="middle">UFOの後ろの影を見る</text>
+<rect x="12" y="340" width="270" height="80" rx="40" fill="#FFFFFF" stroke="#17181C" stroke-width="2"/>
+<text x="147" y="374" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">明るいふちが出た?</text>
+<text x="147" y="400" font-size="14" fill="#6F717A" text-anchor="middle">色の縁取り=逆残像</text>
+<rect x="12" y="480" width="270" height="80" rx="10" fill="#FFFFFF" stroke="#FF5A1F" stroke-width="2.5"/>
+<text x="147" y="512" font-size="17" font-weight="700" fill="#C23A06" text-anchor="middle">④ 一段下げて決める</text>
+<text x="147" y="538" font-size="14" fill="#6F717A" text-anchor="middle">逆残像が出ない中で最も強い段</text>
+<rect x="12" y="590" width="270" height="60" rx="10" fill="#F4F2EE" stroke="#17181C" stroke-width="2"/>
+<text x="147" y="626" font-size="17" font-weight="700" fill="#17181C" text-anchor="middle">⑤ 暗い場面で確かめる</text>
+</g>
+<g stroke="#17181C" stroke-width="2" fill="none" stroke-linejoin="round">
+<path d="M147 94V114M141 107L147 114L153 107"/>
+<path d="M147 204V224M141 217L147 224L153 217"/>
+<path d="M147 314V334M141 327L147 334L153 327"/>
+<path d="M147 424V474M141 467L147 474L153 467"/>
+<path d="M147 564V584M141 577L147 584L153 577"/>
+<path d="M286 380H316V270H290M297 264L290 270L297 276"/>
+</g>
+<text x="157" y="456" font-size="15" font-weight="700" fill="#17181C">はい ↓</text>
+<text x="324" y="322" font-size="15" font-weight="700" fill="#17181C">いいえ</text>
+<text x="324" y="342" font-size="14" fill="#6F717A">もう一段</text>
+</svg></div></div><figcaption class="fig-hint"><span aria-hidden="true">横に動かせます</span><button type="button" class="fig-b" aria-pressed="false">全体を1画面で見る</button></figcaption></figure>
+<div class="sc sc-box">
+<p class="sc-title">ポイント</p>
+<p>迷ったら、逆残像が出ない中でいちばん強い段を選びます。残像が少し残るより、明るいふちが出るほうが、敵の輪郭がちらついて見えやすいからです。どちらが気にならないかは人やゲームでも変わるので、最後は自分の目で決めてかまいません。</p>
+</div>
+<h2 id="h-5cf515">VRR で fps が上下するときの確かめ方</h2>
+<p>Blur Busters は、モニターやリフレッシュレートが違うと、合うオーバードライブの強さも変わると書いています。つまり、最大リフレッシュレートで合わせた段が、もっと低いリフレッシュレートでも合うとは限りません。</p>
+<p>VRR(G-SYNC・FreeSync)を使うと、モニターのリフレッシュレートはゲームの fps に合わせて上下します。fps が大きく下がる重い場面では、最大 Hz で決めた段とずれることがあります。</p>
+<p>この差を埋めるのが「可変オーバードライブ」です。ROG のガイドでは、一部のモニターにある、ゲームのフレームレートに合わせてオーバードライブを変える機能として紹介されています。NVIDIA の G-SYNC のページでも、G-SYNC(専用モジュールを積んだ区分)の特徴として、VRR の全範囲と可変オーバードライブが挙げられています。</p>
+<p>可変オーバードライブが無いモニターで VRR を使っているなら、次のように確かめます。</p>
+<ol>
+<li>ゲーム内の fps 上限を、ふだん遊ぶ中でいちばん低くなりそうな値(例: 最大 Hz の半分ほど)にして、しばらく遊びます。</li>
+<li>動く敵の後ろに明るいふちが目立つなら、オーバードライブを一段下げ、最大 fps のときにも残像が増えすぎないかを見ます。</li>
+<li>両方でちょうどよい段が無いときは、よく遊ぶ fps のほうに合わせます。fps を安定させて、ずれの幅そのものを小さくするのも手です。</li>
+</ol>
+<p>VRR の設定と fps 上限の決め方は、次の記事にまとめています。</p>
+<a class="lc" href="/archives/1741/"><div class="lc-thumb cov cv1 cp1" data-sec="pc" style="--fs:10.5;--fl:4.5" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="30" y="8" width="16" height="16" rx="2"/><rect x="52" y="8" width="16" height="16" rx="2"/><rect x="74" y="8" width="16" height="16" rx="2"/><rect x="8" y="30" width="16" height="16" rx="2"/><rect x="30" y="30" width="16" height="16" rx="2"/><rect x="52" y="30" width="16" height="16" rx="2" class=f/><rect x="74" y="30" width="16" height="16" rx="2"/><rect x="8" y="52" width="16" height="16" rx="2"/><rect x="30" y="52" width="16" height="16" rx="2"/><rect x="52" y="52" width="16" height="16" rx="2"/><rect x="74" y="52" width="16" height="16" rx="2"/><rect x="8" y="74" width="16" height="16" rx="2"/><rect x="30" y="74" width="16" height="16" rx="2"/><rect x="52" y="74" width="16" height="16" rx="2"/><rect x="74" y="74" width="16" height="16" rx="2"/></svg><span class="cov-k">PC SETTINGS</span><span class="cov-no">No.1741</span><span class="cov-t" lang="ja"><span class="nw">G-SYNC</span>とFreeSync</span></span></div><span class="lc-b"><span class="lc-t">G-SYNCとFreeSyncの違い｜FPSでの設定方法と入力遅延を増やさない使い方</span><span class="lc-d">G-SYNC と FreeSync の違いと今の認証区分、NVIDIA・AMD での有効化の手順、FPS で入力遅延を増やさないための fp…</span><span class="lc-more">この記事を読む →</span></span></a>
+<h2 id="h-c82b12">うまくいかないとき・元に戻す方法</h2>
+<ul>
+<li><strong>オーバードライブの項目が灰色で選べない</strong>: 画像モードや省電力の設定によって、一部の項目が変えられない機種があります。取扱説明書で、どのモードのときに選べるかを確かめてください。</li>
+<li><strong>どの段でも残像が気になる</strong>: 画素の速さより、目が動くものを追うときのぼけ(ホールドぼけ)が大きいのかもしれません。この場合は、バックライトを点滅させる残像低減のほうが効きます。残像低減の違いは<a href="/archives/2787/">モニターの残像低減の記事</a>で説明しています。</li>
+<li><strong>ゲームによって見え方が違う</strong>: 明るいゲームと暗いゲームで、逆残像の目立ち方は変わります。ROG のガイドも、好みやゲームで合う段が変わると書いています。よく遊ぶゲームに合わせてかまいません。</li>
+<li><strong>元に戻したい</strong>: 手順1でメモした段に戻します。わからなくなったら、モニターのメニューの「リセット」(「すべてリセット」など)で買ったときの設定に戻せます。ただし、明るさや色など、ほかの設定も一緒に戻るので注意してください。</li>
+</ul>
+<div class="sc sc-memo">
+<p class="sc-title">メモ</p>
+<p>オーバードライブは、モニターの中だけで完結する設定です。PC やグラボの設定には影響しないので、何度変えても PC が壊れる心配はありません。</p>
+</div>
+<p>競技用の24インチモニターを選ぶところから考えたいときは、次の記事も参考になります。</p>
+<a class="lc" href="/archives/2774/"><div class="lc-thumb cov cv0 cp0" data-sec="device" style="--fs:8.0;--fl:4.5" aria-hidden="true"><span class="cov-in"><svg class="cov-m" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="14" height="14" rx="3"/><rect x="24" y="14" width="14" height="14" rx="3"/><rect x="42" y="14" width="14" height="14" rx="3"/><rect x="60" y="14" width="14" height="14" rx="3"/><rect x="78" y="14" width="14" height="14" rx="3"/><rect x="12" y="32" width="14" height="14" rx="3"/><rect x="30" y="32" width="14" height="14" rx="3"/><rect x="48" y="32" width="14" height="14" rx="3" class=f/><rect x="66" y="32" width="14" height="14" rx="3"/><rect x="6" y="50" width="14" height="14" rx="3"/><rect x="24" y="50" width="14" height="14" rx="3"/><rect x="42" y="50" width="14" height="14" rx="3"/><rect x="60" y="50" width="14" height="14" rx="3"/><rect x="78" y="50" width="14" height="14" rx="3"/><rect x="12" y="68" width="14" height="14" rx="3"/><rect x="30" y="68" width="14" height="14" rx="3"/><rect x="48" y="68" width="14" height="14" rx="3"/><rect x="66" y="68" width="14" height="14" rx="3"/></svg><span class="cov-k">DEVICE</span><span class="cov-no">No.2774</span><span class="cov-t" lang="ja">PG248QPとXL2586X+の比較</span></span></div><span class="lc-b"><span class="lc-t">PG248QPとXL2586X+の比較：24インチ競技用モニターの選び方</span><span class="lc-d">ASUS ROG Swift Pro PG248QP(540Hz)とBenQ ZOWIE XL2586X+(600Hz)を公式スペックで比較…</span><span class="lc-more">この記事を読む →</span></span></a>
+<h2 id="h-c7887a">まとめ</h2>
+<ul>
+<li>オーバードライブは、画素の色の変わりを速めて残像を減らす機能。強すぎると、後ろに明るいふちが出る逆残像になる。</li>
+<li>決め方は、いつものリフレッシュレートで UFO テストを開き、弱い段から一段ずつ上げ、逆残像が出たら一段下げる。最後に暗い場面で確かめる。</li>
+<li>VRR で fps が大きく下がるなら、低い fps でも見え方を確かめる。可変オーバードライブがある機種は、このずれを自動で小さくしてくれる。</li>
+</ul>
+</div>
+
+<nav class="fin" aria-label="次に読む"><a class="fin-1" href="/archives/2787/" data-post="2787" data-sec="device"><span class="fin-k">次に読む<em>残像低減も試したいとき</em></span><b>モニターの残像低減とは?ULMB 2・Pulsar・DyAc 2の違いと選び方</b><span class="fin-d">バックライトを点滅させて動く物をくっきり見せる「残像低減」。ULMB 2・G-SYNC Pulsar・DyAc 2 の仕組みの違い…</span><i aria-hidden="true">→</i></a><p class="fin-w fin-tl"><span>無料ツールで確かめる</span><a href="/app/monitor/">モニター診断</a><a href="/app/monitor-compare/">モニター比較</a></p><p class="fin-w"><span>まとめて見る</span><a href="/archives/?t=monitor">モニターの記事 9本</a></p></nav>
+
+
+<section class="sources"><h2>参考にした情報</h2><ul><li><a href="https://blurbusters.com/faq/lcd-overdrive-artifacts/" rel="noopener" target="_blank">LCD Motion Artifacts: Overdrive(Blur Busters)</a></li><li><a href="https://rog.asus.com/articles/guides/settings-guide-how-to-set-up-your-gaming-monitor/" rel="noopener" target="_blank">Settings guide: How to set up your gaming monitor(ASUS ROG)</a></li><li><a href="https://www.testufo.com/ghosting" rel="noopener" target="_blank">Display Motion Blur Test — Ghosting Test(TestUFO)</a></li><li><a href="https://www.nvidia.com/en-us/geforce/products/g-sync-monitors/" rel="noopener" target="_blank">NVIDIA G-SYNC(NVIDIA)</a></li></ul></section>
+<div class="p-terms"><a href="/archives/?t=monitor">モニター</a><a href="/archives/tag/デバイス/">#デバイス</a><a href="/archives/tag/高リフレッシュレート/">#高リフレッシュレート</a><a href="/archives/tag/競技fps/">#競技FPS</a></div>
+</div></div>
+</article><aside class="side" aria-label="サイドバー"><div class="sb-run"><div class="sb-sticky has-toc"><details class="toc sb-toc" id="sbtoc" tabindex="-1" open><summary>目次</summary><ol><li class="toc-2"><a href="#h-fb0888">オーバードライブとは何をしている設定か</a></li><li class="toc-3"><a href="#h-c83d9f">メーカーごとの名前</a></li><li class="toc-3"><a href="#h-d908b7">カタログの応答速度(ms)との関係</a></li><li class="toc-2"><a href="#h-74c4c1">オーバードライブの強さの決め方(手順)</a></li><li class="toc-2"><a href="#h-5cf515">VRR で fps が上下するときの確かめ方</a></li><li class="toc-2"><a href="#h-c82b12">うまくいかないとき・元に戻す方法</a></li><li class="toc-2"><a href="#h-c7887a">まとめ</a></li></ol></details><div class="sb sb-tuner dup"><p class="sb-h">AIM TUNER <span class="sb-own">自社ソフト</span></p><p class="sb-lead">ゲームに関わる Windows の設定を、無料でまとめて診断</p><a class="btn sb-btn dl-pc" href="/dl/AIM-TUNER-setup.zip">無料版をダウンロード<small>Windows・3.0MB</small><span aria-hidden="true">↓</span></a><a class="btn sb-btn dl-sp" href="/archives/2776/">Windows用ソフトの説明を見る<span aria-hidden="true">→</span></a><a class="sb-more" href="/archives/2776/">AIM TUNER とは</a></div></div></div><div class="sb sb-lag dup"><p class="sb-h">ラグ対策ツール <span class="sb-pr">PR</span></p><a class="sb-partner" href="https://aff.gearupglobal.com/product/download/0L7snzu52MgN" rel="sponsored nofollow noopener" target="_blank"><b>GearUP Booster</b><span>独自技術 AIR で、つながりやすい経路に自動で切り替え</span><em>無料体験を試す →</em></a><a class="sb-partner" href="https://www.exitlag.com/refer/8616219" rel="sponsored nofollow noopener" target="_blank"><b>ExitLag</b><span>複数の経路に同時に送って、パケットロスに強い</span><em>無料体験を試す →</em></a><a class="sb-more" href="/lag/">2つの違いと選び方</a></div></aside></div>
+</main>
+<footer class="site"><div class="f-bg"><div class="in f-cta"><p>撃ち勝つ設定を、<em>今日から。</em></p><div class="f-go"><button class="btn f-find" type="button" data-find>サイトの中を探す<span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span></button><a class="f-tr" href="/trouble/">困りごとから探す →</a></div></div><div class="in f-grid">
+  <div class="f-about"><a class="logo" href="/" aria-label="AIM UNIVERSITY トップへ"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 3v9M20 28v9M3 20h9M28 20h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="20" cy="20" r="3.2" fill="#FF5A1F"/></svg><span class="logo-t">AIM UNIVERSITY</span></a>
+    <p>撃ち勝つ環境は、設定で作る。FPSのためのPC設定・回線・デバイスの教科書。</p></div>
+  <div><h2>記事</h2><ul><li><a href="/pc/">PC設定</a></li><li><a href="/fps/">ゲーム・上達</a></li><li><a href="/network/">回線</a></li><li><a href="/device/">デバイス</a></li><li><a href="/archives/">すべての記事</a></li><li><a href="/topics/">話題・ゲームから探す</a></li><li><a href="/saved/">あとで読む・履歴</a></li></ul></div>
+  <div class="f-tl"><h2>調べる・測る</h2><ul><li><a href="/app/mouse/">マウス診断</a></li><li><a href="/app/keyboard/">キーボード診断</a></li><li><a href="/app/monitor/">モニター診断</a></li><li><a href="/app/hz/">Hzの見え方</a></li></ul></div><div class="f-tl"><h2>感度・エイム・PCの計算</h2><ul><li><a href="/app/aim-turn/">振り向き計算・感度変換</a></li><li><a href="/app/aim-test/">エイムテスト</a></li><li><a href="/app/pc/">CPU・GPU相性チェック</a></li></ul></div><div class="f-tl"><h2>選ぶ・比べる</h2><ul><li><a href="/app/mouse-compare/">マウス比較</a></li><li><a href="/app/keyboard-compare/">キーボード比較</a></li><li><a href="/app/monitor-compare/">モニター比較</a></li><li><a href="/app/headset-compare/">ヘッドセット比較</a></li><li><a href="/app/pad/">マウスパッド比較</a></li><li><a href="/app/mixamp-compare/">ミックスアンプ比較</a></li></ul></div>
+  <div><h2>ガイド</h2><ul><li><a href="/aim/">PC設定大全</a></li><li><a href="/games/">FPSゲーム図鑑</a></li><li><a href="/archives/2776/">AIM TUNER</a></li><li><a href="/lag/">ラグ対策ツール(PR)</a></li></ul></div>
+  <div><h2>サイトについて</h2><ul><li><a href="/contact/">お問い合わせ(準備中)</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/feed.xml">RSS</a></li><li><a href="https://u-aim.com/">u-aim.com トップ</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li></ul></div>
+</div><div class="in"><span class="f-mark" aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">I</i><i style="--i:2">M</i> <i style="--i:4">U</i><i style="--i:5">N</i><i style="--i:6">I</i><i style="--i:7">V</i><i style="--i:8">E</i><i style="--i:9">R</i><i style="--i:10">S</i><i style="--i:11">I</i><i style="--i:12">T</i><i style="--i:13">Y</i></span><p class="copy"><span>&copy; 2027 AIM UNIVERSITY</span></p></div></div></footer>
+<script>
+/* 数字を数え上げる・フッターの大きな文字を下からせり上げる */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('fx');
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){ if(!x.isIntersecting) return; io.unobserve(x.target); var el=x.target;
+    if(el.classList.contains('f-mark')){ el.classList.add('on'); return; }
+    var n=parseInt(el.textContent,10); if(!(n>1)) return; var t0=performance.now();
+    (function f(t){ var k=Math.min(1,(t-t0)/900); el.textContent=Math.round(n*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f); })(t0);
+  })},{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.f-mark').forEach(function(e){io.observe(e)});
+})();
+</script>
+<noscript><style>.fd{display:none}</style></noscript>
+<script>window.UAIM={ix:"/assets/search.json?v=4cd37970",pr:"/assets/products.json?v=388fa054"}</script>
+<script defer src="/assets/site.js?v=f7297d23"></script>
+<script>
+(function(){ /* サイドバーの目次で、いま読んでいる見出しに色を付ける */
+  var links=[].slice.call(document.querySelectorAll('.sb-toc a')); if(!links.length) return;
+  var hs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); }), now=-2, k=0;
+  /* 小見出しは、いま読んでいる章のぶんだけ開く(目次が枠に収まるように) */
+  var li=links.map(function(a){ return a.parentNode; }), ch=0, own=li.map(function(l){ if(l.className==='toc-2') ch++; return ch; });
+  function f(){ k=0; var c=-1; hs.forEach(function(h,i){ if(h&&h.getBoundingClientRect().top<innerHeight*.3) c=i; }); if(c===now) return;
+    if(links[now]) links[now].classList.remove('on'); now=c; var o=c<0?1:own[c]; li.forEach(function(l,i){ l.classList.toggle('fold',l.className.indexOf('toc-3')>=0&&own[i]!==o); }); var a=links[c]; if(!a) return; a.classList.add('on');
+    var b=a.closest('.sb-toc'), r=a.getBoundingClientRect(), q=b.getBoundingClientRect(); if(r.bottom>q.bottom-34||r.top<q.top+40) b.scrollTop+=r.top-q.top-b.clientHeight/2; }
+  addEventListener('scroll',function(){ if(!k){ k=1; requestAnimationFrame(f); } },{passive:true}); f();
+})();
+</script>
+</body>
+</html>
